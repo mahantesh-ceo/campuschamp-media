@@ -1,4 +1,4 @@
-"""Lesson 1.4 translations (Hindi, Hinglish, Kannada) and voice scripts.
+"""Lesson 1.4 translations (Hindi, Kannada) and voice scripts.
 
 Run to write content/bp101t/1-4/{hi,kn}.json and scripts/bp101t/1-4.json.
 Lists keep the English order because the website merges by position.
@@ -143,7 +143,6 @@ T["hi"] = {
     ],
 }
 
-# ===================================================================== Hinglish
 # ===================================================================== Kannada
 T["kn"] = {
     "hook": {

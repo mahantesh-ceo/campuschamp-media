@@ -1,4 +1,4 @@
-"""'Words to know' for BP101T lessons, in English, Hindi, Hinglish and Kannada.
+"""'Words to know' for BP101T lessons, in English, Hindi and Kannada.
 
 Each entry: (term, {lang: meaning}). Terms stay in English everywhere (students write the
 exam in English); only the meaning is translated. Run this file to write the glossary into

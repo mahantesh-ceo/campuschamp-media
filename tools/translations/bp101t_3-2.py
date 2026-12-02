@@ -1,4 +1,4 @@
-"""Lesson 3.2 translations (Hindi, Hinglish, Kannada) and voice scripts."""
+"""Lesson 3.2 translations (Hindi, Kannada) and voice scripts."""
 import importlib.util
 import os
 import sys
