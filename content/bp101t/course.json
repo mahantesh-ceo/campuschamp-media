@@ -14,10 +14,6 @@
       "label": "हिन्दी"
     },
     {
-      "code": "hinglish",
-      "label": "Hinglish"
-    },
-    {
       "code": "kn",
       "label": "ಕನ್ನಡ"
     }
@@ -48,7 +44,6 @@
           "available": true,
           "translations": [
             "hi",
-            "hinglish",
             "kn"
           ]
         },
@@ -58,7 +53,6 @@
           "available": true,
           "translations": [
             "hi",
-            "hinglish",
             "kn"
           ]
         },
@@ -68,7 +62,6 @@
           "available": true,
           "translations": [
             "hi",
-            "hinglish",
             "kn"
           ]
         },
@@ -78,7 +71,6 @@
           "available": true,
           "translations": [
             "hi",
-            "hinglish",
             "kn"
           ]
         },
@@ -88,7 +80,6 @@
           "available": true,
           "translations": [
             "hi",
-            "hinglish",
             "kn"
           ]
         },
@@ -98,7 +89,6 @@
           "available": true,
           "translations": [
             "hi",
-            "hinglish",
             "kn"
           ]
         },
@@ -108,7 +98,6 @@
           "available": true,
           "translations": [
             "hi",
-            "hinglish",
             "kn"
           ]
         }
@@ -125,7 +114,6 @@
           "available": true,
           "translations": [
             "hi",
-            "hinglish",
             "kn"
           ]
         },
@@ -135,7 +123,6 @@
           "available": true,
           "translations": [
             "hi",
-            "hinglish",
             "kn"
           ]
         },
@@ -145,7 +132,6 @@
           "available": true,
           "translations": [
             "hi",
-            "hinglish",
             "kn"
           ]
         },
@@ -155,7 +141,6 @@
           "available": true,
           "translations": [
             "hi",
-            "hinglish",
             "kn"
           ]
         },
@@ -165,7 +150,6 @@
           "available": true,
           "translations": [
             "hi",
-            "hinglish",
             "kn"
           ]
         },
@@ -175,7 +159,6 @@
           "available": true,
           "translations": [
             "hi",
-            "hinglish",
             "kn"
           ]
         }
@@ -192,7 +175,6 @@
           "available": true,
           "translations": [
             "hi",
-            "hinglish",
             "kn"
           ]
         },
@@ -202,7 +184,6 @@
           "available": true,
           "translations": [
             "hi",
-            "hinglish",
             "kn"
           ]
         },
@@ -212,7 +193,6 @@
           "available": true,
           "translations": [
             "hi",
-            "hinglish",
             "kn"
           ]
         },
@@ -222,7 +202,6 @@
           "available": true,
           "translations": [
             "hi",
-            "hinglish",
             "kn"
           ]
         },
@@ -232,7 +211,6 @@
           "available": true,
           "translations": [
             "hi",
-            "hinglish",
             "kn"
           ]
         },
@@ -242,7 +220,6 @@
           "available": true,
           "translations": [
             "hi",
-            "hinglish",
             "kn"
           ]
         },
@@ -252,7 +229,6 @@
           "available": true,
           "translations": [
             "hi",
-            "hinglish",
             "kn"
           ]
         }

@@ -16,7 +16,7 @@ tools/tts.py                                      the generator
 notebooks/generate_audio.ipynb                    run it on Google Colab
 ```
 
-Languages: `en` (voice: Mary), `hi` (voice: Rani; also used for Hinglish), `kn` (voice: Anu).
+Languages: `en` (voice: Mary), `hi` (voice: Rani), `kn` (voice: Anu).
 Voices are generated with [Indic Parler-TTS](https://huggingface.co/ai4bharat/indic-parler-tts) (AI4Bharat, Apache-2.0).
 
 ## Make audio on Google Colab
