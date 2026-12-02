@@ -110,104 +110,6 @@ T["hi"] = {
     ],
 }
 
-T["hinglish"] = {
-    "hook": {
-        "title": "Naam se dhoondho, number se nahi",
-        "md": "Pharmacist yeh nahi kehta ki \"formulary ki teesri drug do\". Woh poochhta hai \"**Ibuprofen** ka adult dose kya hai?\" Patient ki file bhi position se nahi padhi jaati: aap **age**, **blood group**, **allergies** dhoondhte hain.\n\nKram wali readings ke liye lists badhiya hain. Par jo jaankari **naam se** dhoondhi jaati hai, uske liye Python ke paas **dictionary** hai. Aur chhote records ke liye jo kabhi nahi badalne chahiye, jaise 128 over 84 ka blood pressure, uske paas **tuple** hai.",
-    },
-    "learn": [
-        "**Tuple** ek fixed record kaise rakhta hai, aur use kyun nahi badal sakte",
-        "Tuple ko alag variables mein **unpack** karna",
-        "**Dictionary** **key: value** pairs kaise rakhti hai, jo key se dhoondhe jaate hain",
-        "Values jodna, badalna, **get()** se surakshit dhoondhna, aur dictionary par loop chalana",
-    ],
-    "explanation": [
-        {
-            "heading": "Tuples: records jo nahi badalte",
-            "md": "**Tuple** list jaisa hai, par **round brackets** se likha jaata hai, aur banne ke baad **badla nahi ja sakta**:\n\n" + E.C_TUPLE + "\n\nYeh print karta hai:\n\n" + E.O_TUPLE + "\n\nIndexing, slicing aur `len()` bilkul lists ki tarah kaam karte hain. Par `bp[0] = 130` error deta hai, kyunki tuples **immutable** hain. Yeh khoobi hai: darj ki gayi reading, ya drug ka (name, strength) pair, galti se nahi badalna chahiye.",
-            "callout": {"title": "Tuple", "md": "Round brackets mein kram wala collection, jaise (128, 84). Ise list ki tarah padh sakte hain par kabhi badal nahi sakte."},
-        },
-        {
-            "heading": "Tuple ko unpack karna",
-            "md": "Ek line mein tuple ko alag-alag variables mein baant sakte hain. Ise **unpacking** kehte hain:\n\n" + E.C_UNPACK + "\n\nYeh print karta hai:\n\n" + E.O_UNPACK + "\n\nBaayin taraf variables ki sankhya tuple ke items ki sankhya ke barabar honi chahiye. Ek baat aur: ek item wale tuple ko comma chahiye, `(\"Aspirin\",)`, kyunki `(\"Aspirin\")` brackets mein sirf ek string hai.",
-        },
-        {
-            "heading": "Dictionaries: key aur value",
-            "md": "**Dictionary** **curly braces** ke andar **key: value** ke pairs rakhti hai. Value ko uski key se square brackets mein dhoondhte hain:\n\n" + E.C_DICT + "\n\nYeh print karta hai:\n\n" + E.O_DICT + "\n\nKeys aam taur par strings hoti hain, jaise `\"name\"` ya kisi drug ka naam. Values kuch bhi ho sakti hain: numbers, strings, yahaan tak ki lists bhi. `len()` pairs ginta hai.",
-            "callout": {"title": "Dictionary", "md": "Curly braces mein key: value pairs ka collection, jaise {\"name\": \"Ravi\", \"age\": 54}. Value ko position se nahi, key se dhoondhte hain."},
-        },
-        {
-            "heading": "Badalna aur jodna",
-            "md": "Dictionaries mutable hain. Pehle se maujood key ko value dene par woh **update** hoti hai; nayi key ko value dene par naya pair **judta** hai:\n\n" + E.C_CHANGE + "\n\nYeh print karta hai:\n\n" + E.O_CHANGE + "\n\nDictionary mein har key sirf ek baar aati hai, isliye age badli gayi, dohraayi nahi gayi.",
-        },
-        {
-            "heading": "Surakshit lookup aur loop",
-            "md": "Jo key nahi hai use maangne par `KeyError` aata hai. `get()` isse bachaata hai: woh uski jagah default value deta hai. `in` keys check karta hai, aur `.items()` loop ke liye har key aur value deta hai:\n\n" + E.C_GET + "\n\nYeh print karta hai:\n\n" + E.O_GET + "\n\nAspirin stock mein nahi hai, isliye `get` ne default, 0, lautaaya.",
-            "callout": {"title": "List, tuple ya dictionary?", "md": "Kram wali readings jo badh sakti hain, unke liye list. Fixed record ke liye tuple. Jab naam se dhoondhna ho, tab dictionary."},
-        },
-    ],
-    "walkthrough": {
-        "intro": "Yeh program adult doses ek dictionary mein rakhta hai, drug ke naam se ek dose dhoondhta hai, phir ek nayi drug jodta hai.",
-        "keyTerms": [
-            {"meaning": "key: value pairs wali dictionary."},
-            {"meaning": "drug mein rakhi key ki value dhoondho."},
-            {"meaning": "Naya pair jodo (key pehle se ho to update karo)."},
-            {"meaning": "True, agar Aspirin keys mein se ek hai."},
-        ],
-    },
-    "errors": {
-        "intro": "Ek error na hone wali key se aati hai, doosri tuple badalne ki koshish se.",
-        "examples": [
-            {"title": "Aisi key dhoondhna jo hai hi nahi", "md": "`\"Aspirin\"` naam ki koi key nahi hai. Pehle `\"Aspirin\" in doses` se check kijiye, ya error ki jagah default paane ke liye `doses.get(\"Aspirin\", 0)` use kijiye. Keys case-sensitive bhi hain: `\"paracetamol\"` aur `\"Paracetamol\"` ek nahi."},
-            {"title": "Tuple ka item badalna", "md": "Tuples badle nahi ja sakte. Uski jagah naya tuple banaiye, `bp = (130, 84)`, ya agar values sach mein badalni hain to list use kijiye."},
-        ],
-    },
-    "mistakes": [
-        {"mistake": "Dictionary par index lagaana: `patient[0]`", "see": "KeyError: 0", "fix": "Dictionaries key se dhoondhi jaati hain: `patient[\"name\"]`."},
-        {"mistake": "Ek item ka tuple bina comma ke likhna: `(\"Aspirin\")`", "see": "Koi error nahi, par yeh tuple nahi, string hai", "fix": "Comma lagaiye: `(\"Aspirin\",)`."},
-        {"mistake": "Key mein alag case likhna: `doses[\"paracetamol\"]`", "see": "KeyError: 'paracetamol'", "fix": "Keys bilkul milni chahiye, capital letters samet."},
-        {"mistake": "Galat sankhya ke variables mein unpack karna: `name, strength = (\"Amoxicillin\", 500, \"mg\")`", "see": "ValueError: too many values to unpack", "fix": "Har item ke liye ek variable: `name, strength, unit = ...`."},
-    ],
-    "tasks": [
-        {"title": "Tuple padhiye", "md": "Ek blood pressure reading tuple mein rakhi hai. **Indexing** se dono values print kijiye taaki output bilkul yeh ho:",
-         "hints": ["Pehli value bp[0] hai, doosri bp[1].", "print(\"Systolic:\", bp[0])"]},
-        {"title": "Patient ki jaankari dhoondhiye", "md": "Dictionary **patient** se patient ka naam aur wazan print kijiye, taaki output bilkul yeh ho:",
-         "hints": ["patient[\"name\"] se \"Meena\" milta hai.", "print(patient[\"name\"], \"weighs\", patient[\"weight\"], \"kg\")"]},
-        {"title": "Stock update kijiye", "md": "Cetirizine ki paanch strips biki, isliye uska stock ab **40** hai. Azithromycin bhi aayi: **30** strips. Dictionary mein inhe update aur add kijiye, phir use print kijiye. Output bilkul yeh hona chahiye:",
-         "hints": ["stock[\"Cetirizine\"] = 40 maujooda key ko update karta hai.", "stock[\"Azithromycin\"] = 30 naya pair jodta hai."]},
-        {"title": "Bug dhoondhiye", "md": "Yeh program patient ki allergy check karta hai, par Anil ki koi allergy darj nahi, aur program KeyError ke saath crash ho jaata hai. **get()** se ise theek kijiye taaki output bilkul yeh ho:",
-         "hints": ["get() key aur ek default value leta hai.", "print(allergies.get(\"Anil\", \"None recorded\"))"],
-         "solutionNote": "allergies[\"Anil\"] fail hota hai kyunki woh key hai hi nahi. get() KeyError dene ki jagah default value lautaata hai."},
-    ],
-    "quiz": [
-        {"q": "Kaun-se brackets dictionary banaate hain?", "why": "Dictionaries key: value pairs ke saath curly braces use karti hain."},
-        {"q": "t = (5, 10)\nt[0] = 7\n\nKya hota hai?", "why": "Tuples immutable hain, isliye item assignment se TypeError aata hai."},
-        {"q": "d = {\"a\": 1, \"b\": 2}\nprint(d[\"b\"])\n\nYeh kya print karta hai?", "why": "Key \"b\" ki value 2 hai."},
-        {"q": "Jab \"x\" key na ho to d[\"x\"] kya deta hai?", "why": "Na hone wali key KeyError deti hai; get() isse bachaata hai."},
-        {"q": "stock = {\"Aspirin\": 20}\nprint(stock.get(\"Insulin\", 0))\n\nYeh kya print karta hai?", "why": "Insulin key nahi hai, isliye get() default, 0, lautaata hai."},
-        {"q": "Patient ki details field ke naam se (name, age, blood group) rakhne ke liye sabse achha kya hai?", "why": "Dictionary se har detail uske naam se dhoondhi ja sakti hai."},
-    ],
-    "exam": {"note": "Practice ke liye important questions. University ke asli questions alag ho sakte hain."},
-    "mindmap": {
-        "label": "Lesson 3.2 · Tuples aur dictionaries",
-        "children": [
-            {"label": "Tuple", "children": [{"label": "(a, b) round brackets"}, {"label": "Immutable"}, {"label": "Fixed records"}]},
-            {"label": "Unpack", "children": [{"label": "a, b = t"}, {"label": "Sankhya milni chahiye"}, {"label": "(x,) ek item"}]},
-            {"label": "Dictionary", "children": [{"label": "{key: value}"}, {"label": "d[key]"}, {"label": "Keys unique"}]},
-            {"label": "Badalna", "children": [{"label": "d[key] = new"}, {"label": "Nayi key judti hai"}, {"label": "Tuples nahi"}]},
-            {"label": "Surakshit use", "children": [{"label": "d.get(key, default)"}, {"label": "key in d"}, {"label": "for k, v in d.items()"}]},
-            {"label": "Errors", "children": [{"label": "KeyError: key nahi"}, {"label": "TypeError: tuple assignment"}]},
-        ],
-    },
-    "summary": [
-        "**Tuple** round brackets mein likha jaata hai, `(128, 84)`; use list ki tarah padhte hain par **badal nahi sakte**.",
-        "**Unpacking** tuple ko variables mein baantta hai: `name, strength = (\"Amoxicillin\", 500)`.",
-        "**Dictionary** curly braces mein **key: value** pairs rakhti hai aur key se dhoondhi jaati hai: `doses[\"Ibuprofen\"]`.",
-        "`d[key] = value` maujooda key ko update karta hai ya nayi jodta hai; keys unique aur case-sensitive hain.",
-        "Na hone wali key **KeyError** deti hai; `d.get(key, default)` aur `key in d` isse bachaate hain, aur `d.items()` pairs par loop chalaata hai.",
-    ],
-}
-
 T["kn"] = {
     "hook": {
         "title": "Number ಇಂದ ಅಲ್ಲ, ಹೆಸರಿನಿಂದ ಹುಡುಕಿ",
@@ -317,16 +219,6 @@ NARR = {
         "len pairs गिनता है। अब चार drugs हैं।",
         "in keys check करता है। Aspirin उनमें नहीं है, इसलिए False print होता है।",
     ],
-    "hinglish": [
-        "Yeh program ek chhoti formulary hai. Yeh drug ke naam se dose dhoondhta hai, aur phir ek nayi drug jodta hai.",
-        "Comment batata hai ki doses milligrams mein hain aur drug ke naam se dhoondhe jaate hain.",
-        "Curly braces dictionary banaate hain. Har drug ka naam key hai, aur uska dose value hai. Teen pairs hain.",
-        "drug mein woh naam hai jo humein dhoondhna hai: Ibuprofen.",
-        "doses of drug, key Ibuprofen dhoondhta hai aur uski value deta hai, chaar sau. Koi position nahi ginni.",
-        "Amoxicillin abhi key nahi hai, isliye yeh line naya pair jodti hai: Amoxicillin, paanch sau.",
-        "len pairs ginta hai. Ab chaar drugs hain.",
-        "in keys check karta hai. Aspirin unmein nahi hai, isliye False print hota hai.",
-    ],
     "kn": [
         "ಈ program ಒಂದು ಸಣ್ಣ formulary. ಇದು drug ಹೆಸರಿನಿಂದ dose ಹುಡುಕುತ್ತೆ, ನಂತರ ಹೊಸ drug ಸೇರಿಸುತ್ತೆ.",
         "Comment doses milligrams ನಲ್ಲಿವೆ, drug ಹೆಸರಿನಿಂದ ಹುಡುಕುತ್ತಾರೆ ಅಂತ ಹೇಳುತ್ತೆ.",
@@ -345,12 +237,6 @@ ANIM = {
         "Python सीधे key Ibuprofen पर जाता है और उसकी value लौटाता है, चार सौ। कोई position नहीं गिननी पड़ती।",
         "नई key को value देने से नया pair जुड़ता है: Amoxicillin, पाँच सौ।",
         "in keys check करता है। Aspirin उनमें नहीं है, इसलिए जवाब False है।",
-    ],
-    "hinglish": [
-        "Dictionary pairs rakhti hai. Har drug ka naam key hai, aur uska dose value.",
-        "Python seedhe key Ibuprofen par jaata hai aur uski value lautaata hai, chaar sau. Koi position nahi ginni padti.",
-        "Nayi key ko value dene se naya pair judta hai: Amoxicillin, paanch sau.",
-        "in keys check karta hai. Aspirin unmein nahi hai, isliye jawaab False hai.",
     ],
     "kn": [
         "Dictionary pairs ಇಡುತ್ತೆ. ಪ್ರತಿ drug ಹೆಸರು key, ಅದರ dose value.",

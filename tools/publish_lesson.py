@@ -10,6 +10,6 @@ for u in c["units"]:
     for l in u["lessons"]:
         if l["id"] in sys.argv[1:]:
             l["available"] = True
-            l["translations"] = ["hi", "hinglish", "kn"]
+            l["translations"] = ["hi", "kn"]
             print("published", l["id"], l["title"])
 json.dump(c, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=2)

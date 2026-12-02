@@ -1,6 +1,6 @@
 """Shared writer for lesson translations (Unit II onwards).
 
-A lesson file defines T (hi / hinglish / kn section texts), NARR and ANIM (narration lines per
+A lesson file defines T (hi / kn section texts), NARR and ANIM (narration lines per
 language) and calls build(). Lists keep the English order because the website merges by position.
 """
 import json
