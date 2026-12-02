@@ -375,7 +375,7 @@ if __name__ == "__main__":
     tracks = []
     for tid, prefix, en_lines, native in (("narrator", "step-", narr_en, NARR), (ANIM_ID, ANIM_ID + "-", anim_en, ANIM)):
         tracks.append({"id": tid, "prefix": prefix, "lang": "en", "tts": [say_en(t) for t in en_lines], "display": en_lines})
-        tracks.append({"id": tid, "prefix": prefix, "lang": "hi", "tts": [say_native(t, "hi") for t in native["hi"]], "display": native["hi"], "displayHinglish": native["hinglish"]})
+        tracks.append({"id": tid, "prefix": prefix, "lang": "hi", "tts": [say_native(t, "hi") for t in native["hi"]], "display": native["hi"]})
         tracks.append({"id": tid, "prefix": prefix, "lang": "kn", "tts": [say_native(t, "kn") for t in native["kn"]], "display": native["kn"]})
     script = {"course": "bp101t", "lesson": LESSON, "voices": {"en": "Ritu", "hi": "Ritu", "kn": "Chaitra"}, "tracks": tracks}
     path = os.path.join(ROOT, "scripts", "bp101t", f"{LESSON}.json")

@@ -59,17 +59,6 @@
         "math dot ceil अगली पूरी संख्या तक ऊपर round करता है। इसलिए pharmacist पाँच strips देता है।",
         "यह line सिर्फ़ square root वाला tool import करती है, ताकि उसे math और dot लिखे बिना use किया जा सके।",
         "इक्यासी का square root नौ है। Python इसे नौ दशमलव zero दिखाता है।"
-      ],
-      "displayHinglish": [
-        "Yeh program, Python ki math library se batata hai ki kitni strips deni hain.",
-        "Comment batata hai ki program kya karta hai.",
-        "import math, Python ka math module le aata hai. Yeh Python ke saath aata hai, isliye kuch install nahi karna.",
-        "Patient ko paintaalees tablets chahiye.",
-        "Har strip mein das tablets hain.",
-        "Paintaalees ko das se bhaag dein to chaar dashamlav paanch. Par aadhi strip nahi de sakte.",
-        "math dot ceil agli poori sankhya tak upar round karta hai. Isliye pharmacist paanch strips deta hai.",
-        "Yeh line sirf square root wala tool import karti hai, taaki use math aur dot likhe bina use kiya ja sake.",
-        "Ikyaasi ka square root nau hai. Python ise nau dashamlav zero dikhata hai."
       ]
     },
     {
@@ -135,13 +124,6 @@
         "यह NumPy download करके computer पर install कर देता है।",
         "अब इस computer का कोई भी program इसे use कर सकता है, import numpy as np से।",
         "और pip uninstall numpy इसे फिर से हटा देता है।"
-      ],
-      "displayHinglish": [
-        "Terminal mein student type karta hai: pip install numpy.",
-        "pip, NumPy ko PyPI par dhoondhta hai, jo Python packages ki online library hai.",
-        "Yeh NumPy download karke computer par install kar deta hai.",
-        "Ab is computer ka koi bhi program ise use kar sakta hai, import numpy as np se.",
-        "Aur pip uninstall numpy ise phir se hata deta hai."
       ]
     },
     {

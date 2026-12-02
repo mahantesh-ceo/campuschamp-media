@@ -55,16 +55,6 @@
         "return, zero दशमलव पाँच को उस line पर वापस भेजता है जिसने function call किया।",
         "Line छह पर वापस, call की जगह उसका नतीजा आ जाता है, और print उसे दिखाता है।",
         "वही function फिर call होता है, दो हज़ार पाँच सौ के साथ। इस बार वह दो दशमलव पाँच return करता है।"
-      ],
-      "displayHinglish": [
-        "Yeh program conversion ko ek baar, function ke roop mein likhta hai, aur use do baar use karta hai.",
-        "Comment batata hai ki function kya karta hai.",
-        "def, m g to g naam ka function banaata hai, jiska ek parameter hai, m g. Python use yaad rakhta hai, par body abhi nahi chalaata.",
-        "Yahaan function ko paanch sau ke saath call kiya gaya. Python function mein koodta hai, aur parameter m g ko paanch sau milta hai.",
-        "Andar, grams hai paanch sau bhaag ek hazaar: zero dashamlav paanch.",
-        "return, zero dashamlav paanch ko us line par wapas bhejta hai jisne function call kiya.",
-        "Line chhah par wapas, call ki jagah uska nateeja aa jaata hai, aur print use dikhaata hai.",
-        "Wahi function phir call hota hai, do hazaar paanch sau ke saath. Is baar woh do dashamlav paanch return karta hai."
       ]
     },
     {
@@ -128,13 +118,6 @@
         "Body grams निकालती है: zero दशमलव पाँच।",
         "return, zero दशमलव पाँच को वहाँ वापस ले जाता है जहाँ function call हुआ था।",
         "Call, zero दशमलव पाँच बन जाता है, और print उसे दिखाता है।"
-      ],
-      "displayHinglish": [
-        "def lines bas Python ko ek naya shabd sikhaati hain, m g to g. Abhi kuch nahi chalta.",
-        "Aakhri line function ko paanch sau ke saath call karti hai. Python function mein koodta hai, aur parameter m g ko paanch sau milta hai.",
-        "Body grams nikaalti hai: zero dashamlav paanch.",
-        "return, zero dashamlav paanch ko wahaan wapas le jaata hai jahaan function call hua tha.",
-        "Call, zero dashamlav paanch ban jaata hai, aur print use dikhaata hai."
       ]
     },
     {

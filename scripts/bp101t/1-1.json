@@ -51,15 +51,6 @@
         "यहाँ print में तीन items हैं, जो commas से अलग किए गए हैं। Python इन्हें एक के बाद एक दिखाता है, और हर item के बीच एक space लगाता है।",
         "इस line में एक छोटी सी calculation है। Python पहले पाँच सौ गुणा तीन करता है, जो पंद्रह सौ होता है, और फिर answer print करता है। Star sign का मतलब है multiply, यानी गुणा।",
         "बस, इतना ही! Python ने चार instructions, क्रम से, ऊपर से नीचे तक चलाए। आपने अभी-अभी अपना पहला program समझ लिया है।"
-      ],
-      "displayHinglish": [
-        "Chaliye, dekhte hain Python is program ko kaise chalata hai. Yaad rakhiye, Python ek baar mein ek line padhta hai, upar se neeche tak.",
-        "Pehli line hash sign se shuru hoti hai. Yeh ek comment hai. Comments insaanon ke liye notes hote hain. Python inhe bas chhod deta hai.",
-        "Ab Python print par pahunchta hai. Print ka matlab hai: ise screen par dikhao. Quotes ke andar likhe shabd bilkul waise hi dikhaye jaate hain, jaise likhe gaye hain.",
-        "Python agli line par jaata hai, aur dawa ka naam print karta hai. Dhyaan dijiye, har print ek nayi line par shuru hota hai.",
-        "Yahan print mein teen items hain, jo commas se alag kiye gaye hain. Python inhe ek ke baad ek dikhata hai, aur har item ke beech ek space lagata hai.",
-        "Is line mein ek chhoti si calculation hai. Python pehle paanch sau guna teen karta hai, jo pandrah sau hota hai, aur phir answer print karta hai. Star sign ka matlab hai multiply, yaani guna.",
-        "Bas, itna hi! Python ne chaar instructions, kram se, upar se neeche tak chalaye. Aapne abhi-abhi apna pehla program samajh liya hai."
       ]
     },
     {
@@ -129,15 +120,6 @@
         "फिर वह अगली line पर जाता है, और strength दिखाता है।",
         "आखिरी line पर, वह पाँच सौ गुणा तीन calculate करता है, और पंद्रह सौ दिखाता है।",
         "बिल्कुल prescription जैसा: एक बार में एक line, ऊपर से नीचे तक। हर Python program ऐसे ही चलता है।"
-      ],
-      "displayHinglish": [
-        "Prescription nirdeshon ki ek list hoti hai, jo kram se likhi jaati hai.",
-        "Pharmacist ise line by line padhta hai, upar se neeche tak.",
-        "Python program bhi nirdeshon ki ek list hai, jo kram se likhi jaati hai.",
-        "Interpreter pehli line padhta hai, aur dawa ka naam dikhata hai.",
-        "Phir woh agli line par jaata hai, aur strength dikhata hai.",
-        "Aakhri line par, woh paanch sau guna teen calculate karta hai, aur pandrah sau dikhata hai.",
-        "Bilkul prescription jaisa: ek baar mein ek line, upar se neeche tak. Har Python program aise hi chalta hai."
       ]
     },
     {

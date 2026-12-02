@@ -51,7 +51,7 @@ def build(lesson, anim_id, T, NARR, ANIM, say_en=lambda s: s):
     for tid, prefix, en_lines, native in (("narrator", "step-", narr_en, NARR), (anim_id, anim_id + "-", anim_en, ANIM)):
         tracks.append({"id": tid, "prefix": prefix, "lang": "en", "tts": [say_en(t) for t in en_lines], "display": en_lines})
         tracks.append({"id": tid, "prefix": prefix, "lang": "hi", "tts": [say_native(t, "hi") for t in native["hi"]],
-                       "display": native["hi"], "displayHinglish": native["hinglish"]})
+                       "display": native["hi"]})
         tracks.append({"id": tid, "prefix": prefix, "lang": "kn", "tts": [say_native(t, "kn") for t in native["kn"]], "display": native["kn"]})
     script = {"course": "bp101t", "lesson": lesson, "voices": {"en": "Ritu", "hi": "Ritu", "kn": "Chaitra"}, "tracks": tracks}
     path = os.path.join(ROOT, "scripts", "bp101t", f"{lesson}.json")

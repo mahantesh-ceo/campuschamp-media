@@ -55,16 +55,6 @@
         "Amoxicillin अभी key नहीं है, इसलिए यह line नया pair जोड़ती है: Amoxicillin, पाँच सौ।",
         "len pairs गिनता है। अब चार drugs हैं।",
         "in keys check करता है। Aspirin उनमें नहीं है, इसलिए False print होता है।"
-      ],
-      "displayHinglish": [
-        "Yeh program ek chhoti formulary hai. Yeh drug ke naam se dose dhoondhta hai, aur phir ek nayi drug jodta hai.",
-        "Comment batata hai ki doses milligrams mein hain aur drug ke naam se dhoondhe jaate hain.",
-        "Curly braces dictionary banaate hain. Har drug ka naam key hai, aur uska dose value hai. Teen pairs hain.",
-        "drug mein woh naam hai jo humein dhoondhna hai: Ibuprofen.",
-        "doses of drug, key Ibuprofen dhoondhta hai aur uski value deta hai, chaar sau. Koi position nahi ginni.",
-        "Amoxicillin abhi key nahi hai, isliye yeh line naya pair jodti hai: Amoxicillin, paanch sau.",
-        "len pairs ginta hai. Ab chaar drugs hain.",
-        "in keys check karta hai. Aspirin unmein nahi hai, isliye False print hota hai."
       ]
     },
     {
@@ -124,12 +114,6 @@
         "Python सीधे key Ibuprofen पर जाता है और उसकी value लौटाता है, चार सौ। कोई position नहीं गिननी पड़ती।",
         "नई key को value देने से नया pair जुड़ता है: Amoxicillin, पाँच सौ।",
         "in keys check करता है। Aspirin उनमें नहीं है, इसलिए जवाब False है।"
-      ],
-      "displayHinglish": [
-        "Dictionary pairs rakhti hai. Har drug ka naam key hai, aur uska dose value.",
-        "Python seedhe key Ibuprofen par jaata hai aur uski value lautaata hai, chaar sau. Koi position nahi ginni padti.",
-        "Nayi key ko value dene se naya pair judta hai: Amoxicillin, paanch sau.",
-        "in keys check karta hai. Aspirin unmein nahi hai, isliye jawaab False hai."
       ]
     },
     {

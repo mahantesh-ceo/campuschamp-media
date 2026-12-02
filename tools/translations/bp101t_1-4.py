@@ -482,10 +482,10 @@ if __name__ == "__main__":
         "voices": {"en": "Mary", "hi": "Rani", "kn": "Anu"},
         "tracks": [
             {"id": "narrator", "prefix": "step-", "lang": "en", "tts": [say_en(t) for t in narr_en], "display": narr_en},
-            {"id": "narrator", "prefix": "step-", "lang": "hi", "tts": TTS["narrator"]["hi"], "display": NARR["hi"], "displayHinglish": NARR["hinglish"]},
+            {"id": "narrator", "prefix": "step-", "lang": "hi", "tts": TTS["narrator"]["hi"], "display": NARR["hi"]},
             {"id": "narrator", "prefix": "step-", "lang": "kn", "tts": TTS["narrator"]["kn"], "display": NARR["kn"]},
             {"id": "anim-strips", "prefix": "anim-strips-", "lang": "en", "tts": [say_en(t) for t in anim_en], "display": anim_en},
-            {"id": "anim-strips", "prefix": "anim-strips-", "lang": "hi", "tts": TTS["anim-strips"]["hi"], "display": ANIM["hi"], "displayHinglish": ANIM["hinglish"]},
+            {"id": "anim-strips", "prefix": "anim-strips-", "lang": "hi", "tts": TTS["anim-strips"]["hi"], "display": ANIM["hi"]},
             {"id": "anim-strips", "prefix": "anim-strips-", "lang": "kn", "tts": TTS["anim-strips"]["kn"], "display": ANIM["kn"]},
         ],
     }

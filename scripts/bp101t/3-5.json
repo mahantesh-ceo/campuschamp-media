@@ -67,19 +67,6 @@
         "Loop बाकी दो rows के लिए भी यही करता है।",
         "print तीनों readings दिखाता है, अब numbers के रूप में।",
         "max सबसे ऊँची ढूँढता है: अड़तीस दशमलव चार, दोपहर में।"
-      ],
-      "displayHinglish": [
-        "Yeh program ek temperature log ko CSV file mein save karta hai, phir use wapas padhkar sabse oonchi reading dhoondhta hai.",
-        "import csv, Python ka CSV files wala module load karta hai.",
-        "w ke saath open, temps dot csv file ko write mode mein banata hai. with use apne aap band karega.",
-        "write file mein chaar lines daalta hai: header, time comma temp, aur teen readings. Har backslash n ek line khatam karta hai.",
-        "temps ek khaali list se shuru hoti hai, readings ko numbers ke roop mein jama karne ke liye taiyaar.",
-        "Ab file phir se khulti hai, is baar padhne ke liye.",
-        "DictReader pehle header padhta hai. Phir har row ek dictionary banti hai. Pehli row mein time zero eight hundred hai, aur temp saintees dashamlav do, abhi bhi text.",
-        "float text ko number banaata hai, aur append use temps mein jodta hai.",
-        "Loop baaki do rows ke liye bhi yahi karta hai.",
-        "print teenon readings dikhaata hai, ab numbers ke roop mein.",
-        "max sabse oonchi dhoondhta hai: adtees dashamlav chaar, dopahar mein."
       ]
     },
     {
@@ -149,13 +136,6 @@
         "अगली line एक dictionary बनती है: time zero eight hundred है, और temp सैंतीस दशमलव दो। यह अभी भी text है।",
         "float text को number बनाता है, और append उसे list में जोड़ता है।",
         "हर line के साथ यही होता है। अब max सबसे ऊँची reading ढूँढ सकता है।"
-      ],
-      "displayHinglish": [
-        "CSV file saada text hai. Pehli line header hai. Baaki har line ek record hai, values ke beech commas ke saath.",
-        "DictReader pehle header padhta hai, aur uske naam, time aur temp, keys ke roop mein rakhta hai.",
-        "Agli line ek dictionary banti hai: time zero eight hundred hai, aur temp saintees dashamlav do. Yeh abhi bhi text hai.",
-        "float text ko number banaata hai, aur append use list mein jodta hai.",
-        "Har line ke saath yahi hota hai. Ab max sabse oonchi reading dhoondh sakta hai."
       ]
     },
     {

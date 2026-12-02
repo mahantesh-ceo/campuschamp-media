@@ -55,16 +55,6 @@
         "min और max सबसे हल्की और सबसे भारी tablet देते हैं: चार सौ अट्ठासी और पाँच सौ दस।",
         "यह mask चार सौ नब्बे से कम, या पाँच सौ दस से ज़्यादा वाली tablets रखता है। हर condition brackets में है, bar के निशान से जुड़ी, जिसका मतलब है or।",
         "सिर्फ़ एक tablet, चार सौ अट्ठासी milligrams, limit से बाहर है।"
-      ],
-      "displayHinglish": [
-        "Yeh program ek batch ki chhah tablets ki quality jaldi check karta hai.",
-        "import numpy as n p, NumPy ko chhote naam n p se load karta hai.",
-        "Comment batata hai ki yeh tablets ke wazan milligrams mein hain.",
-        "n p dot array chhah wazanon ki list ko NumPy array w mein badalta hai.",
-        "w dot mean chhahon wazan jodkar chhah se divide karta hai. Average theek paanch sau hai.",
-        "min aur max sabse halki aur sabse bhaari tablet dete hain: chaar sau atthaasi aur paanch sau das.",
-        "Yeh mask chaar sau nabbe se kam, ya paanch sau das se zyada wali tablets rakhta hai. Har condition brackets mein hai, bar ke nishaan se judi, jiska matlab hai or.",
-        "Sirf ek tablet, chaar sau atthaasi milligrams, limit se bahar hai."
       ]
     },
     {
@@ -124,12 +114,6 @@
         "Array को हज़ार से divide करने पर हर item एक ही समय पर divide होता है। कोई loop नहीं।",
         "print नया array दिखाता है, grams में।",
         "सादी list के साथ यही करने के लिए for loop चाहिए होता। पाँच सौ patients के साथ array कहीं तेज़ है।"
-      ],
-      "displayHinglish": [
-        "Array mein teen doses hain, milligrams mein, ek ke bagal mein ek.",
-        "Array ko hazaar se divide karne par har item ek hi samay par divide hota hai. Koi loop nahi.",
-        "print naya array dikhaata hai, grams mein.",
-        "Saadi list ke saath yahi karne ke liye for loop chahiye hota. Paanch sau patients ke saath array kahin tez hai."
       ]
     },
     {

@@ -410,10 +410,10 @@ if __name__ == "__main__":
         "voices": {"en": "Mary", "hi": "Rani", "kn": "Anu"},
         "tracks": [
             {"id": "narrator", "prefix": "step-", "lang": "en", "tts": narr_en_tts, "display": narr_en},
-            {"id": "narrator", "prefix": "step-", "lang": "hi", "tts": TTS["narrator"]["hi"], "display": NARR["hi"], "displayHinglish": NARR["hinglish"]},
+            {"id": "narrator", "prefix": "step-", "lang": "hi", "tts": TTS["narrator"]["hi"], "display": NARR["hi"]},
             {"id": "narrator", "prefix": "step-", "lang": "kn", "tts": TTS["narrator"]["kn"], "display": NARR["kn"]},
             {"id": "anim-ide", "prefix": "anim-ide-", "lang": "en", "tts": anim_en_tts, "display": anim_en},
-            {"id": "anim-ide", "prefix": "anim-ide-", "lang": "hi", "tts": TTS["anim-ide"]["hi"], "display": ANIM["hi"], "displayHinglish": ANIM["hinglish"]},
+            {"id": "anim-ide", "prefix": "anim-ide-", "lang": "hi", "tts": TTS["anim-ide"]["hi"], "display": ANIM["hi"]},
             {"id": "anim-ide", "prefix": "anim-ide-", "lang": "kn", "tts": TTS["anim-ide"]["kn"], "display": ANIM["kn"]},
         ],
     }

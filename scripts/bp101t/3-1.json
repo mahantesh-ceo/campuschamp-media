@@ -51,15 +51,6 @@
         "Minus one आखिर से गिनता है, इसलिए sugar of minus one आखिरी reading है: एक सौ पाँच।",
         "Slice one to four, position एक से शुरू होकर position चार से ठीक पहले रुकता है। इससे तीन readings मिलती हैं।",
         "len list के items गिनता है: पाँच readings।"
-      ],
-      "displayHinglish": [
-        "Yeh program paanch din ki blood sugar readings ek list mein rakhta hai, phir unki position se readings nikaalta hai.",
-        "Comment batata hai yeh numbers kya hain: fasting blood sugar, milligrams per decilitre mein.",
-        "Square brackets list banaate hain. sugar mein ab paanch numbers hain, usi kram mein jismein likhe gaye.",
-        "sugar of zero pehli reading hai. Python positions zero se ginta hai, isliye yeh ek sau das hai.",
-        "Minus one aakhir se ginta hai, isliye sugar of minus one aakhri reading hai: ek sau paanch.",
-        "Slice one to four, position ek se shuru hokar position chaar se theek pehle rukta hai. Isse teen readings milti hain.",
-        "len list ke items ginta hai: paanch readings."
       ]
     },
     {
@@ -117,12 +108,6 @@
         "sugar of zero पहली जगह है: एक सौ दस।",
         "Minus one आखिर से गिनता है, इसलिए sugar of minus one आखिरी जगह है: एक सौ पाँच।",
         "Slice one to four जगह एक, दो और तीन लेता है। यह जगह चार से पहले रुक जाता है।"
-      ],
-      "displayHinglish": [
-        "List sugar mein paanch readings hain. Har reading apni numbered jagah par hai, aur numbering zero se shuru hoti hai.",
-        "sugar of zero pehli jagah hai: ek sau das.",
-        "Minus one aakhir se ginta hai, isliye sugar of minus one aakhri jagah hai: ek sau paanch.",
-        "Slice one to four jagah ek, do aur teen leta hai. Yeh jagah chaar se pehle ruk jaata hai."
       ]
     },
     {

@@ -67,19 +67,6 @@
         "sort list को alphabetical क्रम में रखता है, list को खुद बदलकर।",
         "print reorder list दिखाता है।",
         "len उसे गिनता है: reorder के लिए दो items।"
-      ],
-      "displayHinglish": [
-        "Yeh program har kam stock wali drug dhoondhta hai, aur ek reorder list banata hai.",
-        "Comment niyam batata hai: pachaas strips se kam wali har cheez reorder karo.",
-        "stock drug ke naamon aur shelf par strips ki sankhya ki dictionary hai.",
-        "low ek khaali list se shuru hoti hai. Reorder wali drugs ismein jodi jaayengi.",
-        "items ek baar mein ek pair deta hai. Pehla hai Paracetamol, ek sau bees strips ke saath.",
-        "Ek sau bees, pachaas se kam nahi hai, isliye kuch nahi judta.",
-        "Agla hai Cetirizine, paintaalis ke saath. Yeh pachaas se kam hai, isliye append ise low mein jodta hai.",
-        "Phir ORS, bees ke saath. Yeh bhi judta hai.",
-        "sort list ko alphabetical kram mein rakhta hai, list ko khud badalkar.",
-        "print reorder list dikhaata hai.",
-        "len use ginta hai: reorder ke liye do items."
       ]
     },
     {
@@ -149,13 +136,6 @@
         "append उसके बाद ORS जोड़ता है, index एक पर।",
         "pop आखिरी item list से निकालकर वापस देता है, इसलिए print ORS दिखाता है।",
         "List में सिर्फ़ Cetirizine बचा है।"
-      ],
-      "displayHinglish": [
-        "low ek khaali list se shuru hoti hai, abhi usmein kuch nahi hai.",
-        "append Cetirizine ko aakhir mein jodta hai. Ab list mein ek item hai, index zero par.",
-        "append uske baad ORS jodta hai, index ek par.",
-        "pop aakhri item list se nikaalkar wapas deta hai, isliye print ORS dikhaata hai.",
-        "List mein sirf Cetirizine bacha hai."
       ]
     },
     {

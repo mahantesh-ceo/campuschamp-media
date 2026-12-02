@@ -51,15 +51,6 @@
         "Python पंद्रह से गुणा करता है। Variables panel देखिए: answer के पीछे decimals की लंबी पूँछ है। यह बहुत छोटा rounding फ़र्क है।",
         "यह f-string, name की value को text के अंदर रखती है।",
         "Colon, point एक, f ठीक एक decimal place दिखाता है। इसलिए label पढ़ता है, दो सौ इकतालीस दशमलव पाँच milligrams।"
-      ],
-      "displayHinglish": [
-        "Yeh program patient ka naam aur wazan poochta hai, aur phir dose print karta hai. Dekhiye answers variables mein kaise jaate hain.",
-        "Comment batata hai ki program kya karta hai.",
-        "input sawaal dikhata hai, Patient name, aur intezaar karta hai. Pharmacist Ravi type karke Enter dabata hai. Ravi, variable name mein rakh liya jaata hai.",
-        "Phir input wazan poochta hai. Answer text hai, isliye float solah dashamlav ek ko number bana deta hai.",
-        "Python pandrah se guna karta hai. Variables panel dekhiye: answer ke peechhe decimals ki lambi poonchh hai. Yeh bahut chhota rounding farak hai.",
-        "Yeh f-string, name ki value ko text ke andar rakhti hai.",
-        "Colon, point ek, f theek ek decimal place dikhata hai. Isliye label padhta hai, do sau iktaalees dashamlav paanch milligrams."
       ]
     },
     {
@@ -121,13 +112,6 @@
         "float text को number बना देता है। अब quotes चले गए।",
         "अब Python dose calculate कर सकता है: सोलह दशमलव एक गुणा पंद्रह, एक छोटी rounding पूँछ के साथ।",
         "Colon, point एक, f वाली f-string इसे साफ़-साफ़, एक decimal place के साथ print करती है।"
-      ],
-      "displayHinglish": [
-        "Program sawaal dikhakar intezaar karta hai. Pharmacist solah dashamlav ek type karke Enter dabata hai.",
-        "input hamesha text deta hai. Isliye pehle box mein string solah dashamlav ek hai, quotes ke saath.",
-        "float text ko number bana deta hai. Ab quotes chale gaye.",
-        "Ab Python dose calculate kar sakta hai: solah dashamlav ek guna pandrah, ek chhoti rounding poonchh ke saath.",
-        "Colon, point ek, f wali f-string ise saaf-saaf, ek decimal place ke saath print karti hai."
       ]
     },
     {

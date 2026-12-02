@@ -71,20 +71,6 @@
         "अब: क्या छह दशमलव दो पाँच, दस से ज़्यादा है? नहीं। Condition False है, इसलिए loop खत्म।",
         "print घंटे दिखाता है।",
         "और जितना amount बचा है।"
-      ],
-      "displayHinglish": [
-        "Yeh program tab tak dohraata hai jab tak koi condition False na ho jaaye. Humein pehle se nahi pata ki kitne rounds lagenge.",
-        "Comment sawaal batata hai.",
-        "amount sau milligram se shuru hota hai.",
-        "hours zero se shuru hota hai.",
-        "while jaanchta hai: kya amount das se zyada hai? Sau hai, isliye Python block mein jaata hai.",
-        "Amount aadha hokar pachaas ho jaata hai.",
-        "Chaar ghante beet gaye.",
-        "Wapas while line par. Pachaas ab bhi das se zyada hai, isliye phir ghoomta hai: pachchees, phir baarah dashamlav paanch. Hours badhkar baarah.",
-        "Baarah dashamlav paanch ab bhi das se zyada hai, isliye ek round aur: chhah dashamlav do paanch milligram, solah ghante par.",
-        "Ab: kya chhah dashamlav do paanch, das se zyada hai? Nahi. Condition False hai, isliye loop khatam.",
-        "print ghante dikhaata hai.",
-        "Aur jitna amount bacha hai."
       ]
     },
     {
@@ -156,13 +142,6 @@
         "अब भी दस से ज़्यादा, इसलिए यह घूमता रहता है: पच्चीस, फिर बारह दशमलव पाँच।",
         "एक बार और आधा: छह दशमलव दो पाँच, सोलह घंटे पर। अब condition False है।",
         "Loop अपने-आप रुकता है, और जवाब print होता है: सोलह घंटे।"
-      ],
-      "displayHinglish": [
-        "Sau milligram, zero ghante par. while line poochhti hai: kya yeh das se zyada hai? Haan.",
-        "Aadha hissa nikal jaata hai, aur chaar ghante beette hain. Pachaas milligram.",
-        "Ab bhi das se zyada, isliye yeh ghoomta rehta hai: pachchees, phir baarah dashamlav paanch.",
-        "Ek baar aur aadha: chhah dashamlav do paanch, solah ghante par. Ab condition False hai.",
-        "Loop apne-aap rukta hai, aur jawaab print hota hai: solah ghante."
       ]
     },
     {

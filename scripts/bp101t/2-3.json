@@ -63,18 +63,6 @@
         "total चार हो जाता है, और print दिन दो दिखाता है।",
         "दिन तीन के लिए एक बार और। total छह हो जाता है।",
         "range में कोई number नहीं बचा, इसलिए loop खत्म। आखिरी line indent नहीं है, इसलिए एक बार चलती है, और total दिखाती है।"
-      ],
-      "displayHinglish": [
-        "Yeh program do lines dohraata hai, course ke har din ke liye ek baar, aur ek running total rakhta hai.",
-        "Comment batata hai ki program kya karta hai.",
-        "total loop se pehle zero se shuru hota hai.",
-        "range ek se chaar, ek, do aur teen deta hai. Loop shuru hota hai, aur day ek hai.",
-        "Total mein do tablets judti hain, to total do hai.",
-        "print din ek dikhaata hai.",
-        "Block khatam hua, isliye Python loop ke upar lautta hai. day do ho jaata hai.",
-        "total chaar ho jaata hai, aur print din do dikhaata hai.",
-        "Din teen ke liye ek baar aur. total chhah ho jaata hai.",
-        "range mein koi number nahi bacha, isliye loop khatam. Aakhri line indent nahi hai, isliye ek baar chalti hai, aur total dikhaati hai."
       ]
     },
     {
@@ -142,13 +130,6 @@
         "वापस ऊपर। day दो है, और total बढ़कर चार हो जाता है।",
         "एक बार और: दिन तीन, total छह।",
         "कोई number नहीं बचा, इसलिए loop खत्म होता है, और आखिरी line सिर्फ़ एक बार चलती है।"
-      ],
-      "displayHinglish": [
-        "total zero se shuru hota hai. Loop teen baar ghoomega, din ek, do aur teen ke liye.",
-        "Pehli baar day ek hai. Do tablets judti hain, aur din ek print hota hai.",
-        "Wapas upar. day do hai, aur total badhkar chaar ho jaata hai.",
-        "Ek baar aur: din teen, total chhah.",
-        "Koi number nahi bacha, isliye loop khatam hota hai, aur aakhri line sirf ek baar chalti hai."
       ]
     },
     {

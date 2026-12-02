@@ -63,18 +63,6 @@
         "print child dose दिखाता है।",
         "इस else में चार spaces हैं, इसलिए यह अंदर वाले if का है। अंदर वाला if True था, इसलिए यह छूट जाता है।",
         "यह else left edge पर है, इसलिए यह बाहर वाले if का है। वह भी True था, इसलिए यह भी छूट जाता है, और program खत्म होता है।"
-      ],
-      "displayHinglish": [
-        "Yeh program do sawaal poochhta hai, ek doosre ke andar. Pehla: kya wazan theek hai? Phir: kya patient bachcha hai?",
-        "Comment batata hai ki program kya karta hai, aur yeh ki yeh sirf seekhne ke liye hai.",
-        "age mein aath store hota hai.",
-        "weight mein chaubees store hota hai, kilogram mein.",
-        "Bahar wala if jaanchta hai ki wazan zero se zyada hai. Chaubees hai, isliye Python bahar wale block mein jaata hai.",
-        "Uske andar, andar wala if poochhta hai: kya age baarah se kam hai? Aath hai, isliye Python andar wale block mein jaata hai.",
-        "dose hai pandrah guna chaubees, yaani teen sau saath.",
-        "print child dose dikhaata hai.",
-        "Is else mein chaar spaces hain, isliye yeh andar wale if ka hai. Andar wala if True tha, isliye yeh chhoot jaata hai.",
-        "Yeh else left edge par hai, isliye yeh bahar wale if ka hai. Woh bhi True tha, isliye yeh bhi chhoot jaata hai, aur program khatam hota hai."
       ]
     },
     {
@@ -142,13 +130,6 @@
         "अब जाकर अंदर वाला सवाल पूछा जाता है: क्या यह आठ degree या उससे ठंडा है? बारह नहीं है।",
         "इसलिए अंदर वाला else चलता है। यह अंदर वाले if की सीध में है।",
         "बाहर वाला else बाहर वाले if का है, जो True था, इसलिए वह छूट जाता है।"
-      ],
-      "displayHinglish": [
-        "Is dawa ko fridge chahiye, aur thermometer baarah degree dikha raha hai.",
-        "Pehle bahar wala sawaal: kya ise fridge chahiye? Haan, isliye Python andar jaata hai.",
-        "Ab jaakar andar wala sawaal poochha jaata hai: kya yeh aath degree ya usse thanda hai? Baarah nahi hai.",
-        "Isliye andar wala else chalta hai. Yeh andar wale if ki seedh mein hai.",
-        "Bahar wala else bahar wale if ka hai, jo True tha, isliye woh chhoot jaata hai."
       ]
     },
     {

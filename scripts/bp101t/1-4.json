@@ -67,19 +67,6 @@
         "Print कुल tablets दिखाता है।",
         "फिर strips और खुली tablets।",
         "आखिर में एक comparison। चार strips में चालीस tablets आती हैं। चालीस, बयालीस से बड़ा या बराबर नहीं है, इसलिए answer False है। Patient को एक और strip चाहिए।"
-      ],
-      "displayHinglish": [
-        "Yeh program nikalta hai ki saat din ke course mein kitni tablets lagengi, aur kitni strips deni hain. Variables panel dekhiye.",
-        "Comment batata hai ki program kya karta hai.",
-        "int, text do ko number do mein badalta hai, taaki Python usse calculate kar sake.",
-        "doses_per_day mein teen rakha gaya hai.",
-        "days mein saat rakha gaya hai.",
-        "Star guna karta hai. Do guna teen guna saat, yaani bayaalees tablets.",
-        "Do slashes bhaag dekar sirf poori sankhya rakhte hain. Bayaalees ko das se bhaag dene par chaar poori strips.",
-        "Percent sign sheshphal deta hai. Bayaalees ko das se bhaag dene par do khuli tablets bachti hain.",
-        "Print kul tablets dikhata hai.",
-        "Phir strips aur khuli tablets.",
-        "Aakhir mein ek comparison. Chaar strips mein chaalees tablets aati hain. Chaalees, bayaalees se bada ya barabar nahi hai, isliye answer False hai. Patient ko ek aur strip chahiye."
       ]
     },
     {
@@ -145,12 +132,6 @@
         "दो slashes पूरी strips गिनते हैं। बयालीस को दस से भाग देकर, सिर्फ पूरी संख्या रखने पर, चार।",
         "Percent sign बचा हुआ गिनता है: दो खुली tablets।",
         "चार strips में सिर्फ चालीस tablets आती हैं, इसलिए comparison कहता है कि ये काफी नहीं हैं। Patient को पाँच strips चाहिए।"
-      ],
-      "displayHinglish": [
-        "Bayaalees tablets ko das-das ki strips mein pack karna hai.",
-        "Do slashes poori strips ginte hain. Bayaalees ko das se bhaag dekar, sirf poori sankhya rakhne par, chaar.",
-        "Percent sign bacha hua ginta hai: do khuli tablets.",
-        "Chaar strips mein sirf chaalees tablets aati hain, isliye comparison kehta hai ki yeh kaafi nahi hain. Patient ko paanch strips chahiye."
       ]
     },
     {

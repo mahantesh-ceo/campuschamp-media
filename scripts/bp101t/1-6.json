@@ -55,16 +55,6 @@
         "len हर character गिनता है, बीच वाले space समेत। कुल सत्रह।",
         "Slice पहले चार characters लेता है, A M O X, और upper उन्हें capitals बना देता है। Label के लिए यह एक छोटा code है।",
         "replace, दो सौ पचास M G की जगह दो सौ पचास, space, M G रखता है। ध्यान दीजिए, drug खुद नहीं बदला: replace ने नई string दी।"
-      ],
-      "displayHinglish": [
-        "Yeh program ek gadbad drug entry leta hai aur use ek-ek string tool se saaf karta hai.",
-        "Comment batata hai ki program kya karta hai.",
-        "Entry ke dono siron par extra spaces hain, aur pehla akshar chhota hai. Variables panel dekhiye: spaces quotes ke andar hain.",
-        "strip dono siron se spaces hatata hai. Phir capitalize pehle akshar ko capital banata hai. Saaf text drug mein save ho jaata hai.",
-        "print saaf entry dikhata hai.",
-        "len har character ginta hai, beech wale space samet. Kul satrah.",
-        "Slice pehle chaar characters leta hai, A M O X, aur upper unhe capitals bana deta hai. Label ke liye yeh ek chhota code hai.",
-        "replace, do sau pachaas M G ki jagah do sau pachaas, space, M G rakhta hai. Dhyaan dijiye, drug khud nahi badla: replace ne nayi string di."
       ]
     },
     {
@@ -128,13 +118,6 @@
         "Slice चार से आठ, index चार, पाँच, छह और सात लेता है। यह आठ से ठीक पहले रुकता है।",
         "ये चार characters मिलकर साल बनाते हैं: दो zero दो छह।",
         "और program इसे label पर print करता है।"
-      ],
-      "displayHinglish": [
-        "Yeh medicine strip ka ek batch code hai.",
-        "Har character ka ek index hai, jo zero se shuru hota hai. Saal index chaar se shuru hota hai.",
-        "Slice chaar se aath, index chaar, paanch, chhah aur saat leta hai. Yeh aath se theek pehle rukta hai.",
-        "Yeh chaar characters milkar saal banaate hain: do zero do chhah.",
-        "Aur program ise label par print karta hai."
       ]
     },
     {

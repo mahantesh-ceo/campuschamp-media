@@ -55,16 +55,6 @@
         "इसलिए Python elif के नीचे का block चलाता है, और Fever print करता है।",
         "एक block चल चुका है, इसलिए Python else और उसके नीचे की line छोड़ देता है।",
         "आखिरी line indent नहीं है। यह if chain के बाहर है, इसलिए हमेशा चलती है।"
-      ],
-      "displayHinglish": [
-        "Yeh program temperature padhta hai aur tay karta hai ki kaun-sa message dikhaana hai. Teen mein se sirf ek message print hoga.",
-        "Comment batata hai ki program kya karta hai.",
-        "temp mein adtees dashamlav chhah store hota hai.",
-        "if poochhta hai: kya temp kam se kam untaalis dashamlav paanch hai? Adtees dashamlav chhah nahi hai, isliye condition False hai. Python neeche ki indent ki hui line chhod deta hai.",
-        "Ab elif agla sawaal poochhta hai: kya temp kam se kam adtees hai? Haan. Yeh condition True hai.",
-        "Isliye Python elif ke neeche ka block chalaata hai, aur Fever print karta hai.",
-        "Ek block chal chuka hai, isliye Python else aur uske neeche ki line chhod deta hai.",
-        "Aakhri line indent nahi hai. Yeh if chain ke bahar hai, isliye hamesha chalti hai."
       ]
     },
     {
@@ -128,13 +118,6 @@
         "वह elif पर जाता है। क्या यह कम से कम अड़तीस है? हाँ।",
         "इसलिए वह यह block चलाता है, और Fever print करता है।",
         "एक branch चल चुकी है, इसलिए else छूट जाता है। हमेशा सिर्फ़ एक branch चलती है।"
-      ],
-      "displayHinglish": [
-        "Yeh temperature hai, adtees dashamlav chhah, aur teen branches ki ek chain.",
-        "Python pehla sawaal poochhta hai. Kya yeh kam se kam untaalis dashamlav paanch hai? Nahi, isliye yeh branch chhoot jaati hai.",
-        "Woh elif par jaata hai. Kya yeh kam se kam adtees hai? Haan.",
-        "Isliye woh yeh block chalaata hai, aur Fever print karta hai.",
-        "Ek branch chal chuki hai, isliye else chhoot jaata hai. Hamesha sirf ek branch chalti hai."
       ]
     },
     {

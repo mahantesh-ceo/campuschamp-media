@@ -75,21 +75,6 @@
         "B one oh three का assay अच्छा है, पर सिर्फ़ छिहत्तर percent घुलता है। यह भी fail है।",
         "print fail हुए batches की list दिखाता है।",
         "तीन batches घटा दो failures: एक batch release हो सकता है।"
-      ],
-      "displayHinglish": [
-        "Yeh program tablets ke teen batches ke liye release ka faisla karta hai.",
-        "import csv, CSV module load karta hai.",
-        "Yeh do lines lab ke nateeje qc dot csv mein save karti hain: ek header aur teen batches. Asli zindagi mein yeh file lab se aati.",
-        "total batches ginega. Yeh zero se shuru hota hai.",
-        "failed, fail hone wale batches ke numbers jama karega.",
-        "DictReader ek baar mein ek batch deta hai. Pehla hai B one oh one.",
-        "total ek ho jaata hai.",
-        "Assay aur dissolution file mein text hain, isliye float unhe numbers banaata hai: ninyaanve dashamlav do, aur baanve.",
-        "Yeh specification hai. Batch fail hai agar assay pachaanve se ek sau paanch ke bahar ho, ya assi percent se kam ghule. B one oh one dono tests pass karta hai.",
-        "B one oh two ka assay chauraanve dashamlav ek hai, limit se neeche, isliye yeh failed mein judta hai.",
-        "B one oh three ka assay achha hai, par sirf chhihattar percent ghulta hai. Yeh bhi fail hai.",
-        "print fail hue batches ki list dikhaata hai.",
-        "Teen batches ghata do failures: ek batch release ho sakta hai."
       ]
     },
     {
@@ -167,14 +152,6 @@
         "Step तीन: हर batch specification से check होता है। B one oh two का assay चौरानवे दशमलव एक है, पचानवे से नीचे, इसलिए यह fail है।",
         "B one oh three सिर्फ़ छिहत्तर percent घुलता है, अस्सी से नीचे। यह भी fail है।",
         "एक batch release हो सकता है, और दो reject होते हैं। यह release का फ़ैसला है, आपके program ने किया।"
-      ],
-      "displayHinglish": [
-        "Quality control ke nateeje CSV file mein aate hain: har batch ki ek row, uske assay aur dissolution ke saath.",
-        "Step ek: DictReader har row ko dictionary ke roop mein padhta hai.",
-        "Step do: values text hain, isliye float unhe numbers banaata hai.",
-        "Step teen: har batch specification se check hota hai. B one oh two ka assay chauraanve dashamlav ek hai, pachaanve se neeche, isliye yeh fail hai.",
-        "B one oh three sirf chhihattar percent ghulta hai, assi se neeche. Yeh bhi fail hai.",
-        "Ek batch release ho sakta hai, aur do reject hote hain. Yeh release ka faisla hai, aapke program ne kiya."
       ]
     },
     {

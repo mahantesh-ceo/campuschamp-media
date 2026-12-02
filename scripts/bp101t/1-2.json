@@ -47,14 +47,6 @@
         "यहाँ Python ढाई सौ और ढाई सौ जोड़ता है। अगर पाँच सौ दिखे, तो calculations भी काम कर रही हैं।",
         "आखिरी line बताती है कि हम course के लिए तैयार हैं।",
         "यही code Jupyter Notebook, PyCharm, VS Code या Champ Lab में एक जैसा चलता है। बस buttons अलग दिखते हैं।"
-      ],
-      "displayHinglish": [
-        "Aapne Python install kar liya hai aur ek IDE khol liya hai. Chaliye, ek quick setup check chalate hain.",
-        "Pehli line ek comment hai, hamare liye ek note. IDE mein comments alag rang mein dikhte hain, isliye aasaani se pehchaan mein aate hain.",
-        "Yeh print batata hai ki Python kaam kar raha hai. IDE mein aap Run button dabaate hain, aur output aapke code ke neeche ek panel mein dikhta hai.",
-        "Yahan Python dhaai sau aur dhaai sau jodta hai. Agar paanch sau dikhe, to calculations bhi kaam kar rahi hain.",
-        "Aakhri line batati hai ki hum course ke liye taiyaar hain.",
-        "Yahi code Jupyter Notebook, PyCharm, VS Code ya Champ Lab mein ek jaisa chalta hai. Bas buttons alag dikhte hain."
       ]
     },
     {
@@ -114,13 +106,6 @@
         "यह आपके code को रंग देता है, type करते समय शब्द suggest करता है, गलतियों की warning देता है, और bugs ढूँढने में मदद करता है।",
         "और एक click में, यह आपका program चलाकर output वहीं दिखा देता है।",
         "इसीलिए programmers IDEs पसंद करते हैं। ये समय बचाते हैं और गलतियाँ जल्दी पकड़ते हैं।"
-      ],
-      "displayHinglish": [
-        "Text editor, jaise Notepad, bas ek khaali page hai. Yeh aapka code sirf plain text ki tarah rakhta hai.",
-        "IDE yaani Integrated Development Environment. Yeh code likhne ke liye ek poora workspace hai.",
-        "Yeh aapke code ko rang deta hai, type karte samay shabd suggest karta hai, galtiyon ki warning deta hai, aur bugs dhoondhne mein madad karta hai.",
-        "Aur ek click mein, yeh aapka program chalakar output wahin dikha deta hai.",
-        "Isiliye programmers IDEs pasand karte hain. Yeh samay bachate hain aur galtiyan jaldi pakadte hain."
       ]
     },
     {

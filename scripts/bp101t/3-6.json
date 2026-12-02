@@ -71,20 +71,6 @@
         "तीसरा फिर Amoxicillin है, अब दो। और anaphylaxis serious है, इसलिए serious एक हो जाता है।",
         "print हर drug की reports की संख्या दिखाता है।",
         "और एक serious reaction, जिसे असली practice में जल्दी report करना ज़रूरी है।"
-      ],
-      "displayHinglish": [
-        "Yeh program adverse drug reaction reports ka saar nikaalta hai, waisi reports jo pharmacists rashtriya pharmacovigilance programme ko bhejte hain.",
-        "Comment batata hai ki data kya hai: A D R reports.",
-        "reports dictionaries ki list hai. Har dictionary ek record hai, wahi teen fields ke saath: drug, reaction aur serious.",
-        "by_drug har drug ki reports ginega. Yeh khaali shuru hota hai.",
-        "serious, serious reactions ginega. Yeh zero se shuru hota hai.",
-        "Loop ek baar mein ek record leta hai. Pehla hai Amoxicillin, rash ke saath.",
-        "Yeh ginti ka pattern hai. Amoxicillin naya hai, isliye get zero deta hai, aur uski ginti ek ho jaati hai.",
-        "Rash serious nahi hai, isliye serious ginti zero par rehti hai.",
-        "Doosra record Ibuprofen hai. Uski ginti ek hoti hai.",
-        "Teesra phir Amoxicillin hai, ab do. Aur anaphylaxis serious hai, isliye serious ek ho jaata hai.",
-        "print har drug ki reports ki sankhya dikhaata hai.",
-        "Aur ek serious reaction, jise asli practice mein jaldi report karna zaroori hai."
       ]
     },
     {
@@ -156,13 +142,6 @@
         "दूसरी Ibuprofen की है, इसलिए Ibuprofen की गिनती एक हो जाती है।",
         "तीसरी फिर Amoxicillin की है, और serious है: anaphylaxis। Amoxicillin दो पर जाता है, और serious एक पर।",
         "तीन rows, एक बार में। यही loop तीस हज़ार reports का सार निकाल देगा।"
-      ],
-      "displayHinglish": [
-        "Structured dataset ek table hai. Har row ek report hai, aur har column ek field.",
-        "Pehli report Amoxicillin ki hai. Uski ginti ek ho jaati hai.",
-        "Doosri Ibuprofen ki hai, isliye Ibuprofen ki ginti ek ho jaati hai.",
-        "Teesri phir Amoxicillin ki hai, aur serious hai: anaphylaxis. Amoxicillin do par jaata hai, aur serious ek par.",
-        "Teen rows, ek baar mein. Yahi loop tees hazaar reports ka saar nikaal dega."
       ]
     },
     {

@@ -63,18 +63,6 @@
         "print सब कुछ एक decimal place के साथ जोड़कर दिखाता है।",
         "अगला, अड़सठ kilogram: BMI तेईस दशमलव पाँच। यह अठारह दशमलव पाँच से कम नहीं, पर पच्चीस से कम है, इसलिए: Normal।",
         "आखिर में, नब्बे kilogram: BMI इकतीस दशमलव एक। तीनों में से कोई condition True नहीं, इसलिए आखिरी return Obese देता है।"
-      ],
-      "displayHinglish": [
-        "Yeh ek chhota, poora program hai: do functions kaam karte hain, aur ek loop unhe teen patients ke liye chalaata hai.",
-        "Comment program ka naam batata hai.",
-        "def, bmi function banaata hai: weight bhaag height ka square. Python use baad ke liye yaad rakhta hai.",
-        "def, category function banaata hai, jo number ke liye ek shabd return karta hai. Abhi kuch nahi chalta.",
-        "Loop pehle weight se shuru hota hai, pachaas kilogram.",
-        "bmi ko pachaas aur ek dashamlav saat ke saath call kiya jaata hai. Yeh lagbhag satrah dashamlav teen return karta hai.",
-        "Category function mein satrah dashamlav teen, athaarah dashamlav paanch se kam hai, isliye yeh Underweight return karta hai, aur function wahin khatam.",
-        "print sab kuch ek decimal place ke saath jodkar dikhaata hai.",
-        "Agla, adsath kilogram: BMI teis dashamlav paanch. Yeh athaarah dashamlav paanch se kam nahi, par pachchees se kam hai, isliye: Normal.",
-        "Aakhir mein, nabbe kilogram: BMI iktees dashamlav ek. Teenon mein se koi condition True nahi, isliye aakhri return Obese deta hai."
       ]
     },
     {
@@ -142,13 +130,6 @@
         "यह तेईस दशमलव पाँच return करता है।",
         "वह number category function में जाता है। यह अठारह दशमलव पाँच से कम नहीं, पर पच्चीस से कम है।",
         "इसलिए यह Normal return करता है, और program जवाब print करता है। दो छोटे functions, एक साफ़ नतीजा।"
-      ],
-      "displayHinglish": [
-        "Do inputs: adsath kilogram, aur ek dashamlav saat metre.",
-        "Yeh bmi function mein jaate hain, jo weight ko height ke square se bhaag deta hai.",
-        "Yeh teis dashamlav paanch return karta hai.",
-        "Woh number category function mein jaata hai. Yeh athaarah dashamlav paanch se kam nahi, par pachchees se kam hai.",
-        "Isliye yeh Normal return karta hai, aur program jawaab print karta hai. Do chhote functions, ek saaf nateeja."
       ]
     },
     {

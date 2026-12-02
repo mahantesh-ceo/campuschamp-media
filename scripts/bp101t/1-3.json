@@ -59,17 +59,6 @@
         "अब print variables use करता है। Python हर box के अंदर देखकर values दिखाता है।",
         "Python बावन दशमलव पाँच को दस से गुणा करता है। इनमें से एक float है, इसलिए answer भी float है: पाँच सौ पच्चीस दशमलव शून्य।",
         "आखिर में Python boolean दिखाता है। आपने अभी चार अलग-अलग data types रखकर use किए।"
-      ],
-      "displayHinglish": [
-        "Yeh program ek patient ki details variables mein rakhta hai, aur phir unhe use karta hai. Har line chalte samay Variables panel dekhiye.",
-        "Pehli line ek comment hai. Yeh batati hai ki program kis baare mein hai.",
-        "Yahan equals sign ka matlab hai rakho. Python, text Ananya ko patient_name naam ke box mein rakhta hai. Yeh quotes mein hai, isliye yeh string hai.",
-        "weight_kg mein baavan dashamlav paanch rakha gaya hai. Isme dashamlav hai, isliye iska data type float hai.",
-        "dose_mg_per_kg mein das rakha gaya hai, ek poori sankhya. Iska data type int hai, yaani integer.",
-        "in_stock mein True rakha gaya hai, capital T ke saath. Jo values sirf True ya False hoti hain, unhe booleans kehte hain.",
-        "Ab print variables use karta hai. Python har box ke andar dekhkar values dikhata hai.",
-        "Python baavan dashamlav paanch ko das se guna karta hai. Inme se ek float hai, isliye answer bhi float hai: paanch sau pachchees dashamlav shoonya.",
-        "Aakhir mein Python boolean dikhata hai. Aapne abhi chaar alag-alag data types rakhkar use kiye."
       ]
     },
     {
@@ -135,13 +124,6 @@
         "Python याद रखता है कि हर box में किस तरह की value है। इसे data type कहते हैं: int, str, float और bool।",
         "आप अंदर की चीज़ बदल सकते हैं। अब dose_mg box में पाँच सौ नहीं, साढ़े छह सौ है।",
         "जब आप नाम use करते हैं, Python box के अंदर देखकर अभी वाली value use करता है।"
-      ],
-      "displayHinglish": [
-        "Variable, pharmacy ki shelf par rakhe label lage box jaisa hai. Label uska naam hai, aur andar value hai.",
-        "Alag-alag boxes alag tarah ki values rakh sakte hain: text, dashamlav wali sankhya, ya True ya False.",
-        "Python yaad rakhta hai ki har box mein kis tarah ki value hai. Ise data type kehte hain: int, str, float aur bool.",
-        "Aap andar ki cheez badal sakte hain. Ab dose_mg box mein paanch sau nahi, saadhe chhe sau hai.",
-        "Jab aap naam use karte hain, Python box ke andar dekhkar abhi wali value use karta hai."
       ]
     },
     {
