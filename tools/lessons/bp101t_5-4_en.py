@@ -317,7 +317,7 @@ L = {
             {
                 "title": "Taking the log of 0",
                 "code": "import math\n\ntimes = [0, 4, 12]\nconc = [0.0, 6.0, 1.5]\nk = (math.log(conc[0]) - math.log(conc[2])) / (times[2] - times[0])",
-                "output": "ValueError: math domain error",
+                "output": "ValueError: expected a positive input, got 0.0",
                 "errorLine": 5,
                 "md": "The sample at 0 h is 0, and the log of 0 does not exist. Work out *k* from two samples on the falling part, after the peak: `math.log(conc[1])` and `math.log(conc[2])`.",
             },

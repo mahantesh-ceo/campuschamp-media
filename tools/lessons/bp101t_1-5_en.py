@@ -75,14 +75,14 @@ L = {
             {
                 "title": "Calculating with text from input()",
                 "code": "weight = input(\"Weight (kg): \")\nprint(weight * 2.5)",
-                "output": "TypeError: can't multiply sequence by non-int of type 'float'",
+                "output": "TypeError: can't multiply sequence by non-int of type 'float'", "stdin": "60",
                 "errorLine": 2,
                 "md": "`weight` holds text, and text can't be multiplied by a decimal number. Convert the answer first: `weight = float(input(\"Weight (kg): \"))`.",
             },
             {
                 "title": "The user types something that isn't a number",
                 "code": "weight = float(input(\"Weight (kg): \"))",
-                "output": "ValueError: could not convert string to float: '52 kg'",
+                "output": "ValueError: could not convert string to float: '52 kg'", "stdin": "52 kg",
                 "errorLine": 1,
                 "md": "The user typed `52 kg`. `float()` can only convert a number, so the units cause an error. Ask for the unit in the prompt, like `\"Weight (kg): \"`, so users type only the number.",
             },

@@ -43,7 +43,7 @@
     },
     {
       "heading": "Tidy the text: .str.strip() and .str.title()",
-      "md": "Python strings have `strip()` and `title()`, from Unit I. A column is not a string, but its `.str` part applies a string method to **every value** in it at once.\n\n```python\nimport pandas as pd\n\n# The QC lab's file, as it arrived\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,paracetamol,94.1,88,5.8\nB103,Metformin ,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,pending,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,\nB108,Paracetamol,102.2,90,6.6\n\"\"\"\nwith open(\"qc_raw.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_raw.csv\")\n\nqc[\"drug\"] = qc[\"drug\"].str.strip().str.title()\nprint(list(qc[\"drug\"].unique()))\n\nqc = qc.drop_duplicates()\nprint(qc[\"drug\"].value_counts())\n```\n```\n['Paracetamol', 'Metformin', 'Amoxicillin']\nParacetamol    4\nMetformin      3\nAmoxicillin    1\nName: drug, dtype: int64\n```\n\n`.str.strip()` removes spaces at the start and end of each name, so `Metformin ` becomes `Metformin`. `.str.title()` gives each word a capital first letter, so `paracetamol` becomes `Paracetamol`. Five names become the three real drugs, and with the duplicate dropped `value_counts()` now counts what is really there: four Paracetamol batches, three Metformin, one Amoxicillin.\n\nThe result is put back into the same column with `qc[\"drug\"] = ...`; without that, the tidy names would be printed once and lost.",
+      "md": "Python strings have `strip()` and `title()`, from Unit I. A column is not a string, but its `.str` part applies a string method to **every value** in it at once.\n\n```python\nimport pandas as pd\n\n# The QC lab's file, as it arrived\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,paracetamol,94.1,88,5.8\nB103,Metformin ,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,pending,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,\nB108,Paracetamol,102.2,90,6.6\n\"\"\"\nwith open(\"qc_raw.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_raw.csv\")\n\nqc[\"drug\"] = qc[\"drug\"].str.strip().str.title()\nprint(list(qc[\"drug\"].unique()))\n\nqc = qc.drop_duplicates()\nprint(qc[\"drug\"].value_counts())\n```\n```\n['Paracetamol', 'Metformin', 'Amoxicillin']\ndrug\nParacetamol    4\nMetformin      3\nAmoxicillin    1\nName: count, dtype: int64\n```\n\n`.str.strip()` removes spaces at the start and end of each name, so `Metformin ` becomes `Metformin`. `.str.title()` gives each word a capital first letter, so `paracetamol` becomes `Paracetamol`. Five names become the three real drugs, and with the duplicate dropped `value_counts()` now counts what is really there: four Paracetamol batches, three Metformin, one Amoxicillin.\n\nThe result is put back into the same column with `qc[\"drug\"] = ...`; without that, the tidy names would be printed once and lost.",
       "callout": {
         "type": "definition",
         "title": "The .str accessor",
@@ -82,7 +82,7 @@
     "intro": "This program cleans the QC lab's file from start to finish — names, numbers, duplicate — then reports what is still missing and saves a clean copy.",
     "filename": "clean_qc.py",
     "code": "import pandas as pd\n\n# The QC lab's file, as it arrived\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,paracetamol,94.1,88,5.8\nB103,Metformin ,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,pending,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,\nB108,Paracetamol,102.2,90,6.6\n\"\"\"\nwith open(\"qc_raw.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_raw.csv\")\nqc[\"drug\"] = qc[\"drug\"].str.strip().str.title()\nqc[\"dissolution\"] = pd.to_numeric(qc[\"dissolution\"], errors=\"coerce\")\nqc = qc.drop_duplicates()\nprint(\"Batches:\", len(qc))\nprint(qc[\"drug\"].value_counts())\nprint(qc.isna().sum())\ntested = qc.dropna(subset=[\"dissolution\"])\nprint(\"Tested:\", len(tested), \"Mean:\", round(tested[\"dissolution\"].mean(), 2))\nqc.to_csv(\"qc_clean.csv\", index=False)\n",
-    "output": "Batches: 8\nParacetamol    4\nMetformin      3\nAmoxicillin    1\nName: drug, dtype: int64\nbatch          0\ndrug           0\nassay          0\ndissolution    2\nhardness       1\ndtype: int64\nTested: 6 Mean: 85.67",
+    "output": "Batches: 8\ndrug\nParacetamol    4\nMetformin      3\nAmoxicillin    1\nName: count, dtype: int64\nbatch          0\ndrug           0\nassay          0\ndissolution    2\nhardness       1\ndtype: int64\nTested: 6 Mean: 85.67",
     "steps": [
       {
         "line": null,
@@ -130,7 +130,7 @@
       {
         "line": 23,
         "say": "value counts now finds three drugs, not five: four Paracetamol, three Metformin, one Amoxicillin.",
-        "output": "Paracetamol    4\nMetformin      3\nAmoxicillin    1\nName: drug, dtype: int64",
+        "output": "drug\nParacetamol    4\nMetformin      3\nAmoxicillin    1\nName: count, dtype: int64",
         "audio": "step-07.mp3"
       },
       {

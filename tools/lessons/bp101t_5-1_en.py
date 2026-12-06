@@ -278,7 +278,7 @@ L = {
             {
                 "title": "A colour name Matplotlib does not know",
                 "code": "import matplotlib.pyplot as plt\n\nmonths = [0, 3, 6, 9, 12]\nassay = [100.1, 99.6, 99.0, 98.7, 98.1]\nplt.plot(months, assay, color=\"grean\")\nplt.show()",
-                "output": "ValueError: 'grean' is not a valid value for color",
+                "output": "ValueError: 'grean' is not a valid value for color: supported inputs are (r, g, b) and (r, g, b, a) 0-1 float tuples; '#rrggbb', '#rrggbbaa', '#rgb', '#rgba' strings; named color strings; string reprs of 0-1 floats for grayscale values; 'C0', 'C1', ... strings for colors of the color cycle; and pairs combining one of the above with an alpha value",
                 "errorLine": 5,
                 "md": "A spelling mistake: `\"green\"`. Colour names, marker codes and line styles are fixed words. A wrong marker gives a similar error: `marker=\"circle\"` raises `Unrecognized marker style 'circle'`; the circle is `\"o\"`.",
             },

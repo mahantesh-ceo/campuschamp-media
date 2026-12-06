@@ -289,13 +289,13 @@
       "id": "t3",
       "title": "An honest y axis",
       "md": "Make the y axis run from **0 to 300**, and add a **grid**. The last line prints the y axis range. The output must be exactly:",
-      "expectedOutput": "(0.0, 300.0)",
-      "starterCode": "import matplotlib.pyplot as plt\n\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\ndays = list(range(1, 15))\n\nplt.plot(days, fasting, marker=\"o\")\n# Make the y axis run from 0 to 300, and add a grid\n\n# Read the y axis range back from the chart\nprint(plt.gca().get_ylim())\nplt.show()\n",
+      "expectedOutput": "0.0 300.0",
+      "starterCode": "import matplotlib.pyplot as plt\n\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\ndays = list(range(1, 15))\n\nplt.plot(days, fasting, marker=\"o\")\n# Make the y axis run from 0 to 300, and add a grid\n\n# Read the y axis range back from the chart\nbottom, top = plt.gca().get_ylim()\nprint(bottom, top)\nplt.show()\n",
       "hints": [
         "plt.ylim(0, 300)",
         "plt.grid(True). Both go before the line that reads the range back."
       ],
-      "solution": "import matplotlib.pyplot as plt\n\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\ndays = list(range(1, 15))\n\nplt.plot(days, fasting, marker=\"o\")\n# Make the y axis run from 0 to 300, and add a grid\nplt.ylim(0, 300)\nplt.grid(True)\n\n# Read the y axis range back from the chart\nprint(plt.gca().get_ylim())\nplt.show()\n",
+      "solution": "import matplotlib.pyplot as plt\n\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\ndays = list(range(1, 15))\n\nplt.plot(days, fasting, marker=\"o\")\n# Make the y axis run from 0 to 300, and add a grid\nplt.ylim(0, 300)\nplt.grid(True)\n\n# Read the y axis range back from the chart\nbottom, top = plt.gca().get_ylim()\nprint(bottom, top)\nplt.show()\n",
       "check": {
         "type": "exactOutput",
         "mustContain": [

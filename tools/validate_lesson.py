@@ -3,6 +3,9 @@
 Checks the walkthrough, each task solution (against expectedOutput, and that the starter code
 does NOT already pass), each error example (the last line of the error must match), and the
 mustContain hints. Usage: python3 tools/validate_lesson.py 2-1 [2-2 ...]
+
+This is a quick check on desktop Python. Students run the browser checker (Pyodide 314: Python 3.14,
+NumPy 2, pandas 3, Matplotlib 3.10), whose output can differ; validate_browser.cjs is the authority.
 """
 import json
 import os

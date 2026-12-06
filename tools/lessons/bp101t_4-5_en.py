@@ -43,8 +43,8 @@ MET_COLS = "  batch       drug  assay  dissolution  hardness"
 MET = MET_COLS + "\n3  B104  Metformin  100.3           85       7.0\n6  B107  Metformin   97.9           83       7.2"
 MASK = "0    False\n1     True\n2    False\n3    False\n4    False\n5    False\n6    False\n7    False\n8    False\n9    False\nName: assay, dtype: bool"
 HOLD = "  batch  assay  dissolution\n1  B102   94.1           88\n2  B103  101.5           76\n5  B106   98.7           79\n7  B108  106.2           91"
-RELEASE_COUNTS = "Release    6\nHold       4\nName: status, dtype: int64"
-FAIL_COUNTS = "Pass    8\nFail    2\nName: status, dtype: int64"
+RELEASE_COUNTS = "status\nRelease    6\nHold       4\nName: count, dtype: int64"
+FAIL_COUNTS = "status\nPass    8\nFail    2\nName: count, dtype: int64"
 
 
 def py(code):
@@ -264,7 +264,7 @@ L = {
             "id": "t4",
             "title": "Flag the hard Metformin tablets",
             "md": "Make a **note** column that says `OK` for every batch. Then, with **.loc**, set it to `Check` for **Metformin** batches whose **hardness is above 7**. Print how many of each note there are. The output must be exactly:",
-            "expectedOutput": "OK       8\nCheck    2\nName: note, dtype: int64",
+            "expectedOutput": "note\nOK       8\nCheck    2\nName: count, dtype: int64",
             "starterCode": starter("# A note column, OK for every batch\n\n# Check for Metformin with hardness above 7\n\n# Count the notes"),
             "hints": [
                 "hard = (qc[\"drug\"] == \"Metformin\") & (qc[\"hardness\"] > 7)",

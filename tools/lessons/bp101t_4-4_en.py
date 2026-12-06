@@ -46,7 +46,7 @@ def table(*idx):
 
 UNIQUE_RAW = "['Paracetamol', 'paracetamol', 'Metformin ', 'Metformin', 'Amoxicillin']"
 UNIQUE = "['Paracetamol', 'Metformin', 'Amoxicillin']"
-COUNTS = "Paracetamol    4\nMetformin      3\nAmoxicillin    1\nName: drug, dtype: int64"
+COUNTS = "drug\nParacetamol    4\nMetformin      3\nAmoxicillin    1\nName: count, dtype: int64"
 MISSING = "batch          0\ndrug           0\nassay          0\ndissolution    2\nhardness       1\ndtype: int64"
 DISSOLUTION = "0    92.0\n1    88.0\n2    76.0\n3    85.0\n4    85.0\n5     NaN\n6     NaN\n7    83.0\n8    90.0\nName: dissolution, dtype: float64"
 FILLED = """  batch         drug  assay dissolution  hardness

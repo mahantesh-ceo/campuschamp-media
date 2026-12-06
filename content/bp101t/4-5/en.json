@@ -70,7 +70,7 @@
     },
     {
       "heading": ".loc: rows and columns together, and setting values",
-      "md": "`.loc[rows, columns]` picks rows **and** columns in one step, and it can also **change** the values it picks.\n\n```python\nimport pandas as pd\n\n# Cleaned QC results for ten batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,79,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,106.2,91,6.0\nB109,Paracetamol,100.9,87,6.4\nB110,Amoxicillin,96.4,84,5.9\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\nprint(qc.loc[qc[\"dissolution\"] < 80, [\"batch\", \"dissolution\"]])\n\nqc[\"status\"] = \"Pass\"\nqc.loc[qc[\"dissolution\"] < 80, \"status\"] = \"Fail\"\nprint(qc[\"status\"].value_counts())\n```\n```\n  batch  dissolution\n2  B103           76\n5  B106           79\nPass    8\nFail    2\nName: status, dtype: int64\n```\n\nThe first print uses a mask for the rows and a list for the columns: the failed batches, showing only the two columns that matter.\n\nThen a new `status` column is made, `Pass` for everyone. `qc.loc[mask, \"status\"] = \"Fail\"` overwrites it in just the rows where dissolution is below 80. Eight batches pass and two fail.\n\n`.loc` works with labels, so `qc.loc[2, \"assay\"]` is 101.5, the assay of the row labelled 2. Its partner `.iloc` works with positions, like a list; `.loc` is the one to use with masks.",
+      "md": "`.loc[rows, columns]` picks rows **and** columns in one step, and it can also **change** the values it picks.\n\n```python\nimport pandas as pd\n\n# Cleaned QC results for ten batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,79,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,106.2,91,6.0\nB109,Paracetamol,100.9,87,6.4\nB110,Amoxicillin,96.4,84,5.9\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\nprint(qc.loc[qc[\"dissolution\"] < 80, [\"batch\", \"dissolution\"]])\n\nqc[\"status\"] = \"Pass\"\nqc.loc[qc[\"dissolution\"] < 80, \"status\"] = \"Fail\"\nprint(qc[\"status\"].value_counts())\n```\n```\n  batch  dissolution\n2  B103           76\n5  B106           79\nstatus\nPass    8\nFail    2\nName: count, dtype: int64\n```\n\nThe first print uses a mask for the rows and a list for the columns: the failed batches, showing only the two columns that matter.\n\nThen a new `status` column is made, `Pass` for everyone. `qc.loc[mask, \"status\"] = \"Fail\"` overwrites it in just the rows where dissolution is below 80. Eight batches pass and two fail.\n\n`.loc` works with labels, so `qc.loc[2, \"assay\"]` is 101.5, the assay of the row labelled 2. Its partner `.iloc` works with positions, like a list; `.loc` is the one to use with masks.",
       "callout": {
         "type": "warning",
         "title": "Change values with .loc on the table itself",
@@ -82,7 +82,7 @@
     "intro": "This program checks ten batches against the specification, marks each one Release or Hold, and lists the Paracetamol batches that can go out.",
     "filename": "release_check.py",
     "code": "import pandas as pd\n\n# Cleaned QC results for ten batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,79,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,106.2,91,6.0\nB109,Paracetamol,100.9,87,6.4\nB110,Amoxicillin,96.4,84,5.9\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\nin_spec = qc[\"assay\"].between(95, 105) & (qc[\"dissolution\"] >= 80)\nqc[\"status\"] = \"Release\"\nqc.loc[~in_spec, \"status\"] = \"Hold\"\nprint(qc.loc[~in_spec, [\"batch\", \"assay\", \"dissolution\"]])\nprint(qc[\"status\"].value_counts())\npara = qc[(qc[\"drug\"] == \"Paracetamol\") & (qc[\"status\"] == \"Release\")]\nprint(\"Paracetamol to release:\", list(para[\"batch\"]))\n",
-    "output": "  batch  assay  dissolution\n1  B102   94.1           88\n2  B103  101.5           76\n5  B106   98.7           79\n7  B108  106.2           91\nRelease    6\nHold       4\nName: status, dtype: int64\nParacetamol to release: ['B101', 'B105', 'B109']",
+    "output": "  batch  assay  dissolution\n1  B102   94.1           88\n2  B103  101.5           76\n5  B106   98.7           79\n7  B108  106.2           91\nstatus\nRelease    6\nHold       4\nName: count, dtype: int64\nParacetamol to release: ['B101', 'B105', 'B109']",
     "steps": [
       {
         "line": null,
@@ -130,7 +130,7 @@
       {
         "line": 24,
         "say": "value counts on the status column: six to release, four on hold.",
-        "output": "Release    6\nHold       4\nName: status, dtype: int64",
+        "output": "status\nRelease    6\nHold       4\nName: count, dtype: int64",
         "audio": "step-07.mp3"
       },
       {
@@ -280,7 +280,7 @@
       "id": "t4",
       "title": "Flag the hard Metformin tablets",
       "md": "Make a **note** column that says `OK` for every batch. Then, with **.loc**, set it to `Check` for **Metformin** batches whose **hardness is above 7**. Print how many of each note there are. The output must be exactly:",
-      "expectedOutput": "OK       8\nCheck    2\nName: note, dtype: int64",
+      "expectedOutput": "note\nOK       8\nCheck    2\nName: count, dtype: int64",
       "starterCode": "import pandas as pd\n\n# Cleaned QC results for ten batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,79,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,106.2,91,6.0\nB109,Paracetamol,100.9,87,6.4\nB110,Amoxicillin,96.4,84,5.9\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\n# A note column, OK for every batch\n\n# Check for Metformin with hardness above 7\n\n# Count the notes\n",
       "hints": [
         "hard = (qc[\"drug\"] == \"Metformin\") & (qc[\"hardness\"] > 7)",

@@ -149,9 +149,9 @@ days = list(range(1, 15))
 plt.plot(days, fasting, marker="o")
 '''
 T3_ASK = "# Make the y axis run from 0 to 300, and add a grid\n"
-READ_YLIM = "\n# Read the y axis range back from the chart\nprint(plt.gca().get_ylim())\nplt.show()\n"
+READ_YLIM = "\n# Read the y axis range back from the chart\nbottom, top = plt.gca().get_ylim()\nprint(bottom, top)\nplt.show()\n"
 T3_SOL = T3_SET + T3_ASK + "plt.ylim(0, 300)\nplt.grid(True)\n" + READ_YLIM
-T3_OUT = "(0.0, 300.0)"
+T3_OUT = "0.0 300.0"
 
 T4_SET = IMPORT + '''
 # Hardness (kN) of a tablet taken every few minutes during one compression run

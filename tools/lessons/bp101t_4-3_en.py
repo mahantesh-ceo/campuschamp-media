@@ -42,7 +42,7 @@ def table(*idx):
 
 
 DTYPES = "batch           object\ndrug            object\nassay          float64\ndissolution    float64\nhardness       float64\ndtype: object"
-INFO = """<class 'pandas.core.frame.DataFrame'>
+INFO = """<class 'pandas.DataFrame'>
 RangeIndex: 8 entries, 0 to 7
 Data columns (total 5 columns):
  #   Column       Non-Null Count  Dtype  
@@ -64,7 +64,7 @@ min     94.10        76.00      5.50
 75%    101.68        90.50      7.10
 max    103.80        92.00      7.40"""
 ASSAY_DESC = "count      8.00\nmean      99.71\nstd        2.99\nmin       94.10\n25%       98.50\n50%       99.75\n75%      101.68\nmax      103.80\nName: assay, dtype: float64"
-COUNTS = "Paracetamol    3\nMetformin      3\nAmoxicillin    2\nName: drug, dtype: int64"
+COUNTS = "drug\nParacetamol    3\nMetformin      3\nAmoxicillin    2\nName: count, dtype: int64"
 MISSING = "batch          0\ndrug           0\nassay          0\ndissolution    1\nhardness       1\ndtype: int64"
 
 
@@ -154,7 +154,7 @@ L = {
         },
         {
             "heading": "Text columns and gaps: value_counts() and isna()",
-            "md": "`describe()` skips text columns. For those, count the categories. And finally, count the gaps directly.\n\n" + C_COUNT + "\n" + O_COUNT + "\n\n`value_counts()` lists every different value in a column with how often it appears: three Paracetamol batches, three Metformin, two Amoxicillin. It is also how you catch spelling problems — `Paracetamol` and `paracetamol` would appear as two separate rows. `nunique()` gives just the number of different values.\n\n`isna()` marks every missing cell as True, and `.sum()` counts them per column: the same trick of True counting as 1 that you used in 4.1. One dissolution result and one hardness result are missing. Inspection tells you **what** is wrong; lesson 4.4 is about what to do with it.",
+            "md": "`describe()` skips text columns. For those, count the categories. And finally, count the gaps directly.\n\n" + C_COUNT + "\n" + O_COUNT + "\n\n`value_counts()` lists every different value in a column with how often it appears: three Paracetamol batches, three Metformin, two Amoxicillin. The first line, `drug`, is the column that was counted, and `Name: count` at the end says the numbers are counts. It is also how you catch spelling problems — `Paracetamol` and `paracetamol` would appear as two separate rows. `nunique()` gives just the number of different values.\n\n`isna()` marks every missing cell as True, and `.sum()` counts them per column: the same trick of True counting as 1 that you used in 4.1. One dissolution result and one hardness result are missing. Inspection tells you **what** is wrong; lesson 4.4 is about what to do with it.",
             "callout": {
                 "type": "tip",
                 "title": "The five-line habit",
