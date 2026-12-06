@@ -6,6 +6,7 @@ mustContain hints. Usage: python3 tools/validate_lesson.py 2-1 [2-2 ...]
 """
 import json
 import os
+import re
 import subprocess
 import sys
 
@@ -15,6 +16,11 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 def run(code, stdin=""):
     p = subprocess.run([sys.executable, "-c", code], input=stdin, capture_output=True, text=True, timeout=20)
     return p.stdout.rstrip("\n"), (p.stderr.strip().splitlines() or [""])[-1]
+
+
+def errno(message):
+    """[Errno 2] on a computer is [Errno 44] in the browser (Emscripten): compare without the number."""
+    return re.sub(r"\[Errno \d+\]", "[Errno N]", message)
 
 
 def check(lesson):
@@ -39,7 +45,7 @@ def check(lesson):
             bad.append(f"task {t['id']}: starter code already passes")
     for e in d["errors"]["examples"]:
         out, err = run(e["code"])
-        if err != e["output"]:
+        if errno(err) != errno(e["output"]):
             bad.append(f"error example {e['title']!r}: got {err!r} want {e['output']!r}")
     for q in d["quiz"]:
         if not 0 <= q["answer"] < len(q["options"]):

@@ -64,7 +64,7 @@ T["hi"] = {
     "errors": {
         "intro": "दोनों errors किसी चीज़ को ऐसे नाम से माँगने से आती हैं जो बिल्कुल सही नहीं: एक file, या एक column।",
         "examples": [
-            {"title": "ऐसा file name जो है ही नहीं", "md": "File `stock.csv` है, छोटे s के साथ। File names labels की तरह बिल्कुल match होते हैं। Spelling और extension check कीजिए, और याद रखिए कि नाम उस folder में ढूँढा जाता है जहाँ से आपका program चलता है।"},
+            {"title": "ऐसा file name जो है ही नहीं", "md": "File `stock.csv` है, छोटे s के साथ। File names labels की तरह बिल्कुल match होते हैं। Spelling और extension check कीजिए, और याद रखिए कि नाम उस folder में ढूँढा जाता है जहाँ से आपका program चलता है। (Champ Lab में message `[Errno 2]` की जगह `[Errno 44]` कहता है, क्योंकि वहाँ Python आपके browser के अंदर चलता है; मतलब वही है।)"},
             {"title": "usecols में ऐसा column जो file में नहीं", "md": "pandas तो यह भी बताता है कि कौन-सा नाम नहीं मिला: `Stock`, जबकि header में `stock` है। Column names header से ही copy कीजिए, या file को एक बार `usecols` के बिना पढ़कर `list(df.columns)` print कीजिए।"},
         ],
     },
@@ -166,7 +166,7 @@ T["kn"] = {
     "errors": {
         "intro": "ಎರಡೂ errors ಸರಿಯಾಗಿಲ್ಲದ ಹೆಸರಿನಿಂದ ಏನನ್ನಾದರೂ ಕೇಳಿದಾಗ ಬರುತ್ತವೆ: ಒಂದು file, ಅಥವಾ ಒಂದು column.",
         "examples": [
-            {"title": "ಇಲ್ಲದ file ಹೆಸರು", "md": "File `stock.csv`, ಸಣ್ಣ s ಜೊತೆ. File ಹೆಸರುಗಳು labels ತರಹ ನಿಖರವಾಗಿ match ಆಗಬೇಕು. Spelling ಮತ್ತು extension check ಮಾಡಿ, ಮತ್ತು ನಿಮ್ಮ program ಓಡುವ folder ನಲ್ಲಿ ಹೆಸರನ್ನು ಹುಡುಕಲಾಗುತ್ತೆ ಅಂತ ನೆನಪಿಡಿ."},
+            {"title": "ಇಲ್ಲದ file ಹೆಸರು", "md": "File `stock.csv`, ಸಣ್ಣ s ಜೊತೆ. File ಹೆಸರುಗಳು labels ತರಹ ನಿಖರವಾಗಿ match ಆಗಬೇಕು. Spelling ಮತ್ತು extension check ಮಾಡಿ, ಮತ್ತು ನಿಮ್ಮ program ಓಡುವ folder ನಲ್ಲಿ ಹೆಸರನ್ನು ಹುಡುಕಲಾಗುತ್ತೆ ಅಂತ ನೆನಪಿಡಿ. (Champ Lab ನಲ್ಲಿ message `[Errno 2]` ಬದಲು `[Errno 44]` ಅನ್ನುತ್ತೆ, ಯಾಕೆಂದರೆ ಅಲ್ಲಿ Python ನಿಮ್ಮ browser ಒಳಗೆ ಓಡುತ್ತೆ; ಅರ್ಥ ಅದೇ.)"},
             {"title": "File ನಲ್ಲಿ ಇಲ್ಲದ column usecols ನಲ್ಲಿ", "md": "ಯಾವ ಹೆಸರು ಸಿಗಲಿಲ್ಲ ಅಂತ pandas ಹೇಳುತ್ತೆ ಕೂಡ: `Stock`, header ನಲ್ಲಿ `stock` ಇದೆ. Column ಹೆಸರುಗಳನ್ನು header ಇಂದಲೇ copy ಮಾಡಿ, ಅಥವಾ file ಅನ್ನು ಒಮ್ಮೆ `usecols` ಇಲ್ಲದೆ ಓದಿ `list(df.columns)` print ಮಾಡಿ."},
         ],
     },

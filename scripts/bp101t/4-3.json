@@ -1,0 +1,155 @@
+{
+  "course": "bp101t",
+  "lesson": "4-3",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "en",
+      "tts": [
+        "This program reads eight batches of QC results and inspects them before anything is calculated.",
+        "pandas, as pd.",
+        "The triple quotes hold the file's text across several lines: a header and eight batches. Look closely at B one oh six, which has no dissolution result, and B one oh eight, which has no hardness.",
+        "These two lines save the text as a CSV file, standing in for the lab sending it.",
+        "read csv loads it into a DataFrame called q c.",
+        "First, the size: eight batches, five columns.",
+        "head of three shows the first three rows. Dissolution prints as ninety two point zero, a decimal, although the file has whole numbers. That is a sign of a gap somewhere in the column.",
+        "value counts counts the batches of each drug: three, three and two.",
+        "And is n a, summed, counts the missing cells in every column: one dissolution and one hardness result. Now you know what needs fixing before any average can be trusted."
+      ],
+      "display": [
+        "This program reads eight batches of QC results and inspects them before anything is calculated.",
+        "pandas, as pd.",
+        "The triple quotes hold the file's text across several lines: a header and eight batches. Look closely at B one oh six, which has no dissolution result, and B one oh eight, which has no hardness.",
+        "These two lines save the text as a CSV file, standing in for the lab sending it.",
+        "read csv loads it into a DataFrame called q c.",
+        "First, the size: eight batches, five columns.",
+        "head of three shows the first three rows. Dissolution prints as ninety two point zero, a decimal, although the file has whole numbers. That is a sign of a gap somewhere in the column.",
+        "value counts counts the batches of each drug: three, three and two.",
+        "And is n a, summed, counts the missing cells in every column: one dissolution and one hardness result. Now you know what needs fixing before any average can be trusted."
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "hi",
+      "tts": [
+        "यह program QC results के आठ batches पढ़ता है और कुछ भी calculate होने से पहले उन्हें inspect करता है।",
+        "pandas, pd के रूप में।",
+        "Triple quotes file का text कई lines में रखते हैं: एक header और आठ batches। B एक सौ छह को ध्यान से देखिए, उसका dissolution result नहीं है, और B एक सौ आठ का hardness नहीं है।",
+        "ये दो lines text को CSV file के रूप में save करती हैं, lab के उसे भेजने की जगह।",
+        "read csv उसे q c नाम के DataFrame में load करता है।",
+        "पहले, size: आठ batches, पाँच columns।",
+        "head तीन पहली तीन rows दिखाता है। Dissolution बानवे point शून्य print होता है, एक दशमलव, जबकि file में पूर्ण संख्याएँ हैं। यह column में कहीं gap होने का निशान है।",
+        "value counts हर drug के batches गिनता है: तीन, तीन और दो।",
+        "और is n a, जोड़कर, हर column के missing cells गिनता है: एक dissolution और एक hardness result। अब आप जानते हैं कि किसी भी average पर भरोसा करने से पहले क्या ठीक करना है।"
+      ],
+      "display": [
+        "यह program QC results के आठ batches पढ़ता है और कुछ भी calculate होने से पहले उन्हें inspect करता है।",
+        "pandas, pd के रूप में।",
+        "Triple quotes file का text कई lines में रखते हैं: एक header और आठ batches। B एक सौ छह को ध्यान से देखिए, उसका dissolution result नहीं है, और B एक सौ आठ का hardness नहीं है।",
+        "ये दो lines text को CSV file के रूप में save करती हैं, lab के उसे भेजने की जगह।",
+        "read csv उसे q c नाम के DataFrame में load करता है।",
+        "पहले, size: आठ batches, पाँच columns।",
+        "head तीन पहली तीन rows दिखाता है। Dissolution बानवे point शून्य print होता है, एक दशमलव, जबकि file में पूर्ण संख्याएँ हैं। यह column में कहीं gap होने का निशान है।",
+        "value counts हर drug के batches गिनता है: तीन, तीन और दो।",
+        "और is n a, जोड़कर, हर column के missing cells गिनता है: एक dissolution और एक hardness result। अब आप जानते हैं कि किसी भी average पर भरोसा करने से पहले क्या ठीक करना है।"
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "kn",
+      "tts": [
+        "ಈ program QC results ನ ಎಂಟು batches ಓದಿ, ಏನನ್ನೂ calculate ಮಾಡುವ ಮೊದಲು ಅವನ್ನು inspect ಮಾಡುತ್ತೆ.",
+        "pandas, pd ಆಗಿ.",
+        "Triple quotes file ನ text ಅನ್ನು ಹಲವು lines ನಲ್ಲಿ ಇಡುತ್ತವೆ: ಒಂದು header ಮತ್ತು ಎಂಟು batches. B ನೂರ ಆರು ಅನ್ನು ಗಮನವಿಟ್ಟು ನೋಡಿ, ಅದಕ್ಕೆ dissolution result ಇಲ್ಲ, ಮತ್ತು B ನೂರ ಎಂಟಕ್ಕೆ hardness ಇಲ್ಲ.",
+        "ಈ ಎರಡು lines text ಅನ್ನು CSV file ಆಗಿ save ಮಾಡುತ್ತವೆ, lab ಅದನ್ನು ಕಳಿಸುವ ಬದಲಿಗೆ.",
+        "read csv ಅದನ್ನು q c ಅನ್ನುವ DataFrame ಗೆ load ಮಾಡುತ್ತೆ.",
+        "ಮೊದಲು, size: ಎಂಟು batches, ಐದು columns.",
+        "head ಮೂರು ಮೊದಲ ಮೂರು rows ತೋರಿಸುತ್ತೆ. Dissolution ತೊಂಬತ್ತೆರಡು point ಸೊನ್ನೆ ಆಗಿ print ಆಗುತ್ತೆ, ದಶಮಾಂಶ, file ನಲ್ಲಿ ಪೂರ್ಣ ಸಂಖ್ಯೆಗಳಿದ್ದರೂ. ಇದು column ನಲ್ಲಿ ಎಲ್ಲೋ gap ಇರುವುದರ ಗುರುತು.",
+        "value counts ಪ್ರತಿ drug ನ batches ಎಣಿಸುತ್ತೆ: ಮೂರು, ಮೂರು ಮತ್ತು ಎರಡು.",
+        "ಮತ್ತು is n a, ಕೂಡಿಸಿದಾಗ, ಪ್ರತಿ column ನ missing cells ಎಣಿಸುತ್ತೆ: ಒಂದು dissolution ಮತ್ತು ಒಂದು hardness result. ಯಾವುದೇ average ನಂಬುವ ಮೊದಲು ಏನು ಸರಿಪಡಿಸಬೇಕು ಅಂತ ಈಗ ನಿಮಗೆ ಗೊತ್ತು."
+      ],
+      "display": [
+        "ಈ program QC results ನ ಎಂಟು batches ಓದಿ, ಏನನ್ನೂ calculate ಮಾಡುವ ಮೊದಲು ಅವನ್ನು inspect ಮಾಡುತ್ತೆ.",
+        "pandas, pd ಆಗಿ.",
+        "Triple quotes file ನ text ಅನ್ನು ಹಲವು lines ನಲ್ಲಿ ಇಡುತ್ತವೆ: ಒಂದು header ಮತ್ತು ಎಂಟು batches. B ನೂರ ಆರು ಅನ್ನು ಗಮನವಿಟ್ಟು ನೋಡಿ, ಅದಕ್ಕೆ dissolution result ಇಲ್ಲ, ಮತ್ತು B ನೂರ ಎಂಟಕ್ಕೆ hardness ಇಲ್ಲ.",
+        "ಈ ಎರಡು lines text ಅನ್ನು CSV file ಆಗಿ save ಮಾಡುತ್ತವೆ, lab ಅದನ್ನು ಕಳಿಸುವ ಬದಲಿಗೆ.",
+        "read csv ಅದನ್ನು q c ಅನ್ನುವ DataFrame ಗೆ load ಮಾಡುತ್ತೆ.",
+        "ಮೊದಲು, size: ಎಂಟು batches, ಐದು columns.",
+        "head ಮೂರು ಮೊದಲ ಮೂರು rows ತೋರಿಸುತ್ತೆ. Dissolution ತೊಂಬತ್ತೆರಡು point ಸೊನ್ನೆ ಆಗಿ print ಆಗುತ್ತೆ, ದಶಮಾಂಶ, file ನಲ್ಲಿ ಪೂರ್ಣ ಸಂಖ್ಯೆಗಳಿದ್ದರೂ. ಇದು column ನಲ್ಲಿ ಎಲ್ಲೋ gap ಇರುವುದರ ಗುರುತು.",
+        "value counts ಪ್ರತಿ drug ನ batches ಎಣಿಸುತ್ತೆ: ಮೂರು, ಮೂರು ಮತ್ತು ಎರಡು.",
+        "ಮತ್ತು is n a, ಕೂಡಿಸಿದಾಗ, ಪ್ರತಿ column ನ missing cells ಎಣಿಸುತ್ತೆ: ಒಂದು dissolution ಮತ್ತು ಒಂದು hardness result. ಯಾವುದೇ average ನಂಬುವ ಮೊದಲು ಏನು ಸರಿಪಡಿಸಬೇಕು ಅಂತ ಈಗ ನಿಮಗೆ ಗೊತ್ತು."
+      ]
+    },
+    {
+      "id": "anim-inspect",
+      "prefix": "anim-inspect-",
+      "lang": "en",
+      "tts": [
+        "A new file has arrived from the QC lab. Before calculating anything, ask it five questions.",
+        "One: what does it look like? head shows the first rows, and you check the columns make sense.",
+        "Two: how big is it? shape says eight batches and five columns.",
+        "Three: numbers or text? dtypes shows dissolution as a decimal type, although the file has whole numbers. Something is missing in it.",
+        "Four: inside the limits? describe shows a healthy mean assay, but a minimum of ninety four point one, below ninety five.",
+        "Five: what is missing? B one oh six has no dissolution result, and B one oh eight no hardness. Now you know what to fix before trusting any number."
+      ],
+      "display": [
+        "A new file has arrived from the QC lab. Before calculating anything, ask it five questions.",
+        "One: what does it look like? head shows the first rows, and you check the columns make sense.",
+        "Two: how big is it? shape says eight batches and five columns.",
+        "Three: numbers or text? dtypes shows dissolution as a decimal type, although the file has whole numbers. Something is missing in it.",
+        "Four: inside the limits? describe shows a healthy mean assay, but a minimum of ninety four point one, below ninety five.",
+        "Five: what is missing? B one oh six has no dissolution result, and B one oh eight no hardness. Now you know what to fix before trusting any number."
+      ]
+    },
+    {
+      "id": "anim-inspect",
+      "prefix": "anim-inspect-",
+      "lang": "hi",
+      "tts": [
+        "QC lab से एक नई file आई है। कुछ भी calculate करने से पहले, उससे पाँच सवाल पूछिए।",
+        "एक: यह दिखती कैसी है? head पहली rows दिखाता है, और आप check करते हैं कि columns समझ में आते हैं।",
+        "दो: यह कितनी बड़ी है? shape कहता है आठ batches और पाँच columns।",
+        "तीन: numbers या text? dtypes dissolution को दशमलव type दिखाता है, जबकि file में पूर्ण संख्याएँ हैं। उसमें कुछ missing है।",
+        "चार: limits के अंदर? describe अच्छा mean assay दिखाता है, पर minimum चौरानवे point एक, पंचानवे से नीचे।",
+        "पाँच: क्या missing है? B एक सौ छह का dissolution result नहीं है, और B एक सौ आठ का hardness नहीं। अब आप जानते हैं कि किसी भी number पर भरोसा करने से पहले क्या ठीक करना है।"
+      ],
+      "display": [
+        "QC lab से एक नई file आई है। कुछ भी calculate करने से पहले, उससे पाँच सवाल पूछिए।",
+        "एक: यह दिखती कैसी है? head पहली rows दिखाता है, और आप check करते हैं कि columns समझ में आते हैं।",
+        "दो: यह कितनी बड़ी है? shape कहता है आठ batches और पाँच columns।",
+        "तीन: numbers या text? dtypes dissolution को दशमलव type दिखाता है, जबकि file में पूर्ण संख्याएँ हैं। उसमें कुछ missing है।",
+        "चार: limits के अंदर? describe अच्छा mean assay दिखाता है, पर minimum चौरानवे point एक, पंचानवे से नीचे।",
+        "पाँच: क्या missing है? B एक सौ छह का dissolution result नहीं है, और B एक सौ आठ का hardness नहीं। अब आप जानते हैं कि किसी भी number पर भरोसा करने से पहले क्या ठीक करना है।"
+      ]
+    },
+    {
+      "id": "anim-inspect",
+      "prefix": "anim-inspect-",
+      "lang": "kn",
+      "tts": [
+        "QC lab ಇಂದ ಹೊಸ file ಬಂದಿದೆ. ಏನನ್ನೂ calculate ಮಾಡುವ ಮೊದಲು, ಅದಕ್ಕೆ ಐದು ಪ್ರಶ್ನೆ ಕೇಳಿ.",
+        "ಒಂದು: ಅದು ಹೇಗೆ ಕಾಣುತ್ತೆ? head ಮೊದಲ rows ತೋರಿಸುತ್ತೆ, columns ಅರ್ಥವಾಗುತ್ತವೆಯೇ ಅಂತ ನೀವು check ಮಾಡುತ್ತೀರಿ.",
+        "ಎರಡು: ಅದು ಎಷ್ಟು ದೊಡ್ಡದು? shape ಎಂಟು batches ಮತ್ತು ಐದು columns ಅನ್ನುತ್ತೆ.",
+        "ಮೂರು: numbers ಅಥವಾ text? dtypes dissolution ಅನ್ನು ದಶಮಾಂಶ type ಆಗಿ ತೋರಿಸುತ್ತೆ, file ನಲ್ಲಿ ಪೂರ್ಣ ಸಂಖ್ಯೆಗಳಿದ್ದರೂ. ಅದರಲ್ಲಿ ಏನೋ missing.",
+        "ನಾಲ್ಕು: limits ಒಳಗಿದೆಯೇ? describe ಒಳ್ಳೆಯ mean assay ತೋರಿಸುತ್ತೆ, ಆದರೆ minimum ತೊಂಬತ್ತನಾಲ್ಕು point ಒಂದು, ತೊಂಬತ್ತೈದಕ್ಕಿಂತ ಕಡಿಮೆ.",
+        "ಐದು: ಏನು missing? B ನೂರ ಆರಕ್ಕೆ dissolution result ಇಲ್ಲ, ಮತ್ತು B ನೂರ ಎಂಟಕ್ಕೆ hardness ಇಲ್ಲ. ಯಾವುದೇ number ನಂಬುವ ಮೊದಲು ಏನು ಸರಿಪಡಿಸಬೇಕು ಅಂತ ಈಗ ನಿಮಗೆ ಗೊತ್ತು."
+      ],
+      "display": [
+        "QC lab ಇಂದ ಹೊಸ file ಬಂದಿದೆ. ಏನನ್ನೂ calculate ಮಾಡುವ ಮೊದಲು, ಅದಕ್ಕೆ ಐದು ಪ್ರಶ್ನೆ ಕೇಳಿ.",
+        "ಒಂದು: ಅದು ಹೇಗೆ ಕಾಣುತ್ತೆ? head ಮೊದಲ rows ತೋರಿಸುತ್ತೆ, columns ಅರ್ಥವಾಗುತ್ತವೆಯೇ ಅಂತ ನೀವು check ಮಾಡುತ್ತೀರಿ.",
+        "ಎರಡು: ಅದು ಎಷ್ಟು ದೊಡ್ಡದು? shape ಎಂಟು batches ಮತ್ತು ಐದು columns ಅನ್ನುತ್ತೆ.",
+        "ಮೂರು: numbers ಅಥವಾ text? dtypes dissolution ಅನ್ನು ದಶಮಾಂಶ type ಆಗಿ ತೋರಿಸುತ್ತೆ, file ನಲ್ಲಿ ಪೂರ್ಣ ಸಂಖ್ಯೆಗಳಿದ್ದರೂ. ಅದರಲ್ಲಿ ಏನೋ missing.",
+        "ನಾಲ್ಕು: limits ಒಳಗಿದೆಯೇ? describe ಒಳ್ಳೆಯ mean assay ತೋರಿಸುತ್ತೆ, ಆದರೆ minimum ತೊಂಬತ್ತನಾಲ್ಕು point ಒಂದು, ತೊಂಬತ್ತೈದಕ್ಕಿಂತ ಕಡಿಮೆ.",
+        "ಐದು: ಏನು missing? B ನೂರ ಆರಕ್ಕೆ dissolution result ಇಲ್ಲ, ಮತ್ತು B ನೂರ ಎಂಟಕ್ಕೆ hardness ಇಲ್ಲ. ಯಾವುದೇ number ನಂಬುವ ಮೊದಲು ಏನು ಸರಿಪಡಿಸಬೇಕು ಅಂತ ಈಗ ನಿಮಗೆ ಗೊತ್ತು."
+      ]
+    }
+  ]
+}

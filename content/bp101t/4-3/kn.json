@@ -1,0 +1,346 @@
+{
+  "hook": {
+    "title": "Calculate ಮಾಡುವ ಮೊದಲು ನೋಡಿ",
+    "md": "Pharmacist label ಓದದೆ bottle ಇಂದ dispense ಮಾಡಲ್ಲ. ಹೆಸರು, strength, batch ಮತ್ತು expiry ಮೊದಲು, ಎಣಿಕೆ ನಂತರ. Dataset ಗೂ ಅದೇ ಗೌರವ ಬೇಕು.\n\n4.2 ನಲ್ಲಿ QC lab ನ file ಅನ್ನು ಒಂದೇ line ನಲ್ಲಿ ಓದುವುದನ್ನು ಕಲಿತಿರಿ. ಈಗ ಅಪಾಯ ಏನೆಂದರೆ ಅದೇ ಒಂದು line ನೇರವಾಗಿ average ಗೆ ಹಾರುವುದನ್ನು ಸುಲಭ ಮಾಡುತ್ತೆ. ಆದರೆ file ನಲ್ಲಿ dissolution result ಇಲ್ಲದ batch ಇರಬಹುದು, pandas text ಆಗಿ ಓದಿದ numbers column ಇರಬಹುದು, ಅಥವಾ ಯಾರೂ type ಮಾಡದ value ಇರಬಹುದು. ಅದರ average ಆತ್ಮವಿಶ್ವಾಸದಿಂದ ಕೂಡಿದ ತಪ್ಪು ಉತ್ತರ.\n\nಈ lesson ಅದೇ label ಓದುವುದು: ಏನನ್ನಾದರೂ calculate ಮಾಡುವ **ಮೊದಲು**, ಒಂದು minute ಒಳಗೆ table ನಲ್ಲಿ ಏನಿದೆ ಮತ್ತು ಅದರಲ್ಲಿ ಏನು ತಪ್ಪಿದೆ ಅಂತ ಹೇಳುವ ಕೆಲವು commands."
+  },
+  "learn": [
+    "**head()** ಮತ್ತು **tail()** ಇಂದ ಮೊದಲ ಮತ್ತು ಕೊನೆಯ rows ನೋಡುವುದು ಹೇಗೆ",
+    "**shape**, **columns** ಮತ್ತು **dtypes** ಇಂದ table ನ size, column ಹೆಸರುಗಳು ಮತ್ತು column types ಓದುವುದು ಹೇಗೆ",
+    "**info()** ಮತ್ತು **describe()** ಇಡೀ table ಅನ್ನು ಒಂದೇ screen ನಲ್ಲಿ ಹೇಗೆ summarise ಮಾಡುತ್ತವೆ, ಮತ್ತು ಅವುಗಳ numbers ಏನು ತಿಳಿಸುತ್ತವೆ",
+    "**value_counts()** ಇಂದ categories ಎಣಿಸುವುದು ಮತ್ತು **isna().sum()** ಇಂದ **missing values** ಹುಡುಕುವುದು ಹೇಗೆ"
+  ],
+  "explanation": [
+    {
+      "heading": "ಮೊದಲ ನೋಟ: head() ಮತ್ತು tail()",
+      "md": "QC lab ಎಂಟು batches ನ results ಕಳಿಸಿದೆ: assay, dissolution ಮತ್ತು tablet hardness. `data` text file ನ content, program ಗೆ ಓದಲು file ಇರಲಿ ಅಂತ ಇಲ್ಲಿ ಬರೆದಿದೆ. ಎಲ್ಲಕ್ಕಿಂತ ಮೊದಲು ಮೇಲೆ ಮತ್ತು ಕೆಳಗೆ ನೋಡಿ.\n\n```python\nimport pandas as pd\n\n# The QC lab's results for eight batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,102.2,91,\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\nprint(qc.head())\nprint(qc.tail(2))\n```\n```\n  batch         drug  assay  dissolution  hardness\n0  B101  Paracetamol   99.2         92.0       6.1\n1  B102  Paracetamol   94.1         88.0       5.8\n2  B103    Metformin  101.5         76.0       7.4\n3  B104    Metformin  100.3         85.0       7.0\n4  B105  Paracetamol  103.8         90.0       6.3\n  batch         drug  assay  dissolution  hardness\n6  B107    Metformin   97.9         83.0       7.2\n7  B108  Amoxicillin  102.2         91.0       NaN\n```\n\n`head()` ಮೊದಲ ಐದು rows ತೋರಿಸುತ್ತೆ, `tail(2)` ಕೊನೆಯ ಎರಡು; brackets ನಲ್ಲಿ ಯಾವುದೇ number ಕೊಡಿ. File ನ ಕೆಳಭಾಗದಲ್ಲೇ problems ಅಡಗಿರುತ್ತವೆ: ಅರ್ಧ ತುಂಬಿದ ಕೊನೆಯ row, data ಕೆಳಗೆ ಯಾರೋ type ಮಾಡಿದ total, ಖಾಲಿ line. ಇಲ್ಲಿ ಈಗಾಗಲೇ ಒಂದು ಕಾಣುತ್ತೆ: B108 ನ hardness ನಲ್ಲಿ `NaN` ಇದೆ — **missing** value ಗೆ pandas ನ ಗುರುತು.",
+      "callout": {
+        "title": "ಇಡೀ table ಎಂದೂ print ಮಾಡಬೇಡಿ",
+        "md": "ನಿಜವಾದ QC export ನಲ್ಲಿ ಸಾವಿರಾರು rows ಇರುತ್ತವೆ. ಅದರ ಮೇಲೆ `print(qc)` ಮೊದಲ ಮತ್ತು ಕೊನೆಯ ಕೆಲವು rows ಅನ್ನು ನಡುವೆ `...` ಜೊತೆ ತೋರಿಸುತ್ತೆ, ಎಲ್ಲಾ ನೋಡಿದ್ದೀರಿ ಅಂತ ನಂಬುವುದು ಸುಲಭ. ಬದಲಿಗೆ `head()` ಮತ್ತು `tail()` ಅಭ್ಯಾಸ ಮಾಡಿಕೊಳ್ಳಿ."
+      }
+    },
+    {
+      "heading": "Size, ಹೆಸರುಗಳು ಮತ್ತು types: shape, columns, dtypes",
+      "md": "ಮುಂದೆ, table ಬಗ್ಗೆ ಮೂರು ವಿಷಯಗಳು.\n\n```python\nimport pandas as pd\n\n# The QC lab's results for eight batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,102.2,91,\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\nprint(qc.shape)\nprint(list(qc.columns))\nprint(qc.dtypes)\n```\n```\n(8, 5)\n['batch', 'drug', 'assay', 'dissolution', 'hardness']\nbatch           object\ndrug            object\nassay          float64\ndissolution    float64\nhardness       float64\ndtype: object\n```\n\nಎಂಟು rows, ಐದು columns, ಮತ್ತು ಅವುಗಳ ಹೆಸರುಗಳು. `dtypes` ಪ್ರತಿ column ನ **type** ಕೊಡುತ್ತೆ: `object` ಅಂದರೆ text, `float64` ಅಂದರೆ ದಶಮಾಂಶ numbers, `int64` ಪೂರ್ಣ ಸಂಖ್ಯೆಗಳು.\n\nಈಗ `dissolution` ನೋಡಿ. File ನಲ್ಲಿ ಪ್ರತಿ value ಪೂರ್ಣ ಸಂಖ್ಯೆ — 92, 88, 76 — ಆದರೂ ಅದರ type `float64`, ಮತ್ತು `head()` `92.0` print ಮಾಡಿತು. ಇದು ಆಕಸ್ಮಿಕ ಅಲ್ಲ, ಸುಳಿವು: ಒಂದು cell ಖಾಲಿ ಇದೆ, ಮತ್ತು ಖಾಲಿ cell ಅನ್ನು `NaN` ಆಗಿ ಮಾತ್ರ ಇಡಬಹುದು, ಅದು ದಶಮಾಂಶ. ಪೂರ್ಣ ಸಂಖ್ಯೆಗಳ column `float64` ಆಗಿ ಬಂದರೆ ಸಾಮಾನ್ಯವಾಗಿ ಅದರಲ್ಲಿ ಒಂದು gap ಇರುತ್ತೆ.",
+      "callout": {
+        "title": "object ಅನ್ನುವ numbers",
+        "md": "Numbers column `object` ಆಗಿ ಬಂದರೆ, ಕನಿಷ್ಠ ಒಂದು cell text: `<LOQ`, `NA`, comma ಇರುವ `12,5`, ದಾರಿತಪ್ಪಿದ space. ಅದರ mean fail ಆಗುತ್ತೆ ಅಥವಾ ಅರ್ಥಹೀನ ಆಗುತ್ತೆ. ಪ್ರತಿ file ಓದಿದಾಗ `dtypes` check ಮಾಡಿ; lesson 4.4 ಅದನ್ನು ಸರಿಪಡಿಸುವುದು ಹೇಗೆ ಅಂತ ತೋರಿಸುತ್ತೆ. (pandas 3.0 ಮತ್ತು ನಂತರದವು text columns ಗೆ `object` ಬದಲು `str` print ಮಾಡುತ್ತವೆ.)"
+      }
+    },
+    {
+      "heading": "ಒಂದು screen ನ summary: info()",
+      "md": "`info()` ಇದರ ಹೆಚ್ಚಿನ ಭಾಗವನ್ನು ಒಂದೇ screen ನಲ್ಲಿ ಇಡುತ್ತೆ, ಮತ್ತು ಎಲ್ಲಕ್ಕಿಂತ ಉಪಯುಕ್ತ ಎಣಿಕೆ ಸೇರಿಸುತ್ತೆ.\n\n```python\nimport pandas as pd\n\n# The QC lab's results for eight batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,102.2,91,\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\nqc.info()\n```\n```\n<class 'pandas.core.frame.DataFrame'>\nRangeIndex: 8 entries, 0 to 7\nData columns (total 5 columns):\n #   Column       Non-Null Count  Dtype  \n---  ------       --------------  -----  \n 0   batch        8 non-null      object \n 1   drug         8 non-null      object \n 2   assay        8 non-null      float64\n 3   dissolution  7 non-null      float64\n 4   hardness     7 non-null      float64\ndtypes: float64(3), object(2)\nmemory usage: 328.0+ bytes\n```\n\nಮೇಲಿಂದ ಕೆಳಗೆ ಓದಿ: 8 rows, 0 ಇಂದ 7 ರವರೆಗೆ numbered; 5 columns; ಮತ್ತು ಪ್ರತಿ column ಗೆ ಎಷ್ಟು cells **non-null** (ನಿಜವಾಗಿ ತುಂಬಿದ) ಮತ್ತು ಅದರ type. `assay` ನಲ್ಲಿ 8 ರಲ್ಲಿ 8. `dissolution` ಮತ್ತು `hardness` ನಲ್ಲಿ 8 ರಲ್ಲಿ **7** — ಪ್ರತಿಯೊಂದರಲ್ಲೂ ಒಂದು result missing. ಕೊನೆಯ line table ಬಳಸುವ memory; 64-bit laptop ನಲ್ಲಿ ಈ number Champ Lab ಗಿಂತ ಸ್ವಲ್ಪ ದೊಡ್ಡದು, ಯಾಕೆಂದರೆ Champ Lab ನಿಮ್ಮ browser ಒಳಗೆ ನಡೆಯುತ್ತೆ.\n\nಗಮನಿಸಿ, `info()` ತಾನೇ print ಮಾಡುತ್ತೆ. ಅದನ್ನು `print()` ಒಳಗೆ ಹಾಕಬೇಡಿ.",
+      "callout": {
+        "title": "info()",
+        "md": "`df.info()` DataFrame ನ summary print ಮಾಡುತ್ತೆ: rows ಸಂಖ್ಯೆ, ಮತ್ತು ಪ್ರತಿ column ನ ಹೆಸರು, non-null count ಮತ್ತು type. Rows ಗಿಂತ ಕಡಿಮೆ non-null count ಅಂದರೆ missing values."
+      }
+    },
+    {
+      "heading": "Numbers ಒಂದೇ ನೋಟದಲ್ಲಿ: describe()",
+      "md": "`describe()` ಪ್ರತಿ number column ಅನ್ನು ಒಟ್ಟಿಗೆ summarise ಮಾಡುತ್ತೆ: Unit III ನಲ್ಲಿ NumPy ಇಂದ ಒಂದೊಂದಾಗಿ ಲೆಕ್ಕ ಹಾಕಿದ ಅದೇ statistics.\n\n```python\nimport pandas as pd\n\n# The QC lab's results for eight batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,102.2,91,\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\nprint(qc.describe().round(2))\n```\n```\n        assay  dissolution  hardness\ncount    8.00         7.00      7.00\nmean    99.71        86.43      6.47\nstd      2.99         5.62      0.73\nmin     94.10        76.00      5.50\n25%     98.50        84.00      5.95\n50%     99.75        88.00      6.30\n75%    101.68        90.50      7.10\nmax    103.80        92.00      7.40\n```\n\nRows ಇವು: ತುಂಬಿದ values ನ **count**, **mean**, **standard deviation**, **min**, 25th, 50th (median) ಮತ್ತು 75th percentiles, ಮತ್ತು **max**. `.round(2)` printout ಓದಲು ಸುಲಭವಾಗಿರಲಿ ಅಂತ ಮಾತ್ರ.\n\nಈಗ ಇದನ್ನು QC pharmacist ತರಹ ಓದಿ. Assay mean, 99.71%, ಚೆನ್ನಾಗಿ ಕಾಣುತ್ತೆ. ಆದರೆ **min** 94.10, 95% limit ಗಿಂತ ಕಡಿಮೆ: ಕನಿಷ್ಠ ಒಂದು batch fail, ಒಳ್ಳೆಯ average ಹಿಂದೆ ಅಡಗಿದೆ. Dissolution ನ min, 76, 80 ಗಿಂತ ಕಡಿಮೆ: ಇನ್ನೊಂದು failure. ಮತ್ತು 7 ರ counts `info()` ಹೇಳಿದ್ದನ್ನೇ ಪುನರಾವರ್ತಿಸುತ್ತವೆ: ಆ ಎರಡು columns ನಲ್ಲಿ ತಲಾ ಒಂದು result missing.",
+      "callout": {
+        "title": "describe()",
+        "md": "`df.describe()` ಪ್ರತಿ number column ನ count, mean, std, min, quartiles ಮತ್ತು max ಕೊಡುತ್ತೆ. **count** ಅನ್ನು rows ಸಂಖ್ಯೆಯ ಜೊತೆ, ಮತ್ತು **min** ಮತ್ತು **max** ಅನ್ನು ನಿಮ್ಮ limits ಜೊತೆ ಹೋಲಿಸಿ ಓದಿ."
+      }
+    },
+    {
+      "heading": "Text columns ಮತ್ತು gaps: value_counts() ಮತ್ತು isna()",
+      "md": "`describe()` text columns ಬಿಟ್ಟುಬಿಡುತ್ತೆ. ಅವುಗಳಿಗೆ categories ಎಣಿಸಿ. ಕೊನೆಗೆ, gaps ಅನ್ನು ನೇರವಾಗಿ ಎಣಿಸಿ.\n\n```python\nimport pandas as pd\n\n# The QC lab's results for eight batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,102.2,91,\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\nprint(qc[\"drug\"].value_counts())\nprint(qc[\"drug\"].nunique())\nprint(qc.isna().sum())\n```\n```\nParacetamol    3\nMetformin      3\nAmoxicillin    2\nName: drug, dtype: int64\n3\nbatch          0\ndrug           0\nassay          0\ndissolution    1\nhardness       1\ndtype: int64\n```\n\n`value_counts()` column ನ ಪ್ರತಿ ಬೇರೆ value ಅನ್ನು ಅದು ಎಷ್ಟು ಸಲ ಬರುತ್ತೆ ಅನ್ನುವುದರ ಜೊತೆ ತೋರಿಸುತ್ತೆ: ಮೂರು Paracetamol batches, ಮೂರು Metformin, ಎರಡು Amoxicillin. Spelling ತಪ್ಪುಗಳನ್ನೂ ಹೀಗೇ ಹಿಡಿಯಬಹುದು — `Paracetamol` ಮತ್ತು `paracetamol` ಎರಡು ಬೇರೆ rows ಆಗಿ ಕಾಣುತ್ತವೆ. `nunique()` ಬೇರೆ values ನ ಸಂಖ್ಯೆಯನ್ನು ಮಾತ್ರ ಕೊಡುತ್ತೆ.\n\n`isna()` ಪ್ರತಿ missing cell ಅನ್ನು True ಮಾಡುತ್ತೆ, ಮತ್ತು `.sum()` ಅವನ್ನು ಪ್ರತಿ column ನಲ್ಲಿ ಎಣಿಸುತ್ತೆ: 4.1 ನಲ್ಲಿ ಬಳಸಿದ True ಅನ್ನು 1 ಅಂತ ಎಣಿಸುವ ಅದೇ trick. ಒಂದು dissolution result ಮತ್ತು ಒಂದು hardness result missing. Inspection **ಏನು** ತಪ್ಪಿದೆ ಅಂತ ಹೇಳುತ್ತೆ; ಅದರ ಜೊತೆ ಏನು ಮಾಡಬೇಕು ಅನ್ನುವುದು lesson 4.4.",
+      "callout": {
+        "title": "ಐದು lines ನ ಅಭ್ಯಾಸ",
+        "md": "ಪ್ರತಿ ಹೊಸ file ಓದಿದಾಗ: `head()`, `tail()`, `info()`, `describe()`, `isna().sum()`. ಒಂದು minute, ಮತ್ತು ಅದರ ಯಾವುದೇ number ನಂಬುವ ಮೊದಲು table ನ size, types, gaps ಮತ್ತು outliers ನಿಮಗೆ ಗೊತ್ತಾಗುತ್ತೆ."
+      }
+    }
+  ],
+  "walkthrough": {
+    "intro": "ಈ program QC lab ನ ಎಂಟು batches ನ results ಓದಿ ಅವನ್ನು inspect ಮಾಡುತ್ತೆ: size, ಮೊದಲ rows, ಪ್ರತಿ drug ನ ಎಷ್ಟು batches, ಮತ್ತು ಏನು missing.",
+    "keyTerms": [
+      {
+        "meaning": "ಮೊದಲ ಅಥವಾ ಕೊನೆಯ n rows (number ಕೊಡದಿದ್ದರೆ 5)."
+      },
+      {
+        "meaning": "ಪ್ರತಿ column ನ type: object (text), int64, float64."
+      },
+      {
+        "meaning": "Rows, columns, non-null counts ಮತ್ತು types ಒಂದೇ screen ನಲ್ಲಿ. ಇದು ತಾನೇ print ಮಾಡುತ್ತೆ."
+      },
+      {
+        "meaning": "ಪ್ರತಿ number column ನ count, mean, std, min, quartiles ಮತ್ತು max."
+      },
+      {
+        "meaning": "Column ನಲ್ಲಿ ಪ್ರತಿ ಬೇರೆ value ಎಷ್ಟು ಸಲ ಬರುತ್ತೆ."
+      },
+      {
+        "meaning": "ಪ್ರತಿ column ನಲ್ಲಿ missing values ಸಂಖ್ಯೆ."
+      }
+    ],
+    "steps": [
+      {
+        "say": "ಈ program QC results ನ ಎಂಟು batches ಓದಿ, ಏನನ್ನೂ calculate ಮಾಡುವ ಮೊದಲು ಅವನ್ನು inspect ಮಾಡುತ್ತೆ."
+      },
+      {
+        "say": "pandas, pd ಆಗಿ."
+      },
+      {
+        "say": "Triple quotes file ನ text ಅನ್ನು ಹಲವು lines ನಲ್ಲಿ ಇಡುತ್ತವೆ: ಒಂದು header ಮತ್ತು ಎಂಟು batches. B ನೂರ ಆರು ಅನ್ನು ಗಮನವಿಟ್ಟು ನೋಡಿ, ಅದಕ್ಕೆ dissolution result ಇಲ್ಲ, ಮತ್ತು B ನೂರ ಎಂಟಕ್ಕೆ hardness ಇಲ್ಲ."
+      },
+      {
+        "say": "ಈ ಎರಡು lines text ಅನ್ನು CSV file ಆಗಿ save ಮಾಡುತ್ತವೆ, lab ಅದನ್ನು ಕಳಿಸುವ ಬದಲಿಗೆ."
+      },
+      {
+        "say": "read csv ಅದನ್ನು q c ಅನ್ನುವ DataFrame ಗೆ load ಮಾಡುತ್ತೆ."
+      },
+      {
+        "say": "ಮೊದಲು, size: ಎಂಟು batches, ಐದು columns."
+      },
+      {
+        "say": "head ಮೂರು ಮೊದಲ ಮೂರು rows ತೋರಿಸುತ್ತೆ. Dissolution ತೊಂಬತ್ತೆರಡು point ಸೊನ್ನೆ ಆಗಿ print ಆಗುತ್ತೆ, ದಶಮಾಂಶ, file ನಲ್ಲಿ ಪೂರ್ಣ ಸಂಖ್ಯೆಗಳಿದ್ದರೂ. ಇದು column ನಲ್ಲಿ ಎಲ್ಲೋ gap ಇರುವುದರ ಗುರುತು."
+      },
+      {
+        "say": "value counts ಪ್ರತಿ drug ನ batches ಎಣಿಸುತ್ತೆ: ಮೂರು, ಮೂರು ಮತ್ತು ಎರಡು."
+      },
+      {
+        "say": "ಮತ್ತು is n a, ಕೂಡಿಸಿದಾಗ, ಪ್ರತಿ column ನ missing cells ಎಣಿಸುತ್ತೆ: ಒಂದು dissolution ಮತ್ತು ಒಂದು hardness result. ಯಾವುದೇ average ನಂಬುವ ಮೊದಲು ಏನು ಸರಿಪಡಿಸಬೇಕು ಅಂತ ಈಗ ನಿಮಗೆ ಗೊತ್ತು."
+      }
+    ]
+  },
+  "errors": {
+    "intro": "ಎರಡೂ errors DataFrame ನ ಎರಡು ರೀತಿಯ ವಿಷಯಗಳನ್ನು ಬೆರೆಸುವುದರಿಂದ ಬರುತ್ತವೆ: ನೀವು ಓದುವ values, ಮತ್ತು ನೀವು call ಮಾಡುವ methods.",
+    "examples": [
+      {
+        "title": "shape ಅನ್ನು method ತರಹ call ಮಾಡುವುದು",
+        "md": "`shape` table ಹತ್ತಿರ ಮೊದಲೇ ಇರುವ value — tuple `(3, 1)` — action ಅಲ್ಲ. Brackets `()` ಅಂದರೆ \"ಇದನ್ನು ಮಾಡು\", tuple ಅನ್ನು ಮಾಡಲು ಆಗಲ್ಲ. `qc.shape` ಬರೆಯಿರಿ. `columns` ಮತ್ತು `dtypes` ಗೂ ಇದೇ."
+      },
+      {
+        "title": "describe() ನ brackets ಮರೆಯುವುದು",
+        "md": "`describe` ಒಂದು method, ಹಾಗಾಗಿ ಮೊದಲು ಅದನ್ನು call ಮಾಡಬೇಕು: `qc.describe()` summary table ಮಾಡುತ್ತೆ, ಅದಾದ ಮೇಲೆಯೇ ಅದರಿಂದ column ತೆಗೆದುಕೊಳ್ಳಬಹುದು: `qc.describe()[\"assay\"]`."
+      }
+    ]
+  },
+  "mistakes": [
+    {
+      "mistake": "Brackets ಇಲ್ಲದೆ `print(qc.head)` ಬರೆಯುವುದು",
+      "see": "Error ಇಲ್ಲ, ಆದರೆ rows ಬದಲು `<bound method NDFrame.head` ಇಂದ ಶುರುವಾಗುವ ಉದ್ದದ line",
+      "fix": "`head` ಒಂದು method: ಅದನ್ನು call ಮಾಡಿ, `qc.head()`. Brackets ಇಲ್ಲದೆ method ಅನ್ನೇ print ಮಾಡಿದಿರಿ."
+    },
+    {
+      "mistake": "`describe()` ನ `count` ಅನ್ನು batches ಸಂಖ್ಯೆ ಅಂತ ಓದುವುದು",
+      "see": "Error ಇಲ್ಲ, ಆದರೆ 8 batches ಇದ್ದರೂ 7 ಅಂತ report ಮಾಡುತ್ತೀರಿ",
+      "fix": "`count` **ತುಂಬಿದ** values ಅನ್ನು ಮಾತ್ರ ಎಣಿಸುತ್ತೆ. Rows ಸಂಖ್ಯೆ `len(qc)` ಅಥವಾ `qc.shape[0]`; ವ್ಯತ್ಯಾಸವೇ missing values."
+    },
+    {
+      "mistake": "Batches ಅನ್ನು mean ಒಂದರಿಂದಲೇ ತೀರ್ಮಾನಿಸುವುದು",
+      "see": "Error ಇಲ್ಲ, ಆದರೆ fail batch ಒಳ್ಳೆಯ average ಹಿಂದೆ ಅಡಗುತ್ತೆ",
+      "fix": "`describe()` ನ `min` ಮತ್ತು `max` ಅನ್ನು ನಿಮ್ಮ limits ಜೊತೆ ಹೋಲಿಸಿ. 99.7% ನ mean 94.1% batch ಬಗ್ಗೆ ಏನೂ ಹೇಳಲ್ಲ."
+    },
+    {
+      "mistake": "Numbers column numbers ಆಗಿಯೇ ಓದಲಾಗಿದೆ ಅಂತ ನಂಬುವುದು",
+      "see": "ಈಗ error ಇಲ್ಲ; ನಂತರ mean fail ಆಗುತ್ತೆ, ಅಥವಾ 100, 95 ಕ್ಕಿಂತ ಮೊದಲು sort ಆಗುತ್ತೆ",
+      "fix": "ಓದಿದ ತಕ್ಷಣ `dtypes` check ಮಾಡಿ. `object` ತೋರಿಸುವ number column ನಲ್ಲಿ ಎಲ್ಲೋ text ಇದೆ; 4.4 ಅದನ್ನು ಸ್ವಚ್ಛ ಮಾಡುವುದು ಹೇಗೆ ಅಂತ ತೋರಿಸುತ್ತೆ."
+    }
+  ],
+  "tasks": [
+    {
+      "title": "ಮೇಲೆ ಮತ್ತು ಕೆಳಗೆ",
+      "md": "QC file ನಿಮಗಾಗಿ `qc` ಗೆ ಓದಲಾಗಿದೆ. ಅದರ **ಮೊದಲ 2 rows** print ಮಾಡಿ, ನಂತರ ಅದರ **ಕೊನೆಯ row**. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "head ಮತ್ತು tail ನಿಮಗೆ ಬೇಕಾದ rows ಸಂಖ್ಯೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತವೆ.",
+        "print(qc.head(2)) ಮತ್ತು print(qc.tail(1))"
+      ]
+    },
+    {
+      "title": "Size ಮತ್ತು types",
+      "md": "Table ನ **shape** print ಮಾಡಿ, ನಂತರ **ಪ್ರತಿ column ನ type**. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "shape ಮತ್ತು dtypes values, methods ಅಲ್ಲ: ಅವುಗಳ ನಂತರ brackets ಇಲ್ಲ.",
+        "print(qc.shape) ಮತ್ತು print(qc.dtypes)"
+      ]
+    },
+    {
+      "title": "Assay ನ summary",
+      "md": "**assay** column ಒಂದರ **describe()** summary ಅನ್ನು **2** decimals ಗೆ round ಮಾಡಿ print ಮಾಡಿ. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "ಮೊದಲು column ತೆಗೆದುಕೊಳ್ಳಿ, qc[\"assay\"], ನಂತರ ಅದರ ಮೇಲೆ describe() call ಮಾಡಿ.",
+        "print(qc[\"assay\"].describe().round(2))"
+      ],
+      "solutionNote": "Mean, 99.71, 95 ರಿಂದ 105 ಒಳಗಿದೆ. Min, 94.10, ಇಲ್ಲ. describe() ನ ಒಂದು line fail ಆಗುವ batch ಅನ್ನು ಈಗಾಗಲೇ ಹುಡುಕಿದೆ."
+    },
+    {
+      "title": "ಎಷ್ಟು drugs, ಮತ್ತು ಏನು missing",
+      "md": "File ನಲ್ಲಿ ಎಷ್ಟು **ಬೇರೆ drugs** ಇವೆ ಅಂತ print ಮಾಡಿ, ನಂತರ **ಪ್ರತಿ column ನ missing values** ಸಂಖ್ಯೆ. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "nunique() column ನ ಬೇರೆ values ಎಣಿಸುತ್ತೆ.",
+        "print(qc[\"drug\"].nunique()) ಮತ್ತು print(qc.isna().sum())"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Number ಕೊಡದಿದ್ದಾಗ `qc.head()` ಏನು ತೋರಿಸುತ್ತೆ?",
+      "why": "head() default ಆಗಿ 5 rows ತೋರಿಸುತ್ತೆ. head(3) 3 ತೋರಿಸುತ್ತೆ."
+    },
+    {
+      "q": "File ನಲ್ಲಿ ಒಂದು column ನಲ್ಲಿ ಪೂರ್ಣ ಸಂಖ್ಯೆಗಳು ಮಾತ್ರ ಇವೆ, ಆದರೆ `dtypes` `float64` ಅನ್ನುತ್ತೆ. ಹೆಚ್ಚು ಸಾಧ್ಯತೆಯ ಕಾರಣ ಏನು?",
+      "why": "NaN ಒಂದು float, ಹಾಗಾಗಿ ಒಂದು gap ಪೂರ್ಣ ಸಂಖ್ಯೆಗಳ column ಅನ್ನು float64 ಮಾಡುತ್ತೆ."
+    },
+    {
+      "q": "`qc.info()` ನಲ್ಲಿ dissolution column `7 non-null` ತೋರಿಸುತ್ತೆ ಮತ್ತು table ನಲ್ಲಿ 8 rows ಇವೆ. ಇದು ಏನು ಹೇಳುತ್ತೆ?",
+      "why": "Non-null ಅಂದರೆ ತುಂಬಿದ. 8 ರಲ್ಲಿ 7 ತುಂಬಿದೆ ಅಂದರೆ ಒಂದು value missing."
+    },
+    {
+      "q": "`describe()` assay mean 99.7 ಮತ್ತು min 94.1 ತೋರಿಸುತ್ತೆ. Limit 95 ರಿಂದ 105. ನಿಮ್ಮ ತೀರ್ಮಾನ ಏನು?",
+      "why": "Mean failure ಅನ್ನು ಅಡಗಿಸಬಹುದು. Limits ಜೊತೆ ಹೋಲಿಸಬೇಕಾದದ್ದು min ಮತ್ತು max."
+    },
+    {
+      "q": "ಪ್ರತಿ drug ನ ಎಷ್ಟು batches ಇವೆ ಅಂತ ಯಾವ method ಹೇಳುತ್ತೆ?",
+      "why": "value_counts() ಪ್ರತಿ ಬೇರೆ value ಅನ್ನು ಅದು ಎಷ್ಟು ಸಲ ಬರುತ್ತೆ ಅನ್ನುವುದರ ಜೊತೆ ತೋರಿಸುತ್ತೆ."
+    },
+    {
+      "q": "`print(qc.shape())` error ಕೊಡುತ್ತೆ. ಯಾಕೆ?",
+      "why": "shape, columns ಮತ್ತು dtypes values; head(), info() ಮತ್ತು describe() methods."
+    }
+  ],
+  "exam": {
+    "note": "Practice ಗಾಗಿ important questions. University ಯ ನಿಜವಾದ questions ಬೇರೆ ಇರಬಹುದು."
+  },
+  "mindmap": {
+    "label": "Lesson 4.3 · Data inspect ಮಾಡುವುದು",
+    "children": [
+      {
+        "label": "ನೋಡಿ",
+        "children": [
+          {
+            "label": "head() ಮೊದಲ 5"
+          },
+          {
+            "label": "tail() ಕೊನೆಯ 5"
+          },
+          {
+            "label": "ಎಲ್ಲಾ ಎಂದೂ print ಬೇಡ"
+          }
+        ]
+      },
+      {
+        "label": "Structure",
+        "children": [
+          {
+            "label": "shape = (rows, cols)"
+          },
+          {
+            "label": "columns = ಹೆಸರುಗಳು"
+          },
+          {
+            "label": "dtypes: object = text"
+          }
+        ]
+      },
+      {
+        "label": "info()",
+        "children": [
+          {
+            "label": "Non-null count"
+          },
+          {
+            "label": "Rows ಗಿಂತ ಕಡಿಮೆ = gaps"
+          },
+          {
+            "label": "ತಾನೇ print ಮಾಡುತ್ತೆ"
+          }
+        ]
+      },
+      {
+        "label": "describe()",
+        "children": [
+          {
+            "label": "count, mean, std"
+          },
+          {
+            "label": "min / max vs limits"
+          },
+          {
+            "label": "Number columns ಮಾತ್ರ"
+          }
+        ]
+      },
+      {
+        "label": "ಎಣಿಸಿ",
+        "children": [
+          {
+            "label": "value_counts()"
+          },
+          {
+            "label": "nunique()"
+          },
+          {
+            "label": "isna().sum()"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "ಏನನ್ನಾದರೂ calculate ಮಾಡುವ **ಮೊದಲು** table inspect ಮಾಡಿ: problems data ನಲ್ಲಿ ಅಡಗಿರುತ್ತವೆ, code ನಲ್ಲಿ ಅಲ್ಲ.",
+    "`head()` ಮತ್ತು `tail()` ಮೊದಲ ಮತ್ತು ಕೊನೆಯ rows ತೋರಿಸುತ್ತವೆ; `shape`, `columns` ಮತ್ತು `dtypes` size, ಹೆಸರುಗಳು ಮತ್ತು types ಕೊಡುತ್ತವೆ (`object` ಅಂದರೆ text).",
+    "`info()` ಪ್ರತಿ column ನ non-null count ಮತ್ತು type ತೋರಿಸುತ್ತೆ; rows ಗಿಂತ ಕಡಿಮೆ non-null ಅಂದರೆ **missing values**.",
+    "`describe()` count, mean, std, min, quartiles ಮತ್ತು max ಕೊಡುತ್ತೆ; **min ಮತ್ತು max** ಅನ್ನು ನಿಮ್ಮ limits ಜೊತೆ ಹೋಲಿಸಿ, ಯಾಕೆಂದರೆ ಒಳ್ಳೆಯ mean fail batch ಅನ್ನು ಅಡಗಿಸಬಹುದು.",
+    "`value_counts()` categories ಎಣಿಸುತ್ತೆ, `nunique()` ಬೇರೆ values ಎಣಿಸುತ್ತೆ, ಮತ್ತು `isna().sum()` ಪ್ರತಿ column ನ gaps ಎಣಿಸುತ್ತೆ."
+  ],
+  "animations": [
+    {
+      "steps": [
+        {
+          "say": "QC lab ಇಂದ ಹೊಸ file ಬಂದಿದೆ. ಏನನ್ನೂ calculate ಮಾಡುವ ಮೊದಲು, ಅದಕ್ಕೆ ಐದು ಪ್ರಶ್ನೆ ಕೇಳಿ."
+        },
+        {
+          "say": "ಒಂದು: ಅದು ಹೇಗೆ ಕಾಣುತ್ತೆ? head ಮೊದಲ rows ತೋರಿಸುತ್ತೆ, columns ಅರ್ಥವಾಗುತ್ತವೆಯೇ ಅಂತ ನೀವು check ಮಾಡುತ್ತೀರಿ."
+        },
+        {
+          "say": "ಎರಡು: ಅದು ಎಷ್ಟು ದೊಡ್ಡದು? shape ಎಂಟು batches ಮತ್ತು ಐದು columns ಅನ್ನುತ್ತೆ."
+        },
+        {
+          "say": "ಮೂರು: numbers ಅಥವಾ text? dtypes dissolution ಅನ್ನು ದಶಮಾಂಶ type ಆಗಿ ತೋರಿಸುತ್ತೆ, file ನಲ್ಲಿ ಪೂರ್ಣ ಸಂಖ್ಯೆಗಳಿದ್ದರೂ. ಅದರಲ್ಲಿ ಏನೋ missing."
+        },
+        {
+          "say": "ನಾಲ್ಕು: limits ಒಳಗಿದೆಯೇ? describe ಒಳ್ಳೆಯ mean assay ತೋರಿಸುತ್ತೆ, ಆದರೆ minimum ತೊಂಬತ್ತನಾಲ್ಕು point ಒಂದು, ತೊಂಬತ್ತೈದಕ್ಕಿಂತ ಕಡಿಮೆ."
+        },
+        {
+          "say": "ಐದು: ಏನು missing? B ನೂರ ಆರಕ್ಕೆ dissolution result ಇಲ್ಲ, ಮತ್ತು B ನೂರ ಎಂಟಕ್ಕೆ hardness ಇಲ್ಲ. ಯಾವುದೇ number ನಂಬುವ ಮೊದಲು ಏನು ಸರಿಪಡಿಸಬೇಕು ಅಂತ ಈಗ ನಿಮಗೆ ಗೊತ್ತು."
+        }
+      ]
+    }
+  ],
+  "translatedSections": [
+    "hook",
+    "learn",
+    "explanation",
+    "walkthrough",
+    "errors",
+    "mistakes",
+    "tasks",
+    "quiz",
+    "exam",
+    "mindmap",
+    "summary",
+    "animations",
+    "glossary"
+  ],
+  "glossary": [
+    {
+      "meaning": "DataFrame ನ ಮೊದಲ ಅಥವಾ ಕೊನೆಯ rows ತೋರಿಸುವ methods: number ಕೊಡದಿದ್ದರೆ 5."
+    },
+    {
+      "meaning": "Column ನ values ನ type: object (text), int64 (ಪೂರ್ಣ ಸಂಖ್ಯೆಗಳು) ಅಥವಾ float64 (ದಶಮಾಂಶ)."
+    },
+    {
+      "meaning": "DataFrame ನ rows, ಮತ್ತು ಪ್ರತಿ column ನ ಹೆಸರು, non-null count ಮತ್ತು type ಅನ್ನು ಒಂದೇ screen ನಲ್ಲಿ print ಮಾಡುತ್ತೆ."
+    },
+    {
+      "meaning": "ಪ್ರತಿ number column ನ count, mean, standard deviation, min, quartiles ಮತ್ತು max ಕೊಡುತ್ತೆ."
+    },
+    {
+      "meaning": "Column ನಲ್ಲಿ ಪ್ರತಿ ಬೇರೆ value ಎಷ್ಟು ಸಲ ಬರುತ್ತೆ ಅಂತ ಎಣಿಸುತ್ತೆ, ಪ್ರತಿ drug ನ batches ತರಹ."
+    },
+    {
+      "meaning": "\"Not a Number\": pandas missing value ಅನ್ನು ಹೀಗೆ ಗುರುತಿಸುತ್ತೆ, file ನ ಖಾಲಿ cell ತರಹ."
+    }
+  ]
+}

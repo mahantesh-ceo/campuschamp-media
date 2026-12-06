@@ -171,7 +171,7 @@
         "code": "import pandas as pd\n\nregister = pd.read_csv(\"Stock.csv\")",
         "output": "FileNotFoundError: [Errno 2] No such file or directory: 'Stock.csv'",
         "errorLine": 3,
-        "md": "The file is `stock.csv`, with a small s. File names are matched exactly, like labels. Check the spelling and the extension, and remember that the name is looked up in the folder your program runs from."
+        "md": "The file is `stock.csv`, with a small s. File names are matched exactly, like labels. Check the spelling and the extension, and remember that the name is looked up in the folder your program runs from. (In Champ Lab the message says `[Errno 44]` instead of `[Errno 2]`, because Python there runs inside your browser; the meaning is the same.)"
       },
       {
         "title": "A column in usecols that the file does not have",

@@ -108,7 +108,7 @@
     "examples": [
       {
         "title": "ऐसा file name जो है ही नहीं",
-        "md": "File `stock.csv` है, छोटे s के साथ। File names labels की तरह बिल्कुल match होते हैं। Spelling और extension check कीजिए, और याद रखिए कि नाम उस folder में ढूँढा जाता है जहाँ से आपका program चलता है।"
+        "md": "File `stock.csv` है, छोटे s के साथ। File names labels की तरह बिल्कुल match होते हैं। Spelling और extension check कीजिए, और याद रखिए कि नाम उस folder में ढूँढा जाता है जहाँ से आपका program चलता है। (Champ Lab में message `[Errno 2]` की जगह `[Errno 44]` कहता है, क्योंकि वहाँ Python आपके browser के अंदर चलता है; मतलब वही है।)"
       },
       {
         "title": "usecols में ऐसा column जो file में नहीं",

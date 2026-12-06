@@ -108,7 +108,7 @@
     "examples": [
       {
         "title": "ಇಲ್ಲದ file ಹೆಸರು",
-        "md": "File `stock.csv`, ಸಣ್ಣ s ಜೊತೆ. File ಹೆಸರುಗಳು labels ತರಹ ನಿಖರವಾಗಿ match ಆಗಬೇಕು. Spelling ಮತ್ತು extension check ಮಾಡಿ, ಮತ್ತು ನಿಮ್ಮ program ಓಡುವ folder ನಲ್ಲಿ ಹೆಸರನ್ನು ಹುಡುಕಲಾಗುತ್ತೆ ಅಂತ ನೆನಪಿಡಿ."
+        "md": "File `stock.csv`, ಸಣ್ಣ s ಜೊತೆ. File ಹೆಸರುಗಳು labels ತರಹ ನಿಖರವಾಗಿ match ಆಗಬೇಕು. Spelling ಮತ್ತು extension check ಮಾಡಿ, ಮತ್ತು ನಿಮ್ಮ program ಓಡುವ folder ನಲ್ಲಿ ಹೆಸರನ್ನು ಹುಡುಕಲಾಗುತ್ತೆ ಅಂತ ನೆನಪಿಡಿ. (Champ Lab ನಲ್ಲಿ message `[Errno 2]` ಬದಲು `[Errno 44]` ಅನ್ನುತ್ತೆ, ಯಾಕೆಂದರೆ ಅಲ್ಲಿ Python ನಿಮ್ಮ browser ಒಳಗೆ ಓಡುತ್ತೆ; ಅರ್ಥ ಅದೇ.)"
       },
       {
         "title": "File ನಲ್ಲಿ ಇಲ್ಲದ column usecols ನಲ್ಲಿ",

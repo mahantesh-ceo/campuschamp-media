@@ -706,6 +706,32 @@ G = {
             "hi": "वह library जिससे pandas .xlsx Excel files पढ़ता और लिखता है। एक बार pip install openpyxl से install कीजिए।",
             "kn": ".xlsx Excel files ಓದಲು ಮತ್ತು ಬರೆಯಲು pandas ಬಳಸುವ library. ಒಮ್ಮೆ pip install openpyxl ಇಂದ install ಮಾಡಿ."}),
     ],
+    "4-3": [
+        ("head() and tail()", {
+            "en": "Methods that show the first or last rows of a DataFrame: 5 unless you give a number.",
+            "hi": "DataFrame की पहली या आखिरी rows दिखाने वाले methods: number न दें तो 5।",
+            "kn": "DataFrame ನ ಮೊದಲ ಅಥವಾ ಕೊನೆಯ rows ತೋರಿಸುವ methods: number ಕೊಡದಿದ್ದರೆ 5."}),
+        ("dtype", {
+            "en": "The type of the values in a column: object (text), int64 (whole numbers) or float64 (decimals).",
+            "hi": "Column की values का type: object (text), int64 (पूर्ण संख्याएँ) या float64 (दशमलव)।",
+            "kn": "Column ನ values ನ type: object (text), int64 (ಪೂರ್ಣ ಸಂಖ್ಯೆಗಳು) ಅಥವಾ float64 (ದಶಮಾಂಶ)."}),
+        ("info()", {
+            "en": "Prints a DataFrame's rows, and every column's name, non-null count and type, on one screen.",
+            "hi": "DataFrame की rows, और हर column का नाम, non-null count और type, एक screen पर print करता है।",
+            "kn": "DataFrame ನ rows, ಮತ್ತು ಪ್ರತಿ column ನ ಹೆಸರು, non-null count ಮತ್ತು type ಅನ್ನು ಒಂದೇ screen ನಲ್ಲಿ print ಮಾಡುತ್ತೆ."}),
+        ("describe()", {
+            "en": "Gives count, mean, standard deviation, min, quartiles and max for every number column.",
+            "hi": "हर number column का count, mean, standard deviation, min, quartiles और max देता है।",
+            "kn": "ಪ್ರತಿ number column ನ count, mean, standard deviation, min, quartiles ಮತ್ತು max ಕೊಡುತ್ತೆ."}),
+        ("value_counts()", {
+            "en": "Counts how many times each different value appears in a column, like batches per drug.",
+            "hi": "गिनता है कि column में हर अलग value कितनी बार आती है, जैसे हर drug के batches।",
+            "kn": "Column ನಲ್ಲಿ ಪ್ರತಿ ಬೇರೆ value ಎಷ್ಟು ಸಲ ಬರುತ್ತೆ ಅಂತ ಎಣಿಸುತ್ತೆ, ಪ್ರತಿ drug ನ batches ತರಹ."}),
+        ("NaN", {
+            "en": "\"Not a Number\": how pandas marks a missing value, such as an empty cell in the file.",
+            "hi": "\"Not a Number\": pandas missing value को ऐसे दिखाता है, जैसे file का खाली cell।",
+            "kn": "\"Not a Number\": pandas missing value ಅನ್ನು ಹೀಗೆ ಗುರುತಿಸುತ್ತೆ, file ನ ಖಾಲಿ cell ತರಹ."}),
+    ],
 }
 
 

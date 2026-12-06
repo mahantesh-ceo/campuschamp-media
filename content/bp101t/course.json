@@ -260,8 +260,11 @@
         {
           "id": "4-3",
           "title": "Inspecting data",
-          "available": false,
-          "translations": []
+          "available": true,
+          "translations": [
+            "hi",
+            "kn"
+          ]
         },
         {
           "id": "4-4",
