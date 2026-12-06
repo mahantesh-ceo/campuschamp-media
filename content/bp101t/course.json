@@ -269,8 +269,11 @@
         {
           "id": "4-4",
           "title": "Cleaning data and missing values",
-          "available": false,
-          "translations": []
+          "available": true,
+          "translations": [
+            "hi",
+            "kn"
+          ]
         },
         {
           "id": "4-5",

@@ -1,0 +1,167 @@
+{
+  "course": "bp101t",
+  "lesson": "4-4",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "en",
+      "tts": [
+        "This program takes the QC lab's untidy file, fixes it one problem per line, and saves a clean copy.",
+        "The file's text: nine rows, with a duplicate B one oh four, two untidy drug names, the word pending, and two empty cells. Lines fifteen to eighteen save it and read it into q c.",
+        "First the names. str dot strip removes the stray spaces, str dot title capitalises each word, and the result goes back into the drug column.",
+        "to numeric with errors coerce makes dissolution a number column. The word pending becomes NaN.",
+        "drop duplicates removes the second B one oh four. The names were tidied first, so a copy spelt differently could not have slipped through.",
+        "Eight batches, each counted once.",
+        "value counts now finds three drugs, not five: four Paracetamol, three Metformin, one Amoxicillin.",
+        "Two dissolution results and one hardness result are missing. Cleaning does not make them appear; it makes them visible.",
+        "dropna with subset dissolution keeps the six batches that have a dissolution result, and nothing else is lost.",
+        "Six batches tested, with a mean dissolution of eighty five point six seven percent.",
+        "Finally, to csv saves the clean table under a new name. The raw file stays exactly as the lab sent it."
+      ],
+      "display": [
+        "This program takes the QC lab's untidy file, fixes it one problem per line, and saves a clean copy.",
+        "The file's text: nine rows, with a duplicate B one oh four, two untidy drug names, the word pending, and two empty cells. Lines fifteen to eighteen save it and read it into q c.",
+        "First the names. str dot strip removes the stray spaces, str dot title capitalises each word, and the result goes back into the drug column.",
+        "to numeric with errors coerce makes dissolution a number column. The word pending becomes NaN.",
+        "drop duplicates removes the second B one oh four. The names were tidied first, so a copy spelt differently could not have slipped through.",
+        "Eight batches, each counted once.",
+        "value counts now finds three drugs, not five: four Paracetamol, three Metformin, one Amoxicillin.",
+        "Two dissolution results and one hardness result are missing. Cleaning does not make them appear; it makes them visible.",
+        "dropna with subset dissolution keeps the six batches that have a dissolution result, and nothing else is lost.",
+        "Six batches tested, with a mean dissolution of eighty five point six seven percent.",
+        "Finally, to csv saves the clean table under a new name. The raw file stays exactly as the lab sent it."
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "hi",
+      "tts": [
+        "यह program QC lab की बिखरी file लेता है, हर line में एक problem ठीक करता है, और एक साफ़ copy save करता है।",
+        "File का text: नौ rows, जिनमें दोहराया B एक सौ चार, दो बिखरे drug names, शब्द pending, और दो खाली cells। Lines पंद्रह से अठारह उसे save करके q c में पढ़ती हैं।",
+        "पहले नाम। str dot strip भटके spaces हटाता है, str dot title हर शब्द capital करता है, और नतीजा वापस drug column में जाता है।",
+        "to numeric, errors coerce के साथ, dissolution को number column बनाता है। शब्द pending NaN बन जाता है।",
+        "drop duplicates दूसरा B एक सौ चार हटाता है। नाम पहले साफ़ हो चुके थे, इसलिए अलग spelling वाली copy भी बच नहीं सकती थी।",
+        "आठ batches, हर एक एक बार गिना हुआ।",
+        "value counts अब पाँच नहीं, तीन drugs पाता है: चार Paracetamol, तीन Metformin, एक Amoxicillin।",
+        "दो dissolution results और एक hardness result missing हैं। Cleaning उन्हें पैदा नहीं करता; उन्हें दिखाई देने लायक बनाता है।",
+        "dropna, subset dissolution के साथ, उन छह batches को रखता है जिनका dissolution result है, और कुछ और नहीं खोता।",
+        "छह batches tested, और mean dissolution पचासी point छह सात percent।",
+        "आखिर में, to csv साफ़ table को नए नाम से save करता है। Raw file ठीक वैसी ही रहती है जैसी lab ने भेजी।"
+      ],
+      "display": [
+        "यह program QC lab की बिखरी file लेता है, हर line में एक problem ठीक करता है, और एक साफ़ copy save करता है।",
+        "File का text: नौ rows, जिनमें दोहराया B एक सौ चार, दो बिखरे drug names, शब्द pending, और दो खाली cells। Lines पंद्रह से अठारह उसे save करके q c में पढ़ती हैं।",
+        "पहले नाम। str dot strip भटके spaces हटाता है, str dot title हर शब्द capital करता है, और नतीजा वापस drug column में जाता है।",
+        "to numeric, errors coerce के साथ, dissolution को number column बनाता है। शब्द pending NaN बन जाता है।",
+        "drop duplicates दूसरा B एक सौ चार हटाता है। नाम पहले साफ़ हो चुके थे, इसलिए अलग spelling वाली copy भी बच नहीं सकती थी।",
+        "आठ batches, हर एक एक बार गिना हुआ।",
+        "value counts अब पाँच नहीं, तीन drugs पाता है: चार Paracetamol, तीन Metformin, एक Amoxicillin।",
+        "दो dissolution results और एक hardness result missing हैं। Cleaning उन्हें पैदा नहीं करता; उन्हें दिखाई देने लायक बनाता है।",
+        "dropna, subset dissolution के साथ, उन छह batches को रखता है जिनका dissolution result है, और कुछ और नहीं खोता।",
+        "छह batches tested, और mean dissolution पचासी point छह सात percent।",
+        "आखिर में, to csv साफ़ table को नए नाम से save करता है। Raw file ठीक वैसी ही रहती है जैसी lab ने भेजी।"
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "kn",
+      "tts": [
+        "ಈ program QC lab ನ ಅಸ್ತವ್ಯಸ್ತ file ತೆಗೆದುಕೊಂಡು, ಪ್ರತಿ line ನಲ್ಲಿ ಒಂದು problem ಸರಿಪಡಿಸಿ, ಸ್ವಚ್ಛ copy save ಮಾಡುತ್ತೆ.",
+        "File ನ text: ಒಂಬತ್ತು rows, ಅದರಲ್ಲಿ ಪುನರಾವರ್ತಿತ B ನೂರ ನಾಲ್ಕು, ಎರಡು ಅಸ್ತವ್ಯಸ್ತ drug names, pending ಪದ, ಮತ್ತು ಎರಡು ಖಾಲಿ cells. ಹದಿನೈದರಿಂದ ಹದಿನೆಂಟರವರೆಗಿನ lines ಅದನ್ನು save ಮಾಡಿ q c ಗೆ ಓದುತ್ತವೆ.",
+        "ಮೊದಲು ಹೆಸರುಗಳು. str dot strip ದಾರಿತಪ್ಪಿದ spaces ತೆಗೆಯುತ್ತೆ, str dot title ಪ್ರತಿ ಪದ capital ಮಾಡುತ್ತೆ, ಫಲಿತಾಂಶ ಮತ್ತೆ drug column ಗೆ ಹೋಗುತ್ತೆ.",
+        "to numeric, errors coerce ಜೊತೆ, dissolution ಅನ್ನು number column ಮಾಡುತ್ತೆ. pending ಪದ NaN ಆಗುತ್ತೆ.",
+        "drop duplicates ಎರಡನೇ B ನೂರ ನಾಲ್ಕು ತೆಗೆಯುತ್ತೆ. ಹೆಸರುಗಳು ಮೊದಲೇ ಸ್ವಚ್ಛವಾಗಿದ್ದವು, ಹಾಗಾಗಿ ಬೇರೆ spelling ನ copy ಕೂಡ ತಪ್ಪಿಸಿಕೊಳ್ಳಲು ಆಗುತ್ತಿರಲಿಲ್ಲ.",
+        "ಎಂಟು batches, ಪ್ರತಿಯೊಂದೂ ಒಮ್ಮೆ ಎಣಿಕೆ.",
+        "value counts ಈಗ ಐದಲ್ಲ, ಮೂರು drugs ಕಾಣುತ್ತೆ: ನಾಲ್ಕು Paracetamol, ಮೂರು Metformin, ಒಂದು Amoxicillin.",
+        "ಎರಡು dissolution results ಮತ್ತು ಒಂದು hardness result missing. Cleaning ಅವನ್ನು ಸೃಷ್ಟಿಸಲ್ಲ; ಅವು ಕಾಣುವ ಹಾಗೆ ಮಾಡುತ್ತೆ.",
+        "dropna, subset dissolution ಜೊತೆ, dissolution result ಇರುವ ಆರು batches ಉಳಿಸುತ್ತೆ, ಬೇರೇನೂ ಕಳೆಯಲ್ಲ.",
+        "ಆರು batches tested, mean dissolution ಎಂಬತ್ತೈದು point ಆರು ಏಳು percent.",
+        "ಕೊನೆಗೆ, to csv ಸ್ವಚ್ಛ table ಅನ್ನು ಹೊಸ ಹೆಸರಿನಲ್ಲಿ save ಮಾಡುತ್ತೆ. Raw file lab ಕಳಿಸಿದ ಹಾಗೇ ಇರುತ್ತೆ."
+      ],
+      "display": [
+        "ಈ program QC lab ನ ಅಸ್ತವ್ಯಸ್ತ file ತೆಗೆದುಕೊಂಡು, ಪ್ರತಿ line ನಲ್ಲಿ ಒಂದು problem ಸರಿಪಡಿಸಿ, ಸ್ವಚ್ಛ copy save ಮಾಡುತ್ತೆ.",
+        "File ನ text: ಒಂಬತ್ತು rows, ಅದರಲ್ಲಿ ಪುನರಾವರ್ತಿತ B ನೂರ ನಾಲ್ಕು, ಎರಡು ಅಸ್ತವ್ಯಸ್ತ drug names, pending ಪದ, ಮತ್ತು ಎರಡು ಖಾಲಿ cells. ಹದಿನೈದರಿಂದ ಹದಿನೆಂಟರವರೆಗಿನ lines ಅದನ್ನು save ಮಾಡಿ q c ಗೆ ಓದುತ್ತವೆ.",
+        "ಮೊದಲು ಹೆಸರುಗಳು. str dot strip ದಾರಿತಪ್ಪಿದ spaces ತೆಗೆಯುತ್ತೆ, str dot title ಪ್ರತಿ ಪದ capital ಮಾಡುತ್ತೆ, ಫಲಿತಾಂಶ ಮತ್ತೆ drug column ಗೆ ಹೋಗುತ್ತೆ.",
+        "to numeric, errors coerce ಜೊತೆ, dissolution ಅನ್ನು number column ಮಾಡುತ್ತೆ. pending ಪದ NaN ಆಗುತ್ತೆ.",
+        "drop duplicates ಎರಡನೇ B ನೂರ ನಾಲ್ಕು ತೆಗೆಯುತ್ತೆ. ಹೆಸರುಗಳು ಮೊದಲೇ ಸ್ವಚ್ಛವಾಗಿದ್ದವು, ಹಾಗಾಗಿ ಬೇರೆ spelling ನ copy ಕೂಡ ತಪ್ಪಿಸಿಕೊಳ್ಳಲು ಆಗುತ್ತಿರಲಿಲ್ಲ.",
+        "ಎಂಟು batches, ಪ್ರತಿಯೊಂದೂ ಒಮ್ಮೆ ಎಣಿಕೆ.",
+        "value counts ಈಗ ಐದಲ್ಲ, ಮೂರು drugs ಕಾಣುತ್ತೆ: ನಾಲ್ಕು Paracetamol, ಮೂರು Metformin, ಒಂದು Amoxicillin.",
+        "ಎರಡು dissolution results ಮತ್ತು ಒಂದು hardness result missing. Cleaning ಅವನ್ನು ಸೃಷ್ಟಿಸಲ್ಲ; ಅವು ಕಾಣುವ ಹಾಗೆ ಮಾಡುತ್ತೆ.",
+        "dropna, subset dissolution ಜೊತೆ, dissolution result ಇರುವ ಆರು batches ಉಳಿಸುತ್ತೆ, ಬೇರೇನೂ ಕಳೆಯಲ್ಲ.",
+        "ಆರು batches tested, mean dissolution ಎಂಬತ್ತೈದು point ಆರು ಏಳು percent.",
+        "ಕೊನೆಗೆ, to csv ಸ್ವಚ್ಛ table ಅನ್ನು ಹೊಸ ಹೆಸರಿನಲ್ಲಿ save ಮಾಡುತ್ತೆ. Raw file lab ಕಳಿಸಿದ ಹಾಗೇ ಇರುತ್ತೆ."
+      ]
+    },
+    {
+      "id": "anim-clean",
+      "prefix": "anim-clean-",
+      "lang": "en",
+      "tts": [
+        "Inspection found four problems in the QC file. Clean them one at a time, each with one line of code.",
+        "First the names. strip removes the space after Metformin, and title gives paracetamol its capital P. Now each drug has one spelling.",
+        "Next, the word pending in a number column. to numeric with errors coerce turns it into NaN, and dissolution becomes a number column.",
+        "B one oh four was typed twice. drop duplicates keeps the first copy, so the batch is counted once.",
+        "Last, the gaps. dropna with a subset leaves out only the batches missing a result. fillna puts in an estimate, but only in a copy for analysis, never in a record.",
+        "The table can now be trusted. Save it under a new name, and keep the raw file exactly as it came."
+      ],
+      "display": [
+        "Inspection found four problems in the QC file. Clean them one at a time, each with one line of code.",
+        "First the names. strip removes the space after Metformin, and title gives paracetamol its capital P. Now each drug has one spelling.",
+        "Next, the word pending in a number column. to numeric with errors coerce turns it into NaN, and dissolution becomes a number column.",
+        "B one oh four was typed twice. drop duplicates keeps the first copy, so the batch is counted once.",
+        "Last, the gaps. dropna with a subset leaves out only the batches missing a result. fillna puts in an estimate, but only in a copy for analysis, never in a record.",
+        "The table can now be trusted. Save it under a new name, and keep the raw file exactly as it came."
+      ]
+    },
+    {
+      "id": "anim-clean",
+      "prefix": "anim-clean-",
+      "lang": "hi",
+      "tts": [
+        "Inspection ने QC file में चार problems पाईं। उन्हें एक-एक करके साफ़ कीजिए, हर एक code की एक line से।",
+        "पहले नाम। strip Metformin के बाद का space हटाता है, और title paracetamol को capital P देता है। अब हर drug की एक spelling है।",
+        "अगला, number column में शब्द pending। to numeric, errors coerce के साथ, उसे NaN बनाता है, और dissolution number column बन जाता है।",
+        "B एक सौ चार दो बार type हुआ था। drop duplicates पहली copy रखता है, इसलिए batch एक बार गिना जाता है।",
+        "आखिर में gaps। subset के साथ dropna सिर्फ़ result के बिना वाले batches छोड़ता है। fillna अनुमान भरता है, पर सिर्फ़ analysis की copy में, record में कभी नहीं।",
+        "Table पर अब भरोसा किया जा सकता है। उसे नए नाम से save कीजिए, और raw file ठीक वैसी ही रखिए जैसी आई।"
+      ],
+      "display": [
+        "Inspection ने QC file में चार problems पाईं। उन्हें एक-एक करके साफ़ कीजिए, हर एक code की एक line से।",
+        "पहले नाम। strip Metformin के बाद का space हटाता है, और title paracetamol को capital P देता है। अब हर drug की एक spelling है।",
+        "अगला, number column में शब्द pending। to numeric, errors coerce के साथ, उसे NaN बनाता है, और dissolution number column बन जाता है।",
+        "B एक सौ चार दो बार type हुआ था। drop duplicates पहली copy रखता है, इसलिए batch एक बार गिना जाता है।",
+        "आखिर में gaps। subset के साथ dropna सिर्फ़ result के बिना वाले batches छोड़ता है। fillna अनुमान भरता है, पर सिर्फ़ analysis की copy में, record में कभी नहीं।",
+        "Table पर अब भरोसा किया जा सकता है। उसे नए नाम से save कीजिए, और raw file ठीक वैसी ही रखिए जैसी आई।"
+      ]
+    },
+    {
+      "id": "anim-clean",
+      "prefix": "anim-clean-",
+      "lang": "kn",
+      "tts": [
+        "Inspection QC file ನಲ್ಲಿ ನಾಲ್ಕು problems ಕಂಡುಹಿಡಿಯಿತು. ಅವನ್ನು ಒಂದೊಂದಾಗಿ ಸ್ವಚ್ಛ ಮಾಡಿ, ಪ್ರತಿಯೊಂದನ್ನೂ code ನ ಒಂದು line ಇಂದ.",
+        "ಮೊದಲು ಹೆಸರುಗಳು. strip Metformin ನಂತರದ space ತೆಗೆಯುತ್ತೆ, title paracetamol ಗೆ capital P ಕೊಡುತ್ತೆ. ಈಗ ಪ್ರತಿ drug ಗೆ ಒಂದೇ spelling.",
+        "ಮುಂದೆ, number column ನಲ್ಲಿ pending ಪದ. to numeric, errors coerce ಜೊತೆ, ಅದನ್ನು NaN ಮಾಡುತ್ತೆ, dissolution number column ಆಗುತ್ತೆ.",
+        "B ನೂರ ನಾಲ್ಕು ಎರಡು ಸಲ type ಆಗಿತ್ತು. drop duplicates ಮೊದಲ copy ಉಳಿಸುತ್ತೆ, ಹಾಗಾಗಿ batch ಒಮ್ಮೆ ಎಣಿಕೆಯಾಗುತ್ತೆ.",
+        "ಕೊನೆಗೆ gaps. subset ಜೊತೆ dropna result ಇಲ್ಲದ batches ಮಾತ್ರ ಬಿಡುತ್ತೆ. fillna ಅಂದಾಜು ತುಂಬುತ್ತೆ, ಆದರೆ analysis copy ನಲ್ಲಿ ಮಾತ್ರ, record ನಲ್ಲಿ ಎಂದೂ ಇಲ್ಲ.",
+        "Table ಅನ್ನು ಈಗ ನಂಬಬಹುದು. ಅದನ್ನು ಹೊಸ ಹೆಸರಿನಲ್ಲಿ save ಮಾಡಿ, raw file ಬಂದ ಹಾಗೇ ಇಡಿ."
+      ],
+      "display": [
+        "Inspection QC file ನಲ್ಲಿ ನಾಲ್ಕು problems ಕಂಡುಹಿಡಿಯಿತು. ಅವನ್ನು ಒಂದೊಂದಾಗಿ ಸ್ವಚ್ಛ ಮಾಡಿ, ಪ್ರತಿಯೊಂದನ್ನೂ code ನ ಒಂದು line ಇಂದ.",
+        "ಮೊದಲು ಹೆಸರುಗಳು. strip Metformin ನಂತರದ space ತೆಗೆಯುತ್ತೆ, title paracetamol ಗೆ capital P ಕೊಡುತ್ತೆ. ಈಗ ಪ್ರತಿ drug ಗೆ ಒಂದೇ spelling.",
+        "ಮುಂದೆ, number column ನಲ್ಲಿ pending ಪದ. to numeric, errors coerce ಜೊತೆ, ಅದನ್ನು NaN ಮಾಡುತ್ತೆ, dissolution number column ಆಗುತ್ತೆ.",
+        "B ನೂರ ನಾಲ್ಕು ಎರಡು ಸಲ type ಆಗಿತ್ತು. drop duplicates ಮೊದಲ copy ಉಳಿಸುತ್ತೆ, ಹಾಗಾಗಿ batch ಒಮ್ಮೆ ಎಣಿಕೆಯಾಗುತ್ತೆ.",
+        "ಕೊನೆಗೆ gaps. subset ಜೊತೆ dropna result ಇಲ್ಲದ batches ಮಾತ್ರ ಬಿಡುತ್ತೆ. fillna ಅಂದಾಜು ತುಂಬುತ್ತೆ, ಆದರೆ analysis copy ನಲ್ಲಿ ಮಾತ್ರ, record ನಲ್ಲಿ ಎಂದೂ ಇಲ್ಲ.",
+        "Table ಅನ್ನು ಈಗ ನಂಬಬಹುದು. ಅದನ್ನು ಹೊಸ ಹೆಸರಿನಲ್ಲಿ save ಮಾಡಿ, raw file ಬಂದ ಹಾಗೇ ಇಡಿ."
+      ]
+    }
+  ]
+}

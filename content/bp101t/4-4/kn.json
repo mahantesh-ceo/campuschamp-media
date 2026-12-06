@@ -1,0 +1,358 @@
+{
+  "hook": {
+    "title": "ನಿಜವಾದ files ಕೊಳಕಾಗಿ ಬರುತ್ತವೆ",
+    "md": "4.3 ನಲ್ಲಿ QC lab ನ file inspect ಮಾಡಿ ಅದರಲ್ಲಿ ಏನು ತಪ್ಪಿದೆ ಅಂತ ಕಂಡುಹಿಡಿದಿರಿ. ಇವತ್ತು ಹೊಸ file ಬಂದಿದೆ, ನಿಜವಾದ file ನಲ್ಲಿ ಇರುವ ಎಲ್ಲಾ problems ಅದರಲ್ಲಿವೆ. ಒಂದು batch ಎರಡು ಸಲ type ಆಗಿದೆ. ಒಂದು drug ಹೆಸರು ಸಣ್ಣ ಅಕ್ಷರಗಳಲ್ಲಿದೆ, ಇನ್ನೊಂದರ ನಂತರ space ಇದೆ, ಹಾಗಾಗಿ pandas ಗೆ ಮೂರು drugs ಬದಲು ಐದು ಕಾಣುತ್ತವೆ. Dissolution column ನಲ್ಲಿ `pending` ಅನ್ನುವ ಪದ ಇದೆ, ಹಾಗಾಗಿ pandas ಇಡೀ column ಅನ್ನು text ಆಗಿ ಓದಿತು. ಮತ್ತು ಎರಡು cells ಖಾಲಿ.\n\nಇವುಗಳಲ್ಲಿ ಯಾವುದೂ error ಕೊಡಲ್ಲ. ಪ್ರತಿಯೊಂದೂ ಸದ್ದಿಲ್ಲದೆ ಉತ್ತರ ಬದಲಿಸುತ್ತೆ: duplicate ಒಂದು batch ಅನ್ನು ಎರಡು ಸಲ ಎಣಿಸುತ್ತೆ, spellings ಒಂದು drug ಅನ್ನು ಎರಡಾಗಿ ಒಡೆಯುತ್ತವೆ, text ನಿಮಗೆ average ತೆಗೆಯಲೇ ಬಿಡಲ್ಲ.\n\n**Cleaning** ಅಂದರೆ ಇವನ್ನು code ನಲ್ಲಿ ಸರಿಪಡಿಸುವುದು, ಪ್ರತಿ problem ಗೆ ಒಂದು line, fix record ಆಗಿ ಉಳಿಯಲಿ ಮತ್ತು ಮುಂದಿನ ತಿಂಗಳ file ಮೇಲೆ ಮತ್ತೆ ನಡೆಸಬಹುದು ಅಂತ."
+  },
+  "learn": [
+    "**duplicated()** ಮತ್ತು **drop_duplicates()** ಇಂದ ಪುನರಾವರ್ತಿತ rows ಹುಡುಕಿ ತೆಗೆಯುವುದು ಹೇಗೆ",
+    "**.str.strip()** ಮತ್ತು **.str.title()** ಇಂದ text ಸ್ವಚ್ಛ ಮಾಡಿ ಪ್ರತಿ drug ಗೆ ಒಂದೇ spelling ಕೊಡುವುದು ಹೇಗೆ",
+    "**pd.to_numeric()** ಪದಗಳಿರುವ column ಅನ್ನು numbers ಆಗಿ ಹೇಗೆ ಬದಲಿಸುತ್ತೆ, ಮತ್ತು ಆ ಪದಗಳಿಗೆ ಏನಾಗುತ್ತೆ",
+    "**dropna()** ಮತ್ತು **fillna()** ಇಂದ **missing values** ನಿಭಾಯಿಸುವುದು ಹೇಗೆ, ಮತ್ತು value ತುಂಬುವುದು ಯಾವಾಗ ನಿಷಿದ್ಧ"
+  ],
+  "explanation": [
+    {
+      "heading": "ಒಂದು file ನಲ್ಲಿ ನಾಲ್ಕು problems",
+      "md": "ಬಂದ ಹಾಗೇ ಇರುವ file ಇದು. ಇಡೀ print ಮಾಡುವಷ್ಟು ಚಿಕ್ಕದು, ಮತ್ತು ಎರಡನೇ print ಅದರಲ್ಲಿರುವ ಪ್ರತಿ ಬೇರೆ drug ಹೆಸರನ್ನು ತೋರಿಸುತ್ತೆ.\n\n```python\nimport pandas as pd\n\n# The QC lab's file, as it arrived\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,paracetamol,94.1,88,5.8\nB103,Metformin ,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,pending,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,\nB108,Paracetamol,102.2,90,6.6\n\"\"\"\nwith open(\"qc_raw.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_raw.csv\")\n\nprint(qc)\nprint(list(qc[\"drug\"].unique()))\n```\n```\n  batch         drug  assay dissolution  hardness\n0  B101  Paracetamol   99.2          92       6.1\n1  B102  paracetamol   94.1          88       5.8\n2  B103   Metformin   101.5          76       7.4\n3  B104    Metformin  100.3          85       7.0\n4  B104    Metformin  100.3          85       7.0\n5  B105  Paracetamol  103.8     pending       6.3\n6  B106  Amoxicillin   98.7         NaN       5.5\n7  B107    Metformin   97.9          83       NaN\n8  B108  Paracetamol  102.2          90       6.6\n['Paracetamol', 'paracetamol', 'Metformin ', 'Metformin', 'Amoxicillin']\n```\n\nProblems ಎಣಿಸಿ:\n\n1. **ಒಂದು duplicate.** Rows 3 ಮತ್ತು 4 ಒಂದೇ batch, B104, ಎರಡು ಸಲ type ಆಗಿದೆ.\n2. **ಅಸ್ತವ್ಯಸ್ತ text.** `paracetamol` ನಲ್ಲಿ ಸಣ್ಣ p ಇದೆ, `Metformin ` ನಂತರ space ಇದೆ — ಅದು list ನ quotes ಒಳಗೆ ಮಾತ್ರ ಕಾಣುತ್ತೆ. pandas ಗೆ ಇವು ಬೇರೆ drugs, ಹಾಗಾಗಿ ಮೂರು drugs ಗೆ ಐದು ಹೆಸರುಗಳು.\n3. **Number column ನಲ್ಲಿ ಒಂದು ಪದ.** B105 ನ dissolution `pending`: test ಇನ್ನೂ ಆಗಿಲ್ಲ. ಆ ಒಂದು ಪದದಿಂದ ಇಡೀ column text, ಮತ್ತು ಅದರ numbers 4.3 ರ float columns ನಲ್ಲಿದ್ದ `.0` ಇಲ್ಲದೆ print ಆಗುತ್ತವೆ.\n4. **Missing values.** B106 ಗೆ dissolution result ಇಲ್ಲ, B107 ಗೆ hardness ಇಲ್ಲ: `NaN`.\n\nಉಳಿದ lesson ಇವನ್ನು ಇದೇ ಕ್ರಮದಲ್ಲಿ ಸರಿಪಡಿಸುತ್ತೆ.",
+      "callout": {
+        "title": "Data cleaning",
+        "md": "**Data cleaning** ಅಂದರೆ dataset ನ problems — duplicates, ಹೊಂದಾಣಿಕೆಯಿಲ್ಲದ text, ತಪ್ಪು types ಮತ್ತು missing values — analyse ಮಾಡುವ ಮೊದಲು ಸರಿಪಡಿಸುವುದು. ಕೈಯಿಂದ file edit ಮಾಡದೆ code ನಲ್ಲಿ ಮಾಡಿದರೆ ಪ್ರತಿ ಬದಲಾವಣೆಯ record ಉಳಿಯುತ್ತೆ, ಮತ್ತು ಅದೇ program ಮುಂದಿನ ತಿಂಗಳ file ಅನ್ನೂ ಸ್ವಚ್ಛ ಮಾಡುತ್ತೆ."
+      }
+    },
+    {
+      "heading": "Duplicates: duplicated() ಮತ್ತು drop_duplicates()",
+      "md": "`duplicated()` ಹಿಂದಿನ row ನ ನಿಖರ copy ಆಗಿರುವ ಪ್ರತಿ row ಅನ್ನು True ಅಂತ ಗುರುತಿಸುತ್ತೆ, ಹಾಗಾಗಿ `.sum()` copies ಎಣಿಸುತ್ತೆ. `drop_duplicates()` ಅವು ಇಲ್ಲದ table ಕೊಡುತ್ತೆ, ಮೊದಲನೆಯದನ್ನು ಉಳಿಸಿಕೊಂಡು.\n\n```python\nimport pandas as pd\n\n# The QC lab's file, as it arrived\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,paracetamol,94.1,88,5.8\nB103,Metformin ,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,pending,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,\nB108,Paracetamol,102.2,90,6.6\n\"\"\"\nwith open(\"qc_raw.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_raw.csv\")\n\nprint(qc.duplicated().sum())\nqc = qc.drop_duplicates()\nprint(qc.shape)\nprint(qc.tail(3))\n```\n```\n1\n(8, 5)\n  batch         drug  assay dissolution  hardness\n6  B106  Amoxicillin   98.7         NaN       5.5\n7  B107    Metformin   97.9          83       NaN\n8  B108  Paracetamol  102.2          90       6.6\n```\n\nಒಂಬತ್ತು rows ಎಂಟು ಆದವು. ಕೊನೆಯ print ನ index ನೋಡಿ: 6, 7, 8 — ಇಡೀ table print ಮಾಡಿದರೆ label 4 ಇಲ್ಲ ಅಂತ ಕಾಣುತ್ತೆ. pandas ಪ್ರತಿ row ನ ಮೂಲ label ಉಳಿಸುತ್ತೆ, ಹಾಗಾಗಿ numbers ಈಗ 0 ಇಂದ 7 ರವರೆಗೆ gap ಇಲ್ಲದೆ ಸಾಗಲ್ಲ. ಪರವಾಗಿಲ್ಲ; labels ಹೆಸರುಗಳು, positions ಅಲ್ಲ.\n\nಹೆಚ್ಚಿನ pandas methods ತರಹ, `drop_duplicates()` `qc` ಅನ್ನು ಬದಲಿಸಲ್ಲ. ಅದು ನಿಮಗೆ ಹೊಸ table ಕೊಡುತ್ತೆ, ಮತ್ತು `qc = ...` ಅದನ್ನು ಉಳಿಸುತ್ತೆ.",
+      "callout": {
+        "title": "ನಿಖರ copies ಮಾತ್ರ",
+        "md": "`drop_duplicates()` **ಪ್ರತಿ** column match ಆದರೆ ಮಾತ್ರ row ತೆಗೆಯುತ್ತೆ. B104 ಎರಡನೇ ಸಲ `metformin` ಅಂತ type ಆಗಿದ್ದರೆ, ಅದು copy ಅಂತ ಎಣಿಕೆಯಾಗುತ್ತಿರಲಿಲ್ಲ. ಹಾಗಾಗಿ ಮೊದಲು text ಸ್ವಚ್ಛ ಮಾಡಿ, ಕೆಳಗಿನ walkthrough ಮಾಡುವ ಹಾಗೆ. ಉಳಿದದ್ದು ಏನೇ ಬೇರೆ ಇರಲಿ, ಒಂದೇ batch number ನ ಪ್ರತಿ ಪುನರಾವರ್ತನೆಯನ್ನು duplicate ಅಂತ ಪರಿಗಣಿಸಲು `qc.drop_duplicates(subset=[\"batch\"])` ಬಳಸಿ."
+      }
+    },
+    {
+      "heading": "Text ಸ್ವಚ್ಛ ಮಾಡಿ: .str.strip() ಮತ್ತು .str.title()",
+      "md": "Python strings ಗೆ `strip()` ಮತ್ತು `title()` ಇವೆ, Unit I ಇಂದ. Column string ಅಲ್ಲ, ಆದರೆ ಅದರ `.str` ಭಾಗ ಒಂದು string method ಅನ್ನು ಅದರ **ಪ್ರತಿ value** ಮೇಲೆ ಒಟ್ಟಿಗೆ ನಡೆಸುತ್ತೆ.\n\n```python\nimport pandas as pd\n\n# The QC lab's file, as it arrived\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,paracetamol,94.1,88,5.8\nB103,Metformin ,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,pending,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,\nB108,Paracetamol,102.2,90,6.6\n\"\"\"\nwith open(\"qc_raw.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_raw.csv\")\n\nqc[\"drug\"] = qc[\"drug\"].str.strip().str.title()\nprint(list(qc[\"drug\"].unique()))\n\nqc = qc.drop_duplicates()\nprint(qc[\"drug\"].value_counts())\n```\n```\n['Paracetamol', 'Metformin', 'Amoxicillin']\nParacetamol    4\nMetformin      3\nAmoxicillin    1\nName: drug, dtype: int64\n```\n\n`.str.strip()` ಪ್ರತಿ ಹೆಸರಿನ ಆರಂಭ ಮತ್ತು ಕೊನೆಯ spaces ತೆಗೆಯುತ್ತೆ, ಹಾಗಾಗಿ `Metformin ` `Metformin` ಆಗುತ್ತೆ. `.str.title()` ಪ್ರತಿ ಪದದ ಮೊದಲ ಅಕ್ಷರವನ್ನು capital ಮಾಡುತ್ತೆ, ಹಾಗಾಗಿ `paracetamol` `Paracetamol` ಆಗುತ್ತೆ. ಐದು ಹೆಸರುಗಳು ಮೂರು ನಿಜವಾದ drugs ಆಗುತ್ತವೆ, ಮತ್ತು duplicate ತೆಗೆದ ಮೇಲೆ `value_counts()` ನಿಜವಾಗಿ ಇರುವುದನ್ನೇ ಎಣಿಸುತ್ತೆ: ನಾಲ್ಕು Paracetamol batches, ಮೂರು Metformin, ಒಂದು Amoxicillin.\n\nಫಲಿತಾಂಶವನ್ನು `qc[\"drug\"] = ...` ಇಂದ ಅದೇ column ಗೆ ಹಿಂದಿರುಗಿಸಲಾಗುತ್ತೆ; ಅದಿಲ್ಲದೆ ಸ್ವಚ್ಛ ಹೆಸರುಗಳು ಒಮ್ಮೆ print ಆಗಿ ಕಳೆದುಹೋಗುತ್ತಿದ್ದವು.",
+      "callout": {
+        "title": ".str accessor",
+        "md": "`column.str.method()` text column ನ ಪ್ರತಿ value ಮೇಲೆ string method ನಡೆಸಿ ಹೊಸ column ಕೊಡುತ್ತೆ. `.str.strip()`, `.str.lower()`, `.str.upper()`, `.str.title()` ಮತ್ತು `.str.replace(\"old\", \"new\")` ಹೆಚ್ಚಾಗಿ ಬಳಸುವಂಥವು."
+      }
+    },
+    {
+      "heading": "Number column ನಲ್ಲಿ ಪದಗಳು: pd.to_numeric()",
+      "md": "`dissolution` ಒಂದು ಪದದಿಂದಾಗಿ text. `pd.to_numeric()` column ಅನ್ನು numbers ಆಗಿ ಬದಲಿಸುತ್ತೆ, ಮತ್ತು `errors=\"coerce\"` number ಅಲ್ಲದ್ದನ್ನು ಏನು ಮಾಡಬೇಕು ಅಂತ ಹೇಳುತ್ತೆ: ಅದನ್ನು `NaN` ಮಾಡು.\n\n```python\nimport pandas as pd\n\n# The QC lab's file, as it arrived\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,paracetamol,94.1,88,5.8\nB103,Metformin ,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,pending,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,\nB108,Paracetamol,102.2,90,6.6\n\"\"\"\nwith open(\"qc_raw.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_raw.csv\")\n\nprint(qc[\"dissolution\"].dtype)\nqc[\"dissolution\"] = pd.to_numeric(qc[\"dissolution\"], errors=\"coerce\")\nprint(qc[\"dissolution\"].dtype)\nprint(qc[\"dissolution\"])\n```\n```\nobject\nfloat64\n0    92.0\n1    88.0\n2    76.0\n3    85.0\n4    85.0\n5     NaN\n6     NaN\n7    83.0\n8    90.0\nName: dissolution, dtype: float64\n```\n\nColumn ಈಗ `float64`, ಹಾಗಾಗಿ ಅದರ average ತೆಗೆಯಬಹುದು. Label 5 ನಲ್ಲಿದ್ದ `pending` ಈಗ `NaN`, ಹಾಗಾಗಿ column ನಲ್ಲಿ **ಎರಡು** missing values: B105 ದು, ಇನ್ನೂ test ಆಗಿಲ್ಲ, ಮತ್ತು B106 ದು, file ನಲ್ಲಿ ಖಾಲಿ ಇತ್ತು.\n\n`errors=\"coerce\"` ಇಲ್ಲದೆ `pd.to_numeric()` `pending` ನಲ್ಲಿ error ಕೊಟ್ಟು ನಿಲ್ಲುತ್ತೆ, `astype(float)` ಕೂಡ. ಆ error ಉಪಯುಕ್ತ: ದಾರಿಗೆ ಅಡ್ಡ ಬಂದ ಪದ ಯಾವುದು ಅಂತ ನಿಖರವಾಗಿ ಹೇಳುತ್ತೆ.",
+      "callout": {
+        "title": "Coerce ಮಾಡುವ ಮೊದಲು ನೋಡಿ",
+        "md": "`errors=\"coerce\"` **ಪ್ರತಿ** non-number ಅನ್ನು `NaN` ಮಾಡುತ್ತೆ, ಅರ್ಥ ಇದ್ದವನ್ನೂ ಸೇರಿ. `pending` ಅಂದರೆ \"test ಆಗಿಲ್ಲ\"; `<LOQ` ಅಂದರೆ \"limit of quantitation ಗಿಂತ ಕಡಿಮೆ\", ಅದು ನಿಜವಾದ result. ಮೊದಲು column ನ `unique()` values print ಮಾಡಿ, ಎಲ್ಲವೂ ಖಾಲಿ ಆಗುವ ಮೊದಲು ಪ್ರತಿ ಪದದ ಬಗ್ಗೆ ತೀರ್ಮಾನಿಸಿ."
+      }
+    },
+    {
+      "heading": "Missing values, ಮೊದಲ ಆಯ್ಕೆ: dropna()",
+      "md": "Dissolution column ಬದಲಿಸಿ duplicate ತೆಗೆದ ಮೇಲೆ ಮೂರು gaps ಉಳಿದಿವೆ. `dropna()` gaps ಇರುವ rows ತೆಗೆಯುತ್ತೆ.\n\n```python\nimport pandas as pd\n\n# The QC lab's file, as it arrived\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,paracetamol,94.1,88,5.8\nB103,Metformin ,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,pending,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,\nB108,Paracetamol,102.2,90,6.6\n\"\"\"\nwith open(\"qc_raw.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_raw.csv\")\n\nqc[\"dissolution\"] = pd.to_numeric(qc[\"dissolution\"], errors=\"coerce\")\nqc = qc.drop_duplicates()\nprint(qc.isna().sum())\n\nprint(len(qc.dropna()))\ntested = qc.dropna(subset=[\"dissolution\"])\nprint(len(tested))\nprint(round(tested[\"dissolution\"].mean(), 2))\nprint(round(qc[\"dissolution\"].mean(), 2))\n```\n```\nbatch          0\ndrug           0\nassay          0\ndissolution    2\nhardness       1\ndtype: int64\n5\n6\n85.67\n85.67\n```\n\n`qc.dropna()` **ಯಾವುದೇ** column ನಲ್ಲಿ gap ಇರುವ ಪ್ರತಿ row ತೆಗೆಯುತ್ತೆ, 8 ರಲ್ಲಿ 5 batches ಮಾತ್ರ ಉಳಿಯುತ್ತವೆ. B107 ಕೂಡ ಹೋಯಿತು, ಅದರ dissolution result, 83, ಸಂಪೂರ್ಣ ಸರಿ ಇದ್ದರೂ; ಅದರ hardness ಮಾತ್ರ missing ಇತ್ತು. `dropna(subset=[\"dissolution\"])` ಆ column ಅನ್ನು ಮಾತ್ರ ನೋಡಿ test ಆದ ಎಲ್ಲಾ 6 batches ಉಳಿಸುತ್ತೆ.\n\nಕೊನೆಯ ಎರಡು lines ಒಂದೇ mean ಕೊಡುತ್ತವೆ. pandas ನ `mean()` `NaN` ಅನ್ನು ಮೊದಲೇ ಬಿಡುತ್ತೆ, ಹಾಗಾಗಿ column ನ average ಗೆ ಏನನ್ನೂ drop ಮಾಡುವ ಅಗತ್ಯ ಇಲ್ಲ. **ಎಣಿಕೆ** ಮುಖ್ಯವಾದಾಗ — \"6 batches tested\" — ಅಥವಾ ಉಳಿಸುವ ಪ್ರತಿ row ಪೂರ್ಣವಾಗಿರಬೇಕಾದಾಗ `dropna()` ಬೇಕು.",
+      "callout": {
+        "title": "ಆದಷ್ಟು ಕಡಿಮೆ drop ಮಾಡಿ",
+        "md": "ನಿಮಗೆ ಯಾವ column ಬೇಕು ಅಂತ ಯಾವಾಗಲೂ ಕೇಳಿ. `dropna(subset=[\"column\"])` **ಆ** value ಇಲ್ಲದ rows ಮಾತ್ರ ತೆಗೆಯುತ್ತೆ; ಖಾಲಿ `dropna()` row ನಲ್ಲಿ ಬೇರೆಲ್ಲೋ gap ಇರುವುದರಿಂದ ಒಳ್ಳೆಯ results ಎಸೆಯುತ್ತೆ."
+      }
+    },
+    {
+      "heading": "Missing values, ಎರಡನೇ ಆಯ್ಕೆ: fillna()",
+      "md": "Row ತೆಗೆಯುವ ಬದಲು `fillna()` ಅದರ gaps ಗೆ ಒಂದು value ತುಂಬುತ್ತೆ. ಸಾಮಾನ್ಯ ಆಯ್ಕೆ column ನ median, ನಡುವಿನ value, ಅಸಾಮಾನ್ಯ batch mean ಅನ್ನು ಎಳೆದ ಹಾಗೆ ಇದನ್ನು ಎಳೆಯಲು ಆಗಲ್ಲ.\n\n```python\nimport pandas as pd\n\n# The QC lab's file, as it arrived\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,paracetamol,94.1,88,5.8\nB103,Metformin ,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,pending,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,\nB108,Paracetamol,102.2,90,6.6\n\"\"\"\nwith open(\"qc_raw.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_raw.csv\")\n\nqc = qc.drop_duplicates()\nmiddle = qc[\"hardness\"].median()\nprint(middle)\nqc[\"hardness\"] = qc[\"hardness\"].fillna(middle)\nprint(qc.tail(3))\n```\n```\n6.3\n  batch         drug  assay dissolution  hardness\n6  B106  Amoxicillin   98.7         NaN       5.5\n7  B107    Metformin   97.9          83       6.3\n8  B108  Paracetamol  102.2          90       6.6\n```\n\nಉಳಿದ ಏಳು batches ನ median hardness 6.3 kp, ಮತ್ತು B107 ನ gap ನಲ್ಲಿ ಈಗ 6.3 ಇದೆ. Hardness ನಲ್ಲಿ gap ಇಲ್ಲ, ಹಾಗಾಗಿ value ಬೇಕಾದ calculation ಗೆ ಪ್ರತಿ row ಹೋಗಬಹುದು. ಮೇಲೆ B106 ನೋಡಿ: ಅದರ dissolution ಇನ್ನೂ `NaN`, ಯಾಕೆಂದರೆ hardness column ಮಾತ್ರ ತುಂಬಲಾಯಿತು.\n\nಯಾವುದೇ value ತುಂಬಬಹುದು: ಖಾಲಿ ಅಂದರೆ ನಿಜವಾಗಿ ಸೊನ್ನೆ ಆಗಿರುವ stock count ಗೆ `fillna(0)`, text column ಗೆ `fillna(\"not recorded\")`, ಅಥವಾ mean.",
+      "callout": {
+        "title": "QC record ನಲ್ಲಿ result ಎಂದೂ ತುಂಬಬೇಡಿ",
+        "md": "6.3 ಒಂದು ಅಂದಾಜು. B107 ನ hardness ಯಾರೂ ಅಳೆದಿಲ್ಲ. Batch record ಅಥವಾ regulator ಓದಬಹುದಾದ report ನಲ್ಲಿ ತುಂಬಿದ number ಕಲ್ಪಿತ data ಮತ್ತು data-integrity failure: ಪ್ರಾಮಾಣಿಕ entry missing, ಮತ್ತು batch ಮತ್ತೆ test ಆಗುತ್ತೆ. `fillna()` ಅನ್ನು analysis ಗಾಗಿ ಮಾಡಿದ copy ಮೇಲೆ ಮಾತ್ರ ಬಳಸಿ, chart ಅಥವಾ trend ತರಹ, ಮತ್ತು values ತುಂಬಿದ್ದೀರಿ ಮತ್ತು ಹೇಗೆ ಅಂತ report ನಲ್ಲಿ ಹೇಳಿ."
+      }
+    }
+  ],
+  "walkthrough": {
+    "intro": "ಈ program QC lab ನ file ಅನ್ನು ಶುರುವಿನಿಂದ ಕೊನೆಯವರೆಗೆ ಸ್ವಚ್ಛ ಮಾಡುತ್ತೆ — ಹೆಸರುಗಳು, numbers, duplicate — ನಂತರ ಇನ್ನೂ ಏನು missing ಅಂತ ಹೇಳಿ ಸ್ವಚ್ಛ copy save ಮಾಡುತ್ತೆ.",
+    "keyTerms": [
+      {
+        "meaning": "ಹಿಂದಿನ row ನ ನಿಖರ copy ಆಗಿರುವ rows ಇಲ್ಲದ table."
+      },
+      {
+        "meaning": "Text column ನ ಪ್ರತಿ value ನ ತುದಿಗಳ spaces ತೆಗೆಯುವುದು / ಪ್ರತಿ ಪದ capital ಮಾಡುವುದು."
+      },
+      {
+        "meaning": "Column ಅನ್ನು numbers ಆಗಿ ಬದಲಿಸುವುದು; number ಅಲ್ಲದ್ದು NaN ಆಗುತ್ತೆ."
+      },
+      {
+        "meaning": "List ನ columns ನಲ್ಲಿ value ಇಲ್ಲದ rows ಇಲ್ಲದ table."
+      },
+      {
+        "meaning": "ಪ್ರತಿ NaN ಅನ್ನು ಆ value ಇಂದ ಬದಲಿಸಿದ column."
+      }
+    ],
+    "steps": [
+      {
+        "say": "ಈ program QC lab ನ ಅಸ್ತವ್ಯಸ್ತ file ತೆಗೆದುಕೊಂಡು, ಪ್ರತಿ line ನಲ್ಲಿ ಒಂದು problem ಸರಿಪಡಿಸಿ, ಸ್ವಚ್ಛ copy save ಮಾಡುತ್ತೆ."
+      },
+      {
+        "say": "File ನ text: ಒಂಬತ್ತು rows, ಅದರಲ್ಲಿ ಪುನರಾವರ್ತಿತ B ನೂರ ನಾಲ್ಕು, ಎರಡು ಅಸ್ತವ್ಯಸ್ತ drug names, pending ಪದ, ಮತ್ತು ಎರಡು ಖಾಲಿ cells. ಹದಿನೈದರಿಂದ ಹದಿನೆಂಟರವರೆಗಿನ lines ಅದನ್ನು save ಮಾಡಿ q c ಗೆ ಓದುತ್ತವೆ."
+      },
+      {
+        "say": "ಮೊದಲು ಹೆಸರುಗಳು. str dot strip ದಾರಿತಪ್ಪಿದ spaces ತೆಗೆಯುತ್ತೆ, str dot title ಪ್ರತಿ ಪದ capital ಮಾಡುತ್ತೆ, ಫಲಿತಾಂಶ ಮತ್ತೆ drug column ಗೆ ಹೋಗುತ್ತೆ."
+      },
+      {
+        "say": "to numeric, errors coerce ಜೊತೆ, dissolution ಅನ್ನು number column ಮಾಡುತ್ತೆ. pending ಪದ NaN ಆಗುತ್ತೆ."
+      },
+      {
+        "say": "drop duplicates ಎರಡನೇ B ನೂರ ನಾಲ್ಕು ತೆಗೆಯುತ್ತೆ. ಹೆಸರುಗಳು ಮೊದಲೇ ಸ್ವಚ್ಛವಾಗಿದ್ದವು, ಹಾಗಾಗಿ ಬೇರೆ spelling ನ copy ಕೂಡ ತಪ್ಪಿಸಿಕೊಳ್ಳಲು ಆಗುತ್ತಿರಲಿಲ್ಲ."
+      },
+      {
+        "say": "ಎಂಟು batches, ಪ್ರತಿಯೊಂದೂ ಒಮ್ಮೆ ಎಣಿಕೆ."
+      },
+      {
+        "say": "value counts ಈಗ ಐದಲ್ಲ, ಮೂರು drugs ಕಾಣುತ್ತೆ: ನಾಲ್ಕು Paracetamol, ಮೂರು Metformin, ಒಂದು Amoxicillin."
+      },
+      {
+        "say": "ಎರಡು dissolution results ಮತ್ತು ಒಂದು hardness result missing. Cleaning ಅವನ್ನು ಸೃಷ್ಟಿಸಲ್ಲ; ಅವು ಕಾಣುವ ಹಾಗೆ ಮಾಡುತ್ತೆ."
+      },
+      {
+        "say": "dropna, subset dissolution ಜೊತೆ, dissolution result ಇರುವ ಆರು batches ಉಳಿಸುತ್ತೆ, ಬೇರೇನೂ ಕಳೆಯಲ್ಲ."
+      },
+      {
+        "say": "ಆರು batches tested, mean dissolution ಎಂಬತ್ತೈದು point ಆರು ಏಳು percent."
+      },
+      {
+        "say": "ಕೊನೆಗೆ, to csv ಸ್ವಚ್ಛ table ಅನ್ನು ಹೊಸ ಹೆಸರಿನಲ್ಲಿ save ಮಾಡುತ್ತೆ. Raw file lab ಕಳಿಸಿದ ಹಾಗೇ ಇರುತ್ತೆ."
+      }
+    ]
+  },
+  "errors": {
+    "intro": "ಎರಡೂ errors ಇಡೀ column ಅನ್ನು ಒಂದೇ value ತರಹ ನೋಡುವುದರಿಂದ ಬರುತ್ತವೆ.",
+    "examples": [
+      {
+        "title": "ಪದ ಇರುವ column ಅನ್ನು ಬದಲಿಸುವುದು",
+        "md": "`astype(float)` ಪ್ರತಿ value ಬದಲಿಸಬೇಕು, ಮತ್ತು `pending` number ಅಲ್ಲ. Message ತಡೆದ ಪದದ ಹೆಸರು ಹೇಳುತ್ತೆ, ಮೊದಲು ತಿಳಿಯಬೇಕಾದದ್ದು ಅದೇ. ಆ ಪದದ ಅರ್ಥ ಏನು ಅಂತ ತೀರ್ಮಾನಿಸಿ; ಅದು ಖಾಲಿ ಆಗಬೇಕಾದರೆ `pd.to_numeric(qc[\"dissolution\"], errors=\"coerce\")` ಬಳಸಿ."
+      },
+      {
+        "title": ".str ಇಲ್ಲದೆ string method",
+        "md": "`strip()` ಒಂದೇ string ಗೆ ಸೇರಿದ್ದು, ಮತ್ತು `qc[\"drug\"]` ಇಡೀ column, ಒಂದು Series. Method ಪ್ರತಿ value ಮೇಲೆ ನಡೆಯಲಿ ಅಂತ ನಡುವೆ `.str` ಹಾಕಿ: `qc[\"drug\"].str.strip()`."
+      }
+    ]
+  },
+  "mistakes": [
+    {
+      "mistake": "`qc.dropna()` ಅಥವಾ `qc.drop_duplicates()` ಅನ್ನು ಒಂಟಿ line ನಲ್ಲಿ ಬರೆಯುವುದು",
+      "see": "Error ಇಲ್ಲ, ಆದರೆ `isna().sum()` ಮತ್ತು `shape` ಏನೂ ಬದಲಾಗಿಲ್ಲ ಅಂತ ತೋರಿಸುತ್ತವೆ",
+      "fix": "ಈ methods **ಹೊಸ** table ಕೊಡುತ್ತವೆ. ಅದನ್ನು ಉಳಿಸಿ: `qc = qc.dropna(subset=[\"dissolution\"])`."
+    },
+    {
+      "mistake": "ಒಂದೇ column ಮುಖ್ಯವಾದಾಗಲೂ ಖಾಲಿ `dropna()` ಬಳಸುವುದು",
+      "see": "Error ಇಲ್ಲ, ಆದರೆ ಒಳ್ಳೆಯ results ಇರುವ batches ಮಾಯ: 8 ಇಂದ 5",
+      "fix": "Column ಹೆಸರು ಕೊಡಿ: `dropna(subset=[\"dissolution\"])` ಆ value ಇಲ್ಲದ rows ಮಾತ್ರ ತೆಗೆಯುತ್ತೆ."
+    },
+    {
+      "mistake": "`.str.title()` ಇಂದ ಸ್ವಚ್ಛ ಮಾಡಿ `.str.strip()` ಮಾಡದಿರುವುದು",
+      "see": "Error ಇಲ್ಲ, ಆದರೆ `value_counts()` ನಲ್ಲಿ `Metformin` ಇನ್ನೂ ಎರಡು ಸಲ",
+      "fix": "ಹಿಂದಿನ space table ನಲ್ಲಿ ಕಾಣಲ್ಲ. ಮೊದಲು strip, ನಂತರ case: `.str.strip().str.title()`, ಮತ್ತು `list(column.unique())` ಇಂದ check ಮಾಡಿ."
+    },
+    {
+      "mistake": "Record ನಲ್ಲಿ missing QC results ಅನ್ನು mean ಅಥವಾ median ಇಂದ ತುಂಬುವುದು",
+      "see": "Error ಇಲ್ಲ, report ಪೂರ್ಣವಾಗಿ ಕಾಣುತ್ತೆ — ಯಾರೂ ಅಳೆಯದ numbers ಜೊತೆ",
+      "fix": "Missing result ಅನ್ನು missing ಆಗಿಯೇ ಬಿಡಿ, retest ಮಾಡಿ. Analysis copy ನಲ್ಲಿ ಮಾತ್ರ ತುಂಬಿ, ಮತ್ತು ಹೇಳಿ."
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Duplicate ತೆಗೆಯಿರಿ",
+      "md": "**ಎಷ್ಟು** rows duplicate ಅಂತ print ಮಾಡಿ, ನಂತರ ಅವನ್ನು ತೆಗೆದು ಫಲಿತಾಂಶ `qc` ನಲ್ಲಿ ಉಳಿಸಿ, ಹೊಸ **shape** print ಮಾಡಿ. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "duplicated() ಪ್ರತಿ copy ಗೆ True ಕೊಡುತ್ತೆ; .sum() Trues ಎಣಿಸುತ್ತೆ.",
+        "print(qc.duplicated().sum()), ನಂತರ qc = qc.drop_duplicates(), ನಂತರ print(qc.shape)"
+      ]
+    },
+    {
+      "title": "ಪ್ರತಿ drug ಗೆ ಒಂದು spelling",
+      "md": "Starter ಹೆಸರುಗಳನ್ನು ಬಂದ ಹಾಗೇ print ಮಾಡುತ್ತೆ. **drug** column ಸ್ವಚ್ಛ ಮಾಡಿ, ತುದಿಗಳ spaces ಹೋಗಲಿ ಮತ್ತು ಪ್ರತಿ ಹೆಸರು capital ಅಕ್ಷರದಿಂದ ಶುರುವಾಗಲಿ. ನಂತರ ಬೇರೆ ಹೆಸರುಗಳ list ಅನ್ನು ಮತ್ತೆ print ಮಾಡಿ. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "qc[\"drug\"] ಮೇಲೆ .str.strip() ಮತ್ತು .str.title() ಬಳಸಿ, ಫಲಿತಾಂಶವನ್ನು ಮತ್ತೆ qc[\"drug\"] ಗೆ ಹಾಕಿ.",
+        "qc[\"drug\"] = qc[\"drug\"].str.strip().str.title(), ನಂತರ print(list(qc[\"drug\"].unique()))"
+      ]
+    },
+    {
+      "title": "Dissolution ಅನ್ನು number ಮಾಡಿ",
+      "md": "**dissolution** column ಅನ್ನು numbers ಆಗಿ ಬದಲಿಸಿ, number ಅಲ್ಲದ್ದನ್ನು `NaN` ಮಾಡಿ. ನಂತರ column ನ **type** ಮತ್ತು ಅದರಲ್ಲಿ ಎಷ್ಟು values **missing** ಅಂತ print ಮಾಡಿ. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "pd.to_numeric(qc[\"dissolution\"], errors=\"coerce\"), ಮತ್ತೆ qc[\"dissolution\"] ಗೆ ಹಾಕಿ.",
+        "ನಂತರ print(qc[\"dissolution\"].dtype) ಮತ್ತು print(qc[\"dissolution\"].isna().sum())"
+      ],
+      "solutionNote": "ಎರಡು missing, ಒಂದಲ್ಲ: ಖಾಲಿ cell, ಮತ್ತು coerce NaN ಮಾಡಿದ `pending`. ಯಾವುದು ಯಾವುದು ಅಂತ ತಿಳಿಯುವುದು ಮುಖ್ಯ — B105 ಇನ್ನೂ test ಆಗಬೇಕು."
+    },
+    {
+      "title": "Chart ಗಾಗಿ hardness gap ತುಂಬಿ",
+      "md": "ನೀವು hardness chart ಮಾಡುತ್ತಿದ್ದೀರಿ, ಅದರಲ್ಲಿ ಪ್ರತಿ batch ಗೆ value ಬೇಕು. Duplicate ಈಗಾಗಲೇ ತೆಗೆಯಲಾಗಿದೆ. **median** hardness ಕಂಡುಹಿಡಿದು print ಮಾಡಿ, gap ಅನ್ನು ಅದರಿಂದ ತುಂಬಿ, ಇನ್ನೂ ಎಷ್ಟು hardness values missing ಅಂತ print ಮಾಡಿ. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "middle = qc[\"hardness\"].median()",
+        "qc[\"hardness\"] = qc[\"hardness\"].fillna(middle), ನಂತರ print(qc[\"hardness\"].isna().sum())"
+      ],
+      "solutionNote": "ಮೊದಲು duplicate ತೆಗೆದರೆ median 6.3; B104 ಎರಡು ಸಲ ಇರಲು ಬಿಟ್ಟರೆ 6.45 ಆಗುತ್ತೆ. Cleaning ನ ಕ್ರಮ numbers ಬದಲಿಸುತ್ತೆ. ಮತ್ತು chart ನ caption ಒಂದು point ಅಂದಾಜು ಅಂತ ಹೇಳಬೇಕು."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "`qc.drop_duplicates()` ಯಾವ rows ತೆಗೆಯುತ್ತೆ?",
+      "why": "ಅದು ನಿಖರ copies ತೆಗೆದು ಮೊದಲನೆಯದನ್ನು ಉಳಿಸುತ್ತೆ. ಒಂದೇ column ಹೋಲಿಸಲು subset=[\"batch\"] ಬಳಸಿ."
+    },
+    {
+      "q": "Drug column ನಲ್ಲಿ `\" paracetamol \"` value ಇದೆ. `.str.strip().str.title()` ಅದನ್ನು ಏನು ಮಾಡುತ್ತೆ?",
+      "why": "strip ಎರಡೂ ತುದಿಗಳ spaces ತೆಗೆಯುತ್ತೆ; title ಪ್ರತಿ ಪದದ ಮೊದಲ ಅಕ್ಷರ capital ಮಾಡುತ್ತೆ."
+    },
+    {
+      "q": "`pd.to_numeric(qc[\"dissolution\"], errors=\"coerce\")` ಗೆ `pending` ಪದ ಸಿಗುತ್ತೆ. ಏನಾಗುತ್ತೆ?",
+      "why": "coerce number ಅಲ್ಲದ್ದನ್ನೆಲ್ಲಾ NaN ಮಾಡುತ್ತೆ, ಹಾಗಾಗಿ coerce ಮಾಡುವ ಮೊದಲು ಪದಗಳನ್ನು ನೋಡಿ."
+    },
+    {
+      "q": "8 batches: ಎರಡಕ್ಕೆ dissolution ಇಲ್ಲ, ಬೇರೆ ಒಂದಕ್ಕೆ hardness ಇಲ್ಲ. `qc.dropna()` ಎಷ್ಟು rows ಉಳಿಸುತ್ತೆ?",
+      "why": "ಖಾಲಿ dropna() ಯಾವುದೇ column ನಲ್ಲಿ gap ಇರುವ row ತೆಗೆಯುತ್ತೆ: ಮೂರು rows ಹೋಗುತ್ತವೆ, ಐದು ಉಳಿಯುತ್ತವೆ."
+    },
+    {
+      "q": "Hardness missing ಆಗಿದ್ದರೂ dissolution result ಇರುವ ಪ್ರತಿ batch ಅನ್ನು ಯಾವ line ಉಳಿಸುತ್ತೆ?",
+      "why": "subset ಇಂದ dropna ನೀವು ಕೊಡುವ columns ಮಾತ್ರ ನೋಡುತ್ತೆ."
+    },
+    {
+      "q": "B107 ನ hardness ಎಂದೂ ಅಳೆದಿಲ್ಲ. Batch record ನಲ್ಲಿ ನೀವು ಏನು ಮಾಡಬೇಕು?",
+      "why": "ತುಂಬಿದ value ಅಂದಾಜು. Record ನಲ್ಲಿ ಅದು ಕಲ್ಪಿತ data; analysis copy ನಲ್ಲಿ ಮಾತ್ರ ತುಂಬಿ, ಮತ್ತು ಹೇಳಿ."
+    }
+  ],
+  "exam": {
+    "note": "Practice ಗಾಗಿ important questions. University ಯ ನಿಜವಾದ questions ಬೇರೆ ಇರಬಹುದು."
+  },
+  "mindmap": {
+    "label": "Lesson 4.4 · Data cleaning",
+    "children": [
+      {
+        "label": "Duplicates",
+        "children": [
+          {
+            "label": "duplicated().sum()"
+          },
+          {
+            "label": "drop_duplicates()"
+          },
+          {
+            "label": "subset=[\"batch\"]"
+          }
+        ]
+      },
+      {
+        "label": "Text",
+        "children": [
+          {
+            "label": ".str.strip()"
+          },
+          {
+            "label": ".str.title()"
+          },
+          {
+            "label": "unique() ಇಂದ check"
+          }
+        ]
+      },
+      {
+        "label": "Numbers",
+        "children": [
+          {
+            "label": "ಪದದ ಮೇಲೆ astype fail"
+          },
+          {
+            "label": "to_numeric(errors=\"coerce\")"
+          },
+          {
+            "label": "ಪದ → NaN"
+          }
+        ]
+      },
+      {
+        "label": "dropna()",
+        "children": [
+          {
+            "label": "ಯಾವುದೇ gap → row ಹೋಯಿತು"
+          },
+          {
+            "label": "subset=[\"col\"]"
+          },
+          {
+            "label": "mean() NaN ಬಿಡುತ್ತೆ"
+          }
+        ]
+      },
+      {
+        "label": "fillna()",
+        "children": [
+          {
+            "label": "Value, mean, median"
+          },
+          {
+            "label": "Analysis copy ಮಾತ್ರ"
+          },
+          {
+            "label": "Record ನಲ್ಲಿ ಎಂದೂ ಇಲ್ಲ"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "**Cleaning** table ನ problems ಅನ್ನು code ನಲ್ಲಿ ಸರಿಪಡಿಸುತ್ತೆ, ಪ್ರತಿ ಬದಲಾವಣೆ record ಆಗಿ ಉಳಿದು ಮುಂದಿನ file ಮೇಲೆ ಪುನರಾವರ್ತಿಸಬಹುದು.",
+    "`duplicated().sum()` ಪುನರಾವರ್ತಿತ rows ಎಣಿಸುತ್ತೆ ಮತ್ತು `drop_duplicates()` ಅವನ್ನು ತೆಗೆಯುತ್ತೆ; copies match ಆಗಲಿ ಅಂತ ಮೊದಲು text ಸ್ವಚ್ಛ ಮಾಡಿ.",
+    "`.str.strip().str.title()` text column ನ ಪ್ರತಿ value ಗೆ ಒಂದೇ spelling ಕೊಡುತ್ತೆ; `list(column.unique())` ಇಂದ check ಮಾಡಿ.",
+    "`pd.to_numeric(column, errors=\"coerce\")` text column ಅನ್ನು numbers ಆಗಿ, ಮತ್ತು ಪ್ರತಿ ಪದವನ್ನು `NaN` ಆಗಿ ಬದಲಿಸುತ್ತೆ — ಹಾಗಾಗಿ ಮೊದಲು ಪದಗಳನ್ನು ನೋಡಿ.",
+    "`dropna(subset=[...])` ಬೇಕಾದ values ಇಲ್ಲದ rows ತೆಗೆಯುತ್ತೆ; `fillna()` ಅಂದಾಜು ತುಂಬುತ್ತೆ, ಅದು analysis copy ನಲ್ಲಿ ಸರಿ, QC record ನಲ್ಲಿ ಎಂದೂ ಇಲ್ಲ."
+  ],
+  "animations": [
+    {
+      "steps": [
+        {
+          "say": "Inspection QC file ನಲ್ಲಿ ನಾಲ್ಕು problems ಕಂಡುಹಿಡಿಯಿತು. ಅವನ್ನು ಒಂದೊಂದಾಗಿ ಸ್ವಚ್ಛ ಮಾಡಿ, ಪ್ರತಿಯೊಂದನ್ನೂ code ನ ಒಂದು line ಇಂದ."
+        },
+        {
+          "say": "ಮೊದಲು ಹೆಸರುಗಳು. strip Metformin ನಂತರದ space ತೆಗೆಯುತ್ತೆ, title paracetamol ಗೆ capital P ಕೊಡುತ್ತೆ. ಈಗ ಪ್ರತಿ drug ಗೆ ಒಂದೇ spelling."
+        },
+        {
+          "say": "ಮುಂದೆ, number column ನಲ್ಲಿ pending ಪದ. to numeric, errors coerce ಜೊತೆ, ಅದನ್ನು NaN ಮಾಡುತ್ತೆ, dissolution number column ಆಗುತ್ತೆ."
+        },
+        {
+          "say": "B ನೂರ ನಾಲ್ಕು ಎರಡು ಸಲ type ಆಗಿತ್ತು. drop duplicates ಮೊದಲ copy ಉಳಿಸುತ್ತೆ, ಹಾಗಾಗಿ batch ಒಮ್ಮೆ ಎಣಿಕೆಯಾಗುತ್ತೆ."
+        },
+        {
+          "say": "ಕೊನೆಗೆ gaps. subset ಜೊತೆ dropna result ಇಲ್ಲದ batches ಮಾತ್ರ ಬಿಡುತ್ತೆ. fillna ಅಂದಾಜು ತುಂಬುತ್ತೆ, ಆದರೆ analysis copy ನಲ್ಲಿ ಮಾತ್ರ, record ನಲ್ಲಿ ಎಂದೂ ಇಲ್ಲ."
+        },
+        {
+          "say": "Table ಅನ್ನು ಈಗ ನಂಬಬಹುದು. ಅದನ್ನು ಹೊಸ ಹೆಸರಿನಲ್ಲಿ save ಮಾಡಿ, raw file ಬಂದ ಹಾಗೇ ಇಡಿ."
+        }
+      ]
+    }
+  ],
+  "translatedSections": [
+    "hook",
+    "learn",
+    "explanation",
+    "walkthrough",
+    "errors",
+    "mistakes",
+    "tasks",
+    "quiz",
+    "exam",
+    "mindmap",
+    "summary",
+    "animations",
+    "glossary"
+  ],
+  "glossary": [
+    {
+      "meaning": "Table ನ problems ಅನ್ನು code ಇಂದ ಸರಿಪಡಿಸುವುದು: duplicates, ಅಸ್ತವ್ಯಸ್ತ text, ತಪ್ಪು types ಮತ್ತು missing values."
+    },
+    {
+      "meaning": "ಹಿಂದಿನ row ನ ನಿಖರ copy ಆಗಿರುವ rows ಇಲ್ಲದ table ಕೊಡುತ್ತೆ."
+    },
+    {
+      "meaning": "Text column ನ ಪ್ರತಿ value ಮೇಲೆ strip() ಅಥವಾ title() ತರಹದ string method ನಡೆಸುತ್ತೆ."
+    },
+    {
+      "meaning": "Column ಅನ್ನು numbers ಆಗಿ ಬದಲಿಸುತ್ತೆ; errors=\"coerce\" ಜೊತೆ number ಅಲ್ಲದ್ದು NaN ಆಗುತ್ತೆ."
+    },
+    {
+      "meaning": "Missing values ಇರುವ rows ಇಲ್ಲದ table ಕೊಡುತ್ತೆ; subset ಅದನ್ನು ಆಯ್ದ columns ಗೆ ಸೀಮಿತಗೊಳಿಸುತ್ತೆ."
+    },
+    {
+      "meaning": "Missing values ಅನ್ನು ನೀವು ಕೊಡುವ value ಇಂದ ಬದಲಿಸುತ್ತೆ, 0 ಅಥವಾ column ನ median ತರಹ."
+    }
+  ]
+}

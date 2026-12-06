@@ -732,6 +732,32 @@ G = {
             "hi": "\"Not a Number\": pandas missing value को ऐसे दिखाता है, जैसे file का खाली cell।",
             "kn": "\"Not a Number\": pandas missing value ಅನ್ನು ಹೀಗೆ ಗುರುತಿಸುತ್ತೆ, file ನ ಖಾಲಿ cell ತರಹ."}),
     ],
+    "4-4": [
+        ("Data cleaning", {
+            "en": "Fixing a table's problems in code: duplicates, untidy text, wrong types and missing values.",
+            "hi": "Table की problems को code से ठीक करना: duplicates, बिखरा text, गलत types और missing values।",
+            "kn": "Table ನ problems ಅನ್ನು code ಇಂದ ಸರಿಪಡಿಸುವುದು: duplicates, ಅಸ್ತವ್ಯಸ್ತ text, ತಪ್ಪು types ಮತ್ತು missing values."}),
+        ("drop_duplicates()", {
+            "en": "Returns the table without rows that are exact copies of an earlier row.",
+            "hi": "ऐसी rows के बिना table लौटाता है जो किसी पिछली row की हूबहू copy हैं।",
+            "kn": "ಹಿಂದಿನ row ನ ನಿಖರ copy ಆಗಿರುವ rows ಇಲ್ಲದ table ಕೊಡುತ್ತೆ."}),
+        (".str", {
+            "en": "Runs a string method, like strip() or title(), on every value of a text column.",
+            "hi": "Text column की हर value पर कोई string method चलाता है, जैसे strip() या title()।",
+            "kn": "Text column ನ ಪ್ರತಿ value ಮೇಲೆ strip() ಅಥವಾ title() ತರಹದ string method ನಡೆಸುತ್ತೆ."}),
+        ("pd.to_numeric()", {
+            "en": "Converts a column to numbers; with errors=\"coerce\", anything that is not a number becomes NaN.",
+            "hi": "Column को numbers में बदलता है; errors=\"coerce\" के साथ जो number नहीं वह NaN बन जाता है।",
+            "kn": "Column ಅನ್ನು numbers ಆಗಿ ಬದಲಿಸುತ್ತೆ; errors=\"coerce\" ಜೊತೆ number ಅಲ್ಲದ್ದು NaN ಆಗುತ್ತೆ."}),
+        ("dropna()", {
+            "en": "Returns the table without rows that have missing values; subset limits it to chosen columns.",
+            "hi": "Missing values वाली rows के बिना table लौटाता है; subset इसे चुने columns तक सीमित करता है।",
+            "kn": "Missing values ಇರುವ rows ಇಲ್ಲದ table ಕೊಡುತ್ತೆ; subset ಅದನ್ನು ಆಯ್ದ columns ಗೆ ಸೀಮಿತಗೊಳಿಸುತ್ತೆ."}),
+        ("fillna()", {
+            "en": "Replaces missing values with a value you give, such as 0 or the column's median.",
+            "hi": "Missing values को आपकी दी value से बदलता है, जैसे 0 या column का median।",
+            "kn": "Missing values ಅನ್ನು ನೀವು ಕೊಡುವ value ಇಂದ ಬದಲಿಸುತ್ತೆ, 0 ಅಥವಾ column ನ median ತರಹ."}),
+    ],
 }
 
 
