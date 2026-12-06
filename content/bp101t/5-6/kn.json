@@ -1,0 +1,380 @@
+{
+  "hook": {
+    "title": "Tablet ಕೆಲಸ ಮಾಡುವ ಮೊದಲು ಅದು ಕರಗಬೇಕು",
+    "md": "Tablet ನ drug ಹೊಟ್ಟೆ ಅಥವಾ ಕರುಳಿನಲ್ಲಿ ಕರಗುವವರೆಗೆ ಅದು ಏನೂ ಮಾಡುವುದಿಲ್ಲ; ಕರಗಿದ drug ಮಾತ್ರ absorb ಆಗಬಲ್ಲದು. ಹಾಗಾಗಿ ಪ್ರತಿ batch ಅನ್ನು **dissolution apparatus** ನಲ್ಲಿ test ಮಾಡಲಾಗುತ್ತೆ: ಆರು tablets, ಪ್ರತಿಯೊಂದೂ ಬೆಚ್ಚಗಿನ liquid ನ vessel ನಲ್ಲಿ, ಕಲಕಿ, ನಿಗದಿತ ಸಮಯಗಳಲ್ಲಿ sample ತೆಗೆಯಲಾಗುತ್ತೆ.\n\nನೀವು 3.7 ರಲ್ಲಿ ಒಂಟಿ dissolution result ನೋಡಿದ್ದೀರಿ (\"30 ನಿಮಿಷದಲ್ಲಿ ಕನಿಷ್ಠ 80%\"). ಪ್ರತಿ sample ಅನ್ನು ಸಮಯದ ಎದುರು plot ಮಾಡಿದರೆ **dissolution profile** ಸಿಗುತ್ತೆ: drug ಎಷ್ಟು ವೇಗವಾಗಿ ಹೊರಬರುತ್ತೆ ಎಂಬ ಇಡೀ ಕಥೆ.\n\nBatch release ಆಗುತ್ತಾ, generic brand ನಂತೆ ವರ್ತಿಸುತ್ತಾ, ಮತ್ತು extended-release tablet ಸುರಕ್ಷಿತವಾಗಿರುವಷ್ಟು ನಿಧಾನವಾಗಿ ಬಿಡುಗಡೆ ಮಾಡುತ್ತಾ ಎಂದು profiles ನಿರ್ಧರಿಸುತ್ತವೆ. ಈ lesson ನಲ್ಲಿ ನೀವು ಅವನ್ನು plot ಮಾಡಿ, tablets ನಡುವಿನ ಹರಡುವಿಕೆಯನ್ನು **error bars** ಇಂದ ತೋರಿಸಿ, batch ಅನ್ನು ಅದರ specification ಜೊತೆ ಪರೀಕ್ಷಿಸಿ, ಎರಡು products ಅನ್ನು **similarity factor f2** ಇಂದ ಹೋಲಿಸುತ್ತೀರಿ."
+  },
+  "learn": [
+    "**Dissolution profile** plot ಮಾಡಿ ಒಂದು level ತಲುಪುವ ಸಮಯ ಓದುವುದು ಹೇಗೆ",
+    "**axis=0** ಮತ್ತು **ddof=1** ಇಂದ ಆರು tablets ನ mean ಮತ್ತು **sample standard deviation** ಲೆಕ್ಕ ಹಾಕಿ, **plt.errorbar()** ಇಂದ ತೋರಿಸುವುದು ಹೇಗೆ",
+    "**Stage S1** rule ಇಂದ batch ಅನ್ನು ಅದರ **Q** value ಜೊತೆ ಪರೀಕ್ಷಿಸುವುದು ಹೇಗೆ, ಮತ್ತು ಪ್ರತಿ result report ಮಾಡುವುದು ಯಾಕೆ ಮುಖ್ಯ",
+    "**Similarity factor f2** ಇಂದ ಎರಡು profiles ಹೋಲಿಸುವುದು, ಮತ್ತು **plt.vlines()** ಇಂದ **extended-release** profile ಅನ್ನು ಅದರ limits ಜೊತೆ ಪರೀಕ್ಷಿಸುವುದು ಹೇಗೆ"
+  ],
+  "explanation": [
+    {
+      "heading": "Dissolution profile",
+      "md": "x axis ಮೇಲೆ ಸಮಯ, y axis ಮೇಲೆ **labelled dose ನ ಬಿಡುಗಡೆಯಾದ percentage**. Profile ಯಾವಾಗಲೂ 0 ಇಂದ ಶುರುವಾಗಿ 100% ಕಡೆ ಏರುತ್ತೆ.\n\n```python\nimport matplotlib.pyplot as plt\n\n# Batch R-21: mean % of drug released from 6 tablets (illustrative data)\ntimes = [0, 5, 10, 15, 20, 30, 45, 60]\nreleased = [0, 30, 55, 72, 82, 91, 96, 98]\n\nplt.plot(times, released, marker=\"o\")\nplt.title(\"Dissolution profile, batch R-21\")\nplt.xlabel(\"Time (min)\")\nplt.ylabel(\"Drug released (%)\")\nplt.ylim(0, 105)\nplt.xticks(times)\nplt.show()\n\nprint(\"At 30 min:\", released[times.index(30)], \"%\")\n```\n```\nAt 30 min: 91 %\n```\n![20 ನಿಮಿಷದಲ್ಲಿ 0 ಇಂದ 82% ಗೆ ವೇಗವಾಗಿ ಏರಿ, 60 ನಿಮಿಷಕ್ಕೆ 98% ನಲ್ಲಿ ಸ್ಥಿರವಾಗುವ dissolution profile](media/bp101t/5-6/charts/s1.png)\n\n- `plt.ylim(0, 105)` 0 ಇಂದ 100% ವರೆಗಿನ ಇಡೀ range ತೋರಿಸುತ್ತೆ, ಮೇಲೆ ಸ್ವಲ್ಪ ಜಾಗದೊಂದಿಗೆ.\n- `plt.xticks(times)` ಪ್ರತಿ sampling ಸಮಯಕ್ಕೆ tick ಇಡುತ್ತೆ, samples ಯಾವಾಗ ತೆಗೆದರು ಎಂದು reader ನೋಡಲು.\n- `times.index(30)` 30 min ನ position ಹುಡುಕುತ್ತೆ, ಮತ್ತು `released[...]` ಅಲ್ಲಿನ value ಕೊಡುತ್ತೆ: 91%.\n\nಇದು **immediate-release** tablet: ಹೆಚ್ಚಿನ drug ಮೊದಲ 20 ನಿಮಿಷದಲ್ಲಿ ಹೊರಬರುತ್ತೆ, ನಂತರ ಕರಗಲು ಕಡಿಮೆ ಉಳಿದಿರುವುದರಿಂದ curve ಸ್ಥಿರವಾಗುತ್ತೆ.",
+      "callout": {
+        "title": "Dissolution test",
+        "md": "ಪ್ರತಿ tablet liquid ನ vessel ಗೆ (ಹೆಚ್ಚಾಗಿ 900 mL) ಹೋಗುತ್ತೆ, ಅದನ್ನು 37 °C, ಸುಮಾರು ದೇಹದ ತಾಪಮಾನದಲ್ಲಿ ಇಟ್ಟು, paddle ಇಂದ ಕಲಕಲಾಗುತ್ತೆ ಅಥವಾ ತಿರುಗುವ basket ನಲ್ಲಿ ಇಡಲಾಗುತ್ತೆ. ನಿಗದಿತ ಸಮಯಗಳಲ್ಲಿ samples ತೆಗೆದು drug ಗಾಗಿ analyse ಮಾಡಲಾಗುತ್ತೆ. Pharmacopoeia (IP, USP) apparatus ನಿಗದಿ ಮಾಡುತ್ತೆ; ಪ್ರತಿ product ನ monograph liquid, speed, ಸಮಯಗಳು ಮತ್ತು limits ನಿಗದಿ ಮಾಡುತ್ತೆ."
+      }
+    },
+    {
+      "heading": "ಆರು tablets: error bars ಜೊತೆ mean ± SD",
+      "md": "ಒಂದು curve tablets ಎಷ್ಟು ಭಿನ್ನ ಎಂಬುದನ್ನು ಮುಚ್ಚುತ್ತೆ. ಆರನ್ನೂ 2D NumPy array ಆಗಿ ಇಡಿ, ಪ್ರತಿ tablet ಗೆ ಒಂದು **row** ಮತ್ತು ಪ್ರತಿ ಸಮಯಕ್ಕೆ ಒಂದು **column**, ಮತ್ತು ಪ್ರತಿ column ಅನ್ನು ಸಂಕ್ಷೇಪಿಸಿ.\n\n```python\nimport matplotlib.pyplot as plt\nimport numpy as np\n\n# Batch R-21: % released, one row per tablet (vessel), one column per time\ntimes = np.array([0, 5, 10, 15, 20, 30, 45, 60])\nref = np.array([\n    [0, 26, 51, 68, 80, 89, 94, 97],\n    [0, 32, 57, 74, 83, 92, 97, 98],\n    [0, 36, 61, 78, 85, 94, 99, 99],\n    [0, 28, 53, 70, 81, 90, 95, 98],\n    [0, 24, 49, 66, 79, 88, 93, 97],\n    [0, 34, 59, 76, 84, 93, 98, 99],\n])\n\nmean = ref.mean(axis=0)            # down each column: one mean per time\nsd = ref.std(axis=0, ddof=1)       # sample standard deviation per time\n\nplt.errorbar(times, mean, yerr=sd, marker=\"o\", capsize=4)\nplt.title(\"Batch R-21, mean ± SD of 6 tablets\")\nplt.xlabel(\"Time (min)\")\nplt.ylabel(\"Drug released (%)\")\nplt.ylim(0, 105)\nplt.show()\n\nprint(\"Mean at 15 min:\", mean[3], \"%\")\nprint(\"SD at 15 min:\", round(sd[3], 1), \"%\")\n```\n```\nMean at 15 min: 72.0 %\nSD at 15 min: 4.7 %\n```\n![ಅದೇ profile, ನಿಂತ error bars ಜೊತೆ means ಆಗಿ; bars 5 ಇಂದ 15 ನಿಮಿಷದವರೆಗೆ ಅತಿ ಅಗಲ](media/bp101t/5-6/charts/s2.png)\n\n- `ref.mean(axis=0)` ಪ್ರತಿ column ನಲ್ಲಿ **ಕೆಳಗೆ** ಕೆಲಸ ಮಾಡುತ್ತೆ, ಪ್ರತಿ time point ಗೆ ಒಂದು mean ಕೊಡುತ್ತಾ. `axis=1` ಪ್ರತಿ row ನಲ್ಲಿ ಅಡ್ಡವಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತಿತ್ತು: ಪ್ರತಿ tablet ಗೆ ಒಂದು mean.\n- `ref.std(axis=0, ddof=1)` **sample standard deviation**: ಇದು n (6) ಬದಲು n − 1 (5) ಇಂದ ಭಾಗಿಸುತ್ತೆ, ಆರು tablets ಇಡೀ batch ಅನ್ನು ಪ್ರತಿನಿಧಿಸುವಾಗ ಇದು ಸರಿ.\n- `plt.errorbar(times, mean, yerr=sd, capsize=4)` means ಬರೆಯುತ್ತೆ, ಪ್ರತಿ point ನಲ್ಲಿ ಒಂದು SD ಮೇಲೆ ಮತ್ತು ಒಂದು SD ಕೆಳಗೆ ನಿಂತ bar ಜೊತೆ; `capsize=` ಸಣ್ಣ caps ಸೇರಿಸುತ್ತೆ.\n\nTablets ಇನ್ನೂ ಒಡೆಯುತ್ತಿರುವಾಗ, 5 ಇಂದ 15 ನಿಮಿಷದವರೆಗೆ bars ಅತಿ ಅಗಲ, ಮತ್ತು ಹೆಚ್ಚಿನ drug ಕರಗಿದ ನಂತರ ಕಿರಿದಾಗುತ್ತವೆ.",
+      "callout": {
+        "title": "Sample ಗೆ ddof=1",
+        "md": "NumPy ಯ `std()` ಹೇಳದಿದ್ದರೆ n ಇಂದ ಭಾಗಿಸುತ್ತೆ (`ddof=0`). Pharmacopoeia ಮತ್ತು lab reports **sample** standard deviation ಬಳಸುತ್ತವೆ, n − 1 ಇಂದ ಭಾಗಿಸಿ: `ddof=1` ಬರೆಯಿರಿ. ಆರು tablets ಜೊತೆ ವ್ಯತ್ಯಾಸ ಸುಮಾರು 10%, report ಮಾಡಿದ value ಬದಲಿಸಲು ಸಾಕು."
+      }
+    },
+    {
+      "heading": "Batch pass ಆಗುತ್ತಾ? Q ಮತ್ತು stage S1",
+      "md": "**30 ನಿಮಿಷದಲ್ಲಿ Q = 80%** ತರಹದ specification ಎಂದರೆ ಆ ಹೊತ್ತಿಗೆ labelled dose ನ 80% ಕರಗಿರಬೇಕು. Test stages ನಲ್ಲಿ ನಡೆಯುತ್ತೆ. **Stage S1** ನಲ್ಲಿ ಆರು tablets test ಆಗುತ್ತವೆ ಮತ್ತು **ಪ್ರತಿಯೊಂದೂ** ಕನಿಷ್ಠ **Q + 5%**, ಇಲ್ಲಿ 85%, ಬಿಡುಗಡೆ ಮಾಡಬೇಕು.\n\n```python\nimport matplotlib.pyplot as plt\n\n# Batch R-22: % released at 30 min from each of 6 tablets (illustrative data)\nvessels = [\"V1\", \"V2\", \"V3\", \"V4\", \"V5\", \"V6\"]\nat_30 = [92, 95, 88, 83, 94, 90]\nQ = 80                       # the specification: Q = 80% at 30 min\n\nplt.bar(vessels, at_30)\nplt.axhline(Q + 5, color=\"orange\", linestyle=\"--\", label=\"S1 limit: Q + 5 = 85 %\")\nplt.axhline(Q, color=\"red\", label=\"Q = 80 %\")\nplt.title(\"Batch R-22, 30 min\")\nplt.ylabel(\"Drug released (%)\")\nplt.ylim(0, 115)                         # room above the bars for the legend\nplt.legend(loc=\"upper center\", ncol=2)   # ncol=2: the two entries side by side\nplt.show()\n\nbelow = 0\nfor v in at_30:\n    if v < Q + 5:\n        below = below + 1\nprint(\"Below 85 %:\", below)\nif below == 0:\n    print(\"Stage S1: pass\")\nelse:\n    print(\"Stage S1: fail, test 6 more tablets (S2)\")\n```\n```\nBelow 85 %: 1\nStage S1: fail, test 6 more tablets (S2)\n```\n![30 ನಿಮಿಷದಲ್ಲಿ ಆರು tablets ನ ಆರು bars, 85 ರಲ್ಲಿ dashed line ಮತ್ತು 80 ರಲ್ಲಿ ಕೆಂಪು line ಜೊತೆ; V4, 83 ರಲ್ಲಿ, dashed line ಗಿಂತ ಕೆಳಗಿದೆ](media/bp101t/5-6/charts/s3.png)\n\nTablet V4 83% ಬಿಡುಗಡೆ ಮಾಡಿತು: Q ಗಿಂತ ಮೇಲೆ, ಆದರೆ Q + 5 ಗಿಂತ ಕೆಳಗೆ. Batch fail ಆಗಿಲ್ಲ; ಇದು **stage S2** ಗೆ ಹೋಗುತ್ತೆ, ಅಲ್ಲಿ ಇನ್ನೂ ಆರು tablets test ಆಗಿ ಎಲ್ಲ ಹನ್ನೆರಡರ ಸರಾಸರಿ ಕನಿಷ್ಠ Q ಇರಬೇಕು, ಯಾವ tablet ಕೂಡ Q − 15% ಗಿಂತ ಕೆಳಗಿರಬಾರದು. ಎರಡು limits ಬರೆದ bar chart (5.5) ತೀರ್ಮಾನವನ್ನು ಒಂದೇ ನೋಟದಲ್ಲಿ ತೋರಿಸುತ್ತೆ.",
+      "callout": {
+        "title": "ಪ್ರತಿ tablet report ಮಾಡಿ",
+        "md": "V4 ಅನ್ನು \"ಕೆಟ್ಟ vessel\" ಎನ್ನುವುದು, ತೆಗೆಯುವುದು, ಅಥವಾ pass ಆಗುವವರೆಗೆ ಮತ್ತೆ test ಮಾಡುವುದು ಆಕರ್ಷಕವಾಗಿ ಕಾಣಬಹುದು. ಅದು **testing into compliance**, ಮತ್ತು regulators ಇದನ್ನು data ಸುಳ್ಳು ಮಾಡುವುದು ಎಂದು ಪರಿಗಣಿಸುತ್ತಾರೆ. ಕಡಿಮೆ result report ಆಗಿ, lab ನ ಲಿಖಿತ procedure ಅಡಿ ತನಿಖೆ ಆಗುತ್ತೆ; stages ಇರುವುದೇ ಅದಕ್ಕೆ. ತುಂಬಾ ಕಡಿಮೆ ಬಿಡುಗಡೆ ಮಾಡುವ tablet ಅದನ್ನು ತೆಗೆದುಕೊಳ್ಳುವ ರೋಗಿಗೆ ಕೆಲಸ ಮಾಡದಿರಬಹುದು."
+      }
+    },
+    {
+      "heading": "ಎರಡು products ಹೋಲಿಕೆ: similarity factor f2",
+      "md": "Generic approve ಆಗುವ ಮೊದಲು, ಅಥವಾ factory process ಬದಲಿಸಿದಾಗ, ಅದರ dissolution profile ಅನ್ನು reference ಜೊತೆ ಹೋಲಿಸಲಾಗುತ್ತೆ. ಸಾಮಾನ್ಯ ಅಳತೆ **similarity factor f2**:\n\n*f2 = 50 × log₁₀(100 / √(1 + (R − T)² ನ mean))*\n\n```python\nimport matplotlib.pyplot as plt\nimport math\n\ntimes = [0, 5, 10, 15, 20, 30, 45, 60]\nref = [0, 30, 55, 72, 82, 91, 96, 98]     # reference brand, mean of 12 tablets\ntest = [0, 24, 47, 66, 78, 89, 95, 98]    # generic test batch, mean of 12 tablets\n\nplt.plot(times, ref, marker=\"o\", label=\"Reference (R)\")\nplt.plot(times, test, marker=\"s\", label=\"Test (T)\")\nplt.title(\"Reference vs test\")\nplt.xlabel(\"Time (min)\")\nplt.ylabel(\"Drug released (%)\")\nplt.ylim(0, 105)\nplt.legend(loc=\"lower right\")\nplt.show()\n\n# f2 uses the points from 5 to 30 min (positions 1 to 5)\nr = ref[1:6]\nt = test[1:6]\ntotal = 0\nfor i in range(len(r)):\n    total = total + (r[i] - t[i]) ** 2\nf2 = 50 * math.log10(100 / math.sqrt(1 + total / len(r)))\nprint(\"f2:\", round(f2, 1))\nprint(\"Similar:\", f2 >= 50)\n```\n```\nf2: 62.3\nSimilar: True\n```\n![ಎರಡು dissolution profiles; test curve 30 ನಿಮಿಷದವರೆಗೆ reference ಗಿಂತ ಕೆಲವು percent ಕೆಳಗೆ ಓಡಿ, ನಂತರ ಎರಡೂ ಸೇರುತ್ತವೆ](media/bp101t/5-6/charts/s4.png)\n\n- `ref[1:6]` ಮತ್ತು `test[1:6]` 5 ಇಂದ 30 ನಿಮಿಷದ points ತೆಗೆದುಕೊಳ್ಳುತ್ತವೆ. 0 point ಬಿಡಲಾಗುತ್ತೆ, ಮತ್ತು ಎರಡೂ products 85% ದಾಟಿದ ನಂತರದ points ಕೂಡ: ಬಹುತೇಕ ಪೂರ್ತಿ ಕರಗಿದ ಮೇಲೆ ಅವು ಹೇಗಿದ್ದರೂ ಹೊಂದುತ್ತವೆ ಮತ್ತು ಯಾವುದೇ ಎರಡು products ಅನ್ನು ಒಂದೇ ತರಹ ತೋರಿಸುತ್ತವೆ.\n- Loop squared differences ಕೂಡಿಸುತ್ತೆ; `math.sqrt()` ಮತ್ತು `math.log10()` formula ಮುಗಿಸುತ್ತವೆ.\n- ಒಂದೇ ತರಹದ profiles f2 = 100 ಕೊಡುತ್ತವೆ. ಪ್ರತಿ point ನಲ್ಲಿ 10% ಸರಾಸರಿ ವ್ಯತ್ಯಾಸ ಸುಮಾರು 50 ಕೊಡುತ್ತೆ.\n\n**50 ಅಥವಾ ಹೆಚ್ಚಿನ f2** ಎಂದರೆ profiles similar. ಇಲ್ಲಿ f2 62.3.",
+      "callout": {
+        "title": "Similarity factor (f2)",
+        "md": "**f2** ಎರಡು dissolution profiles ಎಷ್ಟು ಹತ್ತಿರ ಎಂದು ಅಳೆಯುವ 0 ಇಂದ 100 ರ score; 100 ಎಂದರೆ ಒಂದೇ. ಭಾರತದ CDSCO ಸೇರಿ regulators **f2 ≥ 50** ಅನ್ನು similar ಎಂದು ಒಪ್ಪುತ್ತಾರೆ, tablets ಸಂಖ್ಯೆ (ಪ್ರತಿ product ಗೆ 12) ಮತ್ತು ಯಾವ time points ಬಳಸಬೇಕು ಎಂಬ ನಿಯಮಗಳ ಜೊತೆ."
+      }
+    },
+    {
+      "heading": "Extended release: ಹಲವು ಸಮಯಗಳಲ್ಲಿ limits",
+      "md": "**Extended-release** tablet ತನ್ನ drug ಅನ್ನು ನಿಧಾನವಾಗಿ, 12 ಅಥವಾ 24 ಗಂಟೆಗಳಲ್ಲಿ, ಬಿಡುಗಡೆ ಮಾಡಲು ತಯಾರಾಗಿದೆ, ದಿನಕ್ಕೆ ಒಂದು ಅಥವಾ ಎರಡು ಸಲ ತೆಗೆದುಕೊಳ್ಳಲು. ಇದರ specification ಗೆ ಹಲವು ಸಮಯಗಳಲ್ಲಿ limits: ಶುರುವಿನಲ್ಲಿ ತುಂಬಾ ಕಡಿಮೆ ಅಲ್ಲ (ಇಲ್ಲದಿದ್ದರೆ ಕೆಲಸ ಮಾಡಲ್ಲ), ಶುರುವಿನಲ್ಲಿ ತುಂಬಾ ಹೆಚ್ಚು ಅಲ್ಲ (ಇಲ್ಲದಿದ್ದರೆ ಅಸುರಕ್ಷಿತ), ಮತ್ತು ಕೊನೆಗೆ ಬಹುತೇಕ ಎಲ್ಲವೂ.\n\n```python\nimport matplotlib.pyplot as plt\n\n# An extended-release tablet, mean of 6 (illustrative data); time in hours\nhours = [0, 1, 2, 4, 6, 8, 12]\nreleased = [0, 31, 45, 63, 76, 85, 96]\nlimits = {1: (20, 40), 4: (50, 75), 12: (80, 100)}   # time: (lowest, highest) %\n\nplt.plot(hours, released, marker=\"o\", label=\"Released\")\nfor h in limits:\n    low, high = limits[h]\n    plt.vlines(h, low, high, color=\"green\", linewidth=10, alpha=0.3)\nplt.title(\"Extended-release tablet with its limits\")\nplt.xlabel(\"Time (h)\")\nplt.ylabel(\"Drug released (%)\")\nplt.ylim(0, 105)\nplt.show()\n\nfor h in limits:\n    low, high = limits[h]\n    value = released[hours.index(h)]\n    print(h, \"h:\", value, \"%, limits\", low, \"to\", high, \"->\", low <= value <= high)\n```\n```\n1 h: 31 %, limits 20 to 40 -> True\n4 h: 63 %, limits 50 to 75 -> True\n12 h: 96 %, limits 80 to 100 -> True\n```\n![12 ಗಂಟೆಗಳಲ್ಲಿ ನಿಧಾನವಾಗಿ ಏರುವ extended-release profile, 1, 4 ಮತ್ತು 12 ಗಂಟೆಯ limits ಗುರುತಿಸುವ ಹಸಿರು bars ಮೂಲಕ ಹಾದುಹೋಗುತ್ತೆ](media/bp101t/5-6/charts/s5.png)\n\n- `limits` ಒಂದು dictionary (3.2): ಪ್ರತಿ ಸಮಯ ಕನಿಷ್ಠ ಮತ್ತು ಗರಿಷ್ಠ allowed % ನ tuple ಗೆ ಜೋಡಣೆ.\n- `low, high = limits[h]` tuple ಅನ್ನು ಎರಡು ಹೆಸರುಗಳಿಗೆ unpack ಮಾಡುತ್ತೆ.\n- `plt.vlines(h, low, high, linewidth=10, alpha=0.3)` ಸಮಯ `h` ನಲ್ಲಿ `low` ಇಂದ `high` ವರೆಗೆ ದಪ್ಪ, ಪಾರದರ್ಶಕ ನಿಂತ bar ಬರೆಯುತ್ತೆ: allowed window. Profile ಪ್ರತಿ bar ಮೂಲಕ ಹಾದುಹೋಗಬೇಕು.\n\nಮೂರೂ points ತಮ್ಮ limits ಒಳಗಿವೆ.",
+      "callout": {
+        "title": "Dose dumping",
+        "md": "Extended-release tablet ತುಂಬಾ ವೇಗವಾಗಿ ಬಿಡುಗಡೆ ಮಾಡಿದರೆ, ರೋಗಿಗೆ ಇಡೀ ದಿನದ dose ನ ದೊಡ್ಡ ಭಾಗ ಒಂದೇ ಸಲ ಸಿಗುತ್ತೆ: **dose dumping**. ಬಲವಾದ painkiller ಅಥವಾ ಹೃದಯದ ಔಷಧಿಗೆ ಇದು ಅಪಾಯಕಾರಿ ಆಗಬಹುದು. ಅದಕ್ಕೇ ಶುರುವಿನ limits ಗೆ **ಗರಿಷ್ಠ** value ಇರುತ್ತೆ, ಮತ್ತು ಕೆಲವು products ಅನ್ನು alcohol ಇರುವ liquid ನಲ್ಲೂ test ಮಾಡಲಾಗುತ್ತೆ."
+      }
+    }
+  ],
+  "walkthrough": {
+    "intro": "ಒಂದು program ನಲ್ಲಿ lab report: reference brand ಮತ್ತು ಒಂದು generic batch ನ ಆರಾರು tablets, test batch ಅನ್ನು reference ಎದುರು mean ± SD ಆಗಿ, Q ಗುರುತಿಸಿ, ಮತ್ತು f2 ಲೆಕ್ಕ ಹಾಕಿ.",
+    "plot": {
+      "alt": "Reference mean line ಮತ್ತು error bars ಇರುವ test means, 60 ನಿಮಿಷದಲ್ಲಿ 0 ಇಂದ ಸುಮಾರು 98% ವರೆಗೆ ಏರುತ್ತವೆ; test 30 ನಿಮಿಷದವರೆಗೆ reference ಗಿಂತ ಸ್ವಲ್ಪ ಕೆಳಗೆ; 80% ನಲ್ಲಿ ಕೆಂಪು dashed line"
+    },
+    "keyTerms": [
+      {
+        "meaning": "2D array ಯ ಪ್ರತಿ column ನಲ್ಲಿ ಕೆಳಗೆ mean: ಇಲ್ಲಿ, ಪ್ರತಿ time point ಗೆ ಒಂದು mean."
+      },
+      {
+        "meaning": "ಪ್ರತಿ column ನಲ್ಲಿ ಕೆಳಗೆ sample standard deviation, n − 1 ಇಂದ ಭಾಗಿಸಿ."
+      },
+      {
+        "meaning": "Points, ಪ್ರತಿಯೊಂದರ ಮೇಲೆ ಮತ್ತು ಕೆಳಗೆ ಒಂದು SD ನ ನಿಂತ bar ಜೊತೆ, ಸಣ್ಣ caps ಸಹಿತ."
+      },
+      {
+        "meaning": "Similarity factor ನ function: 50 × log₁₀(100 / √(1 + mean squared difference))."
+      },
+      {
+        "meaning": "Column 5 ನ ಪ್ರತಿ row: 30 ನಿಮಿಷದಲ್ಲಿ ಎಲ್ಲ ಆರು tablets."
+      },
+      {
+        "meaning": "ಎರಡು dissolution profiles ಅನ್ನು similar ಎನ್ನುವ ಸಾಮಾನ್ಯ ನಿಯಮ."
+      }
+    ],
+    "steps": [
+      {
+        "say": "ಈ program ಒಂದು generic batch ಅನ್ನು reference brand ಜೊತೆ ಹೋಲಿಸುತ್ತೆ, ಎರಡರ ಆರಾರು tablets ಇಂದ, lab report ಮಾಡುವಂತೆ."
+      },
+      {
+        "say": "Sampling ಸಮಯಗಳು, ನಿಮಿಷಗಳಲ್ಲಿ, NumPy array ಆಗಿ."
+      },
+      {
+        "say": "Reference ನ results: ಪ್ರತಿ tablet ಗೆ ಒಂದು row ಮತ್ತು ಪ್ರತಿ ಸಮಯಕ್ಕೆ ಒಂದು column ಇರುವ table."
+      },
+      {
+        "say": "Test batch, ಅದೇ ರೀತಿ ಇಡಲಾಗಿದೆ."
+      },
+      {
+        "say": "Similarity factor, f two, ನ function."
+      },
+      {
+        "say": "ಇದು ಎರಡು profiles ನಡುವಿನ squared differences ಅನ್ನು point ಇಂದ point ಕೂಡಿಸುತ್ತೆ."
+      },
+      {
+        "say": "ನಂತರ ಸರಾಸರಿ ವ್ಯತ್ಯಾಸವನ್ನು score ಆಗಿ ಬದಲಿಸುತ್ತೆ: profiles ಒಂದೇ ಆಗಿದ್ದರೆ ನೂರು, ದೂರವಾದಂತೆ ಕಡಿಮೆ."
+      },
+      {
+        "say": "ಪ್ರತಿ time point ನಲ್ಲಿ mean, axis ಸಮ ಸೊನ್ನೆ ಜೊತೆ ಪ್ರತಿ column ನಲ್ಲಿ ಕೆಳಗೆ ಲೆಕ್ಕ ಹಾಕಲಾಗಿದೆ."
+      },
+      {
+        "say": "Test batch ನ ಪ್ರತಿ ಸಮಯದ standard deviation, ಆರು tablets ನ sample ಗೆ ddof ಸಮ ಒಂದು ಜೊತೆ."
+      },
+      {
+        "say": "Reference mean, markers ಇರುವ line ಆಗಿ."
+      },
+      {
+        "say": "Test mean, error bars ಜೊತೆ, ಒಂದು standard deviation ಮೇಲೆ ಮತ್ತು ಕೆಳಗೆ, ತುದಿಗಳಲ್ಲಿ ಸಣ್ಣ caps."
+      },
+      {
+        "say": "Q, ಎಂಬತ್ತು percent, ನಲ್ಲಿ ಕೆಂಪು dashed line."
+      },
+      {
+        "say": "Legend ಕೆಳಗಿನ ಬಲದಲ್ಲಿ, ಏರುವ curve ನ ಖಾಲಿ ಮೂಲೆ."
+      },
+      {
+        "say": "Test batch ಶುರುವಿನಲ್ಲಿ ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಕರಗುತ್ತೆ, ನಂತರ ಮೂವತ್ತು ನಿಮಿಷದಿಂದ reference ಗೆ ಹೊಂದುತ್ತೆ."
+      },
+      {
+        "say": "ಐದರಿಂದ ಮೂವತ್ತು ನಿಮಿಷದ points ಇಂದ f two, positions ಒಂದರಿಂದ ಐದು."
+      },
+      {
+        "say": "f two ಅರವತ್ತೆರಡು point ಮೂರು."
+      },
+      {
+        "say": "ಐವತ್ತು ಅಥವಾ ಹೆಚ್ಚು similar ಎಂದು ಪರಿಗಣನೆ, ಹಾಗಾಗಿ profiles similar."
+      },
+      {
+        "say": "ಅತಿ ನಿಧಾನ test tablet ಮೂವತ್ತು ನಿಮಿಷದಲ್ಲಿ ಎಂಬತ್ತಾರು percent ಬಿಡುಗಡೆ ಮಾಡಿತು. ಪ್ರತಿ tablet report ಆಗುತ್ತೆ, ಅತಿ ಕಡಿಮೆಯದೂ."
+      }
+    ]
+  },
+  "errors": {
+    "intro": "ಎರಡೂ errors profiles ಹಿಂದಿನ ಗಣಿತ ಮತ್ತು indexing ಇಂದ ಬರುತ್ತವೆ.",
+    "examples": [
+      {
+        "title": "ಎರಡು lists ಕಳೆಯುವುದು",
+        "md": "Python lists ಅನ್ನು item ಇಂದ item ಕಳೆಯಲಾಗದು. Positions ಮೇಲೆ loop ಮಾಡಿ, `ref[i] - test[i]`, f2 code ಮಾಡುವಂತೆ, ಅಥವಾ ಅವನ್ನು NumPy arrays ಮಾಡಿ: `np.array(ref) - np.array(test)` `[6 8 6]` ಕೊಡುತ್ತೆ."
+      },
+      {
+        "title": "ಇಲ್ಲದ column",
+        "md": "`test[:, 3]` ನಲ್ಲಿ `:` ಎಂದರೆ ಪ್ರತಿ row ಮತ್ತು `3` column. *axis 1* columns, ಮತ್ತು ಕೇವಲ 3 ಇವೆ, 0 ಇಂದ 2 ವರೆಗೆ numbered. Columns ಅನ್ನು 0 ಇಂದ ಎಣಿಸಿ: ಮೂರನೇ time point column 2."
+      }
+    ]
+  },
+  "mistakes": [
+    {
+      "mistake": "ಆರು tablets ಗೆ `ddof=1` ಇಲ್ಲದೆ `std()` ಬಳಸುವುದು",
+      "see": "ಸುಮಾರು 10% ಚಿಕ್ಕ SD, lab ನ report ಗೆ ಹೊಂದುವುದಿಲ್ಲ",
+      "fix": "Sample standard deviation ಗೆ `arr.std(axis=0, ddof=1)` ಬರೆಯಿರಿ."
+    },
+    {
+      "mistake": "ಕೇವಲ mean profile plot ಮಾಡುವುದು",
+      "see": "ಒಂದು ನಿಧಾನ tablet ಅನ್ನು ಮುಚ್ಚುವ smooth curve",
+      "fix": "`plt.errorbar(..., yerr=sd)` ಇಂದ ಹರಡುವಿಕೆ ತೋರಿಸಿ, ಮತ್ತು mean ಜೊತೆ ಅತಿ ಕಡಿಮೆ tablet ಕೂಡ ಪರೀಕ್ಷಿಸಿ."
+    },
+    {
+      "mistake": "60 min ವರೆಗಿನ ಪ್ರತಿ time point ಇಂದ f2 ಲೆಕ್ಕ ಹಾಕುವುದು",
+      "see": "ನಿಜಕ್ಕಿಂತ ಉತ್ತಮವಾಗಿ ಕಾಣುವ f2, ಏಕೆಂದರೆ ಪೂರ್ತಿ ಕರಗಿದ points ಯಾವಾಗಲೂ ಒಪ್ಪುತ್ತವೆ",
+      "fix": "0 ಬಿಡಿ, ಮತ್ತು ಎರಡೂ products 85% ದಾಟಿದ ನಂತರ ಗರಿಷ್ಠ ಒಂದು point ಬಳಸಿ."
+    },
+    {
+      "mistake": "ಕಡಿಮೆ tablet ತೆಗೆಯುವುದು, ಅಥವಾ batch pass ಆಗುವವರೆಗೆ ಮತ್ತೆ test ಮಾಡುವುದು",
+      "see": "ಸುಳ್ಳು data ಮೇಲೆ \"pass\" ಆದ batch",
+      "fix": "ಪ್ರತಿ result report ಮಾಡಿ. Method ಹೇಳುವಂತೆ stage S2 ಗೆ ಹೋಗಿ, ಮತ್ತು ಕಡಿಮೆ tablet ಅನ್ನು ಲಿಖಿತ procedure ಅಡಿ ತನಿಖೆ ಮಾಡಿ."
+    }
+  ],
+  "tasks": [
+    {
+      "title": "80% ಯಾವಾಗ ತಲುಪುತ್ತೆ?",
+      "md": "Profile plot ಮಾಡಿ, ನಂತರ 80% ಅಥವಾ ಹೆಚ್ಚು ಬಿಡುಗಡೆಯಾಗುವ **ಮೊದಲ ಸಮಯ** ಹುಡುಕಿ print ಮಾಡಿ. ಸಿಕ್ಕ ತಕ್ಷಣ loop ನಿಲ್ಲಿಸಿ. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "plt.plot(times, released, marker=\"o\"), axis labels ಮತ್ತು plt.show() ಜೊತೆ.",
+        "for i in range(len(times)): if released[i] >= 80: print(...) ನಂತರ break."
+      ]
+    },
+    {
+      "title": "Mean ಮತ್ತು ಹರಡುವಿಕೆ",
+      "md": "ಪ್ರತಿ time point ನಲ್ಲಿ (ಪ್ರತಿ column ನಲ್ಲಿ ಕೆಳಗೆ) **mean** ಮತ್ತು **sample SD** ಲೆಕ್ಕ ಹಾಕಿ, ಅವನ್ನು **plt.errorbar()** ಇಂದ ಬರೆಯಿರಿ, ಮತ್ತು 10 min ನ values print ಮಾಡಿ. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "mean = test.mean(axis=0) ಮತ್ತು sd = test.std(axis=0, ddof=1)",
+        "plt.errorbar(times, mean, yerr=sd, capsize=4); 10 min position 2: mean[2] ಮತ್ತು round(sd[2], 1)."
+      ]
+    },
+    {
+      "title": "Stage S1",
+      "md": "**Q + 5** ನಲ್ಲಿ dashed line ಬರೆಯಿರಿ. ನಂತರ Q + 5 ಗಿಂತ ಕಡಿಮೆ ಬಿಡುಗಡೆ ಮಾಡಿದ tablets ಎಣಿಸಿ **stage S1** result print ಮಾಡಿ: ಯಾವುದೂ ಇಲ್ಲದಿದ್ದರೆ `pass`, ಇಲ್ಲದಿದ್ದರೆ `fail`. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "plt.axhline(Q + 5, linestyle=\"--\"), ನಂತರ plt.show().",
+        "below = 0; for v in at_30: if v < Q + 5: below = below + 1. ನಂತರ if below == 0: print(\"Stage S1: pass\") else ..."
+      ],
+      "solutionNote": "Batch pass ಆಗುತ್ತೆ, ಆದರೆ ಅತಿ ಕಡಿಮೆ tablet, 86%, limit ಗಿಂತ ಕೇವಲ 1% ಮೇಲಿದೆ. Batches limit ಕಡೆ ಜಾರುತ್ತಿರುವ trend, ಒಂದು fail ಆಗುವ ಮೊದಲೇ, ಗಮನಿಸಲು ಯೋಗ್ಯ."
+    },
+    {
+      "title": "Similar ಆ ಇಲ್ಲವಾ?",
+      "md": "ಎರಡು profiles ನ **f2** ಲೆಕ್ಕ ಹಾಕಿ, ನಂತರ ಅದನ್ನು 1 decimal ಗೆ round ಮಾಡಿ print ಮಾಡಿ ಮತ್ತು ಅದು ಕನಿಷ್ಠ 50 ಆ ಎಂದು ಹೇಳಿ. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "total = 0; for i in range(len(ref)): total = total + (ref[i] - test[i]) ** 2",
+        "f2 = 50 * math.log10(100 / math.sqrt(1 + total / len(ref)))"
+      ],
+      "solutionNote": "Test product ತುಂಬಾ ನಿಧಾನವಾಗಿ ಕರಗುತ್ತೆ: 10 ನಿಮಿಷದಲ್ಲಿ 55% ಎದುರು 28%. 33 ರ f2 ಜೊತೆ ಇದು similar ಅಲ್ಲ, ಮತ್ತು interchangeable ಎಂದು ಪರಿಗಣಿಸಲಾಗದು. ಕಾರಣ, ಬಹುಶಃ ಗಟ್ಟಿಯಾದ tablets ಅಥವಾ ಬೇರೆ granule size, ಕಂಡುಹಿಡಿದು ಸರಿಪಡಿಸಬೇಕು."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Dissolution profile ಏನನ್ನು plot ಮಾಡುತ್ತೆ?",
+      "why": "Dissolution ಅನ್ನು vessel ನಲ್ಲಿ ಅಳೆಯಲಾಗುತ್ತೆ, ದೇಹದಲ್ಲಿ ಅಲ್ಲ: ಪ್ರತಿ ಸಮಯದಲ್ಲಿ dose ನ ಕರಗಿದ %. ರಕ್ತದ levels 5.4 ರ concentration–time curve."
+    },
+    {
+      "q": "`arr` ನಲ್ಲಿ 6 rows (tablets) ಮತ್ತು 8 columns (ಸಮಯಗಳು). `arr.mean(axis=0)` ಏನು ಕೊಡುತ್ತೆ?",
+      "why": "axis=0 rows ನಲ್ಲಿ ಕೆಳಗೆ ಕೆಲಸ ಮಾಡುತ್ತೆ, ಹಾಗಾಗಿ ಪ್ರತಿ column ನ ಸರಾಸರಿ: ಪ್ರತಿ ಸಮಯಕ್ಕೆ ಒಂದು mean."
+    },
+    {
+      "q": "30 min ನಲ್ಲಿ Q = 80%. Stage S1 ನಲ್ಲಿ ಆರು tablets ಪ್ರತಿಯೊಂದೂ ಎಷ್ಟು ಬಿಡುಗಡೆ ಮಾಡಬೇಕು?",
+      "why": "Stage S1 ಗೆ ಪ್ರತಿ tablet Q + 5%, ಇಲ್ಲಿ 85%, ಬೇಕು. ಇಲ್ಲದಿದ್ದರೆ test S2 ಗೆ ಹೋಗುತ್ತೆ."
+    },
+    {
+      "q": "ಎರಡು profiles f2 = 72 ಕೊಡುತ್ತವೆ. ಅದರ ಅರ್ಥವೇನು?",
+      "why": "f2 0 ಇಂದ 100 ವರೆಗೆ; 50 ಅಥವಾ ಹೆಚ್ಚು similar ಎಂದು ಪರಿಗಣನೆ."
+    },
+    {
+      "q": "`plt.errorbar(times, mean, yerr=sd)` ಏನು ಬರೆಯುತ್ತೆ?",
+      "why": "yerr= ಪ್ರತಿ error bar ತನ್ನ point ನ ಮೇಲೆ ಮತ್ತು ಕೆಳಗೆ ಎಷ್ಟು ದೂರ ಹೋಗಬೇಕು ಎಂದು ನಿಗದಿ ಮಾಡುತ್ತೆ."
+    },
+    {
+      "q": "Stage S1 ನಲ್ಲಿ ಒಂದು tablet 79% ಬಿಡುಗಡೆ ಮಾಡುತ್ತೆ, ಮತ್ತು analyst ಗೆ vessel ಮೇಲೆ ಸಂಶಯ. ಸರಿ ಯಾವುದು?",
+      "why": "Pass ಮಾಡಲು ತೆಗೆಯುವುದು ಅಥವಾ ಮತ್ತೆ test ಮಾಡುವುದು testing into compliance. ಪ್ರತಿ result report ಆಗಿ ತನಿಖೆ ಆಗುತ್ತೆ."
+    }
+  ],
+  "exam": {
+    "note": "Practice ಗಾಗಿ important questions. University ಯ ನಿಜವಾದ questions ಬೇರೆ ಇರಬಹುದು."
+  },
+  "mindmap": {
+    "label": "Lesson 5.6 · Dissolution profiles",
+    "children": [
+      {
+        "label": "Profile",
+        "children": [
+          {
+            "label": "ಸಮಯದ ಎದುರು ಬಿಡುಗಡೆಯಾದ %"
+          },
+          {
+            "label": "plt.ylim(0, 105)"
+          },
+          {
+            "label": "Immediate release"
+          }
+        ]
+      },
+      {
+        "label": "ಆರು tablets",
+        "children": [
+          {
+            "label": "mean(axis=0)"
+          },
+          {
+            "label": "std(ddof=1)"
+          },
+          {
+            "label": "plt.errorbar()"
+          }
+        ]
+      },
+      {
+        "label": "Specification",
+        "children": [
+          {
+            "label": "30 min ನಲ್ಲಿ Q"
+          },
+          {
+            "label": "S1: ಪ್ರತಿಯೊಂದೂ ≥ Q + 5"
+          },
+          {
+            "label": "ಪ್ರತಿ tablet report"
+          }
+        ]
+      },
+      {
+        "label": "ಹೋಲಿಕೆ",
+        "children": [
+          {
+            "label": "f2 formula"
+          },
+          {
+            "label": "f2 ≥ 50: similar"
+          },
+          {
+            "label": "85% ವರೆಗಿನ points"
+          }
+        ]
+      },
+      {
+        "label": "Extended release",
+        "children": [
+          {
+            "label": "ಸಮಯಗಳಲ್ಲಿ limits"
+          },
+          {
+            "label": "plt.vlines()"
+          },
+          {
+            "label": "Dose dumping"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "**Dissolution profile** labelled dose ನ ಬಿಡುಗಡೆಯಾದ % ಅನ್ನು ಸಮಯದ ಎದುರು plot ಮಾಡುತ್ತೆ; ಅದನ್ನು 0 ಇಂದ 100% ವರೆಗೆ, ಪ್ರತಿ sampling ಸಮಯಕ್ಕೆ tick ಜೊತೆ plot ಮಾಡಿ.",
+    "ಆರು tablets ಅನ್ನು 2D array ಆಗಿ ಇಡಿ; `mean(axis=0)` ಮತ್ತು `std(axis=0, ddof=1)` ಪ್ರತಿ ಸಮಯದ mean ಮತ್ತು sample SD ಕೊಡುತ್ತವೆ, ಮತ್ತು `plt.errorbar()` ಅವನ್ನು ತೋರಿಸುತ್ತೆ.",
+    "Specification Q ಜೊತೆ, **stage S1** ಗೆ ಪ್ರತಿ tablet Q + 5% ಅಥವಾ ಹೆಚ್ಚು ಬೇಕು; ಇಲ್ಲದಿದ್ದರೆ test S2 ಗೆ ಹೋಗುತ್ತೆ. ಪ್ರತಿ result report ಆಗುತ್ತೆ: pass ಮಾಡಲು ಮತ್ತೆ test ಮಾಡುವುದು testing into compliance.",
+    "**Similarity factor f2** ಎರಡು profiles ಹೋಲಿಸುತ್ತೆ; **f2 ≥ 50** ಎಂದರೆ similar. 0 ಬಿಡಿ ಮತ್ತು ಎರಡೂ 85% ದಾಟಿದ ನಂತರ ಗರಿಷ್ಠ ಒಂದು point ಬಳಸಿ.",
+    "**Extended-release** tablet ಗೆ ಹಲವು ಸಮಯಗಳಲ್ಲಿ limits, `plt.vlines()` ಇಂದ ಬರೆಯಲಾಗುತ್ತೆ; ತುಂಬಾ ವೇಗದ ಬಿಡುಗಡೆ **dose dumping** ಅಪಾಯ ತರುತ್ತೆ."
+  ],
+  "animations": [
+    {
+      "steps": [
+        {
+          "say": "ಆರು tablets ಬೆಚ್ಚಗಿನ liquid ನ ಆರು vessels ಗೆ, ದೇಹದ ತಾಪಮಾನದಲ್ಲಿ, ಬೀಳುತ್ತವೆ, ಮತ್ತು paddles ತಿರುಗಲು ಶುರುವಾಗುತ್ತವೆ."
+        },
+        {
+          "say": "ಐದು ನಿಮಿಷದಲ್ಲಿ ಪ್ರತಿ vessel ಇಂದ sample. ಕೆಲವು tablets ಇತರಕ್ಕಿಂತ ವೇಗವಾಗಿ ಒಡೆಯುತ್ತವೆ: ಇಪ್ಪತ್ನಾಲ್ಕರಿಂದ ಮೂವತ್ತಾರು percent."
+        },
+        {
+          "say": "ಹದಿನೈದು ನಿಮಿಷದ ಹೊತ್ತಿಗೆ drug ವೇಗವಾಗಿ ಹೊರಬರುತ್ತಿದೆ. Tablets ಇನ್ನೂ ಕೆಲವು percent ಅಂತರದಲ್ಲಿವೆ."
+        },
+        {
+          "say": "ಪ್ರತಿ time point ಒಂದು mean ಮತ್ತು ಒಂದು standard deviation ಆಗುತ್ತೆ, ಮತ್ತು means ಇಂದ profile ಆಗುತ್ತೆ."
+        },
+        {
+          "say": "ನಂತರ profile ಅನ್ನು ನಿರ್ಣಯಿಸಲಾಗುತ್ತೆ: specification Q ಎದುರು, ಮತ್ತು reference product ಎದುರು."
+        }
+      ]
+    }
+  ],
+  "translatedSections": [
+    "hook",
+    "learn",
+    "explanation",
+    "walkthrough",
+    "errors",
+    "mistakes",
+    "tasks",
+    "quiz",
+    "exam",
+    "mindmap",
+    "summary",
+    "animations",
+    "glossary"
+  ],
+  "glossary": [
+    {
+      "meaning": "Dissolution test ನಲ್ಲಿ tablet ನ labelled dose ನ ಬಿಡುಗಡೆಯಾದ %, ಸಮಯದ ಎದುರು plot ಮಾಡಿದ್ದು."
+    },
+    {
+      "meaning": "ನಿಗದಿತ ಸಮಯದೊಳಗೆ ಕರಗಬೇಕಾದ drug ಪ್ರಮಾಣ, labelled dose ನ % ಆಗಿ, ಉದಾ. 30 min ನಲ್ಲಿ Q = 80%."
+    },
+    {
+      "meaning": "Dissolution test ನ ಮೊದಲ stage: 6 tablets, ಪ್ರತಿಯೊಂದೂ ಕನಿಷ್ಠ Q + 5% ಬಿಡುಗಡೆ ಮಾಡಬೇಕು; ಇಲ್ಲದಿದ್ದರೆ stage S2 ನಲ್ಲಿ ಇನ್ನೂ 6 test ಆಗುತ್ತವೆ."
+    },
+    {
+      "meaning": "Point ನ ಮೇಲೆ-ಕೆಳಗೆ ಹರಡುವಿಕೆ ತೋರಿಸುವ line, ಸಾಮಾನ್ಯವಾಗಿ ಒಂದು standard deviation, plt.errorbar(x, y, yerr=sd) ಇಂದ."
+    },
+    {
+      "meaning": "Sample ನ standard deviation, n − 1 ಇಂದ ಭಾಗಿಸಿ; NumPy ನಲ್ಲಿ arr.std(ddof=1)."
+    },
+    {
+      "meaning": "ಎರಡು dissolution profiles ಹೋಲಿಸುವ 0 ಇಂದ 100 ರ score; 50 ಅಥವಾ ಹೆಚ್ಚು ಎಂದರೆ similar."
+    },
+    {
+      "meaning": "ಹಲವು ಗಂಟೆಗಳಲ್ಲಿ drug ಅನ್ನು ನಿಧಾನವಾಗಿ ಬಿಡುಗಡೆ ಮಾಡುವ dosage form, ದಿನಕ್ಕೆ ಒಂದು ಅಥವಾ ಎರಡು ಸಲ ತೆಗೆದುಕೊಳ್ಳಲು."
+    },
+    {
+      "meaning": "Batch pass ಆಗುವವರೆಗೆ results ತೆಗೆಯುವುದು ಅಥವಾ ಮತ್ತೆ test ಮಾಡುವುದು; regulators ಇದನ್ನು data ಸುಳ್ಳು ಮಾಡುವುದು ಎಂದು ಪರಿಗಣಿಸುತ್ತಾರೆ."
+    }
+  ]
+}

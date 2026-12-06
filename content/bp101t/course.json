@@ -348,8 +348,11 @@
         {
           "id": "5-6",
           "title": "Dissolution profiles",
-          "available": false,
-          "translations": []
+          "available": true,
+          "translations": [
+            "hi",
+            "kn"
+          ]
         },
         {
           "id": "5-7",

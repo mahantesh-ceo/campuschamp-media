@@ -960,6 +960,40 @@ G = {
             "hi": "Pharmacovigilance में, drug और reaction के बीच संभावित संबंध जिसकी जाँच होनी चाहिए; सबूत नहीं।",
             "kn": "Pharmacovigilance ನಲ್ಲಿ, drug ಮತ್ತು reaction ನಡುವಿನ ತನಿಖೆಗೆ ಯೋಗ್ಯವಾದ ಸಂಭಾವ್ಯ ಸಂಬಂಧ; ಪುರಾವೆ ಅಲ್ಲ."}),
     ],
+    "5-6": [
+        ("Dissolution profile", {
+            "en": "The % of a tablet's labelled dose released, plotted against time in a dissolution test.",
+            "hi": "Dissolution test में tablet की labelled dose का निकला %, समय के सामने plot किया गया।",
+            "kn": "Dissolution test ನಲ್ಲಿ tablet ನ labelled dose ನ ಬಿಡುಗಡೆಯಾದ %, ಸಮಯದ ಎದುರು plot ಮಾಡಿದ್ದು."}),
+        ("Q value", {
+            "en": "The amount of drug, as % of the labelled dose, that should be dissolved by a set time, e.g. Q = 80% at 30 min.",
+            "hi": "तय समय तक घुलनी चाहिए drug की मात्रा, labelled dose के % में, जैसे 30 min पर Q = 80%।",
+            "kn": "ನಿಗದಿತ ಸಮಯದೊಳಗೆ ಕರಗಬೇಕಾದ drug ಪ್ರಮಾಣ, labelled dose ನ % ಆಗಿ, ಉದಾ. 30 min ನಲ್ಲಿ Q = 80%."}),
+        ("Stage S1", {
+            "en": "The first stage of a dissolution test: 6 tablets, each of which must release at least Q + 5%; otherwise stage S2 tests 6 more.",
+            "hi": "Dissolution test का पहला stage: 6 tablets, हर एक को कम से कम Q + 5% निकालना चाहिए; नहीं तो stage S2 में 6 और test होती हैं।",
+            "kn": "Dissolution test ನ ಮೊದಲ stage: 6 tablets, ಪ್ರತಿಯೊಂದೂ ಕನಿಷ್ಠ Q + 5% ಬಿಡುಗಡೆ ಮಾಡಬೇಕು; ಇಲ್ಲದಿದ್ದರೆ stage S2 ನಲ್ಲಿ ಇನ್ನೂ 6 test ಆಗುತ್ತವೆ."}),
+        ("Error bar", {
+            "en": "A line above and below a point showing the spread, usually one standard deviation, drawn with plt.errorbar(x, y, yerr=sd).",
+            "hi": "Point के ऊपर-नीचे फैलाव दिखाने वाली line, आमतौर पर एक standard deviation, plt.errorbar(x, y, yerr=sd) से।",
+            "kn": "Point ನ ಮೇಲೆ-ಕೆಳಗೆ ಹರಡುವಿಕೆ ತೋರಿಸುವ line, ಸಾಮಾನ್ಯವಾಗಿ ಒಂದು standard deviation, plt.errorbar(x, y, yerr=sd) ಇಂದ."}),
+        ("Sample standard deviation", {
+            "en": "The standard deviation of a sample, dividing by n − 1; in NumPy, arr.std(ddof=1).",
+            "hi": "Sample का standard deviation, n − 1 से भाग देकर; NumPy में arr.std(ddof=1)।",
+            "kn": "Sample ನ standard deviation, n − 1 ಇಂದ ಭಾಗಿಸಿ; NumPy ನಲ್ಲಿ arr.std(ddof=1)."}),
+        ("Similarity factor (f2)", {
+            "en": "A score from 0 to 100 comparing two dissolution profiles; f2 of 50 or more means similar.",
+            "hi": "दो dissolution profiles की तुलना करने वाला 0 से 100 का score; 50 या ज़्यादा का मतलब similar।",
+            "kn": "ಎರಡು dissolution profiles ಹೋಲಿಸುವ 0 ಇಂದ 100 ರ score; 50 ಅಥವಾ ಹೆಚ್ಚು ಎಂದರೆ similar."}),
+        ("Extended release", {
+            "en": "A dosage form made to release its drug slowly over many hours, so it can be taken once or twice a day.",
+            "hi": "ऐसी dosage form जो drug को कई घंटों में धीरे-धीरे निकालती है, ताकि दिन में एक या दो बार ली जा सके।",
+            "kn": "ಹಲವು ಗಂಟೆಗಳಲ್ಲಿ drug ಅನ್ನು ನಿಧಾನವಾಗಿ ಬಿಡುಗಡೆ ಮಾಡುವ dosage form, ದಿನಕ್ಕೆ ಒಂದು ಅಥವಾ ಎರಡು ಸಲ ತೆಗೆದುಕೊಳ್ಳಲು."}),
+        ("Testing into compliance", {
+            "en": "Dropping results or re-testing until a batch passes; regulators treat it as falsifying data.",
+            "hi": "Batch pass होने तक results हटाना या दोबारा test करना; regulators इसे data falsify करना मानते हैं।",
+            "kn": "Batch pass ಆಗುವವರೆಗೆ results ತೆಗೆಯುವುದು ಅಥವಾ ಮತ್ತೆ test ಮಾಡುವುದು; regulators ಇದನ್ನು data ಸುಳ್ಳು ಮಾಡುವುದು ಎಂದು ಪರಿಗಣಿಸುತ್ತಾರೆ."}),
+    ],
 }
 
 

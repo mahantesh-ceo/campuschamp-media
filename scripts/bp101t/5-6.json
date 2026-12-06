@@ -1,0 +1,203 @@
+{
+  "course": "bp101t",
+  "lesson": "5-6",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "en",
+      "tts": [
+        "This program compares a generic batch with the reference brand, from six tablets of each, the way a lab reports it.",
+        "The sampling times, in minutes, as a NumPy array.",
+        "The reference results: a table with one row per tablet and one column per time.",
+        "The test batch, laid out the same way.",
+        "A function for the similarity factor, f two.",
+        "It adds up the squared differences between the two profiles, point by point.",
+        "Then turns the average difference into a score: one hundred when the profiles are identical, lower as they move apart.",
+        "The mean at each time point, worked out down each column with axis equals zero.",
+        "The test batch's standard deviation at each time, with ddof equals one for a sample of six tablets.",
+        "The reference mean, as a line with markers.",
+        "The test mean with error bars, one standard deviation up and down, and small caps on the ends.",
+        "A red dashed line at Q, eighty percent.",
+        "The legend in the lower right, the empty corner of a rising curve.",
+        "The test batch dissolves a little more slowly at first, then matches the reference from thirty minutes on.",
+        "f two from the points between five and thirty minutes, positions one to five.",
+        "f two is sixty two point three.",
+        "Fifty or more counts as similar, so the profiles are similar.",
+        "The slowest test tablet released eighty six percent at thirty minutes. Every tablet is reported, including the lowest."
+      ],
+      "display": [
+        "This program compares a generic batch with the reference brand, from six tablets of each, the way a lab reports it.",
+        "The sampling times, in minutes, as a NumPy array.",
+        "The reference results: a table with one row per tablet and one column per time.",
+        "The test batch, laid out the same way.",
+        "A function for the similarity factor, f two.",
+        "It adds up the squared differences between the two profiles, point by point.",
+        "Then turns the average difference into a score: one hundred when the profiles are identical, lower as they move apart.",
+        "The mean at each time point, worked out down each column with axis equals zero.",
+        "The test batch's standard deviation at each time, with ddof equals one for a sample of six tablets.",
+        "The reference mean, as a line with markers.",
+        "The test mean with error bars, one standard deviation up and down, and small caps on the ends.",
+        "A red dashed line at Q, eighty percent.",
+        "The legend in the lower right, the empty corner of a rising curve.",
+        "The test batch dissolves a little more slowly at first, then matches the reference from thirty minutes on.",
+        "f two from the points between five and thirty minutes, positions one to five.",
+        "f two is sixty two point three.",
+        "Fifty or more counts as similar, so the profiles are similar.",
+        "The slowest test tablet released eighty six percent at thirty minutes. Every tablet is reported, including the lowest."
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "hi",
+      "tts": [
+        "यह program एक generic batch की तुलना reference brand से करता है, दोनों की छह-छह tablets से, जैसे lab report करती है।",
+        "Sampling के समय, मिनटों में, NumPy array के रूप में।",
+        "Reference के results: एक table जिसमें हर tablet की एक row और हर समय का एक column है।",
+        "Test batch, उसी तरह रखा हुआ।",
+        "Similarity factor, f two, का function।",
+        "यह दोनों profiles के बीच के squared differences, point-दर-point, जोड़ता है।",
+        "फिर औसत फ़र्क को score में बदलता है: profiles एक जैसे हों तो सौ, दूर होते जाएँ तो कम।",
+        "हर time point पर mean, axis बराबर शून्य के साथ हर column में नीचे की ओर निकाला गया।",
+        "Test batch का हर समय पर standard deviation, छह tablets के sample के लिए ddof बराबर एक के साथ।",
+        "Reference mean, markers वाली line के रूप में।",
+        "Test mean, error bars के साथ, एक standard deviation ऊपर और नीचे, सिरों पर छोटे caps।",
+        "Q, अस्सी percent, पर लाल dashed line।",
+        "Legend नीचे दाईं ओर, बढ़ते curve का खाली कोना।",
+        "Test batch शुरू में थोड़ा धीरे घुलता है, फिर तीस मिनट से reference से मेल खाता है।",
+        "पाँच से तीस मिनट के points से f two, positions एक से पाँच।",
+        "f two बासठ point तीन है।",
+        "पचास या ज़्यादा similar माना जाता है, इसलिए profiles similar हैं।",
+        "सबसे धीमी test tablet ने तीस मिनट पर छियासी percent निकाला। हर tablet report होती है, सबसे कम वाली भी।"
+      ],
+      "display": [
+        "यह program एक generic batch की तुलना reference brand से करता है, दोनों की छह-छह tablets से, जैसे lab report करती है।",
+        "Sampling के समय, मिनटों में, NumPy array के रूप में।",
+        "Reference के results: एक table जिसमें हर tablet की एक row और हर समय का एक column है।",
+        "Test batch, उसी तरह रखा हुआ।",
+        "Similarity factor, f two, का function।",
+        "यह दोनों profiles के बीच के squared differences, point-दर-point, जोड़ता है।",
+        "फिर औसत फ़र्क को score में बदलता है: profiles एक जैसे हों तो सौ, दूर होते जाएँ तो कम।",
+        "हर time point पर mean, axis बराबर शून्य के साथ हर column में नीचे की ओर निकाला गया।",
+        "Test batch का हर समय पर standard deviation, छह tablets के sample के लिए ddof बराबर एक के साथ।",
+        "Reference mean, markers वाली line के रूप में।",
+        "Test mean, error bars के साथ, एक standard deviation ऊपर और नीचे, सिरों पर छोटे caps।",
+        "Q, अस्सी percent, पर लाल dashed line।",
+        "Legend नीचे दाईं ओर, बढ़ते curve का खाली कोना।",
+        "Test batch शुरू में थोड़ा धीरे घुलता है, फिर तीस मिनट से reference से मेल खाता है।",
+        "पाँच से तीस मिनट के points से f two, positions एक से पाँच।",
+        "f two बासठ point तीन है।",
+        "पचास या ज़्यादा similar माना जाता है, इसलिए profiles similar हैं।",
+        "सबसे धीमी test tablet ने तीस मिनट पर छियासी percent निकाला। हर tablet report होती है, सबसे कम वाली भी।"
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "kn",
+      "tts": [
+        "ಈ program ಒಂದು generic batch ಅನ್ನು reference brand ಜೊತೆ ಹೋಲಿಸುತ್ತೆ, ಎರಡರ ಆರಾರು tablets ಇಂದ, lab report ಮಾಡುವಂತೆ.",
+        "Sampling ಸಮಯಗಳು, ನಿಮಿಷಗಳಲ್ಲಿ, NumPy array ಆಗಿ.",
+        "Reference ನ results: ಪ್ರತಿ tablet ಗೆ ಒಂದು row ಮತ್ತು ಪ್ರತಿ ಸಮಯಕ್ಕೆ ಒಂದು column ಇರುವ table.",
+        "Test batch, ಅದೇ ರೀತಿ ಇಡಲಾಗಿದೆ.",
+        "Similarity factor, f two, ನ function.",
+        "ಇದು ಎರಡು profiles ನಡುವಿನ squared differences ಅನ್ನು point ಇಂದ point ಕೂಡಿಸುತ್ತೆ.",
+        "ನಂತರ ಸರಾಸರಿ ವ್ಯತ್ಯಾಸವನ್ನು score ಆಗಿ ಬದಲಿಸುತ್ತೆ: profiles ಒಂದೇ ಆಗಿದ್ದರೆ ನೂರು, ದೂರವಾದಂತೆ ಕಡಿಮೆ.",
+        "ಪ್ರತಿ time point ನಲ್ಲಿ mean, axis ಸಮ ಸೊನ್ನೆ ಜೊತೆ ಪ್ರತಿ column ನಲ್ಲಿ ಕೆಳಗೆ ಲೆಕ್ಕ ಹಾಕಲಾಗಿದೆ.",
+        "Test batch ನ ಪ್ರತಿ ಸಮಯದ standard deviation, ಆರು tablets ನ sample ಗೆ ddof ಸಮ ಒಂದು ಜೊತೆ.",
+        "Reference mean, markers ಇರುವ line ಆಗಿ.",
+        "Test mean, error bars ಜೊತೆ, ಒಂದು standard deviation ಮೇಲೆ ಮತ್ತು ಕೆಳಗೆ, ತುದಿಗಳಲ್ಲಿ ಸಣ್ಣ caps.",
+        "Q, ಎಂಬತ್ತು percent, ನಲ್ಲಿ ಕೆಂಪು dashed line.",
+        "Legend ಕೆಳಗಿನ ಬಲದಲ್ಲಿ, ಏರುವ curve ನ ಖಾಲಿ ಮೂಲೆ.",
+        "Test batch ಶುರುವಿನಲ್ಲಿ ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಕರಗುತ್ತೆ, ನಂತರ ಮೂವತ್ತು ನಿಮಿಷದಿಂದ reference ಗೆ ಹೊಂದುತ್ತೆ.",
+        "ಐದರಿಂದ ಮೂವತ್ತು ನಿಮಿಷದ points ಇಂದ f two, positions ಒಂದರಿಂದ ಐದು.",
+        "f two ಅರವತ್ತೆರಡು point ಮೂರು.",
+        "ಐವತ್ತು ಅಥವಾ ಹೆಚ್ಚು similar ಎಂದು ಪರಿಗಣನೆ, ಹಾಗಾಗಿ profiles similar.",
+        "ಅತಿ ನಿಧಾನ test tablet ಮೂವತ್ತು ನಿಮಿಷದಲ್ಲಿ ಎಂಬತ್ತಾರು percent ಬಿಡುಗಡೆ ಮಾಡಿತು. ಪ್ರತಿ tablet report ಆಗುತ್ತೆ, ಅತಿ ಕಡಿಮೆಯದೂ."
+      ],
+      "display": [
+        "ಈ program ಒಂದು generic batch ಅನ್ನು reference brand ಜೊತೆ ಹೋಲಿಸುತ್ತೆ, ಎರಡರ ಆರಾರು tablets ಇಂದ, lab report ಮಾಡುವಂತೆ.",
+        "Sampling ಸಮಯಗಳು, ನಿಮಿಷಗಳಲ್ಲಿ, NumPy array ಆಗಿ.",
+        "Reference ನ results: ಪ್ರತಿ tablet ಗೆ ಒಂದು row ಮತ್ತು ಪ್ರತಿ ಸಮಯಕ್ಕೆ ಒಂದು column ಇರುವ table.",
+        "Test batch, ಅದೇ ರೀತಿ ಇಡಲಾಗಿದೆ.",
+        "Similarity factor, f two, ನ function.",
+        "ಇದು ಎರಡು profiles ನಡುವಿನ squared differences ಅನ್ನು point ಇಂದ point ಕೂಡಿಸುತ್ತೆ.",
+        "ನಂತರ ಸರಾಸರಿ ವ್ಯತ್ಯಾಸವನ್ನು score ಆಗಿ ಬದಲಿಸುತ್ತೆ: profiles ಒಂದೇ ಆಗಿದ್ದರೆ ನೂರು, ದೂರವಾದಂತೆ ಕಡಿಮೆ.",
+        "ಪ್ರತಿ time point ನಲ್ಲಿ mean, axis ಸಮ ಸೊನ್ನೆ ಜೊತೆ ಪ್ರತಿ column ನಲ್ಲಿ ಕೆಳಗೆ ಲೆಕ್ಕ ಹಾಕಲಾಗಿದೆ.",
+        "Test batch ನ ಪ್ರತಿ ಸಮಯದ standard deviation, ಆರು tablets ನ sample ಗೆ ddof ಸಮ ಒಂದು ಜೊತೆ.",
+        "Reference mean, markers ಇರುವ line ಆಗಿ.",
+        "Test mean, error bars ಜೊತೆ, ಒಂದು standard deviation ಮೇಲೆ ಮತ್ತು ಕೆಳಗೆ, ತುದಿಗಳಲ್ಲಿ ಸಣ್ಣ caps.",
+        "Q, ಎಂಬತ್ತು percent, ನಲ್ಲಿ ಕೆಂಪು dashed line.",
+        "Legend ಕೆಳಗಿನ ಬಲದಲ್ಲಿ, ಏರುವ curve ನ ಖಾಲಿ ಮೂಲೆ.",
+        "Test batch ಶುರುವಿನಲ್ಲಿ ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಕರಗುತ್ತೆ, ನಂತರ ಮೂವತ್ತು ನಿಮಿಷದಿಂದ reference ಗೆ ಹೊಂದುತ್ತೆ.",
+        "ಐದರಿಂದ ಮೂವತ್ತು ನಿಮಿಷದ points ಇಂದ f two, positions ಒಂದರಿಂದ ಐದು.",
+        "f two ಅರವತ್ತೆರಡು point ಮೂರು.",
+        "ಐವತ್ತು ಅಥವಾ ಹೆಚ್ಚು similar ಎಂದು ಪರಿಗಣನೆ, ಹಾಗಾಗಿ profiles similar.",
+        "ಅತಿ ನಿಧಾನ test tablet ಮೂವತ್ತು ನಿಮಿಷದಲ್ಲಿ ಎಂಬತ್ತಾರು percent ಬಿಡುಗಡೆ ಮಾಡಿತು. ಪ್ರತಿ tablet report ಆಗುತ್ತೆ, ಅತಿ ಕಡಿಮೆಯದೂ."
+      ]
+    },
+    {
+      "id": "anim-dissolution",
+      "prefix": "anim-dissolution-",
+      "lang": "en",
+      "tts": [
+        "Six tablets drop into six vessels of warm liquid, at body temperature, and the paddles start turning.",
+        "At five minutes, a sample from each vessel. Some tablets break up faster than others: twenty four to thirty six percent.",
+        "By fifteen minutes the drug is pouring out. The tablets are still a few percent apart.",
+        "Each time point becomes a mean and a standard deviation, and the means make the profile.",
+        "Then the profile is judged: against the specification Q, and against the reference product."
+      ],
+      "display": [
+        "Six tablets drop into six vessels of warm liquid, at body temperature, and the paddles start turning.",
+        "At five minutes, a sample from each vessel. Some tablets break up faster than others: twenty four to thirty six percent.",
+        "By fifteen minutes the drug is pouring out. The tablets are still a few percent apart.",
+        "Each time point becomes a mean and a standard deviation, and the means make the profile.",
+        "Then the profile is judged: against the specification Q, and against the reference product."
+      ]
+    },
+    {
+      "id": "anim-dissolution",
+      "prefix": "anim-dissolution-",
+      "lang": "hi",
+      "tts": [
+        "छह tablets गर्म liquid के छह vessels में, शरीर के तापमान पर, गिरती हैं, और paddles घूमने लगते हैं।",
+        "पाँच मिनट पर हर vessel से sample। कुछ tablets दूसरों से तेज़ टूटती हैं: चौबीस से छत्तीस percent।",
+        "पंद्रह मिनट तक drug तेज़ी से निकल रही है। Tablets अभी भी कुछ percent अलग हैं।",
+        "हर time point एक mean और एक standard deviation बनता है, और means से profile बनता है।",
+        "फिर profile को परखा जाता है: specification Q के सामने, और reference product के सामने।"
+      ],
+      "display": [
+        "छह tablets गर्म liquid के छह vessels में, शरीर के तापमान पर, गिरती हैं, और paddles घूमने लगते हैं।",
+        "पाँच मिनट पर हर vessel से sample। कुछ tablets दूसरों से तेज़ टूटती हैं: चौबीस से छत्तीस percent।",
+        "पंद्रह मिनट तक drug तेज़ी से निकल रही है। Tablets अभी भी कुछ percent अलग हैं।",
+        "हर time point एक mean और एक standard deviation बनता है, और means से profile बनता है।",
+        "फिर profile को परखा जाता है: specification Q के सामने, और reference product के सामने।"
+      ]
+    },
+    {
+      "id": "anim-dissolution",
+      "prefix": "anim-dissolution-",
+      "lang": "kn",
+      "tts": [
+        "ಆರು tablets ಬೆಚ್ಚಗಿನ liquid ನ ಆರು vessels ಗೆ, ದೇಹದ ತಾಪಮಾನದಲ್ಲಿ, ಬೀಳುತ್ತವೆ, ಮತ್ತು paddles ತಿರುಗಲು ಶುರುವಾಗುತ್ತವೆ.",
+        "ಐದು ನಿಮಿಷದಲ್ಲಿ ಪ್ರತಿ vessel ಇಂದ sample. ಕೆಲವು tablets ಇತರಕ್ಕಿಂತ ವೇಗವಾಗಿ ಒಡೆಯುತ್ತವೆ: ಇಪ್ಪತ್ನಾಲ್ಕರಿಂದ ಮೂವತ್ತಾರು percent.",
+        "ಹದಿನೈದು ನಿಮಿಷದ ಹೊತ್ತಿಗೆ drug ವೇಗವಾಗಿ ಹೊರಬರುತ್ತಿದೆ. Tablets ಇನ್ನೂ ಕೆಲವು percent ಅಂತರದಲ್ಲಿವೆ.",
+        "ಪ್ರತಿ time point ಒಂದು mean ಮತ್ತು ಒಂದು standard deviation ಆಗುತ್ತೆ, ಮತ್ತು means ಇಂದ profile ಆಗುತ್ತೆ.",
+        "ನಂತರ profile ಅನ್ನು ನಿರ್ಣಯಿಸಲಾಗುತ್ತೆ: specification Q ಎದುರು, ಮತ್ತು reference product ಎದುರು."
+      ],
+      "display": [
+        "ಆರು tablets ಬೆಚ್ಚಗಿನ liquid ನ ಆರು vessels ಗೆ, ದೇಹದ ತಾಪಮಾನದಲ್ಲಿ, ಬೀಳುತ್ತವೆ, ಮತ್ತು paddles ತಿರುಗಲು ಶುರುವಾಗುತ್ತವೆ.",
+        "ಐದು ನಿಮಿಷದಲ್ಲಿ ಪ್ರತಿ vessel ಇಂದ sample. ಕೆಲವು tablets ಇತರಕ್ಕಿಂತ ವೇಗವಾಗಿ ಒಡೆಯುತ್ತವೆ: ಇಪ್ಪತ್ನಾಲ್ಕರಿಂದ ಮೂವತ್ತಾರು percent.",
+        "ಹದಿನೈದು ನಿಮಿಷದ ಹೊತ್ತಿಗೆ drug ವೇಗವಾಗಿ ಹೊರಬರುತ್ತಿದೆ. Tablets ಇನ್ನೂ ಕೆಲವು percent ಅಂತರದಲ್ಲಿವೆ.",
+        "ಪ್ರತಿ time point ಒಂದು mean ಮತ್ತು ಒಂದು standard deviation ಆಗುತ್ತೆ, ಮತ್ತು means ಇಂದ profile ಆಗುತ್ತೆ.",
+        "ನಂತರ profile ಅನ್ನು ನಿರ್ಣಯಿಸಲಾಗುತ್ತೆ: specification Q ಎದುರು, ಮತ್ತು reference product ಎದುರು."
+      ]
+    }
+  ]
+}
