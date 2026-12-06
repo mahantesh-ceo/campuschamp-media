@@ -242,8 +242,11 @@
         {
           "id": "4-1",
           "title": "Series and DataFrames",
-          "available": false,
-          "translations": []
+          "available": true,
+          "translations": [
+            "hi",
+            "kn"
+          ]
         },
         {
           "id": "4-2",

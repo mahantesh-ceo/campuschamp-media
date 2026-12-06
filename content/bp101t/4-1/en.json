@@ -129,7 +129,7 @@
       },
       {
         "line": 15,
-        "say": "And columns gives their names. Four lines of code, and the whole register is one object you can ask questions of.",
+        "say": "And columns gives their names. A handful of lines, and the whole register is one object you can ask questions of.",
         "output": "Columns: ['stock', 'price']",
         "audio": "step-09.mp3"
       }

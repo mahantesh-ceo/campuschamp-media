@@ -145,7 +145,7 @@ L = {
             {"line": 12, "say": "pd dot DataFrame takes a dictionary: each key becomes a column name. The stock column already carries the medicine names, so the table takes its index from there.", "output": None, "audio": "step-06.mp3", "vars": {"register": "a DataFrame, 4 rows x 2 columns"}},
             {"line": 13, "say": "Printed, it is the register: one row per medicine, one column per thing you know about it.", "output": "             stock  price\nParacetamol    120   10.5\nAmoxicillin     45   85.0\nMetformin        0   24.0\nCetirizine     310   34.5", "audio": "step-07.mp3"},
             {"line": 14, "say": "shape is rows first, then columns: four medicines, two columns.", "output": "Rows, columns: (4, 2)", "audio": "step-08.mp3"},
-            {"line": 15, "say": "And columns gives their names. Four lines of code, and the whole register is one object you can ask questions of.", "output": "Columns: ['stock', 'price']", "audio": "step-09.mp3"},
+            {"line": 15, "say": "And columns gives their names. A handful of lines, and the whole register is one object you can ask questions of.", "output": "Columns: ['stock', 'price']", "audio": "step-09.mp3"},
         ],
         "keyTerms": [
             {"term": "import pandas as pd", "meaning": "Loads the pandas library and gives it the short name pd. The convention everywhere."},

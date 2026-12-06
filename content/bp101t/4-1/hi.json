@@ -1,0 +1,339 @@
+{
+  "hook": {
+    "title": "वह register जो अपनी medicines को पहचानता है",
+    "md": "Pharmacy के stock register में हर medicine की एक row होती है, और stock, price और expiry के columns। Unit III में आप इसे Python में रख सकते थे: हर column के लिए एक list, या rows के लिए list of dictionaries। काम चलता था, पर हर सवाल के लिए अलग loop लिखना पड़ता था।\n\nयह unit container बदल देती है। **pandas** पूरे register को **एक object** की तरह रखता है, जहाँ हर value जानती है कि वह किस medicine की है। Total stock एक line। Out of stock medicines एक line। Loops गायब नहीं होते; pandas ने उन्हें आपके लिए पहले से लिख दिया है।\n\nशुरुआत दो शब्दों से होती है जो आप पूरे career में use करेंगे: **Series** और **DataFrame**।"
+  },
+  "learn": [
+    "**Series** क्या है: values का एक column जिसमें हर value के साथ एक **label** होता है",
+    "**Index** से position की जगह नाम से कैसे पूछें, जैसे `stock[\"Metformin\"]`",
+    "**DataFrame** क्या है: एक index share करने वाले कई columns, यानी एक **table**",
+    "Table को कैसे देखें: उसका **shape**, उसके **columns**, और अकेला एक column"
+  ],
+  "explanation": [
+    {
+      "heading": "Series: एक column, हर value के लिए एक label",
+      "md": "List values को **क्रम में** रखती है, और आप उन तक position से पहुँचते हैं: `stock[0]`, `stock[1]`। List में कहीं नहीं लिखा कि हर number किस चीज़ को गिनता है।\n\npandas की **Series** वही values रखती है, और हर value के साथ एक **label** लगाती है।\n\n```python\nimport pandas as pd\n\nstock = pd.Series(\n    [120, 45, 0, 310],\n    index=[\"Paracetamol\", \"Amoxicillin\", \"Metformin\", \"Cetirizine\"],\n)\nprint(stock)\n```\n```\nParacetamol    120\nAmoxicillin     45\nMetformin        0\nCetirizine     310\ndtype: int64\n```\n\nदो बातें देखिए। पहली, labels बाईं तरफ़ print होते हैं: medicines के नाम। दूसरी, आखिरी line `dtype: int64` में pandas बता रहा है कि column में किस तरह की value है: पूर्ण संख्याएँ। एक column का **एक** ही type होता है, बिल्कुल असली register के column की तरह।",
+      "callout": {
+        "title": "Series",
+        "md": "**Series** data का एक column है जिसमें हर value का एक label होता है। सारे labels मिलकर **index** कहलाते हैं। Pharmacy के stock register का एक column सोचिए: बाईं तरफ़ medicine का नाम, दाईं तरफ़ उसकी संख्या।"
+      }
+    },
+    {
+      "heading": "Index: position से नहीं, नाम से पूछिए",
+      "md": "Labels सजावट नहीं हैं। इन्हीं से आप value तक पहुँचते हैं।\n\n```python\nimport pandas as pd\n\nstock = pd.Series(\n    [120, 45, 0, 310],\n    index=[\"Paracetamol\", \"Amoxicillin\", \"Metformin\", \"Cetirizine\"],\n)\n\nprint(stock[\"Metformin\"])\nprint(list(stock.index))\n```\n```\n0\n['Paracetamol', 'Amoxicillin', 'Metformin', 'Cetirizine']\n```\n\n`stock[\"Metformin\"]` का जवाब `0` है: shelf खाली है, value गायब नहीं। और labels **बिल्कुल** match होने चाहिए — छोटे m वाला `\"metformin\"`, या file से आया एक extra space, अलग label है और pandas उसे मना कर देगा।\n\nचार medicines में positions आप खुद गिन सकते थे। असली pharmacy की दो सौ medicines में, नाम से पूछना ही सारा फ़र्क है।",
+      "callout": {
+        "title": "Labels क्यों जीतते हैं",
+        "md": "List में आपको याद रखना पड़ता है कि Metformin तीसरी medicine थी, और नई medicine जुड़ने पर सब दोबारा गिनना पड़ता है। Series में आप `\"Metformin\"` माँगते हैं और pandas उसे ढूँढ लेता है, वह जहाँ भी हो।"
+      }
+    },
+    {
+      "heading": "DataFrame: कई columns, एक table",
+      "md": "Register एक column नहीं है। वह stock **और** price **और** expiry है, ऐसे क्रम में कि हर row एक medicine हो। pandas में यह **DataFrame** है: कई columns जो एक index share करते हैं।\n\n```python\nimport pandas as pd\n\nstock = pd.Series(\n    [120, 45, 0, 310],\n    index=[\"Paracetamol\", \"Amoxicillin\", \"Metformin\", \"Cetirizine\"],\n)\n\nregister = pd.DataFrame({\"stock\": stock, \"price\": [10.5, 85.0, 24.0, 34.5]})\nprint(register)\n```\n```\n             stock  price\nParacetamol    120   10.5\nAmoxicillin     45   85.0\nMetformin        0   24.0\nCetirizine     310   34.5\n```\n\nआपने इसे dictionary से बनाया: हर **key** column का नाम बनी, हर **value** वह column। Medicines के नाम दोबारा नहीं लिखे गए — `stock` उन्हें पहले से लेकर चल रहा था, इसलिए DataFrame ने index वहीं से लिया।\n\nआगे सब कुछ DataFrame की शक्ल में है। अगले lesson की CSV file, 4.4 का साफ़ किया dataset, 4.6 का grouped summary: सब DataFrames हैं।",
+      "callout": {
+        "title": "DataFrame",
+        "md": "**DataFrame** एक table है: rows पर index के labels, columns पर नाम। हर column एक Series है, और सब एक ही index share करते हैं, इसी से एक row साथ बनी रहती है।"
+      }
+    },
+    {
+      "heading": "Table को देखना: shape, columns, एक column",
+      "md": "Table का analysis करने से पहले उसे देखिए। तीन आदतें, जो हर data scientist हर बार use करता है।\n\n```python\nimport pandas as pd\n\nstock = pd.Series(\n    [120, 45, 0, 310],\n    index=[\"Paracetamol\", \"Amoxicillin\", \"Metformin\", \"Cetirizine\"],\n)\nregister = pd.DataFrame({\"stock\": stock, \"price\": [10.5, 85.0, 24.0, 34.5]})\n\nprint(register.shape)\nprint(list(register.columns))\nprint(register[\"price\"])\n```\n```\n(4, 2)\n['stock', 'price']\nParacetamol    10.5\nAmoxicillin    85.0\nMetformin      24.0\nCetirizine     34.5\nName: price, dtype: float64\n```\n\n`shape` देता है **(rows, columns)** — चार medicines, दो columns। `columns` column के नाम देता है। और `register[\"price\"]` एक column बाहर निकालता है, जो **Series** के रूप में आता है, medicines के नाम अब भी साथ में। इसीलिए Series पहले सीखना ज़रूरी था: table से निकाला गया हर column एक Series है।",
+      "callout": {
+        "title": "एक bracket या दो",
+        "md": "`register[\"stock\"]` आपको एक column **Series** के रूप में देता है। `register[[\"stock\"]]`, दो brackets के साथ, एक column वाला **DataFrame** देता है। वही numbers, अलग shape — और 4.5 में यही error आएगी जब आप एक bracket से कई columns माँगेंगे।"
+      }
+    },
+    {
+      "heading": "तो क्या Unit III बेकार गई?",
+      "md": "नहीं। pandas उन्हीं loops और dictionaries **से** बना है जो आप सीखते आए हैं, और यह एक ही सवाल के दो versions में दिखता है — pharmacy का total stock।\n\n```python\n# Unit III: a list of dictionaries\nrows = [\n    {\"name\": \"Paracetamol\", \"stock\": 120},\n    {\"name\": \"Amoxicillin\", \"stock\": 45},\n    {\"name\": \"Metformin\", \"stock\": 0},\n    {\"name\": \"Cetirizine\", \"stock\": 310},\n]\ntotal = 0\nfor r in rows:\n    total = total + r[\"stock\"]\nprint(total)\n```\n```\n475\n```\n\nवही सवाल, एक column से पूछा गया:\n\n```python\n# Unit IV: the same question, asked of a column\nimport pandas as pd\n\nstock = pd.Series(\n    [120, 45, 0, 310],\n    index=[\"Paracetamol\", \"Amoxicillin\", \"Metformin\", \"Cetirizine\"],\n)\nregister = pd.DataFrame({\"stock\": stock, \"price\": [10.5, 85.0, 24.0, 34.5]})\n\nprint(register[\"stock\"].sum())\n```\n```\n475\n```\n\nदूसरा ज़्यादा चालाक नहीं है। यह वही loop है, पहले से लिखा हुआ, पहले से test किया हुआ, और सवाल की तरह पढ़ा जाता है। इस unit का पूरा सौदा यही है: आप loop लिखना छोड़ते हैं, और बदले में आपको ठीक-ठीक पता होना चाहिए कि आपका data किस shape में है।\n\nकुछ ही values के लिए lists और dictionaries अब भी सही tool हैं। कुछ दर्जन rows से ऊपर, असली types वाले असली columns के साथ, DataFrame ही सही जवाब है।"
+    }
+  ],
+  "walkthrough": {
+    "intro": "यह program pharmacy register के stock column को Series के रूप में बनाता है, फिर उसके बगल में price column रखकर DataFrame बनाता है, और बनी हुई table को देखता है।",
+    "keyTerms": [
+      {
+        "meaning": "pandas library load करता है और उसे छोटा नाम pd देता है। हर जगह यही चलन है।"
+      },
+      {
+        "meaning": "Values की list और labels की list से एक labelled column बनाता है।"
+      },
+      {
+        "meaning": "Series के, या DataFrame की rows के labels।"
+      },
+      {
+        "meaning": "Dictionary से table बनाता है: हर key column का नाम, हर value वह column।"
+      },
+      {
+        "meaning": "(rows की संख्या, columns की संख्या)।"
+      },
+      {
+        "meaning": "Table से एक column निकालता है, Series के रूप में।"
+      }
+    ],
+    "steps": [
+      {
+        "say": "यह program एक pharmacy का stock register बनाता है: पहले एक column Series के रूप में, फिर पूरी table DataFrame के रूप में।"
+      },
+      {
+        "say": "pandas tables की library है। सब इसे pd के नाम से import करते हैं, इसलिए आप जो भी pandas program पढ़ेंगे, लगभग हर एक इसी line से शुरू होता है।"
+      },
+      {
+        "say": "pd dot Series values लेता है, और index हर value के लिए एक label। चार stock counts, चार medicines के नाम।"
+      },
+      {
+        "say": "Series print करने पर labels बाईं तरफ़ और values दाईं तरफ़ दिखते हैं। आखिरी line बताती है कि column में पूर्ण संख्याएँ हैं।"
+      },
+      {
+        "say": "अब नाम से पूछिए। Metformin का stock शून्य है, यानी वह shelf खाली है।"
+      },
+      {
+        "say": "pd dot DataFrame एक dictionary लेता है: हर key column का नाम बनती है। Stock column पहले से medicines के नाम लेकर चल रहा है, इसलिए table index वहीं से लेती है।"
+      },
+      {
+        "say": "Print करने पर यही register है: हर medicine की एक row, उसके बारे में हर जानकारी का एक column।"
+      },
+      {
+        "say": "shape में पहले rows, फिर columns: चार medicines, दो columns।"
+      },
+      {
+        "say": "और columns उनके नाम देता है। कुछ ही lines, और पूरा register एक object है जिससे आप सवाल पूछ सकते हैं।"
+      }
+    ]
+  },
+  "errors": {
+    "intro": "दोनों errors उन दो चीज़ों से आती हैं जिन पर pandas सख़्त है: labels, और lengths।",
+    "examples": [
+      {
+        "title": "ऐसा label जो index में नहीं है",
+        "md": "`Paracetmol` में एक a छूट गया है। pandas अंदाज़ा नहीं लगाता: label या तो बिल्कुल match करता है या `KeyError` है। `list(stock.index)` print करके देखिए आपके पास असल में कौन-से labels हैं। जब labels file से आए हों, तो आमतौर पर दोषी एक अदृश्य space होता है, जैसे `\"Paracetamol \"`।"
+      },
+      {
+        "title": "अलग-अलग length के columns",
+        "md": "तीन medicines, दो stock counts। Table में ऐसी row नहीं हो सकती जिसमें नाम हो और stock न हो, इसलिए pandas उसे बनाने से मना करता है। अपनी lists गिनिए, या जो number सच में पता नहीं उसके लिए `None` रखिए।"
+      }
+    ]
+  },
+  "mistakes": [
+    {
+      "mistake": "Column को अलग क्रम वाली साधारण list के साथ जोड़ना",
+      "see": "कोई error नहीं, पर हर price गलत medicine से जुड़ जाता है",
+      "fix": "साधारण list **position से** match होती है; Series **label से**। या तो list को index के क्रम में ही रखिए, या दूसरा column भी अपने labels वाली Series बनाइए।"
+    },
+    {
+      "mistake": "`len(register)` को columns की संख्या समझना",
+      "see": "कोई error नहीं, पर जो भी report इसे use करे उसमें गिनती गलत",
+      "fix": "DataFrame पर `len()` **rows** गिनता है। दोनों संख्याओं के लिए `register.shape` use कीजिए।"
+    },
+    {
+      "mistake": "छोटा होने के कारण column को `register.stock` से लेना",
+      "see": "अभी कोई error नहीं; जिस दिन column का नाम `unit price` या `class` होगा, टूट जाएगा",
+      "fix": "`register[\"stock\"]` लिखिए। Brackets हर column नाम के साथ चलते हैं, space वाले नामों के साथ भी।"
+    },
+    {
+      "mistake": "Stock column के `0` को missing data समझना",
+      "see": "कोई error नहीं, पर 'out of stock' को 'दर्ज नहीं' गिन लिया जाता है",
+      "fix": "`0` एक माप है: shelf पर शून्य strips। अनजानी value `NaN` है, जिस पर lesson 4.4 है। Register में दोनों कभी मिलने नहीं चाहिए।"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Assay values की Series",
+      "md": "चार batches का assay हुआ। Values `99.2`, `94.1`, `101.5`, `100.3` से `assay` नाम की **Series** बनाइए, labels `\"B101\"`, `\"B102\"`, `\"B103\"`, `\"B104\"`, इसी क्रम में। उसे print कीजिए। Output बिल्कुल यह होना चाहिए:",
+      "hints": [
+        "pd.Series(values, index=labels) — दोनों lists हैं।",
+        "assay = pd.Series([99.2, 94.1, 101.5, 100.3], index=[\"B101\", \"B102\", \"B103\", \"B104\"])"
+      ]
+    },
+    {
+      "title": "एक batch को नाम से पूछिए",
+      "md": "Series आपके लिए बनी हुई है। Batch **B103** का assay उसके label से print कीजिए, फिर print कीजिए कि कितने batches हैं। Output बिल्कुल यह होना चाहिए:",
+      "hints": [
+        "Label को square brackets के अंदर string की तरह लिखिए।",
+        "print(assay[\"B103\"]) और print(len(assay))"
+      ]
+    },
+    {
+      "title": "Register बनाइए",
+      "md": "`register` नाम का **DataFrame** बनाइए, जिसमें `stock` column `60`, `0`, `150` और `price` column `12.0`, `45.5`, `8.0` हो, और rows के labels `\"Ibuprofen\"`, `\"Azithromycin\"`, `\"ORS\"` हों। Table print कीजिए, फिर उसका shape। Output बिल्कुल यह होना चाहिए:",
+      "hints": [
+        "pd.DataFrame({\"stock\": [...], \"price\": [...]}, index=[...])",
+        "एक line में print(register), अगली में print(register.shape)।"
+      ]
+    },
+    {
+      "title": "एक column से दो सवाल",
+      "md": "Register आपके लिए बना हुआ है। `stock` column लीजिए और strips की **कुल** संख्या print कीजिए, फिर कितनी medicines **out of stock** हैं (stock बराबर `0`)। Output बिल्कुल यह होना चाहिए:",
+      "hints": [
+        "register[\"stock\"] एक Series है, और Series के पास .sum() है।",
+        "(register[\"stock\"] == 0) हर row के लिए True/False देता है, और .sum() Trues गिनता है।"
+      ],
+      "solutionNote": "`(register[\"stock\"] == 0)` एक साथ हर row से सवाल पूछता है और True और False का column देता है। उसका sum Trues गिनता है, क्योंकि True को 1 गिना जाता है — वही trick जो आपने 3.6 में NumPy के साथ use की थी।"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Series के पास ऐसा क्या है जो साधारण Python list के पास नहीं?",
+      "why": "Series values का column है और साथ में index: हर value का label। List के पास सिर्फ़ positions हैं।"
+    },
+    {
+      "q": "DataFrame क्या है?",
+      "why": "DataFrame का हर column एक Series है, और सब एक index share करते हैं, इसी से row साथ बनी रहती है।"
+    },
+    {
+      "q": "`stock = pd.Series([120, 45, 0], index=[\"A\", \"B\", \"C\"])`। `stock[\"B\"]` क्या देता है?",
+      "why": "Label \"B\" दूसरी value, 45, पर है। Index से value तक नाम से पहुँचते हैं।"
+    },
+    {
+      "q": "एक register में 50 medicines और 4 columns हैं। `register.shape` क्या देता है?",
+      "why": "shape हमेशा (rows, columns) है: medicines की 50 rows, 4 columns।"
+    },
+    {
+      "q": "`register[\"price\"]` क्या लौटाता है?",
+      "why": "Table से निकाला एक column Series है, row labels साथ में। दो brackets, register[[\"price\"]], DataFrame देते।"
+    },
+    {
+      "q": "`import pandas as pd` ऐसे क्यों लिखा जाता है?",
+      "why": "`as pd` सिर्फ़ एक छोटा नाम है। हर किताब और हर repository में यही चलन है, इसलिए pandas code तुरंत पढ़ा जा सकता है।"
+    }
+  ],
+  "exam": {
+    "note": "Practice के लिए important questions। University के असली questions अलग हो सकते हैं।"
+  },
+  "mindmap": {
+    "label": "Lesson 4.1 · Series और DataFrames",
+    "children": [
+      {
+        "label": "pandas",
+        "children": [
+          {
+            "label": "import pandas as pd"
+          },
+          {
+            "label": "Tables की library"
+          },
+          {
+            "label": "NumPy पर बनी"
+          }
+        ]
+      },
+      {
+        "label": "Series",
+        "children": [
+          {
+            "label": "एक labelled column"
+          },
+          {
+            "label": "pd.Series(values, index=)"
+          },
+          {
+            "label": "एक type, dtype में दिखता"
+          }
+        ]
+      },
+      {
+        "label": "Index",
+        "children": [
+          {
+            "label": "Labels"
+          },
+          {
+            "label": "stock[\"Metformin\"]"
+          },
+          {
+            "label": "बिल्कुल match होना चाहिए"
+          }
+        ]
+      },
+      {
+        "label": "DataFrame",
+        "children": [
+          {
+            "label": "कई columns, एक index"
+          },
+          {
+            "label": "pd.DataFrame({...})"
+          },
+          {
+            "label": "Row साथ रहती है"
+          }
+        ]
+      },
+      {
+        "label": "देखना",
+        "children": [
+          {
+            "label": "shape = (rows, cols)"
+          },
+          {
+            "label": "columns = नाम"
+          },
+          {
+            "label": "df[\"col\"] एक Series"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "**Series** values का एक column है जिसमें हर value का एक **label** होता है; सारे labels मिलकर **index** हैं।",
+    "Index से नाम से पूछ सकते हैं — `stock[\"Metformin\"]` — और label बिल्कुल match होना चाहिए, वरना `KeyError`।",
+    "**DataFrame** एक table है: एक index share करने वाले कई columns, ताकि हर row साथ रहे। उसका हर column एक Series है।",
+    "Table use करने से पहले उसे देखिए: (rows, columns) के लिए `shape`, नामों के लिए `columns`, एक column के लिए `df[\"name\"]`।",
+    "pandas ने Unit III की जगह नहीं ली; उसने loops पहले से लिख दिए हैं। `register[\"stock\"].sum()` वही `for` loop है जो आपने 3.1 में लिखा था, आपके लिए किया हुआ।"
+  ],
+  "animations": [
+    {
+      "steps": [
+        {
+          "say": "Unit तीन में चार stock counts एक list में रहते थे। Numbers तो हैं, पर list में कहीं नहीं लिखा कि हर number किस medicine का है।"
+        },
+        {
+          "say": "pandas हर value के साथ एक label जोड़ता है। सारे labels मिलकर index कहलाते हैं।"
+        },
+        {
+          "say": "अब यह Series है: एक column, और हर number अपनी medicine का नाम लेकर चलता है। Metformin शून्य है, यानी वह shelf खाली है।"
+        },
+        {
+          "say": "Price एक दूसरी Series है, उन्हीं चार labels के साथ।"
+        },
+        {
+          "say": "दोनों Series को label से label मिलाकर साथ रखिए, और आपके पास DataFrame है: पूरा register एक table के रूप में।"
+        },
+        {
+          "say": "चार rows, दो columns। अब एक object पूरा register रखता है, और इस unit का हर सवाल उसी से पूछा जाएगा।"
+        }
+      ]
+    }
+  ],
+  "translatedSections": [
+    "hook",
+    "learn",
+    "explanation",
+    "walkthrough",
+    "errors",
+    "mistakes",
+    "tasks",
+    "quiz",
+    "exam",
+    "mindmap",
+    "summary",
+    "animations",
+    "glossary"
+  ],
+  "glossary": [
+    {
+      "meaning": "Data की tables के साथ काम करने की Python library: पढ़ना, साफ़ करना और सार निकालना।"
+    },
+    {
+      "meaning": "Data का एक column, जिसमें हर value का एक label होता है। सारी values एक ही type की होती हैं।"
+    },
+    {
+      "meaning": "Series की values, या DataFrame की rows के साथ लगे labels।"
+    },
+    {
+      "meaning": "pandas में एक table: rows पर index के labels, columns पर नाम। हर column एक Series है।"
+    },
+    {
+      "meaning": "Table का आकार, (rows की संख्या, columns की संख्या) के रूप में।"
+    }
+  ]
+}

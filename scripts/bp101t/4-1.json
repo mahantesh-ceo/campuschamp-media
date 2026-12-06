@@ -1,0 +1,155 @@
+{
+  "course": "bp101t",
+  "lesson": "4-1",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "en",
+      "tts": [
+        "This program builds a pharmacy's stock register: first one column as a Series, then the whole table as a DataFrame.",
+        "pandas is the library for tables. Everyone imports it as pd, so almost every pandas program you will ever read starts with this line.",
+        "pd dot Series takes the values, and index takes a label for each one. Four stock counts, four medicine names.",
+        "Printing a Series shows the labels on the left and the values on the right. The last line says the column holds whole numbers.",
+        "Now ask by name. Metformin's stock is zero, so that shelf is empty.",
+        "pd dot DataFrame takes a dictionary: each key becomes a column name. The stock column already carries the medicine names, so the table takes its index from there.",
+        "Printed, it is the register: one row per medicine, one column per thing you know about it.",
+        "shape is rows first, then columns: four medicines, two columns.",
+        "And columns gives their names. A handful of lines, and the whole register is one object you can ask questions of."
+      ],
+      "display": [
+        "This program builds a pharmacy's stock register: first one column as a Series, then the whole table as a DataFrame.",
+        "pandas is the library for tables. Everyone imports it as pd, so almost every pandas program you will ever read starts with this line.",
+        "pd dot Series takes the values, and index takes a label for each one. Four stock counts, four medicine names.",
+        "Printing a Series shows the labels on the left and the values on the right. The last line says the column holds whole numbers.",
+        "Now ask by name. Metformin's stock is zero, so that shelf is empty.",
+        "pd dot DataFrame takes a dictionary: each key becomes a column name. The stock column already carries the medicine names, so the table takes its index from there.",
+        "Printed, it is the register: one row per medicine, one column per thing you know about it.",
+        "shape is rows first, then columns: four medicines, two columns.",
+        "And columns gives their names. A handful of lines, and the whole register is one object you can ask questions of."
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "hi",
+      "tts": [
+        "यह program एक pharmacy का stock register बनाता है: पहले एक column Series के रूप में, फिर पूरी table DataFrame के रूप में।",
+        "pandas tables की library है। सब इसे pd के नाम से import करते हैं, इसलिए आप जो भी pandas program पढ़ेंगे, लगभग हर एक इसी line से शुरू होता है।",
+        "pd dot Series values लेता है, और index हर value के लिए एक label। चार stock counts, चार medicines के नाम।",
+        "Series print करने पर labels बाईं तरफ़ और values दाईं तरफ़ दिखते हैं। आखिरी line बताती है कि column में पूर्ण संख्याएँ हैं।",
+        "अब नाम से पूछिए। Metformin का stock शून्य है, यानी वह shelf खाली है।",
+        "pd dot DataFrame एक dictionary लेता है: हर key column का नाम बनती है। Stock column पहले से medicines के नाम लेकर चल रहा है, इसलिए table index वहीं से लेती है।",
+        "Print करने पर यही register है: हर medicine की एक row, उसके बारे में हर जानकारी का एक column।",
+        "shape में पहले rows, फिर columns: चार medicines, दो columns।",
+        "और columns उनके नाम देता है। कुछ ही lines, और पूरा register एक object है जिससे आप सवाल पूछ सकते हैं।"
+      ],
+      "display": [
+        "यह program एक pharmacy का stock register बनाता है: पहले एक column Series के रूप में, फिर पूरी table DataFrame के रूप में।",
+        "pandas tables की library है। सब इसे pd के नाम से import करते हैं, इसलिए आप जो भी pandas program पढ़ेंगे, लगभग हर एक इसी line से शुरू होता है।",
+        "pd dot Series values लेता है, और index हर value के लिए एक label। चार stock counts, चार medicines के नाम।",
+        "Series print करने पर labels बाईं तरफ़ और values दाईं तरफ़ दिखते हैं। आखिरी line बताती है कि column में पूर्ण संख्याएँ हैं।",
+        "अब नाम से पूछिए। Metformin का stock शून्य है, यानी वह shelf खाली है।",
+        "pd dot DataFrame एक dictionary लेता है: हर key column का नाम बनती है। Stock column पहले से medicines के नाम लेकर चल रहा है, इसलिए table index वहीं से लेती है।",
+        "Print करने पर यही register है: हर medicine की एक row, उसके बारे में हर जानकारी का एक column।",
+        "shape में पहले rows, फिर columns: चार medicines, दो columns।",
+        "और columns उनके नाम देता है। कुछ ही lines, और पूरा register एक object है जिससे आप सवाल पूछ सकते हैं।"
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "kn",
+      "tts": [
+        "ಈ program ಒಂದು pharmacy ಯ stock register ಕಟ್ಟುತ್ತೆ: ಮೊದಲು ಒಂದು column ಅನ್ನು Series ಆಗಿ, ನಂತರ ಇಡೀ table ಅನ್ನು DataFrame ಆಗಿ.",
+        "pandas tables ಗಾಗಿ library. ಎಲ್ಲರೂ ಅದನ್ನು pd ಅನ್ನುವ ಹೆಸರಿನಲ್ಲಿ import ಮಾಡುತ್ತಾರೆ, ಹಾಗಾಗಿ ನೀವು ಓದುವ ಬಹುತೇಕ ಪ್ರತಿ pandas program ಈ line ಇಂದಲೇ ಶುರು.",
+        "pd dot Series values ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ, index ಪ್ರತಿ value ಗೆ ಒಂದು label. ನಾಲ್ಕು stock counts, ನಾಲ್ಕು medicines ಹೆಸರುಗಳು.",
+        "Series print ಮಾಡಿದಾಗ labels ಎಡಕ್ಕೆ, values ಬಲಕ್ಕೆ ಕಾಣುತ್ತವೆ. ಕೊನೆಯ line column ನಲ್ಲಿ ಪೂರ್ಣ ಸಂಖ್ಯೆಗಳಿವೆ ಅಂತ ಹೇಳುತ್ತೆ.",
+        "ಈಗ ಹೆಸರಿನಿಂದ ಕೇಳಿ. Metformin ನ stock ಸೊನ್ನೆ, ಅಂದರೆ ಆ shelf ಖಾಲಿ.",
+        "pd dot DataFrame ಒಂದು dictionary ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ: ಪ್ರತಿ key column ಹೆಸರಾಗುತ್ತೆ. Stock column ಮೊದಲೇ medicines ಹೆಸರುಗಳನ್ನು ಹೊತ್ತಿದೆ, ಹಾಗಾಗಿ table index ಅನ್ನು ಅಲ್ಲಿಂದಲೇ ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ.",
+        "Print ಮಾಡಿದರೆ ಇದೇ register: ಪ್ರತಿ medicine ಗೆ ಒಂದು row, ಅದರ ಬಗ್ಗೆ ಗೊತ್ತಿರುವ ಪ್ರತಿ ವಿಷಯಕ್ಕೆ ಒಂದು column.",
+        "shape ನಲ್ಲಿ ಮೊದಲು rows, ನಂತರ columns: ನಾಲ್ಕು medicines, ಎರಡು columns.",
+        "ಮತ್ತು columns ಅವುಗಳ ಹೆಸರು ಕೊಡುತ್ತೆ. ಕೆಲವೇ lines, ಇಡೀ register ನೀವು ಪ್ರಶ್ನೆ ಕೇಳಬಹುದಾದ ಒಂದು object."
+      ],
+      "display": [
+        "ಈ program ಒಂದು pharmacy ಯ stock register ಕಟ್ಟುತ್ತೆ: ಮೊದಲು ಒಂದು column ಅನ್ನು Series ಆಗಿ, ನಂತರ ಇಡೀ table ಅನ್ನು DataFrame ಆಗಿ.",
+        "pandas tables ಗಾಗಿ library. ಎಲ್ಲರೂ ಅದನ್ನು pd ಅನ್ನುವ ಹೆಸರಿನಲ್ಲಿ import ಮಾಡುತ್ತಾರೆ, ಹಾಗಾಗಿ ನೀವು ಓದುವ ಬಹುತೇಕ ಪ್ರತಿ pandas program ಈ line ಇಂದಲೇ ಶುರು.",
+        "pd dot Series values ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ, index ಪ್ರತಿ value ಗೆ ಒಂದು label. ನಾಲ್ಕು stock counts, ನಾಲ್ಕು medicines ಹೆಸರುಗಳು.",
+        "Series print ಮಾಡಿದಾಗ labels ಎಡಕ್ಕೆ, values ಬಲಕ್ಕೆ ಕಾಣುತ್ತವೆ. ಕೊನೆಯ line column ನಲ್ಲಿ ಪೂರ್ಣ ಸಂಖ್ಯೆಗಳಿವೆ ಅಂತ ಹೇಳುತ್ತೆ.",
+        "ಈಗ ಹೆಸರಿನಿಂದ ಕೇಳಿ. Metformin ನ stock ಸೊನ್ನೆ, ಅಂದರೆ ಆ shelf ಖಾಲಿ.",
+        "pd dot DataFrame ಒಂದು dictionary ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ: ಪ್ರತಿ key column ಹೆಸರಾಗುತ್ತೆ. Stock column ಮೊದಲೇ medicines ಹೆಸರುಗಳನ್ನು ಹೊತ್ತಿದೆ, ಹಾಗಾಗಿ table index ಅನ್ನು ಅಲ್ಲಿಂದಲೇ ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ.",
+        "Print ಮಾಡಿದರೆ ಇದೇ register: ಪ್ರತಿ medicine ಗೆ ಒಂದು row, ಅದರ ಬಗ್ಗೆ ಗೊತ್ತಿರುವ ಪ್ರತಿ ವಿಷಯಕ್ಕೆ ಒಂದು column.",
+        "shape ನಲ್ಲಿ ಮೊದಲು rows, ನಂತರ columns: ನಾಲ್ಕು medicines, ಎರಡು columns.",
+        "ಮತ್ತು columns ಅವುಗಳ ಹೆಸರು ಕೊಡುತ್ತೆ. ಕೆಲವೇ lines, ಇಡೀ register ನೀವು ಪ್ರಶ್ನೆ ಕೇಳಬಹುದಾದ ಒಂದು object."
+      ]
+    },
+    {
+      "id": "anim-table",
+      "prefix": "anim-table-",
+      "lang": "en",
+      "tts": [
+        "In Unit three, four stock counts lived in a list. The numbers are there, but nothing in the list says which medicine each one belongs to.",
+        "pandas adds a label to every value. The labels together are called the index.",
+        "Now it is a Series: one column, and every number carries its medicine's name. Metformin is zero, so that shelf is empty.",
+        "Price is a second Series, with the same four labels.",
+        "Put the two Series side by side, matched label to label, and you have a DataFrame: the register as one table.",
+        "Four rows, two columns. One object now holds the whole register, and every question in this unit will be asked of it."
+      ],
+      "display": [
+        "In Unit three, four stock counts lived in a list. The numbers are there, but nothing in the list says which medicine each one belongs to.",
+        "pandas adds a label to every value. The labels together are called the index.",
+        "Now it is a Series: one column, and every number carries its medicine's name. Metformin is zero, so that shelf is empty.",
+        "Price is a second Series, with the same four labels.",
+        "Put the two Series side by side, matched label to label, and you have a DataFrame: the register as one table.",
+        "Four rows, two columns. One object now holds the whole register, and every question in this unit will be asked of it."
+      ]
+    },
+    {
+      "id": "anim-table",
+      "prefix": "anim-table-",
+      "lang": "hi",
+      "tts": [
+        "Unit तीन में चार stock counts एक list में रहते थे। Numbers तो हैं, पर list में कहीं नहीं लिखा कि हर number किस medicine का है।",
+        "pandas हर value के साथ एक label जोड़ता है। सारे labels मिलकर index कहलाते हैं।",
+        "अब यह Series है: एक column, और हर number अपनी medicine का नाम लेकर चलता है। Metformin शून्य है, यानी वह shelf खाली है।",
+        "Price एक दूसरी Series है, उन्हीं चार labels के साथ।",
+        "दोनों Series को label से label मिलाकर साथ रखिए, और आपके पास DataFrame है: पूरा register एक table के रूप में।",
+        "चार rows, दो columns। अब एक object पूरा register रखता है, और इस unit का हर सवाल उसी से पूछा जाएगा।"
+      ],
+      "display": [
+        "Unit तीन में चार stock counts एक list में रहते थे। Numbers तो हैं, पर list में कहीं नहीं लिखा कि हर number किस medicine का है।",
+        "pandas हर value के साथ एक label जोड़ता है। सारे labels मिलकर index कहलाते हैं।",
+        "अब यह Series है: एक column, और हर number अपनी medicine का नाम लेकर चलता है। Metformin शून्य है, यानी वह shelf खाली है।",
+        "Price एक दूसरी Series है, उन्हीं चार labels के साथ।",
+        "दोनों Series को label से label मिलाकर साथ रखिए, और आपके पास DataFrame है: पूरा register एक table के रूप में।",
+        "चार rows, दो columns। अब एक object पूरा register रखता है, और इस unit का हर सवाल उसी से पूछा जाएगा।"
+      ]
+    },
+    {
+      "id": "anim-table",
+      "prefix": "anim-table-",
+      "lang": "kn",
+      "tts": [
+        "Unit ಮೂರರಲ್ಲಿ ನಾಲ್ಕು stock counts ಒಂದು list ನಲ್ಲಿ ಇದ್ದವು. Numbers ಇವೆ, ಆದರೆ ಪ್ರತಿ number ಯಾವ medicine ದು ಅಂತ list ನಲ್ಲಿ ಎಲ್ಲೂ ಇಲ್ಲ.",
+        "pandas ಪ್ರತಿ value ಗೂ ಒಂದು label ಸೇರಿಸುತ್ತೆ. ಎಲ್ಲಾ labels ಸೇರಿ index.",
+        "ಈಗ ಇದು Series: ಒಂದು column, ಪ್ರತಿ number ತನ್ನ medicine ಹೆಸರನ್ನು ಹೊತ್ತಿದೆ. Metformin ಸೊನ್ನೆ, ಅಂದರೆ ಆ shelf ಖಾಲಿ.",
+        "Price ಎರಡನೇ Series, ಅದೇ ನಾಲ್ಕು labels ಜೊತೆ.",
+        "ಎರಡು Series ಅನ್ನು label ಗೆ label ಹೊಂದಿಸಿ ಪಕ್ಕ ಪಕ್ಕ ಇಡಿ, ನಿಮ್ಮ ಬಳಿ DataFrame: ಇಡೀ register ಒಂದು table ಆಗಿ.",
+        "ನಾಲ್ಕು rows, ಎರಡು columns. ಈಗ ಒಂದು object ಇಡೀ register ಹಿಡಿದಿದೆ, ಈ unit ನ ಪ್ರತಿ ಪ್ರಶ್ನೆಯನ್ನೂ ಅದಕ್ಕೇ ಕೇಳಲಾಗುತ್ತೆ."
+      ],
+      "display": [
+        "Unit ಮೂರರಲ್ಲಿ ನಾಲ್ಕು stock counts ಒಂದು list ನಲ್ಲಿ ಇದ್ದವು. Numbers ಇವೆ, ಆದರೆ ಪ್ರತಿ number ಯಾವ medicine ದು ಅಂತ list ನಲ್ಲಿ ಎಲ್ಲೂ ಇಲ್ಲ.",
+        "pandas ಪ್ರತಿ value ಗೂ ಒಂದು label ಸೇರಿಸುತ್ತೆ. ಎಲ್ಲಾ labels ಸೇರಿ index.",
+        "ಈಗ ಇದು Series: ಒಂದು column, ಪ್ರತಿ number ತನ್ನ medicine ಹೆಸರನ್ನು ಹೊತ್ತಿದೆ. Metformin ಸೊನ್ನೆ, ಅಂದರೆ ಆ shelf ಖಾಲಿ.",
+        "Price ಎರಡನೇ Series, ಅದೇ ನಾಲ್ಕು labels ಜೊತೆ.",
+        "ಎರಡು Series ಅನ್ನು label ಗೆ label ಹೊಂದಿಸಿ ಪಕ್ಕ ಪಕ್ಕ ಇಡಿ, ನಿಮ್ಮ ಬಳಿ DataFrame: ಇಡೀ register ಒಂದು table ಆಗಿ.",
+        "ನಾಲ್ಕು rows, ಎರಡು columns. ಈಗ ಒಂದು object ಇಡೀ register ಹಿಡಿದಿದೆ, ಈ unit ನ ಪ್ರತಿ ಪ್ರಶ್ನೆಯನ್ನೂ ಅದಕ್ಕೇ ಕೇಳಲಾಗುತ್ತೆ."
+      ]
+    }
+  ]
+}
