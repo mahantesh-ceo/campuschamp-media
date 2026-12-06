@@ -1,0 +1,355 @@
+{
+  "hook": {
+    "title": "ಯಾವ batches release ಮಾಡಬಹುದು?",
+    "md": "QC table ಈಗ ಸ್ವಚ್ಛ: ಹತ್ತು batches, ಪ್ರತಿ value ಒಂದು number, ಏನೂ ಎರಡು ಸಲ type ಆಗಿಲ್ಲ. QA head ಒಂದು ಪ್ರಶ್ನೆ ಕೇಳುತ್ತಾರೆ: **ಯಾವ batches release ಮಾಡಬಹುದು, ಯಾವುದನ್ನು hold ಮಾಡಬೇಕು?**\n\nLimits specification ನಲ್ಲಿ ಬರೆದಿವೆ. Assay 95% ಇಂದ 105% ನಡುವೆ. Dissolution ಕನಿಷ್ಠ 80%. Unit II ನಲ್ಲಿ ನೀವು ಇದಕ್ಕೆ `for` loop, ಅದರೊಳಗೆ `if`, ಮತ್ತು failures ಸಂಗ್ರಹಿಸಲು ಒಂದು list ಇಂದ ಉತ್ತರಿಸುತ್ತಿದ್ದಿರಿ, ಒಂದೊಂದೇ batch.\n\npandas ಈ ಪ್ರಶ್ನೆಯನ್ನು ಇಡೀ column ಗೆ ಒಟ್ಟಿಗೆ ಕೇಳುತ್ತೆ. ನೀವು condition ಬರೆಯುತ್ತೀರಿ — `assay 95 ಕ್ಕಿಂತ ಕಡಿಮೆ` — ಅದು ನಿಜ ಆಗಿರುವ rows ಅನ್ನೇ ನಿಖರವಾಗಿ ಕೊಡುತ್ತೆ. ಅದೇ **filtering**, ಮತ್ತು table analyse ಮಾಡುವುದರ ಹೆಚ್ಚಿನ ಅರ್ಥ ಇದೇ: ನಿಮ್ಮ ಪ್ರಶ್ನೆಗೆ ಉತ್ತರ ಕೊಡುವ rows ಮತ್ತು columns ಆಯ್ಕೆ ಮಾಡುವುದು."
+  },
+  "learn": [
+    "**[\"name\"]** ಮತ್ತು **[[\"a\", \"b\"]]** ಇಂದ ಒಂದು column, ಅಥವಾ ಹಲವು, ಆಯ್ಕೆ ಮಾಡುವುದು ಹೇಗೆ",
+    "**qc[\"assay\"] < 95** ತರಹದ condition True ಮತ್ತು False ಗಳ column ಆಗಿ ಹೇಗೆ ಬದಲಾಗುತ್ತೆ, ಅದನ್ನು **mask** ಅನ್ನುತ್ತಾರೆ, ಮತ್ತು mask rows ಅನ್ನು ಹೇಗೆ filter ಮಾಡುತ್ತೆ",
+    "Conditions ಅನ್ನು **&** (and), **|** (or) ಮತ್ತು **~** (not) ಇಂದ ಜೋಡಿಸುವುದು, ಮತ್ತು **between()** ಹಾಗೂ **isin()** ಬಳಸುವುದು ಹೇಗೆ",
+    "**.loc** rows ಮತ್ತು columns ಅನ್ನು ಒಟ್ಟಿಗೆ ಹೇಗೆ ಆಯ್ಕೆ ಮಾಡುತ್ತೆ, ಮತ್ತು ಆಯ್ದ rows ನಲ್ಲಿ values ಹೇಗೆ set ಮಾಡುತ್ತೆ"
+  ],
+  "explanation": [
+    {
+      "heading": "Columns: ಒಂದು ಅಥವಾ ಹಲವು",
+      "md": "Single brackets ಅನ್ನು 4.1 ನಲ್ಲಿ ನೋಡಿದಿರಿ. Single brackets ನಲ್ಲಿ ಒಂದು ಹೆಸರು ಒಂದು column ಕೊಡುತ್ತೆ, ಒಂದು Series. ಹೆಸರುಗಳ **list** ಚಿಕ್ಕ table ಕೊಡುತ್ತೆ.\n\n```python\nimport pandas as pd\n\n# Cleaned QC results for ten batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,79,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,106.2,91,6.0\nB109,Paracetamol,100.9,87,6.4\nB110,Amoxicillin,96.4,84,5.9\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\nprint(qc[\"assay\"].head(3))\nprint(qc[[\"batch\", \"assay\"]].head(3))\n```\n```\n0     99.2\n1     94.1\n2    101.5\nName: assay, dtype: float64\n  batch  assay\n0  B101   99.2\n1  B102   94.1\n2  B103  101.5\n```\n\nಹೊರಗಿನ brackets selection; ಒಳಗಿನ brackets list `[\"batch\", \"assay\"]` ಮಾಡುತ್ತವೆ. ಅದಕ್ಕೇ double brackets. ಮೊದಲ print ಒಂದು Series, ಕೆಳಗೆ `Name:` line ಜೊತೆ; ಎರಡನೆಯದು DataFrame, column headings ಜೊತೆ. Columns ಅನ್ನು ನೀವು ಆಯ್ಕೆ ಮಾಡುತ್ತೀರಿ, ನಿಮಗೆ ಬೇಕಾದ ಕ್ರಮದಲ್ಲಿ.",
+      "callout": {
+        "title": "ಪ್ರಶ್ನೆಗೆ ಉತ್ತರ ಕೊಡುವ columns ತೋರಿಸಿ",
+        "md": "Failed assays ನ report ಗೆ `batch` ಮತ್ತು `assay` ಬೇಕು, hardness ಅಲ್ಲ. `qc[[\"batch\", \"assay\"]]` printout ಅನ್ನು ಓದುವವರು ನೋಡಬೇಕಾದಷ್ಟಕ್ಕೆ ಇಡುತ್ತೆ."
+      }
+    },
+    {
+      "heading": "Condition ಅಂದರೆ True ಮತ್ತು False ಗಳ column",
+      "md": "ಇಡೀ column ಅನ್ನು ಒಂದು number ಜೊತೆ ಹೋಲಿಸಿದರೆ pandas **ಪ್ರತಿ** value ಹೋಲಿಸುತ್ತೆ, Unit III ನಲ್ಲಿ NumPy arrays ಜೊತೆ ಮಾಡಿದ ಹಾಗೆ.\n\n```python\nimport pandas as pd\n\n# Cleaned QC results for ten batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,79,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,106.2,91,6.0\nB109,Paracetamol,100.9,87,6.4\nB110,Amoxicillin,96.4,84,5.9\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\nlow = qc[\"assay\"] < 95\nprint(low)\nprint(low.sum())\n```\n```\n0    False\n1     True\n2    False\n3    False\n4    False\n5    False\n6    False\n7    False\n8    False\n9    False\nName: assay, dtype: bool\n1\n```\n\n`low` ನಲ್ಲಿ ಪ್ರತಿ batch ಗೆ ಒಂದು True ಅಥವಾ False, `qc` ನ ಅದೇ index ಜೊತೆ. Label 1, B102, ಮಾತ್ರ True: ಅದರ assay, 94.1, 95 ಕ್ಕಿಂತ ಕಡಿಮೆ. ಇಂಥ True/False column ಅನ್ನು **mask** ಅನ್ನುತ್ತಾರೆ, ಯಾಕೆಂದರೆ ನೀವು ಇದನ್ನು table ಮೇಲೆ ಇಟ್ಟು True rows ಮಾತ್ರ ಹಾದುಹೋಗಲು ಬಿಡುತ್ತೀರಿ.\n\n`low.sum()` Trues ಎಣಿಸುತ್ತೆ — 4.1 ಮತ್ತು 4.3 ನಲ್ಲಿ ಬಳಸಿದ ಅದೇ trick — ಹಾಗಾಗಿ ಒಂದು batch ನ assay ಕಡಿಮೆ. ಎಣಿಸಲು `.sum()` ಬಳಸಿ, `len()` ಅಲ್ಲ: `len(low)` 10, check ಆದ batches ಸಂಖ್ಯೆ.",
+      "callout": {
+        "title": "Boolean mask",
+        "md": "**Mask** ಅಂದರೆ True ಮತ್ತು False values ನ Series, ಪ್ರತಿ row ಗೆ ಒಂದು, `qc[\"assay\"] < 95` ತರಹದ condition ಇಂದ ಮಾಡಿದ್ದು. Comparisons: `<`, `<=`, `>`, `>=`, `==` (ಸಮ) ಮತ್ತು `!=` (ಸಮ ಅಲ್ಲ)."
+      }
+    },
+    {
+      "heading": "True ಇರುವ rows ಉಳಿಸಿ",
+      "md": "Mask ಅನ್ನು table ನ brackets ಒಳಗೆ ಇಡಿ, ಅದು True ಆಗಿರುವ rows ಮಾತ್ರ ಸಿಗುತ್ತವೆ.\n\n```python\nimport pandas as pd\n\n# Cleaned QC results for ten batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,79,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,106.2,91,6.0\nB109,Paracetamol,100.9,87,6.4\nB110,Amoxicillin,96.4,84,5.9\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\nprint(qc[qc[\"assay\"] < 95])\nprint(qc[qc[\"dissolution\"] < 80])\n```\n```\n  batch         drug  assay  dissolution  hardness\n1  B102  Paracetamol   94.1           88       5.8\n  batch         drug  assay  dissolution  hardness\n2  B103    Metformin  101.5           76       7.4\n5  B106  Amoxicillin   98.7           79       5.5\n```\n\n`qc[qc[\"assay\"] < 95]` ಅನ್ನು ಒಳಗಿನಿಂದ ಹೊರಗೆ ಓದಿ: mask ಮಾಡು, ನಂತರ ಅದು ಗುರುತಿಸಿದ rows ಉಳಿಸು. ಮೊದಲ print B102; ಎರಡನೆಯದು 80% dissolution limit ಗಿಂತ ಕೆಳಗಿನ ಎರಡು batches ತೋರಿಸುತ್ತೆ, B103 ಮತ್ತು B106.\n\nRows ತಮ್ಮ ಮೂಲ labels ಉಳಿಸಿಕೊಳ್ಳುತ್ತವೆ, 1, 2 ಮತ್ತು 5, ಹಾಗಾಗಿ ಅವು `qc` ನ ಯಾವ rows ಅಂತ ಯಾವಾಗಲೂ ಹೇಳಬಹುದು. ಮತ್ತು `qc` ಸ್ವತಃ ಬದಲಾಗಲ್ಲ: filtering ನಿಮಗೆ ಹೊಸ, ಚಿಕ್ಕ table ಕೊಡುತ್ತೆ.",
+      "callout": {
+        "title": "Filtering",
+        "md": "**Filtering** ಅಂದರೆ condition ಪೂರೈಸುವ rows ಅನ್ನು ಮಾತ್ರ ಉಳಿಸುವುದು: `df[condition]`. ಫಲಿತಾಂಶ ಹೊಸ DataFrame, ಅದೇ columns ಮತ್ತು ಕಡಿಮೆ rows ಜೊತೆ."
+      }
+    },
+    {
+      "heading": "ಎರಡು conditions: & ಮತ್ತು |",
+      "md": "Assay ಗೆ ಎರಡು limits, ಹಾಗಾಗಿ fail ಅಂದರೆ 95 ಕ್ಕಿಂತ ಕೆಳಗೆ **ಅಥವಾ** 105 ಕ್ಕಿಂತ ಮೇಲೆ. Python ನ `and` ಮತ್ತು `or` ಇಡೀ columns ಜೋಡಿಸಲಾರವು; pandas or ಗೆ `|` ಮತ್ತು and ಗೆ `&` ಬಳಸುತ್ತೆ.\n\n```python\nimport pandas as pd\n\n# Cleaned QC results for ten batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,79,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,106.2,91,6.0\nB109,Paracetamol,100.9,87,6.4\nB110,Amoxicillin,96.4,84,5.9\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\n# Assay too low OR too high\nprint(qc[(qc[\"assay\"] < 95) | (qc[\"assay\"] > 105)])\n\n# Metformin AND dissolution at least 80\nprint(qc[(qc[\"drug\"] == \"Metformin\") & (qc[\"dissolution\"] >= 80)])\n```\n```\n  batch         drug  assay  dissolution  hardness\n1  B102  Paracetamol   94.1           88       5.8\n7  B108  Amoxicillin  106.2           91       6.0\n  batch       drug  assay  dissolution  hardness\n3  B104  Metformin  100.3           85       7.0\n6  B107  Metformin   97.9           83       7.2\n```\n\n`|` **ಯಾವುದಾದರೂ** condition True ಆದರೆ row ಉಳಿಸುತ್ತೆ: B102 ತುಂಬಾ ಕಡಿಮೆ, B108 ತುಂಬಾ ಹೆಚ್ಚು. `&` **ಎರಡೂ** True ಆದಾಗ ಮಾತ್ರ row ಉಳಿಸುತ್ತೆ: dissolution ನಲ್ಲೂ pass ಆದ Metformin batches — B103 Metformin, ಆದರೆ ಅದರ 76% fail.\n\nಪ್ರತಿ condition ಗೆ ತನ್ನದೇ **round brackets** ಬೇಕು. `&` ಮತ್ತು `|` `<` ಮತ್ತು `==` ಗಿಂತ ಮೊದಲು ಲೆಕ್ಕವಾಗುತ್ತವೆ, ಹಾಗಾಗಿ brackets ಇಲ್ಲದೆ Python ಮೊದಲು `95 | qc[\"assay\"]` ಮಾಡಲು ಹೋಗಿ ಗೊಂದಲದ TypeError ಕೊಡುತ್ತೆ.",
+      "callout": {
+        "title": "& ಮತ್ತು |, brackets ನಲ್ಲಿ",
+        "md": "`(qc[\"assay\"] < 95) | (qc[\"assay\"] > 105)` ಬರೆಯಿರಿ: `|` ಮತ್ತು `&`, ಎಂದೂ `or` ಮತ್ತು `and` ಅಲ್ಲ, ಮತ್ತು ಪ್ರತಿ condition ತನ್ನದೇ brackets ನಲ್ಲಿ. ಈ ಎರಡು ನಿಯಮಗಳು filtering ನ ಬಹುತೇಕ ಎಲ್ಲಾ errors ಅನ್ನು ಒಳಗೊಳ್ಳುತ್ತವೆ."
+      }
+    },
+    {
+      "heading": "Limits ಮತ್ತು lists: between(), ~ ಮತ್ತು isin()",
+      "md": "Specifications ranges, ಮತ್ತು pandas ಗೆ ಅದಕ್ಕೆಂದೇ ಒಂದು method ಇದೆ. List ಜೊತೆ test ಮಾಡಲು ಸುಲಭ ದಾರಿಯೂ ಇದೆ.\n\n```python\nimport pandas as pd\n\n# Cleaned QC results for ten batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,79,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,106.2,91,6.0\nB109,Paracetamol,100.9,87,6.4\nB110,Amoxicillin,96.4,84,5.9\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\nok = qc[\"assay\"].between(95, 105)\nprint(ok.sum())\nprint(qc[~ok])\n\nwanted = qc[qc[\"drug\"].isin([\"Metformin\", \"Amoxicillin\"])]\nprint(list(wanted[\"batch\"]))\n```\n```\n8\n  batch         drug  assay  dissolution  hardness\n1  B102  Paracetamol   94.1           88       5.8\n7  B108  Amoxicillin  106.2           91       6.0\n['B103', 'B104', 'B106', 'B107', 'B108', 'B110']\n```\n\n`between(95, 105)` value range ಒಳಗಿದ್ದಾಗ True, 95 ಮತ್ತು 105 ಸ್ವತಃ **ಸೇರಿ** — pharmacopoeial limit ಓದುವ ಹಾಗೆಯೇ. ಎಂಟು batches ಒಳಗಿವೆ.\n\n`~` ಪ್ರತಿ True ಅನ್ನು False ಮತ್ತು ಪ್ರತಿ False ಅನ್ನು True ಮಾಡುತ್ತೆ, ಹಾಗಾಗಿ `qc[~ok]` limits **ಹೊರಗಿನ** batches: B102 ಮತ್ತು B108, `|` condition ಕಂಡ ಅದೇ ಎರಡು, ಇನ್ನೂ ಸರಳವಾಗಿ ಬರೆದದ್ದು.\n\n`isin([...])` value list ನ ಯಾವುದೇ item ಆಗಿದ್ದಾಗ True: ಇಲ್ಲಿ ಪ್ರತಿ Metformin ಅಥವಾ Amoxicillin batch. ಇದು `|` ಇಂದ ಜೋಡಿಸಿದ `==` conditions ನ ಸರಪಳಿಯ ಬದಲು.",
+      "callout": {
+        "title": "ನಿಮ್ಮ masks ಗೆ ಹೆಸರು ಕೊಡಿ",
+        "md": "`ok = qc[\"assay\"].between(95, 105)` specification ತರಹ ಓದುತ್ತೆ, ಮತ್ತು ಅದನ್ನು ಮತ್ತೆ ಬಳಸಬಹುದು: passes ಗೆ `qc[ok]`, failures ಗೆ `qc[~ok]`, ಎಣಿಸಲು `ok.sum()`. ಎರಡು ಸಲ type ಮಾಡಿದ ಉದ್ದದ condition ಗಿಂತ ಹೆಸರಿರುವ mask check ಮಾಡಲು ಸುಲಭ."
+      }
+    },
+    {
+      "heading": ".loc: rows ಮತ್ತು columns ಒಟ್ಟಿಗೆ, ಮತ್ತು values set ಮಾಡುವುದು",
+      "md": "`.loc[rows, columns]` rows **ಮತ್ತು** columns ಅನ್ನು ಒಂದೇ step ನಲ್ಲಿ ಆಯ್ಕೆ ಮಾಡುತ್ತೆ, ಮತ್ತು ಆಯ್ದ values ಅನ್ನು **ಬದಲಿಸಲೂ** ಬಲ್ಲದು.\n\n```python\nimport pandas as pd\n\n# Cleaned QC results for ten batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,79,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,106.2,91,6.0\nB109,Paracetamol,100.9,87,6.4\nB110,Amoxicillin,96.4,84,5.9\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\nprint(qc.loc[qc[\"dissolution\"] < 80, [\"batch\", \"dissolution\"]])\n\nqc[\"status\"] = \"Pass\"\nqc.loc[qc[\"dissolution\"] < 80, \"status\"] = \"Fail\"\nprint(qc[\"status\"].value_counts())\n```\n```\n  batch  dissolution\n2  B103           76\n5  B106           79\nPass    8\nFail    2\nName: status, dtype: int64\n```\n\nಮೊದಲ print rows ಗೆ mask ಮತ್ತು columns ಗೆ list ಬಳಸುತ್ತೆ: failed batches, ಮುಖ್ಯವಾದ ಎರಡು columns ಮಾತ್ರ ತೋರಿಸಿ.\n\nನಂತರ ಹೊಸ `status` column ಮಾಡಲಾಗುತ್ತೆ, ಎಲ್ಲರಿಗೂ `Pass`. `qc.loc[mask, \"status\"] = \"Fail\"` dissolution 80 ಕ್ಕಿಂತ ಕಡಿಮೆ ಇರುವ rows ನಲ್ಲಿ ಮಾತ್ರ ಅದನ್ನು ಬದಲಿಸುತ್ತೆ. ಎಂಟು batches pass, ಎರಡು fail.\n\n`.loc` labels ಜೊತೆ ಕೆಲಸ ಮಾಡುತ್ತೆ, ಹಾಗಾಗಿ `qc.loc[2, \"assay\"]` 101.5, label 2 ರ row ನ assay. ಅದರ ಜೊತೆಗಾರ `.iloc` positions ಜೊತೆ ಕೆಲಸ ಮಾಡುತ್ತೆ, list ತರಹ; masks ಜೊತೆ ಬಳಸಬೇಕಾದದ್ದು `.loc`.",
+      "callout": {
+        "title": "Values ಅನ್ನು .loc ಇಂದ table ಮೇಲೆಯೇ ಬದಲಿಸಿ",
+        "md": "`fails = qc[qc[\"dissolution\"] < 80]` ಹೊಸ, ಬೇರೆ table ಮಾಡುತ್ತೆ. `fails[\"status\"] = \"Fail\"` ಬರೆದರೆ ಆ copy ಬದಲಾಗುತ್ತೆ, `qc` ಅಲ್ಲ, ಮತ್ತು pandas ಉದ್ದದ `SettingWithCopyWarning` print ಮಾಡುತ್ತೆ. `qc` ಬದಲಿಸಲು `qc.loc[condition, \"column\"] = value` ಬಳಸಿ."
+      }
+    }
+  ],
+  "walkthrough": {
+    "intro": "ಈ program ಹತ್ತು batches ಅನ್ನು specification ಜೊತೆ check ಮಾಡಿ, ಪ್ರತಿಯೊಂದನ್ನು Release ಅಥವಾ Hold ಅಂತ ಗುರುತಿಸಿ, ಹೊರಗೆ ಹೋಗಬಹುದಾದ Paracetamol batches ಪಟ್ಟಿ ಮಾಡುತ್ತೆ.",
+    "keyTerms": [
+      {
+        "meaning": "List ನ columns ಮಾತ್ರ ಇರುವ ಚಿಕ್ಕ table."
+      },
+      {
+        "meaning": "Condition True ಆಗಿರುವ rows ಮಾತ್ರ."
+      },
+      {
+        "meaning": "Masks ಗಾಗಿ and / or / not. ಪ್ರತಿ condition brackets ನಲ್ಲಿ."
+      },
+      {
+        "meaning": "Value range ಒಳಗಿದ್ದಲ್ಲಿ True, ತುದಿಗಳು ಸೇರಿ."
+      },
+      {
+        "meaning": "Value list ನ ಯಾವುದಾದರೂ item ಆಗಿದ್ದಲ್ಲಿ True."
+      },
+      {
+        "meaning": "Labels ಅಥವಾ mask ಇಂದ ಆಯ್ಕೆ; = ಜೊತೆ ಆ values set ಮಾಡುತ್ತೆ."
+      }
+    ],
+    "steps": [
+      {
+        "say": "ಈ program specification ಅನ್ನು ಪ್ರತಿ batch ಮೇಲೆ ಒಟ್ಟಿಗೆ ಅನ್ವಯಿಸಿ ಯಾವುದನ್ನು release ಮಾಡಬಹುದು ಅಂತ ತೀರ್ಮಾನಿಸುತ್ತೆ."
+      },
+      {
+        "say": "ಸ್ವಚ್ಛ ಮಾಡಿದ QC results: ಹತ್ತು batches, assay, dissolution ಮತ್ತು hardness ಜೊತೆ. ಹದಿನಾರರಿಂದ ಹತ್ತೊಂಬತ್ತರವರೆಗಿನ lines ಅವನ್ನು save ಮಾಡಿ q c ಗೆ ಓದುತ್ತವೆ."
+      },
+      {
+        "say": "ಇಡೀ specification ಒಂದೇ line ನಲ್ಲಿ. Assay ತೊಂಬತ್ತೈದು ಮತ್ತು ನೂರ ಐದರ ನಡುವೆ, ಮತ್ತು, ampersand ಜೊತೆ, dissolution ಕನಿಷ್ಠ ಎಂಬತ್ತು. ಎರಡನ್ನೂ ಪೂರೈಸುವ ಪ್ರತಿ batch ಗೆ in spec True."
+      },
+      {
+        "say": "ಹೊಸ status column, ಮೊದಲಿಗೆ ಪ್ರತಿ batch ಗೆ Release."
+      },
+      {
+        "say": "Tilde mask ಅನ್ನು ತಿರುಗಿಸುತ್ತೆ. loc spec ಹೊರಗಿನ batches ಆಯ್ಕೆ ಮಾಡಿ ಅವುಗಳ status ಅನ್ನು Hold ಮಾಡುತ್ತೆ."
+      },
+      {
+        "say": "ಮತ್ತೆ loc, ಈ ಸಲ hold ಆದ batches ಅನ್ನು ಕಾರಣ ವಿವರಿಸುವ ಮೂರು columns ಜೊತೆ ಮಾತ್ರ ತೋರಿಸಲು. B ನೂರ ಎರಡು ಮತ್ತು B ನೂರ ಎಂಟು assay ನಲ್ಲಿ fail; B ನೂರ ಮೂರು ಮತ್ತು B ನೂರ ಆರು dissolution ನಲ್ಲಿ."
+      },
+      {
+        "say": "Status column ಮೇಲೆ value counts: ಆರು release, ನಾಲ್ಕು hold."
+      },
+      {
+        "say": "Ampersand ಇಂದ ಜೋಡಿಸಿದ ಎರಡು conditions, ಪ್ರತಿಯೊಂದೂ ತನ್ನದೇ brackets ನಲ್ಲಿ: Paracetamol, ಮತ್ತು released."
+      },
+      {
+        "say": "ಮೂರು Paracetamol batches ಹೊರಗೆ ಹೋಗಬಹುದು: B ನೂರ ಒಂದು, B ನೂರ ಐದು ಮತ್ತು B ನೂರ ಒಂಬತ್ತು."
+      }
+    ]
+  },
+  "errors": {
+    "intro": "ಎರಡೂ errors pandas ಅನ್ನು ಸಾದಾ Python ತರಹ ಬರೆಯುವುದರಿಂದ ಬರುತ್ತವೆ.",
+    "examples": [
+      {
+        "title": "& ಬದಲು and",
+        "md": "`and` ಗೆ ಎರಡೂ ಕಡೆ ಒಂದು True ಅಥವಾ False ಬೇಕು, ಆದರೆ ಇಲ್ಲಿ ಪ್ರತಿ ಕಡೆ ಅವುಗಳ ಇಡೀ column, ಹಾಗಾಗಿ Python ತೀರ್ಮಾನಿಸಲಾರದು. `&` ಬಳಸಿ, ಅದು ಎರಡು masks ಅನ್ನು row-by-row ಜೋಡಿಸುತ್ತೆ: `(qc[\"assay\"] >= 95) & (qc[\"dissolution\"] >= 80)`. ಇದೇ error `or` (`|` ಬಳಸಿ) ಮತ್ತು `not` (`~` ಬಳಸಿ) ಇಂದಲೂ ಬರುತ್ತೆ."
+      },
+      {
+        "title": "Single brackets ನಲ್ಲಿ ಎರಡು column names",
+        "md": "Single brackets ನಲ್ಲಿ pandas `('batch', 'assay')` ಜೋಡಿ ಹೆಸರಿರುವ **ಒಂದು** column ಹುಡುಕುತ್ತೆ, ಅಂಥದ್ದು ಇಲ್ಲ. ಹಲವು columns ಗೆ brackets ಒಳಗೆ list ಬೇಕು: `qc[[\"batch\", \"assay\"]]`."
+      }
+    ]
+  },
+  "mistakes": [
+    {
+      "mistake": "ಪ್ರತಿ condition ನ brackets ಬಿಡುವುದು: `qc[qc[\"assay\"] < 95 | qc[\"assay\"] > 105]`",
+      "see": "TypeError: Cannot perform 'ror_' with a dtyped [float64] array and scalar of type [bool]",
+      "fix": "`|` `<` ಗಿಂತ ಮೊದಲು ಲೆಕ್ಕವಾಗುತ್ತೆ. ಪ್ರತಿ condition ಗೆ brackets ಹಾಕಿ: `(qc[\"assay\"] < 95) | (qc[\"assay\"] > 105)`."
+    },
+    {
+      "mistake": "Table ನಲ್ಲಿ `Metformin` ಇರುವಾಗ `\"metformin\"` ಗೆ filter ಮಾಡುವುದು",
+      "see": "Error ಇಲ್ಲ, ಆದರೆ `Empty DataFrame` — rows ಇಲ್ಲ",
+      "fix": "`==` ಗೆ capitals ಸೇರಿ ನಿಖರ match ಬೇಕು. `qc[\"drug\"].unique()` ಇಂದ spelling check ಮಾಡಿ, ಮತ್ತು ಮೊದಲು text ಸ್ವಚ್ಛ ಮಾಡಿ (4.4)."
+    },
+    {
+      "mistake": "Filter ಮಾಡಿದ table ಮೇಲೆ values set ಮಾಡುವುದು: `fails = qc[mask]` ನಂತರ `fails[\"status\"] = \"Fail\"`",
+      "see": "ಉದ್ದದ `SettingWithCopyWarning`, ಮತ್ತು `qc` ಬದಲಾಗಿಲ್ಲ",
+      "fix": "ಮೂಲವನ್ನು `.loc` ಇಂದ ಬದಲಿಸಿ: `qc.loc[mask, \"status\"] = \"Fail\"`."
+    },
+    {
+      "mistake": "Matches ಅನ್ನು `len(mask)` ಇಂದ ಎಣಿಸುವುದು",
+      "see": "Error ಇಲ್ಲ, ಆದರೆ ಎಷ್ಟು batches fail ಆದರೂ ಪ್ರತಿ ಸಲ 10",
+      "fix": "`len()` mask ನ ಎಲ್ಲಾ rows ಎಣಿಸುತ್ತೆ. Trues ಅನ್ನು `mask.sum()` ಇಂದ, ಅಥವಾ filter ಆದ rows ಅನ್ನು `len(qc[mask])` ಇಂದ ಎಣಿಸಿ."
+    }
+  ],
+  "tasks": [
+    {
+      "title": "ಎರಡು columns",
+      "md": "**ಮೊದಲ 3** batches ಗೆ **batch** ಮತ್ತು **dissolution** columns ಮಾತ್ರ print ಮಾಡಿ. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "ಹಲವು columns ಗೆ brackets ಒಳಗೆ list ಬೇಕು: qc[[\"batch\", \"dissolution\"]].",
+        "print(qc[[\"batch\", \"dissolution\"]].head(3))"
+      ]
+    },
+    {
+      "title": "Dissolution failures",
+      "md": "Dissolution limit **ಕನಿಷ್ಠ 80**. **80 ಕ್ಕಿಂತ ಕಡಿಮೆ** ಇರುವ batches ನ rows print ಮಾಡಿ, ನಂತರ ಅವು **ಎಷ್ಟು**. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "low = qc[\"dissolution\"] < 80 mask ಮಾಡುತ್ತೆ.",
+        "print(qc[low]), ನಂತರ print(low.sum())"
+      ]
+    },
+    {
+      "title": "Assay limits ಹೊರಗೆ",
+      "md": "**between()** ಮತ್ತು **~** ಬಳಸಿ, assay **95 ಇಂದ 105 ರ ಹೊರಗೆ** ಇರುವ batch numbers ನ list print ಮಾಡಿ. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "ok = qc[\"assay\"].between(95, 105); ಹೊರಗಿನ batches ಗೆ ~ok True.",
+        "print(list(qc[~ok][\"batch\"]))"
+      ],
+      "solutionNote": "`qc.loc[~ok, \"batch\"]` ಅದೇ column ಅನ್ನು ಒಂದೇ step ನಲ್ಲಿ ಆಯ್ಕೆ ಮಾಡುತ್ತೆ. ಎರಡೂ B102 ಕೊಡುತ್ತವೆ, 94.1 ರಲ್ಲಿ ತುಂಬಾ ಕಡಿಮೆ, ಮತ್ತು B108, 106.2 ರಲ್ಲಿ ತುಂಬಾ ಹೆಚ್ಚು."
+    },
+    {
+      "title": "ಗಟ್ಟಿ Metformin tablets flag ಮಾಡಿ",
+      "md": "ಪ್ರತಿ batch ಗೆ `OK` ಅನ್ನುವ **note** column ಮಾಡಿ. ನಂತರ **.loc** ಇಂದ, **hardness 7 ಕ್ಕಿಂತ ಹೆಚ್ಚು** ಇರುವ **Metformin** batches ಗೆ ಅದನ್ನು `Check` ಮಾಡಿ. ಪ್ರತಿ note ಎಷ್ಟು ಅಂತ print ಮಾಡಿ. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "hard = (qc[\"drug\"] == \"Metformin\") & (qc[\"hardness\"] > 7)",
+        "qc[\"note\"] = \"OK\", ನಂತರ qc.loc[hard, \"note\"] = \"Check\", ನಂತರ print(qc[\"note\"].value_counts())"
+      ],
+      "solutionNote": "B103 (7.4) ಮತ್ತು B107 (7.2) flag ಆಗುತ್ತವೆ. B104 ಕೂಡ Metformin, ಆದರೆ 7.0, 7 ಕ್ಕಿಂತ ಹೆಚ್ಚಲ್ಲ: `>` limit ಅನ್ನು ಬಿಡುತ್ತೆ, `>=` ಸೇರಿಸುತ್ತಿತ್ತು."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "`qc[[\"batch\", \"assay\"]]` ನಿಮಗೆ ಏನು ಕೊಡುತ್ತೆ?",
+      "why": "ಒಳಗಿನ brackets ಹೆಸರುಗಳ list ಮಾಡುತ್ತವೆ; columns ನ list ಚಿಕ್ಕ DataFrame ಕೊಡುತ್ತೆ."
+    },
+    {
+      "q": "`qc[\"assay\"] < 95` ಏನು?",
+      "why": "Column ಮೇಲಿನ comparison mask ಕೊಡುತ್ತೆ. ಅದನ್ನು qc[...] ಒಳಗೆ ಇಟ್ಟಾಗ rows ಉಳಿಯುತ್ತವೆ."
+    },
+    {
+      "q": "Assay 95 ಕ್ಕಿಂತ ಕೆಳಗೆ **ಅಥವಾ** 105 ಕ್ಕಿಂತ ಮೇಲೆ ಇರುವ batches ಅನ್ನು ಯಾವುದು ಉಳಿಸುತ್ತೆ?",
+      "why": "| ಅಂದರೆ or, ಮತ್ತು ಪ್ರತಿ condition ಗೆ brackets ಬೇಕು. & ಎರಡನ್ನೂ ಒಟ್ಟಿಗೆ ಕೇಳುತ್ತೆ, ಯಾವ value ಕೂಡ ಹಾಗಿರಲಾರದು."
+    },
+    {
+      "q": "ಒಂದು batch ನ assay ನಿಖರವಾಗಿ 105.0. ಅದಕ್ಕೆ `qc[\"assay\"].between(95, 105)` True ಆಗುತ್ತಾ?",
+      "why": "between() default ಆಗಿ ಎರಡೂ ತುದಿ ಸೇರಿಸುತ್ತೆ, pharmacopoeial range ತರಹ."
+    },
+    {
+      "q": "`ok` limits ಒಳಗಿನ batches ನ mask. ಹೊರಗಿನ batches ಅನ್ನು ಯಾವುದು ಕೊಡುತ್ತೆ?",
+      "why": "~ mask ನ ಪ್ರತಿ True ಮತ್ತು False ಅನ್ನು ತಿರುಗಿಸುತ್ತೆ. not ಒಂದೇ True ಅಥವಾ False ಮೇಲೆ ಮಾತ್ರ ಕೆಲಸ ಮಾಡುತ್ತೆ."
+    },
+    {
+      "q": "`qc` ನಲ್ಲೇ failing batches ನ status ಅನ್ನು Hold ಮಾಡುವ line ಯಾವುದು?",
+      "why": ".loc[rows, column] = value ಮೂಲ table ಅನ್ನು ಆ rows ನಲ್ಲಿ ಮಾತ್ರ ಬದಲಿಸುತ್ತೆ."
+    }
+  ],
+  "exam": {
+    "note": "Practice ಗಾಗಿ important questions. University ಯ ನಿಜವಾದ questions ಬೇರೆ ಇರಬಹುದು."
+  },
+  "mindmap": {
+    "label": "Lesson 4.5 · Filtering ಮತ್ತು selecting",
+    "children": [
+      {
+        "label": "Columns",
+        "children": [
+          {
+            "label": "df[\"a\"] → Series"
+          },
+          {
+            "label": "df[[\"a\", \"b\"]] → table"
+          },
+          {
+            "label": "List ನ ಕ್ರಮ"
+          }
+        ]
+      },
+      {
+        "label": "Mask",
+        "children": [
+          {
+            "label": "df[\"a\"] < 95"
+          },
+          {
+            "label": "ಪ್ರತಿ row True / False"
+          },
+          {
+            "label": "mask.sum() ಎಣಿಸುತ್ತೆ"
+          }
+        ]
+      },
+      {
+        "label": "Filter",
+        "children": [
+          {
+            "label": "df[mask]"
+          },
+          {
+            "label": "Labels ಉಳಿಯುತ್ತವೆ"
+          },
+          {
+            "label": "ಮೂಲ ಬದಲಾಗಲ್ಲ"
+          }
+        ]
+      },
+      {
+        "label": "ಜೋಡಿಸಿ",
+        "children": [
+          {
+            "label": "& and, | or, ~ not"
+          },
+          {
+            "label": "ಪ್ರತಿಯೊಂದು brackets ನಲ್ಲಿ"
+          },
+          {
+            "label": "between(), isin()"
+          }
+        ]
+      },
+      {
+        "label": ".loc",
+        "children": [
+          {
+            "label": "loc[rows, cols]"
+          },
+          {
+            "label": "loc[mask, \"col\"] = value"
+          },
+          {
+            "label": "iloc = positions"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "`df[\"a\"]` ಒಂದು column ಆಯ್ಕೆ ಮಾಡುತ್ತೆ (Series); `df[[\"a\", \"b\"]]` ಹಲವು (DataFrame).",
+    "`df[\"assay\"] < 95` ತರಹದ condition **mask** ಮಾಡುತ್ತೆ: ಪ್ರತಿ row ಗೆ True ಅಥವಾ False. `mask.sum()` Trues ಎಣಿಸುತ್ತೆ.",
+    "`df[mask]` **filter** ಮಾಡುತ್ತೆ: True rows ಅನ್ನು ಮಾತ್ರ ಅವುಗಳ labels ಜೊತೆ ಉಳಿಸುತ್ತೆ, `df` ಅನ್ನು ಬದಲಿಸಲ್ಲ.",
+    "Masks ಅನ್ನು `&`, `|` ಮತ್ತು `~` ಇಂದ ಜೋಡಿಸಿ, ಪ್ರತಿ condition brackets ನಲ್ಲಿ; `between(low, high)` range test ಮಾಡುತ್ತೆ, ತುದಿಗಳು ಸೇರಿ, `isin([...])` list test ಮಾಡುತ್ತೆ.",
+    "`df.loc[rows, columns]` label ಅಥವಾ mask ಇಂದ ಆಯ್ಕೆ ಮಾಡುತ್ತೆ, ಮತ್ತು `df.loc[mask, \"col\"] = value` ಮೂಲ table ನ ಆ rows ಅನ್ನು ಮಾತ್ರ ಬದಲಿಸುತ್ತೆ."
+  ],
+  "animations": [
+    {
+      "steps": [
+        {
+          "say": "ಇದು assay column. Specification ತೊಂಬತ್ತೈದರಿಂದ ನೂರ ಐದು ಅನ್ನುತ್ತೆ. ಯಾವ batches ಅದನ್ನು ಪೂರೈಸುತ್ತವೆ?"
+        },
+        {
+          "say": "between ಪ್ರತಿ value ಅನ್ನು ಒಟ್ಟಿಗೆ check ಮಾಡಿ ಪ್ರತಿ batch ಗೆ True ಅಥವಾ False ಕೊಡುತ್ತೆ. ಉತ್ತರಗಳ ಆ column ಏ mask."
+        },
+        {
+          "say": "Tilde mask ಅನ್ನು ತಿರುಗಿಸುತ್ತೆ, ಹಾಗಾಗಿ ಈಗ True limits ಹೊರಗಿನ batches ಅನ್ನು ಗುರುತಿಸುತ್ತೆ: B ನೂರ ಎರಡು ಮತ್ತು B ನೂರ ಎಂಟು."
+        },
+        {
+          "say": "Mask ಅನ್ನು brackets ಒಳಗೆ ಇಡಿ, True rows ಮಾತ್ರ ಹಾದುಬರುತ್ತವೆ. Table filter ಆಯಿತು."
+        },
+        {
+          "say": "ಮತ್ತು loc ಜೊತೆ, ಅದೇ mask ಯಾವ rows ಬದಲಿಸಬೇಕು ಅಂತ ಆಯ್ಕೆ ಮಾಡುತ್ತೆ: ಆ ಎರಡು batches Hold ಆಗುತ್ತವೆ, ಉಳಿದವು Release ಆಗಿಯೇ ಇರುತ್ತವೆ."
+        },
+        {
+          "say": "Condition, mask, filter. Loop ಇಲ್ಲ, if ಇಲ್ಲ, ಮತ್ತು ಇದೇ ಮೂರು steps ಹತ್ತು batches ಗೂ ಹತ್ತು ಸಾವಿರಕ್ಕೂ ಕೆಲಸ ಮಾಡುತ್ತವೆ."
+        }
+      ]
+    }
+  ],
+  "translatedSections": [
+    "hook",
+    "learn",
+    "explanation",
+    "walkthrough",
+    "errors",
+    "mistakes",
+    "tasks",
+    "quiz",
+    "exam",
+    "mindmap",
+    "summary",
+    "animations",
+    "glossary"
+  ],
+  "glossary": [
+    {
+      "meaning": "ಪ್ರತಿ row ಗೆ ಒಂದು True ಅಥವಾ False ಇರುವ column, qc[\"assay\"] < 95 ತರಹದ condition ಇಂದ ಮಾಡಿದ್ದು."
+    },
+    {
+      "meaning": "Condition True ಆಗಿರುವ rows ಅನ್ನು ಮಾತ್ರ ಉಳಿಸುವುದು: df[condition]."
+    },
+    {
+      "meaning": "Masks ಗಾಗಿ and, or, not. ಪ್ರತಿ condition ತನ್ನದೇ round brackets ನಲ್ಲಿ."
+    },
+    {
+      "meaning": "Value range ಒಳಗಿದ್ದಲ್ಲಿ True, ಎರಡೂ ತುದಿ ಸೇರಿ, specification limit ತರಹ."
+    },
+    {
+      "meaning": "Value list ನ ಯಾವುದಾದರೂ item ಆಗಿದ್ದಲ್ಲಿ True, drug names ನ list ತರಹ."
+    },
+    {
+      "meaning": "Label ಅಥವಾ mask ಇಂದ rows ಮತ್ತು columns ಆಯ್ಕೆ ಮಾಡುತ್ತೆ; = ಜೊತೆ table ನಲ್ಲಿ ಆ values ಬದಲಿಸುತ್ತೆ."
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "course": "bp101t",
+  "lesson": "4-5",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "en",
+      "tts": [
+        "This program applies the specification to every batch at once and decides which can be released.",
+        "The cleaned QC results: ten batches, with assay, dissolution and hardness. Lines sixteen to nineteen save them and read them into q c.",
+        "The whole specification in one line. Assay between ninety five and a hundred and five, and, with the ampersand, dissolution at least eighty. in spec is True for each batch that meets both.",
+        "A new status column, set to Release for every batch to begin with.",
+        "Tilde turns the mask around. loc picks the batches not in spec and sets their status to Hold.",
+        "loc again, this time to show the held batches with just the three columns that explain them. B one oh two and B one oh eight fail assay; B one oh three and B one oh six fail dissolution.",
+        "value counts on the status column: six to release, four on hold.",
+        "Two conditions joined by the ampersand, each in its own brackets: Paracetamol, and released.",
+        "Three Paracetamol batches can go out: B one oh one, B one oh five and B one oh nine."
+      ],
+      "display": [
+        "This program applies the specification to every batch at once and decides which can be released.",
+        "The cleaned QC results: ten batches, with assay, dissolution and hardness. Lines sixteen to nineteen save them and read them into q c.",
+        "The whole specification in one line. Assay between ninety five and a hundred and five, and, with the ampersand, dissolution at least eighty. in spec is True for each batch that meets both.",
+        "A new status column, set to Release for every batch to begin with.",
+        "Tilde turns the mask around. loc picks the batches not in spec and sets their status to Hold.",
+        "loc again, this time to show the held batches with just the three columns that explain them. B one oh two and B one oh eight fail assay; B one oh three and B one oh six fail dissolution.",
+        "value counts on the status column: six to release, four on hold.",
+        "Two conditions joined by the ampersand, each in its own brackets: Paracetamol, and released.",
+        "Three Paracetamol batches can go out: B one oh one, B one oh five and B one oh nine."
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "hi",
+      "tts": [
+        "यह program specification को हर batch पर एक साथ लगाता है और तय करता है कि कौन-से release हो सकते हैं।",
+        "साफ़ किए गए QC results: दस batches, assay, dissolution और hardness के साथ। Lines सोलह से उन्नीस उन्हें save करके q c में पढ़ती हैं।",
+        "पूरी specification एक line में। Assay पचानवे और एक सौ पाँच के बीच, और, ampersand के साथ, dissolution कम से कम अस्सी। in spec हर उस batch के लिए True है जो दोनों पूरी करता है।",
+        "एक नया status column, शुरुआत में हर batch के लिए Release।",
+        "Tilde mask को पलट देता है। loc spec से बाहर वाले batches चुनता है और उनका status Hold करता है।",
+        "फिर loc, इस बार hold किए batches को सिर्फ़ उन तीन columns के साथ दिखाने के लिए जो कारण बताते हैं। B एक सौ दो और B एक सौ आठ assay में fail; B एक सौ तीन और B एक सौ छह dissolution में।",
+        "Status column पर value counts: छह release, चार hold।",
+        "Ampersand से जुड़ी दो conditions, हर एक अपने brackets में: Paracetamol, और released।",
+        "Paracetamol के तीन batches बाहर जा सकते हैं: B एक सौ एक, B एक सौ पाँच और B एक सौ नौ।"
+      ],
+      "display": [
+        "यह program specification को हर batch पर एक साथ लगाता है और तय करता है कि कौन-से release हो सकते हैं।",
+        "साफ़ किए गए QC results: दस batches, assay, dissolution और hardness के साथ। Lines सोलह से उन्नीस उन्हें save करके q c में पढ़ती हैं।",
+        "पूरी specification एक line में। Assay पचानवे और एक सौ पाँच के बीच, और, ampersand के साथ, dissolution कम से कम अस्सी। in spec हर उस batch के लिए True है जो दोनों पूरी करता है।",
+        "एक नया status column, शुरुआत में हर batch के लिए Release।",
+        "Tilde mask को पलट देता है। loc spec से बाहर वाले batches चुनता है और उनका status Hold करता है।",
+        "फिर loc, इस बार hold किए batches को सिर्फ़ उन तीन columns के साथ दिखाने के लिए जो कारण बताते हैं। B एक सौ दो और B एक सौ आठ assay में fail; B एक सौ तीन और B एक सौ छह dissolution में।",
+        "Status column पर value counts: छह release, चार hold।",
+        "Ampersand से जुड़ी दो conditions, हर एक अपने brackets में: Paracetamol, और released।",
+        "Paracetamol के तीन batches बाहर जा सकते हैं: B एक सौ एक, B एक सौ पाँच और B एक सौ नौ।"
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "kn",
+      "tts": [
+        "ಈ program specification ಅನ್ನು ಪ್ರತಿ batch ಮೇಲೆ ಒಟ್ಟಿಗೆ ಅನ್ವಯಿಸಿ ಯಾವುದನ್ನು release ಮಾಡಬಹುದು ಅಂತ ತೀರ್ಮಾನಿಸುತ್ತೆ.",
+        "ಸ್ವಚ್ಛ ಮಾಡಿದ QC results: ಹತ್ತು batches, assay, dissolution ಮತ್ತು hardness ಜೊತೆ. ಹದಿನಾರರಿಂದ ಹತ್ತೊಂಬತ್ತರವರೆಗಿನ lines ಅವನ್ನು save ಮಾಡಿ q c ಗೆ ಓದುತ್ತವೆ.",
+        "ಇಡೀ specification ಒಂದೇ line ನಲ್ಲಿ. Assay ತೊಂಬತ್ತೈದು ಮತ್ತು ನೂರ ಐದರ ನಡುವೆ, ಮತ್ತು, ampersand ಜೊತೆ, dissolution ಕನಿಷ್ಠ ಎಂಬತ್ತು. ಎರಡನ್ನೂ ಪೂರೈಸುವ ಪ್ರತಿ batch ಗೆ in spec True.",
+        "ಹೊಸ status column, ಮೊದಲಿಗೆ ಪ್ರತಿ batch ಗೆ Release.",
+        "Tilde mask ಅನ್ನು ತಿರುಗಿಸುತ್ತೆ. loc spec ಹೊರಗಿನ batches ಆಯ್ಕೆ ಮಾಡಿ ಅವುಗಳ status ಅನ್ನು Hold ಮಾಡುತ್ತೆ.",
+        "ಮತ್ತೆ loc, ಈ ಸಲ hold ಆದ batches ಅನ್ನು ಕಾರಣ ವಿವರಿಸುವ ಮೂರು columns ಜೊತೆ ಮಾತ್ರ ತೋರಿಸಲು. B ನೂರ ಎರಡು ಮತ್ತು B ನೂರ ಎಂಟು assay ನಲ್ಲಿ fail; B ನೂರ ಮೂರು ಮತ್ತು B ನೂರ ಆರು dissolution ನಲ್ಲಿ.",
+        "Status column ಮೇಲೆ value counts: ಆರು release, ನಾಲ್ಕು hold.",
+        "Ampersand ಇಂದ ಜೋಡಿಸಿದ ಎರಡು conditions, ಪ್ರತಿಯೊಂದೂ ತನ್ನದೇ brackets ನಲ್ಲಿ: Paracetamol, ಮತ್ತು released.",
+        "ಮೂರು Paracetamol batches ಹೊರಗೆ ಹೋಗಬಹುದು: B ನೂರ ಒಂದು, B ನೂರ ಐದು ಮತ್ತು B ನೂರ ಒಂಬತ್ತು."
+      ],
+      "display": [
+        "ಈ program specification ಅನ್ನು ಪ್ರತಿ batch ಮೇಲೆ ಒಟ್ಟಿಗೆ ಅನ್ವಯಿಸಿ ಯಾವುದನ್ನು release ಮಾಡಬಹುದು ಅಂತ ತೀರ್ಮಾನಿಸುತ್ತೆ.",
+        "ಸ್ವಚ್ಛ ಮಾಡಿದ QC results: ಹತ್ತು batches, assay, dissolution ಮತ್ತು hardness ಜೊತೆ. ಹದಿನಾರರಿಂದ ಹತ್ತೊಂಬತ್ತರವರೆಗಿನ lines ಅವನ್ನು save ಮಾಡಿ q c ಗೆ ಓದುತ್ತವೆ.",
+        "ಇಡೀ specification ಒಂದೇ line ನಲ್ಲಿ. Assay ತೊಂಬತ್ತೈದು ಮತ್ತು ನೂರ ಐದರ ನಡುವೆ, ಮತ್ತು, ampersand ಜೊತೆ, dissolution ಕನಿಷ್ಠ ಎಂಬತ್ತು. ಎರಡನ್ನೂ ಪೂರೈಸುವ ಪ್ರತಿ batch ಗೆ in spec True.",
+        "ಹೊಸ status column, ಮೊದಲಿಗೆ ಪ್ರತಿ batch ಗೆ Release.",
+        "Tilde mask ಅನ್ನು ತಿರುಗಿಸುತ್ತೆ. loc spec ಹೊರಗಿನ batches ಆಯ್ಕೆ ಮಾಡಿ ಅವುಗಳ status ಅನ್ನು Hold ಮಾಡುತ್ತೆ.",
+        "ಮತ್ತೆ loc, ಈ ಸಲ hold ಆದ batches ಅನ್ನು ಕಾರಣ ವಿವರಿಸುವ ಮೂರು columns ಜೊತೆ ಮಾತ್ರ ತೋರಿಸಲು. B ನೂರ ಎರಡು ಮತ್ತು B ನೂರ ಎಂಟು assay ನಲ್ಲಿ fail; B ನೂರ ಮೂರು ಮತ್ತು B ನೂರ ಆರು dissolution ನಲ್ಲಿ.",
+        "Status column ಮೇಲೆ value counts: ಆರು release, ನಾಲ್ಕು hold.",
+        "Ampersand ಇಂದ ಜೋಡಿಸಿದ ಎರಡು conditions, ಪ್ರತಿಯೊಂದೂ ತನ್ನದೇ brackets ನಲ್ಲಿ: Paracetamol, ಮತ್ತು released.",
+        "ಮೂರು Paracetamol batches ಹೊರಗೆ ಹೋಗಬಹುದು: B ನೂರ ಒಂದು, B ನೂರ ಐದು ಮತ್ತು B ನೂರ ಒಂಬತ್ತು."
+      ]
+    },
+    {
+      "id": "anim-mask",
+      "prefix": "anim-mask-",
+      "lang": "en",
+      "tts": [
+        "Here is the assay column. The specification says ninety five to a hundred and five. Which batches meet it?",
+        "between checks every value at once and gives back a True or False for each batch. That column of answers is the mask.",
+        "Tilde turns the mask around, so now True marks the batches outside the limits: B one oh two and B one oh eight.",
+        "Put the mask inside the brackets, and only the True rows come through. The table is filtered.",
+        "And with loc, the same mask chooses which rows to change: those two batches are marked Hold, and the rest stay Release.",
+        "Condition, mask, filter. No loop, no if, and the same three steps work on ten batches or ten thousand."
+      ],
+      "display": [
+        "Here is the assay column. The specification says ninety five to a hundred and five. Which batches meet it?",
+        "between checks every value at once and gives back a True or False for each batch. That column of answers is the mask.",
+        "Tilde turns the mask around, so now True marks the batches outside the limits: B one oh two and B one oh eight.",
+        "Put the mask inside the brackets, and only the True rows come through. The table is filtered.",
+        "And with loc, the same mask chooses which rows to change: those two batches are marked Hold, and the rest stay Release.",
+        "Condition, mask, filter. No loop, no if, and the same three steps work on ten batches or ten thousand."
+      ]
+    },
+    {
+      "id": "anim-mask",
+      "prefix": "anim-mask-",
+      "lang": "hi",
+      "tts": [
+        "यह assay column है। Specification कहती है पचानवे से एक सौ पाँच। कौन-से batches इसे पूरा करते हैं?",
+        "between हर value एक साथ check करता है और हर batch के लिए True या False लौटाता है। जवाबों का वह column mask है।",
+        "Tilde mask को पलट देता है, इसलिए अब True limits के बाहर वाले batches को mark करता है: B एक सौ दो और B एक सौ आठ।",
+        "Mask को brackets के अंदर रखिए, और सिर्फ़ True rows गुज़रती हैं। Table filter हो गई।",
+        "और loc के साथ, वही mask तय करता है कि कौन-सी rows बदलें: वे दो batches Hold mark होते हैं, और बाकी Release रहते हैं।",
+        "Condition, mask, filter। कोई loop नहीं, कोई if नहीं, और यही तीन steps दस batches पर भी चलते हैं और दस हज़ार पर भी।"
+      ],
+      "display": [
+        "यह assay column है। Specification कहती है पचानवे से एक सौ पाँच। कौन-से batches इसे पूरा करते हैं?",
+        "between हर value एक साथ check करता है और हर batch के लिए True या False लौटाता है। जवाबों का वह column mask है।",
+        "Tilde mask को पलट देता है, इसलिए अब True limits के बाहर वाले batches को mark करता है: B एक सौ दो और B एक सौ आठ।",
+        "Mask को brackets के अंदर रखिए, और सिर्फ़ True rows गुज़रती हैं। Table filter हो गई।",
+        "और loc के साथ, वही mask तय करता है कि कौन-सी rows बदलें: वे दो batches Hold mark होते हैं, और बाकी Release रहते हैं।",
+        "Condition, mask, filter। कोई loop नहीं, कोई if नहीं, और यही तीन steps दस batches पर भी चलते हैं और दस हज़ार पर भी।"
+      ]
+    },
+    {
+      "id": "anim-mask",
+      "prefix": "anim-mask-",
+      "lang": "kn",
+      "tts": [
+        "ಇದು assay column. Specification ತೊಂಬತ್ತೈದರಿಂದ ನೂರ ಐದು ಅನ್ನುತ್ತೆ. ಯಾವ batches ಅದನ್ನು ಪೂರೈಸುತ್ತವೆ?",
+        "between ಪ್ರತಿ value ಅನ್ನು ಒಟ್ಟಿಗೆ check ಮಾಡಿ ಪ್ರತಿ batch ಗೆ True ಅಥವಾ False ಕೊಡುತ್ತೆ. ಉತ್ತರಗಳ ಆ column ಏ mask.",
+        "Tilde mask ಅನ್ನು ತಿರುಗಿಸುತ್ತೆ, ಹಾಗಾಗಿ ಈಗ True limits ಹೊರಗಿನ batches ಅನ್ನು ಗುರುತಿಸುತ್ತೆ: B ನೂರ ಎರಡು ಮತ್ತು B ನೂರ ಎಂಟು.",
+        "Mask ಅನ್ನು brackets ಒಳಗೆ ಇಡಿ, True rows ಮಾತ್ರ ಹಾದುಬರುತ್ತವೆ. Table filter ಆಯಿತು.",
+        "ಮತ್ತು loc ಜೊತೆ, ಅದೇ mask ಯಾವ rows ಬದಲಿಸಬೇಕು ಅಂತ ಆಯ್ಕೆ ಮಾಡುತ್ತೆ: ಆ ಎರಡು batches Hold ಆಗುತ್ತವೆ, ಉಳಿದವು Release ಆಗಿಯೇ ಇರುತ್ತವೆ.",
+        "Condition, mask, filter. Loop ಇಲ್ಲ, if ಇಲ್ಲ, ಮತ್ತು ಇದೇ ಮೂರು steps ಹತ್ತು batches ಗೂ ಹತ್ತು ಸಾವಿರಕ್ಕೂ ಕೆಲಸ ಮಾಡುತ್ತವೆ."
+      ],
+      "display": [
+        "ಇದು assay column. Specification ತೊಂಬತ್ತೈದರಿಂದ ನೂರ ಐದು ಅನ್ನುತ್ತೆ. ಯಾವ batches ಅದನ್ನು ಪೂರೈಸುತ್ತವೆ?",
+        "between ಪ್ರತಿ value ಅನ್ನು ಒಟ್ಟಿಗೆ check ಮಾಡಿ ಪ್ರತಿ batch ಗೆ True ಅಥವಾ False ಕೊಡುತ್ತೆ. ಉತ್ತರಗಳ ಆ column ಏ mask.",
+        "Tilde mask ಅನ್ನು ತಿರುಗಿಸುತ್ತೆ, ಹಾಗಾಗಿ ಈಗ True limits ಹೊರಗಿನ batches ಅನ್ನು ಗುರುತಿಸುತ್ತೆ: B ನೂರ ಎರಡು ಮತ್ತು B ನೂರ ಎಂಟು.",
+        "Mask ಅನ್ನು brackets ಒಳಗೆ ಇಡಿ, True rows ಮಾತ್ರ ಹಾದುಬರುತ್ತವೆ. Table filter ಆಯಿತು.",
+        "ಮತ್ತು loc ಜೊತೆ, ಅದೇ mask ಯಾವ rows ಬದಲಿಸಬೇಕು ಅಂತ ಆಯ್ಕೆ ಮಾಡುತ್ತೆ: ಆ ಎರಡು batches Hold ಆಗುತ್ತವೆ, ಉಳಿದವು Release ಆಗಿಯೇ ಇರುತ್ತವೆ.",
+        "Condition, mask, filter. Loop ಇಲ್ಲ, if ಇಲ್ಲ, ಮತ್ತು ಇದೇ ಮೂರು steps ಹತ್ತು batches ಗೂ ಹತ್ತು ಸಾವಿರಕ್ಕೂ ಕೆಲಸ ಮಾಡುತ್ತವೆ."
+      ]
+    }
+  ]
+}

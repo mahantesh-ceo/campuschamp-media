@@ -278,8 +278,11 @@
         {
           "id": "4-5",
           "title": "Filtering and selecting data",
-          "available": false,
-          "translations": []
+          "available": true,
+          "translations": [
+            "hi",
+            "kn"
+          ]
         },
         {
           "id": "4-6",

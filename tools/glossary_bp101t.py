@@ -758,6 +758,32 @@ G = {
             "hi": "Missing values को आपकी दी value से बदलता है, जैसे 0 या column का median।",
             "kn": "Missing values ಅನ್ನು ನೀವು ಕೊಡುವ value ಇಂದ ಬದಲಿಸುತ್ತೆ, 0 ಅಥವಾ column ನ median ತರಹ."}),
     ],
+    "4-5": [
+        ("Boolean mask", {
+            "en": "A column of True and False, one per row, made by a condition such as qc[\"assay\"] < 95.",
+            "hi": "True और False का column, हर row के लिए एक, qc[\"assay\"] < 95 जैसी condition से बना।",
+            "kn": "ಪ್ರತಿ row ಗೆ ಒಂದು True ಅಥವಾ False ಇರುವ column, qc[\"assay\"] < 95 ತರಹದ condition ಇಂದ ಮಾಡಿದ್ದು."}),
+        ("Filtering", {
+            "en": "Keeping only the rows where a condition is True: df[condition].",
+            "hi": "सिर्फ़ वे rows रखना जहाँ condition True है: df[condition]।",
+            "kn": "Condition True ಆಗಿರುವ rows ಅನ್ನು ಮಾತ್ರ ಉಳಿಸುವುದು: df[condition]."}),
+        ("& | ~", {
+            "en": "and, or, not for masks. Each condition goes in its own round brackets.",
+            "hi": "Masks के लिए and, or, not। हर condition अपने round brackets में।",
+            "kn": "Masks ಗಾಗಿ and, or, not. ಪ್ರತಿ condition ತನ್ನದೇ round brackets ನಲ್ಲಿ."}),
+        ("between()", {
+            "en": "True where a value is inside a range, both ends included, like a specification limit.",
+            "hi": "जहाँ value range के अंदर हो वहाँ True, दोनों सिरे शामिल, specification limit की तरह।",
+            "kn": "Value range ಒಳಗಿದ್ದಲ್ಲಿ True, ಎರಡೂ ತುದಿ ಸೇರಿ, specification limit ತರಹ."}),
+        ("isin()", {
+            "en": "True where a value is one of the items in a list, such as a list of drug names.",
+            "hi": "जहाँ value list की किसी item के बराबर हो वहाँ True, जैसे drug names की list।",
+            "kn": "Value list ನ ಯಾವುದಾದರೂ item ಆಗಿದ್ದಲ್ಲಿ True, drug names ನ list ತರಹ."}),
+        (".loc", {
+            "en": "Selects rows and columns by label or mask; with = it changes those values in the table.",
+            "hi": "Label या mask से rows और columns चुनता है; = के साथ table में वे values बदलता है।",
+            "kn": "Label ಅಥವಾ mask ಇಂದ rows ಮತ್ತು columns ಆಯ್ಕೆ ಮಾಡುತ್ತೆ; = ಜೊತೆ table ನಲ್ಲಿ ಆ values ಬದಲಿಸುತ್ತೆ."}),
+    ],
 }
 
 
