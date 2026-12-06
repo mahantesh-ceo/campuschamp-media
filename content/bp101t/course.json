@@ -321,8 +321,11 @@
         {
           "id": "5-3",
           "title": "Labels, titles and legends",
-          "available": false,
-          "translations": []
+          "available": true,
+          "translations": [
+            "hi",
+            "kn"
+          ]
         },
         {
           "id": "5-4",

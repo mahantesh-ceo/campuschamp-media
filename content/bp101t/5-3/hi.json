@@ -1,0 +1,362 @@
+{
+  "hook": {
+    "title": "Chart को अपने दम पर खड़ा होना चाहिए",
+    "md": "एक clinical pharmacist doctor को patient के blood glucose का chart भेजता है। दो lines नीचे जाती हैं। Doctor पूछते हैं: कौन-सी line fasting है? Units क्या हैं? Target band 80–130 है या 70–180? Dose कब बदला?\n\nअगर chart खुद इन सवालों का जवाब नहीं दे सकता, तो वह fail हुआ — और healthcare में गलत पढ़ा गया chart गलत dose बन सकता है। जो chart record, report या meeting में जाता है उसमें reader की ज़रूरत की हर चीज़ होनी चाहिए: **title**, **units के साथ axis labels**, हर line के लिए **legend**, ईमानदार **axis range**, और ज़रूरी घटनाओं के **notes**।\n\nयह lesson ये सब जोड़ता है, और अंत में **एक figure में कई charts** रखता है — ज़्यादातर असली reports का layout।"
+  },
+  "learn": [
+    "Chart और उसकी axes को units के साथ नाम कैसे दें: **plt.title()**, **plt.xlabel()**, **plt.ylabel()** और **fontsize**",
+    "**plt.legend(loc=...)** से **legend** कहाँ रखें",
+    "**plt.ylim()** से ईमानदार axis range, **plt.xticks()** से ticks, और **grid** कैसे जोड़ें",
+    "**plt.annotate()**, **plt.text()** और **plt.axhspan()** से घटनाएँ और targets कैसे mark करें, और **plt.subplots()** से एक figure में कई charts कैसे रखें"
+  ],
+  "explanation": [
+    {
+      "heading": "Title और axis labels",
+      "md": "Record के हर chart को तीन नाम चाहिए: chart क्या है, और हर axis क्या measure करती है, **उसकी unit के साथ**।\n\n```python\nimport matplotlib.pyplot as plt\n\n# Patient P-017: blood glucose (mg/dL) for 14 days on metformin\ndays = list(range(1, 15))\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\n\nplt.plot(days, fasting, marker=\"o\")\nplt.title(\"Fasting blood glucose, patient P-017\", fontsize=14)\nplt.xlabel(\"Day\")\nplt.ylabel(\"Glucose (mg/dL)\")\nplt.show()\n\nprint(\"Week 1 mean:\", round(sum(fasting[:7]) / 7, 1))\nprint(\"Week 2 mean:\", round(sum(fasting[7:]) / 7, 1))\n```\n```\nWeek 1 mean: 171.6\nWeek 2 mean: 138.0\n```\n![14 दिनों में 182 से 127 तक गिरते fasting glucose का line plot, बड़े title और labelled axes के साथ](media/bp101t/5-3/charts/s1.png)\n\n`plt.title()` chart के ऊपर नाम रखता है। `fontsize=14` उसे बड़ा करता है; default 12 है। `plt.xlabel()` और `plt.ylabel()` axes को नाम देते हैं। *Glucose (mg/dL)* ज़रूरी है: mmol/L में report करने वाली lab का reader वरना हर number को 18 गुना गलत पढ़ेगा।\n\n`fasting[:7]` पहला हफ़्ता है और `fasting[7:]` दूसरा, list slices। Mean 171.6 से 138.0 mg/dL तक गिरा।",
+      "callout": {
+        "title": "Patient privacy",
+        "md": "Title patient को code से बताता है, *P-017*, नाम से नहीं। जो chart ward से बाहर जाता है — report, presentation या project में — उससे patient की पहचान नहीं होनी चाहिए। Codes को नामों से जोड़ने वाली key सिर्फ़ hospital के records में रखिए।"
+      }
+    },
+    {
+      "heading": "Legends: label= और loc=",
+      "md": "दो lines को legend चाहिए। `label=` और `plt.legend()` आप 5.1 में मिल चुके हैं; `loc=` box की जगह चुनता है।\n\n```python\nimport matplotlib.pyplot as plt\n\n# Patient P-017: blood glucose (mg/dL) for 14 days on metformin\ndays = list(range(1, 15))\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\npost_meal = [248, 240, 244, 236, 231, 226, 220, 205, 196, 190, 184, 178, 172, 169]\n\nplt.plot(days, fasting, marker=\"o\", label=\"Fasting\")\nplt.plot(days, post_meal, marker=\"s\", label=\"2 h after a meal\")\nplt.xlabel(\"Day\")\nplt.ylabel(\"Glucose (mg/dL)\")\nplt.legend(loc=\"upper right\")\nplt.show()\n\nhigh = 0\nfor g in post_meal:\n    if g > 180:\n        high = high + 1\nprint(\"Post-meal days above 180:\", high)\n```\n```\nPost-meal days above 180: 11\n```\n![दो lines, fasting और meal के 2 घंटे बाद, ऊपर दाईं ओर उनके नाम वाला legend box](media/bp101t/5-3/charts/s2.png)\n\nदोनों lines बाईं ओर ऊँची शुरू होकर दाईं ओर गिरती हैं, इसलिए **ऊपर दायाँ** कोना खाली है: legend वहाँ जाता है और कोई data नहीं ढकता। दूसरी जगहें: `\"upper left\"`, `\"lower left\"`, `\"lower right\"`, `\"center\"`, और `\"best\"`, जिससे Matplotlib सबसे खाली कोना खुद ढूँढता है।\n\nLabel वह है जो reader देखता है, इसलिए reader के लिए लिखिए: *2 h after a meal*, *pp* या *line2* नहीं। चौदह में से ग्यारह post-meal readings 180 mg/dL से ऊपर हैं, इसलिए meals के बाद patient के control पर अभी काम चाहिए।",
+      "callout": {
+        "title": "Legend आखिर में",
+        "md": "`plt.legend()` सारी `plt.plot()` lines के बाद call कीजिए। यह उन labels को इकट्ठा करता है जो उसके चलने के समय मौजूद हैं; उसके बाद plot हुई line legend से छूट जाती है।"
+      }
+    },
+    {
+      "heading": "ईमानदार axes: ylim, xticks और grid",
+      "md": "Matplotlib y axis को data पर zoom करता है (5.1 में देखा)। इससे छोटा बदलाव बहुत बड़ा दिख सकता है। `plt.ylim()` से range खुद तय कीजिए।\n\n```python\nimport matplotlib.pyplot as plt\n\n# Patient P-017: blood glucose (mg/dL) for 14 days on metformin\ndays = list(range(1, 15))\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\n\nplt.plot(days, fasting, marker=\"o\")\nplt.xlabel(\"Day\")\nplt.ylabel(\"Glucose (mg/dL)\")\nplt.ylim(0, 200)\nplt.xticks(days)\nplt.grid(True, alpha=0.3)\nplt.show()\n\nfall = fasting[0] - fasting[-1]\nprint(\"Fall:\", fall, \"mg/dL\")\nprint(\"Fall:\", round(fall / fasting[0] * 100, 1), \"percent\")\n```\n```\nFall: 55 mg/dL\nFall: 30.2 percent\n```\n![0 से 200 वाली y axis पर fasting line, x axis पर हर दिन mark, और हल्का grid](media/bp101t/5-3/charts/s3.png)\n\n- `plt.ylim(0, 200)` y axis को 0 से 200 तक चलाता है, ताकि गिरावट अपने असली आकार में दिखे: 55 mg/dL, लगभग 30%। असली और ज़रूरी सुधार, पर वह गोता नहीं जो zoomed axis दिखाती।\n- `plt.xticks(days)` हर दिन, 1 से 14, पर tick रखता है, Matplotlib के हर दूसरे दिन वाले चुनाव की जगह।\n- `plt.grid(True, alpha=0.3)` हल्की grid lines जोड़ता है ताकि values पढ़ी जा सकें; `alpha` बताता है वे कितनी पारदर्शी हैं, 0 (अदृश्य) से 1 तक।\n\n`plt.xlim()` x axis के लिए `ylim` जैसा ही करता है।",
+      "callout": {
+        "title": "गुमराह करने वाले charts",
+        "md": "y axis को data के ठीक नीचे से शुरू करने से कोई drug placebo से दोगुना अच्छा दिख सकता है जबकि फ़र्क कुछ percent का हो। भारत में drug promotion एक marketing code (UCPMP) से चलता है जो कहता है कि claims सही हों और गुमराह न करें, और chart भी एक claim है। वह axis range चुनिए जो effect का असली आकार दिखाए, और उसे बताइए।"
+      }
+    },
+    {
+      "heading": "Chart पर notes: annotate, text और axhspan",
+      "md": "इस chart का सबसे ज़रूरी तथ्य कोई number नहीं: day 8 पर dose दोगुना हुआ। उसे chart पर रखिए।\n\n```python\nimport matplotlib.pyplot as plt\n\n# Patient P-017: blood glucose (mg/dL) for 14 days on metformin\ndays = list(range(1, 15))\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\n\nplt.plot(days, fasting, marker=\"o\")\nplt.axhspan(80, 130, color=\"green\", alpha=0.15)\nplt.text(1, 85, \"Fasting target: 80-130\")\nplt.annotate(\"Dose 1000 mg\", xy=(8, 152), xytext=(9, 175),\n             arrowprops={\"arrowstyle\": \"->\"})\nplt.xlabel(\"Day\")\nplt.ylabel(\"Glucose (mg/dL)\")\nplt.ylim(70, 190)\nplt.show()\n\nin_target = 0\nfor g in fasting:\n    if 80 <= g <= 130:\n        in_target = in_target + 1\nprint(\"Days in the fasting target:\", in_target)\n```\n```\nDays in the fasting target: 2\n```\n![Fasting line, 80 से 130 तक हरा band, band का नाम बताता note, और day 8 पर Dose 1000 mg वाला arrow](media/bp101t/5-3/charts/s4.png)\n\n- `plt.axhspan(80, 130, ...)` 80 से 130 तक एक horizontal **band** shade करता है: fasting target। `alpha=0.15` उसे हल्का रखता है, line के पीछे।\n- `plt.text(1, 85, \"...\")` text लिखता है, उसका बायाँ सिरा x = 1, y = 85 पर।\n- `plt.annotate(\"Dose 1000 mg\", xy=(8, 152), xytext=(9, 175), arrowprops=...)` note को `xytext` पर लिखता है और point `xy` तक arrow बनाता है। `arrowprops` arrow settings की dictionary है; `{\"arrowstyle\": \"->\"}` सादा arrow है।\n\nअब कहानी सीधे chart से पढ़ी जाती है: readings धीरे गिर रही थीं, day 8 पर dose बढ़ा, और days 13 और 14 तक fasting glucose target के अंदर है।",
+      "callout": {
+        "title": "Annotation",
+        "md": "**Annotation** chart पर एक note है जो एक जगह की ओर इशारा करता है: `plt.annotate(text, xy=(x, y), xytext=(tx, ty), arrowprops={\"arrowstyle\": \"->\"})`। इसे उन घटनाओं के लिए use कीजिए — dose change, process change, excursion — जो data को समझाती हैं।"
+      }
+    },
+    {
+      "heading": "एक figure में कई charts: plt.subplots()",
+      "md": "Report अक्सर दो views साथ-साथ रखती है। `plt.subplots()` एक **figure** बनाता है जिसमें कई **axes** होते हैं — हर chart का एक।\n\n```python\nimport matplotlib.pyplot as plt\n\n# Patient P-017: blood glucose (mg/dL) for 14 days on metformin\ndays = list(range(1, 15))\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\n\nfig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10, 4))\n\nax1.plot(days, fasting, marker=\"o\")\nax1.set_title(\"Day by day\")\nax1.set_xlabel(\"Day\")\nax1.set_ylabel(\"Glucose (mg/dL)\")\n\nax2.boxplot([fasting[:7], fasting[7:]], labels=[\"Week 1\", \"Week 2\"])\nax2.set_title(\"Week by week\")\nax2.set_ylabel(\"Glucose (mg/dL)\")\n\nplt.tight_layout()\nplt.show()\n\nprint(\"Charts:\", len(fig.axes))\nprint(ax1.get_title(), \"|\", ax2.get_title())\n```\n```\nCharts: 2\nDay by day | Week by week\n```\n![दो charts वाला एक figure: बाईं ओर दिन-ब-दिन line, दाईं ओर week 1 और week 2 के box plots](media/bp101t/5-3/charts/s5.png)\n\n`plt.subplots(1, 2, figsize=(10, 4))` 2 charts की 1 row बनाता है, 10 by 4 inch के figure में। यह figure और axes लौटाता है, जो `fig`, `ax1` और `ax2` में unpack होते हैं।\n\nहर axes object के अपने methods हैं। ज़्यादातर `plt` functions ही हैं, आगे `set_` के साथ: `ax1.set_title()`, `ax1.set_xlabel()`, `ax1.set_ylabel()`, `ax1.set_ylim()`। Drawing वाले अपने नाम रखते हैं: `ax1.plot()`, `ax2.hist()`, `ax2.boxplot()`, `ax2.legend()`।\n\n`plt.tight_layout()` charts के बीच जगह बनाता है ताकि उनके labels न टकराएँ। बायाँ chart रोज़ का trend दिखाता है; दायाँ हफ़्तों की तुलना करता है।\n\nअकेले chart में भी एक axes होता है: `plt.gca()`, *get current axes*, उसे लौटाता है। Tasks इसी से आपके labels वापस पढ़ते हैं: `plt.gca().get_title()`।",
+      "callout": {
+        "title": "Figure और axes",
+        "md": "**Figure** पूरी तस्वीर है; हर **axes** उसके अंदर एक chart है, अपनी x और y axis के साथ। `fig, (ax1, ax2) = plt.subplots(1, 2)` दो axes साथ-साथ वाला figure बनाता है; `plt.subplots(2, 1)` उन्हें ऊपर-नीचे रखता है।"
+      }
+    }
+  ],
+  "walkthrough": {
+    "intro": "सब कुछ एक chart में: patient के दो हफ़्ते के glucose readings, title, labelled axes, legend, ईमानदार range, target band और dose change के mark के साथ।",
+    "plot": {
+      "alt": "0 से 260 axis पर 14 दिनों में गिरती दो glucose lines, 80 से 130 तक हरा target band, day 8 पर Dose 1000 mg वाला arrow, title, labelled axes, grid और नीचे बाईं ओर legend"
+    },
+    "keyTerms": [
+      {
+        "meaning": "Chart का नाम, उसके ऊपर, चुने हुए size में।"
+      },
+      {
+        "meaning": "Legend, आपके चुने कोने में (\"best\" से Matplotlib चुनता है)।"
+      },
+      {
+        "meaning": "y axis की range, और x axis के ticks कहाँ हों।"
+      },
+      {
+        "meaning": "Values पढ़ने के लिए हल्की grid lines।"
+      },
+      {
+        "meaning": "एक जगह की ओर इशारा करता arrow वाला note।"
+      },
+      {
+        "meaning": "Shaded horizontal band: एक target range।"
+      }
+    ],
+    "steps": [
+      {
+        "say": "यह program patient के दो हफ़्ते के glucose readings को ऐसा chart बनाता है जिसे doctor अपने आप पढ़ सकें।"
+      },
+      {
+        "say": "Data: दिन एक से चौदह, fasting readings, और meal के दो घंटे बाद की readings। Patient एक code है, P शून्य एक सात।"
+      },
+      {
+        "say": "दो lines, हर एक का अपना marker और legend के लिए label।"
+      },
+      {
+        "say": "अस्सी से एक सौ तीस तक हल्का हरा band: fasting target। इसका भी label है, इसलिए यह legend में आता है।"
+      },
+      {
+        "say": "Day आठ की ओर इशारा करता arrow, note के साथ: dose एक हज़ार milligram। Statement अगली line में जारी है।"
+      },
+      {
+        "say": "Title, और दोनों axes units के साथ नामित।"
+      },
+      {
+        "say": "y axis शून्य से, ताकि गिरावट अपने असली आकार में दिखे, और हर दिन का एक tick।"
+      },
+      {
+        "say": "हल्का grid, और legend खाली नीचे बाएँ कोने में।"
+      },
+      {
+        "say": "Legend में तीन entries: दो lines और target band।"
+      },
+      {
+        "say": "Chart। Dose change के बाद दोनों lines गिरती हैं, और आखिरी दो दिनों तक fasting line हरे band के अंदर है।"
+      },
+      {
+        "say": "हर हफ़्ते की mean fasting reading, slices से: पहले सात दिन और आखिरी सात।"
+      },
+      {
+        "say": "पहला हफ़्ता, एक सौ इकहत्तर point छह।"
+      },
+      {
+        "say": "दूसरा हफ़्ता, एक सौ अड़तीस।"
+      },
+      {
+        "say": "तैंतीस point छह milligram per decilitre की गिरावट। Chart बताता है कब हुई; numbers बताते हैं कितनी।"
+      }
+    ]
+  },
+  "errors": {
+    "intro": "दोनों errors axes objects से आती हैं, plt.subplots() से बने figure के अंदर के charts।",
+    "examples": [
+      {
+        "title": "ax.set_title() की जगह ax.title() call करना",
+        "md": "Axes पर `title` function नहीं है: यह title का text object है, इसलिए उसे call करना fail होता है। Function `ax.set_title(\"Fasting glucose\")` है। `ax.set_xlabel()`, `ax.set_ylabel()` और `ax.set_ylim()` के साथ भी यही।"
+      },
+      {
+        "title": "जितने charts बनाए उससे ज़्यादा unpack करना",
+        "md": "`plt.subplots(1, 2)` 2 charts बनाता है, पर brackets 3 नाम माँगते हैं। मिलाइए: `fig, (ax1, ax2) = plt.subplots(1, 2)`, या `plt.subplots(1, 3)` माँगिए।"
+      }
+    ]
+  },
+  "mistakes": [
+    {
+      "mistake": "Units के बिना axis labels: `plt.ylabel(\"Glucose\")`",
+      "see": "कोई error नहीं, पर reader mg/dL और mmol/L में फ़र्क नहीं कर सकता",
+      "fix": "Unit brackets में रखिए: `plt.ylabel(\"Glucose (mg/dL)\")`।"
+    },
+    {
+      "mistake": "Subplots के साथ `plt.title()` use करना",
+      "see": "कोई error नहीं, पर title सिर्फ़ आखिरी chart को मिलता है",
+      "fix": "Subplots में हर chart को उसके axes पर नाम दीजिए: `ax1.set_title(...)`, `ax2.set_title(...)`।"
+    },
+    {
+      "mistake": "Lines plot होने से पहले `plt.legend()` call करना",
+      "see": "खाली legend, या कोई legend नहीं",
+      "fix": "पहले हर line को उसके `label=` के साथ plot कीजिए, फिर `plt.legend()`।"
+    },
+    {
+      "mistake": "छोटे effect को बड़ा दिखाने के लिए y axis काटना",
+      "see": "नाटकीय chart जो गुमराह करता है। Promotional material में यह marketing code तोड़ता है",
+      "fix": "`plt.ylim()` से वह range चुनिए जो बदलाव का असली आकार दिखाए, और numbers में बताइए कि वह कितना है।"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Chart को नाम दीजिए",
+      "md": "Title `Stability at 25 °C` और axis labels `Month` और `Assay (%)` जोड़िए। Program की आखिरी lines उन्हें chart से वापस पढ़ती हैं। Output बिल्कुल यह होना चाहिए:",
+      "hints": [
+        "plt.title(\"Stability at 25 °C\")",
+        "plt.xlabel(\"Month\") और plt.ylabel(\"Assay (%)\"), उन्हें वापस पढ़ने वाली lines से पहले।"
+      ]
+    },
+    {
+      "title": "कौन-सा room कौन-सा?",
+      "md": "दोनों lines को labels `Room 1` और `Room 2` दीजिए, और **legend** जोड़िए। आखिरी lines chart की हर line का नाम print करती हैं। Output बिल्कुल यह होना चाहिए:",
+      "hints": [
+        "पहले plt.plot() के अंदर label=\"Room 1\" जोड़िए, और दूसरे में label=\"Room 2\"।",
+        "फिर plt.legend()। Labels के बिना Matplotlib lines को _child0 और _child1 नाम देता है।"
+      ],
+      "solutionNote": "Room 2, Room 1 से लगभग 1.5 °C गर्म चलता है और hour 12 पर 6.9 °C तक पहुँचता है। दोनों 2–8 °C के अंदर हैं, पर Room 2 के पास margin कम है: उसका door seal और cooling unit check करने लायक।"
+    },
+    {
+      "title": "ईमानदार y axis",
+      "md": "y axis को **0 से 300** तक चलाइए, और **grid** जोड़िए। आखिरी line y axis की range print करती है। Output बिल्कुल यह होना चाहिए:",
+      "hints": [
+        "plt.ylim(0, 300)",
+        "plt.grid(True)। दोनों range वापस पढ़ने वाली line से पहले।"
+      ]
+    },
+    {
+      "title": "Trend और spread, साथ-साथ",
+      "md": "`plt.subplots(1, 2)` से **दो charts वाला एक figure** बनाइए। बायाँ: sample के सामने hardness का line plot, title `Trend`। दायाँ: hardness का **4 bins** वाला histogram, title `Spread`। फिर दोनों titles उनके बीच ` | ` के साथ print कीजिए। Output बिल्कुल यह होना चाहिए:",
+      "hints": [
+        "fig, (ax1, ax2) = plt.subplots(1, 2), फिर ax1.plot(...) और ax2.hist(hardness, bins=4)।",
+        "ax1.set_title(\"Trend\"), ax2.set_title(\"Spread\"); print(ax1.get_title(), \"|\", ax2.get_title())"
+      ],
+      "solutionNote": "दोनों views अलग सवालों के जवाब देते हैं: trend दिखाता है कि run के दौरान hardness नीचे खिसक रही है; histogram दिखाता है कि फैलाव कितना चौड़ा है। Report को आम तौर पर दोनों चाहिए।"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "कौन-सी line y axis को *Glucose (mg/dL)* नाम देती है?",
+      "why": "ylabel y axis को नाम देता है; title पूरे chart को।"
+    },
+    {
+      "q": "`plt.legend()` में `loc=\"upper right\"` क्या तय करता है?",
+      "why": "loc legend की जगह तय करता है; \"best\" से Matplotlib सबसे खाली जगह चुनता है।"
+    },
+    {
+      "q": "182 से 127 तक की गिरावट वाले chart पर `plt.ylim(0, 200)` क्यों?",
+      "why": "Automatic zoom बदलाव को बढ़ा-चढ़ाकर दिखा सकता है। 0 से शुरू करने पर उसका असली आकार दिखता है।"
+    },
+    {
+      "q": "`plt.annotate(\"Dose 1000 mg\", xy=(8, 152), xytext=(9, 175), arrowprops={\"arrowstyle\": \"->\"})` क्या बनाता है?",
+      "why": "xytext वह जगह है जहाँ note जाता है; xy वह point है जिसकी ओर arrow इशारा करता है।"
+    },
+    {
+      "q": "`fig, (ax1, ax2) = plt.subplots(1, 2)` के बाद बाएँ chart को title कैसे दें?",
+      "why": "Axes methods आगे set_ लगाते हैं: set_title, set_xlabel, set_ylabel। ax1.title(...) TypeError देता है।"
+    },
+    {
+      "q": "Patient की readings का chart college project में जा रहा है। उस पर patient का नाम कैसे हो?",
+      "why": "Care के बाहर use होने वाला patient data patient की पहचान नहीं बताना चाहिए। Code chart को उपयोगी और private दोनों रखता है।"
+    }
+  ],
+  "exam": {
+    "note": "Practice के लिए important questions। University के असली questions अलग हो सकते हैं।"
+  },
+  "mindmap": {
+    "label": "Lesson 5.3 · Labels, titles और legends",
+    "children": [
+      {
+        "label": "नाम",
+        "children": [
+          {
+            "label": "plt.title(fontsize=)"
+          },
+          {
+            "label": "xlabel / ylabel"
+          },
+          {
+            "label": "Brackets में units"
+          }
+        ]
+      },
+      {
+        "label": "Legend",
+        "children": [
+          {
+            "label": "label=\"...\""
+          },
+          {
+            "label": "plt.legend(loc=)"
+          },
+          {
+            "label": "Plots के बाद"
+          }
+        ]
+      },
+      {
+        "label": "Axes",
+        "children": [
+          {
+            "label": "plt.ylim() / xlim()"
+          },
+          {
+            "label": "plt.xticks()"
+          },
+          {
+            "label": "plt.grid()"
+          }
+        ]
+      },
+      {
+        "label": "Notes",
+        "children": [
+          {
+            "label": "plt.annotate()"
+          },
+          {
+            "label": "plt.text()"
+          },
+          {
+            "label": "plt.axhspan()"
+          }
+        ]
+      },
+      {
+        "label": "Subplots",
+        "children": [
+          {
+            "label": "fig, (ax1, ax2)"
+          },
+          {
+            "label": "ax.set_title()"
+          },
+          {
+            "label": "plt.tight_layout()"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "`plt.title()`, `plt.xlabel()` और `plt.ylabel()` chart और उसकी axes को नाम देते हैं; हर axis label में उसकी unit होती है।",
+    "हर line को `label=` दीजिए, फिर plots के बाद `plt.legend(loc=...)`; legend वहाँ रखिए जहाँ कोई data न ढके।",
+    "`plt.ylim()` ईमानदार range तय करता है, `plt.xticks()` ticks रखता है और `plt.grid()` values पढ़ने में मदद करता है। Chart को effect बढ़ा-चढ़ाकर नहीं दिखाना चाहिए।",
+    "`plt.annotate()` घटनाओं की ओर इशारा करता है, `plt.text()` notes लिखता है और `plt.axhspan()` target band shade करता है।",
+    "`fig, (ax1, ax2) = plt.subplots(1, 2)` एक figure में दो charts रखता है; हर एक को `ax.set_title()`, `ax.set_xlabel()` से label कीजिए, और `plt.tight_layout()` से खत्म कीजिए।"
+  ],
+  "animations": [
+    {
+      "steps": [
+        {
+          "say": "Doctor को सिर्फ़ दो lines वाला chart मिलता है। उसे अपने आप पढ़ने के लिए क्या चाहिए?"
+        },
+        {
+          "say": "पहले, नाम। Title बताता है chart क्या है। Axis labels बताते हैं क्या measure हुआ, units के साथ।"
+        },
+        {
+          "say": "दूसरा, key। हर line को label मिलता है, और legend दिखाता है कौन-सा रंग कौन-सा है।"
+        },
+        {
+          "say": "तीसरा, कहानी। Shaded band target दिखाता है, और arrow उस दिन को mark करता है जब dose बदला।"
+        },
+        {
+          "say": "नाम, key और कहानी। अब chart doctor के सवालों का जवाब देता है, बिना किसी के पास खड़े हुए।"
+        }
+      ]
+    }
+  ],
+  "translatedSections": [
+    "hook",
+    "learn",
+    "explanation",
+    "walkthrough",
+    "errors",
+    "mistakes",
+    "tasks",
+    "quiz",
+    "exam",
+    "mindmap",
+    "summary",
+    "animations",
+    "glossary"
+  ],
+  "glossary": [
+    {
+      "meaning": "Axis क्या measure करती है उसका नाम, unit के साथ, plt.xlabel() और plt.ylabel() से।"
+    },
+    {
+      "meaning": "y axis की range तय करता है, जैसे plt.ylim(0, 200)। plt.xlim() x के लिए यही करता है।"
+    },
+    {
+      "meaning": "Chart पर एक note जो किसी एक जगह की ओर इशारा करता है, plt.annotate() से, अक्सर arrow के साथ।"
+    },
+    {
+      "meaning": "दो y values के बीच horizontal band को shade करता है, जैसे target range।"
+    },
+    {
+      "meaning": "एक figure में कई charts (axes), plt.subplots(rows, cols) से बने।"
+    },
+    {
+      "meaning": "Figure के अंदर एक chart, अपनी x और y axis के साथ। इसके methods: ax.plot(), ax.set_title(), ax.set_xlabel()।"
+    }
+  ]
+}

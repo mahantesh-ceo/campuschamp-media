@@ -1,0 +1,179 @@
+{
+  "course": "bp101t",
+  "lesson": "5-3",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "en",
+      "tts": [
+        "This program turns two weeks of a patient's glucose readings into a chart a doctor can read on its own.",
+        "The data: days one to fourteen, fasting readings, and readings two hours after a meal. The patient is a code, P zero one seven.",
+        "Two lines, each with its own marker and a label for the legend.",
+        "A faint green band from eighty to one thirty: the fasting target. It has a label too, so it appears in the legend.",
+        "An arrow pointing at day eight, with the note: dose one thousand milligrams. The statement continues on the next line.",
+        "The title, and both axes named with units.",
+        "The y axis from zero, so the fall is shown at its true size, and a tick for every day.",
+        "A faint grid, and the legend in the empty lower left corner.",
+        "Three entries in the legend: the two lines and the target band.",
+        "The chart. Both lines fall after the dose change, and by the last two days the fasting line is inside the green band.",
+        "The mean fasting reading of each week, using slices: the first seven days and the last seven.",
+        "Week one, one seventy one point six.",
+        "Week two, one thirty eight.",
+        "A fall of thirty three point six milligrams per decilitre. The chart shows when it happened; the numbers say how much."
+      ],
+      "display": [
+        "This program turns two weeks of a patient's glucose readings into a chart a doctor can read on its own.",
+        "The data: days one to fourteen, fasting readings, and readings two hours after a meal. The patient is a code, P zero one seven.",
+        "Two lines, each with its own marker and a label for the legend.",
+        "A faint green band from eighty to one thirty: the fasting target. It has a label too, so it appears in the legend.",
+        "An arrow pointing at day eight, with the note: dose one thousand milligrams. The statement continues on the next line.",
+        "The title, and both axes named with units.",
+        "The y axis from zero, so the fall is shown at its true size, and a tick for every day.",
+        "A faint grid, and the legend in the empty lower left corner.",
+        "Three entries in the legend: the two lines and the target band.",
+        "The chart. Both lines fall after the dose change, and by the last two days the fasting line is inside the green band.",
+        "The mean fasting reading of each week, using slices: the first seven days and the last seven.",
+        "Week one, one seventy one point six.",
+        "Week two, one thirty eight.",
+        "A fall of thirty three point six milligrams per decilitre. The chart shows when it happened; the numbers say how much."
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "hi",
+      "tts": [
+        "यह program patient के दो हफ़्ते के glucose readings को ऐसा chart बनाता है जिसे doctor अपने आप पढ़ सकें।",
+        "Data: दिन एक से चौदह, fasting readings, और meal के दो घंटे बाद की readings। Patient एक code है, P शून्य एक सात।",
+        "दो lines, हर एक का अपना marker और legend के लिए label।",
+        "अस्सी से एक सौ तीस तक हल्का हरा band: fasting target। इसका भी label है, इसलिए यह legend में आता है।",
+        "Day आठ की ओर इशारा करता arrow, note के साथ: dose एक हज़ार milligram। Statement अगली line में जारी है।",
+        "Title, और दोनों axes units के साथ नामित।",
+        "y axis शून्य से, ताकि गिरावट अपने असली आकार में दिखे, और हर दिन का एक tick।",
+        "हल्का grid, और legend खाली नीचे बाएँ कोने में।",
+        "Legend में तीन entries: दो lines और target band।",
+        "Chart। Dose change के बाद दोनों lines गिरती हैं, और आखिरी दो दिनों तक fasting line हरे band के अंदर है।",
+        "हर हफ़्ते की mean fasting reading, slices से: पहले सात दिन और आखिरी सात।",
+        "पहला हफ़्ता, एक सौ इकहत्तर point छह।",
+        "दूसरा हफ़्ता, एक सौ अड़तीस।",
+        "तैंतीस point छह milligram per decilitre की गिरावट। Chart बताता है कब हुई; numbers बताते हैं कितनी।"
+      ],
+      "display": [
+        "यह program patient के दो हफ़्ते के glucose readings को ऐसा chart बनाता है जिसे doctor अपने आप पढ़ सकें।",
+        "Data: दिन एक से चौदह, fasting readings, और meal के दो घंटे बाद की readings। Patient एक code है, P शून्य एक सात।",
+        "दो lines, हर एक का अपना marker और legend के लिए label।",
+        "अस्सी से एक सौ तीस तक हल्का हरा band: fasting target। इसका भी label है, इसलिए यह legend में आता है।",
+        "Day आठ की ओर इशारा करता arrow, note के साथ: dose एक हज़ार milligram। Statement अगली line में जारी है।",
+        "Title, और दोनों axes units के साथ नामित।",
+        "y axis शून्य से, ताकि गिरावट अपने असली आकार में दिखे, और हर दिन का एक tick।",
+        "हल्का grid, और legend खाली नीचे बाएँ कोने में।",
+        "Legend में तीन entries: दो lines और target band।",
+        "Chart। Dose change के बाद दोनों lines गिरती हैं, और आखिरी दो दिनों तक fasting line हरे band के अंदर है।",
+        "हर हफ़्ते की mean fasting reading, slices से: पहले सात दिन और आखिरी सात।",
+        "पहला हफ़्ता, एक सौ इकहत्तर point छह।",
+        "दूसरा हफ़्ता, एक सौ अड़तीस।",
+        "तैंतीस point छह milligram per decilitre की गिरावट। Chart बताता है कब हुई; numbers बताते हैं कितनी।"
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "kn",
+      "tts": [
+        "ಈ program patient ನ ಎರಡು ವಾರದ glucose readings ಅನ್ನು doctor ತಾನೇ ಓದಬಲ್ಲ chart ಆಗಿ ಮಾಡುತ್ತೆ.",
+        "Data: ದಿನ ಒಂದರಿಂದ ಹದಿನಾಲ್ಕು, fasting readings, ಮತ್ತು meal ಆದ ಎರಡು ಗಂಟೆ ನಂತರದ readings. Patient ಒಂದು code, P ಸೊನ್ನೆ ಒಂದು ಏಳು.",
+        "ಎರಡು lines, ಪ್ರತಿಯೊಂದಕ್ಕೂ ತನ್ನದೇ marker ಮತ್ತು legend ಗಾಗಿ label.",
+        "ಎಂಬತ್ತರಿಂದ ನೂರ ಮೂವತ್ತರವರೆಗೆ ತಿಳಿ ಹಸಿರು band: fasting target. ಇದಕ್ಕೂ label ಇದೆ, ಹಾಗಾಗಿ ಇದು legend ನಲ್ಲಿ ಬರುತ್ತೆ.",
+        "Day ಎಂಟನ್ನು ತೋರಿಸುವ arrow, note ಜೊತೆ: dose ಸಾವಿರ milligram. Statement ಮುಂದಿನ line ನಲ್ಲಿ ಮುಂದುವರಿಯುತ್ತೆ.",
+        "Title, ಮತ್ತು ಎರಡೂ axes units ಜೊತೆ ಹೆಸರಿಸಲಾಗಿದೆ.",
+        "y axis ಸೊನ್ನೆಯಿಂದ, ಇಳಿತ ತನ್ನ ನಿಜವಾದ ಗಾತ್ರದಲ್ಲಿ ಕಾಣುವಂತೆ, ಮತ್ತು ಪ್ರತಿ ದಿನಕ್ಕೆ ಒಂದು tick.",
+        "ತಿಳಿ grid, ಮತ್ತು legend ಖಾಲಿ ಕೆಳಗಿನ ಎಡ ಮೂಲೆಯಲ್ಲಿ.",
+        "Legend ನಲ್ಲಿ ಮೂರು entries: ಎರಡು lines ಮತ್ತು target band.",
+        "Chart. Dose change ನಂತರ ಎರಡೂ lines ಇಳಿಯುತ್ತವೆ, ಮತ್ತು ಕೊನೆಯ ಎರಡು ದಿನಗಳ ಹೊತ್ತಿಗೆ fasting line ಹಸಿರು band ಒಳಗಿದೆ.",
+        "ಪ್ರತಿ ವಾರದ mean fasting reading, slices ಇಂದ: ಮೊದಲ ಏಳು ದಿನ ಮತ್ತು ಕೊನೆಯ ಏಳು.",
+        "ಮೊದಲ ವಾರ, ನೂರ ಎಪ್ಪತ್ತೊಂದು point ಆರು.",
+        "ಎರಡನೇ ವಾರ, ನೂರ ಮೂವತ್ತೆಂಟು.",
+        "ಮೂವತ್ತಮೂರು point ಆರು milligram per decilitre ಇಳಿತ. ಯಾವಾಗ ಆಯಿತು ಎಂದು chart ಹೇಳುತ್ತೆ; ಎಷ್ಟು ಎಂದು numbers ಹೇಳುತ್ತವೆ."
+      ],
+      "display": [
+        "ಈ program patient ನ ಎರಡು ವಾರದ glucose readings ಅನ್ನು doctor ತಾನೇ ಓದಬಲ್ಲ chart ಆಗಿ ಮಾಡುತ್ತೆ.",
+        "Data: ದಿನ ಒಂದರಿಂದ ಹದಿನಾಲ್ಕು, fasting readings, ಮತ್ತು meal ಆದ ಎರಡು ಗಂಟೆ ನಂತರದ readings. Patient ಒಂದು code, P ಸೊನ್ನೆ ಒಂದು ಏಳು.",
+        "ಎರಡು lines, ಪ್ರತಿಯೊಂದಕ್ಕೂ ತನ್ನದೇ marker ಮತ್ತು legend ಗಾಗಿ label.",
+        "ಎಂಬತ್ತರಿಂದ ನೂರ ಮೂವತ್ತರವರೆಗೆ ತಿಳಿ ಹಸಿರು band: fasting target. ಇದಕ್ಕೂ label ಇದೆ, ಹಾಗಾಗಿ ಇದು legend ನಲ್ಲಿ ಬರುತ್ತೆ.",
+        "Day ಎಂಟನ್ನು ತೋರಿಸುವ arrow, note ಜೊತೆ: dose ಸಾವಿರ milligram. Statement ಮುಂದಿನ line ನಲ್ಲಿ ಮುಂದುವರಿಯುತ್ತೆ.",
+        "Title, ಮತ್ತು ಎರಡೂ axes units ಜೊತೆ ಹೆಸರಿಸಲಾಗಿದೆ.",
+        "y axis ಸೊನ್ನೆಯಿಂದ, ಇಳಿತ ತನ್ನ ನಿಜವಾದ ಗಾತ್ರದಲ್ಲಿ ಕಾಣುವಂತೆ, ಮತ್ತು ಪ್ರತಿ ದಿನಕ್ಕೆ ಒಂದು tick.",
+        "ತಿಳಿ grid, ಮತ್ತು legend ಖಾಲಿ ಕೆಳಗಿನ ಎಡ ಮೂಲೆಯಲ್ಲಿ.",
+        "Legend ನಲ್ಲಿ ಮೂರು entries: ಎರಡು lines ಮತ್ತು target band.",
+        "Chart. Dose change ನಂತರ ಎರಡೂ lines ಇಳಿಯುತ್ತವೆ, ಮತ್ತು ಕೊನೆಯ ಎರಡು ದಿನಗಳ ಹೊತ್ತಿಗೆ fasting line ಹಸಿರು band ಒಳಗಿದೆ.",
+        "ಪ್ರತಿ ವಾರದ mean fasting reading, slices ಇಂದ: ಮೊದಲ ಏಳು ದಿನ ಮತ್ತು ಕೊನೆಯ ಏಳು.",
+        "ಮೊದಲ ವಾರ, ನೂರ ಎಪ್ಪತ್ತೊಂದು point ಆರು.",
+        "ಎರಡನೇ ವಾರ, ನೂರ ಮೂವತ್ತೆಂಟು.",
+        "ಮೂವತ್ತಮೂರು point ಆರು milligram per decilitre ಇಳಿತ. ಯಾವಾಗ ಆಯಿತು ಎಂದು chart ಹೇಳುತ್ತೆ; ಎಷ್ಟು ಎಂದು numbers ಹೇಳುತ್ತವೆ."
+      ]
+    },
+    {
+      "id": "anim-anatomy",
+      "prefix": "anim-anatomy-",
+      "lang": "en",
+      "tts": [
+        "A doctor gets a chart with two lines and nothing else. What do they need to read it on their own?",
+        "First, names. A title says what the chart is. Axis labels say what is measured, with units.",
+        "Second, a key. Each line gets a label, and the legend shows which colour is which.",
+        "Third, the story. A shaded band shows the target, and an arrow marks the day the dose changed.",
+        "Names, a key and the story. Now the chart answers the doctor's questions without anyone standing next to it."
+      ],
+      "display": [
+        "A doctor gets a chart with two lines and nothing else. What do they need to read it on their own?",
+        "First, names. A title says what the chart is. Axis labels say what is measured, with units.",
+        "Second, a key. Each line gets a label, and the legend shows which colour is which.",
+        "Third, the story. A shaded band shows the target, and an arrow marks the day the dose changed.",
+        "Names, a key and the story. Now the chart answers the doctor's questions without anyone standing next to it."
+      ]
+    },
+    {
+      "id": "anim-anatomy",
+      "prefix": "anim-anatomy-",
+      "lang": "hi",
+      "tts": [
+        "Doctor को सिर्फ़ दो lines वाला chart मिलता है। उसे अपने आप पढ़ने के लिए क्या चाहिए?",
+        "पहले, नाम। Title बताता है chart क्या है। Axis labels बताते हैं क्या measure हुआ, units के साथ।",
+        "दूसरा, key। हर line को label मिलता है, और legend दिखाता है कौन-सा रंग कौन-सा है।",
+        "तीसरा, कहानी। Shaded band target दिखाता है, और arrow उस दिन को mark करता है जब dose बदला।",
+        "नाम, key और कहानी। अब chart doctor के सवालों का जवाब देता है, बिना किसी के पास खड़े हुए।"
+      ],
+      "display": [
+        "Doctor को सिर्फ़ दो lines वाला chart मिलता है। उसे अपने आप पढ़ने के लिए क्या चाहिए?",
+        "पहले, नाम। Title बताता है chart क्या है। Axis labels बताते हैं क्या measure हुआ, units के साथ।",
+        "दूसरा, key। हर line को label मिलता है, और legend दिखाता है कौन-सा रंग कौन-सा है।",
+        "तीसरा, कहानी। Shaded band target दिखाता है, और arrow उस दिन को mark करता है जब dose बदला।",
+        "नाम, key और कहानी। अब chart doctor के सवालों का जवाब देता है, बिना किसी के पास खड़े हुए।"
+      ]
+    },
+    {
+      "id": "anim-anatomy",
+      "prefix": "anim-anatomy-",
+      "lang": "kn",
+      "tts": [
+        "Doctor ಗೆ ಕೇವಲ ಎರಡು lines ಇರುವ chart ಸಿಗುತ್ತೆ. ಅದನ್ನು ತಾವೇ ಓದಲು ಅವರಿಗೆ ಏನು ಬೇಕು?",
+        "ಮೊದಲು, ಹೆಸರುಗಳು. Title chart ಏನು ಎಂದು ಹೇಳುತ್ತೆ. Axis labels ಏನು measure ಆಯಿತು ಎಂದು, units ಜೊತೆ, ಹೇಳುತ್ತವೆ.",
+        "ಎರಡನೆಯದು, key. ಪ್ರತಿ line ಗೆ label ಸಿಗುತ್ತೆ, ಮತ್ತು legend ಯಾವ ಬಣ್ಣ ಯಾವುದು ಎಂದು ತೋರಿಸುತ್ತೆ.",
+        "ಮೂರನೆಯದು, ಕಥೆ. Shade ಮಾಡಿದ band target ತೋರಿಸುತ್ತೆ, ಮತ್ತು arrow dose ಬದಲಾದ ದಿನ ಗುರುತಿಸುತ್ತೆ.",
+        "ಹೆಸರುಗಳು, key ಮತ್ತು ಕಥೆ. ಈಗ chart ಯಾರೂ ಪಕ್ಕದಲ್ಲಿ ನಿಲ್ಲದೆ doctor ನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸುತ್ತೆ."
+      ],
+      "display": [
+        "Doctor ಗೆ ಕೇವಲ ಎರಡು lines ಇರುವ chart ಸಿಗುತ್ತೆ. ಅದನ್ನು ತಾವೇ ಓದಲು ಅವರಿಗೆ ಏನು ಬೇಕು?",
+        "ಮೊದಲು, ಹೆಸರುಗಳು. Title chart ಏನು ಎಂದು ಹೇಳುತ್ತೆ. Axis labels ಏನು measure ಆಯಿತು ಎಂದು, units ಜೊತೆ, ಹೇಳುತ್ತವೆ.",
+        "ಎರಡನೆಯದು, key. ಪ್ರತಿ line ಗೆ label ಸಿಗುತ್ತೆ, ಮತ್ತು legend ಯಾವ ಬಣ್ಣ ಯಾವುದು ಎಂದು ತೋರಿಸುತ್ತೆ.",
+        "ಮೂರನೆಯದು, ಕಥೆ. Shade ಮಾಡಿದ band target ತೋರಿಸುತ್ತೆ, ಮತ್ತು arrow dose ಬದಲಾದ ದಿನ ಗುರುತಿಸುತ್ತೆ.",
+        "ಹೆಸರುಗಳು, key ಮತ್ತು ಕಥೆ. ಈಗ chart ಯಾರೂ ಪಕ್ಕದಲ್ಲಿ ನಿಲ್ಲದೆ doctor ನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸುತ್ತೆ."
+      ]
+    }
+  ]
+}

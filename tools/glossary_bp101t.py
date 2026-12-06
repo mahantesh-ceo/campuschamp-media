@@ -866,6 +866,32 @@ G = {
             "hi": "Box से 1.5 x IQR से ज़्यादा दूर की value। इसकी जाँच होती है, इसे कभी delete नहीं किया जाता।",
             "kn": "Box ಇಂದ 1.5 x IQR ಗಿಂತ ಹೆಚ್ಚು ದೂರದ value. ಇದನ್ನು ತನಿಖೆ ಮಾಡಲಾಗುತ್ತೆ, ಎಂದೂ delete ಮಾಡುವುದಿಲ್ಲ."}),
     ],
+    "5-3": [
+        ("Axis label", {
+            "en": "The name of what an axis measures, with its unit, set with plt.xlabel() and plt.ylabel().",
+            "hi": "Axis क्या measure करती है उसका नाम, unit के साथ, plt.xlabel() और plt.ylabel() से।",
+            "kn": "Axis ಏನನ್ನು measure ಮಾಡುತ್ತೆ ಎಂಬ ಹೆಸರು, unit ಜೊತೆ, plt.xlabel() ಮತ್ತು plt.ylabel() ಇಂದ."}),
+        ("plt.ylim()", {
+            "en": "Sets the range of the y axis, e.g. plt.ylim(0, 200). plt.xlim() does the same for x.",
+            "hi": "y axis की range तय करता है, जैसे plt.ylim(0, 200)। plt.xlim() x के लिए यही करता है।",
+            "kn": "y axis ನ range ನಿಗದಿ ಮಾಡುತ್ತೆ, ಉದಾ. plt.ylim(0, 200). plt.xlim() x ಗೆ ಇದನ್ನೇ ಮಾಡುತ್ತೆ."}),
+        ("Annotation", {
+            "en": "A note on a chart that points at one place, drawn with plt.annotate(), often with an arrow.",
+            "hi": "Chart पर एक note जो किसी एक जगह की ओर इशारा करता है, plt.annotate() से, अक्सर arrow के साथ।",
+            "kn": "Chart ಮೇಲೆ ಒಂದು ಜಾಗವನ್ನು ತೋರಿಸುವ note, plt.annotate() ಇಂದ, ಸಾಮಾನ್ಯವಾಗಿ arrow ಜೊತೆ."}),
+        ("plt.axhspan()", {
+            "en": "Shades a horizontal band between two y values, e.g. a target range.",
+            "hi": "दो y values के बीच horizontal band को shade करता है, जैसे target range।",
+            "kn": "ಎರಡು y values ನಡುವಿನ horizontal band ಅನ್ನು shade ಮಾಡುತ್ತೆ, ಉದಾ. target range."}),
+        ("Subplots", {
+            "en": "Several charts (axes) in one figure, made with plt.subplots(rows, cols).",
+            "hi": "एक figure में कई charts (axes), plt.subplots(rows, cols) से बने।",
+            "kn": "ಒಂದು figure ನಲ್ಲಿ ಹಲವು charts (axes), plt.subplots(rows, cols) ಇಂದ ಮಾಡಿದ್ದು."}),
+        ("Axes", {
+            "en": "One chart inside a figure, with its own x and y axis. Its methods: ax.plot(), ax.set_title(), ax.set_xlabel().",
+            "hi": "Figure के अंदर एक chart, अपनी x और y axis के साथ। इसके methods: ax.plot(), ax.set_title(), ax.set_xlabel()।",
+            "kn": "Figure ಒಳಗಿನ ಒಂದು chart, ತನ್ನದೇ x ಮತ್ತು y axis ಜೊತೆ. ಇದರ methods: ax.plot(), ax.set_title(), ax.set_xlabel()."}),
+    ],
 }
 
 
