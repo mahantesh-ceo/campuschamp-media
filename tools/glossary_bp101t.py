@@ -662,6 +662,28 @@ G = {
             "hi": "वे steps जिनसे data गुज़रता है: पढ़ना, convert, check, सार, report।",
             "kn": "Data ಹಾದುಹೋಗುವ ಹಂತಗಳು: ಓದು, convert, check, ಸಾರಾಂಶ, report."}),
     ],
+    "4-1": [
+        ("pandas", {
+            "en": "A Python library for working with tables of data: reading them, cleaning them and summarising them.",
+            "hi": "Data की tables के साथ काम करने की Python library: पढ़ना, साफ़ करना और सार निकालना।",
+            "kn": "Data ದ tables ಜೊತೆ ಕೆಲಸ ಮಾಡುವ Python library: ಓದುವುದು, ಸ್ವಚ್ಛ ಮಾಡುವುದು ಮತ್ತು ಸಾರಾಂಶ ತೆಗೆಯುವುದು."}),
+        ("Series", {
+            "en": "One column of data in which every value has a label. All the values are of one type.",
+            "hi": "Data का एक column, जिसमें हर value का एक label होता है। सारी values एक ही type की होती हैं।",
+            "kn": "Data ದ ಒಂದು column, ಇದರಲ್ಲಿ ಪ್ರತಿ value ಗೂ ಒಂದು label ಇರುತ್ತೆ. ಎಲ್ಲಾ values ಒಂದೇ type ನವು."}),
+        ("Index", {
+            "en": "The labels attached to the values of a Series, or to the rows of a DataFrame.",
+            "hi": "Series की values, या DataFrame की rows के साथ लगे labels।",
+            "kn": "Series ನ values ಗೆ, ಅಥವಾ DataFrame ನ rows ಗೆ ಅಂಟಿಕೊಂಡಿರುವ labels."}),
+        ("DataFrame", {
+            "en": "A table in pandas: rows labelled by the index, columns labelled by name. Each column is a Series.",
+            "hi": "pandas में एक table: rows पर index के labels, columns पर नाम। हर column एक Series है।",
+            "kn": "pandas ನಲ್ಲಿ ಒಂದು table: rows ಗೆ index ನ labels, columns ಗೆ ಹೆಸರು. ಪ್ರತಿ column ಒಂದು Series."}),
+        ("Shape", {
+            "en": "The size of a table, written as (number of rows, number of columns).",
+            "hi": "Table का आकार, (rows की संख्या, columns की संख्या) के रूप में।",
+            "kn": "Table ನ ಗಾತ್ರ, (rows ಸಂಖ್ಯೆ, columns ಸಂಖ್ಯೆ) ಆಗಿ."}),
+    ],
 }
 
 
