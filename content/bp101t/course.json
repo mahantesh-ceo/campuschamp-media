@@ -287,8 +287,11 @@
         {
           "id": "4-6",
           "title": "Grouping and aggregation",
-          "available": false,
-          "translations": []
+          "available": true,
+          "translations": [
+            "hi",
+            "kn"
+          ]
         }
       ]
     },

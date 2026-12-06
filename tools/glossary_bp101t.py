@@ -784,6 +784,32 @@ G = {
             "hi": "Label या mask से rows और columns चुनता है; = के साथ table में वे values बदलता है।",
             "kn": "Label ಅಥವಾ mask ಇಂದ rows ಮತ್ತು columns ಆಯ್ಕೆ ಮಾಡುತ್ತೆ; = ಜೊತೆ table ನಲ್ಲಿ ಆ values ಬದಲಿಸುತ್ತೆ."}),
     ],
+    "4-6": [
+        ("groupby()", {
+            "en": "Splits a table's rows into groups that share a value, so a calculation can be done for each group.",
+            "hi": "Table की rows को एक जैसी value वाले groups में बाँटता है, ताकि हर group के लिए calculation हो सके।",
+            "kn": "Table ನ rows ಅನ್ನು ಒಂದೇ value ಇರುವ groups ಆಗಿ ವಿಭಜಿಸುತ್ತೆ, ಪ್ರತಿ group ಗೆ calculation ಮಾಡಲು."}),
+        ("Aggregation", {
+            "en": "Reducing many values to one summary number, such as a mean, a count or a maximum.",
+            "hi": "कई values को एक summary number में बदलना, जैसे mean, count या maximum।",
+            "kn": "ಹಲವು values ಅನ್ನು ಒಂದು summary number ಆಗಿ ಇಳಿಸುವುದು, mean, count ಅಥವಾ maximum ತರಹ."}),
+        ("agg()", {
+            "en": "Works out several statistics for each group at once, one column per statistic.",
+            "hi": "हर group के लिए कई statistics एक साथ निकालता है, हर statistic का एक column।",
+            "kn": "ಪ್ರತಿ group ಗೆ ಹಲವು statistics ಅನ್ನು ಒಟ್ಟಿಗೆ ಲೆಕ್ಕ ಹಾಕುತ್ತೆ, ಪ್ರತಿ statistic ಗೆ ಒಂದು column."}),
+        ("size()", {
+            "en": "After groupby, the number of rows in each group.",
+            "hi": "groupby के बाद, हर group में rows की संख्या।",
+            "kn": "groupby ನಂತರ, ಪ್ರತಿ group ನಲ್ಲಿರುವ rows ಸಂಖ್ಯೆ."}),
+        ("Pivot table", {
+            "en": "A grid that summarises one column for every combination of two others, one as rows and one as columns.",
+            "hi": "एक grid जो दो columns के हर combination के लिए एक column summarise करता है, एक rows में और एक columns में।",
+            "kn": "ಇನ್ನೆರಡು columns ನ ಪ್ರತಿ combination ಗೆ ಒಂದು column ಅನ್ನು summarise ಮಾಡುವ grid, ಒಂದು rows ಆಗಿ ಮತ್ತೊಂದು columns ಆಗಿ."}),
+        ("sort_values()", {
+            "en": "Puts values in order, smallest first; ascending=False puts the largest first.",
+            "hi": "Values को क्रम में रखता है, सबसे छोटी पहले; ascending=False सबसे बड़ी पहले रखता है।",
+            "kn": "Values ಅನ್ನು ಕ್ರಮದಲ್ಲಿ ಇಡುತ್ತೆ, ಚಿಕ್ಕದು ಮೊದಲು; ascending=False ದೊಡ್ಡದನ್ನು ಮೊದಲು ಇಡುತ್ತೆ."}),
+    ],
 }
 
 

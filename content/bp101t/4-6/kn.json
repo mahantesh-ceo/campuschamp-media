@@ -1,0 +1,347 @@
+{
+  "hook": {
+    "title": "ಪ್ರತಿ drug ಗೆ ಒಂದು number",
+    "md": "ತಿಂಗಳ QA meeting ಗೆ ಹನ್ನೆರಡು rows ಬೇಡ. ಅದಕ್ಕೆ ಇಂಥ ಉತ್ತರಗಳು ಬೇಕು: **ಪ್ರತಿ drug ನ average dissolution ಎಷ್ಟು? ಯಾವ drug ಹೆಚ್ಚಾಗಿ fail ಆಗುತ್ತೆ? Line B, line A ಗಿಂತ ಕೆಟ್ಟದಾ?**\n\nಈ ಎಲ್ಲಾ ಪ್ರಶ್ನೆಗಳ ಆಕಾರ ಒಂದೇ. Batches ಅನ್ನು groups ಆಗಿ ವಿಭಜಿಸಿ — drug ಇಂದ, ಅಥವಾ production line ಇಂದ. ಪ್ರತಿ group ಗೆ ಒಂದು number ಲೆಕ್ಕ ಹಾಕಿ — mean, count, minimum. ಉತ್ತರಗಳನ್ನು ಅಕ್ಕಪಕ್ಕ ಇಡಿ.\n\n4.5 ರಲ್ಲಿ ಕಲಿತದ್ದರಿಂದ ಇದನ್ನು ಒಂದೊಂದೇ drug ಆಗಿ ಮಾಡಬಹುದು: Paracetamol rows filter ಮಾಡಿ, mean ತೆಗೆಯಿರಿ, ನಂತರ Metformin, ನಂತರ Amoxicillin. pandas ಎಲ್ಲಾ groups ಅನ್ನು `groupby` ಇಂದ **ಒಂದೇ** line ನಲ್ಲಿ ಮಾಡುತ್ತೆ. Table ಅನ್ನು ಹೀಗೆ summarise ಮಾಡುವುದನ್ನು **aggregation** ಅನ್ನುತ್ತಾರೆ, ಮತ್ತು ಅದು batches ನ list ಅನ್ನು report ಆಗಿ ಬದಲಿಸುತ್ತೆ."
+  },
+  "learn": [
+    "**groupby()** table ಅನ್ನು groups ಆಗಿ ಹೇಗೆ ವಿಭಜಿಸಿ ಪ್ರತಿ group ಗೆ ಒಂದು ಫಲಿತಾಂಶ ಕೊಡುತ್ತೆ",
+    "**agg()** ಪ್ರತಿ group ಗೆ ಹಲವು statistics ಅನ್ನು ಒಟ್ಟಿಗೆ ಹೇಗೆ ಲೆಕ್ಕ ಹಾಕುತ್ತೆ: count, mean, min ಮತ್ತು max",
+    "**size()** ಇಂದ ಪ್ರತಿ group ನ rows, ಮತ್ತು mask ನ sum ಇಂದ ಪ್ರತಿ group ನ failures ಎಣಿಸುವುದು ಹೇಗೆ",
+    "ಎರಡು columns ಇಂದ group ಮಾಡುವುದು, ಉತ್ತರವನ್ನು **pd.pivot_table()** ಇಂದ **pivot table** ಆಗಿ ಇಡುವುದು, ಮತ್ತು **sort_values()** ಇಂದ rank ಮಾಡುವುದು ಹೇಗೆ"
+  ],
+  "explanation": [
+    {
+      "heading": "ಪ್ರತಿ group ಗೆ ಒಂದು number: groupby()",
+      "md": "ಮೂರು drugs ನ ಹನ್ನೆರಡು batches, lines A ಮತ್ತು B ಮೇಲೆ ಮಾಡಿದವು. ಪ್ರಶ್ನೆ: ಪ್ರತಿ drug ನ mean dissolution.\n\n```python\nimport pandas as pd\n\n# QC results for twelve batches, made on two production lines\ndata = \"\"\"batch,drug,line,assay,dissolution\nB201,Paracetamol,A,99.2,92\nB202,Paracetamol,B,94.1,88\nB203,Metformin,A,101.5,76\nB204,Metformin,B,100.3,85\nB205,Paracetamol,A,103.8,90\nB206,Amoxicillin,B,98.7,79\nB207,Metformin,A,97.9,83\nB208,Amoxicillin,A,102.2,91\nB209,Paracetamol,B,100.9,87\nB210,Amoxicillin,B,96.4,84\nB211,Metformin,B,99.6,78\nB212,Paracetamol,A,98.5,93\n\"\"\"\nwith open(\"qc_lines.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_lines.csv\")\n\nprint(qc.groupby(\"drug\")[\"dissolution\"].mean().round(1))\n```\n```\ndrug\nAmoxicillin    84.7\nMetformin      80.5\nParacetamol    90.0\nName: dissolution, dtype: float64\n```\n\nLine ಅನ್ನು ಮೂರು ಭಾಗಗಳಲ್ಲಿ ಓದಿ. `qc.groupby(\"drug\")` rows ಅನ್ನು ಪ್ರತಿ drug ಗೆ ಒಂದು group ಆಗಿ **ವಿಭಜಿಸುತ್ತೆ**. `[\"dissolution\"]` ಕೆಲಸ ಮಾಡಬೇಕಾದ column ಆಯ್ಕೆ ಮಾಡುತ್ತೆ. `.mean()` ಪ್ರತಿ group ಮೇಲೆ **ಅನ್ವಯಿಸಲಾಗುತ್ತೆ**, ಮತ್ತು ಉತ್ತರಗಳನ್ನು ಒಂದು Series ಆಗಿ **ಜೋಡಿಸಲಾಗುತ್ತೆ**, drug names ಅದರ index ಆಗಿ, ಅಕ್ಷರ ಕ್ರಮದಲ್ಲಿ.\n\nParacetamol ನ average 90.0%, 80% limit ಗಿಂತ ಆರಾಮವಾಗಿ ಮೇಲೆ. Metformin ನ 80.5% ಕಷ್ಟಪಟ್ಟು ಮೇಲಿದೆ: limit ಗೆ ಅಷ್ಟು ಹತ್ತಿರದ mean ಅಂದರೆ ಕೆಲವು batches ಬಹುಶಃ ಅದರ ಕೆಳಗಿವೆ. ಮುಂದಿನ sections ಕಂಡುಹಿಡಿಯುತ್ತವೆ.",
+      "callout": {
+        "title": "groupby(): split, apply, combine",
+        "md": "`df.groupby(\"key\")[\"column\"].mean()` rows ಅನ್ನು ಒಂದೇ key ಇರುವ groups ಆಗಿ **split** ಮಾಡುತ್ತೆ, ಪ್ರತಿ group ನ column ಮೇಲೆ calculation **apply** ಮಾಡುತ್ತೆ, ಮತ್ತು ಫಲಿತಾಂಶಗಳನ್ನು **combine** ಮಾಡುತ್ತೆ, ಪ್ರತಿ group ಗೆ ಒಂದು. `.sum()`, `.count()`, `.min()`, `.max()` ಮತ್ತು `.median()` ಕೂಡ ಹೀಗೇ ಕೆಲಸ ಮಾಡುತ್ತವೆ."
+      }
+    },
+    {
+      "heading": "ಪ್ರತಿ group ಗೆ ಹಲವು numbers: agg()",
+      "md": "ಒಂಟಿ mean ಹರಡುವಿಕೆಯನ್ನು ಅಡಗಿಸುತ್ತೆ. `agg()` statistics ನ list ತೆಗೆದುಕೊಂಡು ಪ್ರತಿ group ಗೆ ಎಲ್ಲವನ್ನೂ ಲೆಕ್ಕ ಹಾಕುತ್ತೆ.\n\n```python\nimport pandas as pd\n\n# QC results for twelve batches, made on two production lines\ndata = \"\"\"batch,drug,line,assay,dissolution\nB201,Paracetamol,A,99.2,92\nB202,Paracetamol,B,94.1,88\nB203,Metformin,A,101.5,76\nB204,Metformin,B,100.3,85\nB205,Paracetamol,A,103.8,90\nB206,Amoxicillin,B,98.7,79\nB207,Metformin,A,97.9,83\nB208,Amoxicillin,A,102.2,91\nB209,Paracetamol,B,100.9,87\nB210,Amoxicillin,B,96.4,84\nB211,Metformin,B,99.6,78\nB212,Paracetamol,A,98.5,93\n\"\"\"\nwith open(\"qc_lines.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_lines.csv\")\n\nstats = qc.groupby(\"drug\")[\"dissolution\"].agg([\"count\", \"mean\", \"min\", \"max\"])\nprint(stats.round(1))\n\nprint(qc.groupby(\"drug\")[[\"assay\", \"dissolution\"]].mean().round(1))\n```\n```\n             count  mean  min  max\ndrug                              \nAmoxicillin      3  84.7   79   91\nMetformin        4  80.5   76   85\nParacetamol      5  90.0   87   93\n             assay  dissolution\ndrug                           \nAmoxicillin   99.1         84.7\nMetformin     99.8         80.5\nParacetamol   99.3         90.0\n```\n\nಫಲಿತಾಂಶ ಒಂದು table: ಪ್ರತಿ drug ಗೆ ಒಂದು row, ಪ್ರತಿ statistic ಗೆ ಒಂದು column. ಈಗ Metformin ನ ಕಥೆ ಸ್ಪಷ್ಟ: ಅದರ **min** 76, 80 ಕ್ಕಿಂತ ಕೆಳಗೆ, ಹಾಗಾಗಿ ಕನಿಷ್ಠ ಒಂದು batch fail. Amoxicillin ನ 79 ಕೂಡ fail. Paracetamol ನ ಅತ್ಯಂತ ಕೆಟ್ಟ batch, 87, ಆರಾಮವಾಗಿ pass.\n\n**count** ಕೂಡ ಮುಖ್ಯ. Paracetamol ಗೆ ಐದು batches, Amoxicillin ಗೆ ಮೂರೇ: ಮೂರು results ನ mean ಐದರ mean ಗಿಂತ ದುರ್ಬಲ ಸಾಕ್ಷಿ, ಮತ್ತು report ಎರಡನ್ನೂ ತೋರಿಸಬೇಕು.\n\nಎರಡನೇ print double brackets ಇಂದ **ಎರಡು** columns ಆಯ್ಕೆ ಮಾಡುತ್ತೆ, 4.5 ರ ಹಾಗೆ, ಮತ್ತು ಪ್ರತಿ drug ಗೆ ಪ್ರತಿಯೊಂದರ mean ಪಡೆಯುತ್ತೆ. ಮೂರೂ drugs ನ assay ಸುಮಾರು 99%, ಹಾಗಾಗಿ ಈ ತಿಂಗಳ problem dissolution, content ಅಲ್ಲ.",
+      "callout": {
+        "title": "ಯಾವಾಗಲೂ count ತೋರಿಸಿ",
+        "md": "ಪ್ರತಿ `agg()` list ನಲ್ಲಿ `\"count\"` ಮೊದಲು ಇಡಿ. ಎರಡು batches ನ group mean ಮತ್ತು ಇಪ್ಪತ್ತರ mean, count ಪಕ್ಕದಲ್ಲಿ ಇಲ್ಲದಿದ್ದರೆ report ನಲ್ಲಿ ಒಂದೇ ತರಹ ಕಾಣುತ್ತವೆ."
+      }
+    },
+    {
+      "heading": "ಪ್ರತಿ group ನ ಎಣಿಕೆ: size() ಮತ್ತು mask ನ sum",
+      "md": "ಎರಡು ರೀತಿಯ ಎಣಿಕೆ ಪದೇ ಪದೇ ಬರುತ್ತೆ: ಪ್ರತಿ group ನಲ್ಲಿ ಎಷ್ಟು batches, ಮತ್ತು ಅವುಗಳಲ್ಲಿ ಎಷ್ಟು **fail** ಆದವು.\n\n```python\nimport pandas as pd\n\n# QC results for twelve batches, made on two production lines\ndata = \"\"\"batch,drug,line,assay,dissolution\nB201,Paracetamol,A,99.2,92\nB202,Paracetamol,B,94.1,88\nB203,Metformin,A,101.5,76\nB204,Metformin,B,100.3,85\nB205,Paracetamol,A,103.8,90\nB206,Amoxicillin,B,98.7,79\nB207,Metformin,A,97.9,83\nB208,Amoxicillin,A,102.2,91\nB209,Paracetamol,B,100.9,87\nB210,Amoxicillin,B,96.4,84\nB211,Metformin,B,99.6,78\nB212,Paracetamol,A,98.5,93\n\"\"\"\nwith open(\"qc_lines.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_lines.csv\")\n\nprint(qc.groupby(\"line\").size())\n\nqc[\"fail\"] = qc[\"dissolution\"] < 80\nprint(qc.groupby(\"drug\")[\"fail\"].sum())\nprint((qc.groupby(\"line\")[\"fail\"].mean() * 100).round(1))\n```\n```\nline\nA    6\nB    6\ndtype: int64\ndrug\nAmoxicillin    1\nMetformin      2\nParacetamol    0\nName: fail, dtype: int64\nline\nA    16.7\nB    33.3\nName: fail, dtype: float64\n```\n\n`size()` ಪ್ರತಿ group ನ rows ಎಣಿಸುತ್ತೆ: ಪ್ರತಿ line ಮೇಲೆ ಆರು batches.\n\nFailures ಗಾಗಿ, ಮೊದಲು `fail` ಅನ್ನುವ mask column ಮಾಡಿ, dissolution 80 ಕ್ಕಿಂತ ಕಡಿಮೆ ಇರುವಲ್ಲಿ True (4.5). ನಂತರ ಅದನ್ನು group ಮಾಡಿ: `.sum()` ಪ್ರತಿ group ನ Trues ಎಣಿಸುತ್ತೆ, ಯಾಕೆಂದರೆ True 1 ಅಂತ ಎಣಿಕೆ. Metformin ಗೆ ಎರಡು failures, Amoxicillin ಗೆ ಒಂದು, Paracetamol ಗೆ ಇಲ್ಲ.\n\nTrue/False column ನ `.mean()` True ಆಗಿರುವ **ಭಾಗ**, ಹಾಗಾಗಿ 100 ಇಂದ ಗುಣಿಸಿದರೆ percent ನಲ್ಲಿ failure rate. Line A 6 ರಲ್ಲಿ 1 batch fail, 16.7%; line B 6 ರಲ್ಲಿ 2, 33.3%. Line B ನ rate line A ನ ಎರಡರಷ್ಟು, meeting ನಲ್ಲಿ ಕೇಳಬೇಕಾದ ಪ್ರಶ್ನೆ.",
+      "callout": {
+        "title": "size() ಮತ್ತು count()",
+        "md": "`groupby(...).size()` ಪ್ರತಿ group ನ **rows** ಎಣಿಸುತ್ತೆ. `groupby(...)[\"column\"].count()` ಆ column ನ **ತುಂಬಿದ** values ಎಣಿಸುತ್ತೆ, NaN ಬಿಟ್ಟು. Missing results ಇದ್ದಾಗ ಎರಡೂ ಬೇರೆ; ಆ ವ್ಯತ್ಯಾಸವೇ ಪ್ರತಿ group ನ missing values ಸಂಖ್ಯೆ."
+      }
+    },
+    {
+      "heading": "ಒಟ್ಟಿಗೆ ಎರಡು keys, ಮತ್ತು pivot_table()",
+      "md": "Dissolution problem drug ದಾ ಅಥವಾ line ದಾ? **ಎರಡರಿಂದಲೂ** group ಮಾಡಿ.\n\n```python\nimport pandas as pd\n\n# QC results for twelve batches, made on two production lines\ndata = \"\"\"batch,drug,line,assay,dissolution\nB201,Paracetamol,A,99.2,92\nB202,Paracetamol,B,94.1,88\nB203,Metformin,A,101.5,76\nB204,Metformin,B,100.3,85\nB205,Paracetamol,A,103.8,90\nB206,Amoxicillin,B,98.7,79\nB207,Metformin,A,97.9,83\nB208,Amoxicillin,A,102.2,91\nB209,Paracetamol,B,100.9,87\nB210,Amoxicillin,B,96.4,84\nB211,Metformin,B,99.6,78\nB212,Paracetamol,A,98.5,93\n\"\"\"\nwith open(\"qc_lines.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_lines.csv\")\n\nprint(qc.groupby([\"drug\", \"line\"])[\"dissolution\"].mean().round(1))\n\ntable = pd.pivot_table(qc, values=\"dissolution\", index=\"drug\",\n                       columns=\"line\", aggfunc=\"mean\")\nprint(table.round(1))\n```\n```\ndrug         line\nAmoxicillin  A       91.0\n             B       81.5\nMetformin    A       79.5\n             B       81.5\nParacetamol  A       91.7\n             B       87.5\nName: dissolution, dtype: float64\nline            A     B\ndrug                   \nAmoxicillin  91.0  81.5\nMetformin    79.5  81.5\nParacetamol  91.7  87.5\n```\n\nKeys ನ list, `[\"drug\", \"line\"]`, ಪ್ರತಿ **combination** ಗೆ ಒಂದು group ಮಾಡುತ್ತೆ: ಆರು groups. ಮೊದಲ print ಗೆ ಎರಡು levels ನ index, ಮೊದಲು drug ನಂತರ line, ಸರಿ ಆದರೆ ಓದಲು ಕಷ್ಟ.\n\n`pd.pivot_table()` ಅದೇ numbers ಅನ್ನು grid ಆಗಿ ಇಡುತ್ತೆ: `index` rows ಕೊಡುತ್ತೆ, `columns` columns, `values` summarise ಆಗುವ column ಮತ್ತು `aggfunc` calculation. ಈಗ ಉತ್ತರ ಎದ್ದು ಕಾಣುತ್ತೆ: **line A ಮೇಲೆ ಮಾಡಿದ Metformin** ನ average 79.5%, limit ಗಿಂತ ಕೆಳಗೆ. Line B ಮೇಲಿನ Metformin 81.5% ನಲ್ಲಿ ಸರಿ. Problem ಒಂದು product ನ ಒಂದು line ನಲ್ಲಿ — ಯಾವ overall average ಕೂಡ ತೋರಿಸುತ್ತಿರಲಿಲ್ಲ.",
+      "callout": {
+        "title": "Pivot table",
+        "md": "**Pivot table** ಇನ್ನೆರಡು columns ನ ಪ್ರತಿ combination ಗೆ ಒಂದು column ಅನ್ನು summarise ಮಾಡುತ್ತೆ, ಒಂದನ್ನು rows ಆಗಿ ಇನ್ನೊಂದನ್ನು columns ಆಗಿ: `pd.pivot_table(df, values=\"dissolution\", index=\"drug\", columns=\"line\", aggfunc=\"mean\")`. ಇದು Excel ನ pivot table ನಂತೆಯೇ."
+      }
+    },
+    {
+      "heading": "ಉತ್ತರಗಳನ್ನು rank ಮಾಡಿ: sort_values()",
+      "md": "Group ಫಲಿತಾಂಶಗಳು ಅಕ್ಷರ ಕ್ರಮದಲ್ಲಿ ಬರುತ್ತವೆ. Report ಗೆ ಸಾಮಾನ್ಯವಾಗಿ rank ಮಾಡಿದವು ಬೇಕು.\n\n```python\nimport pandas as pd\n\n# QC results for twelve batches, made on two production lines\ndata = \"\"\"batch,drug,line,assay,dissolution\nB201,Paracetamol,A,99.2,92\nB202,Paracetamol,B,94.1,88\nB203,Metformin,A,101.5,76\nB204,Metformin,B,100.3,85\nB205,Paracetamol,A,103.8,90\nB206,Amoxicillin,B,98.7,79\nB207,Metformin,A,97.9,83\nB208,Amoxicillin,A,102.2,91\nB209,Paracetamol,B,100.9,87\nB210,Amoxicillin,B,96.4,84\nB211,Metformin,B,99.6,78\nB212,Paracetamol,A,98.5,93\n\"\"\"\nwith open(\"qc_lines.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_lines.csv\")\n\nmean_diss = qc.groupby(\"drug\")[\"dissolution\"].mean().round(1)\nprint(mean_diss.sort_values(ascending=False))\nprint(mean_diss.idxmin(), mean_diss.min())\n\nprint(qc.sort_values(\"dissolution\")[[\"batch\", \"drug\", \"dissolution\"]].head(3))\n```\n```\ndrug\nParacetamol    90.0\nAmoxicillin    84.7\nMetformin      80.5\nName: dissolution, dtype: float64\nMetformin 80.5\n   batch         drug  dissolution\n2   B203    Metformin           76\n10  B211    Metformin           78\n5   B206  Amoxicillin           79\n```\n\n`sort_values()` Series ಅನ್ನು ಅದರ values ಇಂದ sort ಮಾಡುತ್ತೆ, ಚಿಕ್ಕದು ಮೊದಲು; `ascending=False` ದೊಡ್ಡದನ್ನು ಮೊದಲು ಇಡುತ್ತೆ. `idxmin()` ಚಿಕ್ಕ value ನ **label** ಕೊಡುತ್ತೆ ಮತ್ತು `min()` value ಅನ್ನೇ: Metformin, 80.5 ನಲ್ಲಿ. (`idxmax()` ಮತ್ತು `max()` ಅವುಗಳ ಜೊತೆಗಾರರು.)\n\nDataFrame ನೀವು ಹೇಳಿದ column ಇಂದ sort ಆಗುತ್ತೆ. ಕೊನೆಯ print ಅತಿ ಕಡಿಮೆ dissolution ಇರುವ ಮೂರು batches ಪಟ್ಟಿ ಮಾಡುತ್ತೆ — B203, B211 ಮತ್ತು B206, ಮೂರೂ failures — ಕಾರಣ ವಿವರಿಸುವ columns ಮಾತ್ರ ಜೊತೆ. ಅವುಗಳ index labels, 2, 10 ಮತ್ತು 5, ಇನ್ನೂ `qc` ನಲ್ಲಿ ಅವುಗಳ rows ಕಡೆ ತೋರಿಸುತ್ತವೆ.",
+      "callout": {
+        "title": "ಕೆಟ್ಟದ್ದು ಮೊದಲು",
+        "md": "QC report ಗೆ problem ಮೇಲೆ ಇರುವ ಹಾಗೆ sort ಮಾಡಿ: failures ಇಳಿಕೆ ಕ್ರಮದಲ್ಲಿ, dissolution ಏರಿಕೆ ಕ್ರಮದಲ್ಲಿ. ಓದುವವರಿಗೆ ಸರಿ ಹೋದದ್ದಕ್ಕಿಂತ ಮೊದಲು action ಬೇಕಾದದ್ದು ಕಾಣಬೇಕು."
+      }
+    }
+  ],
+  "walkthrough": {
+    "intro": "ಈ program ಹನ್ನೆರಡು batch results ಅನ್ನು QA meeting ಗೆ ಬೇಕಾದ ಮೂರು ಉತ್ತರಗಳಾಗಿ ಬದಲಿಸುತ್ತೆ: ಪ್ರತಿ drug ನ dissolution summary, ಪ್ರತಿ drug ನ failures, ಮತ್ತು ಪ್ರತಿ line ನ failure rate.",
+    "keyTerms": [
+      {
+        "meaning": "ಒಂದೇ key ಇರುವ rows ನ ಪ್ರತಿ group ಗೆ col ನ ಒಂದು mean."
+      },
+      {
+        "meaning": "ಪ್ರತಿ group ಗೆ ಹಲವು statistics, ಪ್ರತಿಯೊಂದಕ್ಕೆ ಒಂದು column."
+      },
+      {
+        "meaning": "ಪ್ರತಿ group ನಲ್ಲಿರುವ rows ಸಂಖ್ಯೆ."
+      },
+      {
+        "meaning": "ಪ್ರತಿ group ನ Trues / True ಆಗಿರುವ ಭಾಗ."
+      },
+      {
+        "meaning": "Groups ನ ಪ್ರತಿ ಜೋಡಿಗೆ ಒಂದು statistic ನ grid."
+      },
+      {
+        "meaning": "Values ಕ್ರಮದಲ್ಲಿ, ದೊಡ್ಡದು ಮೊದಲು."
+      }
+    ],
+    "steps": [
+      {
+        "say": "ಈ program ಹನ್ನೆರಡು batches ಅನ್ನು drug ಮತ್ತು production line ಇಂದ summarise ಮಾಡುತ್ತೆ."
+      },
+      {
+        "say": "QC results: ಮೂರು drugs ನ ಹನ್ನೆರಡು batches, ಪ್ರತಿಯೊಂದೂ line A ಅಥವಾ line B ಮೇಲೆ ಮಾಡಿದ್ದು. ಹದಿನೆಂಟರಿಂದ ಇಪ್ಪತ್ತೊಂದರವರೆಗಿನ lines ಅವನ್ನು save ಮಾಡಿ q c ಗೆ ಓದುತ್ತವೆ."
+      },
+      {
+        "say": "fail ಅನ್ನುವ mask column: dissolution ಎಂಬತ್ತಕ್ಕಿಂತ ಕಡಿಮೆ ಇರುವ ಪ್ರತಿ batch ಗೆ True."
+      },
+      {
+        "say": "group by drug batches ಅನ್ನು ಮೂರು groups ಆಗಿ ವಿಭಜಿಸುತ್ತೆ, ಮತ್ತು agg ಪ್ರತಿಯೊಂದರ count, mean ಮತ್ತು minimum dissolution ಲೆಕ್ಕ ಹಾಕುತ್ತೆ."
+      },
+      {
+        "say": "ಪ್ರತಿ drug ಗೆ ಒಂದು row. Metformin ನ minimum, ಎಪ್ಪತ್ತಾರು, ಮತ್ತು Amoxicillin ನದು, ಎಪ್ಪತ್ತೊಂಬತ್ತು, limit ಗಿಂತ ಕೆಳಗೆ. Paracetamol ನ ಅತ್ಯಂತ ಕೆಟ್ಟ batch pass."
+      },
+      {
+        "say": "ಪ್ರತಿ drug ಒಳಗೆ fail column ನ sum ಅದರ failures ಎಣಿಸುತ್ತೆ, ಯಾಕೆಂದರೆ True ಒಂದು ಅಂತ ಎಣಿಕೆ."
+      },
+      {
+        "say": "ದೊಡ್ಡದು ಮೊದಲು sort ಮಾಡಿದ್ದು: Metformin ಎರಡು, Amoxicillin ಒಂದು, Paracetamol ಇಲ್ಲ."
+      },
+      {
+        "say": "True ಅಥವಾ False column ನ mean True ಆಗಿರುವ ಭಾಗ. ನೂರರಿಂದ ಗುಣಿಸಿದರೆ ಪ್ರತಿ line ನ percent failure rate."
+      },
+      {
+        "say": "Line A ಆರರಲ್ಲಿ ಒಂದು batch fail, ಹದಿನಾರು point ಏಳು percent. Line B ಆರರಲ್ಲಿ ಎರಡು, ಮೂವತ್ತಮೂರು point ಮೂರು. Meeting ನ ಪ್ರಶ್ನೆ ಇದೇ."
+      }
+    ]
+  },
+  "errors": {
+    "intro": "ಎರಡೂ errors spelling ದು: pandas ಗೆ ಸಿಗದ ಹೆಸರು.",
+    "examples": [
+      {
+        "title": "ಇಲ್ಲದ column ಇಂದ group ಮಾಡುವುದು",
+        "md": "Column `drug`, ಸಣ್ಣ d ಜೊತೆ. Column names ನಿಖರವಾಗಿ match ಆಗಬೇಕು, 4.1 ಇಂದ ಪ್ರತಿ lesson ನಲ್ಲಿ ಹಾಗೆ. ಅವನ್ನು `list(qc.columns)` ಇಂದ copy ಮಾಡಿ."
+      },
+      {
+        "title": "pandas ಗೆ ಗೊತ್ತಿಲ್ಲದ statistic",
+        "md": "`agg()` list ನ ಪ್ರತಿ ಹೆಸರು pandas method ಆಗಿರಬೇಕು. `average` method ಅಲ್ಲ; mean ಅಂದರೆ `\"mean\"`. ಸಾಮಾನ್ಯ ಹೆಸರುಗಳು `count`, `sum`, `mean`, `median`, `min`, `max` ಮತ್ತು `std`."
+      }
+    ]
+  },
+  "mistakes": [
+    {
+      "mistake": "Calculation ಇಲ್ಲದೆ `qc.groupby(\"drug\")` print ಮಾಡುವುದು",
+      "see": "Error ಇಲ್ಲ, ಆದರೆ numbers ಬದಲು `<pandas.core.groupby.generic.DataFrameGroupBy object at 0x...>`",
+      "fix": "groupby ವಿಭಜಿಸುತ್ತೆ ಅಷ್ಟೇ. ಏನು ಲೆಕ್ಕ ಹಾಕಬೇಕು ಅಂತ ಹೇಳಿ: `qc.groupby(\"drug\")[\"dissolution\"].mean()`."
+    },
+    {
+      "mistake": "ಇಡೀ grouped table ನ average: `qc.groupby(\"drug\").mean()`",
+      "see": "`numeric_only` ಬಗ್ಗೆ ಉದ್ದದ `FutureWarning`; pandas 2 ಮತ್ತು ನಂತರ `TypeError`, ಯಾಕೆಂದರೆ `batch` ಮತ್ತು `line` text",
+      "fix": "Average ಮಾಡಬೇಕಾದ columns ಹೆಸರಿಸಿ: `qc.groupby(\"drug\")[[\"assay\", \"dissolution\"]].mean()`."
+    },
+    {
+      "mistake": "`sort_values()` ದೊಡ್ಡದನ್ನು ಮೊದಲು ಇಡುತ್ತೆ ಅಂತ ನಿರೀಕ್ಷಿಸುವುದು",
+      "see": "Error ಇಲ್ಲ, ಆದರೆ ಅತ್ಯುತ್ತಮ drug report ನ ಕೆಳಗೆ",
+      "fix": "Default ಚಿಕ್ಕದು ಮೊದಲು. ದೊಡ್ಡದು ಮೊದಲು ಬೇಕಾದರೆ `sort_values(ascending=False)`."
+    },
+    {
+      "mistake": "Group mean ಅನ್ನು ಅದರ count ಇಲ್ಲದೆ report ಮಾಡುವುದು",
+      "see": "Error ಇಲ್ಲ, ಆದರೆ ಎರಡು batches ನ mean ಇಪ್ಪತ್ತರ mean ನಷ್ಟೇ ಗಟ್ಟಿಯಾಗಿ ಕಾಣುತ್ತೆ",
+      "fix": "`agg([\"count\", \"mean\", ...])` ಬಳಸಿ, ಪ್ರತಿ mean ಪಕ್ಕ batches ಸಂಖ್ಯೆ ಇರಲಿ."
+    }
+  ],
+  "tasks": [
+    {
+      "title": "ಪ್ರತಿ drug ನ mean assay",
+      "md": "**ಪ್ರತಿ drug ನ mean assay** ಅನ್ನು **1** decimal ಗೆ round ಮಾಡಿ print ಮಾಡಿ. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "drug ಇಂದ group ಮಾಡಿ, assay column ಆಯ್ಕೆ ಮಾಡಿ, ನಂತರ mean ತೆಗೆಯಿರಿ.",
+        "print(qc.groupby(\"drug\")[\"assay\"].mean().round(1))"
+      ]
+    },
+    {
+      "title": "ಪ್ರತಿ line ನ assay range",
+      "md": "**agg()** ಇಂದ ಪ್ರತಿ production **line** ನ **ಅತಿ ಕಡಿಮೆ ಮತ್ತು ಅತಿ ಹೆಚ್ಚು assay** print ಮಾಡಿ. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "agg statistic names ನ list ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ: [\"min\", \"max\"].",
+        "print(qc.groupby(\"line\")[\"assay\"].agg([\"min\", \"max\"]))"
+      ],
+      "solutionNote": "Line B ನ ಅತಿ ಕಡಿಮೆ assay, 94.1, 95 ಕ್ಕಿಂತ ಕೆಳಗೆ: B202 assay ನಲ್ಲೂ fail. ಎರಡೂ tests ನಲ್ಲಿ ನೋಡಬೇಕಾದದ್ದು line B."
+    },
+    {
+      "title": "ಪ್ರತಿ line ನ failures",
+      "md": "`fail` column ನಿಮಗಾಗಿ ಮಾಡಲಾಗಿದೆ: dissolution 80 ಕ್ಕಿಂತ ಕಡಿಮೆ ಇರುವಲ್ಲಿ True. **ಪ್ರತಿ line ನ failures ಸಂಖ್ಯೆ** print ಮಾಡಿ. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "True 1 ಅಂತ ಎಣಿಕೆ, ಹಾಗಾಗಿ group ಒಳಗೆ fail ನ sum ಅದರ failures ಎಣಿಸುತ್ತೆ.",
+        "print(qc.groupby(\"line\")[\"fail\"].sum())"
+      ]
+    },
+    {
+      "title": "Drug ಮತ್ತು line ಇಂದ assay",
+      "md": "**Mean assay** ನ **pivot table** ಮಾಡಿ, **drugs rows** ಆಗಿ ಮತ್ತು **lines columns** ಆಗಿ, **1** decimal ಗೆ round ಮಾಡಿ. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "pd.pivot_table(qc, values=\"assay\", index=\"drug\", columns=\"line\", aggfunc=\"mean\")",
+        "ಫಲಿತಾಂಶವನ್ನು variable ನಲ್ಲಿ ಇಡಿ, ನಂತರ print(table.round(1))."
+      ],
+      "solutionNote": "Metformin ಬಿಟ್ಟು ಪ್ರತಿ product ನ average line B ಮೇಲೆ line A ಗಿಂತ ಕಡಿಮೆ. t2 ಜೊತೆ ಸೇರಿ, ಇದು line B ನ dissolution ಜೊತೆ ಅದರ assay ಕಡೆಗೂ ತೋರಿಸುತ್ತೆ."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "`qc.groupby(\"drug\")[\"dissolution\"].mean()` ಏನು ಕೊಡುತ್ತೆ?",
+      "why": "groupby drug ಇಂದ ವಿಭಜಿಸುತ್ತೆ, ಪ್ರತಿ group ಮೇಲೆ mean ಅನ್ವಯವಾಗುತ್ತೆ, ಉತ್ತರಗಳು ಜೋಡಣೆ: ಪ್ರತಿ drug ಗೆ ಒಂದು."
+    },
+    {
+      "q": "ಪ್ರತಿ drug ನ dissolution ನ count, mean ಮತ್ತು max ಅನ್ನು ಒಂದೇ table ನಲ್ಲಿ ಯಾವುದು ಕೊಡುತ್ತೆ?",
+      "why": "agg statistics ನ list ತೆಗೆದುಕೊಂಡು ಪ್ರತಿಯೊಂದಕ್ಕೆ column ಮಾಡುತ್ತೆ, ಪ್ರತಿ group ಗೆ ಒಂದು row."
+    },
+    {
+      "q": "ಪ್ರತಿ failed batch ಗೆ `fail` True. `qc.groupby(\"line\")[\"fail\"].mean()` ಏನು ಕೊಡುತ್ತೆ?",
+      "why": "True 1 ಮತ್ತು False 0 ಅಂತ ಎಣಿಕೆ, ಹಾಗಾಗಿ mean True ಆಗಿರುವ ಭಾಗ. sum() ಎಣಿಕೆ ಕೊಡುತ್ತಿತ್ತು."
+    },
+    {
+      "q": "`groupby(...).size()` ಮತ್ತು `groupby(...)[\"col\"].count()` ನಡುವಿನ ವ್ಯತ್ಯಾಸ ಏನು?",
+      "why": "Missing values ಇದ್ದಾಗ count, size ಗಿಂತ ಪ್ರತಿ group ನ NaN ಸಂಖ್ಯೆಯಷ್ಟು ಕಡಿಮೆ."
+    },
+    {
+      "q": "`pd.pivot_table(qc, values=\"dissolution\", index=\"drug\", columns=\"line\", aggfunc=\"mean\")` ನಲ್ಲಿ rows ಯಾವುವು?",
+      "why": "index rows ನಿರ್ಧರಿಸುತ್ತೆ, columns columns; values summarise ಆಗುವ column."
+    },
+    {
+      "q": "Group means ನ Series ಅನ್ನು ದೊಡ್ಡದು ಮೊದಲು ಹೇಗೆ ಪಟ್ಟಿ ಮಾಡುವುದು?",
+      "why": "sort_values default ಆಗಿ ಚಿಕ್ಕದು ಮೊದಲು sort ಮಾಡುತ್ತೆ; ascending=False ಅದನ್ನು ತಿರುಗಿಸುತ್ತೆ."
+    }
+  ],
+  "exam": {
+    "note": "Practice ಗಾಗಿ important questions. University ಯ ನಿಜವಾದ questions ಬೇರೆ ಇರಬಹುದು."
+  },
+  "mindmap": {
+    "label": "Lesson 4.6 · Grouping ಮತ್ತು aggregation",
+    "children": [
+      {
+        "label": "groupby()",
+        "children": [
+          {
+            "label": "Key ಇಂದ split"
+          },
+          {
+            "label": "mean, sum... apply"
+          },
+          {
+            "label": "Combine: ಪ್ರತಿ group ಗೆ ಒಂದು"
+          }
+        ]
+      },
+      {
+        "label": "agg()",
+        "children": [
+          {
+            "label": "[\"count\", \"mean\", \"min\"]"
+          },
+          {
+            "label": "ಪ್ರತಿಯೊಂದಕ್ಕೆ column"
+          },
+          {
+            "label": "Count ತೋರಿಸಿ"
+          }
+        ]
+      },
+      {
+        "label": "ಎಣಿಕೆ",
+        "children": [
+          {
+            "label": "size() = rows"
+          },
+          {
+            "label": "mask.sum() = failures"
+          },
+          {
+            "label": "mask.mean() = rate"
+          }
+        ]
+      },
+      {
+        "label": "ಎರಡು keys",
+        "children": [
+          {
+            "label": "groupby([\"drug\", \"line\"])"
+          },
+          {
+            "label": "pd.pivot_table()"
+          },
+          {
+            "label": "index / columns / values"
+          }
+        ]
+      },
+      {
+        "label": "Ranking",
+        "children": [
+          {
+            "label": "sort_values()"
+          },
+          {
+            "label": "ascending=False"
+          },
+          {
+            "label": "idxmin() / idxmax()"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "`df.groupby(\"key\")[\"col\"].mean()` rows ಅನ್ನು key ಇಂದ **split** ಮಾಡಿ, ಪ್ರತಿ group ಮೇಲೆ mean **apply** ಮಾಡಿ, ಉತ್ತರಗಳನ್ನು **combine** ಮಾಡುತ್ತೆ: ಪ್ರತಿ group ಗೆ ಒಂದು.",
+    "`.agg([\"count\", \"mean\", \"min\", \"max\"])` ಪ್ರತಿ group ಗೆ ಹಲವು statistics ಕೊಡುತ್ತೆ; mean ಪಕ್ಕ ಯಾವಾಗಲೂ count ತೋರಿಸಿ.",
+    "`size()` ಪ್ರತಿ group ನ rows ಎಣಿಸುತ್ತೆ; True/False column ನ ಪ್ರತಿ group sum failures ಎಣಿಸುತ್ತೆ, ಅದರ mean failure ಭಾಗ.",
+    "ಪ್ರತಿ combination ಗೆ keys ನ list ಇಂದ group ಮಾಡಿ, ಅಥವಾ `pd.pivot_table(df, values, index, columns, aggfunc)` ಇಂದ grid ಮಾಡಿ.",
+    "`sort_values(ascending=False)` ಫಲಿತಾಂಶಗಳನ್ನು rank ಮಾಡುತ್ತೆ, ದೊಡ್ಡದು ಮೊದಲು; `idxmin()` ಮತ್ತು `idxmax()` ಚಿಕ್ಕ ಅಥವಾ ದೊಡ್ಡ value ಇರುವ group ನ ಹೆಸರು ಹೇಳುತ್ತವೆ."
+  ],
+  "animations": [
+    {
+      "steps": [
+        {
+          "say": "ಇಲ್ಲಿ ಮೂರು drugs ನ batches ಇವೆ, lab record ಮಾಡಿದ ಹಾಗೆ ಬೆರೆತು. ಪ್ರಶ್ನೆ ಪ್ರತಿ drug ನ mean dissolution."
+        },
+        {
+          "say": "ಮೊದಲ step, split. group by drug rows ಅನ್ನು ಒಂದೇ drug name ಇರುವ groups ಆಗಿ ವಿಂಗಡಿಸುತ್ತೆ. ಇವು Metformin rows."
+        },
+        {
+          "say": "ಎರಡನೇ step, apply. Mean ಪ್ರತಿ group ಒಳಗೆ ಪ್ರತ್ಯೇಕವಾಗಿ ಲೆಕ್ಕವಾಗುತ್ತೆ: ಎಪ್ಪತ್ತಾರು ಮತ್ತು ಎಂಬತ್ತೈದು Metformin ಗೆ ಎಂಬತ್ತು point ಐದು ಕೊಡುತ್ತವೆ."
+        },
+        {
+          "say": "ಉಳಿದ ಪ್ರತಿ group ಗೂ ಇದೇ ಆಗುತ್ತೆ, ಒಂದೇ ಸಮಯದಲ್ಲಿ."
+        },
+        {
+          "say": "ಮೂರನೇ step, combine. ಉತ್ತರಗಳನ್ನು ಒಂದು Series ಆಗಿ ಜೋಡಿಸಲಾಗುತ್ತೆ, drug names ಅದರ labels ಆಗಿ."
+        },
+        {
+          "say": "Split, apply, combine: pandas ನ ಒಂದು line, ಹನ್ನೆರಡು rows ಆಗಲಿ ಹನ್ನೆರಡು ಸಾವಿರ ಆಗಲಿ, ಪ್ರತಿ drug ಗೆ ಒಂದು ಉತ್ತರ."
+        }
+      ]
+    }
+  ],
+  "translatedSections": [
+    "hook",
+    "learn",
+    "explanation",
+    "walkthrough",
+    "errors",
+    "mistakes",
+    "tasks",
+    "quiz",
+    "exam",
+    "mindmap",
+    "summary",
+    "animations",
+    "glossary"
+  ],
+  "glossary": [
+    {
+      "meaning": "Table ನ rows ಅನ್ನು ಒಂದೇ value ಇರುವ groups ಆಗಿ ವಿಭಜಿಸುತ್ತೆ, ಪ್ರತಿ group ಗೆ calculation ಮಾಡಲು."
+    },
+    {
+      "meaning": "ಹಲವು values ಅನ್ನು ಒಂದು summary number ಆಗಿ ಇಳಿಸುವುದು, mean, count ಅಥವಾ maximum ತರಹ."
+    },
+    {
+      "meaning": "ಪ್ರತಿ group ಗೆ ಹಲವು statistics ಅನ್ನು ಒಟ್ಟಿಗೆ ಲೆಕ್ಕ ಹಾಕುತ್ತೆ, ಪ್ರತಿ statistic ಗೆ ಒಂದು column."
+    },
+    {
+      "meaning": "groupby ನಂತರ, ಪ್ರತಿ group ನಲ್ಲಿರುವ rows ಸಂಖ್ಯೆ."
+    },
+    {
+      "meaning": "ಇನ್ನೆರಡು columns ನ ಪ್ರತಿ combination ಗೆ ಒಂದು column ಅನ್ನು summarise ಮಾಡುವ grid, ಒಂದು rows ಆಗಿ ಮತ್ತೊಂದು columns ಆಗಿ."
+    },
+    {
+      "meaning": "Values ಅನ್ನು ಕ್ರಮದಲ್ಲಿ ಇಡುತ್ತೆ, ಚಿಕ್ಕದು ಮೊದಲು; ascending=False ದೊಡ್ಡದನ್ನು ಮೊದಲು ಇಡುತ್ತೆ."
+    }
+  ]
+}

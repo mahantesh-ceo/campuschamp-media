@@ -1,0 +1,155 @@
+{
+  "course": "bp101t",
+  "lesson": "4-6",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "en",
+      "tts": [
+        "This program summarises twelve batches by drug and by production line.",
+        "The QC results: twelve batches of three drugs, each made on line A or line B. Lines eighteen to twenty one save them and read them into q c.",
+        "A mask column, fail: True for each batch whose dissolution is below eighty.",
+        "group by drug splits the batches into three groups, and agg works out the count, mean and minimum dissolution of each.",
+        "One row per drug. Metformin's minimum, seventy six, and Amoxicillin's, seventy nine, are below the limit. Paracetamol's worst batch passes.",
+        "Summing the fail column within each drug counts its failures, because True counts as one.",
+        "Sorted with the largest first: Metformin two, Amoxicillin one, Paracetamol none.",
+        "The mean of a True or False column is the fraction that are True. Times a hundred, it is the failure rate of each line in percent.",
+        "Line A failed one batch in six, sixteen point seven percent. Line B failed two in six, thirty three point three. That is the question for the meeting."
+      ],
+      "display": [
+        "This program summarises twelve batches by drug and by production line.",
+        "The QC results: twelve batches of three drugs, each made on line A or line B. Lines eighteen to twenty one save them and read them into q c.",
+        "A mask column, fail: True for each batch whose dissolution is below eighty.",
+        "group by drug splits the batches into three groups, and agg works out the count, mean and minimum dissolution of each.",
+        "One row per drug. Metformin's minimum, seventy six, and Amoxicillin's, seventy nine, are below the limit. Paracetamol's worst batch passes.",
+        "Summing the fail column within each drug counts its failures, because True counts as one.",
+        "Sorted with the largest first: Metformin two, Amoxicillin one, Paracetamol none.",
+        "The mean of a True or False column is the fraction that are True. Times a hundred, it is the failure rate of each line in percent.",
+        "Line A failed one batch in six, sixteen point seven percent. Line B failed two in six, thirty three point three. That is the question for the meeting."
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "hi",
+      "tts": [
+        "यह program बारह batches को drug और production line से summarise करता है।",
+        "QC results: तीन drugs के बारह batches, हर एक line A या line B पर बना। Lines अठारह से इक्कीस उन्हें save करके q c में पढ़ती हैं।",
+        "एक mask column, fail: हर उस batch के लिए True जिसका dissolution अस्सी से नीचे है।",
+        "group by drug batches को तीन groups में बाँटता है, और agg हर एक का count, mean और minimum dissolution निकालता है।",
+        "हर drug की एक row। Metformin का minimum, छिहत्तर, और Amoxicillin का, उन्यासी, limit से नीचे हैं। Paracetamol का सबसे खराब batch pass है।",
+        "हर drug के अंदर fail column का sum उसके failures गिनता है, क्योंकि True एक गिना जाता है।",
+        "सबसे बड़ा पहले sort किया हुआ: Metformin दो, Amoxicillin एक, Paracetamol कोई नहीं।",
+        "True या False column का mean True वाला fraction है। सौ से गुणा करने पर यह हर line का percent में failure rate है।",
+        "Line A ने छह में से एक batch fail किया, सोलह point सात percent। Line B ने छह में से दो, तैंतीस point तीन। यही meeting का सवाल है।"
+      ],
+      "display": [
+        "यह program बारह batches को drug और production line से summarise करता है।",
+        "QC results: तीन drugs के बारह batches, हर एक line A या line B पर बना। Lines अठारह से इक्कीस उन्हें save करके q c में पढ़ती हैं।",
+        "एक mask column, fail: हर उस batch के लिए True जिसका dissolution अस्सी से नीचे है।",
+        "group by drug batches को तीन groups में बाँटता है, और agg हर एक का count, mean और minimum dissolution निकालता है।",
+        "हर drug की एक row। Metformin का minimum, छिहत्तर, और Amoxicillin का, उन्यासी, limit से नीचे हैं। Paracetamol का सबसे खराब batch pass है।",
+        "हर drug के अंदर fail column का sum उसके failures गिनता है, क्योंकि True एक गिना जाता है।",
+        "सबसे बड़ा पहले sort किया हुआ: Metformin दो, Amoxicillin एक, Paracetamol कोई नहीं।",
+        "True या False column का mean True वाला fraction है। सौ से गुणा करने पर यह हर line का percent में failure rate है।",
+        "Line A ने छह में से एक batch fail किया, सोलह point सात percent। Line B ने छह में से दो, तैंतीस point तीन। यही meeting का सवाल है।"
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "kn",
+      "tts": [
+        "ಈ program ಹನ್ನೆರಡು batches ಅನ್ನು drug ಮತ್ತು production line ಇಂದ summarise ಮಾಡುತ್ತೆ.",
+        "QC results: ಮೂರು drugs ನ ಹನ್ನೆರಡು batches, ಪ್ರತಿಯೊಂದೂ line A ಅಥವಾ line B ಮೇಲೆ ಮಾಡಿದ್ದು. ಹದಿನೆಂಟರಿಂದ ಇಪ್ಪತ್ತೊಂದರವರೆಗಿನ lines ಅವನ್ನು save ಮಾಡಿ q c ಗೆ ಓದುತ್ತವೆ.",
+        "fail ಅನ್ನುವ mask column: dissolution ಎಂಬತ್ತಕ್ಕಿಂತ ಕಡಿಮೆ ಇರುವ ಪ್ರತಿ batch ಗೆ True.",
+        "group by drug batches ಅನ್ನು ಮೂರು groups ಆಗಿ ವಿಭಜಿಸುತ್ತೆ, ಮತ್ತು agg ಪ್ರತಿಯೊಂದರ count, mean ಮತ್ತು minimum dissolution ಲೆಕ್ಕ ಹಾಕುತ್ತೆ.",
+        "ಪ್ರತಿ drug ಗೆ ಒಂದು row. Metformin ನ minimum, ಎಪ್ಪತ್ತಾರು, ಮತ್ತು Amoxicillin ನದು, ಎಪ್ಪತ್ತೊಂಬತ್ತು, limit ಗಿಂತ ಕೆಳಗೆ. Paracetamol ನ ಅತ್ಯಂತ ಕೆಟ್ಟ batch pass.",
+        "ಪ್ರತಿ drug ಒಳಗೆ fail column ನ sum ಅದರ failures ಎಣಿಸುತ್ತೆ, ಯಾಕೆಂದರೆ True ಒಂದು ಅಂತ ಎಣಿಕೆ.",
+        "ದೊಡ್ಡದು ಮೊದಲು sort ಮಾಡಿದ್ದು: Metformin ಎರಡು, Amoxicillin ಒಂದು, Paracetamol ಇಲ್ಲ.",
+        "True ಅಥವಾ False column ನ mean True ಆಗಿರುವ ಭಾಗ. ನೂರರಿಂದ ಗುಣಿಸಿದರೆ ಪ್ರತಿ line ನ percent failure rate.",
+        "Line A ಆರರಲ್ಲಿ ಒಂದು batch fail, ಹದಿನಾರು point ಏಳು percent. Line B ಆರರಲ್ಲಿ ಎರಡು, ಮೂವತ್ತಮೂರು point ಮೂರು. Meeting ನ ಪ್ರಶ್ನೆ ಇದೇ."
+      ],
+      "display": [
+        "ಈ program ಹನ್ನೆರಡು batches ಅನ್ನು drug ಮತ್ತು production line ಇಂದ summarise ಮಾಡುತ್ತೆ.",
+        "QC results: ಮೂರು drugs ನ ಹನ್ನೆರಡು batches, ಪ್ರತಿಯೊಂದೂ line A ಅಥವಾ line B ಮೇಲೆ ಮಾಡಿದ್ದು. ಹದಿನೆಂಟರಿಂದ ಇಪ್ಪತ್ತೊಂದರವರೆಗಿನ lines ಅವನ್ನು save ಮಾಡಿ q c ಗೆ ಓದುತ್ತವೆ.",
+        "fail ಅನ್ನುವ mask column: dissolution ಎಂಬತ್ತಕ್ಕಿಂತ ಕಡಿಮೆ ಇರುವ ಪ್ರತಿ batch ಗೆ True.",
+        "group by drug batches ಅನ್ನು ಮೂರು groups ಆಗಿ ವಿಭಜಿಸುತ್ತೆ, ಮತ್ತು agg ಪ್ರತಿಯೊಂದರ count, mean ಮತ್ತು minimum dissolution ಲೆಕ್ಕ ಹಾಕುತ್ತೆ.",
+        "ಪ್ರತಿ drug ಗೆ ಒಂದು row. Metformin ನ minimum, ಎಪ್ಪತ್ತಾರು, ಮತ್ತು Amoxicillin ನದು, ಎಪ್ಪತ್ತೊಂಬತ್ತು, limit ಗಿಂತ ಕೆಳಗೆ. Paracetamol ನ ಅತ್ಯಂತ ಕೆಟ್ಟ batch pass.",
+        "ಪ್ರತಿ drug ಒಳಗೆ fail column ನ sum ಅದರ failures ಎಣಿಸುತ್ತೆ, ಯಾಕೆಂದರೆ True ಒಂದು ಅಂತ ಎಣಿಕೆ.",
+        "ದೊಡ್ಡದು ಮೊದಲು sort ಮಾಡಿದ್ದು: Metformin ಎರಡು, Amoxicillin ಒಂದು, Paracetamol ಇಲ್ಲ.",
+        "True ಅಥವಾ False column ನ mean True ಆಗಿರುವ ಭಾಗ. ನೂರರಿಂದ ಗುಣಿಸಿದರೆ ಪ್ರತಿ line ನ percent failure rate.",
+        "Line A ಆರರಲ್ಲಿ ಒಂದು batch fail, ಹದಿನಾರು point ಏಳು percent. Line B ಆರರಲ್ಲಿ ಎರಡು, ಮೂವತ್ತಮೂರು point ಮೂರು. Meeting ನ ಪ್ರಶ್ನೆ ಇದೇ."
+      ]
+    },
+    {
+      "id": "anim-groupby",
+      "prefix": "anim-groupby-",
+      "lang": "en",
+      "tts": [
+        "Here are batches of three drugs, mixed together as the lab recorded them. The question is the mean dissolution of each drug.",
+        "Step one, split. group by drug sorts the rows into groups that share a drug name. Here are the Metformin rows.",
+        "Step two, apply. The mean is worked out inside each group separately: seventy six and eighty five give eighty point five for Metformin.",
+        "The same happens for every other group, at the same time.",
+        "Step three, combine. The answers are put together into one Series, with the drug names as its labels.",
+        "Split, apply, combine: one line of pandas, and twelve rows or twelve thousand become one answer per drug."
+      ],
+      "display": [
+        "Here are batches of three drugs, mixed together as the lab recorded them. The question is the mean dissolution of each drug.",
+        "Step one, split. group by drug sorts the rows into groups that share a drug name. Here are the Metformin rows.",
+        "Step two, apply. The mean is worked out inside each group separately: seventy six and eighty five give eighty point five for Metformin.",
+        "The same happens for every other group, at the same time.",
+        "Step three, combine. The answers are put together into one Series, with the drug names as its labels.",
+        "Split, apply, combine: one line of pandas, and twelve rows or twelve thousand become one answer per drug."
+      ]
+    },
+    {
+      "id": "anim-groupby",
+      "prefix": "anim-groupby-",
+      "lang": "hi",
+      "tts": [
+        "यहाँ तीन drugs के batches हैं, मिले-जुले जैसे lab ने record किए। सवाल है हर drug का mean dissolution।",
+        "पहला step, split। group by drug rows को उन groups में छाँटता है जिनका drug name एक है। ये रहीं Metformin की rows।",
+        "दूसरा step, apply। Mean हर group के अंदर अलग से निकलता है: छिहत्तर और पचासी से Metformin का अस्सी point पाँच।",
+        "बाकी हर group के लिए भी यही होता है, एक ही समय में।",
+        "तीसरा step, combine। जवाब एक Series में जोड़े जाते हैं, drug names उसके labels बनकर।",
+        "Split, apply, combine: pandas की एक line, और बारह rows हों या बारह हज़ार, हर drug का एक जवाब बन जाता है।"
+      ],
+      "display": [
+        "यहाँ तीन drugs के batches हैं, मिले-जुले जैसे lab ने record किए। सवाल है हर drug का mean dissolution।",
+        "पहला step, split। group by drug rows को उन groups में छाँटता है जिनका drug name एक है। ये रहीं Metformin की rows।",
+        "दूसरा step, apply। Mean हर group के अंदर अलग से निकलता है: छिहत्तर और पचासी से Metformin का अस्सी point पाँच।",
+        "बाकी हर group के लिए भी यही होता है, एक ही समय में।",
+        "तीसरा step, combine। जवाब एक Series में जोड़े जाते हैं, drug names उसके labels बनकर।",
+        "Split, apply, combine: pandas की एक line, और बारह rows हों या बारह हज़ार, हर drug का एक जवाब बन जाता है।"
+      ]
+    },
+    {
+      "id": "anim-groupby",
+      "prefix": "anim-groupby-",
+      "lang": "kn",
+      "tts": [
+        "ಇಲ್ಲಿ ಮೂರು drugs ನ batches ಇವೆ, lab record ಮಾಡಿದ ಹಾಗೆ ಬೆರೆತು. ಪ್ರಶ್ನೆ ಪ್ರತಿ drug ನ mean dissolution.",
+        "ಮೊದಲ step, split. group by drug rows ಅನ್ನು ಒಂದೇ drug name ಇರುವ groups ಆಗಿ ವಿಂಗಡಿಸುತ್ತೆ. ಇವು Metformin rows.",
+        "ಎರಡನೇ step, apply. Mean ಪ್ರತಿ group ಒಳಗೆ ಪ್ರತ್ಯೇಕವಾಗಿ ಲೆಕ್ಕವಾಗುತ್ತೆ: ಎಪ್ಪತ್ತಾರು ಮತ್ತು ಎಂಬತ್ತೈದು Metformin ಗೆ ಎಂಬತ್ತು point ಐದು ಕೊಡುತ್ತವೆ.",
+        "ಉಳಿದ ಪ್ರತಿ group ಗೂ ಇದೇ ಆಗುತ್ತೆ, ಒಂದೇ ಸಮಯದಲ್ಲಿ.",
+        "ಮೂರನೇ step, combine. ಉತ್ತರಗಳನ್ನು ಒಂದು Series ಆಗಿ ಜೋಡಿಸಲಾಗುತ್ತೆ, drug names ಅದರ labels ಆಗಿ.",
+        "Split, apply, combine: pandas ನ ಒಂದು line, ಹನ್ನೆರಡು rows ಆಗಲಿ ಹನ್ನೆರಡು ಸಾವಿರ ಆಗಲಿ, ಪ್ರತಿ drug ಗೆ ಒಂದು ಉತ್ತರ."
+      ],
+      "display": [
+        "ಇಲ್ಲಿ ಮೂರು drugs ನ batches ಇವೆ, lab record ಮಾಡಿದ ಹಾಗೆ ಬೆರೆತು. ಪ್ರಶ್ನೆ ಪ್ರತಿ drug ನ mean dissolution.",
+        "ಮೊದಲ step, split. group by drug rows ಅನ್ನು ಒಂದೇ drug name ಇರುವ groups ಆಗಿ ವಿಂಗಡಿಸುತ್ತೆ. ಇವು Metformin rows.",
+        "ಎರಡನೇ step, apply. Mean ಪ್ರತಿ group ಒಳಗೆ ಪ್ರತ್ಯೇಕವಾಗಿ ಲೆಕ್ಕವಾಗುತ್ತೆ: ಎಪ್ಪತ್ತಾರು ಮತ್ತು ಎಂಬತ್ತೈದು Metformin ಗೆ ಎಂಬತ್ತು point ಐದು ಕೊಡುತ್ತವೆ.",
+        "ಉಳಿದ ಪ್ರತಿ group ಗೂ ಇದೇ ಆಗುತ್ತೆ, ಒಂದೇ ಸಮಯದಲ್ಲಿ.",
+        "ಮೂರನೇ step, combine. ಉತ್ತರಗಳನ್ನು ಒಂದು Series ಆಗಿ ಜೋಡಿಸಲಾಗುತ್ತೆ, drug names ಅದರ labels ಆಗಿ.",
+        "Split, apply, combine: pandas ನ ಒಂದು line, ಹನ್ನೆರಡು rows ಆಗಲಿ ಹನ್ನೆರಡು ಸಾವಿರ ಆಗಲಿ, ಪ್ರತಿ drug ಗೆ ಒಂದು ಉತ್ತರ."
+      ]
+    }
+  ]
+}
