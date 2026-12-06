@@ -684,6 +684,28 @@ G = {
             "hi": "Table का आकार, (rows की संख्या, columns की संख्या) के रूप में।",
             "kn": "Table ನ ಗಾತ್ರ, (rows ಸಂಖ್ಯೆ, columns ಸಂಖ್ಯೆ) ಆಗಿ."}),
     ],
+    "4-2": [
+        ("Delimiter", {
+            "en": "The character that separates the values on each line of a data file: a comma, a semicolon or a tab.",
+            "hi": "Data file की हर line में values को अलग करने वाला character: comma, semicolon या tab।",
+            "kn": "Data file ನ ಪ್ರತಿ line ನಲ್ಲಿ values ಅನ್ನು ಬೇರ್ಪಡಿಸುವ character: comma, semicolon ಅಥವಾ tab."}),
+        ("Tab-separated file", {
+            "en": "A text file whose values are separated by tabs instead of commas. Many lab instruments save data this way.",
+            "hi": "ऐसी text file जिसमें values comma की जगह tab से अलग होती हैं। कई lab instruments data ऐसे ही save करते हैं।",
+            "kn": "Values comma ಬದಲು tab ಇಂದ ಬೇರ್ಪಟ್ಟಿರುವ text file. ಹಲವು lab instruments data ಅನ್ನು ಹೀಗೇ save ಮಾಡುತ್ತವೆ."}),
+        ("Workbook", {
+            "en": "One Excel file (.xlsx). It can hold one or more sheets.",
+            "hi": "एक Excel file (.xlsx)। इसमें एक या ज़्यादा sheets हो सकती हैं।",
+            "kn": "ಒಂದು Excel file (.xlsx). ಇದರಲ್ಲಿ ಒಂದು ಅಥವಾ ಹೆಚ್ಚು sheets ಇರಬಹುದು."}),
+        ("Sheet", {
+            "en": "One tab inside an Excel workbook, holding one table, like the March or April orders.",
+            "hi": "Excel workbook के अंदर एक tab, जिसमें एक table होती है, जैसे March या April के orders।",
+            "kn": "Excel workbook ಒಳಗಿನ ಒಂದು tab, ಒಂದು table ಇರುವಂಥದ್ದು, March ಅಥವಾ April orders ತರಹ."}),
+        ("openpyxl", {
+            "en": "The library pandas uses to read and write .xlsx Excel files. Install it once with pip install openpyxl.",
+            "hi": "वह library जिससे pandas .xlsx Excel files पढ़ता और लिखता है। एक बार pip install openpyxl से install कीजिए।",
+            "kn": ".xlsx Excel files ಓದಲು ಮತ್ತು ಬರೆಯಲು pandas ಬಳಸುವ library. ಒಮ್ಮೆ pip install openpyxl ಇಂದ install ಮಾಡಿ."}),
+    ],
 }
 
 

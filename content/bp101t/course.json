@@ -251,8 +251,11 @@
         {
           "id": "4-2",
           "title": "Reading CSV and Excel files",
-          "available": false,
-          "translations": []
+          "available": true,
+          "translations": [
+            "hi",
+            "kn"
+          ]
         },
         {
           "id": "4-3",

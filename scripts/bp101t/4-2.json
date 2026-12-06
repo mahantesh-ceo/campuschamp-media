@@ -1,0 +1,155 @@
+{
+  "course": "bp101t",
+  "lesson": "4-2",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "en",
+      "tts": [
+        "This program reads a pharmacy's stock file into a DataFrame and answers a question about it.",
+        "First, pandas, under its usual short name pd.",
+        "These lines only create the file, standing in for the store sending it to you. In real work the file would already be on your computer.",
+        "The first line of the file is the header: the names of the four columns, separated by commas.",
+        "Then one line per medicine: its name, stock, price and expiry month.",
+        "Here is the whole import: read csv, with index col set to medicine, so the names become the row labels.",
+        "The register, read from the file. The word medicine on its own line is the name of the index.",
+        "Four rows and three columns. The medicine names are labels now, so they are not counted as a column.",
+        "And because stock arrived as numbers, it can be added straight away: four hundred and seventy five strips. No float anywhere."
+      ],
+      "display": [
+        "This program reads a pharmacy's stock file into a DataFrame and answers a question about it.",
+        "First, pandas, under its usual short name pd.",
+        "These lines only create the file, standing in for the store sending it to you. In real work the file would already be on your computer.",
+        "The first line of the file is the header: the names of the four columns, separated by commas.",
+        "Then one line per medicine: its name, stock, price and expiry month.",
+        "Here is the whole import: read csv, with index col set to medicine, so the names become the row labels.",
+        "The register, read from the file. The word medicine on its own line is the name of the index.",
+        "Four rows and three columns. The medicine names are labels now, so they are not counted as a column.",
+        "And because stock arrived as numbers, it can be added straight away: four hundred and seventy five strips. No float anywhere."
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "hi",
+      "tts": [
+        "यह program pharmacy की stock file को DataFrame में पढ़ता है और उसके बारे में एक सवाल हल करता है।",
+        "पहले pandas, अपने आम छोटे नाम pd के साथ।",
+        "ये lines सिर्फ़ file बनाती हैं, store के उसे भेजने की जगह। असली काम में file पहले से आपके computer पर होती।",
+        "File की पहली line header है: चार columns के नाम, commas से अलग।",
+        "फिर हर medicine की एक line: उसका नाम, stock, price और expiry का महीना।",
+        "यह पूरा import है: read csv, index col को medicine रखकर, ताकि नाम row labels बन जाएँ।",
+        "File से पढ़ा गया register। अपनी अलग line पर लिखा medicine शब्द index का नाम है।",
+        "चार rows और तीन columns। Medicines के नाम अब labels हैं, इसलिए उन्हें column नहीं गिना जाता।",
+        "और क्योंकि stock numbers बनकर आया, उसे तुरंत जोड़ा जा सकता है: चार सौ पचहत्तर strips। कहीं float नहीं।"
+      ],
+      "display": [
+        "यह program pharmacy की stock file को DataFrame में पढ़ता है और उसके बारे में एक सवाल हल करता है।",
+        "पहले pandas, अपने आम छोटे नाम pd के साथ।",
+        "ये lines सिर्फ़ file बनाती हैं, store के उसे भेजने की जगह। असली काम में file पहले से आपके computer पर होती।",
+        "File की पहली line header है: चार columns के नाम, commas से अलग।",
+        "फिर हर medicine की एक line: उसका नाम, stock, price और expiry का महीना।",
+        "यह पूरा import है: read csv, index col को medicine रखकर, ताकि नाम row labels बन जाएँ।",
+        "File से पढ़ा गया register। अपनी अलग line पर लिखा medicine शब्द index का नाम है।",
+        "चार rows और तीन columns। Medicines के नाम अब labels हैं, इसलिए उन्हें column नहीं गिना जाता।",
+        "और क्योंकि stock numbers बनकर आया, उसे तुरंत जोड़ा जा सकता है: चार सौ पचहत्तर strips। कहीं float नहीं।"
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "kn",
+      "tts": [
+        "ಈ program pharmacy ಯ stock file ಅನ್ನು DataFrame ಗೆ ಓದಿ ಅದರ ಬಗ್ಗೆ ಒಂದು ಪ್ರಶ್ನೆಗೆ ಉತ್ತರಿಸುತ್ತೆ.",
+        "ಮೊದಲು pandas, ಅದರ ಸಾಮಾನ್ಯ ಸಣ್ಣ ಹೆಸರು pd ಜೊತೆ.",
+        "ಈ lines file ಅನ್ನು ಮಾತ್ರ ಮಾಡುತ್ತವೆ, store ಅದನ್ನು ಕಳಿಸುವ ಬದಲಿಗೆ. ನಿಜವಾದ ಕೆಲಸದಲ್ಲಿ file ಮೊದಲೇ ನಿಮ್ಮ computer ನಲ್ಲಿ ಇರುತ್ತೆ.",
+        "File ನ ಮೊದಲ line header: ನಾಲ್ಕು columns ಹೆಸರುಗಳು, commas ಇಂದ ಬೇರ್ಪಟ್ಟು.",
+        "ನಂತರ ಪ್ರತಿ medicine ಗೆ ಒಂದು line: ಅದರ ಹೆಸರು, stock, price ಮತ್ತು expiry ತಿಂಗಳು.",
+        "ಇದೇ ಇಡೀ import: read csv, index col ಅನ್ನು medicine ಆಗಿಟ್ಟು, ಹೆಸರುಗಳು row labels ಆಗಲಿ ಅಂತ.",
+        "File ಇಂದ ಓದಿದ register. ತನ್ನದೇ line ನಲ್ಲಿರುವ medicine ಪದ index ನ ಹೆಸರು.",
+        "ನಾಲ್ಕು rows ಮತ್ತು ಮೂರು columns. Medicines ಹೆಸರುಗಳು ಈಗ labels, ಹಾಗಾಗಿ ಅವನ್ನು column ಅಂತ ಎಣಿಸಲ್ಲ.",
+        "Stock numbers ಆಗಿ ಬಂದಿದ್ದರಿಂದ ತಕ್ಷಣ ಕೂಡಿಸಬಹುದು: ನಾನೂರ ಎಪ್ಪತ್ತೈದು strips. ಎಲ್ಲೂ float ಇಲ್ಲ."
+      ],
+      "display": [
+        "ಈ program pharmacy ಯ stock file ಅನ್ನು DataFrame ಗೆ ಓದಿ ಅದರ ಬಗ್ಗೆ ಒಂದು ಪ್ರಶ್ನೆಗೆ ಉತ್ತರಿಸುತ್ತೆ.",
+        "ಮೊದಲು pandas, ಅದರ ಸಾಮಾನ್ಯ ಸಣ್ಣ ಹೆಸರು pd ಜೊತೆ.",
+        "ಈ lines file ಅನ್ನು ಮಾತ್ರ ಮಾಡುತ್ತವೆ, store ಅದನ್ನು ಕಳಿಸುವ ಬದಲಿಗೆ. ನಿಜವಾದ ಕೆಲಸದಲ್ಲಿ file ಮೊದಲೇ ನಿಮ್ಮ computer ನಲ್ಲಿ ಇರುತ್ತೆ.",
+        "File ನ ಮೊದಲ line header: ನಾಲ್ಕು columns ಹೆಸರುಗಳು, commas ಇಂದ ಬೇರ್ಪಟ್ಟು.",
+        "ನಂತರ ಪ್ರತಿ medicine ಗೆ ಒಂದು line: ಅದರ ಹೆಸರು, stock, price ಮತ್ತು expiry ತಿಂಗಳು.",
+        "ಇದೇ ಇಡೀ import: read csv, index col ಅನ್ನು medicine ಆಗಿಟ್ಟು, ಹೆಸರುಗಳು row labels ಆಗಲಿ ಅಂತ.",
+        "File ಇಂದ ಓದಿದ register. ತನ್ನದೇ line ನಲ್ಲಿರುವ medicine ಪದ index ನ ಹೆಸರು.",
+        "ನಾಲ್ಕು rows ಮತ್ತು ಮೂರು columns. Medicines ಹೆಸರುಗಳು ಈಗ labels, ಹಾಗಾಗಿ ಅವನ್ನು column ಅಂತ ಎಣಿಸಲ್ಲ.",
+        "Stock numbers ಆಗಿ ಬಂದಿದ್ದರಿಂದ ತಕ್ಷಣ ಕೂಡಿಸಬಹುದು: ನಾನೂರ ಎಪ್ಪತ್ತೈದು strips. ಎಲ್ಲೂ float ಇಲ್ಲ."
+      ]
+    },
+    {
+      "id": "anim-readcsv",
+      "prefix": "anim-readcsv-",
+      "lang": "en",
+      "tts": [
+        "The store's stock arrives as a CSV file: plain text, with commas between the values.",
+        "read csv takes the first line, the header, and turns it into the column names.",
+        "Every other line is split at its commas into the values of one row.",
+        "Columns that hold only numbers are stored as numbers, so there is no float to write.",
+        "With index col set to medicine, the names become the row labels, and the file is now a DataFrame.",
+        "One line read the whole file. The stock column can be added straight away: four hundred and seventy five strips."
+      ],
+      "display": [
+        "The store's stock arrives as a CSV file: plain text, with commas between the values.",
+        "read csv takes the first line, the header, and turns it into the column names.",
+        "Every other line is split at its commas into the values of one row.",
+        "Columns that hold only numbers are stored as numbers, so there is no float to write.",
+        "With index col set to medicine, the names become the row labels, and the file is now a DataFrame.",
+        "One line read the whole file. The stock column can be added straight away: four hundred and seventy five strips."
+      ]
+    },
+    {
+      "id": "anim-readcsv",
+      "prefix": "anim-readcsv-",
+      "lang": "hi",
+      "tts": [
+        "Store का stock एक CSV file के रूप में आता है: सादा text, values के बीच commas।",
+        "read csv पहली line, header, लेकर उसे column के नाम बना देता है।",
+        "बाकी हर line अपने commas पर बँटकर एक row की values बनती है।",
+        "जिन columns में सिर्फ़ numbers हैं वे numbers की तरह रखे जाते हैं, इसलिए float लिखने की ज़रूरत नहीं।",
+        "index col को medicine रखने पर नाम row labels बन जाते हैं, और file अब एक DataFrame है।",
+        "एक line ने पूरी file पढ़ ली। Stock column तुरंत जोड़ा जा सकता है: चार सौ पचहत्तर strips।"
+      ],
+      "display": [
+        "Store का stock एक CSV file के रूप में आता है: सादा text, values के बीच commas।",
+        "read csv पहली line, header, लेकर उसे column के नाम बना देता है।",
+        "बाकी हर line अपने commas पर बँटकर एक row की values बनती है।",
+        "जिन columns में सिर्फ़ numbers हैं वे numbers की तरह रखे जाते हैं, इसलिए float लिखने की ज़रूरत नहीं।",
+        "index col को medicine रखने पर नाम row labels बन जाते हैं, और file अब एक DataFrame है।",
+        "एक line ने पूरी file पढ़ ली। Stock column तुरंत जोड़ा जा सकता है: चार सौ पचहत्तर strips।"
+      ]
+    },
+    {
+      "id": "anim-readcsv",
+      "prefix": "anim-readcsv-",
+      "lang": "kn",
+      "tts": [
+        "Store ನ stock ಒಂದು CSV file ಆಗಿ ಬರುತ್ತೆ: ಸಾದಾ text, values ನಡುವೆ commas.",
+        "read csv ಮೊದಲ line, header, ತೆಗೆದುಕೊಂಡು ಅದನ್ನು column ಹೆಸರುಗಳಾಗಿ ಮಾಡುತ್ತೆ.",
+        "ಉಳಿದ ಪ್ರತಿ line ತನ್ನ commas ನಲ್ಲಿ ಬೇರ್ಪಟ್ಟು ಒಂದು row ನ values ಆಗುತ್ತೆ.",
+        "Numbers ಮಾತ್ರ ಇರುವ columns numbers ಆಗಿ ಇಡಲಾಗುತ್ತವೆ, ಹಾಗಾಗಿ float ಬರೆಯುವ ಅಗತ್ಯ ಇಲ್ಲ.",
+        "index col ಅನ್ನು medicine ಆಗಿಟ್ಟಾಗ ಹೆಸರುಗಳು row labels ಆಗುತ್ತವೆ, file ಈಗ ಒಂದು DataFrame.",
+        "ಒಂದು line ಇಡೀ file ಓದಿತು. Stock column ತಕ್ಷಣ ಕೂಡಿಸಬಹುದು: ನಾನೂರ ಎಪ್ಪತ್ತೈದು strips."
+      ],
+      "display": [
+        "Store ನ stock ಒಂದು CSV file ಆಗಿ ಬರುತ್ತೆ: ಸಾದಾ text, values ನಡುವೆ commas.",
+        "read csv ಮೊದಲ line, header, ತೆಗೆದುಕೊಂಡು ಅದನ್ನು column ಹೆಸರುಗಳಾಗಿ ಮಾಡುತ್ತೆ.",
+        "ಉಳಿದ ಪ್ರತಿ line ತನ್ನ commas ನಲ್ಲಿ ಬೇರ್ಪಟ್ಟು ಒಂದು row ನ values ಆಗುತ್ತೆ.",
+        "Numbers ಮಾತ್ರ ಇರುವ columns numbers ಆಗಿ ಇಡಲಾಗುತ್ತವೆ, ಹಾಗಾಗಿ float ಬರೆಯುವ ಅಗತ್ಯ ಇಲ್ಲ.",
+        "index col ಅನ್ನು medicine ಆಗಿಟ್ಟಾಗ ಹೆಸರುಗಳು row labels ಆಗುತ್ತವೆ, file ಈಗ ಒಂದು DataFrame.",
+        "ಒಂದು line ಇಡೀ file ಓದಿತು. Stock column ತಕ್ಷಣ ಕೂಡಿಸಬಹುದು: ನಾನೂರ ಎಪ್ಪತ್ತೈದು strips."
+      ]
+    }
+  ]
+}

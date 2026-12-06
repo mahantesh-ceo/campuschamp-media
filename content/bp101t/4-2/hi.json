@@ -1,0 +1,344 @@
+{
+  "hook": {
+    "title": "Data कोई type नहीं करता",
+    "md": "कोई भी असली dataset Python program के अंदर पैदा नहीं होता। QC lab का instrument CSV file export करता है। Dissolution tester एक text file save करता है। Purchase department Excel में workbook रखता है, हर महीने की एक sheet। आपका काम उसी पल शुरू होता है जब वह file आपकी desk पर आती है।\n\nLesson 3.5 में आपने CSV file `csv.DictReader` से पढ़ी थी: lines पर एक loop, और हर number पर `float()`, एक-एक value करके। pandas यह सब **एक line** में करता है, और आपको 4.1 वाला DataFrame लौटाता है, numbers पहले से numbers।\n\nयह lesson उसी line के बारे में है, और उन कुछ settings के बारे में जो तय करती हैं कि आपकी file सही पढ़ी जाएगी या नहीं।"
+  },
+  "learn": [
+    "CSV file को **pd.read_csv()** से DataFrame में पढ़ना, numbers numbers बनकर आते हैं",
+    "**index_col** से row labels चुनना, और **usecols** से सिर्फ़ ज़रूरी columns",
+    "Comma के अलावा किसी और चीज़ से बँटी files पढ़ना, जैसे tab-separated instrument exports, **sep** से",
+    "**pd.read_excel()** से **Excel** workbook पढ़ना और उसकी **sheet** चुनना, और **to_csv()** से नतीजे लिखना"
+  ],
+  "explanation": [
+    {
+      "heading": "Loop की जगह एक line",
+      "md": "यहाँ pharmacy की stock file पढ़ी जा रही है। `with open(...)` वाला block सिर्फ़ file बनाता है, store के email करने की जगह; असली line `pd.read_csv` है।\n\n```python\nimport pandas as pd\n\nwith open(\"stock.csv\", \"w\") as f:\n    f.write(\"medicine,stock,price,expiry\\n\")\n    f.write(\"Paracetamol,120,10.5,2027-03\\n\")\n    f.write(\"Amoxicillin,45,85.0,2026-08\\n\")\n    f.write(\"Metformin,0,24.0,2027-11\\n\")\n    f.write(\"Cetirizine,310,34.5,2026-12\\n\")\n\nregister = pd.read_csv(\"stock.csv\")\nprint(register)\n```\n```\n      medicine  stock  price   expiry\n0  Paracetamol    120   10.5  2027-03\n1  Amoxicillin     45   85.0  2026-08\n2    Metformin      0   24.0  2027-11\n3   Cetirizine    310   34.5  2026-12\n```\n\nतीन चीज़ें हुईं जिनके लिए 3.5 में पूरा loop लगता था। **Header** row column के नाम बन गई। हर line एक row बन गई। और `stock` और `price` **numbers** बनकर आए, क्योंकि pandas ने हर column देखकर आपके लिए उसका type तय किया — कहीं `float()` नहीं।\n\nबाईं तरफ़ का `0 1 2 3` pandas का बनाया index है, क्योंकि किसी ने नहीं बताया कि labels किस column में हैं। यही पहली setting है जो सीखनी है।",
+      "callout": {
+        "title": "pd.read_csv()",
+        "md": "`pd.read_csv(\"file.csv\")` CSV file को DataFrame में पढ़ता है। पहली line header (column के नाम) मानी जाती है, बाकी हर line एक row बनती है, और numbers वाले columns numbers बन जाते हैं।"
+      }
+    },
+    {
+      "heading": "Labels और columns चुनिए: index_col और usecols",
+      "md": "**index_col** उस column का नाम है जो row labels बनेगा। **usecols** उन्हीं columns की list है जो आप पढ़ना चाहते हैं।\n\n```python\nimport pandas as pd\n\nwith open(\"stock.csv\", \"w\") as f:\n    f.write(\"medicine,stock,price,expiry\\n\")\n    f.write(\"Paracetamol,120,10.5,2027-03\\n\")\n    f.write(\"Amoxicillin,45,85.0,2026-08\\n\")\n    f.write(\"Metformin,0,24.0,2027-11\\n\")\n    f.write(\"Cetirizine,310,34.5,2026-12\\n\")\n\nregister = pd.read_csv(\"stock.csv\", index_col=\"medicine\",\n                       usecols=[\"medicine\", \"stock\", \"expiry\"])\nprint(register)\n```\n```\n             stock   expiry\nmedicine                   \nParacetamol    120  2027-03\nAmoxicillin     45  2026-08\nMetformin        0  2027-11\nCetirizine     310  2026-12\n```\n\nMedicines के नाम अब index हैं, इसलिए `register[\"stock\"][\"Metformin\"]` बिल्कुल 4.1 की तरह चलता है। `price` column load ही नहीं हुआ। अपनी अलग line पर लिखा `medicine` शब्द **index का नाम** है: pandas याद रखता है कि labels किस column से आए।\n\nध्यान दीजिए, `usecols` में `index_col` वाला column होना चाहिए, वरना pandas के पास labels ही नहीं होंगे।",
+      "callout": {
+        "title": "जितना चाहिए उतना पढ़िए",
+        "md": "Hospital pharmacy के export में चालीस columns हो सकते हैं: supplier codes, GST rates, rack numbers। `usecols` आपकी table को उन तीन तक रखता है जिनके बारे में आप सच में पूछ रहे हैं, जिससे आगे का हर print पढ़ने लायक और हर गलती पकड़ने में आसान रहती है।"
+      }
+    },
+    {
+      "heading": "हर file comma use नहीं करती: sep",
+      "md": "Line को बाँटने का comma सिर्फ़ एक तरीका है। कई lab instruments **tab-separated** text save करते हैं। ऐसी file को comma वाली समझकर पढ़ेंगे तो pandas शिकायत नहीं करेगा — बस गलत पढ़ेगा।\n\n```python\nimport pandas as pd\n\n# A dissolution tester saves its readings separated by tabs\nwith open(\"dissolution.txt\", \"w\") as f:\n    f.write(\"minute\\tpercent\\n5\\t32\\n15\\t68\\n30\\t91\\n\")\n\nwrong = pd.read_csv(\"dissolution.txt\")\nprint(wrong.shape)\n\nright = pd.read_csv(\"dissolution.txt\", sep=\"\\t\")\nprint(right)\nprint(right.shape)\n```\n```\n(3, 1)\n   minute  percent\n0       5       32\n1      15       68\n2      30       91\n(3, 2)\n```\n\n`wrong` में **एक** column है, क्योंकि बाँटने के लिए कोई comma था ही नहीं: tabs समेत हर पूरी line एक value बन गई। `sep=\"\\t\"` (tab का code) से असली **delimiter** बताने पर वे दो columns मिलते हैं जो instrument का मतलब था।",
+      "callout": {
+        "title": "एक column मतलब गलत separator",
+        "md": "अगर `shape` कहे कि file में सिर्फ़ **एक** column है जबकि आपको कई दिख रहे हैं, तो separator गलत है। File को text की तरह खोलिए, देखिए values के बीच क्या है (`,` `;` या tab), और उसे `sep` में दीजिए।"
+      }
+    },
+    {
+      "heading": "Excel workbooks और उनकी sheets",
+      "md": "Excel file एक **workbook** है, और workbook में एक या ज़्यादा **sheets** होती हैं। `pd.read_excel` एक sheet को DataFrame में पढ़ता है; `sheet_name` बताता है कौन-सी। ऊपर वाला function सिर्फ़ वह workbook बनाता है जो purchase department आपको भेजता।\n\n```python\nimport pandas as pd\n\n# The purchase department's workbook: one sheet per month\ndef make_workbook():\n    march = pd.DataFrame({\"medicine\": [\"Paracetamol\", \"ORS\"], \"strips\": [200, 80]})\n    april = pd.DataFrame({\"medicine\": [\"Paracetamol\", \"ORS\", \"Cetirizine\"],\n                          \"strips\": [150, 120, 60]})\n    with pd.ExcelWriter(\"purchase.xlsx\") as book:\n        march.to_excel(book, sheet_name=\"March\", index=False)\n        april.to_excel(book, sheet_name=\"April\", index=False)\n\n\nmake_workbook()\n\napril = pd.read_excel(\"purchase.xlsx\", sheet_name=\"April\")\nprint(april)\nprint(list(pd.read_excel(\"purchase.xlsx\", sheet_name=None)))\n```\n```\n      medicine  strips\n0  Paracetamol     150\n1          ORS     120\n2   Cetirizine      60\n['March', 'April']\n```\n\n`sheet_name=\"April\"` से April मिलता है। `sheet_name` छोड़ दें तो **पहली** sheet मिलती है, उसका नाम जो भी हो। और `sheet_name=None` एक साथ हर sheet को dictionary में पढ़ता है, sheet का नाम से DataFrame, इसी तरह दूसरे print ने दोनों महीने दिखाए।\n\npandas `.xlsx` files **openpyxl** नाम की helper library से पढ़ता है। अपने laptop पर इसे एक बार `pip install openpyxl` से install कीजिए। Champ Lab में यह पहली बार Excel code चलाने पर अपने आप आ जाती है, जिसमें कुछ seconds लगते हैं।",
+      "callout": {
+        "title": "Workbook और sheet",
+        "md": "**Workbook** एक Excel file (`.xlsx`) है। **Sheet** उसके अंदर एक tab है: एक table। `pd.read_excel(\"file.xlsx\", sheet_name=\"April\")` April नाम की sheet पढ़ता है।"
+      }
+    },
+    {
+      "heading": "नतीजे लिखना: to_csv",
+      "md": "पढ़ना आधा काम है। कुछ निकाल लेने के बाद, `to_csv` DataFrame को वापस ऐसी file में लिखता है जिसे कोई भी Excel में खोल सके।\n\n```python\nimport pandas as pd\n\nregister = pd.DataFrame({\"stock\": [120, 45], \"price\": [10.5, 85.0]},\n                        index=[\"Paracetamol\", \"Amoxicillin\"])\nregister.index.name = \"medicine\"\nregister[\"value\"] = register[\"stock\"] * register[\"price\"]\n\nregister.to_csv(\"stock_value.csv\")\nprint(open(\"stock_value.csv\").read())\n```\n```\nmedicine,stock,price,value\nParacetamol,120,10.5,1260.0\nAmoxicillin,45,85.0,3825.0\n\n```\n\nनया `value` column हर row के लिए एक साथ stock गुणा price है, वही vectorised arithmetic जो आपने NumPy में देखा। Index पहले column के रूप में, अपने नाम `medicine` के नीचे लिखा गया, जो तब सही है जब index में असली labels हों।\n\nजब index सिर्फ़ बनाया हुआ `0 1 2` हो, तो वह data नहीं है, और उसे लिखना मुश्किल खड़ी करता है:\n\n```python\nimport pandas as pd\n\norders = pd.DataFrame({\"medicine\": [\"ORS\", \"Cetirizine\"], \"strips\": [80, 60]})\norders.to_csv(\"orders.csv\")\nprint(pd.read_csv(\"orders.csv\"))\n```\n```\n   Unnamed: 0    medicine  strips\n0           0         ORS      80\n1           1  Cetirizine      60\n```\n\nFile वापस पढ़िए तो पुराना index `Unnamed: 0` नाम के column के रूप में लौट आता है। ऐसी tables `to_csv(\"orders.csv\", index=False)` से लिखिए।",
+      "callout": {
+        "title": "जो file पढ़ी, उस पर कभी मत लिखिए",
+        "md": "नतीजों को **नया** file name दीजिए, जैसे `stock_value.csv`। Store की अपनी `stock.csv` पर `to_csv` किया तो original चला गया, ठीक 3.7 के `open(\"qc.csv\", \"w\")` की तरह।"
+      }
+    }
+  ],
+  "walkthrough": {
+    "intro": "यह program store की stock file लेता है, medicines के नाम को labels बनाकर उसे DataFrame में पढ़ता है, और उसका पहला सवाल हल करता है।",
+    "keyTerms": [
+      {
+        "meaning": "CSV file को DataFrame में पढ़ता है; header column के नाम बनता है।"
+      },
+      {
+        "meaning": "उस column को row labels बनाता है।"
+      },
+      {
+        "meaning": "सिर्फ़ list वाले columns पढ़ता है।"
+      },
+      {
+        "meaning": "Values को अलग करने वाला character; \\t एक tab है।"
+      },
+      {
+        "meaning": "Excel workbook की एक sheet को DataFrame में पढ़ता है।"
+      },
+      {
+        "meaning": "DataFrame को CSV file में लिखता है, बनाए हुए 0 1 2 index के बिना।"
+      }
+    ],
+    "steps": [
+      {
+        "say": "यह program pharmacy की stock file को DataFrame में पढ़ता है और उसके बारे में एक सवाल हल करता है।"
+      },
+      {
+        "say": "पहले pandas, अपने आम छोटे नाम pd के साथ।"
+      },
+      {
+        "say": "ये lines सिर्फ़ file बनाती हैं, store के उसे भेजने की जगह। असली काम में file पहले से आपके computer पर होती।"
+      },
+      {
+        "say": "File की पहली line header है: चार columns के नाम, commas से अलग।"
+      },
+      {
+        "say": "फिर हर medicine की एक line: उसका नाम, stock, price और expiry का महीना।"
+      },
+      {
+        "say": "यह पूरा import है: read csv, index col को medicine रखकर, ताकि नाम row labels बन जाएँ।"
+      },
+      {
+        "say": "File से पढ़ा गया register। अपनी अलग line पर लिखा medicine शब्द index का नाम है।"
+      },
+      {
+        "say": "चार rows और तीन columns। Medicines के नाम अब labels हैं, इसलिए उन्हें column नहीं गिना जाता।"
+      },
+      {
+        "say": "और क्योंकि stock numbers बनकर आया, उसे तुरंत जोड़ा जा सकता है: चार सौ पचहत्तर strips। कहीं float नहीं।"
+      }
+    ]
+  },
+  "errors": {
+    "intro": "दोनों errors किसी चीज़ को ऐसे नाम से माँगने से आती हैं जो बिल्कुल सही नहीं: एक file, या एक column।",
+    "examples": [
+      {
+        "title": "ऐसा file name जो है ही नहीं",
+        "md": "File `stock.csv` है, छोटे s के साथ। File names labels की तरह बिल्कुल match होते हैं। Spelling और extension check कीजिए, और याद रखिए कि नाम उस folder में ढूँढा जाता है जहाँ से आपका program चलता है।"
+      },
+      {
+        "title": "usecols में ऐसा column जो file में नहीं",
+        "md": "pandas तो यह भी बताता है कि कौन-सा नाम नहीं मिला: `Stock`, जबकि header में `stock` है। Column names header से ही copy कीजिए, या file को एक बार `usecols` के बिना पढ़कर `list(df.columns)` print कीजिए।"
+      }
+    ]
+  },
+  "mistakes": [
+    {
+      "mistake": "Tab-separated file को `sep=\"\\t\"` के बिना पढ़ना",
+      "see": "कोई error नहीं, पर table में पूरी lines वाला एक ही column",
+      "fix": "पढ़ते ही `shape` check कीजिए। एक column मतलब separator गलत है; असली वाला `sep` में दीजिए।"
+    },
+    {
+      "mistake": "Workbook को `sheet_name` के बिना पढ़ना",
+      "see": "कोई error नहीं, पर आप April की जगह March का analysis करते हैं",
+      "fix": "छोड़ने पर **पहली** sheet पढ़ी जाती है। जो sheet चाहिए हमेशा उसका नाम दीजिए।"
+    },
+    {
+      "mistake": "बनाए हुए index वाली table को सीधे `to_csv(\"file.csv\")` से लिखना",
+      "see": "अभी कोई error नहीं; वापस पढ़ने पर `Unnamed: 0` नाम का column जुड़ जाता है",
+      "fix": "Index सिर्फ़ `0 1 2` हो तो `index=False` use कीजिए। Index असली labels हों, जैसे medicines के नाम, तो रखिए।"
+    },
+    {
+      "mistake": "नतीजे उसी नाम से save करना जो file पढ़ी थी",
+      "see": "कोई error नहीं, पर store का original data overwrite हो जाता है",
+      "fix": "नए file name में लिखिए, जैसे `stock_value.csv`।"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "QC file पढ़िए",
+      "md": "QC lab की file `qc.csv` आपके लिए बना दी गई है। उसे **pd.read_csv** से `qc` नाम के DataFrame में पढ़िए और print कीजिए। Output बिल्कुल यह होना चाहिए:",
+      "hints": [
+        "pd.read_csv file का नाम string के रूप में लेता है।",
+        "qc = pd.read_csv(\"qc.csv\") फिर print(qc)"
+      ]
+    },
+    {
+      "title": "Batch numbers को labels बनाइए",
+      "md": "वही file दोबारा पढ़िए, इस बार **batch** column को index बनाकर। फिर batch **B103** का assay print कीजिए, और table का shape। Output बिल्कुल यह होना चाहिए:",
+      "hints": [
+        "pd.read_csv(\"qc.csv\", index_col=\"batch\")",
+        "qc[\"assay\"] batch से labelled Series है, इसलिए qc[\"assay\"][\"B103\"] एक value है।"
+      ]
+    },
+    {
+      "title": "Instrument file ठीक कीजिए",
+      "md": "Dissolution tester ने अपनी readings **tabs से अलग** करके save कीं। यह program file को comma वाली समझकर पढ़ता है, इसलिए एक column पाता है और फिर fail होता है। पढ़ने वाली line ठीक कीजिए ताकि output बिल्कुल यह हो:",
+      "hints": [
+        "Values tabs से अलग हैं, commas से नहीं। कौन-सी setting pandas को separator बताती है?",
+        "pd.read_csv(\"dissolution.txt\", sep=\"\\t\")"
+      ],
+      "solutionNote": "`sep` के बिना pandas ने commas ढूँढे, कोई नहीं मिला, और हर पूरी line को एक value रखा: एक column, और `percent` नाम का कोई column नहीं। `sep=\"\\t\"` से tab हर line को उसकी दो values में बाँटता है।"
+    },
+    {
+      "title": "April की खरीद",
+      "md": "Purchase department की workbook `purchase.xlsx` में **March** sheet और **April** sheet है। **April** sheet को `april` में पढ़िए, print कीजिए, फिर कुल ordered strips print कीजिए। Output बिल्कुल यह होना चाहिए:",
+      "hints": [
+        "pd.read_excel(\"purchase.xlsx\", sheet_name=\"April\")",
+        "print(\"Total strips:\", april[\"strips\"].sum())"
+      ],
+      "solutionNote": "`sheet_name=\"April\"` के बिना आप पहली sheet, March, पढ़ते और बिना किसी error के 280 strips print करते। Sheet का नाम देना ही पूरा task है।"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "`pd.read_csv(\"stock.csv\")` आपको क्या देता है?",
+      "why": "read_csv DataFrame बनाता है: header row column के नाम, बाकी हर line एक row।"
+    },
+    {
+      "q": "File में `batch` column है। Batch numbers को row labels कैसे बनाएँ?",
+      "why": "index_col उस column का नाम है जो index बनता है। usecols सिर्फ़ यह चुनता है कि कौन-से columns पढ़े जाएँ।"
+    },
+    {
+      "q": "आपने instrument file पढ़ी और `shape` कहता है (40, 1), जबकि आपको उसमें numbers के तीन columns दिख रहे हैं। सबसे संभावित कारण क्या है?",
+      "why": "एक column मतलब pandas को बाँटने के लिए कुछ नहीं मिला। असली separator ढूँढिए, अक्सर tab, और उसे sep में दीजिए।"
+    },
+    {
+      "q": "March और April sheets वाली workbook पर `pd.read_excel(\"purchase.xlsx\")` चलाया। कौन-सी sheet पढ़ी जाती है?",
+      "why": "sheet_name के बिना read_excel पहली sheet पढ़ता है। जो sheet चाहिए उसका नाम दीजिए।"
+    },
+    {
+      "q": "Index 0, 1, 2 वाला DataFrame `df.to_csv(\"orders.csv\")` से save करके वापस पढ़ा। क्या दिखता है?",
+      "why": "to_csv ने बनाया हुआ index बिना नाम के column की तरह लिख दिया। ऐसी tables के लिए index=False use कीजिए।"
+    },
+    {
+      "q": "read_csv से आए numbers को csv.DictReader की तरह float() की ज़रूरत क्यों नहीं?",
+      "why": "csv.DictReader हर value text में देता है। read_csv हर column देखकर numbers को numbers की तरह रखता है।"
+    }
+  ],
+  "exam": {
+    "note": "Practice के लिए important questions। University के असली questions अलग हो सकते हैं।"
+  },
+  "mindmap": {
+    "label": "Lesson 4.2 · CSV और Excel पढ़ना",
+    "children": [
+      {
+        "label": "read_csv",
+        "children": [
+          {
+            "label": "pd.read_csv(\"file.csv\")"
+          },
+          {
+            "label": "Header → column के नाम"
+          },
+          {
+            "label": "Numbers numbers बनकर"
+          }
+        ]
+      },
+      {
+        "label": "चुनना",
+        "children": [
+          {
+            "label": "index_col = labels"
+          },
+          {
+            "label": "usecols = सिर्फ़ ये"
+          },
+          {
+            "label": "पहले shape देखो"
+          }
+        ]
+      },
+      {
+        "label": "Separator",
+        "children": [
+          {
+            "label": "default sep=\",\""
+          },
+          {
+            "label": "tabs के लिए sep=\"\\t\""
+          },
+          {
+            "label": "1 column = गलत sep"
+          }
+        ]
+      },
+      {
+        "label": "Excel",
+        "children": [
+          {
+            "label": "pd.read_excel()"
+          },
+          {
+            "label": "sheet_name=\"April\""
+          },
+          {
+            "label": "openpyxl चाहिए"
+          }
+        ]
+      },
+      {
+        "label": "लिखना",
+        "children": [
+          {
+            "label": "df.to_csv(\"new.csv\")"
+          },
+          {
+            "label": "0 1 2 के लिए index=False"
+          },
+          {
+            "label": "Source कभी overwrite नहीं"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "`pd.read_csv(\"file.csv\")` CSV file को एक line में DataFrame में पढ़ता है: header से column के नाम, lines से rows, number columns से numbers।",
+    "**index_col** एक column को row labels बनाता है; **usecols** सिर्फ़ list वाले columns पढ़ता है।",
+    "**sep** separator तय करता है। Instrument files अक्सर tab-separated होती हैं (`sep=\"\\t\"`); पढ़ने के बाद एक column मतलब separator गलत।",
+    "`pd.read_excel(\"file.xlsx\", sheet_name=\"April\")` **workbook** की एक **sheet** पढ़ता है; `sheet_name` के बिना पहली sheet मिलती है।",
+    "`df.to_csv(\"new.csv\")` नतीजे लिखता है। Index सिर्फ़ 0 1 2 हो तो `index=False`, और जो file पढ़ी उस पर कभी मत लिखिए।"
+  ],
+  "animations": [
+    {
+      "steps": [
+        {
+          "say": "Store का stock एक CSV file के रूप में आता है: सादा text, values के बीच commas।"
+        },
+        {
+          "say": "read csv पहली line, header, लेकर उसे column के नाम बना देता है।"
+        },
+        {
+          "say": "बाकी हर line अपने commas पर बँटकर एक row की values बनती है।"
+        },
+        {
+          "say": "जिन columns में सिर्फ़ numbers हैं वे numbers की तरह रखे जाते हैं, इसलिए float लिखने की ज़रूरत नहीं।"
+        },
+        {
+          "say": "index col को medicine रखने पर नाम row labels बन जाते हैं, और file अब एक DataFrame है।"
+        },
+        {
+          "say": "एक line ने पूरी file पढ़ ली। Stock column तुरंत जोड़ा जा सकता है: चार सौ पचहत्तर strips।"
+        }
+      ]
+    }
+  ],
+  "translatedSections": [
+    "hook",
+    "learn",
+    "explanation",
+    "walkthrough",
+    "errors",
+    "mistakes",
+    "tasks",
+    "quiz",
+    "exam",
+    "mindmap",
+    "summary",
+    "animations",
+    "glossary"
+  ],
+  "glossary": [
+    {
+      "meaning": "Data file की हर line में values को अलग करने वाला character: comma, semicolon या tab।"
+    },
+    {
+      "meaning": "ऐसी text file जिसमें values comma की जगह tab से अलग होती हैं। कई lab instruments data ऐसे ही save करते हैं।"
+    },
+    {
+      "meaning": "एक Excel file (.xlsx)। इसमें एक या ज़्यादा sheets हो सकती हैं।"
+    },
+    {
+      "meaning": "Excel workbook के अंदर एक tab, जिसमें एक table होती है, जैसे March या April के orders।"
+    },
+    {
+      "meaning": "वह library जिससे pandas .xlsx Excel files पढ़ता और लिखता है। एक बार pip install openpyxl से install कीजिए।"
+    }
+  ]
+}
