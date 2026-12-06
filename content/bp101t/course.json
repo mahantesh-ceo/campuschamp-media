@@ -339,8 +339,11 @@
         {
           "id": "5-5",
           "title": "ADR reporting rates",
-          "available": false,
-          "translations": []
+          "available": true,
+          "translations": [
+            "hi",
+            "kn"
+          ]
         },
         {
           "id": "5-6",

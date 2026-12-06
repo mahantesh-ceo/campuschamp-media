@@ -1,0 +1,185 @@
+{
+  "course": "bp101t",
+  "lesson": "5-5",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "en",
+      "tts": [
+        "This program turns a year of ADR reports into rates, so the five antibiotics can be compared fairly.",
+        "A DataFrame: one row per antibiotic, with its reports and how many times it was prescribed.",
+        "A new column: reports divided by prescriptions, times one thousand. Pandas works it out for every row at once.",
+        "Sorted by rate, smallest first, so the biggest bar ends up on top.",
+        "The overall rate for all five together: total reports over total prescriptions, times one thousand.",
+        "Horizontal bars: drug names on the y axis, rates along x.",
+        "Each rate written at the end of its bar, with one decimal place, and room on the right so the labels fit.",
+        "A red dashed vertical line at the overall rate, labelled for the legend.",
+        "The title and the x axis say exactly what the rate is: reports per thousand prescriptions.",
+        "The legend, in the lower right, away from the long bars.",
+        "Antibiotic B has the highest rate, five per thousand, although it had one of the fewest reports. Three drugs sit above the red line.",
+        "The last row after sorting: the drug with the highest rate.",
+        "Antibiotic B, five point zero.",
+        "Overall, two point six reports per thousand prescriptions.",
+        "The drugs above the overall rate: C, E and B. These are signals to look into, not proof that they are less safe."
+      ],
+      "display": [
+        "This program turns a year of ADR reports into rates, so the five antibiotics can be compared fairly.",
+        "A DataFrame: one row per antibiotic, with its reports and how many times it was prescribed.",
+        "A new column: reports divided by prescriptions, times one thousand. Pandas works it out for every row at once.",
+        "Sorted by rate, smallest first, so the biggest bar ends up on top.",
+        "The overall rate for all five together: total reports over total prescriptions, times one thousand.",
+        "Horizontal bars: drug names on the y axis, rates along x.",
+        "Each rate written at the end of its bar, with one decimal place, and room on the right so the labels fit.",
+        "A red dashed vertical line at the overall rate, labelled for the legend.",
+        "The title and the x axis say exactly what the rate is: reports per thousand prescriptions.",
+        "The legend, in the lower right, away from the long bars.",
+        "Antibiotic B has the highest rate, five per thousand, although it had one of the fewest reports. Three drugs sit above the red line.",
+        "The last row after sorting: the drug with the highest rate.",
+        "Antibiotic B, five point zero.",
+        "Overall, two point six reports per thousand prescriptions.",
+        "The drugs above the overall rate: C, E and B. These are signals to look into, not proof that they are less safe."
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "hi",
+      "tts": [
+        "यह program एक साल की ADR reports को rates में बदलता है, ताकि पाँचों antibiotics की उचित तुलना हो सके।",
+        "एक DataFrame: हर antibiotic की एक row, उसकी reports और वह कितनी बार prescribe हुई।",
+        "एक नया column: reports बटा prescriptions, गुणा एक हज़ार। Pandas इसे हर row के लिए एक साथ निकालता है।",
+        "Rate से sorted, सबसे छोटा पहले, ताकि सबसे बड़ी bar ऊपर आए।",
+        "पाँचों का मिलाकर overall rate: कुल reports बटा कुल prescriptions, गुणा एक हज़ार।",
+        "आड़ी bars: drug के नाम y axis पर, rates x के साथ।",
+        "हर rate उसकी bar के सिरे पर, एक decimal के साथ, और दाईं ओर जगह ताकि labels आ जाएँ।",
+        "Overall rate पर लाल dashed खड़ी line, legend के लिए label के साथ।",
+        "Title और x axis ठीक बताते हैं कि rate क्या है: हर हज़ार prescriptions पर reports।",
+        "Legend, नीचे दाईं ओर, लंबी bars से दूर।",
+        "Antibiotic B का rate सबसे ऊँचा है, हर हज़ार पर पाँच, जबकि उसकी reports सबसे कम में से थीं। तीन drugs लाल line से ऊपर हैं।",
+        "Sorting के बाद आखिरी row: सबसे ऊँचे rate वाली drug।",
+        "Antibiotic B, पाँच point शून्य।",
+        "कुल मिलाकर, हर हज़ार prescriptions पर दो point छह reports।",
+        "Overall rate से ऊपर की drugs: C, E और B। ये जाँच लायक signals हैं, यह सबूत नहीं कि वे कम सुरक्षित हैं।"
+      ],
+      "display": [
+        "यह program एक साल की ADR reports को rates में बदलता है, ताकि पाँचों antibiotics की उचित तुलना हो सके।",
+        "एक DataFrame: हर antibiotic की एक row, उसकी reports और वह कितनी बार prescribe हुई।",
+        "एक नया column: reports बटा prescriptions, गुणा एक हज़ार। Pandas इसे हर row के लिए एक साथ निकालता है।",
+        "Rate से sorted, सबसे छोटा पहले, ताकि सबसे बड़ी bar ऊपर आए।",
+        "पाँचों का मिलाकर overall rate: कुल reports बटा कुल prescriptions, गुणा एक हज़ार।",
+        "आड़ी bars: drug के नाम y axis पर, rates x के साथ।",
+        "हर rate उसकी bar के सिरे पर, एक decimal के साथ, और दाईं ओर जगह ताकि labels आ जाएँ।",
+        "Overall rate पर लाल dashed खड़ी line, legend के लिए label के साथ।",
+        "Title और x axis ठीक बताते हैं कि rate क्या है: हर हज़ार prescriptions पर reports।",
+        "Legend, नीचे दाईं ओर, लंबी bars से दूर।",
+        "Antibiotic B का rate सबसे ऊँचा है, हर हज़ार पर पाँच, जबकि उसकी reports सबसे कम में से थीं। तीन drugs लाल line से ऊपर हैं।",
+        "Sorting के बाद आखिरी row: सबसे ऊँचे rate वाली drug।",
+        "Antibiotic B, पाँच point शून्य।",
+        "कुल मिलाकर, हर हज़ार prescriptions पर दो point छह reports।",
+        "Overall rate से ऊपर की drugs: C, E और B। ये जाँच लायक signals हैं, यह सबूत नहीं कि वे कम सुरक्षित हैं।"
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "kn",
+      "tts": [
+        "ಈ program ಒಂದು ವರ್ಷದ ADR reports ಅನ್ನು rates ಆಗಿ ಬದಲಿಸುತ್ತೆ, ಐದು antibiotics ಅನ್ನು ನ್ಯಾಯಯುತವಾಗಿ ಹೋಲಿಸಲು.",
+        "ಒಂದು DataFrame: ಪ್ರತಿ antibiotic ಗೆ ಒಂದು row, ಅದರ reports ಮತ್ತು ಅದು ಎಷ್ಟು ಸಲ prescribe ಆಯಿತು.",
+        "ಹೊಸ column: reports ಭಾಗಿಸು prescriptions, ಗುಣಿಸು ಸಾವಿರ. Pandas ಇದನ್ನು ಪ್ರತಿ row ಗೆ ಒಟ್ಟಿಗೆ ಲೆಕ್ಕ ಹಾಕುತ್ತೆ.",
+        "Rate ಪ್ರಕಾರ sorted, ಅತಿ ಚಿಕ್ಕದು ಮೊದಲು, ಹಾಗಾಗಿ ಅತಿ ದೊಡ್ಡ bar ಮೇಲೆ ಬರುತ್ತೆ.",
+        "ಐದೂ ಸೇರಿ overall rate: ಒಟ್ಟು reports ಭಾಗಿಸು ಒಟ್ಟು prescriptions, ಗುಣಿಸು ಸಾವಿರ.",
+        "ಅಡ್ಡ bars: drug ಹೆಸರುಗಳು y axis ಮೇಲೆ, rates x ಉದ್ದಕ್ಕೂ.",
+        "ಪ್ರತಿ rate ಅದರ bar ನ ತುದಿಯಲ್ಲಿ, ಒಂದು decimal ಜೊತೆ, ಮತ್ತು labels ಹಿಡಿಸುವಂತೆ ಬಲಕ್ಕೆ ಜಾಗ.",
+        "Overall rate ನಲ್ಲಿ ಕೆಂಪು dashed ನಿಂತ line, legend ಗಾಗಿ label ಜೊತೆ.",
+        "Title ಮತ್ತು x axis rate ಏನು ಎಂದು ನಿಖರವಾಗಿ ಹೇಳುತ್ತವೆ: ಪ್ರತಿ ಸಾವಿರ prescriptions ಗೆ reports.",
+        "Legend, ಕೆಳಗಿನ ಬಲದಲ್ಲಿ, ಉದ್ದ bars ಇಂದ ದೂರ.",
+        "Antibiotic B ಗೆ ಅತಿ ಹೆಚ್ಚು rate, ಪ್ರತಿ ಸಾವಿರಕ್ಕೆ ಐದು, ಅದಕ್ಕೆ ಅತಿ ಕಡಿಮೆ reports ಗಳಲ್ಲಿ ಒಂದಿದ್ದರೂ. ಮೂರು drugs ಕೆಂಪು line ಗಿಂತ ಮೇಲಿವೆ.",
+        "Sorting ನಂತರ ಕೊನೆಯ row: ಅತಿ ಹೆಚ್ಚು rate ಇರುವ drug.",
+        "Antibiotic B, ಐದು point ಸೊನ್ನೆ.",
+        "ಒಟ್ಟಾರೆ, ಪ್ರತಿ ಸಾವಿರ prescriptions ಗೆ ಎರಡು point ಆರು reports.",
+        "Overall rate ಗಿಂತ ಮೇಲಿನ drugs: C, E ಮತ್ತು B. ಇವು ತನಿಖೆಗೆ ಯೋಗ್ಯ signals, ಅವು ಕಡಿಮೆ ಸುರಕ್ಷಿತ ಎಂಬ ಪುರಾವೆ ಅಲ್ಲ."
+      ],
+      "display": [
+        "ಈ program ಒಂದು ವರ್ಷದ ADR reports ಅನ್ನು rates ಆಗಿ ಬದಲಿಸುತ್ತೆ, ಐದು antibiotics ಅನ್ನು ನ್ಯಾಯಯುತವಾಗಿ ಹೋಲಿಸಲು.",
+        "ಒಂದು DataFrame: ಪ್ರತಿ antibiotic ಗೆ ಒಂದು row, ಅದರ reports ಮತ್ತು ಅದು ಎಷ್ಟು ಸಲ prescribe ಆಯಿತು.",
+        "ಹೊಸ column: reports ಭಾಗಿಸು prescriptions, ಗುಣಿಸು ಸಾವಿರ. Pandas ಇದನ್ನು ಪ್ರತಿ row ಗೆ ಒಟ್ಟಿಗೆ ಲೆಕ್ಕ ಹಾಕುತ್ತೆ.",
+        "Rate ಪ್ರಕಾರ sorted, ಅತಿ ಚಿಕ್ಕದು ಮೊದಲು, ಹಾಗಾಗಿ ಅತಿ ದೊಡ್ಡ bar ಮೇಲೆ ಬರುತ್ತೆ.",
+        "ಐದೂ ಸೇರಿ overall rate: ಒಟ್ಟು reports ಭಾಗಿಸು ಒಟ್ಟು prescriptions, ಗುಣಿಸು ಸಾವಿರ.",
+        "ಅಡ್ಡ bars: drug ಹೆಸರುಗಳು y axis ಮೇಲೆ, rates x ಉದ್ದಕ್ಕೂ.",
+        "ಪ್ರತಿ rate ಅದರ bar ನ ತುದಿಯಲ್ಲಿ, ಒಂದು decimal ಜೊತೆ, ಮತ್ತು labels ಹಿಡಿಸುವಂತೆ ಬಲಕ್ಕೆ ಜಾಗ.",
+        "Overall rate ನಲ್ಲಿ ಕೆಂಪು dashed ನಿಂತ line, legend ಗಾಗಿ label ಜೊತೆ.",
+        "Title ಮತ್ತು x axis rate ಏನು ಎಂದು ನಿಖರವಾಗಿ ಹೇಳುತ್ತವೆ: ಪ್ರತಿ ಸಾವಿರ prescriptions ಗೆ reports.",
+        "Legend, ಕೆಳಗಿನ ಬಲದಲ್ಲಿ, ಉದ್ದ bars ಇಂದ ದೂರ.",
+        "Antibiotic B ಗೆ ಅತಿ ಹೆಚ್ಚು rate, ಪ್ರತಿ ಸಾವಿರಕ್ಕೆ ಐದು, ಅದಕ್ಕೆ ಅತಿ ಕಡಿಮೆ reports ಗಳಲ್ಲಿ ಒಂದಿದ್ದರೂ. ಮೂರು drugs ಕೆಂಪು line ಗಿಂತ ಮೇಲಿವೆ.",
+        "Sorting ನಂತರ ಕೊನೆಯ row: ಅತಿ ಹೆಚ್ಚು rate ಇರುವ drug.",
+        "Antibiotic B, ಐದು point ಸೊನ್ನೆ.",
+        "ಒಟ್ಟಾರೆ, ಪ್ರತಿ ಸಾವಿರ prescriptions ಗೆ ಎರಡು point ಆರು reports.",
+        "Overall rate ಗಿಂತ ಮೇಲಿನ drugs: C, E ಮತ್ತು B. ಇವು ತನಿಖೆಗೆ ಯೋಗ್ಯ signals, ಅವು ಕಡಿಮೆ ಸುರಕ್ಷಿತ ಎಂಬ ಪುರಾವೆ ಅಲ್ಲ."
+      ]
+    },
+    {
+      "id": "anim-rates",
+      "prefix": "anim-rates-",
+      "lang": "en",
+      "tts": [
+        "Antibiotic A has one hundred and twenty ADR reports. Antibiotic B has forty five. Which looks riskier?",
+        "Now ask: out of how many? A was prescribed sixty thousand times. B only nine thousand.",
+        "Divide reports by prescriptions, and multiply by a thousand. A has two reports per thousand prescriptions.",
+        "B has five per thousand. Two and a half times A's rate.",
+        "By count, A looked worse. By rate, B does. Always ask out of how many before you compare."
+      ],
+      "display": [
+        "Antibiotic A has one hundred and twenty ADR reports. Antibiotic B has forty five. Which looks riskier?",
+        "Now ask: out of how many? A was prescribed sixty thousand times. B only nine thousand.",
+        "Divide reports by prescriptions, and multiply by a thousand. A has two reports per thousand prescriptions.",
+        "B has five per thousand. Two and a half times A's rate.",
+        "By count, A looked worse. By rate, B does. Always ask out of how many before you compare."
+      ]
+    },
+    {
+      "id": "anim-rates",
+      "prefix": "anim-rates-",
+      "lang": "hi",
+      "tts": [
+        "Antibiotic A की एक सौ बीस ADR reports हैं। Antibiotic B की पैंतालीस। कौन-सी ज़्यादा खतरनाक लगती है?",
+        "अब पूछिए: कितने में से? A साठ हज़ार बार prescribe हुई। B सिर्फ़ नौ हज़ार बार।",
+        "Reports को prescriptions से भाग दीजिए, और हज़ार से गुणा। A की हर हज़ार prescriptions पर दो reports हैं।",
+        "B की हर हज़ार पर पाँच। A के rate का ढाई गुना।",
+        "Count से A बुरी लगी। Rate से B। तुलना से पहले हमेशा पूछिए, कितने में से।"
+      ],
+      "display": [
+        "Antibiotic A की एक सौ बीस ADR reports हैं। Antibiotic B की पैंतालीस। कौन-सी ज़्यादा खतरनाक लगती है?",
+        "अब पूछिए: कितने में से? A साठ हज़ार बार prescribe हुई। B सिर्फ़ नौ हज़ार बार।",
+        "Reports को prescriptions से भाग दीजिए, और हज़ार से गुणा। A की हर हज़ार prescriptions पर दो reports हैं।",
+        "B की हर हज़ार पर पाँच। A के rate का ढाई गुना।",
+        "Count से A बुरी लगी। Rate से B। तुलना से पहले हमेशा पूछिए, कितने में से।"
+      ]
+    },
+    {
+      "id": "anim-rates",
+      "prefix": "anim-rates-",
+      "lang": "kn",
+      "tts": [
+        "Antibiotic A ಗೆ ನೂರ ಇಪ್ಪತ್ತು ADR reports. Antibiotic B ಗೆ ನಲವತ್ತೈದು. ಯಾವುದು ಹೆಚ್ಚು ಅಪಾಯಕಾರಿಯಾಗಿ ಕಾಣುತ್ತೆ?",
+        "ಈಗ ಕೇಳಿ: ಎಷ್ಟರಲ್ಲಿ? A ಅರವತ್ತು ಸಾವಿರ ಸಲ prescribe ಆಯಿತು. B ಕೇವಲ ಒಂಬತ್ತು ಸಾವಿರ.",
+        "Reports ಅನ್ನು prescriptions ಇಂದ ಭಾಗಿಸಿ, ಸಾವಿರದಿಂದ ಗುಣಿಸಿ. A ಗೆ ಪ್ರತಿ ಸಾವಿರ prescriptions ಗೆ ಎರಡು reports.",
+        "B ಗೆ ಪ್ರತಿ ಸಾವಿರಕ್ಕೆ ಐದು. A ಯ rate ನ ಎರಡೂವರೆ ಪಟ್ಟು.",
+        "Count ಇಂದ A ಕೆಟ್ಟದಾಗಿ ಕಂಡಿತು. Rate ಇಂದ B. ಹೋಲಿಸುವ ಮೊದಲು ಯಾವಾಗಲೂ ಕೇಳಿ, ಎಷ್ಟರಲ್ಲಿ."
+      ],
+      "display": [
+        "Antibiotic A ಗೆ ನೂರ ಇಪ್ಪತ್ತು ADR reports. Antibiotic B ಗೆ ನಲವತ್ತೈದು. ಯಾವುದು ಹೆಚ್ಚು ಅಪಾಯಕಾರಿಯಾಗಿ ಕಾಣುತ್ತೆ?",
+        "ಈಗ ಕೇಳಿ: ಎಷ್ಟರಲ್ಲಿ? A ಅರವತ್ತು ಸಾವಿರ ಸಲ prescribe ಆಯಿತು. B ಕೇವಲ ಒಂಬತ್ತು ಸಾವಿರ.",
+        "Reports ಅನ್ನು prescriptions ಇಂದ ಭಾಗಿಸಿ, ಸಾವಿರದಿಂದ ಗುಣಿಸಿ. A ಗೆ ಪ್ರತಿ ಸಾವಿರ prescriptions ಗೆ ಎರಡು reports.",
+        "B ಗೆ ಪ್ರತಿ ಸಾವಿರಕ್ಕೆ ಐದು. A ಯ rate ನ ಎರಡೂವರೆ ಪಟ್ಟು.",
+        "Count ಇಂದ A ಕೆಟ್ಟದಾಗಿ ಕಂಡಿತು. Rate ಇಂದ B. ಹೋಲಿಸುವ ಮೊದಲು ಯಾವಾಗಲೂ ಕೇಳಿ, ಎಷ್ಟರಲ್ಲಿ."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "hook": {
+    "title": "ज़्यादा reports, ज़्यादा खतरा?",
+    "md": "एक hospital का ADR monitoring centre अपना साल देखता है। Antibiotic A की 120 suspected **adverse drug reaction** reports हैं; Antibiotic B की 45। एक जल्दी का bar chart A को लगभग तीन गुना खतरनाक दिखाता है।\n\nफिर एक pharmacist एक सवाल पूछता है: हर drug कितने मरीज़ों ने ली? A 60,000 बार prescribe हुई, B सिर्फ़ 9,000 बार। हर 1000 prescriptions पर, A की 2 reports हैं और B की 5। Ranking उलट जाती है।\n\nयह सवाल — *कितने में से?* — **pharmacovigilance** का केंद्र है, दवाओं के मरीज़ों तक पहुँचने के बाद नुकसान पर नज़र रखने का काम। यह lesson **bar charts** सिखाता है, groups की तुलना का आम chart, और counts को **rates** में कैसे बदलें ताकि bars सच बताएँ।"
+  },
+  "learn": [
+    "**plt.bar()** और **plt.barh()** से **bar charts** कैसे बनाएँ, sort करें, और **plt.bar_label()** से उन पर values लिखें",
+    "**Reporting rate** (हर 1000 prescriptions पर reports) count से ज़्यादा उचित क्यों है, और इसे कैसे निकालें",
+    "**Grouped bars** से दो groups की तुलना कैसे करें और **stacked bars** (**bottom=**) से पूरे के हिस्से कैसे दिखाएँ",
+    "**ADR** क्या है, उसे **serious** क्या बनाता है, और भारत का **Pharmacovigilance Programme (PvPI)** reports कैसे इकट्ठा करता है"
+  ],
+  "explanation": [
+    {
+      "heading": "Bar charts: plt.bar()",
+      "md": "Line plots (5.1) समय के साथ बदलाव दिखाते हैं। जब x axis अलग-अलग **categories** का set हो — reactions, drugs, wards — तो **bar chart** use कीजिए: हर category के लिए एक bar, उसकी ऊँचाई value।\n\n```python\nimport matplotlib.pyplot as plt\n\n# Suspected ADR reports at one hospital in a year, by reaction (illustrative data)\nreactions = [\"Nausea\", \"Skin rash\", \"Headache\", \"Diarrhoea\", \"Dizziness\", \"Itching\"]\ncounts = [38, 46, 12, 21, 9, 17]\n\nplt.bar(reactions, counts)\nplt.title(\"Suspected ADR reports by reaction, one year\")\nplt.xlabel(\"Reaction\")\nplt.ylabel(\"Number of reports\")\nplt.show()\n\nprint(\"Reports:\", sum(counts))\nprint(\"Most common:\", reactions[counts.index(max(counts))])\n```\n```\nReports: 143\nMost common: Skin rash\n```\n![छह reaction types का bar chart; skin rash 46 पर सबसे ऊँचा, dizziness 9 पर सबसे छोटा](media/bp101t/5-5/charts/s1.png)\n\n`plt.bar(reactions, counts)` category के नाम और ऊँचाइयाँ, एक ही क्रम में, लेता है। Matplotlib नामों को x axis पर बराबर दूरी पर रखता है। `sum(counts)` कुल है, और `counts.index(max(counts))` सबसे बड़े count की position ढूँढता है, जैसे 5.4 में।\n\nयहाँ सबसे ज़्यादा report हुई reaction skin rash है, 143 में से 46 reports।",
+      "callout": {
+        "title": "ADR और PvPI",
+        "md": "**Adverse drug reaction (ADR)** सामान्य dose पर दवा की हानिकारक, अनचाही प्रतिक्रिया है। भारत में suspected ADRs **Pharmacovigilance Programme of India (PvPI)** को report होती हैं, जिसे Indian Pharmacopoeia Commission hospitals और medical colleges के ADR monitoring centres के ज़रिए चलाता है। Doctors, pharmacists, nurses और मरीज़ सभी report कर सकते हैं। Report एक **संदेह** है: यह बताती है कि reaction drug के बाद हुई, यह नहीं कि drug ने ही पक्का उसे पैदा किया।"
+      }
+    },
+    {
+      "heading": "Sorted, आड़ी bars, labels के साथ",
+      "md": "बेतरतीब क्रम की bars reader को ढूँढने पर मजबूर करती हैं। उन्हें sort कीजिए, आड़ा कीजिए ताकि लंबे नाम आ जाएँ, और हर bar पर value लिखिए।\n\n```python\nimport matplotlib.pyplot as plt\n\ndata = {\"Nausea\": 38, \"Skin rash\": 46, \"Headache\": 12,\n        \"Diarrhoea\": 21, \"Dizziness\": 9, \"Itching\": 17}\n\norder = sorted(data, key=data.get)        # names, smallest count first\nvalues = [data[r] for r in order]\n\nbars = plt.barh(order, values)\nplt.bar_label(bars)                       # write each count at the end of its bar\nplt.title(\"Suspected ADR reports by reaction, one year\")\nplt.xlabel(\"Number of reports\")\nplt.show()\n\nprint(\"Smallest to largest:\", order)\n```\n```\nSmallest to largest: ['Dizziness', 'Headache', 'Itching', 'Diarrhoea', 'Nausea', 'Skin rash']\n```\n![आड़ी bars, नीचे dizziness 9 से ऊपर skin rash 46 तक sorted, हर एक के सिरे पर उसका count लिखा](media/bp101t/5-5/charts/s2.png)\n\n- `sorted(data, key=data.get)` dictionary के नामों को उनकी values से sort करता है: `key=` `sorted()` को बताता है कि क्या compare करना है, और `data.get` हर नाम का count देखता है।\n- `[data[r] for r in order]` counts को उसी sorted क्रम में बनाता है।\n- `plt.barh()` **आड़ी** bars बनाता है: नाम y axis पर, values x के साथ। यह पहला नाम सबसे नीचे बनाता है, इसलिए smallest-first सबसे बड़ी bar को ऊपर रखता है।\n- `plt.bar()` और `plt.barh()` bars लौटाते हैं; `plt.bar_label(bars)` हर value को उसकी bar के सिरे पर लिखता है।",
+      "callout": {
+        "title": "Bars शून्य से शुरू होती हैं",
+        "md": "Bar अपनी value अपनी **लंबाई** से दिखाती है, इसलिए axis 0 से शुरू होनी चाहिए। अगर bar axis 40 से शुरू हो, तो 46 का count 41 से आठ गुना लंबा दिखता है। Matplotlib bars को खुद 0 से शुरू करता है: इसे `plt.ylim()` या `plt.xlim()` से मत बदलिए।"
+      }
+    },
+    {
+      "heading": "Counts या rates?",
+      "md": "जो drug ज़्यादा prescribe होती है उसकी reports ज़्यादा आएँगी, भले वह ज़्यादा हानिकारक न हो। उचित तुलना के लिए, उसके use से भाग दीजिए: **reporting rate**।\n\n*rate per 1000 = reports / prescriptions × 1000*\n\n```python\nimport matplotlib.pyplot as plt\n\n# One year at one hospital (illustrative data)\ndrugs = [\"Antibiotic A\", \"Antibiotic B\", \"Antibiotic C\"]\nreports = [120, 45, 80]\nprescriptions = [60000, 9000, 25000]\n\nrates = []\nfor i in range(len(drugs)):\n    rates.append(reports[i] / prescriptions[i] * 1000)\n    print(drugs[i] + \":\", reports[i], \"reports,\", round(rates[i], 1), \"per 1000\")\n\nfig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10, 4))\nax1.bar(drugs, reports)\nax1.set_title(\"Reports\")\nax1.set_ylabel(\"Number of reports\")\nax2.bar(drugs, rates, color=\"orange\")\nax2.set_title(\"Reports per 1000 prescriptions\")\nax2.set_ylabel(\"Rate per 1000\")\nplt.tight_layout()\nplt.show()\n```\n```\nAntibiotic A: 120 reports, 2.0 per 1000\nAntibiotic B: 45 reports, 5.0 per 1000\nAntibiotic C: 80 reports, 3.2 per 1000\n```\n![दो bar charts: reports की संख्या से Antibiotic A सबसे ऊँचा; हर 1000 prescriptions पर reports से Antibiotic B सबसे ऊँचा](media/bp101t/5-5/charts/s3.png)\n\nदोनों charts उलटी कहानियाँ बताते हैं। Count से Antibiotic A सबसे बुरा दिखता है। Rate से A सबसे कम है: हर 1000 prescriptions पर 2 reports, B के 5 के मुकाबले।\n\n`× 1000` एक छोटे अंश (0.005) को ऐसे number में बदलता है जो लोग पढ़ सकें (हर 1000 पर 5)। छोटे rates अक्सर हर 10,000 या हर 100,000 पर दिए जाते हैं; हमेशा बताइए कि किस पर।",
+      "callout": {
+        "title": "Reports, cases नहीं हैं",
+        "md": "ज़्यादातर ADRs कभी report नहीं होतीं, इसलिए reporting rate नुकसान की असली दर नहीं है। Reporting तब भी बढ़ती है जब drug नई हो, खबरों में हो, या उस पर कड़ी नज़र हो। Rates pharmacovigilance team को **signal** — जाँच लायक संभावित संबंध — पहचानने में मदद करते हैं, पर अकेले reports का chart यह साबित नहीं कर सकता कि एक drug दूसरी से ज़्यादा खतरनाक है।"
+      }
+    },
+    {
+      "heading": "Grouped bars: दो साल साथ-साथ",
+      "md": "हर category में दो groups की तुलना के लिए, उनकी bars साथ-साथ रखिए। हर जोड़ी x axis पर एक position साझा करती है, आधी bar बाएँ और दाएँ खिसकी हुई।\n\n```python\nimport matplotlib.pyplot as plt\nimport numpy as np\n\n# Suspected ADR reports per quarter at one hospital (illustrative data)\nquarters = [\"Q1\", \"Q2\", \"Q3\", \"Q4\"]\ny2023 = [28, 31, 35, 30]\ny2024 = [36, 40, 44, 41]\n\nx = np.arange(len(quarters))   # 0, 1, 2, 3: one position per quarter\nwidth = 0.4\n\nplt.bar(x - width / 2, y2023, width=width, label=\"2023\")\nplt.bar(x + width / 2, y2024, width=width, label=\"2024\")\nplt.xticks(x, quarters)\nplt.title(\"Suspected ADR reports per quarter\")\nplt.ylabel(\"Number of reports\")\nplt.legend()\nplt.show()\n\nprint(\"2023:\", sum(y2023))\nprint(\"2024:\", sum(y2024))\nprint(\"Change:\", round((sum(y2024) - sum(y2023)) / sum(y2023) * 100, 1), \"%\")\n```\n```\n2023: 124\n2024: 161\nChange: 29.8 %\n```\n![हर quarter के लिए bars की जोड़ी, 2023 और 2024 साथ-साथ; 2024 की हर bar ऊँची](media/bp101t/5-5/charts/s4.png)\n\n- `np.arange(len(quarters))` positions 0, 1, 2, 3 देता है, NumPy array (3.4) के रूप में, इसलिए `x - width / 2` हर position को एक साथ खिसकाता है।\n- `width=0.4` हर bar को 0.4 चौड़ा बनाता है; दो मिलकर जगह का 0.8 भरती हैं, quarters के बीच gap छोड़ते हुए।\n- `plt.xticks(x, quarters)` quarter के नाम जोड़ियों के नीचे रखता है।\n\n2024 में reports लगभग 30% बढ़ीं, हर quarter में।",
+      "callout": {
+        "title": "ज़्यादा reports अच्छी खबर हो सकती हैं",
+        "md": "अगर hospital ने 2024 की शुरुआत में staff को ADRs report करने की training दी, तो reports में बढ़त का सबसे संभावित मतलब **बेहतर reporting** है, ज़्यादा नुकसान नहीं। Reports में बदलाव को safety में बदलाव मानने से पहले पूछिए कि लोगों के report करने के तरीके में क्या बदला।"
+      }
+    },
+    {
+      "heading": "Stacked bars: पूरे के हिस्से",
+      "md": "सभी reactions एक जैसी नहीं होतीं। Stacked bar हर bar को हिस्सों में बाँटती है — यहाँ **serious** और **non-serious** reports — ताकि reader कुल और मिश्रण दोनों देखे।\n\n```python\nimport matplotlib.pyplot as plt\n\ndrugs = [\"Antibiotic A\", \"Antibiotic B\", \"Antibiotic C\"]\nserious = [6, 9, 4]\nnon_serious = [114, 36, 76]\n\nplt.bar(drugs, non_serious, label=\"Non-serious\")\nplt.bar(drugs, serious, bottom=non_serious, label=\"Serious\", color=\"red\")\nplt.title(\"Suspected ADR reports by seriousness\")\nplt.ylabel(\"Number of reports\")\nplt.legend()\nplt.show()\n\nfor i in range(len(drugs)):\n    total = serious[i] + non_serious[i]\n    print(drugs[i] + \":\", round(serious[i] / total * 100, 1), \"% serious\")\n```\n```\nAntibiotic A: 5.0 % serious\nAntibiotic B: 20.0 % serious\nAntibiotic C: 5.0 % serious\n```\n![तीन antibiotics की stacked bars: बड़ा non-serious हिस्सा और ऊपर छोटा लाल serious हिस्सा; Antibiotic B का लाल हिस्सा सबसे बड़ा अंश](media/bp101t/5-5/charts/s5.png)\n\nदूसरे `plt.bar()` में `bottom=non_serious` है: हर serious bar वहाँ से शुरू होती है जहाँ non-serious bar खत्म होती है, इसलिए दोनों मिलकर कुल तक पहुँचती हैं। अलग `color=` serious हिस्से को उभारता है।\n\nAntibiotic B की reports A से कम हैं, पर उनमें से पाँच में एक serious है, A के हिस्से का चार गुना। अपने ऊँचे rate (section 3) के साथ, B वह drug है जिसे centre सबसे पहले देखेगा।",
+      "callout": {
+        "title": "Serious ADR",
+        "md": "ADR **serious** है अगर उससे मृत्यु हो, जान को खतरा हो, hospital में भर्ती या लंबा रुकना पड़े, स्थायी विकलांगता हो, या जन्म दोष हो। Serious reports जल्दी आगे भेजी जाती हैं और पहले review होती हैं। *Serious* परिणाम के बारे में है; *severe* सिर्फ़ तीव्रता बताता है: तेज़ सिरदर्द आमतौर पर serious नहीं होता।"
+      }
+    }
+  ],
+  "walkthrough": {
+    "intro": "पाँच antibiotics की एक साल की ADR reports, pandas (Unit IV) से reporting rates में बदली गईं, sort की गईं, और overall rate mark करके labelled आड़ी bars के रूप में बनाई गईं।",
+    "plot": {
+      "alt": "हर 1000 prescriptions पर reports की आड़ी bars, नीचे Antibiotic D 1.5 से ऊपर Antibiotic B 5.0 तक sorted, हर एक labelled, सभी पाँच के लिए 2.6 पर लाल dashed line"
+    },
+    "keyTerms": [
+      {
+        "meaning": "Reporting rates का नया column, हर row के लिए एक साथ निकाला गया।"
+      },
+      {
+        "meaning": "Rows rate से sorted, सबसे छोटी पहले।"
+      },
+      {
+        "meaning": "आड़ी bars: नाम y axis पर, values x के साथ।"
+      },
+      {
+        "meaning": "हर bar की value उसके सिरे पर लिखता है; fmt=\"%.1f\" 1 decimal दिखाता है।"
+      },
+      {
+        "meaning": "Chart पर एक x value पर खड़ी line: यहाँ, overall rate।"
+      },
+      {
+        "meaning": "DataFrame की आखिरी row: sorting के बाद, सबसे ऊँचा rate।"
+      }
+    ],
+    "steps": [
+      {
+        "say": "यह program एक साल की ADR reports को rates में बदलता है, ताकि पाँचों antibiotics की उचित तुलना हो सके।"
+      },
+      {
+        "say": "एक DataFrame: हर antibiotic की एक row, उसकी reports और वह कितनी बार prescribe हुई।"
+      },
+      {
+        "say": "एक नया column: reports बटा prescriptions, गुणा एक हज़ार। Pandas इसे हर row के लिए एक साथ निकालता है।"
+      },
+      {
+        "say": "Rate से sorted, सबसे छोटा पहले, ताकि सबसे बड़ी bar ऊपर आए।"
+      },
+      {
+        "say": "पाँचों का मिलाकर overall rate: कुल reports बटा कुल prescriptions, गुणा एक हज़ार।"
+      },
+      {
+        "say": "आड़ी bars: drug के नाम y axis पर, rates x के साथ।"
+      },
+      {
+        "say": "हर rate उसकी bar के सिरे पर, एक decimal के साथ, और दाईं ओर जगह ताकि labels आ जाएँ।"
+      },
+      {
+        "say": "Overall rate पर लाल dashed खड़ी line, legend के लिए label के साथ।"
+      },
+      {
+        "say": "Title और x axis ठीक बताते हैं कि rate क्या है: हर हज़ार prescriptions पर reports।"
+      },
+      {
+        "say": "Legend, नीचे दाईं ओर, लंबी bars से दूर।"
+      },
+      {
+        "say": "Antibiotic B का rate सबसे ऊँचा है, हर हज़ार पर पाँच, जबकि उसकी reports सबसे कम में से थीं। तीन drugs लाल line से ऊपर हैं।"
+      },
+      {
+        "say": "Sorting के बाद आखिरी row: सबसे ऊँचे rate वाली drug।"
+      },
+      {
+        "say": "Antibiotic B, पाँच point शून्य।"
+      },
+      {
+        "say": "कुल मिलाकर, हर हज़ार prescriptions पर दो point छह reports।"
+      },
+      {
+        "say": "Overall rate से ऊपर की drugs: C, E और B। ये जाँच लायक signals हैं, यह सबूत नहीं कि वे कम सुरक्षित हैं।"
+      }
+    ]
+  },
+  "errors": {
+    "intro": "दोनों errors bars के पीछे के numbers से आती हैं।",
+    "examples": [
+      {
+        "title": "अलग-अलग लंबाई के नाम और values",
+        "md": "चार नाम पर तीन values: Matplotlib उन्हें जोड़ नहीं सकता। *arg 0* पहला argument है, नाम (4 items); *arg 1* values (3)। हर category को ठीक एक value दीजिए।"
+      },
+      {
+        "title": "शून्य prescriptions से भाग देना",
+        "md": "Loop 2.0 और 5.0 print करता है, फिर रुक जाता है: तीसरी drug की 0 prescriptions दर्ज हैं, और 0 से कुछ भाग नहीं हो सकता। Reports हों पर prescriptions न हों तो data गायब है: records जाँचिए। Loop में उसे `if prescriptions[i] == 0: continue` से छोड़िए।"
+      }
+    ]
+  },
+  "mistakes": [
+    {
+      "mistake": "Drugs को ADR reports की संख्या से rank करना",
+      "see": "सबसे ज़्यादा use होने वाली drug हमेशा सबसे खतरनाक दिखती है",
+      "fix": "Use से भाग दीजिए: हर 1000 prescriptions या मरीज़ों पर reports, और बताइए किस पर।"
+    },
+    {
+      "mistake": "Bar chart की axis शून्य से ऊपर शुरू करना",
+      "see": "छोटे फ़र्क बहुत बड़े दिखते हैं, क्योंकि bar की लंबाई value से मेल नहीं खाती",
+      "fix": "Bar axes 0 से शुरू रहने दीजिए। फ़र्क छोटे हों तो numbers से बताइए।"
+    },
+    {
+      "mistake": "Grouped bars एक ही positions पर बनाना",
+      "see": "Bars का दूसरा set पहले को छिपा देता है",
+      "fix": "उन्हें खिसकाइए: `x - width / 2` और `x + width / 2`, दोनों पर `width=` के साथ, फिर `plt.xticks(x, names)`।"
+    },
+    {
+      "mistake": "ADR report को सबूत मानना कि drug ने reaction पैदा की",
+      "see": "गलत निष्कर्ष, और दवा के साथ अन्याय",
+      "fix": "Report एक संदेह है। Rates signals की ओर इशारा करते हैं; कारण का फ़ैसला trained assessors हर case में करते हैं।"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "उम्र के हिसाब से reports",
+      "md": "Age group के हिसाब से reports का **bar chart** बनाइए, axis labels के साथ। आखिरी lines bars गिनती हैं और सबसे बड़े group का नाम बताती हैं। Output बिल्कुल यह होना चाहिए:",
+      "hints": [
+        "plt.bar(ages, counts)",
+        "plt.xlabel(\"Age group\") और plt.ylabel(\"Number of reports\"), chart वापस पढ़ने वाली lines से पहले।"
+      ]
+    },
+    {
+      "title": "Count या rate?",
+      "md": "हर ward की **हर 1000 मरीज़ों पर reports** निकालिए, 1 decimal तक round करके print कीजिए, और rates का **bar chart** बनाइए। Output बिल्कुल यह होना चाहिए:",
+      "hints": [
+        "for i in range(len(wards)): rate = reports[i] / patients[i] * 1000",
+        "print(wards[i] + \":\", round(rate, 1)), हर rate को list में जोड़िए, फिर plt.bar(wards, rates)।"
+      ],
+      "solutionNote": "Paediatrics की reports सबसे कम हैं, 9, पर rate सबसे ऊँचा, हर 1000 मरीज़ों पर 15। बच्चे एक छोटा group हैं जो कई दवाओं पर अलग प्रतिक्रिया देते हैं, इसलिए वहाँ ऊँचा rate करीबी नज़र माँगता है, जिसे raw count छिपा देता।"
+    },
+    {
+      "title": "दो hospitals, साथ-साथ",
+      "md": "**Grouped bars** बनाइए: Hospital 1 आधी bar बाएँ, Hospital 2 आधी bar दाएँ, labels `Hospital 1` और `Hospital 2` के साथ, हर जोड़ी के नीचे reaction के नाम और एक **legend**। आखिरी lines chart वापस पढ़ती हैं। Output बिल्कुल यह होना चाहिए:",
+      "hints": [
+        "plt.bar(x - width / 2, hosp1, width=width, label=\"Hospital 1\"), और hosp2 के लिए + के साथ वही।",
+        "plt.xticks(x, reactions), फिर plt.legend(), chart वापस पढ़ने वाली lines से पहले।"
+      ]
+    },
+    {
+      "title": "कितनी serious हैं?",
+      "md": "**Stacked bars** बनाइए: नीचे non-serious, उनके ऊपर serious। फिर हर drug की serious reports का percentage, 1 decimal तक round करके, print कीजिए। Output बिल्कुल यह होना चाहिए:",
+      "hints": [
+        "plt.bar(drugs, non_serious), फिर plt.bar(drugs, serious, bottom=non_serious)।",
+        "Loop में: total = serious[i] + non_serious[i]; print(drugs[i] + \":\", round(serious[i] / total * 100, 1), \"% serious\")"
+      ],
+      "solutionNote": "Antibiotic E की reports भी ज़्यादा हैं और serious हिस्सा भी ऊँचा। कोई निष्कर्ष निकालने से पहले centre देखेगा कि हर drug की कितनी prescriptions थीं, और आठ serious reports को एक-एक करके review करेगा।"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "छह reaction types में से हर एक की ADR reports की संख्या के लिए कौन-सा chart ठीक है?",
+      "why": "अलग categories की तुलना bars से होती है। Line plots समय के साथ बदलाव के लिए हैं; histograms एक measurement के फैलाव के लिए।"
+    },
+    {
+      "q": "Drug X: 200 reports, 100,000 prescriptions। Drug Y: 60 reports, 10,000 prescriptions। किसका reporting rate ज़्यादा है?",
+      "why": "X: 200 / 100,000 × 1000 = 2। Y: 60 / 10,000 × 1000 = 6। Y की reports कम हैं पर rate तीन गुना।"
+    },
+    {
+      "q": "`plt.bar(drugs, serious, bottom=non_serious)` में `bottom=non_serious` क्या करता है?",
+      "why": "bottom= तय करता है कि हर bar कहाँ से शुरू हो, इसलिए serious हिस्सा non-serious के ऊपर stack होता है।"
+    },
+    {
+      "q": "Grouped bars `x - width / 2` और `x + width / 2` पर क्यों बनाई जाती हैं?",
+      "why": "दोनों sets x की positions साझा करते हैं; आधी bar की width से दोनों ओर खिसकाने पर वे एक-दूसरे के बगल में आती हैं।"
+    },
+    {
+      "q": "Reporting workshop के बाद एक hospital में ADR reports 30% बढ़ीं। सबसे संभावित कारण क्या है?",
+      "why": "ज़्यादातर ADRs report नहीं होतीं। Training reporting बढ़ाती है; drugs नहीं बदलती।"
+    },
+    {
+      "q": "इनमें से क्या ADR को **serious** बनाता है?",
+      "why": "Serious का मतलब मृत्यु, जान को खतरा, hospital में भर्ती या लंबा रुकना, स्थायी विकलांगता, या जन्म दोष। सिर्फ़ तीव्रता severity है, seriousness नहीं।"
+    }
+  ],
+  "exam": {
+    "note": "Practice के लिए important questions। University के असली questions अलग हो सकते हैं।"
+  },
+  "mindmap": {
+    "label": "Lesson 5.5 · ADR reporting rates",
+    "children": [
+      {
+        "label": "Bar charts",
+        "children": [
+          {
+            "label": "plt.bar() / plt.barh()"
+          },
+          {
+            "label": "plt.bar_label()"
+          },
+          {
+            "label": "0 से शुरू"
+          }
+        ]
+      },
+      {
+        "label": "Sorting",
+        "children": [
+          {
+            "label": "sorted(d, key=d.get)"
+          },
+          {
+            "label": "df.sort_values()"
+          },
+          {
+            "label": "सबसे बड़ी ऊपर"
+          }
+        ]
+      },
+      {
+        "label": "Rates",
+        "children": [
+          {
+            "label": "Reports / use × 1000"
+          },
+          {
+            "label": "उचित तुलना"
+          },
+          {
+            "label": "Denominator बताइए"
+          }
+        ]
+      },
+      {
+        "label": "Grouped और stacked",
+        "children": [
+          {
+            "label": "x ± width / 2"
+          },
+          {
+            "label": "plt.xticks(x, names)"
+          },
+          {
+            "label": "bottom="
+          }
+        ]
+      },
+      {
+        "label": "Pharmacovigilance",
+        "children": [
+          {
+            "label": "ADR · PvPI"
+          },
+          {
+            "label": "Serious ADR"
+          },
+          {
+            "label": "Signal, सबूत नहीं"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "**Bar chart**, `plt.bar()` या `plt.barh()`, अलग categories की तुलना करता है; bars sort कीजिए, `plt.bar_label()` से label कीजिए, और axis 0 से शुरू रखिए।",
+    "**Reporting rate**, reports / prescriptions × 1000, हर drug के use को ध्यान में रखता है; अकेले counts सबसे ज़्यादा use होने वाली drug को सबसे बुरा दिखाते हैं।",
+    "**Grouped bars** `x - width / 2` और `x + width / 2` पर साथ-साथ होती हैं, `plt.xticks(x, names)` के साथ; **stacked bars** कुल और उसके हिस्से दिखाने के लिए `bottom=` use करती हैं।",
+    "**ADR** सामान्य dose पर दवा की हानिकारक, अनचाही प्रतिक्रिया है; यह **serious** है अगर मृत्यु हो, जान को खतरा हो, hospital care चाहिए हो, या विकलांगता या जन्म दोष हो।",
+    "भारत में suspected ADRs **PvPI** को जाती हैं। Reports संदेह हैं और ज़्यादातर ADRs report नहीं होतीं, इसलिए ADR charts जाँच लायक **signals** दिखाते हैं, सबूत नहीं।"
+  ],
+  "animations": [
+    {
+      "steps": [
+        {
+          "say": "Antibiotic A की एक सौ बीस ADR reports हैं। Antibiotic B की पैंतालीस। कौन-सी ज़्यादा खतरनाक लगती है?"
+        },
+        {
+          "say": "अब पूछिए: कितने में से? A साठ हज़ार बार prescribe हुई। B सिर्फ़ नौ हज़ार बार।"
+        },
+        {
+          "say": "Reports को prescriptions से भाग दीजिए, और हज़ार से गुणा। A की हर हज़ार prescriptions पर दो reports हैं।"
+        },
+        {
+          "say": "B की हर हज़ार पर पाँच। A के rate का ढाई गुना।"
+        },
+        {
+          "say": "Count से A बुरी लगी। Rate से B। तुलना से पहले हमेशा पूछिए, कितने में से।"
+        }
+      ]
+    }
+  ],
+  "translatedSections": [
+    "hook",
+    "learn",
+    "explanation",
+    "walkthrough",
+    "errors",
+    "mistakes",
+    "tasks",
+    "quiz",
+    "exam",
+    "mindmap",
+    "summary",
+    "animations",
+    "glossary"
+  ],
+  "glossary": [
+    {
+      "meaning": "सामान्य dose पर दी गई दवा की हानिकारक, अनचाही प्रतिक्रिया।"
+    },
+    {
+      "meaning": "मरीज़ों तक पहुँचने के बाद दवाओं के हानिकारक प्रभावों को पहचानने, आँकने और रोकने का विज्ञान।"
+    },
+    {
+      "meaning": "Pharmacovigilance Programme of India, Indian Pharmacopoeia Commission द्वारा चलाया जाता है; यह ADR monitoring centres के ज़रिए suspected ADR reports इकट्ठा करता है।"
+    },
+    {
+      "meaning": "हर category के लिए एक bar वाला chart, जिसकी लंबाई value दिखाती है: खड़ी bars के लिए plt.bar(), आड़ी के लिए plt.barh()।"
+    },
+    {
+      "meaning": "Reports को drug के use से भाग देना, जैसे reports / prescriptions × 1000 = हर 1000 prescriptions पर reports।"
+    },
+    {
+      "meaning": "हर category में दो या ज़्यादा groups की bars साथ-साथ, x - width / 2 और x + width / 2 पर।"
+    },
+    {
+      "meaning": "bottom= से एक के ऊपर एक रखे हिस्सों में बँटी bars, जो कुल और उसका बँटवारा दिखाती हैं।"
+    },
+    {
+      "meaning": "Pharmacovigilance में, drug और reaction के बीच संभावित संबंध जिसकी जाँच होनी चाहिए; सबूत नहीं।"
+    }
+  ]
+}

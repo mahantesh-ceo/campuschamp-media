@@ -926,6 +926,40 @@ G = {
             "hi": "जब generic, study के volunteers में, मान्य सीमाओं के अंदर original brand जैसा AUC और Cmax देता है।",
             "kn": "Study ಯ volunteers ನಲ್ಲಿ, ಒಪ್ಪಿದ ಮಿತಿಗಳ ಒಳಗೆ, generic original brand ನಷ್ಟೇ AUC ಮತ್ತು Cmax ಕೊಟ್ಟಾಗ."}),
     ],
+    "5-5": [
+        ("Adverse drug reaction (ADR)", {
+            "en": "A harmful, unintended response to a medicine given at a normal dose.",
+            "hi": "सामान्य dose पर दी गई दवा की हानिकारक, अनचाही प्रतिक्रिया।",
+            "kn": "ಸಾಮಾನ್ಯ dose ನಲ್ಲಿ ಕೊಟ್ಟ ಔಷಧಿಯ ಹಾನಿಕಾರಕ, ಅನಪೇಕ್ಷಿತ ಪ್ರತಿಕ್ರಿಯೆ."}),
+        ("Pharmacovigilance", {
+            "en": "The science of detecting, assessing and preventing harmful effects of medicines after they reach patients.",
+            "hi": "मरीज़ों तक पहुँचने के बाद दवाओं के हानिकारक प्रभावों को पहचानने, आँकने और रोकने का विज्ञान।",
+            "kn": "ರೋಗಿಗಳನ್ನು ತಲುಪಿದ ನಂತರ ಔಷಧಿಗಳ ಹಾನಿಕಾರಕ ಪರಿಣಾಮಗಳನ್ನು ಪತ್ತೆ ಹಚ್ಚುವ, ಅಳೆಯುವ ಮತ್ತು ತಡೆಯುವ ವಿಜ್ಞಾನ."}),
+        ("PvPI", {
+            "en": "Pharmacovigilance Programme of India, run by the Indian Pharmacopoeia Commission; it collects suspected ADR reports through ADR monitoring centres.",
+            "hi": "Pharmacovigilance Programme of India, Indian Pharmacopoeia Commission द्वारा चलाया जाता है; यह ADR monitoring centres के ज़रिए suspected ADR reports इकट्ठा करता है।",
+            "kn": "Pharmacovigilance Programme of India, Indian Pharmacopoeia Commission ನಡೆಸುತ್ತೆ; ಇದು ADR monitoring centres ಮೂಲಕ suspected ADR reports ಸಂಗ್ರಹಿಸುತ್ತೆ."}),
+        ("Bar chart", {
+            "en": "A chart with one bar per category, its length showing the value: plt.bar() for vertical bars, plt.barh() for horizontal.",
+            "hi": "हर category के लिए एक bar वाला chart, जिसकी लंबाई value दिखाती है: खड़ी bars के लिए plt.bar(), आड़ी के लिए plt.barh()।",
+            "kn": "ಪ್ರತಿ category ಗೆ ಒಂದು bar ಇರುವ chart, ಅದರ ಉದ್ದ value ತೋರಿಸುತ್ತೆ: ನಿಂತ bars ಗೆ plt.bar(), ಅಡ್ಡ bars ಗೆ plt.barh()."}),
+        ("Reporting rate", {
+            "en": "Reports divided by how often a drug was used, e.g. reports / prescriptions × 1000 = reports per 1000 prescriptions.",
+            "hi": "Reports को drug के use से भाग देना, जैसे reports / prescriptions × 1000 = हर 1000 prescriptions पर reports।",
+            "kn": "Reports ಅನ್ನು drug ಬಳಕೆಯಿಂದ ಭಾಗಿಸುವುದು, ಉದಾ. reports / prescriptions × 1000 = ಪ್ರತಿ 1000 prescriptions ಗೆ reports."}),
+        ("Grouped bar chart", {
+            "en": "Bars for two or more groups side by side in each category, placed at x - width / 2 and x + width / 2.",
+            "hi": "हर category में दो या ज़्यादा groups की bars साथ-साथ, x - width / 2 और x + width / 2 पर।",
+            "kn": "ಪ್ರತಿ category ಯಲ್ಲಿ ಎರಡು ಅಥವಾ ಹೆಚ್ಚು groups ನ bars ಪಕ್ಕ ಪಕ್ಕ, x - width / 2 ಮತ್ತು x + width / 2 ರಲ್ಲಿ."}),
+        ("Stacked bar chart", {
+            "en": "Bars split into parts stacked on top of each other with bottom=, showing a total and how it divides.",
+            "hi": "bottom= से एक के ऊपर एक रखे हिस्सों में बँटी bars, जो कुल और उसका बँटवारा दिखाती हैं।",
+            "kn": "bottom= ಇಂದ ಒಂದರ ಮೇಲೊಂದು ಇಟ್ಟ ಭಾಗಗಳಾಗಿ ವಿಭಜಿಸಿದ bars, ಒಟ್ಟು ಮತ್ತು ಅದರ ಹಂಚಿಕೆ ತೋರಿಸುತ್ತವೆ."}),
+        ("Signal", {
+            "en": "In pharmacovigilance, a possible link between a drug and a reaction that is worth investigating; not proof.",
+            "hi": "Pharmacovigilance में, drug और reaction के बीच संभावित संबंध जिसकी जाँच होनी चाहिए; सबूत नहीं।",
+            "kn": "Pharmacovigilance ನಲ್ಲಿ, drug ಮತ್ತು reaction ನಡುವಿನ ತನಿಖೆಗೆ ಯೋಗ್ಯವಾದ ಸಂಭಾವ್ಯ ಸಂಬಂಧ; ಪುರಾವೆ ಅಲ್ಲ."}),
+    ],
 }
 
 
