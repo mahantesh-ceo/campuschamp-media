@@ -1,0 +1,161 @@
+{
+  "course": "bp101t",
+  "lesson": "5-1",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "en",
+      "tts": [
+        "This program draws one day of a vaccine fridge's temperature log, with its limits.",
+        "Matplotlib's plotting module is imported with the short name p l t. Pandas reads the file.",
+        "Twelve readings, one every two hours. Lines nineteen to twenty two save them and read them into log.",
+        "plot takes hour as x and temperature as y, and puts a circle on every reading.",
+        "Two red dashed lines across the chart: the upper limit, eight degrees, and the lower limit, two.",
+        "Axis labels with units, and a title.",
+        "show finishes the chart. Look at it: one point, at hour twelve, is above the red line. The door was probably left open.",
+        "A mask, as in lesson 4.5, keeps the rows above eight. The chart showed the problem; the table gives the exact record.",
+        "Twelve readings.",
+        "One of them above eight degrees.",
+        "Hour twelve, nine point four degrees. That excursion goes into the report exactly as measured."
+      ],
+      "display": [
+        "This program draws one day of a vaccine fridge's temperature log, with its limits.",
+        "Matplotlib's plotting module is imported with the short name p l t. Pandas reads the file.",
+        "Twelve readings, one every two hours. Lines nineteen to twenty two save them and read them into log.",
+        "plot takes hour as x and temperature as y, and puts a circle on every reading.",
+        "Two red dashed lines across the chart: the upper limit, eight degrees, and the lower limit, two.",
+        "Axis labels with units, and a title.",
+        "show finishes the chart. Look at it: one point, at hour twelve, is above the red line. The door was probably left open.",
+        "A mask, as in lesson 4.5, keeps the rows above eight. The chart showed the problem; the table gives the exact record.",
+        "Twelve readings.",
+        "One of them above eight degrees.",
+        "Hour twelve, nine point four degrees. That excursion goes into the report exactly as measured."
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "hi",
+      "tts": [
+        "यह program vaccine fridge के temperature log का एक दिन, उसकी limits के साथ, chart पर बनाता है।",
+        "Matplotlib का plotting module छोटे नाम p l t से import होता है। Pandas file पढ़ता है।",
+        "बारह readings, हर दो घंटे पर एक। Lines उन्नीस से बाईस उन्हें save करके log में पढ़ती हैं।",
+        "plot hour को x और temperature को y लेता है, और हर reading पर एक circle लगाता है।",
+        "Chart के आर-पार दो लाल dashed lines: ऊपरी limit, आठ degree, और निचली limit, दो।",
+        "Units के साथ axis labels, और एक title।",
+        "show chart पूरा करता है। उसे देखिए: एक point, hour बारह पर, लाल line से ऊपर है। शायद दरवाज़ा खुला रह गया था।",
+        "एक mask, जैसा lesson 4.5 में, आठ से ऊपर की rows रखता है। Chart ने problem दिखाई; table सटीक record देती है।",
+        "बारह readings।",
+        "उनमें से एक आठ degree से ऊपर।",
+        "Hour बारह, नौ point चार degree। यह excursion report में बिल्कुल वैसे ही जाता है जैसा measure हुआ।"
+      ],
+      "display": [
+        "यह program vaccine fridge के temperature log का एक दिन, उसकी limits के साथ, chart पर बनाता है।",
+        "Matplotlib का plotting module छोटे नाम p l t से import होता है। Pandas file पढ़ता है।",
+        "बारह readings, हर दो घंटे पर एक। Lines उन्नीस से बाईस उन्हें save करके log में पढ़ती हैं।",
+        "plot hour को x और temperature को y लेता है, और हर reading पर एक circle लगाता है।",
+        "Chart के आर-पार दो लाल dashed lines: ऊपरी limit, आठ degree, और निचली limit, दो।",
+        "Units के साथ axis labels, और एक title।",
+        "show chart पूरा करता है। उसे देखिए: एक point, hour बारह पर, लाल line से ऊपर है। शायद दरवाज़ा खुला रह गया था।",
+        "एक mask, जैसा lesson 4.5 में, आठ से ऊपर की rows रखता है। Chart ने problem दिखाई; table सटीक record देती है।",
+        "बारह readings।",
+        "उनमें से एक आठ degree से ऊपर।",
+        "Hour बारह, नौ point चार degree। यह excursion report में बिल्कुल वैसे ही जाता है जैसा measure हुआ।"
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "kn",
+      "tts": [
+        "ಈ program vaccine fridge ನ temperature log ನ ಒಂದು ದಿನವನ್ನು, ಅದರ limits ಜೊತೆ, chart ಮೇಲೆ ಬರೆಯುತ್ತೆ.",
+        "Matplotlib ನ plotting module ಅನ್ನು p l t ಅನ್ನುವ ಚಿಕ್ಕ ಹೆಸರಿನಲ್ಲಿ import ಮಾಡಲಾಗುತ್ತೆ. Pandas file ಓದುತ್ತೆ.",
+        "ಹನ್ನೆರಡು readings, ಪ್ರತಿ ಎರಡು ಗಂಟೆಗೆ ಒಂದು. ಹತ್ತೊಂಬತ್ತರಿಂದ ಇಪ್ಪತ್ತೆರಡರವರೆಗಿನ lines ಅವನ್ನು save ಮಾಡಿ log ಗೆ ಓದುತ್ತವೆ.",
+        "plot hour ಅನ್ನು x ಆಗಿ ಮತ್ತು temperature ಅನ್ನು y ಆಗಿ ತೆಗೆದುಕೊಂಡು, ಪ್ರತಿ reading ಮೇಲೆ circle ಇಡುತ್ತೆ.",
+        "Chart ಅಡ್ಡಲಾಗಿ ಎರಡು ಕೆಂಪು dashed lines: ಮೇಲಿನ limit, ಎಂಟು degree, ಮತ್ತು ಕೆಳಗಿನ limit, ಎರಡು.",
+        "Units ಜೊತೆ axis labels, ಮತ್ತು ಒಂದು title.",
+        "show chart ಮುಗಿಸುತ್ತೆ. ಅದನ್ನು ನೋಡಿ: ಒಂದು point, hour ಹನ್ನೆರಡರಲ್ಲಿ, ಕೆಂಪು line ಗಿಂತ ಮೇಲಿದೆ. ಬಹುಶಃ ಬಾಗಿಲು ತೆರೆದೇ ಇತ್ತು.",
+        "ಒಂದು mask, lesson 4.5 ರ ಹಾಗೆ, ಎಂಟಕ್ಕಿಂತ ಮೇಲಿನ rows ಇಟ್ಟುಕೊಳ್ಳುತ್ತೆ. Chart problem ತೋರಿಸಿತು; table ನಿಖರ record ಕೊಡುತ್ತೆ.",
+        "ಹನ್ನೆರಡು readings.",
+        "ಅವುಗಳಲ್ಲಿ ಒಂದು ಎಂಟು degree ಗಿಂತ ಮೇಲೆ.",
+        "Hour ಹನ್ನೆರಡು, ಒಂಬತ್ತು point ನಾಲ್ಕು degree. ಈ excursion measure ಆದಂತೆಯೇ report ಗೆ ಹೋಗುತ್ತೆ."
+      ],
+      "display": [
+        "ಈ program vaccine fridge ನ temperature log ನ ಒಂದು ದಿನವನ್ನು, ಅದರ limits ಜೊತೆ, chart ಮೇಲೆ ಬರೆಯುತ್ತೆ.",
+        "Matplotlib ನ plotting module ಅನ್ನು p l t ಅನ್ನುವ ಚಿಕ್ಕ ಹೆಸರಿನಲ್ಲಿ import ಮಾಡಲಾಗುತ್ತೆ. Pandas file ಓದುತ್ತೆ.",
+        "ಹನ್ನೆರಡು readings, ಪ್ರತಿ ಎರಡು ಗಂಟೆಗೆ ಒಂದು. ಹತ್ತೊಂಬತ್ತರಿಂದ ಇಪ್ಪತ್ತೆರಡರವರೆಗಿನ lines ಅವನ್ನು save ಮಾಡಿ log ಗೆ ಓದುತ್ತವೆ.",
+        "plot hour ಅನ್ನು x ಆಗಿ ಮತ್ತು temperature ಅನ್ನು y ಆಗಿ ತೆಗೆದುಕೊಂಡು, ಪ್ರತಿ reading ಮೇಲೆ circle ಇಡುತ್ತೆ.",
+        "Chart ಅಡ್ಡಲಾಗಿ ಎರಡು ಕೆಂಪು dashed lines: ಮೇಲಿನ limit, ಎಂಟು degree, ಮತ್ತು ಕೆಳಗಿನ limit, ಎರಡು.",
+        "Units ಜೊತೆ axis labels, ಮತ್ತು ಒಂದು title.",
+        "show chart ಮುಗಿಸುತ್ತೆ. ಅದನ್ನು ನೋಡಿ: ಒಂದು point, hour ಹನ್ನೆರಡರಲ್ಲಿ, ಕೆಂಪು line ಗಿಂತ ಮೇಲಿದೆ. ಬಹುಶಃ ಬಾಗಿಲು ತೆರೆದೇ ಇತ್ತು.",
+        "ಒಂದು mask, lesson 4.5 ರ ಹಾಗೆ, ಎಂಟಕ್ಕಿಂತ ಮೇಲಿನ rows ಇಟ್ಟುಕೊಳ್ಳುತ್ತೆ. Chart problem ತೋರಿಸಿತು; table ನಿಖರ record ಕೊಡುತ್ತೆ.",
+        "ಹನ್ನೆರಡು readings.",
+        "ಅವುಗಳಲ್ಲಿ ಒಂದು ಎಂಟು degree ಗಿಂತ ಮೇಲೆ.",
+        "Hour ಹನ್ನೆರಡು, ಒಂಬತ್ತು point ನಾಲ್ಕು degree. ಈ excursion measure ಆದಂತೆಯೇ report ಗೆ ಹೋಗುತ್ತೆ."
+      ]
+    },
+    {
+      "id": "anim-lineplot",
+      "prefix": "anim-lineplot-",
+      "lang": "en",
+      "tts": [
+        "Two lists of the same length: the months of a stability study, and the assay measured at each.",
+        "Step one. plot pairs the first x with the first y, the second with the second, and so on.",
+        "Step two. Each pair becomes a point: across to the x value, up to the y value.",
+        "Step three. The points are joined by straight lines, in the order of the lists.",
+        "The line slopes gently down. About two percent lost in a year: the trend you could not see in a row of numbers."
+      ],
+      "display": [
+        "Two lists of the same length: the months of a stability study, and the assay measured at each.",
+        "Step one. plot pairs the first x with the first y, the second with the second, and so on.",
+        "Step two. Each pair becomes a point: across to the x value, up to the y value.",
+        "Step three. The points are joined by straight lines, in the order of the lists.",
+        "The line slopes gently down. About two percent lost in a year: the trend you could not see in a row of numbers."
+      ]
+    },
+    {
+      "id": "anim-lineplot",
+      "prefix": "anim-lineplot-",
+      "lang": "hi",
+      "tts": [
+        "बराबर length की दो lists: stability study के months, और हर एक पर measure हुआ assay।",
+        "पहला step। plot पहले x को पहले y से जोड़ता है, दूसरे को दूसरे से, और आगे।",
+        "दूसरा step। हर जोड़ी एक point बनती है: x value तक आगे, y value तक ऊपर।",
+        "तीसरा step। Points lists के क्रम में सीधी lines से जुड़ते हैं।",
+        "Line धीरे-धीरे नीचे जाती है। एक साल में लगभग दो percent कम: वह trend जो numbers की line में नहीं दिखता था।"
+      ],
+      "display": [
+        "बराबर length की दो lists: stability study के months, और हर एक पर measure हुआ assay।",
+        "पहला step। plot पहले x को पहले y से जोड़ता है, दूसरे को दूसरे से, और आगे।",
+        "दूसरा step। हर जोड़ी एक point बनती है: x value तक आगे, y value तक ऊपर।",
+        "तीसरा step। Points lists के क्रम में सीधी lines से जुड़ते हैं।",
+        "Line धीरे-धीरे नीचे जाती है। एक साल में लगभग दो percent कम: वह trend जो numbers की line में नहीं दिखता था।"
+      ]
+    },
+    {
+      "id": "anim-lineplot",
+      "prefix": "anim-lineplot-",
+      "lang": "kn",
+      "tts": [
+        "ಒಂದೇ length ನ ಎರಡು lists: stability study ಯ months, ಮತ್ತು ಪ್ರತಿಯೊಂದರಲ್ಲಿ measure ಆದ assay.",
+        "ಮೊದಲ step. plot ಮೊದಲ x ಅನ್ನು ಮೊದಲ y ಜೊತೆ, ಎರಡನೆಯದನ್ನು ಎರಡನೆಯದರ ಜೊತೆ, ಹೀಗೆ ಜೋಡಿಸುತ್ತೆ.",
+        "ಎರಡನೇ step. ಪ್ರತಿ ಜೋಡಿ ಒಂದು point ಆಗುತ್ತೆ: x value ವರೆಗೆ ಅಡ್ಡ, y value ವರೆಗೆ ಮೇಲೆ.",
+        "ಮೂರನೇ step. Points lists ನ ಕ್ರಮದಲ್ಲಿ ನೇರ lines ಇಂದ ಜೋಡಿಸಲ್ಪಡುತ್ತವೆ.",
+        "Line ನಿಧಾನವಾಗಿ ಕೆಳಗೆ ಇಳಿಯುತ್ತೆ. ಒಂದು ವರ್ಷದಲ್ಲಿ ಸುಮಾರು ಎರಡು percent ಕಡಿಮೆ: numbers ಸಾಲಿನಲ್ಲಿ ಕಾಣದಿದ್ದ trend."
+      ],
+      "display": [
+        "ಒಂದೇ length ನ ಎರಡು lists: stability study ಯ months, ಮತ್ತು ಪ್ರತಿಯೊಂದರಲ್ಲಿ measure ಆದ assay.",
+        "ಮೊದಲ step. plot ಮೊದಲ x ಅನ್ನು ಮೊದಲ y ಜೊತೆ, ಎರಡನೆಯದನ್ನು ಎರಡನೆಯದರ ಜೊತೆ, ಹೀಗೆ ಜೋಡಿಸುತ್ತೆ.",
+        "ಎರಡನೇ step. ಪ್ರತಿ ಜೋಡಿ ಒಂದು point ಆಗುತ್ತೆ: x value ವರೆಗೆ ಅಡ್ಡ, y value ವರೆಗೆ ಮೇಲೆ.",
+        "ಮೂರನೇ step. Points lists ನ ಕ್ರಮದಲ್ಲಿ ನೇರ lines ಇಂದ ಜೋಡಿಸಲ್ಪಡುತ್ತವೆ.",
+        "Line ನಿಧಾನವಾಗಿ ಕೆಳಗೆ ಇಳಿಯುತ್ತೆ. ಒಂದು ವರ್ಷದಲ್ಲಿ ಸುಮಾರು ಎರಡು percent ಕಡಿಮೆ: numbers ಸಾಲಿನಲ್ಲಿ ಕಾಣದಿದ್ದ trend."
+      ]
+    }
+  ]
+}

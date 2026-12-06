@@ -810,6 +810,32 @@ G = {
             "hi": "Values को क्रम में रखता है, सबसे छोटी पहले; ascending=False सबसे बड़ी पहले रखता है।",
             "kn": "Values ಅನ್ನು ಕ್ರಮದಲ್ಲಿ ಇಡುತ್ತೆ, ಚಿಕ್ಕದು ಮೊದಲು; ascending=False ದೊಡ್ಡದನ್ನು ಮೊದಲು ಇಡುತ್ತೆ."}),
     ],
+    "5-1": [
+        ("Matplotlib", {
+            "en": "The Python library for drawing charts. Its pyplot module is imported as plt.",
+            "hi": "Charts बनाने की Python library। इसका pyplot module plt नाम से import होता है।",
+            "kn": "Charts ಬರೆಯುವ Python library. ಇದರ pyplot module ಅನ್ನು plt ಎಂದು import ಮಾಡುತ್ತಾರೆ."}),
+        ("Line plot", {
+            "en": "A chart that puts a point at each (x, y) pair and joins the points in order, to show a trend.",
+            "hi": "Chart जो हर (x, y) जोड़ी पर एक point रखता है और points को क्रम से जोड़ता है, trend दिखाने के लिए।",
+            "kn": "ಪ್ರತಿ (x, y) ಜೋಡಿಗೆ ಒಂದು point ಇಟ್ಟು, points ಅನ್ನು ಕ್ರಮವಾಗಿ ಜೋಡಿಸುವ chart, trend ತೋರಿಸಲು."}),
+        ("plt.plot()", {
+            "en": "Draws a line plot: plt.plot(x, y), with x and y of the same length.",
+            "hi": "Line plot बनाता है: plt.plot(x, y), x और y की length बराबर।",
+            "kn": "Line plot ಬರೆಯುತ್ತೆ: plt.plot(x, y), x ಮತ್ತು y ಒಂದೇ length."}),
+        ("Marker", {
+            "en": "The symbol drawn at each measured point, set with marker=, e.g. \"o\" for a circle.",
+            "hi": "हर measured point पर बना symbol, marker= से, जैसे circle के लिए \"o\"।",
+            "kn": "ಪ್ರತಿ measured point ನಲ್ಲಿ ಬರೆಯುವ symbol, marker= ಮೂಲಕ, ಉದಾ. circle ಗೆ \"o\"."}),
+        ("Legend", {
+            "en": "The key that says which line is which. Give each line a label=, then call plt.legend().",
+            "hi": "Key जो बताती है कौन-सी line कौन-सी है। हर line को label= दें, फिर plt.legend()।",
+            "kn": "ಯಾವ line ಯಾವುದು ಎಂದು ಹೇಳುವ key. ಪ್ರತಿ line ಗೆ label= ಕೊಟ್ಟು, plt.legend() ಕರೆಯಿರಿ."}),
+        ("plt.axhline()", {
+            "en": "Draws a horizontal line across the chart at a y value, used to show a limit.",
+            "hi": "किसी y value पर chart के आर-पार horizontal line, limit दिखाने के लिए।",
+            "kn": "ಒಂದು y value ನಲ್ಲಿ chart ಅಡ್ಡಲಾಗಿ horizontal line, limit ತೋರಿಸಲು."}),
+    ],
 }
 
 

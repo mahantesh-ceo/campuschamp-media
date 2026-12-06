@@ -1,0 +1,354 @@
+{
+  "hook": {
+    "title": "Numbers ಅಲ್ಲ, trend ನೋಡಿ",
+    "md": "Stability study ಒಂದೇ batch ಅನ್ನು ಮತ್ತೆ ಮತ್ತೆ test ಮಾಡುತ್ತೆ: 0, 3, 6, 9 ಮತ್ತು 12 ತಿಂಗಳಲ್ಲಿ. ಇವು assay results: 100.1, 99.6, 99.0, 98.7, 98.1.\n\nDrug ನ potency ಕಡಿಮೆಯಾಗುತ್ತಿದೆಯೇ? ನಿಧಾನವಾಗಿಯೇ, ವೇಗವಾಗಿಯೇ? 24 ತಿಂಗಳಲ್ಲೂ 95% ಗಿಂತ ಮೇಲೆ ಇರುತ್ತದೆಯೇ? ಸಾಲಾಗಿ ಐದು numbers ನಿಮ್ಮನ್ನು ಲೆಕ್ಕ ಹಾಕುವಂತೆ ಮಾಡುತ್ತವೆ. **Line plot** ಅದನ್ನು ಒಂದೇ ನೋಟದಲ್ಲಿ ತೋರಿಸುತ್ತೆ: ಪ್ರತಿ test ಗೆ ಒಂದು point, ಸಮಯದ ಕ್ರಮದಲ್ಲಿ ಜೋಡಿಸಿದ್ದು, ಮತ್ತು line ನ slope ತಾನೇ ಉತ್ತರ.\n\nಈ unit **Matplotlib** ಬಳಸುತ್ತೆ, ಬಹುತೇಕ ಪ್ರತಿ Python chart ಕಟ್ಟಿರುವ library. ಇದು Champ Lab ನಲ್ಲಿ ಓಡುತ್ತೆ: program run ಮಾಡಿ, chart ಅದರ output ಕೆಳಗೆ ಬರುತ್ತೆ. ಈ lesson ನಲ್ಲಿ ನೀವು stability data ಮತ್ತು temperature logs ನ line plots ಬರೆಯುತ್ತೀರಿ — QA department ಪ್ರತಿ ವಾರ ನೋಡುವ charts."
+  },
+  "learn": [
+    "**plt.plot(x, y)** ಇಂದ line plot ಬರೆಯುವುದು ಮತ್ತು **plt.show()** ಇಂದ ತೋರಿಸುವುದು ಹೇಗೆ",
+    "Line ನ look ಬದಲಿಸುವುದು ಹೇಗೆ: **marker**, **color** ಮತ್ತು **linestyle**, ಮತ್ತು **plt.xlabel()** ಹಾಗೂ **plt.ylabel()** ಇಂದ axes ಗೆ ಹೆಸರು ಕೊಡುವುದು",
+    "ಒಂದು chart ಮೇಲೆ ಎರಡು lines ಇಡುವುದು ಮತ್ತು **label=** ಹಾಗೂ **plt.legend()** ಇಂದ ಅವನ್ನು ಗುರುತಿಸುವುದು ಹೇಗೆ",
+    "**plt.axhline()** ಇಂದ limit line ಬರೆಯುವುದು, ಮತ್ತು pandas table ನ columns ಅನ್ನು plot ಮಾಡುವುದು ಹೇಗೆ"
+  ],
+  "explanation": [
+    {
+      "heading": "ನಿಮ್ಮ ಮೊದಲ line plot: plt.plot(x, y)",
+      "md": "Matplotlib ನ drawing commands ಅದರ `pyplot` module ನಲ್ಲಿವೆ. ಎಲ್ಲರೂ ಅದನ್ನು `plt` ಅನ್ನುವ ಚಿಕ್ಕ ಹೆಸರಿನಲ್ಲಿ import ಮಾಡುತ್ತಾರೆ.\n\n```python\nimport matplotlib.pyplot as plt\n\n# Assay (%) of one batch in a stability study, tested every 3 months\nmonths = [0, 3, 6, 9, 12]\nassay = [100.1, 99.6, 99.0, 98.7, 98.1]\n\nplt.plot(months, assay)\nplt.show()\n\nprint(\"Points plotted:\", len(months))\n```\n```\nPoints plotted: 5\n```\n![Month ಎದುರು assay ನ line plot: ಐದು points ಒಂದು line ಇಂದ ಜೋಡಿಸಿದ್ದು, 100.1 ಇಂದ 98.1 ಕ್ಕೆ ಇಳಿಯುತ್ತಾ](media/bp101t/5-1/charts/s1.png)\n\n`plt.plot(months, assay)` ಒಂದೇ length ನ ಎರಡು lists ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ. ಮೊದಲನೆಯದು **x** values, ಕೆಳಭಾಗದಲ್ಲಿ; ಎರಡನೆಯದು **y** values, ಪಕ್ಕದಲ್ಲಿ ಮೇಲಕ್ಕೆ. Point by point: month 0 ಜೊತೆ 100.1, month 3 ಜೊತೆ 99.6, ಹೀಗೆ. Matplotlib ಪ್ರತಿ ಜೋಡಿಗೆ ಒಂದು point ಇಟ್ಟು, lists ನ ಕ್ರಮದಲ್ಲಿ ನೇರ lines ಇಂದ ಜೋಡಿಸುತ್ತೆ.\n\n`plt.show()` chart ಮುಗಿಯಿತು ಎಂದು ಹೇಳುತ್ತೆ. Computer ನಲ್ಲಿ ಇದು window ತೆರೆಯುತ್ತೆ; Champ Lab ನಲ್ಲಿ chart output ಕೆಳಗೆ ಬರುತ್ತೆ. `print` ಎಂದಿನಂತೆ ಓಡುತ್ತೆ.\n\nLine ಒಂದು ವರ್ಷದಲ್ಲಿ ಸುಮಾರು 2% ಇಳಿಯುತ್ತೆ. ಈಗ y axis ಓದಿ: ಅದು 98 ಇಂದ 100 ರವರೆಗೆ ಮಾತ್ರ. Matplotlib data ಮೇಲೆ zoom ಮಾಡುತ್ತೆ, ಹಾಗಾಗಿ ಸಣ್ಣ 2% ಇಳಿತ ಪೂರ್ತಿ ಎತ್ತರ ತುಂಬಿ ಕಡಿದಾಗಿ ಕಾಣುತ್ತೆ. ಯಾವಾಗಲೂ axes ಮೇಲಿನ numbers ಓದಿ, ಕೇವಲ shape ಅಲ್ಲ; lesson 5.7 ಇದಕ್ಕೆ ಮತ್ತೆ ಬರುತ್ತೆ.",
+      "callout": {
+        "title": "Line plot",
+        "md": "**Line plot** ಒಂದು quantity ಇನ್ನೊಂದರ ಜೊತೆ ಹೇಗೆ ಬದಲಾಗುತ್ತೆ ಎಂದು ತೋರಿಸುತ್ತೆ — ಸಾಮಾನ್ಯವಾಗಿ ಸಮಯದ ಜೊತೆ. ಪ್ರತಿ (x, y) ಜೋಡಿ ಒಂದು point, ಮತ್ತು points ಕ್ರಮವಾಗಿ ಜೋಡಿಸಲ್ಪಡುತ್ತವೆ. `plt.plot(x, y)` ಇದನ್ನು ಬರೆಯುತ್ತೆ; `x` ಮತ್ತು `y` ನಲ್ಲಿ values ಸಂಖ್ಯೆ ಸಮವಾಗಿರಬೇಕು."
+      }
+    },
+    {
+      "heading": "Markers, colour, line style ಮತ್ತು labels",
+      "md": "ಸಾದಾ line ನಿಜವಾದ measurements ಎಲ್ಲಿವೆ ಎಂದು ಮರೆಮಾಡುತ್ತೆ. Keyword arguments line ನ look ಬದಲಿಸುತ್ತವೆ, ಮತ್ತು ಇನ್ನೂ ಮೂರು lines chart ಗೆ ಹೆಸರು ಕೊಡುತ್ತವೆ.\n\n```python\nimport matplotlib.pyplot as plt\n\n# Assay (%) of one batch in a stability study, tested every 3 months\nmonths = [0, 3, 6, 9, 12]\nassay = [100.1, 99.6, 99.0, 98.7, 98.1]\n\nplt.plot(months, assay, marker=\"o\", color=\"green\", linestyle=\"--\")\nplt.xlabel(\"Month\")\nplt.ylabel(\"Assay (%)\")\nplt.title(\"Stability at 25 °C / 60% RH\")\nplt.show()\n\nprint(\"Lowest assay:\", min(assay))\n```\n```\nLowest assay: 98.1\n```\n![ಅದೇ line, ಹಸಿರು ಮತ್ತು dashed, ಪ್ರತಿ point ನಲ್ಲಿ circle, axis labels ಮತ್ತು title ಜೊತೆ](media/bp101t/5-1/charts/s2.png)\n\n- `marker=\"o\"` ಪ್ರತಿ measured point ಮೇಲೆ circle ಇಡುತ್ತೆ. ಇತರೆ: `\"s\"` square, `\"^\"` triangle, `\"x\"` cross.\n- `color=\"green\"` ಬಣ್ಣ ನಿರ್ಧರಿಸುತ್ತೆ: `\"red\"`, `\"blue\"`, `\"black\"`, `\"orange\"`...\n- `linestyle=\"--\"` ಅದನ್ನು dashed ಮಾಡುತ್ತೆ. `\"-\"` solid (default), `\":\"` dotted, `\"-.\"` dash-dot.\n\n`plt.xlabel()` ಮತ್ತು `plt.ylabel()` axes ಗೆ units ಜೊತೆ ಹೆಸರು ಕೊಡುತ್ತವೆ, ಮತ್ತು `plt.title()` chart ಗೆ. Lesson 5.3 labels, titles ಮತ್ತು legends ಅನ್ನು ವಿವರವಾಗಿ ಕಲಿಸುತ್ತೆ; ಇನ್ನು ಮುಂದೆ ಈ course ನ ಪ್ರತಿ chart ನಲ್ಲಿ axis labels ಇರುತ್ತವೆ.",
+      "callout": {
+        "title": "ನಿಜವಾದ points ಗುರುತಿಸಿ",
+        "md": "Points measurements ಆಗಿದ್ದಾಗ marker ಬಳಸಿ. ಎರಡು tests ನಡುವಿನ ನೇರ line ನಡುವೆ ಏನಾಯಿತು ಎಂಬ ಊಹೆ ಮಾತ್ರ; markers ಯಾವ values ನಿಜವಾಗಿ measure ಆದವು ಎಂದು ತೋರಿಸುತ್ತವೆ."
+      }
+    },
+    {
+      "heading": "ಒಂದು chart ಮೇಲೆ ಎರಡು lines: label= ಮತ್ತು plt.legend()",
+      "md": "`plt.show()` ಗಿಂತ ಮೊದಲಿನ ಪ್ರತಿ `plt.plot()` **ಅದೇ** chart ಗೆ ಇನ್ನೊಂದು line ಸೇರಿಸುತ್ತೆ. Accelerated study product ಅನ್ನು 40 °C ನಲ್ಲಿ ಇಡುತ್ತೆ, ಎರಡು ವರ್ಷದಲ್ಲಿ ಏನಾಗಬಹುದು ಎಂದು ಆರು ತಿಂಗಳಲ್ಲಿ ನೋಡಲು.\n\n```python\nimport matplotlib.pyplot as plt\n\n# The same product stored at 25 °C and, in the accelerated study, at 40 °C\nmonths = [0, 1, 2, 3, 6]\na25 = [100.1, 99.9, 99.8, 99.6, 99.2]\na40 = [100.1, 99.0, 98.1, 97.2, 94.6]\n\nplt.plot(months, a25, marker=\"o\", label=\"25 °C / 60% RH\")\nplt.plot(months, a40, marker=\"s\", label=\"40 °C / 75% RH\")\nplt.xlabel(\"Month\")\nplt.ylabel(\"Assay (%)\")\nplt.legend()\nplt.show()\n\nprint(\"Drop at 25 °C:\", round(a25[0] - a25[-1], 1))\nprint(\"Drop at 40 °C:\", round(a40[0] - a40[-1], 1))\n```\n```\nDrop at 25 °C: 0.9\nDrop at 40 °C: 5.5\n```\n![Legend ಜೊತೆ ಎರಡು lines: 25 °C line ಸುಮಾರು 100% ನಲ್ಲಿ ಇರುತ್ತೆ, 40 °C line 94.6 ಕ್ಕೆ ಇಳಿಯುತ್ತೆ](media/bp101t/5-1/charts/s3.png)\n\nMatplotlib ಪ್ರತಿ line ಗೆ ತಾನಾಗಿಯೇ ಬೇರೆ ಬಣ್ಣ ಕೊಡುತ್ತೆ. `label=` ಪ್ರತಿ line ಗೆ ಹೆಸರು ಕೊಡುತ್ತೆ, ಮತ್ತು `plt.legend()` ಹೆಸರುಗಳನ್ನು ಬಣ್ಣಗಳಿಗೆ ಹೊಂದಿಸುವ box ಬರೆಯುತ್ತೆ. Legend ಇಲ್ಲದೆ ಯಾವ line ಯಾವುದು ಎಂದು ಯಾರಿಗೂ ಗೊತ್ತಾಗುವುದಿಲ್ಲ.\n\nChart ಹೋಲಿಕೆಯನ್ನು ತಕ್ಷಣ ತೋರಿಸುತ್ತೆ: 25 °C ನಲ್ಲಿ line ಬಹುತೇಕ ಸಮತಟ್ಟು, 0.9% ಇಳಿತ. 40 °C ನಲ್ಲಿ ಅದು ಕಡಿದಾಗಿ ಇಳಿಯುತ್ತೆ, ಆರು ತಿಂಗಳಲ್ಲಿ 5.5%. ಬಿಸಿ degradation ಅನ್ನು ವೇಗಗೊಳಿಸುತ್ತೆ, ಅದಕ್ಕೇ ಪ್ರತಿ label ಮೇಲೆ storage conditions ಮುದ್ರಿಸಿರುತ್ತಾರೆ.",
+      "callout": {
+        "title": "Legend",
+        "md": "**Legend** ಯಾವ line ಯಾವುದು ಎಂದು ಹೇಳುವ key. ಪ್ರತಿ `plt.plot()` ಗೆ `label=\"...\"` ಕೊಡಿ, ನಂತರ `plt.show()` ಗಿಂತ ಮೊದಲು ಒಮ್ಮೆ `plt.legend()` ಕರೆಯಿರಿ."
+      }
+    },
+    {
+      "heading": "Limit line: plt.axhline()",
+      "md": "QC chart ಅನ್ನು limit ಎದುರು ಓದಲಾಗುತ್ತೆ. `plt.axhline(y)` ಆ y value ನಲ್ಲಿ ಪೂರ್ತಿ chart ಅಡ್ಡಲಾಗಿ horizontal line ಬರೆಯುತ್ತೆ.\n\n```python\nimport matplotlib.pyplot as plt\n\n# The same product stored at 25 °C and, in the accelerated study, at 40 °C\nmonths = [0, 1, 2, 3, 6]\na25 = [100.1, 99.9, 99.8, 99.6, 99.2]\na40 = [100.1, 99.0, 98.1, 97.2, 94.6]\n\nplt.plot(months, a40, marker=\"o\")\nplt.axhline(95, color=\"red\", linestyle=\"--\")\nplt.xlabel(\"Month\")\nplt.ylabel(\"Assay (%)\")\nplt.show()\n\nfor i in range(len(months)):\n    if a40[i] < 95:\n        print(\"Month\", months[i], \"is below 95%:\", a40[i])\n```\n```\nMonth 6 is below 95%: 94.6\n```\n![95% ನಲ್ಲಿ ಕೆಂಪು dashed line ಜೊತೆ 40 °C line; ಕೊನೆಯ point, month 6, ಅದರ ಕೆಳಗಿದೆ](media/bp101t/5-1/charts/s4.png)\n\nಕೆಂಪು dashed line 95% assay limit. ಅದರ ಕೆಳಗಿನ ಯಾವುದೇ point specification ಇಂದ ಹೊರಗೆ, ಮತ್ತು ಕಣ್ಣು ಅದನ್ನು ತಕ್ಷಣ ಹಿಡಿಯುತ್ತೆ: month 6. Loop ಅದೇ point ಅನ್ನು numbers ನಲ್ಲಿ ಹುಡುಕುತ್ತೆ, ಹಾಗಾಗಿ chart ಮತ್ತು printed report ಒಂದೇ ಮಾತು ಹೇಳುತ್ತವೆ.\n\n`plt.axvline(x)` ಇದರ ಜೋಡಿ: vertical line, ಉದಾ. process ಬದಲಾದ ದಿನ ಗುರುತಿಸಲು.",
+      "callout": {
+        "title": "Chart ಅನ್ನು ಎಂದೂ ಅಚ್ಚುಕಟ್ಟು ಮಾಡಬೇಡಿ",
+        "md": "ಒಂದು point limit ಗಿಂತ ಕೆಳಗಿದ್ದರೆ, ಅದು chart ಮೇಲೆ ಉಳಿಯುತ್ತೆ. Chart ಅಚ್ಚುಕಟ್ಟಾಗಿ ಕಾಣಲು ಅದನ್ನು delete ಮಾಡುವುದು, ಬದಲಿಸುವುದು ಅಥವಾ ಬಿಡುವುದು data falsification. QC record ನ chart ಪ್ರತಿ measured result ತೋರಿಸಬೇಕು."
+      }
+    },
+    {
+      "heading": "Table ನ columns plot ಮಾಡುವುದು",
+      "md": "ನಿಜವಾದ results files ನಲ್ಲಿ ಬರುತ್ತವೆ. `plt.plot()` ನಲ್ಲಿ pandas column ಥೇಟ್ list ತರಹ ಕೆಲಸ ಮಾಡುತ್ತೆ.\n\n```python\nimport pandas as pd\nimport matplotlib.pyplot as plt\n\n# The 40 °C results, as the lab saved them\ndata = \"\"\"month,assay\n0,100.1\n1,99.0\n2,98.1\n3,97.2\n6,94.6\n\"\"\"\nwith open(\"stability_40.csv\", \"w\") as f:\n    f.write(data)\n\nstab = pd.read_csv(\"stability_40.csv\")\nplt.plot(stab[\"month\"], stab[\"assay\"], marker=\"o\")\nplt.xlabel(\"Month\")\nplt.ylabel(\"Assay (%)\")\nplt.show()\n\nprint(\"Rows:\", len(stab))\nprint(\"Lowest:\", stab[\"assay\"].min())\n```\n```\nRows: 5\nLowest: 94.6\n```\n![Table ನ month column ಎದುರು assay column ನ line plot](media/bp101t/5-1/charts/s5.png)\n\n`stab[\"month\"]` x ಮತ್ತು `stab[\"assay\"]` y. ಕೆಳಗಿನ axis ನೋಡಿ: months 3 ಇಂದ 6 ಕ್ಕೆ 0 ಇಂದ 1 ರ ಎರಡರಷ್ಟು ಜಾಗ, ಯಾಕೆಂದರೆ Matplotlib ಪ್ರತಿ point ಅನ್ನು ಅದರ ನಿಜವಾದ x value ನಲ್ಲಿ ಇಡುತ್ತೆ. ಅದಕ್ಕೇ x ಯಾವಾಗಲೂ ಕೊಡಲಾಗುತ್ತೆ. ಕೇವಲ `plt.plot(stab[\"assay\"])` ಇಂದ Matplotlib points ಗೆ 0, 1, 2, 3, 4 number ಕೊಟ್ಟು month 6 ಅನ್ನು month 4 ತರಹ ಬರೆಯುತ್ತಿತ್ತು.",
+      "callout": {
+        "title": "x ಯಾವಾಗಲೂ ಕೊಡಿ",
+        "md": "ಒಂಟಿ `plt.plot(y)` x ಗೆ 0, 1, 2 ... ಬಳಸುತ್ತೆ. Measurements ಸಮ ಅಂತರದಲ್ಲಿದ್ದು 0 ಇಂದ ಶುರುವಾದಾಗ ಮಾತ್ರ ಅದು ಸರಿ. ನಿಜವಾದ times ಕೊಡಿ: `plt.plot(times, values)`."
+      }
+    }
+  ],
+  "walkthrough": {
+    "intro": "Vaccine fridge 2 ಮತ್ತು 8 °C ನಡುವೆ ಇರಬೇಕು. ಈ program ಒಂದು ದಿನದ readings ಅನ್ನು ಎರಡೂ limits ಜೊತೆ plot ಮಾಡುತ್ತೆ, ಮತ್ತು ಅವುಗಳ ಹೊರಗಿನ ಪ್ರತಿ reading ಪಟ್ಟಿ ಮಾಡುತ್ತೆ.",
+    "plot": {
+      "alt": "24 ಗಂಟೆಗಳ fridge temperature, 2 ಮತ್ತು 8 °C ನಲ್ಲಿ ಕೆಂಪು dashed lines; hour 12 ರ reading, 9.4, ಮೇಲಿನ line ಗಿಂತ ಮೇಲಿದೆ"
+    },
+    "keyTerms": [
+      {
+        "meaning": "Matplotlib ನ plotting commands, plt ಅನ್ನುವ ಚಿಕ್ಕ ಹೆಸರಿನಲ್ಲಿ."
+      },
+      {
+        "meaning": "ಪ್ರತಿ (x, y) ಜೋಡಿಗೆ ಒಂದು point, ಕ್ರಮವಾಗಿ lines ಇಂದ ಜೋಡಿಸಿದ್ದು."
+      },
+      {
+        "meaning": "Points ಮೇಲೆ circles, line ನ ಬಣ್ಣ, dashed line."
+      },
+      {
+        "meaning": "y = 8 ರಲ್ಲಿ chart ಅಡ್ಡಲಾಗಿ horizontal line: ಒಂದು limit."
+      },
+      {
+        "meaning": "Axes ಮತ್ತು chart ನ ಹೆಸರುಗಳು."
+      },
+      {
+        "meaning": "Chart ಮುಗಿಯಿತು: ತೋರಿಸು."
+      }
+    ],
+    "steps": [
+      {
+        "say": "ಈ program vaccine fridge ನ temperature log ನ ಒಂದು ದಿನವನ್ನು, ಅದರ limits ಜೊತೆ, chart ಮೇಲೆ ಬರೆಯುತ್ತೆ."
+      },
+      {
+        "say": "Matplotlib ನ plotting module ಅನ್ನು p l t ಅನ್ನುವ ಚಿಕ್ಕ ಹೆಸರಿನಲ್ಲಿ import ಮಾಡಲಾಗುತ್ತೆ. Pandas file ಓದುತ್ತೆ."
+      },
+      {
+        "say": "ಹನ್ನೆರಡು readings, ಪ್ರತಿ ಎರಡು ಗಂಟೆಗೆ ಒಂದು. ಹತ್ತೊಂಬತ್ತರಿಂದ ಇಪ್ಪತ್ತೆರಡರವರೆಗಿನ lines ಅವನ್ನು save ಮಾಡಿ log ಗೆ ಓದುತ್ತವೆ."
+      },
+      {
+        "say": "plot hour ಅನ್ನು x ಆಗಿ ಮತ್ತು temperature ಅನ್ನು y ಆಗಿ ತೆಗೆದುಕೊಂಡು, ಪ್ರತಿ reading ಮೇಲೆ circle ಇಡುತ್ತೆ."
+      },
+      {
+        "say": "Chart ಅಡ್ಡಲಾಗಿ ಎರಡು ಕೆಂಪು dashed lines: ಮೇಲಿನ limit, ಎಂಟು degree, ಮತ್ತು ಕೆಳಗಿನ limit, ಎರಡು."
+      },
+      {
+        "say": "Units ಜೊತೆ axis labels, ಮತ್ತು ಒಂದು title."
+      },
+      {
+        "say": "show chart ಮುಗಿಸುತ್ತೆ. ಅದನ್ನು ನೋಡಿ: ಒಂದು point, hour ಹನ್ನೆರಡರಲ್ಲಿ, ಕೆಂಪು line ಗಿಂತ ಮೇಲಿದೆ. ಬಹುಶಃ ಬಾಗಿಲು ತೆರೆದೇ ಇತ್ತು."
+      },
+      {
+        "say": "ಒಂದು mask, lesson 4.5 ರ ಹಾಗೆ, ಎಂಟಕ್ಕಿಂತ ಮೇಲಿನ rows ಇಟ್ಟುಕೊಳ್ಳುತ್ತೆ. Chart problem ತೋರಿಸಿತು; table ನಿಖರ record ಕೊಡುತ್ತೆ."
+      },
+      {
+        "say": "ಹನ್ನೆರಡು readings."
+      },
+      {
+        "say": "ಅವುಗಳಲ್ಲಿ ಒಂದು ಎಂಟು degree ಗಿಂತ ಮೇಲೆ."
+      },
+      {
+        "say": "Hour ಹನ್ನೆರಡು, ಒಂಬತ್ತು point ನಾಲ್ಕು degree. ಈ excursion measure ಆದಂತೆಯೇ report ಗೆ ಹೋಗುತ್ತೆ."
+      }
+    ]
+  },
+  "errors": {
+    "intro": "ನಿಮ್ಮ ಮೊದಲ charts ನಲ್ಲಿ ಸಿಗುವ ಎರಡು errors. ಎರಡೂ plt.plot() ಒಳಗಿಂದ ಬರುವ ValueErrors.",
+    "examples": [
+      {
+        "title": "x ಮತ್ತು y ನ length ಬೇರೆ",
+        "md": "ಐದು months ಗೆ ಕೇವಲ ನಾಲ್ಕು assay values. ಪ್ರತಿ x ಗೆ ಅದರ y ಬೇಕು. Shapes (5,) ಮತ್ತು (4,) ಎರಡು lengths; `len(months)` ಮತ್ತು `len(assay)` ಇಂದ check ಮಾಡಿ, ಕಾಣೆಯಾದ result ಹುಡುಕಿ."
+      },
+      {
+        "title": "Matplotlib ಗೆ ಗೊತ್ತಿಲ್ಲದ colour name",
+        "md": "Spelling ತಪ್ಪು: `\"green\"`. Colour names, marker codes ಮತ್ತು line styles ನಿಗದಿತ ಪದಗಳು. ತಪ್ಪು marker ಕೂಡ ಇದೇ ತರಹದ error ಕೊಡುತ್ತೆ: `marker=\"circle\"` ಇಂದ `Unrecognized marker style 'circle'`; circle `\"o\"`."
+      }
+    ]
+  },
+  "mistakes": [
+    {
+      "mistake": "ಕೇವಲ y plot ಮಾಡುವುದು: `plt.plot(assay)`",
+      "see": "Error ಇಲ್ಲ, ಆದರೆ x axis ನಿಜವಾದ months 0, 3, 6, 9, 12 ಬದಲು 0, 1, 2, 3, 4",
+      "fix": "ಯಾವಾಗಲೂ x values ಮೊದಲು ಕೊಡಿ: `plt.plot(months, assay)`."
+    },
+    {
+      "mistake": "Import ಮರೆಯುವುದು",
+      "see": "`NameError: name 'plt' is not defined`",
+      "fix": "ಪ್ರತಿ chart program ಅನ್ನು `import matplotlib.pyplot as plt` ಇಂದ ಶುರು ಮಾಡಿ."
+    },
+    {
+      "mistake": "Lines ಗೆ `label=` ಕೊಟ್ಟು `plt.legend()` ಇಲ್ಲದಿರುವುದು",
+      "see": "Error ಇಲ್ಲ, ಆದರೆ ಎರಡು ಬಣ್ಣದ lines ಮತ್ತು ಗುರುತಿಸಲು ದಾರಿಯಿಲ್ಲ",
+      "fix": "`plt.plot()` lines ನಂತರ ಮತ್ತು `plt.show()` ಗಿಂತ ಮೊದಲು ಒಮ್ಮೆ `plt.legend()` ಕರೆಯಿರಿ."
+    },
+    {
+      "mistake": "Chart ಅಚ್ಚುಕಟ್ಟಾಗಿ ಕಾಣಲು limit ಹೊರಗಿನ reading ಬಿಡುವುದು",
+      "see": "Excursion ಮರೆಮಾಡುವ ಅಚ್ಚುಕಟ್ಟು chart. QC record ನಲ್ಲಿ ಇದು data falsification",
+      "fix": "ಪ್ರತಿ measured value plot ಮಾಡಿ, `plt.axhline()` ಇಂದ limit ಬರೆಯಿರಿ, ಮತ್ತು ಹೊರಗೆ ಬಿದ್ದದ್ದನ್ನು report ಮಾಡಿ."
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Compression run ನಲ್ಲಿ hardness",
+      "md": "`samples` (x) ಎದುರು `hardness` (y) ನ **line plot** ಬರೆಯಿರಿ. ನಂತರ samples ಸಂಖ್ಯೆ ಮತ್ತು ಕೊನೆಯ hardness print ಮಾಡಿ. Chart ಬರಬೇಕು, ಮತ್ತು output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "ಮೊದಲು x, ನಂತರ y: plt.plot(samples, hardness), ನಂತರ plt.show().",
+        "len(samples) ಎಣಿಕೆ ಕೊಡುತ್ತೆ; hardness[-1] ಕೊನೆಯ value."
+      ],
+      "solutionNote": "Run ಉದ್ದಕ್ಕೂ hardness 7.4 ಇಂದ 6.3 kN ಗೆ ನಿಧಾನವಾಗಿ ಇಳಿಯುತ್ತೆ. ಅಂತಹ steady trend table ನಲ್ಲಿ ಸುಲಭವಾಗಿ ತಪ್ಪಿಹೋಗುತ್ತೆ, chart ಮೇಲೆ ಸ್ಪಷ್ಟ: ಮುಂದಿನ run ಗೆ ಮೊದಲು press check ಮಾಡಬೇಕಾದ್ದು."
+    },
+    {
+      "title": "Markers ಜೊತೆ drying curve",
+      "md": "`minutes` ಎದುರು `moisture` ಅನ್ನು **circle markers** ಮತ್ತು **dashed line** ಜೊತೆ plot ಮಾಡಿ, axes ಗೆ `Minutes` ಮತ್ತು `Moisture (%)` label ಕೊಡಿ. ನಂತರ final moisture print ಮಾಡಿ. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "plt.plot(minutes, moisture, marker=\"o\", linestyle=\"--\")",
+        "plt.xlabel(\"Minutes\") ಮತ್ತು plt.ylabel(\"Moisture (%)\"), ನಂತರ plt.show(). moisture[-1] final value."
+      ]
+    },
+    {
+      "title": "ಎರಡು drying temperatures",
+      "md": "**ಎರಡೂ** drying curves ಅನ್ನು ಒಂದು chart ಮೇಲೆ plot ಮಾಡಿ. ಅವಕ್ಕೆ `50 °C` ಮತ್ತು `60 °C` labels ಕೊಟ್ಟು **legend** ಸೇರಿಸಿ. ನಂತರ ಎರಡು final moisture values print ಮಾಡಿ. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "plt.show() ಗಿಂತ ಮೊದಲು ಎರಡು plt.plot() calls, ಪ್ರತಿಯೊಂದಕ್ಕೂ ತನ್ನದೇ label=\"...\".",
+        "plt.legend() key ಬರೆಯುತ್ತೆ. dry_50[-1] ಮತ್ತು dry_60[-1] final values."
+      ],
+      "solutionNote": "60 °C ನಲ್ಲಿ granules ಸುಮಾರು 30 minutes ನಲ್ಲಿ 2% moisture ತಲುಪುತ್ತವೆ; 50 °C ನಲ್ಲಿ ಸುಮಾರು 40. ವೇಗದ drying ಒಪ್ಪಬಹುದೇ ಎಂಬುದು drug 60 °C ನಲ್ಲಿ stable ಆಗಿದೆಯೇ ಎಂಬುದರ ಮೇಲೆ ನಿಂತಿದೆ."
+    },
+    {
+      "title": "Excursion ಹಿಡಿಯಿರಿ",
+      "md": "`hours` ಎದುರು `temp` ಅನ್ನು circle markers ಮತ್ತು `plt.axhline()` ಇಂದ ಬರೆದ **8 ರಲ್ಲಿ limit line** ಜೊತೆ plot ಮಾಡಿ. ನಂತರ loop ಇಂದ **8 ಕ್ಕಿಂತ ಮೇಲಿನ readings ಎಣಿಸಿ**. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "plt.axhline(8, color=\"red\", linestyle=\"--\") limit ಬರೆಯುತ್ತೆ.",
+        "count = 0 ಇಂದ ಶುರು ಮಾಡಿ; temp ನ ಪ್ರತಿ t ಗೆ, t > 8 ಆದರೆ 1 ಸೇರಿಸಿ. ನಂತರ print(\"Readings above 8:\", count)."
+      ],
+      "solutionNote": "ಸತತ ಎರಡು readings 8 °C ಗಿಂತ ಮೇಲೆ: shipment ಕನಿಷ್ಠ ನಾಲ್ಕು ಗಂಟೆ ಬಿಸಿಯಾಗಿತ್ತು. ಇದನ್ನು record ಆದಂತೆಯೇ QA ಗೆ report ಮಾಡಲಾಗುತ್ತೆ; vaccine ಇನ್ನೂ ಬಳಸಬಹುದೇ ಎಂಬುದು ಅದರ stability data ಇಂದ ನಿರ್ಧಾರವಾಗುತ್ತೆ, log edit ಮಾಡಿ ಎಂದೂ ಅಲ್ಲ."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "`plt.plot(months, assay)` ನಲ್ಲಿ `months` ಏನು ಕೊಡುತ್ತೆ?",
+      "why": "ಮೊದಲ list x ಮತ್ತು ಎರಡನೆಯದು y. ಪ್ರತಿ ಜೋಡಿ ಒಂದು point ಆಗುತ್ತೆ."
+    },
+    {
+      "q": "`plt.plot([0, 3, 6], [100.1, 99.6])` ಏನು ಮಾಡುತ್ತೆ?",
+      "why": "ಮೂರು x values ಗೆ ಎರಡು y values. ಪ್ರತಿ x ಗೆ ಅದರ y ಬೇಕು."
+    },
+    {
+      "q": "ಯಾವುದು points ಮೇಲೆ circles ಮತ್ತು dashed line ಬರೆಯುತ್ತೆ?",
+      "why": "marker point ನ symbol ನಿರ್ಧರಿಸುತ್ತೆ (\"o\" circle) ಮತ್ತು linestyle line (\"--\" dashed)."
+    },
+    {
+      "q": "ಎರಡು lines ಗೆ `label=` ಇದೆ, ಆದರೆ chart ಮೇಲೆ key ಇಲ್ಲ. ಏನು ಕಾಣೆಯಾಗಿದೆ?",
+      "why": "label= line ಗೆ ಹೆಸರು ಮಾತ್ರ ಕೊಡುತ್ತೆ; plt.legend() ಹೆಸರುಗಳನ್ನು ತೋರಿಸುವ key ಬರೆಯುತ್ತೆ."
+    },
+    {
+      "q": "`plt.axhline(95)` ಏನು ಬರೆಯುತ್ತೆ?",
+      "why": "axhline ಒಂದು y value ನಲ್ಲಿ horizontal line, limits ಗಾಗಿ. axvline vertical."
+    },
+    {
+      "q": "Fridge ನ 9.4 °C reading 8 °C limit ಗಿಂತ ಮೇಲಿದೆ. QC record ನ chart ಏನು ತೋರಿಸಬೇಕು?",
+      "why": "Record chart ಪ್ರತಿ measured value ತೋರಿಸಬೇಕು. Excursion ಮರೆಮಾಡುವುದು ಅಥವಾ ಬದಲಿಸುವುದು data falsification."
+    }
+  ],
+  "exam": {
+    "note": "Practice ಗಾಗಿ important questions. University ಯ ನಿಜವಾದ questions ಬೇರೆ ಇರಬಹುದು."
+  },
+  "mindmap": {
+    "label": "Lesson 5.1 · Line plots",
+    "children": [
+      {
+        "label": "plt.plot(x, y)",
+        "children": [
+          {
+            "label": "import matplotlib.pyplot as plt"
+          },
+          {
+            "label": "x ಮತ್ತು y ಒಂದೇ length"
+          },
+          {
+            "label": "plt.show()"
+          }
+        ]
+      },
+      {
+        "label": "Style",
+        "children": [
+          {
+            "label": "marker=\"o\""
+          },
+          {
+            "label": "color=\"green\""
+          },
+          {
+            "label": "linestyle=\"--\""
+          }
+        ]
+      },
+      {
+        "label": "Labels",
+        "children": [
+          {
+            "label": "xlabel / ylabel"
+          },
+          {
+            "label": "title"
+          },
+          {
+            "label": "Axes ಮೇಲೆ units"
+          }
+        ]
+      },
+      {
+        "label": "ಹಲವು lines",
+        "children": [
+          {
+            "label": "ಪ್ರತಿಯೊಂದಕ್ಕೆ plot()"
+          },
+          {
+            "label": "label=\"...\""
+          },
+          {
+            "label": "plt.legend()"
+          }
+        ]
+      },
+      {
+        "label": "Limits",
+        "children": [
+          {
+            "label": "plt.axhline(y)"
+          },
+          {
+            "label": "plt.axvline(x)"
+          },
+          {
+            "label": "ಯಾವ point ಅನ್ನೂ ಮರೆಮಾಡಬೇಡಿ"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "`import matplotlib.pyplot as plt`, ನಂತರ `plt.plot(x, y)` line plot ಬರೆಯುತ್ತೆ: ಪ್ರತಿ (x, y) ಜೋಡಿಗೆ ಒಂದು point, ಕ್ರಮವಾಗಿ ಜೋಡಿಸಿದ್ದು; `plt.show()` ಅದನ್ನು ತೋರಿಸುತ್ತೆ.",
+    "x ಮತ್ತು y ಒಂದೇ length ಇರಬೇಕು; ಯಾವಾಗಲೂ ನಿಜವಾದ x values ಕೊಡಿ, ಇಲ್ಲದಿದ್ದರೆ Matplotlib points ಗೆ 0, 1, 2 ... number ಕೊಡುತ್ತೆ.",
+    "`marker=\"o\"`, `color=\"green\"` ಮತ್ತು `linestyle=\"--\"` look ಬದಲಿಸುತ್ತವೆ; `plt.xlabel()`, `plt.ylabel()` ಮತ್ತು `plt.title()` axes ಮತ್ತು chart ಗೆ ಹೆಸರು ಕೊಡುತ್ತವೆ.",
+    "ಹಲವು `plt.plot()` calls ಒಂದು chart ಮೇಲೆ ಹಲವು lines ಬರೆಯುತ್ತವೆ; `label=` ಮತ್ತು `plt.legend()` ಯಾವುದು ಯಾವುದು ಎಂದು ಹೇಳುತ್ತವೆ.",
+    "`plt.axhline(y)` limit line ಬರೆಯುತ್ತೆ. QC chart ಪ್ರತಿ measured value ತೋರಿಸುತ್ತೆ, limit ಹೊರಗಿನವನ್ನೂ."
+  ],
+  "animations": [
+    {
+      "steps": [
+        {
+          "say": "ಒಂದೇ length ನ ಎರಡು lists: stability study ಯ months, ಮತ್ತು ಪ್ರತಿಯೊಂದರಲ್ಲಿ measure ಆದ assay."
+        },
+        {
+          "say": "ಮೊದಲ step. plot ಮೊದಲ x ಅನ್ನು ಮೊದಲ y ಜೊತೆ, ಎರಡನೆಯದನ್ನು ಎರಡನೆಯದರ ಜೊತೆ, ಹೀಗೆ ಜೋಡಿಸುತ್ತೆ."
+        },
+        {
+          "say": "ಎರಡನೇ step. ಪ್ರತಿ ಜೋಡಿ ಒಂದು point ಆಗುತ್ತೆ: x value ವರೆಗೆ ಅಡ್ಡ, y value ವರೆಗೆ ಮೇಲೆ."
+        },
+        {
+          "say": "ಮೂರನೇ step. Points lists ನ ಕ್ರಮದಲ್ಲಿ ನೇರ lines ಇಂದ ಜೋಡಿಸಲ್ಪಡುತ್ತವೆ."
+        },
+        {
+          "say": "Line ನಿಧಾನವಾಗಿ ಕೆಳಗೆ ಇಳಿಯುತ್ತೆ. ಒಂದು ವರ್ಷದಲ್ಲಿ ಸುಮಾರು ಎರಡು percent ಕಡಿಮೆ: numbers ಸಾಲಿನಲ್ಲಿ ಕಾಣದಿದ್ದ trend."
+        }
+      ]
+    }
+  ],
+  "translatedSections": [
+    "hook",
+    "learn",
+    "explanation",
+    "walkthrough",
+    "errors",
+    "mistakes",
+    "tasks",
+    "quiz",
+    "exam",
+    "mindmap",
+    "summary",
+    "animations",
+    "glossary"
+  ],
+  "glossary": [
+    {
+      "meaning": "Charts ಬರೆಯುವ Python library. ಇದರ pyplot module ಅನ್ನು plt ಎಂದು import ಮಾಡುತ್ತಾರೆ."
+    },
+    {
+      "meaning": "ಪ್ರತಿ (x, y) ಜೋಡಿಗೆ ಒಂದು point ಇಟ್ಟು, points ಅನ್ನು ಕ್ರಮವಾಗಿ ಜೋಡಿಸುವ chart, trend ತೋರಿಸಲು."
+    },
+    {
+      "meaning": "Line plot ಬರೆಯುತ್ತೆ: plt.plot(x, y), x ಮತ್ತು y ಒಂದೇ length."
+    },
+    {
+      "meaning": "ಪ್ರತಿ measured point ನಲ್ಲಿ ಬರೆಯುವ symbol, marker= ಮೂಲಕ, ಉದಾ. circle ಗೆ \"o\"."
+    },
+    {
+      "meaning": "ಯಾವ line ಯಾವುದು ಎಂದು ಹೇಳುವ key. ಪ್ರತಿ line ಗೆ label= ಕೊಟ್ಟು, plt.legend() ಕರೆಯಿರಿ."
+    },
+    {
+      "meaning": "ಒಂದು y value ನಲ್ಲಿ chart ಅಡ್ಡಲಾಗಿ horizontal line, limit ತೋರಿಸಲು."
+    }
+  ]
+}
