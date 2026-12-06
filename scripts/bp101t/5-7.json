@@ -1,0 +1,203 @@
+{
+  "course": "bp101t",
+  "lesson": "5-7",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "en",
+      "tts": [
+        "This program reads a stability study the way a quality reviewer would: three batches, a trend line for each, and the question of how long the product stays within its limit.",
+        "The test months, up to twenty four, as a NumPy array so we can do arithmetic on them.",
+        "A dictionary: each batch name maps to its list of assay results.",
+        "One colour per batch, so a batch's points and its trend line match.",
+        "Two months, zero and thirty six, the ends of each trend line. Thirty six is past the data, on purpose.",
+        "A starting value larger than any real answer, so the first batch replaces it.",
+        "np dot polyfit with degree one finds the best straight line through this batch's points: its slope, and where it starts at month zero.",
+        "Where that line meets the limit: ninety five minus the start, divided by the slope.",
+        "The trend line, dashed, drawn out to month thirty six.",
+        "Batch B1 is predicted to reach ninety five percent at month forty point five.",
+        "If this batch gets there sooner than any so far, remember it.",
+        "B2 falls faster: month twenty six point nine. And B3, month forty four point seven.",
+        "The limit as a red line, so every trend can be read against it.",
+        "A dotted line at month twenty four: everything to its right is prediction, not measurement.",
+        "The y axis from ninety to one hundred and two, wide enough to show the limit with room to spare.",
+        "Three falling batches. The orange one, B2, crosses the limit first, just past the last test.",
+        "The shelf life is set by the worst batch, not the average: B2, at month twenty six point nine.",
+        "That point is only two point nine months beyond the data. Close to the edge, and a line is a prediction: the next tests must confirm it."
+      ],
+      "display": [
+        "This program reads a stability study the way a quality reviewer would: three batches, a trend line for each, and the question of how long the product stays within its limit.",
+        "The test months, up to twenty four, as a NumPy array so we can do arithmetic on them.",
+        "A dictionary: each batch name maps to its list of assay results.",
+        "One colour per batch, so a batch's points and its trend line match.",
+        "Two months, zero and thirty six, the ends of each trend line. Thirty six is past the data, on purpose.",
+        "A starting value larger than any real answer, so the first batch replaces it.",
+        "np dot polyfit with degree one finds the best straight line through this batch's points: its slope, and where it starts at month zero.",
+        "Where that line meets the limit: ninety five minus the start, divided by the slope.",
+        "The trend line, dashed, drawn out to month thirty six.",
+        "Batch B1 is predicted to reach ninety five percent at month forty point five.",
+        "If this batch gets there sooner than any so far, remember it.",
+        "B2 falls faster: month twenty six point nine. And B3, month forty four point seven.",
+        "The limit as a red line, so every trend can be read against it.",
+        "A dotted line at month twenty four: everything to its right is prediction, not measurement.",
+        "The y axis from ninety to one hundred and two, wide enough to show the limit with room to spare.",
+        "Three falling batches. The orange one, B2, crosses the limit first, just past the last test.",
+        "The shelf life is set by the worst batch, not the average: B2, at month twenty six point nine.",
+        "That point is only two point nine months beyond the data. Close to the edge, and a line is a prediction: the next tests must confirm it."
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "hi",
+      "tts": [
+        "यह program stability study को वैसे पढ़ता है जैसे quality reviewer पढ़ेगा: तीन batches, हर एक की trend line, और यह सवाल कि product कितने समय तक अपनी limit में रहता है।",
+        "Test के महीने, चौबीस तक, NumPy array के रूप में ताकि उन पर गणित कर सकें।",
+        "एक dictionary: हर batch का नाम उसके assay results की list से जुड़ा है।",
+        "हर batch का एक रंग, ताकि batch के points और उसकी trend line मेल खाएँ।",
+        "दो महीने, शून्य और छत्तीस, हर trend line के सिरे। छत्तीस जानबूझकर data से आगे है।",
+        "किसी भी असली जवाब से बड़ी शुरुआती value, ताकि पहला batch उसे बदल दे।",
+        "np dot polyfit, degree एक के साथ, इस batch के points से सबसे अच्छी सीधी line ढूँढता है: उसका slope, और महीना शून्य पर वह कहाँ से शुरू होती है।",
+        "वह line limit से कहाँ मिलती है: पंचानवे में से start घटाकर, slope से भाग।",
+        "Trend line, dashed, महीना छत्तीस तक खींची गई।",
+        "Batch B1 के महीना चालीस point पाँच पर पंचानवे percent तक पहुँचने का अनुमान है।",
+        "अगर यह batch अब तक के किसी से भी जल्दी पहुँचता है, तो उसे याद रखिए।",
+        "B2 तेज़ी से गिरता है: महीना छब्बीस point नौ। और B3, महीना चवालीस point सात।",
+        "Limit लाल line के रूप में, ताकि हर trend उसके सामने पढ़ा जा सके।",
+        "महीना चौबीस पर dotted line: इसके दाईं ओर सब अनुमान है, माप नहीं।",
+        "y axis नब्बे से एक सौ दो तक, इतना चौड़ा कि limit जगह के साथ दिखे।",
+        "तीन गिरते batches। नारंगी वाला, B2, आख़िरी test के ठीक बाद, limit को सबसे पहले काटता है।",
+        "Shelf life सबसे खराब batch से तय होती है, औसत से नहीं: B2, महीना छब्बीस point नौ पर।",
+        "वह point data से सिर्फ़ दो point नौ महीने आगे है। किनारे के करीब, और line एक अनुमान है: अगले tests को इसकी पुष्टि करनी होगी।"
+      ],
+      "display": [
+        "यह program stability study को वैसे पढ़ता है जैसे quality reviewer पढ़ेगा: तीन batches, हर एक की trend line, और यह सवाल कि product कितने समय तक अपनी limit में रहता है।",
+        "Test के महीने, चौबीस तक, NumPy array के रूप में ताकि उन पर गणित कर सकें।",
+        "एक dictionary: हर batch का नाम उसके assay results की list से जुड़ा है।",
+        "हर batch का एक रंग, ताकि batch के points और उसकी trend line मेल खाएँ।",
+        "दो महीने, शून्य और छत्तीस, हर trend line के सिरे। छत्तीस जानबूझकर data से आगे है।",
+        "किसी भी असली जवाब से बड़ी शुरुआती value, ताकि पहला batch उसे बदल दे।",
+        "np dot polyfit, degree एक के साथ, इस batch के points से सबसे अच्छी सीधी line ढूँढता है: उसका slope, और महीना शून्य पर वह कहाँ से शुरू होती है।",
+        "वह line limit से कहाँ मिलती है: पंचानवे में से start घटाकर, slope से भाग।",
+        "Trend line, dashed, महीना छत्तीस तक खींची गई।",
+        "Batch B1 के महीना चालीस point पाँच पर पंचानवे percent तक पहुँचने का अनुमान है।",
+        "अगर यह batch अब तक के किसी से भी जल्दी पहुँचता है, तो उसे याद रखिए।",
+        "B2 तेज़ी से गिरता है: महीना छब्बीस point नौ। और B3, महीना चवालीस point सात।",
+        "Limit लाल line के रूप में, ताकि हर trend उसके सामने पढ़ा जा सके।",
+        "महीना चौबीस पर dotted line: इसके दाईं ओर सब अनुमान है, माप नहीं।",
+        "y axis नब्बे से एक सौ दो तक, इतना चौड़ा कि limit जगह के साथ दिखे।",
+        "तीन गिरते batches। नारंगी वाला, B2, आख़िरी test के ठीक बाद, limit को सबसे पहले काटता है।",
+        "Shelf life सबसे खराब batch से तय होती है, औसत से नहीं: B2, महीना छब्बीस point नौ पर।",
+        "वह point data से सिर्फ़ दो point नौ महीने आगे है। किनारे के करीब, और line एक अनुमान है: अगले tests को इसकी पुष्टि करनी होगी।"
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "kn",
+      "tts": [
+        "ಈ program stability study ಅನ್ನು quality reviewer ಓದುವಂತೆ ಓದುತ್ತೆ: ಮೂರು batches, ಪ್ರತಿಯೊಂದರ trend line, ಮತ್ತು product ಎಷ್ಟು ಕಾಲ ತನ್ನ limit ಒಳಗಿರುತ್ತೆ ಎಂಬ ಪ್ರಶ್ನೆ.",
+        "Test ತಿಂಗಳುಗಳು, ಇಪ್ಪತ್ನಾಲ್ಕರವರೆಗೆ, NumPy array ಆಗಿ, ಅವುಗಳ ಮೇಲೆ ಗಣಿತ ಮಾಡಲು.",
+        "ಒಂದು dictionary: ಪ್ರತಿ batch ಹೆಸರು ಅದರ assay results ನ list ಗೆ ಜೋಡಣೆ.",
+        "ಪ್ರತಿ batch ಗೆ ಒಂದು ಬಣ್ಣ, batch ನ points ಮತ್ತು ಅದರ trend line ಹೊಂದುವಂತೆ.",
+        "ಎರಡು ತಿಂಗಳುಗಳು, ಸೊನ್ನೆ ಮತ್ತು ಮೂವತ್ತಾರು, ಪ್ರತಿ trend line ನ ತುದಿಗಳು. ಮೂವತ್ತಾರು ಉದ್ದೇಶಪೂರ್ವಕವಾಗಿ data ಆಚೆಗಿದೆ.",
+        "ಯಾವುದೇ ನಿಜವಾದ ಉತ್ತರಕ್ಕಿಂತ ದೊಡ್ಡ ಆರಂಭಿಕ value, ಮೊದಲ batch ಅದನ್ನು ಬದಲಿಸಲು.",
+        "np dot polyfit, degree ಒಂದು ಜೊತೆ, ಈ batch ನ points ಮೂಲಕ ಅತ್ಯುತ್ತಮ ನೇರ line ಹುಡುಕುತ್ತೆ: ಅದರ slope, ಮತ್ತು ತಿಂಗಳು ಸೊನ್ನೆಯಲ್ಲಿ ಅದು ಎಲ್ಲಿ ಶುರುವಾಗುತ್ತೆ.",
+        "ಆ line limit ಅನ್ನು ಎಲ್ಲಿ ಸೇರುತ್ತೆ: ತೊಂಬತ್ತೈದರಿಂದ start ಕಳೆದು, slope ಇಂದ ಭಾಗಿಸಿ.",
+        "Trend line, dashed, ತಿಂಗಳು ಮೂವತ್ತಾರರವರೆಗೆ ಎಳೆಯಲಾಗಿದೆ.",
+        "Batch B1 ತಿಂಗಳು ನಲವತ್ತು point ಐದರಲ್ಲಿ ತೊಂಬತ್ತೈದು percent ತಲುಪುತ್ತೆ ಎಂಬ ಊಹೆ.",
+        "ಈ batch ಇದುವರೆಗಿನ ಯಾವುದಕ್ಕಿಂತಲೂ ಬೇಗ ತಲುಪಿದರೆ, ಅದನ್ನು ನೆನಪಿಡಿ.",
+        "B2 ವೇಗವಾಗಿ ಇಳಿಯುತ್ತೆ: ತಿಂಗಳು ಇಪ್ಪತ್ತಾರು point ಒಂಬತ್ತು. ಮತ್ತು B3, ತಿಂಗಳು ನಲವತ್ತನಾಲ್ಕು point ಏಳು.",
+        "Limit ಕೆಂಪು line ಆಗಿ, ಪ್ರತಿ trend ಅನ್ನು ಅದರ ಎದುರು ಓದಲು.",
+        "ತಿಂಗಳು ಇಪ್ಪತ್ನಾಲ್ಕರಲ್ಲಿ dotted line: ಅದರ ಬಲಕ್ಕಿರುವುದೆಲ್ಲ ಊಹೆ, ಅಳತೆಯಲ್ಲ.",
+        "y axis ತೊಂಬತ್ತರಿಂದ ನೂರಾ ಎರಡರವರೆಗೆ, limit ಅನ್ನು ಜಾಗದೊಂದಿಗೆ ತೋರಿಸುವಷ್ಟು ಅಗಲ.",
+        "ಮೂರು ಇಳಿಯುವ batches. ಕಿತ್ತಳೆಯದು, B2, ಕೊನೆಯ test ನ ಸ್ವಲ್ಪ ನಂತರ, limit ಅನ್ನು ಮೊದಲು ದಾಟುತ್ತೆ.",
+        "Shelf life ಅನ್ನು ಅತಿ ಕೆಟ್ಟ batch ನಿರ್ಧರಿಸುತ್ತೆ, ಸರಾಸರಿ ಅಲ್ಲ: B2, ತಿಂಗಳು ಇಪ್ಪತ್ತಾರು point ಒಂಬತ್ತರಲ್ಲಿ.",
+        "ಆ point data ಇಂದ ಕೇವಲ ಎರಡು point ಒಂಬತ್ತು ತಿಂಗಳು ಆಚೆಗಿದೆ. ಅಂಚಿಗೆ ಹತ್ತಿರ, ಮತ್ತು line ಒಂದು ಊಹೆ: ಮುಂದಿನ tests ಅದನ್ನು ದೃಢೀಕರಿಸಬೇಕು."
+      ],
+      "display": [
+        "ಈ program stability study ಅನ್ನು quality reviewer ಓದುವಂತೆ ಓದುತ್ತೆ: ಮೂರು batches, ಪ್ರತಿಯೊಂದರ trend line, ಮತ್ತು product ಎಷ್ಟು ಕಾಲ ತನ್ನ limit ಒಳಗಿರುತ್ತೆ ಎಂಬ ಪ್ರಶ್ನೆ.",
+        "Test ತಿಂಗಳುಗಳು, ಇಪ್ಪತ್ನಾಲ್ಕರವರೆಗೆ, NumPy array ಆಗಿ, ಅವುಗಳ ಮೇಲೆ ಗಣಿತ ಮಾಡಲು.",
+        "ಒಂದು dictionary: ಪ್ರತಿ batch ಹೆಸರು ಅದರ assay results ನ list ಗೆ ಜೋಡಣೆ.",
+        "ಪ್ರತಿ batch ಗೆ ಒಂದು ಬಣ್ಣ, batch ನ points ಮತ್ತು ಅದರ trend line ಹೊಂದುವಂತೆ.",
+        "ಎರಡು ತಿಂಗಳುಗಳು, ಸೊನ್ನೆ ಮತ್ತು ಮೂವತ್ತಾರು, ಪ್ರತಿ trend line ನ ತುದಿಗಳು. ಮೂವತ್ತಾರು ಉದ್ದೇಶಪೂರ್ವಕವಾಗಿ data ಆಚೆಗಿದೆ.",
+        "ಯಾವುದೇ ನಿಜವಾದ ಉತ್ತರಕ್ಕಿಂತ ದೊಡ್ಡ ಆರಂಭಿಕ value, ಮೊದಲ batch ಅದನ್ನು ಬದಲಿಸಲು.",
+        "np dot polyfit, degree ಒಂದು ಜೊತೆ, ಈ batch ನ points ಮೂಲಕ ಅತ್ಯುತ್ತಮ ನೇರ line ಹುಡುಕುತ್ತೆ: ಅದರ slope, ಮತ್ತು ತಿಂಗಳು ಸೊನ್ನೆಯಲ್ಲಿ ಅದು ಎಲ್ಲಿ ಶುರುವಾಗುತ್ತೆ.",
+        "ಆ line limit ಅನ್ನು ಎಲ್ಲಿ ಸೇರುತ್ತೆ: ತೊಂಬತ್ತೈದರಿಂದ start ಕಳೆದು, slope ಇಂದ ಭಾಗಿಸಿ.",
+        "Trend line, dashed, ತಿಂಗಳು ಮೂವತ್ತಾರರವರೆಗೆ ಎಳೆಯಲಾಗಿದೆ.",
+        "Batch B1 ತಿಂಗಳು ನಲವತ್ತು point ಐದರಲ್ಲಿ ತೊಂಬತ್ತೈದು percent ತಲುಪುತ್ತೆ ಎಂಬ ಊಹೆ.",
+        "ಈ batch ಇದುವರೆಗಿನ ಯಾವುದಕ್ಕಿಂತಲೂ ಬೇಗ ತಲುಪಿದರೆ, ಅದನ್ನು ನೆನಪಿಡಿ.",
+        "B2 ವೇಗವಾಗಿ ಇಳಿಯುತ್ತೆ: ತಿಂಗಳು ಇಪ್ಪತ್ತಾರು point ಒಂಬತ್ತು. ಮತ್ತು B3, ತಿಂಗಳು ನಲವತ್ತನಾಲ್ಕು point ಏಳು.",
+        "Limit ಕೆಂಪು line ಆಗಿ, ಪ್ರತಿ trend ಅನ್ನು ಅದರ ಎದುರು ಓದಲು.",
+        "ತಿಂಗಳು ಇಪ್ಪತ್ನಾಲ್ಕರಲ್ಲಿ dotted line: ಅದರ ಬಲಕ್ಕಿರುವುದೆಲ್ಲ ಊಹೆ, ಅಳತೆಯಲ್ಲ.",
+        "y axis ತೊಂಬತ್ತರಿಂದ ನೂರಾ ಎರಡರವರೆಗೆ, limit ಅನ್ನು ಜಾಗದೊಂದಿಗೆ ತೋರಿಸುವಷ್ಟು ಅಗಲ.",
+        "ಮೂರು ಇಳಿಯುವ batches. ಕಿತ್ತಳೆಯದು, B2, ಕೊನೆಯ test ನ ಸ್ವಲ್ಪ ನಂತರ, limit ಅನ್ನು ಮೊದಲು ದಾಟುತ್ತೆ.",
+        "Shelf life ಅನ್ನು ಅತಿ ಕೆಟ್ಟ batch ನಿರ್ಧರಿಸುತ್ತೆ, ಸರಾಸರಿ ಅಲ್ಲ: B2, ತಿಂಗಳು ಇಪ್ಪತ್ತಾರು point ಒಂಬತ್ತರಲ್ಲಿ.",
+        "ಆ point data ಇಂದ ಕೇವಲ ಎರಡು point ಒಂಬತ್ತು ತಿಂಗಳು ಆಚೆಗಿದೆ. ಅಂಚಿಗೆ ಹತ್ತಿರ, ಮತ್ತು line ಒಂದು ಊಹೆ: ಮುಂದಿನ tests ಅದನ್ನು ದೃಢೀಕರಿಸಬೇಕು."
+      ]
+    },
+    {
+      "id": "anim-readplot",
+      "prefix": "anim-readplot-",
+      "lang": "en",
+      "tts": [
+        "Five assay results from one batch, over a year. The same five numbers will be drawn twice.",
+        "On axis A, from ninety eight to a hundred, the line plunges from top to bottom. It looks like a collapse.",
+        "On axis B, from ninety to a hundred and two, the same line is almost flat.",
+        "What decides is the limit. After a year the batch is still three point one percent above ninety five.",
+        "Then ask what else could explain a pattern, and how sure the data let you be."
+      ],
+      "display": [
+        "Five assay results from one batch, over a year. The same five numbers will be drawn twice.",
+        "On axis A, from ninety eight to a hundred, the line plunges from top to bottom. It looks like a collapse.",
+        "On axis B, from ninety to a hundred and two, the same line is almost flat.",
+        "What decides is the limit. After a year the batch is still three point one percent above ninety five.",
+        "Then ask what else could explain a pattern, and how sure the data let you be."
+      ]
+    },
+    {
+      "id": "anim-readplot",
+      "prefix": "anim-readplot-",
+      "lang": "hi",
+      "tts": [
+        "एक batch के पाँच assay results, एक साल में। यही पाँच numbers दो बार बनाए जाएँगे।",
+        "Axis A पर, अट्ठानवे से सौ तक, line ऊपर से नीचे तक गिरती है। यह पतन जैसा दिखता है।",
+        "Axis B पर, नब्बे से एक सौ दो तक, वही line लगभग सपाट है।",
+        "फ़ैसला limit करती है। एक साल बाद batch अब भी पंचानवे से तीन point एक percent ऊपर है।",
+        "फिर पूछिए कि pattern को और क्या समझा सकता है, और data आपको कितना पक्का होने देता है।"
+      ],
+      "display": [
+        "एक batch के पाँच assay results, एक साल में। यही पाँच numbers दो बार बनाए जाएँगे।",
+        "Axis A पर, अट्ठानवे से सौ तक, line ऊपर से नीचे तक गिरती है। यह पतन जैसा दिखता है।",
+        "Axis B पर, नब्बे से एक सौ दो तक, वही line लगभग सपाट है।",
+        "फ़ैसला limit करती है। एक साल बाद batch अब भी पंचानवे से तीन point एक percent ऊपर है।",
+        "फिर पूछिए कि pattern को और क्या समझा सकता है, और data आपको कितना पक्का होने देता है।"
+      ]
+    },
+    {
+      "id": "anim-readplot",
+      "prefix": "anim-readplot-",
+      "lang": "kn",
+      "tts": [
+        "ಒಂದು batch ನ ಐದು assay results, ಒಂದು ವರ್ಷದಲ್ಲಿ. ಇದೇ ಐದು numbers ಅನ್ನು ಎರಡು ಸಲ ಬರೆಯಲಾಗುತ್ತೆ.",
+        "Axis A ಮೇಲೆ, ತೊಂಬತ್ತೆಂಟರಿಂದ ನೂರರವರೆಗೆ, line ಮೇಲಿನಿಂದ ಕೆಳಗಿನವರೆಗೆ ಇಳಿಯುತ್ತೆ. ಕುಸಿತದಂತೆ ಕಾಣುತ್ತೆ.",
+        "Axis B ಮೇಲೆ, ತೊಂಬತ್ತರಿಂದ ನೂರಾ ಎರಡರವರೆಗೆ, ಅದೇ line ಬಹುತೇಕ ಸಮತಟ್ಟು.",
+        "ತೀರ್ಮಾನಿಸುವುದು limit. ಒಂದು ವರ್ಷದ ನಂತರವೂ batch ತೊಂಬತ್ತೈದಕ್ಕಿಂತ ಮೂರು point ಒಂದು percent ಮೇಲಿದೆ.",
+        "ನಂತರ pattern ಅನ್ನು ಬೇರೆ ಏನು ವಿವರಿಸಬಹುದು, ಮತ್ತು data ನಿಮಗೆ ಎಷ್ಟು ಖಚಿತತೆ ಕೊಡುತ್ತೆ ಎಂದು ಕೇಳಿ."
+      ],
+      "display": [
+        "ಒಂದು batch ನ ಐದು assay results, ಒಂದು ವರ್ಷದಲ್ಲಿ. ಇದೇ ಐದು numbers ಅನ್ನು ಎರಡು ಸಲ ಬರೆಯಲಾಗುತ್ತೆ.",
+        "Axis A ಮೇಲೆ, ತೊಂಬತ್ತೆಂಟರಿಂದ ನೂರರವರೆಗೆ, line ಮೇಲಿನಿಂದ ಕೆಳಗಿನವರೆಗೆ ಇಳಿಯುತ್ತೆ. ಕುಸಿತದಂತೆ ಕಾಣುತ್ತೆ.",
+        "Axis B ಮೇಲೆ, ತೊಂಬತ್ತರಿಂದ ನೂರಾ ಎರಡರವರೆಗೆ, ಅದೇ line ಬಹುತೇಕ ಸಮತಟ್ಟು.",
+        "ತೀರ್ಮಾನಿಸುವುದು limit. ಒಂದು ವರ್ಷದ ನಂತರವೂ batch ತೊಂಬತ್ತೈದಕ್ಕಿಂತ ಮೂರು point ಒಂದು percent ಮೇಲಿದೆ.",
+        "ನಂತರ pattern ಅನ್ನು ಬೇರೆ ಏನು ವಿವರಿಸಬಹುದು, ಮತ್ತು data ನಿಮಗೆ ಎಷ್ಟು ಖಚಿತತೆ ಕೊಡುತ್ತೆ ಎಂದು ಕೇಳಿ."
+      ]
+    }
+  ]
+}

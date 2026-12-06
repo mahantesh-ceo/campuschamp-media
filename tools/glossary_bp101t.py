@@ -994,6 +994,40 @@ G = {
             "hi": "Batch pass होने तक results हटाना या दोबारा test करना; regulators इसे data falsify करना मानते हैं।",
             "kn": "Batch pass ಆಗುವವರೆಗೆ results ತೆಗೆಯುವುದು ಅಥವಾ ಮತ್ತೆ test ಮಾಡುವುದು; regulators ಇದನ್ನು data ಸುಳ್ಳು ಮಾಡುವುದು ಎಂದು ಪರಿಗಣಿಸುತ್ತಾರೆ."}),
     ],
+    "5-7": [
+        ("Truncated axis", {
+            "en": "An axis that does not start at zero and covers only a narrow range, which makes small changes look large.",
+            "hi": "ऐसा axis जो zero से शुरू नहीं होता और सिर्फ़ छोटी range दिखाता है, जिससे छोटे बदलाव बड़े दिखते हैं।",
+            "kn": "Zero ಇಂದ ಶುರುವಾಗದೆ ಕಿರಿದಾದ range ಮಾತ್ರ ತೋರಿಸುವ axis, ಇದರಿಂದ ಸಣ್ಣ ಬದಲಾವಣೆಗಳು ದೊಡ್ಡದಾಗಿ ಕಾಣುತ್ತವೆ."}),
+        ("Trend line", {
+            "en": "The best straight line through a set of points; in NumPy, np.polyfit(x, y, 1) gives its slope and starting value.",
+            "hi": "Points के समूह से होकर सबसे अच्छी सीधी line; NumPy में np.polyfit(x, y, 1) उसका slope और शुरुआती value देता है।",
+            "kn": "Points ಗುಂಪಿನ ಮೂಲಕ ಅತ್ಯುತ್ತಮ ನೇರ line; NumPy ನಲ್ಲಿ np.polyfit(x, y, 1) ಅದರ slope ಮತ್ತು ಆರಂಭಿಕ value ಕೊಡುತ್ತೆ."}),
+        ("Extrapolation", {
+            "en": "Using a trend beyond the range of the data, such as predicting month 36 from 12 months of tests; it assumes nothing changes.",
+            "hi": "Data की range से आगे trend use करना, जैसे 12 महीनों के tests से महीना 36 का अनुमान; यह मानता है कि कुछ नहीं बदलेगा।",
+            "kn": "Data ಯ range ಆಚೆಗೆ trend ಬಳಸುವುದು, ಉದಾ. 12 ತಿಂಗಳ tests ಇಂದ ತಿಂಗಳು 36 ಊಹಿಸುವುದು; ಏನೂ ಬದಲಾಗದು ಎಂದು ಭಾವಿಸುತ್ತೆ."}),
+        ("Correlation coefficient (r)", {
+            "en": "A number from −1 to +1 showing how closely two variables follow a straight line; np.corrcoef(x, y)[0, 1].",
+            "hi": "−1 से +1 तक की संख्या जो बताती है कि दो variables कितनी करीबी से सीधी line पर चलते हैं; np.corrcoef(x, y)[0, 1]।",
+            "kn": "ಎರಡು variables ಎಷ್ಟು ಹತ್ತಿರವಾಗಿ ನೇರ line ಅನುಸರಿಸುತ್ತವೆ ಎಂದು ತೋರಿಸುವ −1 ಇಂದ +1 ರ ಸಂಖ್ಯೆ; np.corrcoef(x, y)[0, 1]."}),
+        ("Confounder", {
+            "en": "A third factor linked to both of two variables, which can make them move together without one causing the other.",
+            "hi": "दो variables दोनों से जुड़ा तीसरा factor, जो उन्हें साथ-साथ बदलता दिखा सकता है बिना एक के दूसरे का कारण बने।",
+            "kn": "ಎರಡೂ variables ಗೆ ಸಂಬಂಧಿಸಿದ ಮೂರನೇ factor, ಒಂದು ಇನ್ನೊಂದಕ್ಕೆ ಕಾರಣವಾಗದೆ ಅವು ಜೊತೆಯಾಗಿ ಬದಲಾಗುವಂತೆ ಮಾಡಬಲ್ಲದು."}),
+        ("Relative risk reduction", {
+            "en": "How much a treatment lowers the event rate, as a share of the untreated rate: (placebo − drug) / placebo.",
+            "hi": "Treatment event rate को कितना घटाता है, बिना treatment वाले rate के हिस्से के रूप में: (placebo − drug) / placebo।",
+            "kn": "Treatment event rate ಅನ್ನು ಎಷ್ಟು ಇಳಿಸುತ್ತೆ, treatment ಇಲ್ಲದ rate ನ ಭಾಗವಾಗಿ: (placebo − drug) / placebo."}),
+        ("Absolute risk reduction", {
+            "en": "The plain difference in event rates between two groups: placebo − drug, in percentage points.",
+            "hi": "दो groups के event rates का सीधा अंतर: placebo − drug, percentage points में।",
+            "kn": "ಎರಡು groups ನ event rates ನ ನೇರ ವ್ಯತ್ಯಾಸ: placebo − drug, percentage points ನಲ್ಲಿ."}),
+        ("Number needed to treat (NNT)", {
+            "en": "How many patients must be treated to prevent one event: 100 divided by the absolute risk reduction in percentage points.",
+            "hi": "एक event रोकने के लिए कितने मरीज़ों का treatment ज़रूरी है: 100 को percentage points में absolute risk reduction से भाग।",
+            "kn": "ಒಂದು event ತಡೆಯಲು ಎಷ್ಟು ರೋಗಿಗಳಿಗೆ treatment ಬೇಕು: 100 ಅನ್ನು percentage points ನಲ್ಲಿ absolute risk reduction ಇಂದ ಭಾಗಿಸಿ."}),
+    ],
 }
 
 

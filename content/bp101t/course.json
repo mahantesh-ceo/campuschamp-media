@@ -357,8 +357,11 @@
         {
           "id": "5-7",
           "title": "Interpreting plots scientifically",
-          "available": false,
-          "translations": []
+          "available": true,
+          "translations": [
+            "hi",
+            "kn"
+          ]
         }
       ]
     }
