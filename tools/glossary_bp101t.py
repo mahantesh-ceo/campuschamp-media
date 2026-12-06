@@ -836,6 +836,36 @@ G = {
             "hi": "किसी y value पर chart के आर-पार horizontal line, limit दिखाने के लिए।",
             "kn": "ಒಂದು y value ನಲ್ಲಿ chart ಅಡ್ಡಲಾಗಿ horizontal line, limit ತೋರಿಸಲು."}),
     ],
+    "5-2": [
+        ("Histogram", {
+            "en": "A chart of how one measurement is spread: the range is cut into bins, and each bar counts the values in its bin.",
+            "hi": "एक measurement कैसे फैली है उसका chart: range को bins में काटा जाता है, और हर bar अपने bin की values गिनता है।",
+            "kn": "ಒಂದು measurement ಹೇಗೆ ಹರಡಿದೆ ಎಂಬ chart: range ಅನ್ನು bins ಆಗಿ ಕತ್ತರಿಸಿ, ಪ್ರತಿ bar ತನ್ನ bin ನ values ಎಣಿಸುತ್ತೆ."}),
+        ("Bins", {
+            "en": "The equal slices a histogram cuts the range into. bins=6 makes six; bins=range(244, 258, 2) sets the edges.",
+            "hi": "वे बराबर हिस्से जिनमें histogram range को काटता है। bins=6 से छह; bins=range(244, 258, 2) edges तय करता है।",
+            "kn": "Histogram range ಅನ್ನು ಕತ್ತರಿಸುವ ಸಮ ಭಾಗಗಳು. bins=6 ಆರು ಮಾಡುತ್ತೆ; bins=range(244, 258, 2) edges ನಿಗದಿ ಮಾಡುತ್ತೆ."}),
+        ("Scatter plot", {
+            "en": "One unjoined dot per item at its (x, y), to see whether two measurements move together.",
+            "hi": "हर item का उसके (x, y) पर एक अलग dot, यह देखने के लिए कि दो measurements साथ बदलती हैं या नहीं।",
+            "kn": "ಪ್ರತಿ item ಗೆ ಅದರ (x, y) ನಲ್ಲಿ ಜೋಡಿಸದ ಒಂದು dot, ಎರಡು measurements ಜೊತೆಯಾಗಿ ಬದಲಾಗುತ್ತವೆಯೇ ಎಂದು ನೋಡಲು."}),
+        ("Correlation", {
+            "en": "A number from -1 to +1 for how closely two measurements follow a straight line together. It does not prove cause.",
+            "hi": "-1 से +1 तक का number जो बताता है दो measurements कितनी करीबी से साथ में सीधी line पर चलती हैं। यह cause साबित नहीं करता।",
+            "kn": "ಎರಡು measurements ಎಷ್ಟು ಹತ್ತಿರವಾಗಿ ಜೊತೆಗೆ ನೇರ line ಅನುಸರಿಸುತ್ತವೆ ಎಂಬ -1 ಇಂದ +1 ರ number. ಇದು cause ಸಾಬೀತು ಮಾಡುವುದಿಲ್ಲ."}),
+        ("Box plot", {
+            "en": "A summary of a group: median line, a box from Q1 to Q3, whiskers, and outliers as circles. Good for comparing groups.",
+            "hi": "एक group का सार: median line, Q1 से Q3 तक box, whiskers, और outliers circles की तरह। Groups की तुलना के लिए अच्छा।",
+            "kn": "ಒಂದು group ನ ಸಾರಾಂಶ: median line, Q1 ಇಂದ Q3 ವರೆಗೆ box, whiskers, ಮತ್ತು outliers circles ಆಗಿ. Groups ಹೋಲಿಸಲು ಒಳ್ಳೆಯದು."}),
+        ("Quartiles", {
+            "en": "The three values that cut sorted data into four equal parts: Q1, the median and Q3. IQR = Q3 - Q1.",
+            "hi": "वे तीन values जो sorted data को चार बराबर हिस्सों में काटती हैं: Q1, median और Q3। IQR = Q3 - Q1।",
+            "kn": "Sorted data ಅನ್ನು ನಾಲ್ಕು ಸಮ ಭಾಗಗಳಾಗಿ ಕತ್ತರಿಸುವ ಮೂರು values: Q1, median ಮತ್ತು Q3. IQR = Q3 - Q1."}),
+        ("Outlier", {
+            "en": "A value more than 1.5 x IQR beyond the box. It is investigated, never deleted.",
+            "hi": "Box से 1.5 x IQR से ज़्यादा दूर की value। इसकी जाँच होती है, इसे कभी delete नहीं किया जाता।",
+            "kn": "Box ಇಂದ 1.5 x IQR ಗಿಂತ ಹೆಚ್ಚು ದೂರದ value. ಇದನ್ನು ತನಿಖೆ ಮಾಡಲಾಗುತ್ತೆ, ಎಂದೂ delete ಮಾಡುವುದಿಲ್ಲ."}),
+    ],
 }
 
 

@@ -1,0 +1,358 @@
+{
+  "hook": {
+    "title": "ಇಪ್ಪತ್ತು tablets, timeline ಇಲ್ಲ",
+    "md": "Weight variation test 20 tablets ಅನ್ನು ಒಂದೊಂದಾಗಿ ತೂಗುತ್ತೆ. ಮೊದಲ ಅಥವಾ ಕೊನೆಯ tablet ಇಲ್ಲ, ಹಾಗಾಗಿ ಅವುಗಳ line plot ಅರ್ಥವಿಲ್ಲದ zigzag. ಪ್ರಶ್ನೆ ಬೇರೆ: **weights ಹೇಗೆ ಹರಡಿವೆ?** Average ಹತ್ತಿರ ದಟ್ಟವಾಗಿ, ಅಥವಾ ದೂರ ದೂರ ಚದುರಿ? ದಾರಿ ತಪ್ಪಿದ್ದು ಯಾವುದಾದರೂ?\n\nಇತರ QC ಪ್ರಶ್ನೆಗಳಿಗೆ ತಮ್ಮದೇ ಆಕಾರ. ಹೆಚ್ಚು hard tablets disintegrate ಆಗಲು ಹೆಚ್ಚು ಸಮಯ ತೆಗೆದುಕೊಳ್ಳುತ್ತವೆಯೇ — ಎರಡು measurements **ಜೊತೆಯಾಗಿ ಬದಲಾಗುತ್ತವೆಯೇ**? Line B, line A ಗಿಂತ ಹೆಚ್ಚು variable tablets ಮಾಡುತ್ತದೆಯೇ — **groups ಹೇಗೆ ಹೋಲುತ್ತವೆ**?\n\nಪ್ರತಿ ತರಹದ ಪ್ರಶ್ನೆಗೆ ತನ್ನದೇ chart. **Histogram** ಹರಡುವಿಕೆ ತೋರಿಸುತ್ತೆ, **scatter plot** ಸಂಬಂಧ ತೋರಿಸುತ್ತೆ, ಮತ್ತು **box plot** groups ಹೋಲಿಸಿ outliers ಗುರುತಿಸುತ್ತೆ. ಈ lesson ಮೂರನ್ನೂ ಬರೆಯುತ್ತೆ, 5.1 ರಲ್ಲಿ ನೀವು ಬಳಸಿದ ಅದೇ `plt` ಇಂದ."
+  },
+  "learn": [
+    "ಒಂದು measurement ನ ಹರಡುವಿಕೆಯನ್ನು **histogram** ಇಂದ ತೋರಿಸುವುದು ಹೇಗೆ: **plt.hist()** ಮತ್ತು ಅದರ **bins**",
+    "ಎರಡು measurements ಜೊತೆಯಾಗಿ ಬದಲಾಗುತ್ತವೆಯೇ ಎಂದು **scatter plot** ಇಂದ ನೋಡುವುದು ಹೇಗೆ: **plt.scatter()** ಮತ್ತು correlation",
+    "**Box plots** ಇಂದ groups ಹೋಲಿಸುವುದು ಹೇಗೆ: **plt.boxplot()**, median ಮತ್ತು quartiles",
+    "Box plot **outliers** ಅನ್ನು ಹೇಗೆ ಗುರುತಿಸುತ್ತೆ, ಮತ್ತು ಯಾವ chart ಯಾವ ಪ್ರಶ್ನೆಗೆ ಉತ್ತರ"
+  ],
+  "explanation": [
+    {
+      "heading": "Values ಹೇಗೆ ಹರಡಿವೆ: plt.hist()",
+      "md": "**Histogram** values ನ range ಅನ್ನು **bins** ಎನ್ನುವ ಸಮ ಭಾಗಗಳಾಗಿ ಕತ್ತರಿಸಿ, ಪ್ರತಿ bin ನ values ಎಣಿಸಿ, ಪ್ರತಿ bin ಗೆ ಒಂದು bar ಬರೆಯುತ್ತೆ.\n\n```python\nimport matplotlib.pyplot as plt\n\n# Twenty tablets of one batch, weighed one by one (mg)\nweights = [248.2, 251.5, 249.8, 252.3, 247.1, 250.6, 253.9, 249.0, 246.5, 251.1,\n           250.2, 248.7, 255.4, 249.5, 252.8, 250.9, 244.8, 251.7, 249.9, 250.4]\n\nplt.hist(weights, bins=range(244, 258, 2), edgecolor=\"black\")\nplt.xlabel(\"Weight (mg)\")\nplt.ylabel(\"Number of tablets\")\nplt.show()\n\nprint(\"Tablets:\", len(weights))\nprint(\"Lightest:\", min(weights), \"Heaviest:\", max(weights))\n```\n```\nTablets: 20\nLightest: 244.8 Heaviest: 255.4\n```\n![20 tablet weights ನ histogram: 244 ಇಂದ 256 mg ವರೆಗೆ ಆರು bars, 248 ಇಂದ 252 mg ನಲ್ಲಿ ಅತ್ಯಂತ ಎತ್ತರ](media/bp101t/5-2/charts/s1.png)\n\n`bins=range(244, 258, 2)` bin edges 244, 246, ... 256 ಕೊಡುತ್ತೆ: ಆರು bins, 2 mg ಅಗಲ. ಮೊದಲ bar 244 ಇಂದ 246 mg ವರೆಗಿನ tablets ಎಣಿಸುತ್ತೆ, ಹೀಗೆ ಮುಂದೆ. `edgecolor=\"black\"` ಪ್ರತಿ bar ಗೆ outline ಕೊಡುತ್ತೆ, ಅವು ಬೆರೆಯದಂತೆ.\n\nShape ಏ ಸಂದೇಶ: ಮಧ್ಯದಲ್ಲಿ ಒಂದು ದಿಬ್ಬ, 248 ಇಂದ 252 mg ನಲ್ಲಿ, ಎರಡೂ ಬದಿಗೆ ಕಡಿಮೆ tablets. ಹೆಚ್ಚಿನ tablets average ಹತ್ತಿರ, ಮತ್ತು ಅತ್ಯಂತ ಹಗುರ ಹಾಗೂ ಅತ್ಯಂತ ಭಾರ ಎರಡೂ ಬದಿಗೆ ಸುಮಾರು 5 mg ಮಾತ್ರ ದೂರ. ಇದು ಚೆನ್ನಾಗಿ controlled compression run.\n\n`bins` ಒಂದು number ಕೂಡ ಆಗಬಹುದು: `bins=6` ಅತ್ಯಂತ ಸಣ್ಣ ಮತ್ತು ದೊಡ್ಡ value ನಡುವೆ ಆರು ಸಮ bins ಮಾಡುತ್ತೆ. ತುಂಬಾ ಕಡಿಮೆ bins shape ಮರೆಮಾಡುತ್ತವೆ; ತುಂಬಾ ಹೆಚ್ಚು bins gaps ಬಿಡುತ್ತವೆ, ಯಾಕೆಂದರೆ ಪ್ರತಿ bin ಗೆ ಒಂದೆರಡು values ಮಾತ್ರ. 20 ಇಂದ 50 values ಗೆ ಸಾಮಾನ್ಯವಾಗಿ 5 ಇಂದ 8 bins ಸರಿ.",
+      "callout": {
+        "title": "Histogram",
+        "md": "**Histogram** ಒಂದು measurement ನ values ಹೇಗೆ ಹರಡಿವೆ ಎಂದು ತೋರಿಸುತ್ತೆ. x axis measurement, **bins** ಆಗಿ ಕತ್ತರಿಸಿದ್ದು; ಪ್ರತಿ bar ನ ಎತ್ತರ ಆ bin ನಲ್ಲಿ ಎಷ್ಟು values ಇವೆ ಎಂದು. `plt.hist(values, bins=...)` ಇದನ್ನು ಬರೆಯುತ್ತೆ."
+      }
+    },
+    {
+      "heading": "ಎರಡು measurements ಜೊತೆಯಾಗಿ ಬದಲಾಗುತ್ತವೆಯೇ? plt.scatter()",
+      "md": "**Scatter plot** ಪ್ರತಿ item ಗೆ ಅದರ x ಮತ್ತು y ನಲ್ಲಿ ಒಂದು dot ಇಡುತ್ತೆ, ಮತ್ತು ಅವನ್ನು ಜೋಡಿಸು**ವುದಿಲ್ಲ**. ಇಲ್ಲಿ ಪ್ರತಿ dot ಒಂದು batch.\n\n```python\nimport matplotlib.pyplot as plt\nimport pandas as pd\n\n# Hardness (kN) and disintegration time (min) of 12 batches\nbatches = pd.DataFrame({\n    \"hardness\": [4.1, 4.8, 5.2, 5.5, 6.0, 6.3, 6.8, 7.1, 7.5, 8.0, 8.4, 9.0],\n    \"dt\": [3.2, 4.0, 4.1, 5.0, 5.4, 5.2, 6.3, 6.9, 7.0, 8.1, 8.8, 9.6],\n})\n\nplt.scatter(batches[\"hardness\"], batches[\"dt\"])\nplt.xlabel(\"Hardness (kN)\")\nplt.ylabel(\"Disintegration time (min)\")\nplt.show()\n\nprint(\"Correlation:\", round(batches[\"hardness\"].corr(batches[\"dt\"]), 2))\n```\n```\nCorrelation: 0.99\n```\n![Scatter plot: 12 points ಎಡದಿಂದ ಬಲಕ್ಕೆ ಏರುತ್ತಾ, ಹೆಚ್ಚು hard tablets disintegrate ಆಗಲು ಹೆಚ್ಚು ಸಮಯ](media/bp101t/5-2/charts/s2.png)\n\nDots ಎಡದಿಂದ ಬಲಕ್ಕೆ ಏರುತ್ತವೆ: tablets ಎಷ್ಟು ಜೋರಾಗಿ press ಆದವೋ, disintegrate ಆಗಲು ಅಷ್ಟು ಹೆಚ್ಚು ಸಮಯ. **Correlation**, pandas ನ `.corr()` ಇಂದ, ಇದಕ್ಕೆ −1 ಇಂದ +1 ರ number ಕೊಡುತ್ತೆ. +1 ಹತ್ತಿರ ಎಂದರೆ ಎರಡೂ ಬಹುತೇಕ ನೇರ line ನಲ್ಲಿ ಜೊತೆಯಾಗಿ ಏರುತ್ತವೆ, −1 ಹತ್ತಿರ ಎಂದರೆ ಒಂದು ಏರಿದಾಗ ಇನ್ನೊಂದು ಇಳಿಯುತ್ತೆ, 0 ಹತ್ತಿರ ಎಂದರೆ ನೇರ-line ಸಂಬಂಧ ಇಲ್ಲ.\n\n0.99 ತುಂಬಾ ಬಲವಾದದ್ದು. ಇದು formulator ನಿಭಾಯಿಸಬೇಕಾದ trade-off ಕೂಡ: ಜೋರಾಗಿ press ಮಾಡಿದರೆ tablets packing ಮತ್ತು transport ತಡೆಯುತ್ತವೆ, ಆದರೆ ಇಲ್ಲಿನ ಪ್ರತಿ batch uncoated tablets ನ 15-minute limit ಒಳಗೆ disintegrate ಆಗಲೇಬೇಕು.\n\nLine ಯಾಕಿಲ್ಲ? ಇವು 12 ಬೇರೆ ಬೇರೆ batches, ಸಮಯದ ಜೊತೆ measure ಆದ ಒಂದು ವಸ್ತು ಅಲ್ಲ. ಅವನ್ನು ಜೋಡಿಸಿದರೆ ಎಂದೂ ನಡೆಯದ ದಾರಿಯನ್ನು ಸೃಷ್ಟಿಸಿದಂತೆ.",
+      "callout": {
+        "title": "Correlation ಎಂದರೆ cause ಅಲ್ಲ",
+        "md": "Scatter plot ಎರಡು ವಿಷಯಗಳು ಜೊತೆಯಾಗಿ ಬದಲಾಗುತ್ತವೆ ಎಂದು ತೋರಿಸುತ್ತೆ, ಯಾಕೆ ಎಂದಲ್ಲ. ಇಲ್ಲಿ cause physical ಮತ್ತು ಗೊತ್ತಿರುವಂಥದ್ದು. ಆದರೆ Monday ಮಾಡಿದ batches ನ assay ಕಡಿಮೆ ಎಂದು plot ತೋರಿಸಿದರೆ, ದಿನವೇ cause ಅಲ್ಲ; Monday ನಡೆಯುವ ಏನೋ ಒಂದು, ಅದನ್ನು ತನಿಖೆ ಮಾಡಬೇಕು."
+      }
+    },
+    {
+      "heading": "Groups ಹೋಲಿಸುವುದು: plt.boxplot()",
+      "md": "**Box plot** values ನ ಇಡೀ group ಅನ್ನು ಒಂದು ಸಣ್ಣ ಚಿತ್ರದಲ್ಲಿ ಸಂಕ್ಷೇಪಿಸುತ್ತೆ, ಹಾಗಾಗಿ ಹಲವು groups ಪಕ್ಕ ಪಕ್ಕ ಹಿಡಿಸುತ್ತವೆ.\n\n```python\nimport matplotlib.pyplot as plt\nimport statistics\n\n# Dissolution (%) at 30 minutes: 10 tablets from each production line\nline_a = [88, 91, 85, 90, 87, 92, 89, 86, 90, 88]\nline_b = [84, 79, 88, 82, 85, 80, 83, 86, 81, 70]\n\nplt.boxplot([line_a, line_b], labels=[\"Line A\", \"Line B\"])\nplt.ylabel(\"Dissolved at 30 min (%)\")\nplt.show()\n\nprint(\"Median A:\", statistics.median(line_a))\nprint(\"Median B:\", statistics.median(line_b))\n```\n```\nMedian A: 88.5\nMedian B: 82.5\n```\n![ಪಕ್ಕ ಪಕ್ಕ ಎರಡು box plots: Line A ನ box ಎತ್ತರದಲ್ಲಿ ಮತ್ತು ಕಿರಿದಾಗಿ; Line B ಗೆ 70 ರಲ್ಲಿ ಒಂಟಿ point](media/bp101t/5-2/charts/s3.png)\n\n`plt.boxplot()` ಒಂದು **lists ನ list** ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ, ಪ್ರತಿ group ಗೆ ಒಂದು box, ಮತ್ತು `labels=` ಅವಕ್ಕೆ ಹೆಸರು ಕೊಡುತ್ತೆ. ಪ್ರತಿ box ಅನ್ನು ಮಧ್ಯದಿಂದ ಹೊರಕ್ಕೆ ಓದಿ:\n\n- **Box ಒಳಗಿನ orange line** **median**, ಮಧ್ಯದ value. Python ನ built-in `statistics` module ಅದೇ number ಕೊಡುತ್ತೆ: `statistics.median()`.\n- **Box** ಮೊದಲ **quartile** (Q1) ಇಂದ ಮೂರನೆಯದು (Q3) ವರೆಗೆ, ಹಾಗಾಗಿ ಅದರಲ್ಲಿ ಮಧ್ಯದ ಅರ್ಧ values. ಎತ್ತರದ box ಎಂದರೆ ಹೆಚ್ಚು ಹರಡುವಿಕೆ.\n- **Whiskers** outliers ಅಲ್ಲದ ಅತ್ಯಂತ ಸಣ್ಣ ಮತ್ತು ದೊಡ್ಡ values ವರೆಗೆ ಚಾಚುತ್ತವೆ.\n- ಒಂಟಿ **circle** ಒಂದು **outlier**.\n\nLine A ನ median, 88.5%, line B ನ 82.5% ಗಿಂತ ಹೆಚ್ಚು, ಮತ್ತು ಅದರ box ಕಿರಿದು: line A ಹೆಚ್ಚು consistent tablets ಮಾಡುತ್ತೆ. Line B ಯ ಒಂದು tablet ಉಳಿದವುಗಳಿಗಿಂತ ತುಂಬಾ ಕೆಳಗೆ, 70 ರಲ್ಲಿ.",
+      "callout": {
+        "title": "Median ಮತ್ತು quartiles",
+        "md": "Values sort ಮಾಡಿ. **Median** ಮಧ್ಯದ್ದು (ಅರ್ಧ values ಅದರ ಕೆಳಗೆ). **Q1** ಕೆಳಗೆ ಕಾಲು ಭಾಗ values, **Q3** ಕೆಳಗೆ ಮುಕ್ಕಾಲು. **Interquartile range**, IQR = Q3 − Q1, box ನ ಅಗಲ: ಮಧ್ಯದ ಅರ್ಧದ ಹರಡುವಿಕೆ."
+      }
+    },
+    {
+      "heading": "Box plot outliers ಅನ್ನು ಹೇಗೆ ಹುಡುಕುತ್ತೆ",
+      "md": "ಯಾವ points outliers ಎಂದು Matplotlib ಊಹಿಸುವುದಿಲ್ಲ. ಅದು ನಿಗದಿತ ನಿಯಮ ಬಳಸುತ್ತೆ, ಮತ್ತು ನೀವೇ ಅದನ್ನು ಲೆಕ್ಕ ಹಾಕಬಹುದು.\n\n```python\nimport matplotlib.pyplot as plt\nimport statistics\n\nline_b = [84, 79, 88, 82, 85, 80, 83, 86, 81, 70]\nq1, q2, q3 = statistics.quantiles(line_b, n=4, method=\"inclusive\")\niqr = q3 - q1\nlow = q1 - 1.5 * iqr\nhigh = q3 + 1.5 * iqr\n\nplt.boxplot(line_b)\nplt.ylabel(\"Dissolved at 30 min (%)\")\nplt.show()\n\nprint(\"Q1:\", q1, \"Median:\", q2, \"Q3:\", q3)\nprint(\"Fences:\", low, \"to\", high)\nfor x in line_b:\n    if x < low or x > high:\n        print(\"Outlier:\", x)\n```\n```\nQ1: 80.25 Median: 82.5 Q3: 84.75\nFences: 73.5 to 91.5\nOutlier: 70\n```\n![Line B ನ ಒಂದು box plot, 70 ರ point ಕೆಳಗಿನ whisker ಕೆಳಗೆ circle ಆಗಿ](media/bp101t/5-2/charts/s4.png)\n\n`statistics.quantiles(line_b, n=4, method=\"inclusive\")` sorted values ಅನ್ನು ನಾಲ್ಕು ಭಾಗಗಳಾಗಿ ಕತ್ತರಿಸಿ ಮೂರು cut points ಕೊಡುತ್ತೆ: Q1, median ಮತ್ತು Q3. `method=\"inclusive\"` Matplotlib ಬಳಸುವ ಅದೇ method.\n\nBox 84.75 − 80.25 = 4.5 ಅಗಲ. **Fences** box ನ ಪ್ರತಿ ತುದಿಯಿಂದ 1.5 box-ಅಗಲ ಆಚೆ: 80.25 − 6.75 = 73.5 ಮತ್ತು 84.75 + 6.75 = 91.5. Fences ಹೊರಗಿನ ಯಾವುದೇ value circle ಆಗಿ ಬರೆಯಲ್ಪಡುತ್ತೆ. 70, 73.5 ಗಿಂತ ಕೆಳಗೆ, ಹಾಗಾಗಿ outlier; 79, ಮುಂದಿನ ಸಣ್ಣದು, ಒಳಗೆ, ಹಾಗಾಗಿ ಕೆಳಗಿನ whisker ಅಲ್ಲೇ ನಿಲ್ಲುತ್ತೆ.",
+      "callout": {
+        "title": "Outlier ಒಂದು result",
+        "md": "Box plot ಒಂದು value ಅಸಾಮಾನ್ಯ ಎಂದು ಗುರುತಿಸುತ್ತೆ; ಅದನ್ನು ತಪ್ಪು ಮಾಡುವುದಿಲ್ಲ. QC ನಲ್ಲಿ, 70% ಮಾತ್ರ dissolve ಆದ tablet ಅನ್ನು ತನಿಖೆ ಮಾಡಲಾಗುತ್ತೆ: test ತಪ್ಪೇ, ಅಥವಾ ನಿಜವಾದ defect ಏ? Chart ಕೆಡಿಸುತ್ತೆ ಎಂದು ಅದನ್ನು ಎಂದೂ delete ಮಾಡುವುದಿಲ್ಲ, ಮತ್ತು batch pass ಆಗುವವರೆಗೆ ಮತ್ತೆ ಮತ್ತೆ test ಮಾಡುವುದಿಲ್ಲ. Results ಚೆನ್ನಾಗಿ ಕಾಣುವವರೆಗೆ ಅವನ್ನು ಎಸೆಯುವುದು ಅಥವಾ ಮತ್ತೆ test ಮಾಡುವುದನ್ನು *testing into compliance* ಎನ್ನುತ್ತಾರೆ, ಮತ್ತು ಅದು ಗಂಭೀರ GMP violation."
+      }
+    },
+    {
+      "heading": "ಯಾವ ಪ್ರಶ್ನೆಗೆ ಯಾವ chart",
+      "md": "ನೀವು ಕೇಳುತ್ತಿರುವ ಪ್ರಶ್ನೆಯಿಂದ chart ಆರಿಸಿ, ಯಾವುದು ಆಕರ್ಷಕವಾಗಿ ಕಾಣುತ್ತೆ ಎಂಬುದರಿಂದ ಅಲ್ಲ.\n\n| ಪ್ರಶ್ನೆ | Chart | Matplotlib |\n|---|---|---|\n| ಒಂದು value ಸಮಯದ ಜೊತೆ ಹೇಗೆ ಬದಲಾಗುತ್ತೆ? | Line plot | `plt.plot(x, y)` |\n| ಒಂದು measurement ನ values ಹೇಗೆ ಹರಡಿವೆ? | Histogram | `plt.hist(values, bins=...)` |\n| ಎರಡು measurements ಜೊತೆಯಾಗಿ ಬದಲಾಗುತ್ತವೆಯೇ? | Scatter plot | `plt.scatter(x, y)` |\n| Groups ಹೇಗೆ ಹೋಲುತ್ತವೆ, outliers ಇವೆಯೇ? | Box plot | `plt.boxplot([a, b], labels=[...])` |\n\nChart ತಾನು ಮಾಡಿದ ಪ್ರಶ್ನೆಗೆ ಮಾತ್ರ ಉತ್ತರಿಸಬಲ್ಲದು. 20 tablet weights ನ line plot ಇಲ್ಲದ ಕ್ರಮವನ್ನು ಸೃಷ್ಟಿಸುತ್ತೆ. Stability study ಯ histogram ಸಮಯವನ್ನು ಮರೆಮಾಡುತ್ತೆ. ಮೂರು groups ನ scatter plot ಅವುಗಳ ಹರಡುವಿಕೆಯನ್ನು box plots ಅಷ್ಟು ಸ್ಪಷ್ಟವಾಗಿ ತೋರಿಸಲಾರದು.\n\nChamp Lab ನಲ್ಲಿ ಪ್ರತಿ run ಒಂದು chart ತೋರಿಸುತ್ತೆ: ಕೊನೆಯದಾಗಿ ಬರೆದದ್ದು. ಪ್ರತಿ chart ಅನ್ನು ತನ್ನದೇ program ನಲ್ಲಿ ಇಡಿ, ಅಥವಾ ಒಂದೊಂದಾಗಿ run ಮಾಡಿ. (ಒಂದು figure ನಲ್ಲಿ ಹಲವು charts ಇಡುವುದನ್ನು lesson 5.3 ತೋರಿಸುತ್ತೆ.)",
+      "callout": {
+        "title": "ಮೊದಲು ಪ್ರಶ್ನೆ ಕೇಳಿ",
+        "md": "`plt.` ಬರೆಯುವ ಮೊದಲು ಪ್ರಶ್ನೆಯನ್ನು ಪದಗಳಲ್ಲಿ ಹೇಳಿ: *weights ಹೇಗೆ ಹರಡಿವೆ?* — histogram. *Hardness disintegration ಮೇಲೆ ಪರಿಣಾಮ ಬೀರುತ್ತದೆಯೇ?* — scatter. *Line B, line A ಗಿಂತ ಕೆಟ್ಟದೇ?* — ಪಕ್ಕ ಪಕ್ಕ box plots."
+      }
+    }
+  ],
+  "walkthrough": {
+    "intro": "Pharmacopoeia ದ weight variation test, chart ಆಗಿ. 250 mg ಅಥವಾ ಹೆಚ್ಚಿನ ಇಪ್ಪತ್ತು tablets ತಮ್ಮ average weight ಇಂದ ಗರಿಷ್ಠ 5% ಬೇರೆ ಇರಬಹುದು. ಈ program ಅವುಗಳ weights ಅನ್ನು ಎರಡೂ limits ಜೊತೆ histogram ಆಗಿ ಬರೆದು, ಅವುಗಳ ಹೊರಗಿನ ಪ್ರತಿ tablet ಎಣಿಸುತ್ತೆ.",
+    "plot": {
+      "alt": "244 ಮತ್ತು 256 mg ನಡುವೆ 20 tablet weights ನ histogram, ಕೆಂಪು dashed limit lines ದೂರದಲ್ಲಿ 237.7 ಮತ್ತು 262.7 mg ನಲ್ಲಿ"
+    },
+    "keyTerms": [
+      {
+        "meaning": "Histogram: ಪ್ರತಿ bin ನ values ಎಣಿಸುವ bars."
+      },
+      {
+        "meaning": "Bin edges 244, 246 ... 256; bins=6 ಆರು ಸಮ bins ಮಾಡುತ್ತಿತ್ತು."
+      },
+      {
+        "meaning": "ಪ್ರತಿ bar ಸುತ್ತ outline."
+      },
+      {
+        "meaning": "x ನಲ್ಲಿ chart ಅಡ್ಡಲಾಗಿ vertical line: ಒಂದು limit."
+      },
+      {
+        "meaning": "ಪ್ರತಿ item ಗೆ ಜೋಡಿಸದ ಒಂದು dot: ಎರಡು measurements ಜೊತೆಯಾಗಿ ಬದಲಾಗುತ್ತವೆಯೇ?"
+      },
+      {
+        "meaning": "ಪ್ರತಿ group ಗೆ ಒಂದು box: median, quartiles, whiskers ಮತ್ತು outliers."
+      }
+    ],
+    "steps": [
+      {
+        "say": "ಈ program ಇಪ್ಪತ್ತು tablets ಮೇಲೆ weight variation test ನಡೆಸಿ ಅದನ್ನು chart ಮೇಲೆ ಬರೆಯುತ್ತೆ."
+      },
+      {
+        "say": "ಇಪ್ಪತ್ತು weights, milligram ನಲ್ಲಿ, ತೂಗಿದ ಕ್ರಮದಲ್ಲಿ. List ಮುಂದಿನ line ನಲ್ಲಿ ಮುಂದುವರಿಯುತ್ತೆ."
+      },
+      {
+        "say": "Average weight: sum ಅನ್ನು ಎಣಿಕೆಯಿಂದ ಭಾಗಿಸಿದ್ದು. Nines ನ ಉದ್ದ ಬಾಲ computer decimals ಇಡುವ ರೀತಿ; print ಮಾಡುವಾಗ round ಅದನ್ನು ಅಚ್ಚುಕಟ್ಟು ಮಾಡುತ್ತೆ."
+      },
+      {
+        "say": "Limits average ಇಂದ ಐದು percent ಎರಡೂ ಬದಿಗೆ: ಅದರ ತೊಂಬತ್ತೈದು ಮತ್ತು ನೂರ ಐದು percent."
+      },
+      {
+        "say": "ಒಂದು histogram, ಎರಡು milligram ಅಗಲದ bins ಜೊತೆ, ಇನ್ನೂರ ನಲವತ್ತನಾಲ್ಕರಿಂದ ಇನ್ನೂರ ಐವತ್ತಾರರವರೆಗೆ, bars ಮೇಲೆ black edges ಜೊತೆ."
+      },
+      {
+        "say": "axvline vertical lines ಬರೆಯುತ್ತೆ: ಕೆಳಗಿನ ಮತ್ತು ಮೇಲಿನ limit, ಕೆಂಪು ಬಣ್ಣದಲ್ಲಿ."
+      },
+      {
+        "say": "Chart. ಪ್ರತಿ bar ಎರಡೂ ಕೆಂಪು lines ನ ಚೆನ್ನಾಗಿ ಒಳಗಿದೆ. ಹರಡುವಿಕೆ ಸುಮಾರು ಹನ್ನೊಂದು milligram; limits ಇಪ್ಪತ್ತೈದು ಅನುಮತಿಸುತ್ತವೆ."
+      },
+      {
+        "say": "Loop ಪ್ರತಿ weight ಅನ್ನು ಎರಡೂ limits ಎದುರು check ಮಾಡಿ ಹೊರಗಿನವನ್ನು ಎಣಿಸುತ್ತೆ."
+      },
+      {
+        "say": "Average, ಇನ್ನೂರ ಐವತ್ತು point ಎರಡು milligram."
+      },
+      {
+        "say": "Limits, ಇನ್ನೂರ ಮೂವತ್ತೇಳು point ಏಳು ಇಂದ ಇನ್ನೂರ ಅರವತ್ತೆರಡು point ಏಳು."
+      },
+      {
+        "say": "ಹೊರಗೆ ಯಾವುದೂ ಇಲ್ಲ. Chart ಮತ್ತು ಎಣಿಕೆ ಒಂದೇ ಮಾತು ಹೇಳುತ್ತವೆ: ಈ batch test ನ ಈ ಭಾಗ pass ಮಾಡುತ್ತೆ."
+      }
+    ]
+  },
+  "errors": {
+    "intro": "ಎರಡೂ errors ನೀವು chart ಗೆ ಕೊಡುವುದು ಮತ್ತು ಅದಕ್ಕೆ ಬೇಕಾದ್ದರ ನಡುವಿನ mismatch ಇಂದ ಬರುತ್ತವೆ.",
+    "examples": [
+      {
+        "title": "Scatter plot ನಲ್ಲಿ x ಮತ್ತು y ನ size ಬೇರೆ",
+        "md": "ನಾಲ್ಕು hardness values ಗೆ ಮೂರು disintegration times: ಒಂದು batch ಗೆ y ಇಲ್ಲ. `plt.plot()` ತರಹ, `plt.scatter()` ಗೆ ಪ್ರತಿ x ಗೆ ಒಂದು y ಬೇಕು. ಎರಡೂ lists ಅನ್ನು `len()` ಇಂದ ಎಣಿಸಿ ಕಾಣೆಯಾದ result ಹುಡುಕಿ."
+      },
+      {
+        "title": "Labels ಗಿಂತ ಹೆಚ್ಚು boxes",
+        "md": "ಎರಡು groups, ಹಾಗಾಗಿ ಎರಡು boxes, ಆದರೆ label ಒಂದೇ. `labels=` ಗೆ ಪ್ರತಿ group ಗೆ ನಿಖರವಾಗಿ ಒಂದು ಹೆಸರು ಬೇಕು, ಅದೇ ಕ್ರಮದಲ್ಲಿ: `labels=[\"Line A\", \"Line B\"]`."
+      }
+    ]
+  },
+  "mistakes": [
+    {
+      "mistake": "ಕ್ರಮವಿಲ್ಲದ measurements ನ line plot ಬರೆಯುವುದು",
+      "see": "Error ಇಲ್ಲ, ಆದರೆ tablet 1 ಅನ್ನು tablet 2 ಗೆ tablet 3 ಗೆ ಜೋಡಿಸುವ zigzag, ಅರ್ಥವಿಲ್ಲದ್ದು",
+      "fix": "ಒಂದು measurement ನ ಹರಡುವಿಕೆಗೆ `plt.hist()`; ಪ್ರತಿ item ನ ಎರಡು measurements ಗೆ `plt.scatter()`."
+    },
+    {
+      "mistake": "boxplot ಗೆ ಎರಡು ಬೇರೆ lists ಕೊಡುವುದು: `plt.boxplot(line_a, line_b)`",
+      "see": "Error ಇಲ್ಲ, ಆದರೆ ಒಂದೇ box, line_a ದು, notch ಕತ್ತರಿಸಿದ್ದು: ಎರಡನೇ list ಅನ್ನು group ಅಲ್ಲ, setting (notch=) ಎಂದು ತೆಗೆದುಕೊಳ್ಳಲಾಯಿತು",
+      "fix": "Groups ಅನ್ನು ಒಂದು list ನಲ್ಲಿ ಇಡಿ: `plt.boxplot([line_a, line_b], labels=[\"A\", \"B\"])`."
+    },
+    {
+      "mistake": "Box ನ line ಅನ್ನು mean ಎಂದು ಓದುವುದು",
+      "see": "Error ಇಲ್ಲ, ಆದರೆ report ನಲ್ಲಿ ತಪ್ಪು number",
+      "fix": "Line **median**. ಅದನ್ನು report ಮಾಡಲು `statistics.median()`, mean ಬೇಕಾದರೆ `sum()/len()`."
+    },
+    {
+      "mistake": "Chart ಅಚ್ಚುಕಟ್ಟಾಗಿ ಕಾಣುವವರೆಗೆ outlier ಅನ್ನು delete ಅಥವಾ ಮತ್ತೆ test ಮಾಡುವುದು",
+      "see": "ಅಚ್ಚುಕಟ್ಟು box plot ಮತ್ತು falsified record: testing into compliance",
+      "fix": "ಪ್ರತಿ result ಇಟ್ಟುಕೊಳ್ಳಿ. Outlier ತನಿಖೆ ಮಾಡಿ, ಸಿಕ್ಕಿದ್ದನ್ನು record ಮಾಡಿ."
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Capsule fill weights ನ ಹರಡುವಿಕೆ",
+      "md": "`fill` ನ **histogram** ಅನ್ನು **6 bins** ಮತ್ತು **black edges** ಜೊತೆ ಬರೆಯಿರಿ. ನಂತರ ಅತ್ಯಂತ ಹಗುರ ಮತ್ತು ಅತ್ಯಂತ ಭಾರ fill weights print ಮಾಡಿ. Chart ಬರಬೇಕು, ಮತ್ತು output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "plt.hist(fill, bins=6, edgecolor=\"black\"), ನಂತರ plt.show().",
+        "min(fill) ಮತ್ತು max(fill) ಅತ್ಯಂತ ಹಗುರ ಮತ್ತು ಭಾರ ಕೊಡುತ್ತವೆ."
+      ],
+      "solutionNote": "Fills 294.9 ಇಂದ 305.0 mg ವರೆಗೆ ಹರಡಿವೆ, ಸುಮಾರು 300 ± 5 mg. 300 mg ಅಥವಾ ಹೆಚ್ಚಿನ capsules ಗೆ pharmacopoeia average ನ ± 7.5% ಅನುಮತಿಸುತ್ತೆ, ಹಾಗಾಗಿ ಈ batch ಆರಾಮವಾಗಿ ಒಳಗಿದೆ."
+    },
+    {
+      "title": "ಹೆಚ್ಚು hard tablets, ಕಡಿಮೆ friable?",
+      "md": "Hardness (x) ಎದುರು friability (y) ನ **scatter plot** ಅನ್ನು axis labels ಜೊತೆ ಬರೆಯಿರಿ. ನಂತರ ಅವುಗಳ **correlation** ಅನ್ನು 2 decimals ಗೆ round ಮಾಡಿ print ಮಾಡಿ. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "plt.scatter(trials[\"hardness\"], trials[\"friability\"])",
+        "round(trials[\"hardness\"].corr(trials[\"friability\"]), 2)"
+      ],
+      "solutionNote": "−0.99 correlation: hardness ಏರಿದಂತೆ friability ಇಳಿಯುತ್ತೆ, ಬಹುತೇಕ ನೇರ line ನಲ್ಲಿ. Friability ಗೆ pharmacopoeia limit 1%; ಎಂಟೂ trials pass, ಅತ್ಯಂತ soft ಆದದ್ದು fail ಗೆ ಅತ್ಯಂತ ಹತ್ತಿರ."
+    },
+    {
+      "title": "ಮೂರು API suppliers ಹೋಲಿಕೆ",
+      "md": "ಮೂರು suppliers ನ **box plots** ಅನ್ನು ಪಕ್ಕ ಪಕ್ಕ ಬರೆಯಿರಿ, labels `S1`, `S2` ಮತ್ತು `S3`. ನಂತರ ಪ್ರತಿಯೊಂದರ **median** print ಮಾಡಿ. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "plt.boxplot([s1, s2, s3], labels=[\"S1\", \"S2\", \"S3\"])",
+        "statistics.median(s1), s2 ಮತ್ತು s3 ಗೂ ಹಾಗೆಯೇ."
+      ],
+      "solutionNote": "Medians ಬಹುತೇಕ ಒಂದೇ, ಆದರೆ boxes ಅಲ್ಲ: S2 ನ box ಹಲವು ಪಟ್ಟು ಎತ್ತರ. ಅದರ tablets 95.9 ಇಂದ 103.1% ವರೆಗೆ ತೂಗಾಡುತ್ತವೆ. ಎಲ್ಲವೂ 95–105% ಒಳಗೆ, ಆದರೆ ಪ್ರಶ್ನಿಸಬೇಕಾದ supplier S2. ಕೇವಲ medians ಇದನ್ನು ಮರೆಮಾಡುತ್ತಿದ್ದವು."
+    },
+    {
+      "title": "ಕಡಿಮೆ ತುಂಬಿದ bottle ಹುಡುಕಿ",
+      "md": "`statistics.quantiles()` ಇಂದ quartiles, ನಂತರ **fences** (Q1 ಮತ್ತು Q3 ಆಚೆ 1.5 × IQR) ಲೆಕ್ಕ ಹಾಕಿ. `vol` ನ **box plot** ಬರೆದು, fences ಅನ್ನು **2** decimals ಗೆ round ಮಾಡಿ print ಮಾಡಿ, ಮತ್ತು ಪ್ರತಿ **outlier** print ಮಾಡಿ. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
+      "hints": [
+        "q1, q2, q3 = statistics.quantiles(vol, n=4, method=\"inclusive\"); iqr = q3 - q1",
+        "low = q1 - 1.5 * iqr ಮತ್ತು high = q3 + 1.5 * iqr; vol ಮೇಲೆ loop ಮಾಡಿ, low ಗಿಂತ ಕೆಳಗಿನ ಅಥವಾ high ಗಿಂತ ಮೇಲಿನ ಪ್ರತಿ v print ಮಾಡಿ."
+      ],
+      "solutionNote": "97.1 mL ಉಳಿದವುಗಳಿಗಿಂತ ತುಂಬಾ ಕೆಳಗೆ. ಒಂದು ಕಡಿಮೆ ತುಂಬಿದ bottle filling nozzle ಕಡೆ ಬೆರಳು ತೋರಿಸುತ್ತೆ; line check ಆಗುತ್ತೆ ಮತ್ತು result record ಆಗುತ್ತೆ, ತೆಗೆದುಹಾಕುವುದಿಲ್ಲ."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "ನೀವು 20 tablets ತೂಗಿದ್ದೀರಿ ಮತ್ತು weights ಹೇಗೆ ಹರಡಿವೆ ಎಂದು ನೋಡಬೇಕು. ಯಾವ chart?",
+      "why": "Histogram ಪ್ರತಿ bin ನಲ್ಲಿ ಎಷ್ಟು values ಎಂದು ಎಣಿಸುತ್ತೆ, ಅದು ಒಂದು measurement ನ ಹರಡುವಿಕೆ ತೋರಿಸುತ್ತೆ."
+    },
+    {
+      "q": "Histogram ನಲ್ಲಿ bar ನ ಎತ್ತರ ಏನು ತೋರಿಸುತ್ತೆ?",
+      "why": "ಪ್ರತಿ bar ತನ್ನ ಎರಡು bin edges ನಡುವಿನ values ಎಣಿಸುತ್ತೆ."
+    },
+    {
+      "q": "Hardness ಮತ್ತು disintegration time ನ scatter plot ನ correlation 0.99. ಅದರ ಅರ್ಥ?",
+      "why": "+1 ಹತ್ತಿರ ಎಂದರೆ ಬಲವಾದ positive ನೇರ-line ಸಂಬಂಧ. Correlation ಒಂದೇ cause ಸಾಬೀತು ಮಾಡುವುದಿಲ್ಲ."
+    },
+    {
+      "q": "Box plot ನ box ಒಳಗಿನ line ಏನು?",
+      "why": "ಮಧ್ಯದ line median; box Q1 ಇಂದ Q3 ವರೆಗೆ."
+    },
+    {
+      "q": "Q1 = 80 ಮತ್ತು Q3 = 84. ಯಾವ value ಗಿಂತ ಮೇಲಿನ point outlier?",
+      "why": "IQR = 4, ಹಾಗಾಗಿ ಮೇಲಿನ fence 84 + 1.5 × 4 = 90."
+    },
+    {
+      "q": "ಯಾವುದು ಎರಡು box plots ಅನ್ನು ಪಕ್ಕ ಪಕ್ಕ ಬರೆಯುತ್ತೆ?",
+      "why": "boxplot groups ಇರುವ ಒಂದು list ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ; labels ಪ್ರತಿ box ಗೆ ಹೆಸರು ಕೊಡುತ್ತೆ."
+    }
+  ],
+  "exam": {
+    "note": "Practice ಗಾಗಿ important questions. University ಯ ನಿಜವಾದ questions ಬೇರೆ ಇರಬಹುದು."
+  },
+  "mindmap": {
+    "label": "Lesson 5.2 · Histograms, scatter ಮತ್ತು box plots",
+    "children": [
+      {
+        "label": "Histogram",
+        "children": [
+          {
+            "label": "plt.hist(values, bins)"
+          },
+          {
+            "label": "Bar = ಪ್ರತಿ bin ನ ಎಣಿಕೆ"
+          },
+          {
+            "label": "ಹರಡುವಿಕೆ ತೋರಿಸುತ್ತೆ"
+          }
+        ]
+      },
+      {
+        "label": "Scatter",
+        "children": [
+          {
+            "label": "plt.scatter(x, y)"
+          },
+          {
+            "label": "Dots, ಜೋಡಿಸಿಲ್ಲ"
+          },
+          {
+            "label": "Correlation −1 ಇಂದ +1"
+          }
+        ]
+      },
+      {
+        "label": "Box plot",
+        "children": [
+          {
+            "label": "plt.boxplot([a, b], labels)"
+          },
+          {
+            "label": "Box ನಲ್ಲಿ median"
+          },
+          {
+            "label": "Box = Q1 ಇಂದ Q3"
+          }
+        ]
+      },
+      {
+        "label": "Outliers",
+        "children": [
+          {
+            "label": "Fences: 1.5 × IQR"
+          },
+          {
+            "label": "statistics.quantiles()"
+          },
+          {
+            "label": "ತನಿಖೆ ಮಾಡಿ, delete ಬೇಡ"
+          }
+        ]
+      },
+      {
+        "label": "ಯಾವ chart?",
+        "children": [
+          {
+            "label": "ಸಮಯ → line"
+          },
+          {
+            "label": "ಹರಡುವಿಕೆ → histogram"
+          },
+          {
+            "label": "Groups → box plot"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "**Histogram**, `plt.hist(values, bins=...)`, ಒಂದು measurement ಹೇಗೆ ಹರಡಿದೆ ಎಂದು ತೋರಿಸುತ್ತೆ: ಪ್ರತಿ bar ತನ್ನ bin ನ values ಎಣಿಸುತ್ತೆ.",
+    "**Scatter plot**, `plt.scatter(x, y)`, ಎರಡು measurements ಜೊತೆಯಾಗಿ ಬದಲಾಗುತ್ತವೆಯೇ ಎಂದು ತೋರಿಸುತ್ತೆ; `.corr()` correlation ಕೊಡುತ್ತೆ, −1 ಇಂದ +1. Correlation ಎಂದರೆ cause ಅಲ್ಲ.",
+    "**Box plot**, `plt.boxplot([a, b], labels=[...])`, groups ಹೋಲಿಸುತ್ತೆ: box ನಲ್ಲಿ median, Q1 ಇಂದ Q3 ವರೆಗೆ box, ಸಾಮಾನ್ಯ extreme values ವರೆಗೆ whiskers.",
+    "Box ಇಂದ 1.5 × IQR ಗಿಂತ ಹೆಚ್ಚು ದೂರದ points **outliers** ಆಗಿ ಬರೆಯಲ್ಪಡುತ್ತವೆ. Outlier ತನಿಖೆ ಮಾಡಲಾಗುತ್ತೆ, ಎಂದೂ delete ಅಥವಾ ಮರು-test ಮಾಡಿ ತೆಗೆಯುವುದಿಲ್ಲ.",
+    "ಪ್ರಶ್ನೆಯಿಂದ chart ಆರಿಸಿ: ಸಮಯದ ಜೊತೆ ಬದಲಾವಣೆ → line, ಹರಡುವಿಕೆ → histogram, ಸಂಬಂಧ → scatter, groups → box plot."
+  ],
+  "animations": [
+    {
+      "steps": [
+        {
+          "say": "ಇಪ್ಪತ್ತು tablet weights, ಇನ್ನೂರ ನಲವತ್ತನಾಲ್ಕು point ಎಂಟರಿಂದ ಇನ್ನೂರ ಐವತ್ತೈದು point ನಾಲ್ಕು milligram ವರೆಗೆ."
+        },
+        {
+          "say": "ಮೊದಲ step. Range ಅನ್ನು ಎರಡು milligram ಅಗಲದ ಸಮ ಭಾಗಗಳಾಗಿ ಕತ್ತರಿಸಲಾಗುತ್ತೆ. ಇವು bins."
+        },
+        {
+          "say": "ಎರಡನೇ step. ಪ್ರತಿ weight ತನ್ನ bin ಗೆ ಬೀಳುತ್ತೆ. ಇನ್ನೂರ ನಲವತ್ತೆಂಟು point ಎರಡು, ಇನ್ನೂರ ನಲವತ್ತೆಂಟರಿಂದ ಇನ್ನೂರ ಐವತ್ತರ bin ಗೆ ಹೋಗುತ್ತೆ."
+        },
+        {
+          "say": "ಮೂರನೇ step. ಪ್ರತಿ bin ನ ಎಣಿಕೆ ಅದರ bar ನ ಎತ್ತರ ಆಗುತ್ತೆ."
+        },
+        {
+          "say": "ಮಧ್ಯದಲ್ಲಿ ಎತ್ತರ, ಅಂಚುಗಳಲ್ಲಿ ಗಿಡ್ಡ: ಹೆಚ್ಚಿನ tablets ನ weight average ಹತ್ತಿರ. Histogram ಇರುವುದೇ ಈ shape ಗಾಗಿ."
+        }
+      ]
+    }
+  ],
+  "translatedSections": [
+    "hook",
+    "learn",
+    "explanation",
+    "walkthrough",
+    "errors",
+    "mistakes",
+    "tasks",
+    "quiz",
+    "exam",
+    "mindmap",
+    "summary",
+    "animations",
+    "glossary"
+  ],
+  "glossary": [
+    {
+      "meaning": "ಒಂದು measurement ಹೇಗೆ ಹರಡಿದೆ ಎಂಬ chart: range ಅನ್ನು bins ಆಗಿ ಕತ್ತರಿಸಿ, ಪ್ರತಿ bar ತನ್ನ bin ನ values ಎಣಿಸುತ್ತೆ."
+    },
+    {
+      "meaning": "Histogram range ಅನ್ನು ಕತ್ತರಿಸುವ ಸಮ ಭಾಗಗಳು. bins=6 ಆರು ಮಾಡುತ್ತೆ; bins=range(244, 258, 2) edges ನಿಗದಿ ಮಾಡುತ್ತೆ."
+    },
+    {
+      "meaning": "ಪ್ರತಿ item ಗೆ ಅದರ (x, y) ನಲ್ಲಿ ಜೋಡಿಸದ ಒಂದು dot, ಎರಡು measurements ಜೊತೆಯಾಗಿ ಬದಲಾಗುತ್ತವೆಯೇ ಎಂದು ನೋಡಲು."
+    },
+    {
+      "meaning": "ಎರಡು measurements ಎಷ್ಟು ಹತ್ತಿರವಾಗಿ ಜೊತೆಗೆ ನೇರ line ಅನುಸರಿಸುತ್ತವೆ ಎಂಬ -1 ಇಂದ +1 ರ number. ಇದು cause ಸಾಬೀತು ಮಾಡುವುದಿಲ್ಲ."
+    },
+    {
+      "meaning": "ಒಂದು group ನ ಸಾರಾಂಶ: median line, Q1 ಇಂದ Q3 ವರೆಗೆ box, whiskers, ಮತ್ತು outliers circles ಆಗಿ. Groups ಹೋಲಿಸಲು ಒಳ್ಳೆಯದು."
+    },
+    {
+      "meaning": "Sorted data ಅನ್ನು ನಾಲ್ಕು ಸಮ ಭಾಗಗಳಾಗಿ ಕತ್ತರಿಸುವ ಮೂರು values: Q1, median ಮತ್ತು Q3. IQR = Q3 - Q1."
+    },
+    {
+      "meaning": "Box ಇಂದ 1.5 x IQR ಗಿಂತ ಹೆಚ್ಚು ದೂರದ value. ಇದನ್ನು ತನಿಖೆ ಮಾಡಲಾಗುತ್ತೆ, ಎಂದೂ delete ಮಾಡುವುದಿಲ್ಲ."
+    }
+  ]
+}

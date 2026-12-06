@@ -1,0 +1,161 @@
+{
+  "course": "bp101t",
+  "lesson": "5-2",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "en",
+      "tts": [
+        "This program runs the weight variation test on twenty tablets and draws it.",
+        "The twenty weights, in milligrams, in the order they were weighed. The list continues on the next line.",
+        "The average weight: the sum divided by the count. The long tail of nines is how a computer stores decimals; round() tidies it when we print.",
+        "The limits are five percent either side of the average: ninety five and a hundred and five percent of it.",
+        "A histogram, with bins two milligrams wide from two hundred forty four to two hundred fifty six, and black edges on the bars.",
+        "axvline draws vertical lines: the lower and upper limits, in red.",
+        "The chart. Every bar sits well inside the two red lines. The spread is about eleven milligrams; the limits allow twenty five.",
+        "The loop checks each weight against both limits and counts the ones outside.",
+        "The average, two hundred fifty point two milligrams.",
+        "The limits, two thirty seven point seven to two sixty two point seven.",
+        "None outside. The chart and the count agree: this batch passes this part of the test."
+      ],
+      "display": [
+        "This program runs the weight variation test on twenty tablets and draws it.",
+        "The twenty weights, in milligrams, in the order they were weighed. The list continues on the next line.",
+        "The average weight: the sum divided by the count. The long tail of nines is how a computer stores decimals; round() tidies it when we print.",
+        "The limits are five percent either side of the average: ninety five and a hundred and five percent of it.",
+        "A histogram, with bins two milligrams wide from two hundred forty four to two hundred fifty six, and black edges on the bars.",
+        "axvline draws vertical lines: the lower and upper limits, in red.",
+        "The chart. Every bar sits well inside the two red lines. The spread is about eleven milligrams; the limits allow twenty five.",
+        "The loop checks each weight against both limits and counts the ones outside.",
+        "The average, two hundred fifty point two milligrams.",
+        "The limits, two thirty seven point seven to two sixty two point seven.",
+        "None outside. The chart and the count agree: this batch passes this part of the test."
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "hi",
+      "tts": [
+        "यह program बीस tablets पर weight variation test चलाता है और उसे chart पर बनाता है।",
+        "बीस weights, milligram में, उसी क्रम में जिसमें तौली गईं। List अगली line में जारी है।",
+        "Average weight: sum को गिनती से भाग। Nines की लंबी पूँछ computer के decimals रखने का तरीका है; print करते समय round उसे साफ़ कर देता है।",
+        "Limits average से पाँच percent दोनों तरफ़ हैं: उसका पंचानवे और एक सौ पाँच percent।",
+        "एक histogram, दो milligram चौड़े bins के साथ, दो सौ चौवालीस से दो सौ छप्पन तक, bars पर black edges के साथ।",
+        "axvline vertical lines बनाता है: निचली और ऊपरी limit, लाल रंग में।",
+        "Chart। हर bar दोनों लाल lines के काफ़ी अंदर है। फैलाव लगभग ग्यारह milligram है; limits पच्चीस allow करती हैं।",
+        "Loop हर weight को दोनों limits से check करता है और बाहर वालों को गिनता है।",
+        "Average, दो सौ पचास point दो milligram।",
+        "Limits, दो सौ सैंतीस point सात से दो सौ बासठ point सात।",
+        "बाहर कोई नहीं। Chart और गिनती एक बात कहते हैं: यह batch test का यह हिस्सा pass करता है।"
+      ],
+      "display": [
+        "यह program बीस tablets पर weight variation test चलाता है और उसे chart पर बनाता है।",
+        "बीस weights, milligram में, उसी क्रम में जिसमें तौली गईं। List अगली line में जारी है।",
+        "Average weight: sum को गिनती से भाग। Nines की लंबी पूँछ computer के decimals रखने का तरीका है; print करते समय round उसे साफ़ कर देता है।",
+        "Limits average से पाँच percent दोनों तरफ़ हैं: उसका पंचानवे और एक सौ पाँच percent।",
+        "एक histogram, दो milligram चौड़े bins के साथ, दो सौ चौवालीस से दो सौ छप्पन तक, bars पर black edges के साथ।",
+        "axvline vertical lines बनाता है: निचली और ऊपरी limit, लाल रंग में।",
+        "Chart। हर bar दोनों लाल lines के काफ़ी अंदर है। फैलाव लगभग ग्यारह milligram है; limits पच्चीस allow करती हैं।",
+        "Loop हर weight को दोनों limits से check करता है और बाहर वालों को गिनता है।",
+        "Average, दो सौ पचास point दो milligram।",
+        "Limits, दो सौ सैंतीस point सात से दो सौ बासठ point सात।",
+        "बाहर कोई नहीं। Chart और गिनती एक बात कहते हैं: यह batch test का यह हिस्सा pass करता है।"
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "kn",
+      "tts": [
+        "ಈ program ಇಪ್ಪತ್ತು tablets ಮೇಲೆ weight variation test ನಡೆಸಿ ಅದನ್ನು chart ಮೇಲೆ ಬರೆಯುತ್ತೆ.",
+        "ಇಪ್ಪತ್ತು weights, milligram ನಲ್ಲಿ, ತೂಗಿದ ಕ್ರಮದಲ್ಲಿ. List ಮುಂದಿನ line ನಲ್ಲಿ ಮುಂದುವರಿಯುತ್ತೆ.",
+        "Average weight: sum ಅನ್ನು ಎಣಿಕೆಯಿಂದ ಭಾಗಿಸಿದ್ದು. Nines ನ ಉದ್ದ ಬಾಲ computer decimals ಇಡುವ ರೀತಿ; print ಮಾಡುವಾಗ round ಅದನ್ನು ಅಚ್ಚುಕಟ್ಟು ಮಾಡುತ್ತೆ.",
+        "Limits average ಇಂದ ಐದು percent ಎರಡೂ ಬದಿಗೆ: ಅದರ ತೊಂಬತ್ತೈದು ಮತ್ತು ನೂರ ಐದು percent.",
+        "ಒಂದು histogram, ಎರಡು milligram ಅಗಲದ bins ಜೊತೆ, ಇನ್ನೂರ ನಲವತ್ತನಾಲ್ಕರಿಂದ ಇನ್ನೂರ ಐವತ್ತಾರರವರೆಗೆ, bars ಮೇಲೆ black edges ಜೊತೆ.",
+        "axvline vertical lines ಬರೆಯುತ್ತೆ: ಕೆಳಗಿನ ಮತ್ತು ಮೇಲಿನ limit, ಕೆಂಪು ಬಣ್ಣದಲ್ಲಿ.",
+        "Chart. ಪ್ರತಿ bar ಎರಡೂ ಕೆಂಪು lines ನ ಚೆನ್ನಾಗಿ ಒಳಗಿದೆ. ಹರಡುವಿಕೆ ಸುಮಾರು ಹನ್ನೊಂದು milligram; limits ಇಪ್ಪತ್ತೈದು ಅನುಮತಿಸುತ್ತವೆ.",
+        "Loop ಪ್ರತಿ weight ಅನ್ನು ಎರಡೂ limits ಎದುರು check ಮಾಡಿ ಹೊರಗಿನವನ್ನು ಎಣಿಸುತ್ತೆ.",
+        "Average, ಇನ್ನೂರ ಐವತ್ತು point ಎರಡು milligram.",
+        "Limits, ಇನ್ನೂರ ಮೂವತ್ತೇಳು point ಏಳು ಇಂದ ಇನ್ನೂರ ಅರವತ್ತೆರಡು point ಏಳು.",
+        "ಹೊರಗೆ ಯಾವುದೂ ಇಲ್ಲ. Chart ಮತ್ತು ಎಣಿಕೆ ಒಂದೇ ಮಾತು ಹೇಳುತ್ತವೆ: ಈ batch test ನ ಈ ಭಾಗ pass ಮಾಡುತ್ತೆ."
+      ],
+      "display": [
+        "ಈ program ಇಪ್ಪತ್ತು tablets ಮೇಲೆ weight variation test ನಡೆಸಿ ಅದನ್ನು chart ಮೇಲೆ ಬರೆಯುತ್ತೆ.",
+        "ಇಪ್ಪತ್ತು weights, milligram ನಲ್ಲಿ, ತೂಗಿದ ಕ್ರಮದಲ್ಲಿ. List ಮುಂದಿನ line ನಲ್ಲಿ ಮುಂದುವರಿಯುತ್ತೆ.",
+        "Average weight: sum ಅನ್ನು ಎಣಿಕೆಯಿಂದ ಭಾಗಿಸಿದ್ದು. Nines ನ ಉದ್ದ ಬಾಲ computer decimals ಇಡುವ ರೀತಿ; print ಮಾಡುವಾಗ round ಅದನ್ನು ಅಚ್ಚುಕಟ್ಟು ಮಾಡುತ್ತೆ.",
+        "Limits average ಇಂದ ಐದು percent ಎರಡೂ ಬದಿಗೆ: ಅದರ ತೊಂಬತ್ತೈದು ಮತ್ತು ನೂರ ಐದು percent.",
+        "ಒಂದು histogram, ಎರಡು milligram ಅಗಲದ bins ಜೊತೆ, ಇನ್ನೂರ ನಲವತ್ತನಾಲ್ಕರಿಂದ ಇನ್ನೂರ ಐವತ್ತಾರರವರೆಗೆ, bars ಮೇಲೆ black edges ಜೊತೆ.",
+        "axvline vertical lines ಬರೆಯುತ್ತೆ: ಕೆಳಗಿನ ಮತ್ತು ಮೇಲಿನ limit, ಕೆಂಪು ಬಣ್ಣದಲ್ಲಿ.",
+        "Chart. ಪ್ರತಿ bar ಎರಡೂ ಕೆಂಪು lines ನ ಚೆನ್ನಾಗಿ ಒಳಗಿದೆ. ಹರಡುವಿಕೆ ಸುಮಾರು ಹನ್ನೊಂದು milligram; limits ಇಪ್ಪತ್ತೈದು ಅನುಮತಿಸುತ್ತವೆ.",
+        "Loop ಪ್ರತಿ weight ಅನ್ನು ಎರಡೂ limits ಎದುರು check ಮಾಡಿ ಹೊರಗಿನವನ್ನು ಎಣಿಸುತ್ತೆ.",
+        "Average, ಇನ್ನೂರ ಐವತ್ತು point ಎರಡು milligram.",
+        "Limits, ಇನ್ನೂರ ಮೂವತ್ತೇಳು point ಏಳು ಇಂದ ಇನ್ನೂರ ಅರವತ್ತೆರಡು point ಏಳು.",
+        "ಹೊರಗೆ ಯಾವುದೂ ಇಲ್ಲ. Chart ಮತ್ತು ಎಣಿಕೆ ಒಂದೇ ಮಾತು ಹೇಳುತ್ತವೆ: ಈ batch test ನ ಈ ಭಾಗ pass ಮಾಡುತ್ತೆ."
+      ]
+    },
+    {
+      "id": "anim-hist",
+      "prefix": "anim-hist-",
+      "lang": "en",
+      "tts": [
+        "Twenty tablet weights, from two hundred forty four point eight to two hundred fifty five point four milligrams.",
+        "Step one. The range is cut into equal slices, two milligrams wide. These are the bins.",
+        "Step two. Each weight is dropped into its bin. Two hundred forty eight point two goes in the bin from two forty eight to two fifty.",
+        "Step three. Each bin's count becomes the height of its bar.",
+        "Tall in the middle, short at the edges: most tablets weigh close to the average. That shape is what the histogram is for."
+      ],
+      "display": [
+        "Twenty tablet weights, from two hundred forty four point eight to two hundred fifty five point four milligrams.",
+        "Step one. The range is cut into equal slices, two milligrams wide. These are the bins.",
+        "Step two. Each weight is dropped into its bin. Two hundred forty eight point two goes in the bin from two forty eight to two fifty.",
+        "Step three. Each bin's count becomes the height of its bar.",
+        "Tall in the middle, short at the edges: most tablets weigh close to the average. That shape is what the histogram is for."
+      ]
+    },
+    {
+      "id": "anim-hist",
+      "prefix": "anim-hist-",
+      "lang": "hi",
+      "tts": [
+        "बीस tablet weights, दो सौ चौवालीस point आठ से दो सौ पचपन point चार milligram तक।",
+        "पहला step। Range को दो milligram चौड़े बराबर हिस्सों में काटा जाता है। ये bins हैं।",
+        "दूसरा step। हर weight अपने bin में डाला जाता है। दो सौ अड़तालीस point दो, दो सौ अड़तालीस से दो सौ पचास वाले bin में जाता है।",
+        "तीसरा step। हर bin की गिनती उसके bar की ऊँचाई बनती है।",
+        "बीच में ऊँचा, किनारों पर छोटा: ज़्यादातर tablets का weight average के पास है। Histogram इसी shape के लिए है।"
+      ],
+      "display": [
+        "बीस tablet weights, दो सौ चौवालीस point आठ से दो सौ पचपन point चार milligram तक।",
+        "पहला step। Range को दो milligram चौड़े बराबर हिस्सों में काटा जाता है। ये bins हैं।",
+        "दूसरा step। हर weight अपने bin में डाला जाता है। दो सौ अड़तालीस point दो, दो सौ अड़तालीस से दो सौ पचास वाले bin में जाता है।",
+        "तीसरा step। हर bin की गिनती उसके bar की ऊँचाई बनती है।",
+        "बीच में ऊँचा, किनारों पर छोटा: ज़्यादातर tablets का weight average के पास है। Histogram इसी shape के लिए है।"
+      ]
+    },
+    {
+      "id": "anim-hist",
+      "prefix": "anim-hist-",
+      "lang": "kn",
+      "tts": [
+        "ಇಪ್ಪತ್ತು tablet weights, ಇನ್ನೂರ ನಲವತ್ತನಾಲ್ಕು point ಎಂಟರಿಂದ ಇನ್ನೂರ ಐವತ್ತೈದು point ನಾಲ್ಕು milligram ವರೆಗೆ.",
+        "ಮೊದಲ step. Range ಅನ್ನು ಎರಡು milligram ಅಗಲದ ಸಮ ಭಾಗಗಳಾಗಿ ಕತ್ತರಿಸಲಾಗುತ್ತೆ. ಇವು bins.",
+        "ಎರಡನೇ step. ಪ್ರತಿ weight ತನ್ನ bin ಗೆ ಬೀಳುತ್ತೆ. ಇನ್ನೂರ ನಲವತ್ತೆಂಟು point ಎರಡು, ಇನ್ನೂರ ನಲವತ್ತೆಂಟರಿಂದ ಇನ್ನೂರ ಐವತ್ತರ bin ಗೆ ಹೋಗುತ್ತೆ.",
+        "ಮೂರನೇ step. ಪ್ರತಿ bin ನ ಎಣಿಕೆ ಅದರ bar ನ ಎತ್ತರ ಆಗುತ್ತೆ.",
+        "ಮಧ್ಯದಲ್ಲಿ ಎತ್ತರ, ಅಂಚುಗಳಲ್ಲಿ ಗಿಡ್ಡ: ಹೆಚ್ಚಿನ tablets ನ weight average ಹತ್ತಿರ. Histogram ಇರುವುದೇ ಈ shape ಗಾಗಿ."
+      ],
+      "display": [
+        "ಇಪ್ಪತ್ತು tablet weights, ಇನ್ನೂರ ನಲವತ್ತನಾಲ್ಕು point ಎಂಟರಿಂದ ಇನ್ನೂರ ಐವತ್ತೈದು point ನಾಲ್ಕು milligram ವರೆಗೆ.",
+        "ಮೊದಲ step. Range ಅನ್ನು ಎರಡು milligram ಅಗಲದ ಸಮ ಭಾಗಗಳಾಗಿ ಕತ್ತರಿಸಲಾಗುತ್ತೆ. ಇವು bins.",
+        "ಎರಡನೇ step. ಪ್ರತಿ weight ತನ್ನ bin ಗೆ ಬೀಳುತ್ತೆ. ಇನ್ನೂರ ನಲವತ್ತೆಂಟು point ಎರಡು, ಇನ್ನೂರ ನಲವತ್ತೆಂಟರಿಂದ ಇನ್ನೂರ ಐವತ್ತರ bin ಗೆ ಹೋಗುತ್ತೆ.",
+        "ಮೂರನೇ step. ಪ್ರತಿ bin ನ ಎಣಿಕೆ ಅದರ bar ನ ಎತ್ತರ ಆಗುತ್ತೆ.",
+        "ಮಧ್ಯದಲ್ಲಿ ಎತ್ತರ, ಅಂಚುಗಳಲ್ಲಿ ಗಿಡ್ಡ: ಹೆಚ್ಚಿನ tablets ನ weight average ಹತ್ತಿರ. Histogram ಇರುವುದೇ ಈ shape ಗಾಗಿ."
+      ]
+    }
+  ]
+}

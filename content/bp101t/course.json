@@ -312,8 +312,11 @@
         {
           "id": "5-2",
           "title": "Histograms, scatter and box plots",
-          "available": false,
-          "translations": []
+          "available": true,
+          "translations": [
+            "hi",
+            "kn"
+          ]
         },
         {
           "id": "5-3",
