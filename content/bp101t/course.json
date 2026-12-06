@@ -330,8 +330,11 @@
         {
           "id": "5-4",
           "title": "Concentration–time curves",
-          "available": false,
-          "translations": []
+          "available": true,
+          "translations": [
+            "hi",
+            "kn"
+          ]
         },
         {
           "id": "5-5",

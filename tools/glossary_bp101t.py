@@ -892,6 +892,40 @@ G = {
             "hi": "Figure के अंदर एक chart, अपनी x और y axis के साथ। इसके methods: ax.plot(), ax.set_title(), ax.set_xlabel()।",
             "kn": "Figure ಒಳಗಿನ ಒಂದು chart, ತನ್ನದೇ x ಮತ್ತು y axis ಜೊತೆ. ಇದರ methods: ax.plot(), ax.set_title(), ax.set_xlabel()."}),
     ],
+    "5-4": [
+        ("Concentration–time curve", {
+            "en": "A plot of a drug's plasma concentration against time after a dose: it rises during absorption, peaks, then falls during elimination.",
+            "hi": "Dose के बाद समय के सामने drug की plasma concentration का plot: absorption में बढ़ता है, peak पर पहुँचता है, फिर elimination में गिरता है।",
+            "kn": "Dose ನಂತರ ಸಮಯದ ಎದುರು drug ನ plasma concentration ನ plot: absorption ನಲ್ಲಿ ಏರುತ್ತೆ, peak ತಲುಪುತ್ತೆ, ನಂತರ elimination ನಲ್ಲಿ ಇಳಿಯುತ್ತೆ."}),
+        ("Cmax and Tmax", {
+            "en": "Cmax is the highest plasma concentration measured after a dose; Tmax is the time it was reached.",
+            "hi": "Cmax dose के बाद मापी गई सबसे ऊँची plasma concentration है; Tmax वह समय जब वह पहुँची।",
+            "kn": "Cmax dose ನಂತರ ಅಳೆದ ಅತಿ ಹೆಚ್ಚು plasma concentration; Tmax ಅದು ತಲುಪಿದ ಸಮಯ."}),
+        ("Therapeutic window", {
+            "en": "The concentration range between the minimum effective concentration (MEC) and the minimum toxic concentration (MTC).",
+            "hi": "Minimum effective concentration (MEC) और minimum toxic concentration (MTC) के बीच की concentration range।",
+            "kn": "Minimum effective concentration (MEC) ಮತ್ತು minimum toxic concentration (MTC) ನಡುವಿನ concentration range."}),
+        ("AUC", {
+            "en": "Area under the concentration–time curve: the total exposure of the body to a drug, in units like µg·h/mL.",
+            "hi": "Concentration–time curve के नीचे का क्षेत्रफल: शरीर का drug से कुल exposure, µg·h/mL जैसी units में।",
+            "kn": "Concentration–time curve ಕೆಳಗಿನ ವಿಸ್ತೀರ್ಣ: ದೇಹಕ್ಕೆ drug ನ ಒಟ್ಟು exposure, µg·h/mL ತರಹದ units ನಲ್ಲಿ."}),
+        ("Trapezoidal rule", {
+            "en": "A way to work out an area from samples: each strip is (t2 − t1) × (C1 + C2) / 2, and the strips are added up.",
+            "hi": "Samples से क्षेत्रफल निकालने का तरीका: हर strip (t2 − t1) × (C1 + C2) / 2 है, और सारी strips जोड़ी जाती हैं।",
+            "kn": "Samples ಇಂದ ವಿಸ್ತೀರ್ಣ ಕಂಡುಹಿಡಿಯುವ ವಿಧಾನ: ಪ್ರತಿ strip (t2 − t1) × (C1 + C2) / 2, ಮತ್ತು ಎಲ್ಲ strips ಕೂಡಿಸಲಾಗುತ್ತೆ."}),
+        ("Half-life", {
+            "en": "The time for the plasma concentration to fall to half, t½ = 0.693 / k, where k is the elimination rate constant.",
+            "hi": "Plasma concentration के आधी होने का समय, t½ = 0.693 / k, जहाँ k elimination rate constant है।",
+            "kn": "Plasma concentration ಅರ್ಧಕ್ಕೆ ಇಳಿಯುವ ಸಮಯ, t½ = 0.693 / k, ಇಲ್ಲಿ k elimination rate constant."}),
+        ("Log scale", {
+            "en": "An axis where each equal step multiplies the value, set with plt.yscale(\"log\"); it cannot show 0.",
+            "hi": "ऐसी axis जिसमें हर बराबर कदम value को गुणा करता है, plt.yscale(\"log\") से; यह 0 नहीं दिखा सकती।",
+            "kn": "ಪ್ರತಿ ಸಮ ಹೆಜ್ಜೆ value ಅನ್ನು ಗುಣಿಸುವ axis, plt.yscale(\"log\") ಇಂದ; ಇದು 0 ತೋರಿಸಲಾರದು."}),
+        ("Bioequivalence", {
+            "en": "When a generic gives the same AUC and Cmax as the original brand, within accepted limits, across a study's volunteers.",
+            "hi": "जब generic, study के volunteers में, मान्य सीमाओं के अंदर original brand जैसा AUC और Cmax देता है।",
+            "kn": "Study ಯ volunteers ನಲ್ಲಿ, ಒಪ್ಪಿದ ಮಿತಿಗಳ ಒಳಗೆ, generic original brand ನಷ್ಟೇ AUC ಮತ್ತು Cmax ಕೊಟ್ಟಾಗ."}),
+    ],
 }
 
 

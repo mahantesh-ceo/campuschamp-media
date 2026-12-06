@@ -1,0 +1,371 @@
+{
+  "hook": {
+    "title": "एक curve, एक dose की पूरी कहानी",
+    "md": "एक volunteer सुबह 8 बजे 500 mg की tablet निगलता है। अगले 24 घंटों तक nurse तय समय पर खून के छोटे samples लेती है, और lab हर sample में drug की मात्रा मापती है।\n\nसमय के सामने plot करने पर ये readings एक **concentration–time curve** बनाती हैं। Tablet absorb होने पर यह बढ़ता है, peak पर पहुँचता है, फिर शरीर drug निकालता है तो गिरता है। इसी एक curve से pharmacist पढ़ता है कि drug कितना ऊँचा जाता है (**Cmax**), कब (**Tmax**), कितनी देर उपयोगी range में रहता है, कुल exposure (**AUC**), और शरीर से कितनी जल्दी निकलता है (**half-life**)।\n\nयही numbers तय करते हैं कि दवा कितनी बार ली जाए, और क्या कोई generic original brand के बराबर मानकर approve हो। इस lesson में आप Python से curve बनाएँगे और हर number उससे पढ़ेंगे।"
+  },
+  "learn": [
+    "**Concentration–time curve** कैसे plot करें और उसका उठना, peak और गिरना कैसे पढ़ें",
+    "**max()** और **list.index()** से **Cmax** और **Tmax** कैसे निकालें, और peak को mark करें",
+    "**plt.axhspan()** से **therapeutic window** कैसे दिखाएँ और drug उसमें कितनी देर रहता है",
+    "**Trapezoidal rule** से **AUC** कैसे निकालें, **plt.fill_between()** से shade करें, और **log scale** plot से **half-life** कैसे निकालें"
+  ],
+  "explanation": [
+    {
+      "heading": "Concentration–time curve",
+      "md": "x axis पर समय, और y axis पर drug की **plasma concentration** (खून के तरल हिस्से में मात्रा)। Samples को line से जोड़िए और हर एक को mark कीजिए।\n\n```python\nimport matplotlib.pyplot as plt\n\n# Volunteer V-03: plasma concentration after one 500 mg tablet (illustrative data)\ntimes = [0, 0.5, 1, 1.5, 2, 3, 4, 6, 8, 12, 24]\nconc = [0.0, 4.9, 6.8, 7.2, 7.1, 6.7, 6.0, 4.2, 3.0, 1.5, 0.2]\n\nplt.plot(times, conc, marker=\"o\")\nplt.title(\"Volunteer V-03, 500 mg tablet\")\nplt.xlabel(\"Time after dose (h)\")\nplt.ylabel(\"Plasma concentration (µg/mL)\")\nplt.show()\n\nprint(\"Samples:\", len(times))\nprint(\"Last sample:\", times[-1], \"h\")\n```\n```\nSamples: 11\nLast sample: 24 h\n```\n![Concentration-time curve जो 0 से 1.5 घंटे पर 7.2 के peak तक उठता है, फिर 24 घंटे तक 0.2 पर गिरता है](media/bp101t/5-4/charts/s1.png)\n\nCurve के तीन हिस्से हैं:\n\n- **उठना**, 0 से 1.5 h: tablet घुलती है और drug, शरीर के निकालने से तेज़ absorb होता है।\n- **Peak**, 1.5 h पर: एक पल के लिए absorption और निकलना बराबर होते हैं।\n- **गिरना**, 1.5 h के बाद: absorption लगभग खत्म, और liver और kidneys drug निकालते हैं।\n\nशुरू में samples पास-पास हैं (हर 30 मिनट) और बाद में दूर (हर 4 से 12 घंटे)। Peak के पास curve तेज़ी से बदलता है, इसलिए वहीं samples चाहिए। दो samples के बीच की हर line सीधी-line का अनुमान है; असली curve smooth है।",
+      "callout": {
+        "title": "Volunteers, data points नहीं",
+        "md": "हर point एक इंसान का blood sample है। भारत में ऐसी studies को New Drugs and Clinical Trials Rules, 2019 के तहत ethics committee और drug regulator की मंज़ूरी, और हर volunteer की लिखित informed consent चाहिए। Volunteer को code से बताया जाता है, *V-03*, और samples उतने ही लिए जाते हैं जितने study को चाहिए।"
+      }
+    },
+    {
+      "heading": "Cmax और Tmax",
+      "md": "**Cmax** मापी गई सबसे ऊँची concentration है; **Tmax** वह समय जब वह पहुँची। `max()` सबसे ऊँची value ढूँढता है, और `list.index()` उसकी position देता है, जो matching समय तक ले जाती है।\n\n```python\nimport matplotlib.pyplot as plt\n\n# Volunteer V-03: plasma concentration after one 500 mg tablet (illustrative data)\ntimes = [0, 0.5, 1, 1.5, 2, 3, 4, 6, 8, 12, 24]\nconc = [0.0, 4.9, 6.8, 7.2, 7.1, 6.7, 6.0, 4.2, 3.0, 1.5, 0.2]\n\ncmax = max(conc)          # the highest concentration\ni = conc.index(cmax)      # its position in the list\ntmax = times[i]           # the time at that position\n\nplt.plot(times, conc, marker=\"o\")\nplt.annotate(\"Cmax \" + str(cmax), xy=(tmax, cmax), xytext=(5, 7.8),\n             arrowprops={\"arrowstyle\": \"->\"})\nplt.xlabel(\"Time after dose (h)\")\nplt.ylabel(\"Plasma concentration (µg/mL)\")\nplt.ylim(0, 9)\nplt.show()\n\nprint(\"Cmax:\", cmax, \"µg/mL\")\nprint(\"Tmax:\", tmax, \"h\")\n```\n```\nCmax: 7.2 µg/mL\nTmax: 1.5 h\n```\n![वही curve, Cmax 7.2 वाले note से 1.5 घंटे के peak की ओर arrow](media/bp101t/5-4/charts/s2.png)\n\n`conc.index(7.2)` 3 है, और `times[3]` 1.5: दोनों lists position-दर-position मेल खाती हैं। `str(cmax)` number को text बनाता है ताकि note के लिए `\"Cmax \"` से जुड़ सके।\n\nCmax safety के लिए ज़रूरी है, क्योंकि side effects अक्सर peak के साथ आते हैं। Tmax बताता है drug कितनी जल्दी असर करता है: 30 मिनट Tmax वाली painkiller 3 घंटे Tmax वाली से पहले काम करती है।",
+      "callout": {
+        "title": "सबसे ऊँचा sample, असली peak नहीं",
+        "md": "Cmax सबसे ऊँची **मापी गई** value है। असली peak दो samples के बीच, 1.3 h या 1.8 h पर, हो सकता है। इसीलिए studies अपेक्षित Tmax के आसपास बार-बार samples लेती हैं, और Cmax measured value के रूप में बताया जाता है, आँख से खींची smooth line से कभी नहीं।"
+      }
+    },
+    {
+      "heading": "Therapeutic window",
+      "md": "Drug अपनी **minimum effective concentration (MEC)** से ऊपर ही असर करता है, और **minimum toxic concentration (MTC)** से ऊपर toxic हो सकता है। इनके बीच का band **therapeutic window** है। `plt.axhspan()` (5.3 से) उसे shade करता है।\n\n```python\nimport matplotlib.pyplot as plt\n\n# Volunteer V-03: plasma concentration after one 500 mg tablet (illustrative data)\ntimes = [0, 0.5, 1, 1.5, 2, 3, 4, 6, 8, 12, 24]\nconc = [0.0, 4.9, 6.8, 7.2, 7.1, 6.7, 6.0, 4.2, 3.0, 1.5, 0.2]\nMEC = 2    # minimum effective concentration (µg/mL)\nMTC = 10   # minimum toxic concentration (µg/mL)\n\nplt.plot(times, conc, marker=\"o\", label=\"Plasma concentration\")\nplt.axhspan(MEC, MTC, color=\"green\", alpha=0.15, label=\"Therapeutic window\")\nplt.xlabel(\"Time after dose (h)\")\nplt.ylabel(\"Plasma concentration (µg/mL)\")\nplt.ylim(0, 12)\nplt.legend()\nplt.show()\n\nabove = []\nfor i in range(len(times)):\n    if conc[i] >= MEC:\n        above.append(times[i])\nprint(\"Above MEC from\", above[0], \"h to\", above[-1], \"h\")\nprint(\"Peak below MTC:\", max(conc) < MTC)\n```\n```\nAbove MEC from 0.5 h to 8 h\nPeak below MTC: True\n```\n![2 से 10 तक हरे band के साथ curve; curve 0.5 से 8 घंटे तक band के अंदर है](media/bp101t/5-4/charts/s3.png)\n\nLoop हर उस sample का समय रखता है जो MEC या उससे ऊपर है। `above[0]` पहला है, `above[-1]` आखिरी। Drug लगभग 0.5 h से 8 h तक window में है, और peak, 7.2, toxic level से नीचे रहता है।\n\nDosing interval के पीछे यही idea है: लगभग 8 घंटे बाद यह dose उपयोगी level से नीचे गिर जाता है, इसलिए ऐसी drug हर 8 घंटे, दिन में तीन बार, ली जाएगी। यहाँ MEC और MTC illustrative हैं; हर असली drug के अपने होते हैं।",
+      "callout": {
+        "title": "पतली windows को monitoring चाहिए",
+        "md": "कुछ drugs की window पतली होती है: toxic level effective level से ज़्यादा ऊपर नहीं। Digoxin, lithium, phenytoin और theophylline उदाहरण हैं। Hospitals मरीज़ों के खून में इनका level मापते हैं और dose adjust करते हैं, जिसे **therapeutic drug monitoring** कहते हैं। Window shade किया ऐसा chart ही results पढ़ने का तरीका है।"
+      }
+    },
+    {
+      "heading": "AUC: curve के नीचे का क्षेत्रफल",
+      "md": "**AUC** (area under the curve) समय के साथ शरीर पर drug का कुल exposure मापता है। इसकी unit concentration × time है: µg·h/mL।\n\nSamples से इसे निकालने का आम तरीका **trapezoidal rule** है। पड़ोसी samples की हर जोड़ी को सीधी line से जोड़िए, तो उसके नीचे की strip एक trapezium है: उसका क्षेत्रफल *width × (बायीं ऊँचाई + दायीं ऊँचाई) / 2* है। सारी strips जोड़िए।\n\n```python\nimport matplotlib.pyplot as plt\nimport numpy as np\n\n# Volunteer V-03: plasma concentration after one 500 mg tablet (illustrative data)\ntimes = [0, 0.5, 1, 1.5, 2, 3, 4, 6, 8, 12, 24]\nconc = [0.0, 4.9, 6.8, 7.2, 7.1, 6.7, 6.0, 4.2, 3.0, 1.5, 0.2]\n\nauc = 0\nfor i in range(len(times) - 1):\n    width = times[i + 1] - times[i]\n    auc = auc + width * (conc[i] + conc[i + 1]) / 2\n\nplt.plot(times, conc, marker=\"o\")\nplt.fill_between(times, conc, alpha=0.3)\nplt.xlabel(\"Time after dose (h)\")\nplt.ylabel(\"Plasma concentration (µg/mL)\")\nplt.show()\n\nprint(\"AUC (0-24 h):\", round(auc, 1), \"µg·h/mL\")\nprint(\"np.trapz:\", round(np.trapz(conc, times), 1))\n```\n```\nAUC (0-24 h): 61.1 µg·h/mL\nnp.trapz: 61.1\n```\n![Curve, उसके नीचे 0 से 24 घंटे तक का क्षेत्र नीले रंग से shade](media/bp101t/5-4/charts/s4.png)\n\n- `range(len(times) - 1)` 0 से 9 देता है: ग्यारह samples के बीच दस strips।\n- `width` दो samples के बीच का समय है। यह बदलता है, शुरू में 0.5 h और अंत में 12 h, इसलिए हर strip अपनी width लेती है।\n- `plt.fill_between(times, conc, alpha=0.3)` curve और 0 के बीच का क्षेत्र shade करता है: दिखने वाला AUC।\n- NumPy का `np.trapz(conc, times)` एक line में वही जोड़ करता है, और सहमत है: 61.1।",
+      "callout": {
+        "title": "Generics इन्हीं numbers पर approve होते हैं",
+        "md": "Generic को original brand के बराबर मुख्यतः **bioequivalence** study से approve किया जाता है: volunteers दोनों products लेते हैं, और उनके AUC और Cmax की तुलना होती है। ये numbers regulator के पास जाते हैं, इसलिए ठीक वही होने चाहिए जो मापा गया। अटपटे sample को हटाना, या products को मिलाने के लिए value बदलना, data fabrication है: इससे असुरक्षित दवा market में आ सकती है, और पता चलने पर regulators studies और products को reject करते हैं।"
+      }
+    },
+    {
+      "heading": "Log scale पर half-life",
+      "md": "**Half-life** (t½) वह समय है जिसमें concentration आधी हो जाती है। सामान्य axis पर गिरता हिस्सा curve है। **Log scale** पर, जहाँ axis पर बराबर दूरी का मतलब बराबर अनुपात है (1 से 2 उतना ही दूर जितना 2 से 4), वह सीधी line बन जाता है, और half-life उसके slope से पढ़ी जा सकती है।\n\n```python\nimport matplotlib.pyplot as plt\nimport math\n\n# Volunteer V-03: plasma concentration after one 500 mg tablet (illustrative data)\ntimes = [0, 0.5, 1, 1.5, 2, 3, 4, 6, 8, 12, 24]\nconc = [0.0, 4.9, 6.8, 7.2, 7.1, 6.7, 6.0, 4.2, 3.0, 1.5, 0.2]\n\nfig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10, 4))\n\nax1.plot(times, conc, marker=\"o\")\nax1.set_title(\"Linear scale\")\nax1.set_xlabel(\"Time after dose (h)\")\nax1.set_ylabel(\"Plasma concentration (µg/mL)\")\n\nax2.plot(times[1:], conc[1:], marker=\"o\")   # skip 0 h: a log axis cannot show 0\nax2.set_yscale(\"log\")\nax2.set_yticks([0.2, 0.5, 1, 2, 5])\nax2.set_yticklabels([\"0.2\", \"0.5\", \"1\", \"2\", \"5\"])\nax2.set_title(\"Log scale\")\nax2.set_xlabel(\"Time after dose (h)\")\n\nplt.tight_layout()\nplt.show()\n\n# Two points on the straight part: 4 h (index 6) and 12 h (index 9)\nk = (math.log(conc[6]) - math.log(conc[9])) / (times[9] - times[6])\nprint(\"k:\", round(k, 3), \"per h\")\nprint(\"Half-life:\", round(math.log(2) / k, 1), \"h\")\n```\n```\nk: 0.173 per h\nHalf-life: 4.0 h\n```\n![दो charts: बाएँ सामान्य axis पर curve; दाएँ log axis पर, जहाँ गिरता हिस्सा सीधी line है](media/bp101t/5-4/charts/s5.png)\n\n- `ax2.set_yscale(\"log\")` y axis को logarithmic बनाता है। एक chart के साथ यह `plt.yscale(\"log\")` है। `set_yticks()` और `set_yticklabels()` उस पर 10 की powers की जगह सादे numbers रखते हैं।\n- `times[1:]` और `conc[1:]` 0 h का sample छोड़ते हैं: 0 का log नहीं होता, इसलिए log axis उसे नहीं दिखा सकती।\n- `math.log()` natural logarithm (ln) है। Elimination rate constant *k = (ln C₁ − ln C₂) / (t₂ − t₁)* है, सीधे हिस्से के दो samples से।\n- Half-life *ln 2 / k* है, लगभग *0.693 / k*: 0.693 / 0.173 = 4.0 h।\n\nData पर जाँचिए: 4 h पर 6.0, 8 h पर 3.0, 12 h पर 1.5। हर 4 घंटे में आधा। लगभग पाँच half-lives, यहाँ 20 h, बाद लगभग सारी drug निकल चुकी होती है।",
+      "callout": {
+        "title": "Half-life",
+        "md": "**Half-life** (t½) plasma concentration के आधा गिरने का समय है। ज़्यादातर drugs के लिए यह हर concentration पर एक-सा होता है, इसीलिए गिरता हिस्सा log scale पर सीधी line है। इसे *t½ = 0.693 / k* से निकालिए, जहाँ *k* elimination rate constant है।"
+      }
+    }
+  ],
+  "walkthrough": {
+    "intro": "एक volunteer ने original brand (reference) और, दूसरे दिन, एक generic (test) लिया। यह program दोनों curves plot करता है और उनके Cmax और AUC की तुलना करता है, वे दो numbers जिन पर bioequivalence study परखी जाती है।",
+    "plot": {
+      "alt": "दो concentration-time curves: reference 1.5 घंटे पर 7.2 के peak पर; test धीरे उठकर 2 घंटे पर 6.9 तक; 3 घंटे से दोनों मेल खाते हैं; लाल dashed line 2 पर MEC दिखाती है"
+    },
+    "keyTerms": [
+      {
+        "meaning": "सबसे ऊँची concentration, और list में उसकी position, जिससे Tmax मिलता है।"
+      },
+      {
+        "meaning": "Trapezoidal rule का function, दोनों products के लिए एक ही तरह से।"
+      },
+      {
+        "meaning": "एक level पर dashed horizontal line: यहाँ, MEC।"
+      },
+      {
+        "meaning": "Test product का Cmax, reference product के Cmax के percentage में।"
+      },
+      {
+        "meaning": "Test product का AUC, reference product के AUC के percentage में।"
+      },
+      {
+        "meaning": "वह range जिसके अंदर bioequivalence study का result आना चाहिए, सभी volunteers पर परखा गया।"
+      }
+    ],
+    "steps": [
+      {
+        "say": "यह program एक volunteer के blood samples से generic tablet की तुलना original brand से करता है।"
+      },
+      {
+        "say": "घंटों में sampling के समय: शुरू में हर आधे घंटे, फिर दूर-दूर।"
+      },
+      {
+        "say": "Reference product और test product की concentrations, sample-दर-sample।"
+      },
+      {
+        "say": "Curve के नीचे के क्षेत्रफल का function, ताकि दोनों products के लिए एक ही rule use हो।"
+      },
+      {
+        "say": "Trapezoidal rule: हर strip की width गुणा उसकी दो ऊँचाइयों का औसत, सब जोड़कर।"
+      },
+      {
+        "say": "दोनों curves, हर एक अपने marker और label के साथ।"
+      },
+      {
+        "say": "दो microgram per millilitre पर लाल dashed line, minimum effective concentration।"
+      },
+      {
+        "say": "Title, volunteer के code के साथ, और दोनों axes units के साथ।"
+      },
+      {
+        "say": "Legend तीनों lines के नाम बताता है।"
+      },
+      {
+        "say": "Chart। Test product धीरे उठता है और थोड़ा नीचे और देर से, दो घंटे पर, peak करता है। तीन घंटे से दोनों curves लगभग मेल खाते हैं।"
+      },
+      {
+        "say": "Test Cmax, reference Cmax के percentage में: छह point नौ बटा सात point दो।"
+      },
+      {
+        "say": "AUC के लिए भी वही, दोनों products के लिए function से।"
+      },
+      {
+        "say": "Cmax ratio, पंचानवे point आठ percent।"
+      },
+      {
+        "say": "AUC ratio, पंचानवे point नौ percent।"
+      },
+      {
+        "say": "दोनों ratios अस्सी से एक सौ पच्चीस percent के अंदर हैं। यह एक volunteer है: असली study को कई चाहिए, और उन सब पर एक statistical test।"
+      }
+    ]
+  },
+  "errors": {
+    "intro": "दोनों errors curve के पीछे की calculations से आती हैं, chart से नहीं।",
+    "examples": [
+      {
+        "title": "NumPy array पर .index() call करना",
+        "md": "`index()` lists का है। NumPy array अपनी सबसे बड़ी value की position `np.argmax(conc)` से ढूँढता है, जो यहाँ 3 देता है। या data को list में रखिए और `conc.index(max(conc))` use कीजिए।"
+      },
+      {
+        "title": "0 का log लेना",
+        "md": "0 h का sample 0 है, और 0 का log नहीं होता। *k* को peak के बाद, गिरते हिस्से के दो samples से निकालिए: `math.log(conc[1])` और `math.log(conc[2])`।"
+      }
+    ]
+  },
+  "mistakes": [
+    {
+      "mistake": "Log scale पर 0 h का sample plot करना",
+      "see": "कोई error नहीं, पर पहला point चुपचाप chart से गायब हो जाता है",
+      "fix": "0 से ऊपर के पहले sample से plot कीजिए, `times[1:]` और `conc[1:]`, और यह बताइए।"
+    },
+    {
+      "mistake": "एक dataset में ng/mL और µg/mL मिलाना",
+      "see": "Numbers 1000 गुना बड़े या छोटे, और गलत Cmax और AUC",
+      "fix": "Plot से पहले हर value को एक unit में बदलिए (1 µg/mL = 1000 ng/mL), और unit axis label में रखिए।"
+    },
+    {
+      "mistake": "AUC को `sum(conc) * 0.5` से निकालना",
+      "see": "गलत AUC: samples बराबर दूरी पर नहीं हैं",
+      "fix": "Trapezoidal rule use कीजिए, हर strip की अपनी width के साथ: `times[i + 1] - times[i]`।"
+    },
+    {
+      "mistake": "एक volunteer के T/R ratio को \"bioequivalent\" कहना",
+      "see": "ऐसा दावा जिसे data support नहीं करता",
+      "fix": "Bioequivalence study को कई volunteers और उन सब पर statistical test चाहिए। एक volunteer का ratio उदाहरण है, सबूत नहीं।"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Peak ढूँढिए",
+      "md": "इस capsule का **Cmax** और **Tmax** निकालिए और units के साथ print कीजिए। Output बिल्कुल यह होना चाहिए:",
+      "hints": [
+        "cmax = max(conc)",
+        "conc.index(cmax) position देता है; उस position पर times[...] Tmax है। print(\"Cmax:\", cmax, \"µg/mL\")"
+      ]
+    },
+    {
+      "title": "Window के अंदर?",
+      "md": "`plt.axhspan()` से MEC से MTC तक **therapeutic window** shade कीजिए। फिर window के **अंदर** के samples (MEC से MTC, दोनों शामिल) और **MTC से ऊपर** के samples गिनिए। Output बिल्कुल यह होना चाहिए:",
+      "hints": [
+        "plt.axhspan(MEC, MTC, color=\"green\", alpha=0.15), plt.show() से पहले।",
+        "दो counters 0 पर, फिर for c in conc: if MEC <= c <= MTC तो एक में 1 जोड़िए; elif c > MTC तो दूसरे में।"
+      ],
+      "solutionNote": "दो samples, 1.5 h और 2 h पर, toxic level से ऊपर हैं। इस window के लिए यह dose बहुत ऊँचा peak बनाता है: छोटा dose ज़्यादा बार, या peak को चपटा करने वाली slow-release form, मरीज़ को window के अंदर रखेगी।"
+    },
+    {
+      "title": "Curve के नीचे का क्षेत्रफल",
+      "md": "`plt.fill_between()` से curve के नीचे का क्षेत्र shade कीजिए। फिर loop में **trapezoidal rule** से **AUC** निकालिए, और 1 decimal तक round करके print कीजिए। Output बिल्कुल यह होना चाहिए:",
+      "hints": [
+        "plt.fill_between(times, conc, alpha=0.3), plt.show() से पहले।",
+        "auc = 0, फिर for i in range(len(times) - 1): auc = auc + (times[i + 1] - times[i]) * (conc[i] + conc[i + 1]) / 2"
+      ]
+    },
+    {
+      "title": "यह कितनी देर चलता है?",
+      "md": "y axis को **log scale** बनाइए। फिर 4 h और 16 h के samples से **half-life** निकालिए, और 1 decimal तक round करके print कीजिए। Output बिल्कुल यह होना चाहिए:",
+      "hints": [
+        "Plot के बाद plt.yscale(\"log\"), फिर plt.show()।",
+        "k = (math.log(conc[2]) - math.log(conc[5])) / (times[5] - times[2]); half-life math.log(2) / k है।"
+      ],
+      "solutionNote": "4 h पर 8.0 से 16 h पर 2.0 तक 12 घंटों में दो बार आधा होना है: 6 घंटे की half-life। आखिरी dose के पाँच half-lives, 30 घंटे, बाद लगभग सारी drug निकल चुकी होती है, जो तब ज़रूरी है जब मरीज़ दूसरी दवा पर जाता है।"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Concentration–time curve पर **Tmax** क्या है?",
+      "why": "Cmax सबसे ऊँची concentration है; Tmax वह समय जब वह पहुँची।"
+    },
+    {
+      "q": "`times = [0, 1, 2, 4]` और `conc = [0.0, 5.1, 6.3, 4.0]`। `times[conc.index(max(conc))]` क्या देता है?",
+      "why": "max(conc) 6.3 है, position 2 पर; times[2] 2 है, इसलिए Tmax 2 h है।"
+    },
+    {
+      "q": "Concentration–time curve का **AUC** क्या मापता है?",
+      "why": "AUC समय के साथ concentration जोड़ता है, इसलिए कुल exposure मापता है, µg·h/mL जैसी units में।"
+    },
+    {
+      "q": "दो samples: 2 h पर 8.0 µg/mL और 10 h पर 2.0 µg/mL, दोनों गिरते हिस्से पर। Half-life क्या है?",
+      "why": "8 → 4 → 2 आठ घंटों में दो बार आधा होना है, तो हर बार 4 घंटे।"
+    },
+    {
+      "q": "Curve के गिरते हिस्से को log scale पर क्यों plot करें?",
+      "why": "ज़्यादातर drugs हर घंटे एक-सा अंश खोती हैं, जो log axis पर सीधी line है। Log axis 0 नहीं दिखा सकती।"
+    },
+    {
+      "q": "Bioequivalence study में एक volunteer का sample generic को बुरा दिखाता है। Analyst को क्या करना चाहिए?",
+      "why": "Regulators generics इन्हीं numbers पर approve करते हैं। Data हटाना या बदलना fabrication है; असामान्य results की जाँच होती है और वे report किए जाते हैं।"
+    }
+  ],
+  "exam": {
+    "note": "Practice के लिए important questions। University के असली questions अलग हो सकते हैं।"
+  },
+  "mindmap": {
+    "label": "Lesson 5.4 · Concentration–time curves",
+    "children": [
+      {
+        "label": "Curve",
+        "children": [
+          {
+            "label": "उठना: absorption"
+          },
+          {
+            "label": "Peak"
+          },
+          {
+            "label": "गिरना: elimination"
+          }
+        ]
+      },
+      {
+        "label": "Peak",
+        "children": [
+          {
+            "label": "Cmax = max(conc)"
+          },
+          {
+            "label": "Tmax = times[index]"
+          },
+          {
+            "label": "plt.annotate()"
+          }
+        ]
+      },
+      {
+        "label": "Window",
+        "children": [
+          {
+            "label": "MEC और MTC"
+          },
+          {
+            "label": "plt.axhspan()"
+          },
+          {
+            "label": "Dosing interval"
+          }
+        ]
+      },
+      {
+        "label": "AUC",
+        "children": [
+          {
+            "label": "Trapezoidal rule"
+          },
+          {
+            "label": "np.trapz()"
+          },
+          {
+            "label": "plt.fill_between()"
+          }
+        ]
+      },
+      {
+        "label": "Half-life",
+        "children": [
+          {
+            "label": "plt.yscale(\"log\")"
+          },
+          {
+            "label": "math.log() से k"
+          },
+          {
+            "label": "t½ = 0.693 / k"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "**Concentration–time curve** dose के बाद समय के सामने plasma concentration plot करता है: absorption में उठता है, peak पर पहुँचता है, फिर elimination में गिरता है।",
+    "**Cmax** `max(conc)` है और **Tmax** `times[conc.index(cmax)]`; Cmax सबसे ऊँची मापी गई value है, samples के बीच का अनुमान नहीं।",
+    "MEC से MTC तक की **therapeutic window** `plt.axhspan()` से shade होती है; curve MEC से ऊपर जितनी देर रहता है वह dosing interval तय करने में मदद करता है।",
+    "**AUC**, कुल exposure, **trapezoidal rule** (या `np.trapz()`) से निकलता है और `plt.fill_between()` से shade होता है।",
+    "**Log scale** पर गिरता हिस्सा सीधी line है; *k* दो points से `math.log()` से आता है, और **t½ = 0.693 / k**। Bioequivalence AUC और Cmax की तुलना करती है, और उसका data ठीक वैसा ही report होना चाहिए जैसा मापा गया।"
+  ],
+  "animations": [
+    {
+      "steps": [
+        {
+          "say": "एक volunteer tablet निगलता है। शुरू में खून में बिल्कुल drug नहीं होती।"
+        },
+        {
+          "say": "Tablet घुलती है, और drug शरीर के निकालने से तेज़ खून में आती है। Curve उठता है।"
+        },
+        {
+          "say": "एक पल के लिए अंदर आती और बाहर जाती drug बराबर होती है। यही peak है: Cmax, सात point दो, Tmax पर, डेढ़ घंटे।"
+        },
+        {
+          "say": "फिर शरीर जीतता है। Concentration गिरती है, और हर चार घंटे में आधी होती है: चार घंटे पर छह, आठ पर तीन।"
+        },
+        {
+          "say": "Curve के नीचे का पूरा क्षेत्रफल जोड़िए, और आपके पास AUC है: drug का कुल exposure।"
+        }
+      ]
+    }
+  ],
+  "translatedSections": [
+    "hook",
+    "learn",
+    "explanation",
+    "walkthrough",
+    "errors",
+    "mistakes",
+    "tasks",
+    "quiz",
+    "exam",
+    "mindmap",
+    "summary",
+    "animations",
+    "glossary"
+  ],
+  "glossary": [
+    {
+      "meaning": "Dose के बाद समय के सामने drug की plasma concentration का plot: absorption में बढ़ता है, peak पर पहुँचता है, फिर elimination में गिरता है।"
+    },
+    {
+      "meaning": "Cmax dose के बाद मापी गई सबसे ऊँची plasma concentration है; Tmax वह समय जब वह पहुँची।"
+    },
+    {
+      "meaning": "Minimum effective concentration (MEC) और minimum toxic concentration (MTC) के बीच की concentration range।"
+    },
+    {
+      "meaning": "Concentration–time curve के नीचे का क्षेत्रफल: शरीर का drug से कुल exposure, µg·h/mL जैसी units में।"
+    },
+    {
+      "meaning": "Samples से क्षेत्रफल निकालने का तरीका: हर strip (t2 − t1) × (C1 + C2) / 2 है, और सारी strips जोड़ी जाती हैं।"
+    },
+    {
+      "meaning": "Plasma concentration के आधी होने का समय, t½ = 0.693 / k, जहाँ k elimination rate constant है।"
+    },
+    {
+      "meaning": "ऐसी axis जिसमें हर बराबर कदम value को गुणा करता है, plt.yscale(\"log\") से; यह 0 नहीं दिखा सकती।"
+    },
+    {
+      "meaning": "जब generic, study के volunteers में, मान्य सीमाओं के अंदर original brand जैसा AUC और Cmax देता है।"
+    }
+  ]
+}

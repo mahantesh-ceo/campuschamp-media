@@ -1,0 +1,185 @@
+{
+  "course": "bp101t",
+  "lesson": "5-4",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "en",
+      "tts": [
+        "This program compares a generic tablet with the original brand, from one volunteer's blood samples.",
+        "The sampling times in hours: every half hour at first, then further apart.",
+        "The concentrations for the reference product and the test product, sample by sample.",
+        "A function for the area under the curve, so the same rule is used for both products.",
+        "The trapezoidal rule: each strip's width times the average of its two heights, added up.",
+        "Both curves, each with its own marker and label.",
+        "A red dashed line at two micrograms per millilitre, the minimum effective concentration.",
+        "The title, with the volunteer's code, and both axes with units.",
+        "The legend names the three lines.",
+        "The chart. The test product rises more slowly and peaks a little lower and later, at two hours. From three hours on, the curves almost match.",
+        "The test Cmax as a percentage of the reference Cmax: six point nine over seven point two.",
+        "The same for AUC, using the function for both products.",
+        "Cmax ratio, ninety five point eight percent.",
+        "AUC ratio, ninety five point nine percent.",
+        "Both ratios are inside eighty to one hundred and twenty five percent. That is one volunteer: a real study needs many, and a statistical test on all of them."
+      ],
+      "display": [
+        "This program compares a generic tablet with the original brand, from one volunteer's blood samples.",
+        "The sampling times in hours: every half hour at first, then further apart.",
+        "The concentrations for the reference product and the test product, sample by sample.",
+        "A function for the area under the curve, so the same rule is used for both products.",
+        "The trapezoidal rule: each strip's width times the average of its two heights, added up.",
+        "Both curves, each with its own marker and label.",
+        "A red dashed line at two micrograms per millilitre, the minimum effective concentration.",
+        "The title, with the volunteer's code, and both axes with units.",
+        "The legend names the three lines.",
+        "The chart. The test product rises more slowly and peaks a little lower and later, at two hours. From three hours on, the curves almost match.",
+        "The test Cmax as a percentage of the reference Cmax: six point nine over seven point two.",
+        "The same for AUC, using the function for both products.",
+        "Cmax ratio, ninety five point eight percent.",
+        "AUC ratio, ninety five point nine percent.",
+        "Both ratios are inside eighty to one hundred and twenty five percent. That is one volunteer: a real study needs many, and a statistical test on all of them."
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "hi",
+      "tts": [
+        "यह program एक volunteer के blood samples से generic tablet की तुलना original brand से करता है।",
+        "घंटों में sampling के समय: शुरू में हर आधे घंटे, फिर दूर-दूर।",
+        "Reference product और test product की concentrations, sample-दर-sample।",
+        "Curve के नीचे के क्षेत्रफल का function, ताकि दोनों products के लिए एक ही rule use हो।",
+        "Trapezoidal rule: हर strip की width गुणा उसकी दो ऊँचाइयों का औसत, सब जोड़कर।",
+        "दोनों curves, हर एक अपने marker और label के साथ।",
+        "दो microgram per millilitre पर लाल dashed line, minimum effective concentration।",
+        "Title, volunteer के code के साथ, और दोनों axes units के साथ।",
+        "Legend तीनों lines के नाम बताता है।",
+        "Chart। Test product धीरे उठता है और थोड़ा नीचे और देर से, दो घंटे पर, peak करता है। तीन घंटे से दोनों curves लगभग मेल खाते हैं।",
+        "Test Cmax, reference Cmax के percentage में: छह point नौ बटा सात point दो।",
+        "AUC के लिए भी वही, दोनों products के लिए function से।",
+        "Cmax ratio, पंचानवे point आठ percent।",
+        "AUC ratio, पंचानवे point नौ percent।",
+        "दोनों ratios अस्सी से एक सौ पच्चीस percent के अंदर हैं। यह एक volunteer है: असली study को कई चाहिए, और उन सब पर एक statistical test।"
+      ],
+      "display": [
+        "यह program एक volunteer के blood samples से generic tablet की तुलना original brand से करता है।",
+        "घंटों में sampling के समय: शुरू में हर आधे घंटे, फिर दूर-दूर।",
+        "Reference product और test product की concentrations, sample-दर-sample।",
+        "Curve के नीचे के क्षेत्रफल का function, ताकि दोनों products के लिए एक ही rule use हो।",
+        "Trapezoidal rule: हर strip की width गुणा उसकी दो ऊँचाइयों का औसत, सब जोड़कर।",
+        "दोनों curves, हर एक अपने marker और label के साथ।",
+        "दो microgram per millilitre पर लाल dashed line, minimum effective concentration।",
+        "Title, volunteer के code के साथ, और दोनों axes units के साथ।",
+        "Legend तीनों lines के नाम बताता है।",
+        "Chart। Test product धीरे उठता है और थोड़ा नीचे और देर से, दो घंटे पर, peak करता है। तीन घंटे से दोनों curves लगभग मेल खाते हैं।",
+        "Test Cmax, reference Cmax के percentage में: छह point नौ बटा सात point दो।",
+        "AUC के लिए भी वही, दोनों products के लिए function से।",
+        "Cmax ratio, पंचानवे point आठ percent।",
+        "AUC ratio, पंचानवे point नौ percent।",
+        "दोनों ratios अस्सी से एक सौ पच्चीस percent के अंदर हैं। यह एक volunteer है: असली study को कई चाहिए, और उन सब पर एक statistical test।"
+      ]
+    },
+    {
+      "id": "narrator",
+      "prefix": "step-",
+      "lang": "kn",
+      "tts": [
+        "ಈ program ಒಬ್ಬ volunteer ನ blood samples ಇಂದ generic tablet ಅನ್ನು original brand ಜೊತೆ ಹೋಲಿಸುತ್ತೆ.",
+        "ಗಂಟೆಗಳಲ್ಲಿ sampling ಸಮಯಗಳು: ಶುರುವಿನಲ್ಲಿ ಪ್ರತಿ ಅರ್ಧ ಗಂಟೆ, ನಂತರ ದೂರ ದೂರ.",
+        "Reference product ಮತ್ತು test product ನ concentrations, sample ಇಂದ sample.",
+        "Curve ಕೆಳಗಿನ ವಿಸ್ತೀರ್ಣದ function, ಎರಡೂ products ಗೆ ಒಂದೇ rule ಬಳಸಲು.",
+        "Trapezoidal rule: ಪ್ರತಿ strip ನ width ಗುಣಿಸು ಅದರ ಎರಡು ಎತ್ತರಗಳ ಸರಾಸರಿ, ಎಲ್ಲವನ್ನೂ ಕೂಡಿಸಿ.",
+        "ಎರಡೂ curves, ಪ್ರತಿಯೊಂದಕ್ಕೂ ತನ್ನದೇ marker ಮತ್ತು label.",
+        "ಎರಡು microgram per millilitre ನಲ್ಲಿ ಕೆಂಪು dashed line, minimum effective concentration.",
+        "Title, volunteer ನ code ಜೊತೆ, ಮತ್ತು ಎರಡೂ axes units ಜೊತೆ.",
+        "Legend ಮೂರು lines ನ ಹೆಸರು ಹೇಳುತ್ತೆ.",
+        "Chart. Test product ನಿಧಾನವಾಗಿ ಏರಿ ಸ್ವಲ್ಪ ಕೆಳಗೆ ಮತ್ತು ತಡವಾಗಿ, ಎರಡು ಗಂಟೆಯಲ್ಲಿ, peak ಆಗುತ್ತೆ. ಮೂರು ಗಂಟೆಯಿಂದ ಎರಡೂ curves ಬಹುತೇಕ ಹೊಂದುತ್ತವೆ.",
+        "Test Cmax, reference Cmax ನ percentage ಆಗಿ: ಆರು point ಒಂಬತ್ತು ಭಾಗಿಸು ಏಳು point ಎರಡು.",
+        "AUC ಗೂ ಅದೇ, ಎರಡೂ products ಗೆ function ಬಳಸಿ.",
+        "Cmax ratio, ತೊಂಬತ್ತೈದು point ಎಂಟು percent.",
+        "AUC ratio, ತೊಂಬತ್ತೈದು point ಒಂಬತ್ತು percent.",
+        "ಎರಡೂ ratios ಎಂಬತ್ತರಿಂದ ನೂರ ಇಪ್ಪತ್ತೈದು percent ಒಳಗಿವೆ. ಇದು ಒಬ್ಬ volunteer: ನಿಜವಾದ study ಗೆ ಹಲವರು ಬೇಕು, ಮತ್ತು ಅವರೆಲ್ಲರ ಮೇಲೆ ಒಂದು statistical test."
+      ],
+      "display": [
+        "ಈ program ಒಬ್ಬ volunteer ನ blood samples ಇಂದ generic tablet ಅನ್ನು original brand ಜೊತೆ ಹೋಲಿಸುತ್ತೆ.",
+        "ಗಂಟೆಗಳಲ್ಲಿ sampling ಸಮಯಗಳು: ಶುರುವಿನಲ್ಲಿ ಪ್ರತಿ ಅರ್ಧ ಗಂಟೆ, ನಂತರ ದೂರ ದೂರ.",
+        "Reference product ಮತ್ತು test product ನ concentrations, sample ಇಂದ sample.",
+        "Curve ಕೆಳಗಿನ ವಿಸ್ತೀರ್ಣದ function, ಎರಡೂ products ಗೆ ಒಂದೇ rule ಬಳಸಲು.",
+        "Trapezoidal rule: ಪ್ರತಿ strip ನ width ಗುಣಿಸು ಅದರ ಎರಡು ಎತ್ತರಗಳ ಸರಾಸರಿ, ಎಲ್ಲವನ್ನೂ ಕೂಡಿಸಿ.",
+        "ಎರಡೂ curves, ಪ್ರತಿಯೊಂದಕ್ಕೂ ತನ್ನದೇ marker ಮತ್ತು label.",
+        "ಎರಡು microgram per millilitre ನಲ್ಲಿ ಕೆಂಪು dashed line, minimum effective concentration.",
+        "Title, volunteer ನ code ಜೊತೆ, ಮತ್ತು ಎರಡೂ axes units ಜೊತೆ.",
+        "Legend ಮೂರು lines ನ ಹೆಸರು ಹೇಳುತ್ತೆ.",
+        "Chart. Test product ನಿಧಾನವಾಗಿ ಏರಿ ಸ್ವಲ್ಪ ಕೆಳಗೆ ಮತ್ತು ತಡವಾಗಿ, ಎರಡು ಗಂಟೆಯಲ್ಲಿ, peak ಆಗುತ್ತೆ. ಮೂರು ಗಂಟೆಯಿಂದ ಎರಡೂ curves ಬಹುತೇಕ ಹೊಂದುತ್ತವೆ.",
+        "Test Cmax, reference Cmax ನ percentage ಆಗಿ: ಆರು point ಒಂಬತ್ತು ಭಾಗಿಸು ಏಳು point ಎರಡು.",
+        "AUC ಗೂ ಅದೇ, ಎರಡೂ products ಗೆ function ಬಳಸಿ.",
+        "Cmax ratio, ತೊಂಬತ್ತೈದು point ಎಂಟು percent.",
+        "AUC ratio, ತೊಂಬತ್ತೈದು point ಒಂಬತ್ತು percent.",
+        "ಎರಡೂ ratios ಎಂಬತ್ತರಿಂದ ನೂರ ಇಪ್ಪತ್ತೈದು percent ಒಳಗಿವೆ. ಇದು ಒಬ್ಬ volunteer: ನಿಜವಾದ study ಗೆ ಹಲವರು ಬೇಕು, ಮತ್ತು ಅವರೆಲ್ಲರ ಮೇಲೆ ಒಂದು statistical test."
+      ]
+    },
+    {
+      "id": "anim-ctcurve",
+      "prefix": "anim-ctcurve-",
+      "lang": "en",
+      "tts": [
+        "A volunteer swallows a tablet. At first there is no drug in the blood at all.",
+        "The tablet dissolves, and the drug enters the blood faster than the body removes it. The curve rises.",
+        "For a moment, drug in and drug out are equal. That is the peak: Cmax, seven point two, at Tmax, one and a half hours.",
+        "Then the body wins. The concentration falls, and halves every four hours: six at four hours, three at eight.",
+        "Add up the whole area under the curve, and you have the AUC: the total exposure to the drug."
+      ],
+      "display": [
+        "A volunteer swallows a tablet. At first there is no drug in the blood at all.",
+        "The tablet dissolves, and the drug enters the blood faster than the body removes it. The curve rises.",
+        "For a moment, drug in and drug out are equal. That is the peak: Cmax, seven point two, at Tmax, one and a half hours.",
+        "Then the body wins. The concentration falls, and halves every four hours: six at four hours, three at eight.",
+        "Add up the whole area under the curve, and you have the AUC: the total exposure to the drug."
+      ]
+    },
+    {
+      "id": "anim-ctcurve",
+      "prefix": "anim-ctcurve-",
+      "lang": "hi",
+      "tts": [
+        "एक volunteer tablet निगलता है। शुरू में खून में बिल्कुल drug नहीं होती।",
+        "Tablet घुलती है, और drug शरीर के निकालने से तेज़ खून में आती है। Curve उठता है।",
+        "एक पल के लिए अंदर आती और बाहर जाती drug बराबर होती है। यही peak है: Cmax, सात point दो, Tmax पर, डेढ़ घंटे।",
+        "फिर शरीर जीतता है। Concentration गिरती है, और हर चार घंटे में आधी होती है: चार घंटे पर छह, आठ पर तीन।",
+        "Curve के नीचे का पूरा क्षेत्रफल जोड़िए, और आपके पास AUC है: drug का कुल exposure।"
+      ],
+      "display": [
+        "एक volunteer tablet निगलता है। शुरू में खून में बिल्कुल drug नहीं होती।",
+        "Tablet घुलती है, और drug शरीर के निकालने से तेज़ खून में आती है। Curve उठता है।",
+        "एक पल के लिए अंदर आती और बाहर जाती drug बराबर होती है। यही peak है: Cmax, सात point दो, Tmax पर, डेढ़ घंटे।",
+        "फिर शरीर जीतता है। Concentration गिरती है, और हर चार घंटे में आधी होती है: चार घंटे पर छह, आठ पर तीन।",
+        "Curve के नीचे का पूरा क्षेत्रफल जोड़िए, और आपके पास AUC है: drug का कुल exposure।"
+      ]
+    },
+    {
+      "id": "anim-ctcurve",
+      "prefix": "anim-ctcurve-",
+      "lang": "kn",
+      "tts": [
+        "ಒಬ್ಬ volunteer tablet ನುಂಗುತ್ತಾರೆ. ಮೊದಲು ರಕ್ತದಲ್ಲಿ drug ಇಲ್ಲವೇ ಇಲ್ಲ.",
+        "Tablet ಕರಗುತ್ತೆ, ಮತ್ತು drug ದೇಹ ತೆಗೆಯುವುದಕ್ಕಿಂತ ವೇಗವಾಗಿ ರಕ್ತಕ್ಕೆ ಬರುತ್ತೆ. Curve ಏರುತ್ತೆ.",
+        "ಒಂದು ಕ್ಷಣ ಒಳಗೆ ಬರುವ ಮತ್ತು ಹೊರಗೆ ಹೋಗುವ drug ಸಮ. ಅದೇ peak: Cmax, ಏಳು point ಎರಡು, Tmax ನಲ್ಲಿ, ಒಂದೂವರೆ ಗಂಟೆ.",
+        "ನಂತರ ದೇಹ ಗೆಲ್ಲುತ್ತೆ. Concentration ಇಳಿಯುತ್ತೆ, ಮತ್ತು ಪ್ರತಿ ನಾಲ್ಕು ಗಂಟೆಗೆ ಅರ್ಧವಾಗುತ್ತೆ: ನಾಲ್ಕು ಗಂಟೆಗೆ ಆರು, ಎಂಟಕ್ಕೆ ಮೂರು.",
+        "Curve ಕೆಳಗಿನ ಇಡೀ ವಿಸ್ತೀರ್ಣ ಕೂಡಿಸಿ, ಆಗ ನಿಮ್ಮ ಬಳಿ AUC: drug ನ ಒಟ್ಟು exposure."
+      ],
+      "display": [
+        "ಒಬ್ಬ volunteer tablet ನುಂಗುತ್ತಾರೆ. ಮೊದಲು ರಕ್ತದಲ್ಲಿ drug ಇಲ್ಲವೇ ಇಲ್ಲ.",
+        "Tablet ಕರಗುತ್ತೆ, ಮತ್ತು drug ದೇಹ ತೆಗೆಯುವುದಕ್ಕಿಂತ ವೇಗವಾಗಿ ರಕ್ತಕ್ಕೆ ಬರುತ್ತೆ. Curve ಏರುತ್ತೆ.",
+        "ಒಂದು ಕ್ಷಣ ಒಳಗೆ ಬರುವ ಮತ್ತು ಹೊರಗೆ ಹೋಗುವ drug ಸಮ. ಅದೇ peak: Cmax, ಏಳು point ಎರಡು, Tmax ನಲ್ಲಿ, ಒಂದೂವರೆ ಗಂಟೆ.",
+        "ನಂತರ ದೇಹ ಗೆಲ್ಲುತ್ತೆ. Concentration ಇಳಿಯುತ್ತೆ, ಮತ್ತು ಪ್ರತಿ ನಾಲ್ಕು ಗಂಟೆಗೆ ಅರ್ಧವಾಗುತ್ತೆ: ನಾಲ್ಕು ಗಂಟೆಗೆ ಆರು, ಎಂಟಕ್ಕೆ ಮೂರು.",
+        "Curve ಕೆಳಗಿನ ಇಡೀ ವಿಸ್ತೀರ್ಣ ಕೂಡಿಸಿ, ಆಗ ನಿಮ್ಮ ಬಳಿ AUC: drug ನ ಒಟ್ಟು exposure."
+      ]
+    }
+  ]
+}
