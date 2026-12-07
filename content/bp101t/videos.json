@@ -532,5 +532,33 @@
         }
       }
     }
+  ],
+  "3-4": [
+    {
+      "episode": 1,
+      "placement": "top",
+      "title": {
+        "en": "NumPy arrays",
+        "hi": "NumPy arrays",
+        "kn": "NumPy arrays"
+      },
+      "sources": {
+        "kn": {
+          "mp4": "media/bp101t/3-4/kn/ep1.mp4",
+          "poster": "media/bp101t/3-4/kn/ep1.jpg",
+          "seconds": 243
+        },
+        "hi": {
+          "mp4": "media/bp101t/3-4/hi/ep1.mp4",
+          "poster": "media/bp101t/3-4/hi/ep1.jpg",
+          "seconds": 234
+        },
+        "en": {
+          "mp4": "media/bp101t/3-4/en/ep1.mp4",
+          "poster": "media/bp101t/3-4/en/ep1.jpg",
+          "seconds": 233
+        }
+      }
+    }
   ]
 }
