@@ -237,19 +237,20 @@
       "medicine,stock,price,expiry",
       "Paracetamol,120,10.5,2027-03",
       "Amoxicillin,45,85.0,2026-08",
-      "Metformin,0,24.0,2027-11"
+      "Metformin,0,24.0,2027-11",
+      "Cetirizine,310,34.5,2026-12"
      ],
      "desktop": {
       "x": 40,
-      "y": 24,
+      "y": 16,
       "w": 340,
-      "h": 150
+      "h": 172
      },
      "mobile": {
       "x": 16,
       "y": 12,
       "w": 328,
-      "h": 130
+      "h": 150
      }
     },
     {
@@ -265,7 +266,7 @@
      },
      "mobile": {
       "x": 16,
-      "y": 152,
+      "y": 172,
       "w": 328,
       "h": 30
      }
@@ -283,7 +284,7 @@
      },
      "mobile": {
       "x": 16,
-      "y": 190,
+      "y": 210,
       "w": 328,
       "h": 30
      }
@@ -301,7 +302,7 @@
      },
      "mobile": {
       "x": 16,
-      "y": 228,
+      "y": 248,
       "w": 328,
       "h": 30
      }
@@ -317,19 +318,20 @@
       "             stock  price   expiry",
       "Paracetamol    120   10.5  2027-03",
       "Amoxicillin     45   85.0  2026-08",
-      "Metformin        0   24.0  2027-11"
+      "Metformin        0   24.0  2027-11",
+      "Cetirizine     310   34.5  2026-12"
      ],
      "desktop": {
       "x": 40,
-      "y": 190,
+      "y": 196,
       "w": 720,
-      "h": 140
+      "h": 162
      },
      "mobile": {
       "x": 16,
-      "y": 268,
+      "y": 288,
       "w": 328,
-      "h": 150
+      "h": 172
      }
     },
     {
@@ -338,15 +340,15 @@
      "title": "Output",
      "desktop": {
       "x": 40,
-      "y": 344,
+      "y": 368,
       "w": 720,
-      "h": 100
+      "h": 84
      },
      "mobile": {
       "x": 16,
-      "y": 428,
+      "y": 470,
       "w": 328,
-      "h": 160
+      "h": 118
      }
     }
    ],
@@ -457,7 +459,7 @@
    "file": "example.py"
   },
   "c2": {
-   "heading": "Labels और columns चुनिए: index_col और usecols",
+   "heading": "Labels और columns: index_col, usecols",
    "mode": "code",
    "idea": "मुख्य बात",
    "code": "import pandas as pd\nstock = pd.read_csv(\"stock.csv\", index_col=\"drug\")\nprint(stock[\"strips\"][\"Metformin\"])",
