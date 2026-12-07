@@ -267,7 +267,7 @@ window.addScenes(({ $, $$, clamp, ease, ap, lerp, esc, show, pop, S, E, bg, T })
       }
       const o = $('#con .out', el);
       o.textContent = outs.join('\n');
-      o.style.fontSize = outs.join('\n').split('\n').length > (d.plot ? 4 : 7) ? '22px' : '28px';
+      o.style.fontSize = outs.join('\n').split('\n').length > (d.plot ? 3 : 7) ? '22px' : '28px';
     },
   };
 
