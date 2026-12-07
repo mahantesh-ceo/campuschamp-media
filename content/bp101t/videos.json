@@ -616,5 +616,33 @@
         }
       }
     }
+  ],
+  "3-7": [
+    {
+      "episode": 1,
+      "placement": "top",
+      "title": {
+        "en": "Working with a pharmaceutical dataset",
+        "hi": "Pharmaceutical dataset के साथ काम",
+        "kn": "Pharmaceutical dataset ಜೊತೆ ಕೆಲಸ"
+      },
+      "sources": {
+        "kn": {
+          "mp4": "media/bp101t/3-7/kn/ep1.mp4",
+          "poster": "media/bp101t/3-7/kn/ep1.jpg",
+          "seconds": 281
+        },
+        "hi": {
+          "mp4": "media/bp101t/3-7/hi/ep1.mp4",
+          "poster": "media/bp101t/3-7/hi/ep1.jpg",
+          "seconds": 284
+        },
+        "en": {
+          "mp4": "media/bp101t/3-7/en/ep1.mp4",
+          "poster": "media/bp101t/3-7/en/ep1.jpg",
+          "seconds": 282
+        }
+      }
+    }
   ]
 }
