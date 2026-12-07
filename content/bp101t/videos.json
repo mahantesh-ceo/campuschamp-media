@@ -644,5 +644,33 @@
         }
       }
     }
+  ],
+  "4-3": [
+    {
+      "episode": 1,
+      "placement": "top",
+      "title": {
+        "en": "Inspecting data",
+        "hi": "Data की जाँच",
+        "kn": "Data ಪರಿಶೀಲನೆ"
+      },
+      "sources": {
+        "kn": {
+          "mp4": "media/bp101t/4-3/kn/ep1.mp4",
+          "poster": "media/bp101t/4-3/kn/ep1.jpg",
+          "seconds": 297
+        },
+        "hi": {
+          "mp4": "media/bp101t/4-3/hi/ep1.mp4",
+          "poster": "media/bp101t/4-3/hi/ep1.jpg",
+          "seconds": 292
+        },
+        "en": {
+          "mp4": "media/bp101t/4-3/en/ep1.mp4",
+          "poster": "media/bp101t/4-3/en/ep1.jpg",
+          "seconds": 293
+        }
+      }
+    }
   ]
 }
