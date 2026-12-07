@@ -342,7 +342,7 @@
      "id": "frame",
      "type": "box",
      "label": "register",
-     "value": "a DataFrame · 4 rows × 2 columns",
+     "value": "4 rows × 2 cols",
      "color": "emerald",
      "desktop": {
       "x": 430,
