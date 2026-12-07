@@ -420,5 +420,33 @@
         }
       }
     }
+  ],
+  "3-1": [
+    {
+      "episode": 1,
+      "placement": "top",
+      "title": {
+        "en": "Lists, indexing and slicing",
+        "hi": "Lists, indexing और slicing",
+        "kn": "Lists, indexing ಮತ್ತು slicing"
+      },
+      "sources": {
+        "kn": {
+          "mp4": "media/bp101t/3-1/kn/ep1.mp4",
+          "poster": "media/bp101t/3-1/kn/ep1.jpg",
+          "seconds": 222
+        },
+        "hi": {
+          "mp4": "media/bp101t/3-1/hi/ep1.mp4",
+          "poster": "media/bp101t/3-1/hi/ep1.jpg",
+          "seconds": 227
+        },
+        "en": {
+          "mp4": "media/bp101t/3-1/en/ep1.mp4",
+          "poster": "media/bp101t/3-1/en/ep1.jpg",
+          "seconds": 224
+        }
+      }
+    }
   ]
 }
