@@ -66,8 +66,8 @@
   {
    "id": "c2",
    "scene": "c2",
-   "say": "return sends a result back to the caller. mg_to_g of twenty-five hundred returns two point five, which we store in grams and print.",
-   "tts": "return sends a result back to the caller. mg_to_g of twenty-five hundred returns two point five, which we store in grams and print.",
+   "say": "return sends a result back to the caller. mg to g of twenty-five hundred returns two point five, which we store in grams and print.",
+   "tts": "return sends a result back to the caller. mg to g of twenty-five hundred returns two point five, which we store in grams and print.",
    "reuse": false
   },
   {

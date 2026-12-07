@@ -66,8 +66,8 @@
   {
    "id": "c2",
    "scene": "c2",
-   "say": "return result को call करने वाले तक वापस भेजता है। पच्चीस सौ का mg_to_g, दो point पाँच लौटाता है, जिसे हम grams में रखकर print करते हैं।",
-   "tts": "return result को call करने वाले तक वापस भेजता है। पच्चीस सौ का mg_to_g, दो point पाँच लौटाता है, जिसे हम grams में रखकर print करते हैं।",
+   "say": "return result को call करने वाले तक वापस भेजता है। पच्चीस सौ का mg to g, दो point पाँच लौटाता है, जिसे हम grams में रखकर print करते हैं।",
+   "tts": "return result को call करने वाले तक वापस भेजता है। पच्चीस सौ का mg to g, दो point पाँच लौटाता है, जिसे हम grams में रखकर print करते हैं।",
    "reuse": false
   },
   {
