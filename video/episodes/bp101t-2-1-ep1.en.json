@@ -1,0 +1,486 @@
+{
+ "course": "bp101t",
+ "lesson": "2-1",
+ "episode": 1,
+ "lang": "en",
+ "engine": "sarvam",
+ "speaker": "ritu_en_edtech",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "A patient's temperature is thirty-eight point six. Is it a fever? You decide in a second, and now Python can too.",
+   "tts": "A patient's temperature is thirty-eight point six. Is it a fever? You decide in a second, and now Python can too.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "Today: if, if-else and if-elif-else, the way a program makes decisions.",
+   "tts": "Today: if, if-else and if-elif-else, the way a program makes decisions.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-branch-01",
+   "scene": "lanim",
+   "say": "Here is the temperature, thirty-eight point six, and a chain of three branches.",
+   "tts": "Here is the temperature, thirty-eight point six, and a chain of three branches.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-branch-02",
+   "scene": "lanim",
+   "say": "Python asks the first question. Is it at least thirty-nine point five? No, so it skips this branch.",
+   "tts": "Python asks the first question. Is it at least thirty-nine point five? No, so it skips this branch.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-branch-03",
+   "scene": "lanim",
+   "say": "It moves to elif. Is it at least thirty-eight? Yes.",
+   "tts": "It moves to elif. Is it at least thirty-eight? Yes.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-branch-04",
+   "scene": "lanim",
+   "say": "So it runs this block, and prints Fever.",
+   "tts": "So it runs this block, and prints Fever.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-branch-05",
+   "scene": "lanim",
+   "say": "One branch has run, so else is skipped. Only one branch ever runs.",
+   "tts": "One branch has run, so else is skipped. Only one branch ever runs.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "if runs its block only when the condition is True. Thirty-eight point six is at least thirty-eight, so Python prints Fever. The last line is not indented, so it runs either way.",
+   "tts": "if runs its block only when the condition is True. Thirty-eight point six is at least thirty-eight, so Python prints Fever. The last line is not indented, so it runs either way.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "if-else chooses between two paths, and exactly one of them runs. The stock is twelve, below twenty, so it prints Reorder now.",
+   "tts": "if-else chooses between two paths, and exactly one of them runs. The stock is twelve, below twenty, so it prints Reorder now.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "if-elif-else checks from top to bottom and runs only the first True condition. One thirty-four is not below one twenty or one thirty, so we reach else: High.",
+   "tts": "if-elif-else checks from top to bottom and runs only the first True condition. One thirty-four is not below one twenty or one thirty, so we reach else: High.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "This program reads a temperature and decides which message to show. Only one of the three messages will print.",
+   "tts": "This program reads a temperature and decides which message to show. Only one of the three messages will print.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "The comment says what the program does.",
+   "tts": "The comment says what the program does.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "temp stores thirty-eight point six.",
+   "tts": "temp stores thirty-eight point six.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "The if asks: is temp at least thirty-nine point five? Thirty-eight point six is not, so the condition is False. Python skips the indented line under it.",
+   "tts": "The if asks: is temp at least thirty-nine point five? Thirty-eight point six is not, so the condition is False. Python skips the indented line under it.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "Now elif asks the next question: is temp at least thirty-eight? Yes. This condition is True.",
+   "tts": "Now elif asks the next question: is temp at least thirty-eight? Yes. This condition is True.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "So Python runs the block under elif, and prints Fever.",
+   "tts": "So Python runs the block under elif, and prints Fever.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "One block has already run, so Python skips else and the line under it.",
+   "tts": "One block has already run, so Python skips else and the line under it.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "The last line is not indented. It is outside the if chain, so it always runs.",
+   "tts": "The last line is not indented. It is outside the if chain, so it always runs.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "Forget the colon at the end of the if line, and Python stops with a SyntaxError: expected a colon.",
+   "tts": "Forget the colon at the end of the if line, and Python stops with a SyntaxError: expected a colon.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "And the line under if must be indented by four spaces. Without it, you get an IndentationError.",
+   "tts": "And the line under if must be indented by four spaces. Without it, you get an IndentationError.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "In an if-elif-else chain, how many blocks run?",
+   "tts": "In an if-elif-else chain, how many blocks run?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "The answer is A: Exactly one. Python runs the first block whose condition is True (or else), then skips the rest.",
+   "tts": "The answer is A: Exactly one. Python runs the first block whose condition is True (or else), then skips the rest.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "Let's recap.",
+   "tts": "Let's recap.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "An if statement runs its block only when its condition is True.",
+   "tts": "An if statement runs its block only when its condition is True.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Every if, elif and else line ends with a colon, and the block under it is indented with 4 spaces.",
+   "tts": "Every if, elif and else line ends with a colon, and the block under it is indented with 4 spaces.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "if-else chooses one of two paths; exactly one block runs.",
+   "tts": "if-else chooses one of two paths; exactly one block runs.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "if-elif-else checks conditions from top to bottom and runs only the first True one, so put the narrowest check first.",
+   "tts": "if-elif-else checks conditions from top to bottom and runs only the first True one, so put the narrowest check first.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🌡️",
+   "title": "Is it a fever?",
+   "learn": [
+    "How if runs some lines only when a condition is True",
+    "Why the colon and indentation matter in Python",
+    "How if-else chooses between two paths"
+   ],
+   "label": "BP101T · Lesson 2.1",
+   "learnT": "In this video"
+  },
+  "lanim": {
+   "title": "How Python picks one branch",
+   "actors": [
+    {
+     "id": "code",
+     "type": "card",
+     "title": "fever_check.py",
+     "icon": "🌡️",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "if temp >= 39.5:",
+      "    print(\"High fever\")",
+      "elif temp >= 38.0:",
+      "    print(\"Fever\")",
+      "else:",
+      "    print(\"No fever\")"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 40,
+      "w": 400,
+      "h": 250
+     },
+     "mobile": {
+      "x": 16,
+      "y": 120,
+      "w": 328,
+      "h": 230
+     }
+    },
+    {
+     "id": "temp",
+     "type": "box",
+     "label": "temp",
+     "value": "38.6",
+     "color": "amber",
+     "desktop": {
+      "x": 500,
+      "y": 40,
+      "w": 240,
+      "h": 100
+     },
+     "mobile": {
+      "x": 100,
+      "y": 10,
+      "w": 160,
+      "h": 96
+     }
+    },
+    {
+     "id": "q1",
+     "type": "pill",
+     "text": "38.6 >= 39.5 → False",
+     "color": "rose",
+     "desktop": {
+      "x": 480,
+      "y": 165,
+      "w": 280,
+      "h": 30
+     },
+     "mobile": {
+      "x": 40,
+      "y": 362,
+      "w": 280,
+      "h": 30
+     }
+    },
+    {
+     "id": "q2",
+     "type": "pill",
+     "text": "38.6 >= 38.0 → True",
+     "color": "emerald",
+     "desktop": {
+      "x": 480,
+      "y": 210,
+      "w": 280,
+      "h": 30
+     },
+     "mobile": {
+      "x": 40,
+      "y": 400,
+      "w": 280,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 320,
+      "w": 720,
+      "h": 110
+     },
+     "mobile": {
+      "x": 16,
+      "y": 444,
+      "w": 328,
+      "h": 120
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "temp"
+      },
+      {
+       "do": "show",
+       "target": "code"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 0
+      },
+      {
+       "do": "show",
+       "target": "q1"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 2
+      },
+      {
+       "do": "show",
+       "target": "q2"
+      },
+      {
+       "do": "pulse",
+       "target": "q2"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 3
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Fever"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 4
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "if: run some lines only when needed",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "temp = 38.6\nif temp >= 38.0:\n    print(\"Fever\")\nprint(\"Check done\")",
+   "output": "Fever\nCheck done",
+   "file": "example.py",
+   "callout": "An expression that is either True or False, like temp >= 38.0. It decides whether the lines under if run."
+  },
+  "c2": {
+   "heading": "if-else: one of two paths",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "stock = 12\nif stock < 20:\n    print(\"Reorder now\")\nelse:\n    print(\"Stock OK\")",
+   "output": "Reorder now",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "if-elif-else: one of many paths",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "systolic = 134\nif systolic < 120:\n    print(\"Normal\")\nelif systolic < 130:\n    print(\"Elevated\")\nelse:\n    print(\"High\")",
+   "output": "High",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "fever_check.py",
+   "code": "# Classify a body temperature\ntemp = 38.6\nif temp >= 39.5:\n    print(\"High fever: refer to a doctor\")\nelif temp >= 38.0:\n    print(\"Fever\")\nelse:\n    print(\"No fever\")\nprint(\"Temperature:\", temp, \"C\")",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {
+      "temp": "38.6"
+     },
+     "output": null
+    },
+    {
+     "line": 3,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {},
+     "output": "Fever"
+    },
+    {
+     "line": 7,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 9,
+     "vars": {},
+     "output": "Temperature: 38.6 C"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "Forgetting the colon",
+   "code": "temp = 38.6\nif temp >= 38.0\n    print(\"Fever\")",
+   "errorLine": 2,
+   "output": "SyntaxError: expected ':'"
+  },
+  "e2": {
+   "title": "Forgetting to indent the block",
+   "code": "temp = 38.6\nif temp >= 38.0:\nprint(\"Fever\")",
+   "errorLine": 3,
+   "output": "IndentationError: expected an indented block after 'if' statement on line 2"
+  },
+  "lrecap": {
+   "items": [
+    "An if statement runs its block only when its condition is True.",
+    "Every if, elif and else line ends with a colon, and the block under it is indented with 4 spaces.",
+    "if-else chooses one of two paths; exactly one block runs.",
+    "if-elif-else checks conditions from top to bottom and runs only the first True one, so put the narrowest check first."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

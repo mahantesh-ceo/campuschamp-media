@@ -1,0 +1,139 @@
+{
+ "order": [
+  "lhook",
+  "sting",
+  "lanim",
+  "c1",
+  "c2",
+  "c3",
+  "lwalk",
+  "e1",
+  "e2",
+  "quiz",
+  "lrecap",
+  "end"
+ ],
+ "hold": {
+  "lhook": 1.2,
+  "sting": 2.8,
+  "lanim": 1.2,
+  "c1": 1.8,
+  "c2": 1.8,
+  "c3": 1.8,
+  "lwalk": 1.4,
+  "e1": 1.4,
+  "e2": 1.4,
+  "quiz": 1.4,
+  "lrecap": 1.4,
+  "end": 6
+ },
+ "chapters": {
+  "en": {
+   "lhook": "Intro",
+   "lanim": "Halving until the condition is False",
+   "c1": "Repeat while a condition is True",
+   "c2": "break: stop the loop now",
+   "c3": "continue: skip to the next round",
+   "lwalk": "Walkthrough",
+   "e1": "Common errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practise"
+  },
+  "hi": {
+   "lhook": "Intro",
+   "lanim": "मुख्य बात",
+   "c1": "जब तक condition True है, दोहराओ",
+   "c2": "break: loop अभी रोको",
+   "c3": "continue: अगले round पर जाओ",
+   "lwalk": "Walkthrough",
+   "e1": "आम errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  },
+  "kn": {
+   "lhook": "Intro",
+   "lanim": "ಮುಖ್ಯ ವಿಷಯ",
+   "c1": "Condition True ಆಗಿರುವವರೆಗೆ ಪುನರಾವರ್ತಿಸಿ",
+   "c2": "break: loop ಈಗಲೇ ನಿಲ್ಲಿಸಿ",
+   "c3": "continue: ಮುಂದಿನ ಸುತ್ತಿಗೆ ಹೋಗಿ",
+   "lwalk": "Walkthrough",
+   "e1": "ಸಾಮಾನ್ಯ errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  }
+ },
+ "title": {
+  "en": "while loops, break and continue",
+  "hi": "while loops, break और continue",
+  "kn": "while loops, break ಮತ್ತು continue"
+ },
+ "quiz": {
+  "en": {
+   "q": "What does break do?",
+   "options": [
+    "Ends the loop immediately",
+    "Skips one round",
+    "Ends the whole program"
+   ],
+   "answer": 0
+  },
+  "hi": {
+   "q": "break क्या करता है?",
+   "options": [
+    "Ends the loop immediately",
+    "Skips one round",
+    "Ends the whole program"
+   ],
+   "answer": 0
+  },
+  "kn": {
+   "q": "break ಏನು ಮಾಡುತ್ತೆ?",
+   "options": [
+    "Ends the loop immediately",
+    "Skips one round",
+    "Ends the whole program"
+   ],
+   "answer": 0
+  }
+ },
+ "recap": {
+  "en": [
+   "A while loop repeats its block as long as its condition is True, checking it before every round.",
+   "Use for when you know the values or the count; use while when you repeat until something happens.",
+   "Something inside a while loop must change its condition; otherwise you get an infinite loop.",
+   "break leaves a loop immediately; while True with break keeps asking until an answer is valid."
+  ],
+  "hi": [
+   "while loop अपना block तब तक दोहराता है जब तक condition True है, हर round से पहले जाँचते हुए।",
+   "Values या गिनती पता हो तो for; कुछ होने तक दोहराना हो तो while।",
+   "while loop के अंदर कुछ condition बदलना चाहिए; वरना infinite loop बनता है।",
+   "break loop तुरंत छोड़ देता है; while True और break सही जवाब मिलने तक पूछते रहते हैं।"
+  ],
+  "kn": [
+   "while loop condition True ಆಗಿರುವ ವರೆಗೆ ತನ್ನ block ಪುನರಾವರ್ತಿಸುತ್ತೆ, ಪ್ರತಿ ಸುತ್ತಿಗೆ ಮುಂಚೆ check ಮಾಡುತ್ತಾ.",
+   "Values ಅಥವಾ ಎಣಿಕೆ ಗೊತ್ತಿದ್ದರೆ for; ಏನಾದರೂ ಆಗುವವರೆಗೆ ಪುನರಾವರ್ತಿಸಬೇಕಾದರೆ while.",
+   "while loop ಒಳಗೆ ಏನಾದರೂ condition ಬದಲಾಯಿಸಬೇಕು; ಇಲ್ಲದಿದ್ದರೆ infinite loop ಆಗುತ್ತೆ.",
+   "break loop ಅನ್ನು ತಕ್ಷಣ ಬಿಡುತ್ತೆ; while True ಮತ್ತು break ಸರಿಯಾದ ಉತ್ತರ ಬರುವವರೆಗೆ ಕೇಳುತ್ತಲೇ ಇರುತ್ತವೆ."
+  ]
+ },
+ "next": {
+  "en": {
+   "label": "Next: Lesson 2.5",
+   "title": "Functions",
+   "desc": "Practise this lesson with instant feedback, in your language."
+  },
+  "hi": {
+   "label": "आगे: Lesson 2.5",
+   "title": "Functions",
+   "desc": "इस lesson की practice कीजिए, तुरंत feedback के साथ, अपनी भाषा में।"
+  },
+  "kn": {
+   "label": "ಮುಂದೆ: Lesson 2.5",
+   "title": "Functions",
+   "desc": "ಈ lesson ಅನ್ನು ತಕ್ಷಣದ feedback ಜೊತೆ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ practice ಮಾಡಿ."
+  }
+ }
+}

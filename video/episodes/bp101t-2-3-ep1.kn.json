@@ -1,0 +1,540 @@
+{
+ "course": "bp101t",
+ "lesson": "2-3",
+ "episode": 1,
+ "lang": "kn",
+ "engine": "sarvam",
+ "speaker": "chaitra_kn_conversation",
+ "voiceName": "Chaitra",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "ರೋಗಿ ಮೂವತ್ತು ದಿನ ದಿನಕ್ಕೊಂದು tablet ತಗೋತಾರೆ. ಒಂದೇ line ಅನ್ನು ಮೂವತ್ತು ಸಲ ಬರೀತೀರಾ?",
+   "tts": "ರೋಗಿ ಮೂವತ್ತು ದಿನ ದಿನಕ್ಕೊಂದು tablet ತಗೋತಾರೆ. ಒಂದೇ line ಅನ್ನು ಮೂವತ್ತು ಸಲ ಬರೀತೀರಾ?",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "ಇವತ್ತು: for loop, ಪ್ರತಿ value ಗೆ block ಅನ್ನು ಒಮ್ಮೆ run ಮಾಡುತ್ತೆ.",
+   "tts": "ಇವತ್ತು: for loop, ಪ್ರತಿ value ಗೆ block ಅನ್ನು ಒಮ್ಮೆ run ಮಾಡುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-loop-01",
+   "scene": "lanim",
+   "say": "total zero ಇಂದ ಶುರುವಾಗುತ್ತೆ. Loop ಮೂರು ಸಲ ಸುತ್ತುತ್ತೆ, ದಿನ ಒಂದು, ಎರಡು ಮತ್ತು ಮೂರಕ್ಕೆ.",
+   "tts": "total zero ಇಂದ ಶುರುವಾಗುತ್ತೆ. Loop ಮೂರು ಸಲ ಸುತ್ತುತ್ತೆ, ದಿನ ಒಂದು, ಎರಡು ಮತ್ತು ಮೂರಕ್ಕೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-loop-02",
+   "scene": "lanim",
+   "say": "ಮೊದಲ ಸುತ್ತಿನಲ್ಲಿ day ಒಂದು. ಎರಡು tablets ಸೇರುತ್ತವೆ, ದಿನ ಒಂದು print ಆಗುತ್ತೆ.",
+   "tts": "ಮೊದಲ ಸುತ್ತಿನಲ್ಲಿ day ಒಂದು. ಎರಡು tablets ಸೇರುತ್ತವೆ, ದಿನ ಒಂದು print ಆಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-loop-03",
+   "scene": "lanim",
+   "say": "ಮತ್ತೆ ಮೇಲಕ್ಕೆ. day ಎರಡು, total ನಾಲ್ಕಕ್ಕೆ ಬೆಳೆಯುತ್ತೆ.",
+   "tts": "ಮತ್ತೆ ಮೇಲಕ್ಕೆ. day ಎರಡು, total ನಾಲ್ಕಕ್ಕೆ ಬೆಳೆಯುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-loop-04",
+   "scene": "lanim",
+   "say": "ಇನ್ನೊಂದು ಸಲ: ದಿನ ಮೂರು, total ಆರು.",
+   "tts": "ಇನ್ನೊಂದು ಸಲ: ದಿನ ಮೂರು, total ಆರು.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-loop-05",
+   "scene": "lanim",
+   "say": "ಯಾವ number ಕೂಡ ಉಳಿದಿಲ್ಲ, ಅದಕ್ಕೇ loop ಮುಗಿಯುತ್ತೆ, ಕೊನೆಯ line ಒಂದೇ ಸಲ run ಆಗುತ್ತೆ.",
+   "tts": "ಯಾವ number ಕೂಡ ಉಳಿದಿಲ್ಲ, ಅದಕ್ಕೇ loop ಮುಗಿಯುತ್ತೆ, ಕೊನೆಯ line ಒಂದೇ ಸಲ run ಆಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "range ಒಂದರಿಂದ ನಾಲ್ಕು, ಕೊಡೋದು ಒಂದು, ಎರಡು ಮತ್ತು ಮೂರು. Stop number ಯಾವತ್ತೂ ಸೇರಲ್ಲ, ಅದಕ್ಕೇ loop ಮೂರು ಸಲ run ಆಗುತ್ತೆ.",
+   "tts": "range ಒಂದರಿಂದ ನಾಲ್ಕು, ಕೊಡೋದು ಒಂದು, ಎರಡು ಮತ್ತು ಮೂರು. Stop number ಯಾವತ್ತೂ ಸೇರಲ್ಲ, ಅದಕ್ಕೇ loop ಮೂರು ಸಲ run ಆಗುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "ಕೂಡಿಸಲು total ಅನ್ನು loop ಗಿಂತ ಮೊದಲು ಸೊನ್ನೆ ಮಾಡಿ, loop ಒಳಗೆ ಪ್ರತಿ dose ಸೇರಿಸಿ. print indent ಆಗಿಲ್ಲ, ಹಾಗಾಗಿ ಕೊನೆಗೆ ಒಮ್ಮೆ run ಆಗುತ್ತೆ: ಒಂದು ಸಾವಿರದ ಆರುನೂರ ಐವತ್ತು milligram.",
+   "tts": "ಕೂಡಿಸಲು total ಅನ್ನು loop ಗಿಂತ ಮೊದಲು ಸೊನ್ನೆ ಮಾಡಿ, loop ಒಳಗೆ ಪ್ರತಿ dose ಸೇರಿಸಿ. print indent ಆಗಿಲ್ಲ, ಹಾಗಾಗಿ ಕೊನೆಗೆ ಒಮ್ಮೆ run ಆಗುತ್ತೆ: ಒಂದು ಸಾವಿರದ ಆರುನೂರ ಐವತ್ತು milligram.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "Loop ಒಳಗಿನ if ಬೇಕಾದ values ಅನ್ನು ಆರಿಸುತ್ತೆ. ಮೂವತ್ತೆಂಟು point ನಾಲ್ಕು ಮತ್ತು ಮೂವತ್ತೊಂಬತ್ತು point ಒಂದು ಮಾತ್ರ fever.",
+   "tts": "Loop ಒಳಗಿನ if ಬೇಕಾದ values ಅನ್ನು ಆರಿಸುತ್ತೆ. ಮೂವತ್ತೆಂಟು point ನಾಲ್ಕು ಮತ್ತು ಮೂವತ್ತೊಂಬತ್ತು point ಒಂದು ಮಾತ್ರ fever.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "ಈ program ಎರಡು lines ಅನ್ನು course ನ ಪ್ರತಿ ದಿನಕ್ಕೆ ಒಂದು ಸಲ ಪುನರಾವರ್ತಿಸುತ್ತೆ, ಮತ್ತು ಒಂದು running total ಇಟ್ಟುಕೊಳ್ಳುತ್ತೆ.",
+   "tts": "ಈ program ಎರಡು lines ಅನ್ನು course ನ ಪ್ರತಿ ದಿನಕ್ಕೆ ಒಂದು ಸಲ ಪುನರಾವರ್ತಿಸುತ್ತೆ, ಮತ್ತು ಒಂದು running total ಇಟ್ಟುಕೊಳ್ಳುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "Comment ಈ program ಏನು ಮಾಡುತ್ತೆ ಅಂತ ಹೇಳುತ್ತೆ.",
+   "tts": "Comment ಈ program ಏನು ಮಾಡುತ್ತೆ ಅಂತ ಹೇಳುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "total loop ಗೆ ಮುಂಚೆ zero ಇಂದ ಶುರುವಾಗುತ್ತೆ.",
+   "tts": "total loop ಗೆ ಮುಂಚೆ zero ಇಂದ ಶುರುವಾಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "range ಒಂದರಿಂದ ನಾಲ್ಕು, ಒಂದು, ಎರಡು ಮತ್ತು ಮೂರು ಕೊಡುತ್ತೆ. Loop ಶುರುವಾಗುತ್ತೆ, day ಒಂದು.",
+   "tts": "range ಒಂದರಿಂದ ನಾಲ್ಕು, ಒಂದು, ಎರಡು ಮತ್ತು ಮೂರು ಕೊಡುತ್ತೆ. Loop ಶುರುವಾಗುತ್ತೆ, day ಒಂದು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "Total ಗೆ ಎರಡು tablets ಸೇರುತ್ತವೆ, ಅದಕ್ಕೇ total ಎರಡು.",
+   "tts": "Total ಗೆ ಎರಡು tablets ಸೇರುತ್ತವೆ, ಅದಕ್ಕೇ total ಎರಡು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "print ದಿನ ಒಂದನ್ನು ತೋರಿಸುತ್ತೆ.",
+   "tts": "print ದಿನ ಒಂದನ್ನು ತೋರಿಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "Block ಮುಗಿಯಿತು, ಅದಕ್ಕೇ Python loop ನ ಮೇಲಕ್ಕೆ ಹಿಂತಿರುಗುತ್ತೆ. day ಎರಡು ಆಗುತ್ತೆ.",
+   "tts": "Block ಮುಗಿಯಿತು, ಅದಕ್ಕೇ Python loop ನ ಮೇಲಕ್ಕೆ ಹಿಂತಿರುಗುತ್ತೆ. day ಎರಡು ಆಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "total ನಾಲ್ಕು ಆಗುತ್ತೆ, print ದಿನ ಎರಡನ್ನು ತೋರಿಸುತ್ತೆ.",
+   "tts": "total ನಾಲ್ಕು ಆಗುತ್ತೆ, print ದಿನ ಎರಡನ್ನು ತೋರಿಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "ದಿನ ಮೂರಕ್ಕೆ ಇನ್ನೊಂದು ಸಲ. total ಆರು ಆಗುತ್ತೆ.",
+   "tts": "ದಿನ ಮೂರಕ್ಕೆ ಇನ್ನೊಂದು ಸಲ. total ಆರು ಆಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "range ನಲ್ಲಿ ಯಾವ number ಕೂಡ ಉಳಿದಿಲ್ಲ, ಅದಕ್ಕೇ loop ಮುಗಿಯುತ್ತೆ. ಕೊನೆಯ line indent ಆಗಿಲ್ಲ, ಅದಕ್ಕೇ ಒಂದು ಸಲ run ಆಗಿ total ತೋರಿಸುತ್ತೆ.",
+   "tts": "range ನಲ್ಲಿ ಯಾವ number ಕೂಡ ಉಳಿದಿಲ್ಲ, ಅದಕ್ಕೇ loop ಮುಗಿಯುತ್ತೆ. ಕೊನೆಯ line indent ಆಗಿಲ್ಲ, ಅದಕ್ಕೇ ಒಂದು ಸಲ run ಆಗಿ total ತೋರಿಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "for line ನ ಕೊನೆಗೂ colon ಬೇಕು, if ತರಾನೇ. ಇಲ್ಲದಿದ್ದರೆ Python SyntaxError ಕೊಟ್ಟು ನಿಲ್ಲುತ್ತೆ.",
+   "tts": "for line ನ ಕೊನೆಗೂ colon ಬೇಕು, if ತರಾನೇ. ಇಲ್ಲದಿದ್ದರೆ Python SyntaxError ಕೊಟ್ಟು ನಿಲ್ಲುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "ಮತ್ತು range ಗೆ number ಬೇಕು, text ಅಲ್ಲ. Text ಐದು TypeError ಕೊಡುತ್ತೆ; ಮೊದಲು int ಇಂದ ಬದಲಿಸಿ.",
+   "tts": "ಮತ್ತು range ಗೆ number ಬೇಕು, text ಅಲ್ಲ. Text ಐದು TypeError ಕೊಡುತ್ತೆ; ಮೊದಲು int ಇಂದ ಬದಲಿಸಿ.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "range(1, 4) ಯಾವ numbers ಕೊಡುತ್ತೆ?",
+   "tts": "range(1, 4) ಯಾವ numbers ಕೊಡುತ್ತೆ?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "ಸರಿಯಾದ ಉತ್ತರ B: 1, 2, 3. range stop number 4 ಕ್ಕೆ ಸ್ವಲ್ಪ ಮುಂಚೆ ನಿಲ್ಲುತ್ತೆ.",
+   "tts": "ಸರಿಯಾದ ಉತ್ತರ B: 1, 2, 3. range stop number 4 ಕ್ಕೆ ಸ್ವಲ್ಪ ಮುಂಚೆ ನಿಲ್ಲುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "tts": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "for loop ತನ್ನ indent ಮಾಡಿದ block ಅನ್ನು ಪ್ರತಿ value ಗೆ ಒಂದು ಸಲ run ಮಾಡುತ್ತೆ; loop variable ನಲ್ಲಿ ಈಗಿನ value ಇರುತ್ತೆ, ಪ್ರತಿ run ಒಂದು iteration.",
+   "tts": "for loop ತನ್ನ indent ಮಾಡಿದ block ಅನ್ನು ಪ್ರತಿ value ಗೆ ಒಂದು ಸಲ run ಮಾಡುತ್ತೆ; loop variable ನಲ್ಲಿ ಈಗಿನ value ಇರುತ್ತೆ, ಪ್ರತಿ run ಒಂದು iteration.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "range(stop), range(start, stop) ಮತ್ತು range(start, stop, step) ಪೂರ್ಣ numbers ನ ಸರಣಿ ಮಾಡುತ್ತವೆ; stop ಯಾವತ್ತೂ ಸೇರಲ್ಲ.",
+   "tts": "range(stop), range(start, stop) ಮತ್ತು range(start, stop, step) ಪೂರ್ಣ numbers ನ ಸರಣಿ ಮಾಡುತ್ತವೆ; stop ಯಾವತ್ತೂ ಸೇರಲ್ಲ.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "for loop string ನ ಪ್ರತಿ character ಅಥವಾ list ನ ಪ್ರತಿ item ಗೂ ಹೋಗಬಹುದು.",
+   "tts": "for loop string ನ ಪ್ರತಿ character ಅಥವಾ list ನ ಪ್ರತಿ item ಗೂ ಹೋಗಬಹುದು.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "ಕೂಡಿಸಲು loop ಗೆ ಮುಂಚೆ total = 0 ಶುರು ಮಾಡಿ, ಒಳಗೆ total += value ಬಳಸಿ.",
+   "tts": "ಕೂಡಿಸಲು loop ಗೆ ಮುಂಚೆ total = 0 ಶುರು ಮಾಡಿ, ಒಳಗೆ total += value ಬಳಸಿ.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🔁",
+   "title": "30 ದಿನದ dosing chart",
+   "learn": [
+    "for loop ಪ್ರತಿ item ಗೆ ಒಂದು ಸಲ block ಅನ್ನು ಹೇಗೆ ಪುನರಾವರ್ತಿಸುತ್ತೆ",
+    "range() numbers ನ ಸರಣಿ ಹೇಗೆ ಮಾಡುತ್ತೆ, ಮತ್ತು stop number ಯಾಕೆ ಬಿಟ್ಟುಹೋಗುತ್ತೆ",
+    "String ನ ಅಕ್ಷರಗಳು ಮತ್ತು list ನ items ಮೇಲೆ loop ಹೇಗೆ ಮಾಡುವುದು"
+   ],
+   "label": "BP101T · Lesson 2.3",
+   "learnT": "ಈ video ದಲ್ಲಿ"
+  },
+  "lanim": {
+   "title": "How a for loop goes round",
+   "actors": [
+    {
+     "id": "code",
+     "type": "card",
+     "title": "tablet_chart.py",
+     "icon": "💊",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "total = 0",
+      "for day in range(1, 4):",
+      "    total += 2",
+      "    print(f\"Day {day}: 2 tablets\")",
+      "print(\"Tablets needed:\", total)"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 40,
+      "w": 440,
+      "h": 220
+     },
+     "mobile": {
+      "x": 16,
+      "y": 120,
+      "w": 328,
+      "h": 200
+     }
+    },
+    {
+     "id": "day",
+     "type": "box",
+     "label": "day",
+     "value": "1",
+     "color": "amber",
+     "desktop": {
+      "x": 520,
+      "y": 40,
+      "w": 240,
+      "h": 90
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 156,
+      "h": 96
+     }
+    },
+    {
+     "id": "total",
+     "type": "box",
+     "label": "total",
+     "value": "0",
+     "color": "emerald",
+     "desktop": {
+      "x": 520,
+      "y": 150,
+      "w": 240,
+      "h": 90
+     },
+     "mobile": {
+      "x": 188,
+      "y": 12,
+      "w": 156,
+      "h": 96
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 280,
+      "w": 720,
+      "h": 150
+     },
+     "mobile": {
+      "x": 16,
+      "y": 336,
+      "w": 328,
+      "h": 200
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "code"
+      },
+      {
+       "do": "show",
+       "target": "total"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "day"
+      },
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 3
+      },
+      {
+       "do": "setValue",
+       "target": "total",
+       "value": "2"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Day 1: 2 tablets"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 1
+      },
+      {
+       "do": "setValue",
+       "target": "day",
+       "value": "2"
+      },
+      {
+       "do": "setValue",
+       "target": "total",
+       "value": "4"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Day 2: 2 tablets"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "setValue",
+       "target": "day",
+       "value": "3"
+      },
+      {
+       "do": "setValue",
+       "target": "total",
+       "value": "6"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Day 3: 2 tablets"
+      },
+      {
+       "do": "pulse",
+       "target": "total"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 4
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Tablets needed: 6"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "range(): numbers ನ ಸರಣಿ",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "for day in range(1, 4):\n    print(\"Day\", day)",
+   "output": "Day 1\nDay 2\nDay 3",
+   "file": "example.py",
+   "callout": "range(1, 6) slice ತರಹ 6 ಕ್ಕೆ ಸ್ವಲ್ಪ ಮುಂಚೆ ನಿಲ್ಲುತ್ತೆ. Day 1 ರಿಂದ 30 ಕ್ಕೆ range(1, 31) ಅಂತ ಬರೆಯಿರಿ."
+  },
+  "c2": {
+   "heading": "Loop ಇಂದ ಕೂಡಿಸುವುದು",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "total = 0\nfor dose in [500, 500, 650]:\n    total += dose\nprint(\"Total:\", total, \"mg\")",
+   "output": "Total: 1650 mg",
+   "file": "example.py",
+   "callout": "total = 0 loop ಒಳಗೆ ಇದ್ದರೆ, ಪ್ರತಿ ಸುತ್ತಿನಲ್ಲಿ ಅದು 0 ಆಗುತ್ತೆ, ನಿಮಗೆ ಕೊನೆಯ value ಮಾತ್ರ ಸಿಗುತ್ತೆ."
+  },
+  "c3": {
+   "heading": "Loop ಒಳಗೆ if",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "temps = [37.2, 38.4, 39.1]\nfor t in temps:\n    if t >= 38.0:\n        print(t, \"fever\")",
+   "output": "38.4 fever\n39.1 fever",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "tablet_chart.py",
+   "code": "# 3-day course: 2 tablets a day\ntotal = 0\nfor day in range(1, 4):\n    total += 2\n    print(f\"Day {day}: 2 tablets\")\nprint(\"Tablets needed:\", total)",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {
+      "total": "0"
+     },
+     "output": null
+    },
+    {
+     "line": 3,
+     "vars": {
+      "day": "1"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {
+      "total": "2"
+     },
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {},
+     "output": "Day 1: 2 tablets"
+    },
+    {
+     "line": 3,
+     "vars": {
+      "day": "2"
+     },
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {
+      "total": "4"
+     },
+     "output": "Day 2: 2 tablets"
+    },
+    {
+     "line": 5,
+     "vars": {
+      "day": "3",
+      "total": "6"
+     },
+     "output": "Day 3: 2 tablets"
+    },
+    {
+     "line": 6,
+     "vars": {},
+     "output": "Tablets needed: 6"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "Colon ಮರೆಯುವುದು",
+   "code": "for day in range(1, 4)\n    print(day)",
+   "errorLine": 1,
+   "output": "SyntaxError: expected ':'"
+  },
+  "e2": {
+   "title": "range() ಗೆ number ಬದಲು text ಕೊಡುವುದು",
+   "code": "days = \"5\"\nfor day in range(days):\n    print(day)",
+   "errorLine": 2,
+   "output": "TypeError: 'str' object cannot be interpreted as an integer"
+  },
+  "lrecap": {
+   "items": [
+    "for loop ತನ್ನ indent ಮಾಡಿದ block ಅನ್ನು ಪ್ರತಿ value ಗೆ ಒಂದು ಸಲ run ಮಾಡುತ್ತೆ; loop variable ನಲ್ಲಿ ಈಗಿನ value ಇರುತ್ತೆ, ಪ್ರತಿ run ಒಂದು iteration.",
+    "range(stop), range(start, stop) ಮತ್ತು range(start, stop, step) ಪೂರ್ಣ numbers ನ ಸರಣಿ ಮಾಡುತ್ತವೆ; stop ಯಾವತ್ತೂ ಸೇರಲ್ಲ.",
+    "for loop string ನ ಪ್ರತಿ character ಅಥವಾ list ನ ಪ್ರತಿ item ಗೂ ಹೋಗಬಹುದು.",
+    "ಕೂಡಿಸಲು loop ಗೆ ಮುಂಚೆ total = 0 ಶುರು ಮಾಡಿ, ಒಳಗೆ total += value ಬಳಸಿ."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

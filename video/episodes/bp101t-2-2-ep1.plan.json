@@ -1,0 +1,139 @@
+{
+ "order": [
+  "lhook",
+  "sting",
+  "lanim",
+  "c1",
+  "c2",
+  "c3",
+  "lwalk",
+  "e1",
+  "e2",
+  "quiz",
+  "lrecap",
+  "end"
+ ],
+ "hold": {
+  "lhook": 1.2,
+  "sting": 2.8,
+  "lanim": 1.2,
+  "c1": 1.8,
+  "c2": 1.8,
+  "c3": 1.8,
+  "lwalk": 1.4,
+  "e1": 1.4,
+  "e2": 1.4,
+  "quiz": 1.4,
+  "lrecap": 1.4,
+  "end": 6
+ },
+ "chapters": {
+  "en": {
+   "lhook": "Intro",
+   "lanim": "Two questions, one inside the other",
+   "c1": "A decision inside a decision",
+   "c2": "Nested if, or and?",
+   "c3": "Check the value first",
+   "lwalk": "Walkthrough",
+   "e1": "Common errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practise"
+  },
+  "hi": {
+   "lhook": "Intro",
+   "lanim": "मुख्य बात",
+   "c1": "फ़ैसले के अंदर फ़ैसला",
+   "c2": "Nested if, या and?",
+   "c3": "पहले value जाँचिए",
+   "lwalk": "Walkthrough",
+   "e1": "आम errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  },
+  "kn": {
+   "lhook": "Intro",
+   "lanim": "ಮುಖ್ಯ ವಿಷಯ",
+   "c1": "ತೀರ್ಮಾನದ ಒಳಗೆ ತೀರ್ಮಾನ",
+   "c2": "Nested if, ಅಥವಾ and?",
+   "c3": "ಮೊದಲು value check ಮಾಡಿ",
+   "lwalk": "Walkthrough",
+   "e1": "ಸಾಮಾನ್ಯ errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  }
+ },
+ "title": {
+  "en": "Nested conditions",
+  "hi": "Nested conditions",
+  "kn": "Nested conditions"
+ },
+ "quiz": {
+  "en": {
+   "q": "In nested code, how does Python know which if an else belongs to?",
+   "options": [
+    "The nearest if above it",
+    "It guesses",
+    "The indentation"
+   ],
+   "answer": 2
+  },
+  "hi": {
+   "q": "Nested code में Python कैसे जानता है कि else किस if का है?",
+   "options": [
+    "The nearest if above it",
+    "It guesses",
+    "The indentation"
+   ],
+   "answer": 2
+  },
+  "kn": {
+   "q": "Nested code ನಲ್ಲಿ else ಯಾವ if ಗೆ ಸೇರಿದ್ದು ಅಂತ Python ಗೆ ಹೇಗೆ ಗೊತ್ತಾಗುತ್ತೆ?",
+   "options": [
+    "The nearest if above it",
+    "It guesses",
+    "The indentation"
+   ],
+   "answer": 2
+  }
+ },
+ "recap": {
+  "en": [
+   "A nested if is an if inside the block of another if or else; the inner condition is checked only when Python reaches it.",
+   "Each level of nesting adds 4 spaces, and an else belongs to the if at the same indentation.",
+   "A nested if with no inner else can be written as one if with and; keep nesting to about two levels.",
+   "Use the outer block to calculate first, then let an inner if check the result."
+  ],
+  "hi": [
+   "Nested if किसी दूसरे if या else के block के अंदर का if है; अंदर की condition तभी जाँची जाती है जब Python वहाँ पहुँचे।",
+   "Nesting का हर level 4 spaces जोड़ता है, और else उसी indentation वाले if का होता है।",
+   "बिना अंदर वाले else का nested if, and वाले एक if से लिखा जा सकता है; nesting लगभग दो levels तक रखिए।",
+   "बाहर वाले block में पहले हिसाब लगाइए, फिर अंदर वाला if नतीजा जाँचे।"
+  ],
+  "kn": [
+   "Nested if ಅಂದರೆ ಇನ್ನೊಂದು if ಅಥವಾ else ನ block ಒಳಗಿನ if; Python ಅಲ್ಲಿಗೆ ತಲುಪಿದಾಗ ಮಾತ್ರ ಒಳಗಿನ condition check ಆಗುತ್ತೆ.",
+   "Nesting ನ ಪ್ರತಿ level 4 spaces ಸೇರಿಸುತ್ತೆ, ಮತ್ತು else ಅದೇ indentation ನ if ಗೆ ಸೇರುತ್ತೆ.",
+   "ಒಳಗೆ else ಇಲ್ಲದ nested if ಅನ್ನು and ಇರುವ ಒಂದೇ if ಆಗಿ ಬರೆಯಬಹುದು; nesting ಸುಮಾರು ಎರಡು levels ಒಳಗಿರಲಿ.",
+   "ಹೊರಗಿನ block ನಲ್ಲಿ ಮೊದಲು ಲೆಕ್ಕ ಹಾಕಿ, ಆಮೇಲೆ ಒಳಗಿನ if ಫಲಿತಾಂಶ check ಮಾಡಲಿ."
+  ]
+ },
+ "next": {
+  "en": {
+   "label": "Next: Lesson 2.3",
+   "title": "for loops",
+   "desc": "Practise this lesson with instant feedback, in your language."
+  },
+  "hi": {
+   "label": "आगे: Lesson 2.3",
+   "title": "for loops",
+   "desc": "इस lesson की practice कीजिए, तुरंत feedback के साथ, अपनी भाषा में।"
+  },
+  "kn": {
+   "label": "ಮುಂದೆ: Lesson 2.3",
+   "title": "for loops",
+   "desc": "ಈ lesson ಅನ್ನು ತಕ್ಷಣದ feedback ಜೊತೆ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ practice ಮಾಡಿ."
+  }
+ }
+}

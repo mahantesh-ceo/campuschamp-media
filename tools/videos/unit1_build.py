@@ -17,11 +17,16 @@ ROOT = os.path.join(HERE, "..", "..")
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from unit1_text import EP, ICON, TITLE, WORDS  # noqa: E402
+import unit2_text  # noqa: E402
+
+EP = {**EP, **unit2_text.EP}
+ICON = {**ICON, **unit2_text.ICON}
+TITLE = {**TITLE, **unit2_text.TITLE}
 
 LANGS = ["en", "hi", "kn"]
 SPEAKERS = {"en": "ritu_en_edtech", "hi": "ritu_hi_conversation", "kn": "chaitra_kn_conversation"}
 VOICE = {"en": "Ritu", "hi": "Ritu", "kn": "Chaitra"}
-NEXT = {"1-2": "1-3", "1-3": "1-4", "1-4": "1-5", "1-5": "1-6", "1-6": "1-7", "1-7": "2-1"}
+NEXT = {"1-2": "1-3", "1-3": "1-4", "1-4": "1-5", "1-5": "1-6", "1-6": "1-7", "1-7": "2-1", **unit2_text.NEXT}
 NATIVE_PY = {"hi": "पाइथन", "kn": "ಪೈಥಾನ್"}
 
 
@@ -171,6 +176,8 @@ if __name__ == "__main__":
                 return None
             except Exception as e:  # rate limits: back off
                 err = str(e)[-120:]
+                if getattr(e, "status_code", None) == 402:  # no Sarvam credits: retrying won't help
+                    return f"{path}: Sarvam has no credits (402)"
                 import time
                 time.sleep(2 + attempt * 3)
         return f"{path}: {err}"

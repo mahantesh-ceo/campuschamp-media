@@ -1,0 +1,534 @@
+{
+ "course": "bp101t",
+ "lesson": "2-2",
+ "episode": 1,
+ "lang": "hi",
+ "engine": "sarvam",
+ "speaker": "ritu_hi_conversation",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "क्या इस दवा को fridge चाहिए? और अगर चाहिए, तो क्या fridge काफ़ी ठंडा है? एक सवाल से अगला सवाल निकलता है।",
+   "tts": "क्या इस दवा को fridge चाहिए? और अगर चाहिए, तो क्या fridge काफ़ी ठंडा है? एक सवाल से अगला सवाल निकलता है।",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "आज: nested conditions, यानी एक if के अंदर दूसरा if।",
+   "tts": "आज: nested conditions, यानी एक if के अंदर दूसरा if।",
+   "reuse": false
+  },
+  {
+   "id": "../anim-nest-01",
+   "scene": "lanim",
+   "say": "इस दवा को fridge चाहिए, और thermometer बारह degree दिखा रहा है।",
+   "tts": "इस दवा को fridge चाहिए, और thermometer बारह degree दिखा रहा है।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-nest-02",
+   "scene": "lanim",
+   "say": "पहले बाहर वाला सवाल: क्या इसे fridge चाहिए? हाँ, इसलिए Python अंदर जाता है।",
+   "tts": "पहले बाहर वाला सवाल: क्या इसे fridge चाहिए? हाँ, इसलिए Python अंदर जाता है।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-nest-03",
+   "scene": "lanim",
+   "say": "अब जाकर अंदर वाला सवाल पूछा जाता है: क्या यह आठ degree या उससे ठंडा है? बारह नहीं है।",
+   "tts": "अब जाकर अंदर वाला सवाल पूछा जाता है: क्या यह आठ degree या उससे ठंडा है? बारह नहीं है।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-nest-04",
+   "scene": "lanim",
+   "say": "इसलिए अंदर वाला else चलता है। यह अंदर वाले if की सीध में है।",
+   "tts": "इसलिए अंदर वाला else चलता है। यह अंदर वाले if की सीध में है।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-nest-05",
+   "scene": "lanim",
+   "say": "बाहर वाला else बाहर वाले if का है, जो True था, इसलिए वह छूट जाता है।",
+   "tts": "बाहर वाला else बाहर वाले if का है, जो True था, इसलिए वह छूट जाता है।",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "अंदर वाला if तभी check होता है जब बाहर वाला True हो। दवा को fridge चाहिए, पर बारह degree, आठ से ज़्यादा है, इसलिए Too warm print होता है।",
+   "tts": "अंदर वाला if तभी check होता है जब बाहर वाला True हो। दवा को fridge चाहिए, पर बारह degree, आठ से ज़्यादा है, इसलिए Too warm print होता है।",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "जब अंदर else न हो, तो दो nested if को and वाले एक if में लिख सकते हैं। दोनों True होने चाहिए: सत्तर साल और warfarin पर, इसलिए पहले INR check कीजिए।",
+   "tts": "जब अंदर else न हो, तो दो nested if को and वाले एक if में लिख सकते हैं। दोनों True होने चाहिए: सत्तर साल और warfarin पर, इसलिए पहले INR check कीजिए।",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "Value को use करने से पहले check कीजिए। शून्य weight से dose नहीं बन सकती, इसलिए program गलत dose print करने के बजाय weight check करने को कहता है।",
+   "tts": "Value को use करने से पहले check कीजिए। शून्य weight से dose नहीं बन सकती, इसलिए program गलत dose print करने के बजाय weight check करने को कहता है।",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "यह program दो सवाल पूछता है, एक दूसरे के अंदर। पहला: क्या वज़न ठीक है? फिर: क्या patient बच्चा है?",
+   "tts": "यह program दो सवाल पूछता है, एक दूसरे के अंदर। पहला: क्या वज़न ठीक है? फिर: क्या patient बच्चा है?",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "Comment बताता है कि program क्या करता है, और यह कि यह सिर्फ़ सीखने के लिए है।",
+   "tts": "Comment बताता है कि program क्या करता है, और यह कि यह सिर्फ़ सीखने के लिए है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "age में आठ store होता है।",
+   "tts": "age में आठ store होता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "weight में चौबीस store होता है, kilogram में।",
+   "tts": "weight में चौबीस store होता है, kilogram में।",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "बाहर वाला if जाँचता है कि वज़न zero से ज़्यादा है। चौबीस है, इसलिए Python बाहर वाले block में जाता है।",
+   "tts": "बाहर वाला if जाँचता है कि वज़न zero से ज़्यादा है। चौबीस है, इसलिए Python बाहर वाले block में जाता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "उसके अंदर, अंदर वाला if पूछता है: क्या age बारह से कम है? आठ है, इसलिए Python अंदर वाले block में जाता है।",
+   "tts": "उसके अंदर, अंदर वाला if पूछता है: क्या age बारह से कम है? आठ है, इसलिए Python अंदर वाले block में जाता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "dose है पंद्रह गुणा चौबीस, यानी तीन सौ साठ।",
+   "tts": "dose है पंद्रह गुणा चौबीस, यानी तीन सौ साठ।",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "print child dose दिखाता है।",
+   "tts": "print child dose दिखाता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "इस else में चार spaces हैं, इसलिए यह अंदर वाले if का है। अंदर वाला if True था, इसलिए यह छूट जाता है।",
+   "tts": "इस else में चार spaces हैं, इसलिए यह अंदर वाले if का है। अंदर वाला if True था, इसलिए यह छूट जाता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "यह else left edge पर है, इसलिए यह बाहर वाले if का है। वह भी True था, इसलिए यह भी छूट जाता है, और program खत्म होता है।",
+   "tts": "यह else left edge पर है, इसलिए यह बाहर वाले if का है। वह भी True था, इसलिए यह भी छूट जाता है, और program खत्म होता है।",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "else को अपने if के ठीक नीचे, उसी indentation पर होना चाहिए। अलग indentation पर रखा, तो Python IndentationError देता है।",
+   "tts": "else को अपने if के ठीक नीचे, उसी indentation पर होना चाहिए। अलग indentation पर रखा, तो Python IndentationError देता है।",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "और अंदर वाले if के नीचे की line को आठ spaces चाहिए, ऊपर वाले if से चार ज़्यादा। वरना फिर IndentationError।",
+   "tts": "और अंदर वाले if के नीचे की line को आठ spaces चाहिए, ऊपर वाले if से चार ज़्यादा। वरना फिर IndentationError।",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "Nested code में Python कैसे जानता है कि else किस if का है?",
+   "tts": "Nested code में Python कैसे जानता है कि else किस if का है?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "सही जवाब है C: The indentation। else उसी indentation वाले if से जुड़ता है।",
+   "tts": "सही जवाब है C: The indentation। else उसी indentation वाले if से जुड़ता है।",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "चलिए, एक बार दोहरा लेते हैं।",
+   "tts": "चलिए, एक बार दोहरा लेते हैं।",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "Nested if किसी दूसरे if या else के block के अंदर का if है; अंदर की condition तभी जाँची जाती है जब Python वहाँ पहुँचे।",
+   "tts": "Nested if किसी दूसरे if या else के block के अंदर का if है; अंदर की condition तभी जाँची जाती है जब Python वहाँ पहुँचे।",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Nesting का हर level 4 spaces जोड़ता है, और else उसी indentation वाले if का होता है।",
+   "tts": "Nesting का हर level 4 spaces जोड़ता है, और else उसी indentation वाले if का होता है।",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "बिना अंदर वाले else का nested if, and वाले एक if से लिखा जा सकता है; nesting लगभग दो levels तक रखिए।",
+   "tts": "बिना अंदर वाले else का nested if, and वाले एक if से लिखा जा सकता है; nesting लगभग दो levels तक रखिए।",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "बाहर वाले block में पहले हिसाब लगाइए, फिर अंदर वाला if नतीजा जाँचे।",
+   "tts": "बाहर वाले block में पहले हिसाब लगाइए, फिर अंदर वाला if नतीजा जाँचे।",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🧊",
+   "title": "एक सवाल से अगला सवाल",
+   "learn": [
+    "एक if को दूसरे if के अंदर कैसे रखें (nested condition)",
+    "Indentation कैसे बताता है कि कौन-सा else किस if का है",
+    "Nested if कब use करें, और कब and या elif आसान है"
+   ],
+   "label": "BP101T · Lesson 2.2",
+   "learnT": "इस video में"
+  },
+  "lanim": {
+   "title": "Two questions, one inside the other",
+   "actors": [
+    {
+     "id": "code",
+     "type": "card",
+     "title": "storage_check.py",
+     "icon": "💉",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "if needs_fridge:",
+      "    if temp <= 8:",
+      "        print(\"Stored correctly\")",
+      "    else:",
+      "        print(\"Too warm\")",
+      "else:",
+      "    print(\"Room temperature\")"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 40,
+      "w": 420,
+      "h": 270
+     },
+     "mobile": {
+      "x": 16,
+      "y": 120,
+      "w": 328,
+      "h": 240
+     }
+    },
+    {
+     "id": "fridge",
+     "type": "box",
+     "label": "needs_fridge",
+     "value": "True",
+     "color": "emerald",
+     "desktop": {
+      "x": 510,
+      "y": 40,
+      "w": 250,
+      "h": 90
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 156,
+      "h": 96
+     }
+    },
+    {
+     "id": "temp",
+     "type": "box",
+     "label": "temp",
+     "value": "12",
+     "color": "amber",
+     "desktop": {
+      "x": 510,
+      "y": 150,
+      "w": 250,
+      "h": 90
+     },
+     "mobile": {
+      "x": 188,
+      "y": 12,
+      "w": 156,
+      "h": 96
+     }
+    },
+    {
+     "id": "q1",
+     "type": "pill",
+     "text": "Outer: needs_fridge → True",
+     "color": "emerald",
+     "desktop": {
+      "x": 490,
+      "y": 255,
+      "w": 290,
+      "h": 28
+     },
+     "mobile": {
+      "x": 30,
+      "y": 370,
+      "w": 300,
+      "h": 28
+     }
+    },
+    {
+     "id": "q2",
+     "type": "pill",
+     "text": "Inner: 12 <= 8 → False",
+     "color": "rose",
+     "desktop": {
+      "x": 490,
+      "y": 290,
+      "w": 290,
+      "h": 28
+     },
+     "mobile": {
+      "x": 30,
+      "y": 404,
+      "w": 300,
+      "h": 28
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 330,
+      "w": 720,
+      "h": 100
+     },
+     "mobile": {
+      "x": 16,
+      "y": 446,
+      "w": 328,
+      "h": 120
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "fridge"
+      },
+      {
+       "do": "show",
+       "target": "temp"
+      },
+      {
+       "do": "show",
+       "target": "code"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 0
+      },
+      {
+       "do": "show",
+       "target": "q1"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 1
+      },
+      {
+       "do": "show",
+       "target": "q2"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 4
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Too warm"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 5
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "फ़ैसले के अंदर फ़ैसला",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "needs_fridge = True\ntemp = 12\nif needs_fridge:\n    if temp <= 8:\n        print(\"Stored correctly\")\n    else:\n        print(\"Too warm\")",
+   "output": "Too warm",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "Nested if, या and?",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "age = 70\non_warfarin = True\nif age >= 65 and on_warfarin:\n    print(\"Check INR first\")",
+   "output": "Check INR first",
+   "file": "example.py",
+   "callout": "आमतौर पर nesting के दो levels काफ़ी हैं। ज़्यादा गहरे जाएँ तो and, or या elif chain आज़माइए।"
+  },
+  "c3": {
+   "heading": "पहले value जाँचिए",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "weight = 0\nif weight > 0:\n    print(\"Dose:\", weight * 15, \"mg\")\nelse:\n    print(\"Check the weight\")",
+   "output": "Check the weight",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "child_dose.py",
+   "code": "# Paracetamol dose (for learning only)\nage = 8\nweight = 24\nif weight > 0:\n    if age < 12:\n        dose = 15 * weight\n        print(\"Child dose:\", dose, \"mg\")\n    else:\n        print(\"Adult dose: 500 mg\")\nelse:\n    print(\"Check the weight\")",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {
+      "age": "8"
+     },
+     "output": null
+    },
+    {
+     "line": 3,
+     "vars": {
+      "weight": "24"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {
+      "dose": "360"
+     },
+     "output": null
+    },
+    {
+     "line": 7,
+     "vars": {},
+     "output": "Child dose: 360 mg"
+    },
+    {
+     "line": 8,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 10,
+     "vars": {},
+     "output": null
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "ऐसा else जो किसी की सीध में नहीं",
+   "code": "age = 8\nif age < 12:\n    if age < 2:\n        print(\"Infant\")\n      else:\n        print(\"Child\")",
+   "errorLine": 5,
+   "output": "IndentationError: unindent does not match any outer indentation level"
+  },
+  "e2": {
+   "title": "अंदर वाला block indent नहीं है",
+   "code": "age = 8\nif age < 12:\n    if age < 2:\n    print(\"Infant\")",
+   "errorLine": 4,
+   "output": "IndentationError: expected an indented block after 'if' statement on line 3"
+  },
+  "lrecap": {
+   "items": [
+    "Nested if किसी दूसरे if या else के block के अंदर का if है; अंदर की condition तभी जाँची जाती है जब Python वहाँ पहुँचे।",
+    "Nesting का हर level 4 spaces जोड़ता है, और else उसी indentation वाले if का होता है।",
+    "बिना अंदर वाले else का nested if, and वाले एक if से लिखा जा सकता है; nesting लगभग दो levels तक रखिए।",
+    "बाहर वाले block में पहले हिसाब लगाइए, फिर अंदर वाला if नतीजा जाँचे।"
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

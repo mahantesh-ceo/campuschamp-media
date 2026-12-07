@@ -1,0 +1,562 @@
+{
+ "course": "bp101t",
+ "lesson": "2-6",
+ "episode": 1,
+ "lang": "hi",
+ "engine": "sarvam",
+ "speaker": "ritu_hi_conversation",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "हर pharmacy counter पर ये हिसाब होते हैं: मरीज़ का BMI, और बच्चे के लिए सुरक्षित dose।",
+   "tts": "हर pharmacy counter पर ये हिसाब होते हैं: मरीज़ का BMI, और बच्चे के लिए सुरक्षित dose।",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "आज हम दोनों calculators बनाएँगे, एक-एक छोटे function से।",
+   "tts": "आज हम दोनों calculators बनाएँगे, एक-एक छोटे function से।",
+   "reuse": false
+  },
+  {
+   "id": "../anim-pipeline-01",
+   "scene": "lanim",
+   "say": "दो inputs: अड़सठ kilogram, और एक दशमलव सात metre।",
+   "tts": "दो inputs: अड़सठ kilogram, और एक दशमलव सात metre।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-pipeline-02",
+   "scene": "lanim",
+   "say": "ये bmi function में जाते हैं, जो weight को height के square से भाग देता है।",
+   "tts": "ये bmi function में जाते हैं, जो weight को height के square से भाग देता है।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-pipeline-03",
+   "scene": "lanim",
+   "say": "यह तेईस दशमलव पाँच return करता है।",
+   "tts": "यह तेईस दशमलव पाँच return करता है।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-pipeline-04",
+   "scene": "lanim",
+   "say": "वह number category function में जाता है। यह अठारह दशमलव पाँच से कम नहीं, पर पच्चीस से कम है।",
+   "tts": "वह number category function में जाता है। यह अठारह दशमलव पाँच से कम नहीं, पर पच्चीस से कम है।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-pipeline-05",
+   "scene": "lanim",
+   "say": "इसलिए यह Normal return करता है, और program जवाब print करता है। दो छोटे functions, एक साफ़ नतीजा।",
+   "tts": "इसलिए यह Normal return करता है, और program जवाब print करता है। दो छोटे functions, एक साफ़ नतीजा।",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "BMI यानी weight को height के square से भाग। बहत्तर kilo और एक point आठ meter से बाईस point दो आता है।",
+   "tts": "BMI यानी weight को height के square से भाग। बहत्तर kilo और एक point आठ meter से बाईस point दो आता है।",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "Young's rule: age, भाग age जमा बारह, गुणा adult dose। छह साल के बच्चे के लिए पाँच सौ milligram का हिस्सा है एक सौ सड़सठ।",
+   "tts": "Young's rule: age, भाग age जमा बारह, गुणा adult dose। छह साल के बच्चे के लिए पाँच सौ milligram का हिस्सा है एक सौ सड़सठ।",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "Safety checks function के अंदर रखिए। शून्य height असंभव है, इसलिए function crash होने या गलत answer देने के बजाय पहले ही None लौटा देता है।",
+   "tts": "Safety checks function के अंदर रखिए। शून्य height असंभव है, इसलिए function crash होने या गलत answer देने के बजाय पहले ही None लौटा देता है।",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "यह एक छोटा, पूरा program है: दो functions काम करते हैं, और एक loop उन्हें तीन patients के लिए चलाता है।",
+   "tts": "यह एक छोटा, पूरा program है: दो functions काम करते हैं, और एक loop उन्हें तीन patients के लिए चलाता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "Comment program का नाम बताता है।",
+   "tts": "Comment program का नाम बताता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "def, bmi function बनाता है: weight भाग height का square। Python उसे बाद के लिए याद रखता है।",
+   "tts": "def, bmi function बनाता है: weight भाग height का square। Python उसे बाद के लिए याद रखता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "def, category function बनाता है, जो number के लिए एक शब्द return करता है। अभी कुछ नहीं चलता।",
+   "tts": "def, category function बनाता है, जो number के लिए एक शब्द return करता है। अभी कुछ नहीं चलता।",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "Loop पहले weight से शुरू होता है, पचास kilogram।",
+   "tts": "Loop पहले weight से शुरू होता है, पचास kilogram।",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "bmi को पचास और एक दशमलव सात के साथ call किया जाता है। यह लगभग सत्रह दशमलव तीन return करता है।",
+   "tts": "bmi को पचास और एक दशमलव सात के साथ call किया जाता है। यह लगभग सत्रह दशमलव तीन return करता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "Category function में सत्रह दशमलव तीन, अठारह दशमलव पाँच से कम है, इसलिए यह Underweight return करता है, और function वहीं खत्म।",
+   "tts": "Category function में सत्रह दशमलव तीन, अठारह दशमलव पाँच से कम है, इसलिए यह Underweight return करता है, और function वहीं खत्म।",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "print सब कुछ एक decimal place के साथ जोड़कर दिखाता है।",
+   "tts": "print सब कुछ एक decimal place के साथ जोड़कर दिखाता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "अगला, अड़सठ kilogram: BMI तेईस दशमलव पाँच। यह अठारह दशमलव पाँच से कम नहीं, पर पच्चीस से कम है, इसलिए: Normal।",
+   "tts": "अगला, अड़सठ kilogram: BMI तेईस दशमलव पाँच। यह अठारह दशमलव पाँच से कम नहीं, पर पच्चीस से कम है, इसलिए: Normal।",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "आखिर में, नब्बे kilogram: BMI इकतीस दशमलव एक। तीनों में से कोई condition True नहीं, इसलिए आखिरी return Obese देता है।",
+   "tts": "आखिर में, नब्बे kilogram: BMI इकतीस दशमलव एक। तीनों में से कोई condition True नहीं, इसलिए आखिरी return Obese देता है।",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "उस check के बिना, शून्य height यानी शून्य से भाग, और Python ZeroDivisionError पर रुक जाता है।",
+   "tts": "उस check के बिना, शून्य height यानी शून्य से भाग, और Python ZeroDivisionError पर रुक जाता है।",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "और input text देता है। Text अड़सठ formula में दिया, तो TypeError आता है; पहले float से बदलिए।",
+   "tts": "और input text देता है। Text अड़सठ formula में दिया, तो TypeError आता है; पहले float से बदलिए।",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "Young's rule का formula कौन-सा है?",
+   "tts": "Young's rule का formula कौन-सा है?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "सही जवाब है B: age ÷ (age + 12) × adult dose। Young's rule उम्र use करता है: age ÷ (age + 12) × adult dose।",
+   "tts": "सही जवाब है B: age ÷ (age + 12) × adult dose। Young's rule उम्र use करता है: age ÷ (age + 12) × adult dose।",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "चलिए, एक बार दोहरा लेते हैं।",
+   "tts": "चलिए, एक बार दोहरा लेते हैं।",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "Program को छोटे functions में plan कीजिए, हर एक का एक काम: निकालना, बाँटना, दिखाना।",
+   "tts": "Program को छोटे functions में plan कीजिए, हर एक का एक काम: निकालना, बाँटना, दिखाना।",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "BMI = weight (kg) ÷ height (m)², लिखा जाता है weight_kg / height_m  2; एक if-elif-else** function उसकी category return करता है।",
+   "tts": "BMI = weight (kg) ÷ height (m)², लिखा जाता है weight_kg / height_m  2; एक if-elif-else** function उसकी category return करता है।",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "Young's rule (age ÷ (age + 12) × adult dose) और Clark's rule (kg ÷ 70 × adult dose) एक-एक line के functions बनते हैं; round() नतीजा साफ़ करता है।",
+   "tts": "Young's rule (age ÷ (age + 12) × adult dose) और Clark's rule (kg ÷ 70 × adult dose) एक-एक line के functions बनते हैं; round() नतीजा साफ़ करता है।",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "Safety checks function के अंदर रखिए: असंभव inputs मना कीजिए और doses पर limit लगाइए, जल्दी return से।",
+   "tts": "Safety checks function के अंदर रखिए: असंभव inputs मना कीजिए और doses पर limit लगाइए, जल्दी return से।",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🩺",
+   "title": "Pharmacy में use होने वाले दो tools बनाइए",
+   "learn": [
+    "Code लिखने से पहले program को छोटे functions में plan करना",
+    "BMI calculator बनाना जो if-elif-else से category return करे",
+    "Young's rule और Clark's rule को functions में बदलना"
+   ],
+   "label": "BP101T · Lesson 2.6",
+   "learnT": "इस video में"
+  },
+  "lanim": {
+   "title": "From inputs to an answer",
+   "actors": [
+    {
+     "id": "weight",
+     "type": "box",
+     "label": "weight_kg",
+     "value": "68",
+     "color": "amber",
+     "desktop": {
+      "x": 40,
+      "y": 40,
+      "w": 200,
+      "h": 90
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 156,
+      "h": 90
+     }
+    },
+    {
+     "id": "height",
+     "type": "box",
+     "label": "height_m",
+     "value": "1.70",
+     "color": "amber",
+     "desktop": {
+      "x": 40,
+      "y": 160,
+      "w": 200,
+      "h": 90
+     },
+     "mobile": {
+      "x": 188,
+      "y": 12,
+      "w": 156,
+      "h": 90
+     }
+    },
+    {
+     "id": "fbmi",
+     "type": "card",
+     "title": "bmi()",
+     "icon": "⚖️",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "return weight_kg / height_m ** 2"
+     ],
+     "desktop": {
+      "x": 300,
+      "y": 90,
+      "w": 260,
+      "h": 110
+     },
+     "mobile": {
+      "x": 16,
+      "y": 130,
+      "w": 328,
+      "h": 100
+     }
+    },
+    {
+     "id": "b",
+     "type": "box",
+     "label": "b",
+     "value": "23.5",
+     "color": "emerald",
+     "desktop": {
+      "x": 610,
+      "y": 100,
+      "w": 150,
+      "h": 90
+     },
+     "mobile": {
+      "x": 100,
+      "y": 250,
+      "w": 160,
+      "h": 90
+     }
+    },
+    {
+     "id": "fcat",
+     "type": "card",
+     "title": "bmi_category()",
+     "icon": "🏷️",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "< 18.5 → Underweight",
+      "< 25 → Normal",
+      "< 30 → Overweight",
+      "else → Obese"
+     ],
+     "desktop": {
+      "x": 300,
+      "y": 230,
+      "w": 260,
+      "h": 150
+     },
+     "mobile": {
+      "x": 16,
+      "y": 360,
+      "w": 328,
+      "h": 140
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 395,
+      "w": 720,
+      "h": 50
+     },
+     "mobile": {
+      "x": 16,
+      "y": 516,
+      "w": 328,
+      "h": 70
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "weight"
+      },
+      {
+       "do": "show",
+       "target": "height"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "fbmi"
+      },
+      {
+       "do": "connect",
+       "id": "c1",
+       "from": "weight",
+       "to": "fbmi",
+       "label": "",
+       "color": "amber"
+      },
+      {
+       "do": "connect",
+       "id": "c2",
+       "from": "height",
+       "to": "fbmi",
+       "label": "",
+       "color": "amber"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "b"
+      },
+      {
+       "do": "connect",
+       "id": "c3",
+       "from": "fbmi",
+       "to": "b",
+       "label": "return",
+       "color": "emerald"
+      },
+      {
+       "do": "pulse",
+       "target": "b"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "fcat"
+      },
+      {
+       "do": "connect",
+       "id": "c4",
+       "from": "b",
+       "to": "fcat",
+       "label": "",
+       "color": "emerald"
+      },
+      {
+       "do": "highlightLine",
+       "target": "fcat",
+       "line": 1
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "BMI: 23.5 (Normal)"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Calculator 1: BMI",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "def bmi(weight_kg, height_m):\n    return weight_kg / height_m ** 2\n\nprint(round(bmi(72, 1.80), 1))",
+   "output": "22.2",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "Calculator 2: बच्चों के doses",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "def youngs_rule(age, adult_dose):\n    return age / (age + 12) * adult_dose\n\nprint(round(youngs_rule(6, 500)))",
+   "output": "167",
+   "file": "example.py",
+   "callout": "round(x) सबसे पास का पूरा number देता है; round(x, 1) एक decimal place रखता है। round(166.67) है 167।"
+  },
+  "c3": {
+   "heading": "Safety checks जोड़ना",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "def bmi(weight_kg, height_m):\n    if height_m <= 0:\n        return None\n    return weight_kg / height_m ** 2\n\nprint(bmi(68, 0))",
+   "output": "None",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "bmi_calculator.py",
+   "code": "# BMI calculator\ndef bmi(weight_kg, height_m):\n    return weight_kg / height_m ** 2\n\ndef category(value):\n    if value < 18.5:\n        return \"Underweight\"\n    elif value < 25:\n        return \"Normal\"\n    elif value < 30:\n        return \"Overweight\"\n    return \"Obese\"\n\nfor weight in [50, 68, 90]:\n    b = bmi(weight, 1.70)\n    print(f\"{weight} kg: BMI {b:.1f}, {category(b)}\")",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 14,
+     "vars": {
+      "weight": "50"
+     },
+     "output": null
+    },
+    {
+     "line": 15,
+     "vars": {
+      "b": "17.30"
+     },
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 16,
+     "vars": {},
+     "output": "50 kg: BMI 17.3, Underweight"
+    },
+    {
+     "line": 16,
+     "vars": {
+      "weight": "68",
+      "b": "23.53"
+     },
+     "output": "68 kg: BMI 23.5, Normal"
+    },
+    {
+     "line": 16,
+     "vars": {
+      "weight": "90",
+      "b": "31.14"
+     },
+     "output": "90 kg: BMI 31.1, Obese"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "Zero height",
+   "code": "def bmi(weight_kg, height_m):\n    return weight_kg / height_m ** 2\n\nprint(bmi(68, 0))",
+   "errorLine": 2,
+   "output": "ZeroDivisionError: division by zero"
+  },
+  "e2": {
+   "title": "ऐसा number जो अब भी text है",
+   "code": "def bmi(weight_kg, height_m):\n    return weight_kg / height_m ** 2\n\nweight = \"68\"  # typed by the user\nprint(bmi(weight, 1.70))",
+   "errorLine": 2,
+   "output": "TypeError: unsupported operand type(s) for /: 'str' and 'float'"
+  },
+  "lrecap": {
+   "items": [
+    "Program को छोटे functions में plan कीजिए, हर एक का एक काम: निकालना, बाँटना, दिखाना।",
+    "BMI = weight (kg) ÷ height (m)², लिखा जाता है weight_kg / height_m  2; एक if-elif-else** function उसकी category return करता है।",
+    "Young's rule (age ÷ (age + 12) × adult dose) और Clark's rule (kg ÷ 70 × adult dose) एक-एक line के functions बनते हैं; round() नतीजा साफ़ करता है।",
+    "Safety checks function के अंदर रखिए: असंभव inputs मना कीजिए और doses पर limit लगाइए, जल्दी return से।"
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

@@ -1,0 +1,499 @@
+{
+ "course": "bp101t",
+ "lesson": "2-5",
+ "episode": 1,
+ "lang": "kn",
+ "engine": "sarvam",
+ "speaker": "chaitra_kn_conversation",
+ "voiceName": "Chaitra",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "ಒಂದೇ program ನಲ್ಲಿ ಹತ್ತು ಸಲ milligram ಅನ್ನು gram ಗೆ ಬದಲಿಸೋದು. ಒಮ್ಮೆ ಬರೆಯಿರಿ, ಹೆಸರು ಕೊಡಿ, ಎಲ್ಲೆಡೆ ಬಳಸಿ.",
+   "tts": "ಒಂದೇ program ನಲ್ಲಿ ಹತ್ತು ಸಲ milligram ಅನ್ನು gram ಗೆ ಬದಲಿಸೋದು. ಒಮ್ಮೆ ಬರೆಯಿರಿ, ಹೆಸರು ಕೊಡಿ, ಎಲ್ಲೆಡೆ ಬಳಸಿ.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "ಇವತ್ತು: functions, def, parameters ಮತ್ತು return ಜೊತೆ.",
+   "tts": "ಇವತ್ತು: functions, def, parameters ಮತ್ತು return ಜೊತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-call-01",
+   "scene": "lanim",
+   "say": "def lines Python ಗೆ ಒಂದು ಹೊಸ ಪದ ಕಲಿಸುತ್ತವೆ ಅಷ್ಟೇ, m g to g. ಇನ್ನೂ ಏನೂ run ಆಗಲ್ಲ.",
+   "tts": "def lines Python ಗೆ ಒಂದು ಹೊಸ ಪದ ಕಲಿಸುತ್ತವೆ ಅಷ್ಟೇ, m g to g. ಇನ್ನೂ ಏನೂ run ಆಗಲ್ಲ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-call-02",
+   "scene": "lanim",
+   "say": "ಕೊನೆಯ line function ಅನ್ನು ಐನೂರು ಜೊತೆ call ಮಾಡುತ್ತೆ. Python function ಒಳಗೆ ಜಿಗಿಯುತ್ತೆ, parameter m g ಗೆ ಐನೂರು ಸಿಗುತ್ತೆ.",
+   "tts": "ಕೊನೆಯ line function ಅನ್ನು ಐನೂರು ಜೊತೆ call ಮಾಡುತ್ತೆ. Python function ಒಳಗೆ ಜಿಗಿಯುತ್ತೆ, parameter m g ಗೆ ಐನೂರು ಸಿಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-call-03",
+   "scene": "lanim",
+   "say": "Body grams ಲೆಕ್ಕ ಹಾಕುತ್ತೆ: zero ಪಾಯಿಂಟ್ ಐದು.",
+   "tts": "Body grams ಲೆಕ್ಕ ಹಾಕುತ್ತೆ: zero ಪಾಯಿಂಟ್ ಐದು.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-call-04",
+   "scene": "lanim",
+   "say": "return, zero ಪಾಯಿಂಟ್ ಐದನ್ನು function call ಆದ ಜಾಗಕ್ಕೆ ಹಿಂದೆ ಕೊಂಡೊಯ್ಯುತ್ತೆ.",
+   "tts": "return, zero ಪಾಯಿಂಟ್ ಐದನ್ನು function call ಆದ ಜಾಗಕ್ಕೆ ಹಿಂದೆ ಕೊಂಡೊಯ್ಯುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-call-05",
+   "scene": "lanim",
+   "say": "Call zero ಪಾಯಿಂಟ್ ಐದು ಆಗುತ್ತೆ, print ಅದನ್ನು ತೋರಿಸುತ್ತೆ.",
+   "tts": "Call zero ಪಾಯಿಂಟ್ ಐದು ಆಗುತ್ತೆ, print ಅದನ್ನು ತೋರಿಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "def function ಮಾಡುತ್ತೆ, ಅದರ block ನೀವು brackets ಜೊತೆ call ಮಾಡಿದಾಗ ಮಾತ್ರ run ಆಗುತ್ತೆ. label ಅನ್ನು ಎರಡು ಸಲ call ಮಾಡ್ತೀವಿ, ಅದಕ್ಕೇ line ಎರಡು ಸಲ print ಆಗುತ್ತೆ.",
+   "tts": "def function ಮಾಡುತ್ತೆ, ಅದರ block ನೀವು brackets ಜೊತೆ call ಮಾಡಿದಾಗ ಮಾತ್ರ run ಆಗುತ್ತೆ. label ಅನ್ನು ಎರಡು ಸಲ call ಮಾಡ್ತೀವಿ, ಅದಕ್ಕೇ line ಎರಡು ಸಲ print ಆಗುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "return ಫಲಿತಾಂಶವನ್ನು call ಮಾಡಿದವರಿಗೆ ವಾಪಸ್ ಕಳಿಸುತ್ತೆ. ಎರಡು ಸಾವಿರದ ಐನೂರರ mg_to_g, ಎರಡು point ಐದು ಕೊಡುತ್ತೆ, ಅದನ್ನು grams ನಲ್ಲಿಟ್ಟು print ಮಾಡ್ತೀವಿ.",
+   "tts": "return ಫಲಿತಾಂಶವನ್ನು call ಮಾಡಿದವರಿಗೆ ವಾಪಸ್ ಕಳಿಸುತ್ತೆ. ಎರಡು ಸಾವಿರದ ಐನೂರರ mg_to_g, ಎರಡು point ಐದು ಕೊಡುತ್ತೆ, ಅದನ್ನು grams ನಲ್ಲಿಟ್ಟು print ಮಾಡ್ತೀವಿ.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "Parameter ಗೆ default value ಇರಬಹುದು. ಅದನ್ನು ಬಿಟ್ಟರೆ, ಕಿಲೋಗೆ ಹದಿನೈದು milligram ಬಳಕೆಯಾಗುತ್ತೆ: ಮುನ್ನೂರು. ಹತ್ತು ಕೊಟ್ಟರೆ ಇನ್ನೂರು.",
+   "tts": "Parameter ಗೆ default value ಇರಬಹುದು. ಅದನ್ನು ಬಿಟ್ಟರೆ, ಕಿಲೋಗೆ ಹದಿನೈದು milligram ಬಳಕೆಯಾಗುತ್ತೆ: ಮುನ್ನೂರು. ಹತ್ತು ಕೊಟ್ಟರೆ ಇನ್ನೂರು.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "ಈ program conversion ಅನ್ನು ಒಮ್ಮೆ, function ಆಗಿ ಬರೆದು, ಎರಡು ಸಲ ಬಳಸುತ್ತೆ.",
+   "tts": "ಈ program conversion ಅನ್ನು ಒಮ್ಮೆ, function ಆಗಿ ಬರೆದು, ಎರಡು ಸಲ ಬಳಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "Comment function ಏನು ಮಾಡುತ್ತೆ ಅಂತ ಹೇಳುತ್ತೆ.",
+   "tts": "Comment function ಏನು ಮಾಡುತ್ತೆ ಅಂತ ಹೇಳುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "def, m g to g ಎಂಬ function ಮಾಡುತ್ತೆ, ಅದಕ್ಕೆ ಒಂದು parameter, m g. Python ಅದನ್ನು ನೆನಪಿಟ್ಟುಕೊಳ್ಳುತ್ತೆ, ಆದರೆ body ಈಗ run ಮಾಡಲ್ಲ.",
+   "tts": "def, m g to g ಎಂಬ function ಮಾಡುತ್ತೆ, ಅದಕ್ಕೆ ಒಂದು parameter, m g. Python ಅದನ್ನು ನೆನಪಿಟ್ಟುಕೊಳ್ಳುತ್ತೆ, ಆದರೆ body ಈಗ run ಮಾಡಲ್ಲ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "ಇಲ್ಲಿ function ಅನ್ನು ಐನೂರು ಜೊತೆ call ಮಾಡಲಾಗಿದೆ. Python function ಒಳಗೆ ಜಿಗಿಯುತ್ತೆ, parameter m g ಗೆ ಐನೂರು ಸಿಗುತ್ತೆ.",
+   "tts": "ಇಲ್ಲಿ function ಅನ್ನು ಐನೂರು ಜೊತೆ call ಮಾಡಲಾಗಿದೆ. Python function ಒಳಗೆ ಜಿಗಿಯುತ್ತೆ, parameter m g ಗೆ ಐನೂರು ಸಿಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "ಒಳಗೆ, grams ಅಂದರೆ ಐನೂರು ಭಾಗಿಸು ಸಾವಿರ: zero ಪಾಯಿಂಟ್ ಐದು.",
+   "tts": "ಒಳಗೆ, grams ಅಂದರೆ ಐನೂರು ಭಾಗಿಸು ಸಾವಿರ: zero ಪಾಯಿಂಟ್ ಐದು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "return, zero ಪಾಯಿಂಟ್ ಐದನ್ನು function call ಮಾಡಿದ line ಗೆ ಹಿಂದೆ ಕಳಿಸುತ್ತೆ.",
+   "tts": "return, zero ಪಾಯಿಂಟ್ ಐದನ್ನು function call ಮಾಡಿದ line ಗೆ ಹಿಂದೆ ಕಳಿಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "Line ಆರಕ್ಕೆ ಹಿಂತಿರುಗಿ, call ಜಾಗದಲ್ಲಿ ಅದರ ಫಲಿತಾಂಶ ಬರುತ್ತೆ, print ಅದನ್ನು ತೋರಿಸುತ್ತೆ.",
+   "tts": "Line ಆರಕ್ಕೆ ಹಿಂತಿರುಗಿ, call ಜಾಗದಲ್ಲಿ ಅದರ ಫಲಿತಾಂಶ ಬರುತ್ತೆ, print ಅದನ್ನು ತೋರಿಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "ಅದೇ function ಮತ್ತೆ call ಆಗುತ್ತೆ, ಎರಡು ಸಾವಿರದ ಐನೂರು ಜೊತೆ. ಈ ಸಲ ಅದು ಎರಡು ಪಾಯಿಂಟ್ ಐದು return ಮಾಡುತ್ತೆ.",
+   "tts": "ಅದೇ function ಮತ್ತೆ call ಆಗುತ್ತೆ, ಎರಡು ಸಾವಿರದ ಐನೂರು ಜೊತೆ. ಈ ಸಲ ಅದು ಎರಡು ಪಾಯಿಂಟ್ ಐದು return ಮಾಡುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "Python ಮೇಲಿಂದ ಕೆಳಗೆ ಓದುತ್ತೆ, ಹಾಗಾಗಿ function ಅನ್ನು ಅದರ def ನಂತರವೇ call ಮಾಡಿ. ಮೊದಲೇ call ಮಾಡಿದರೆ NameError.",
+   "tts": "Python ಮೇಲಿಂದ ಕೆಳಗೆ ಓದುತ್ತೆ, ಹಾಗಾಗಿ function ಅನ್ನು ಅದರ def ನಂತರವೇ call ಮಾಡಿ. ಮೊದಲೇ call ಮಾಡಿದರೆ NameError.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "ಮತ್ತು default ಇಲ್ಲದ ಪ್ರತಿ parameter ಗೆ value ಕೊಡಿ. ಒಂದನ್ನು ಬಿಟ್ಟರೆ Python TypeError ಕೊಡುತ್ತೆ: ಬೇಕಾದ argument ಇಲ್ಲ.",
+   "tts": "ಮತ್ತು default ಇಲ್ಲದ ಪ್ರತಿ parameter ಗೆ value ಕೊಡಿ. ಒಂದನ್ನು ಬಿಟ್ಟರೆ Python TypeError ಕೊಡುತ್ತೆ: ಬೇಕಾದ argument ಇಲ್ಲ.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "return statement ಇಲ್ಲದಿದ್ದರೆ function ಏನು ಹಿಂದೆ ಕೊಡುತ್ತೆ?",
+   "tts": "return statement ಇಲ್ಲದಿದ್ದರೆ function ಏನು ಹಿಂದೆ ಕೊಡುತ್ತೆ?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "ಸರಿಯಾದ ಉತ್ತರ C: None. return ಇಲ್ಲದೆ Python None ಕೊಡುತ್ತೆ.",
+   "tts": "ಸರಿಯಾದ ಉತ್ತರ C: None. return ಇಲ್ಲದೆ Python None ಕೊಡುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "tts": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "Function ಹೆಸರಿರುವ code block. def ಅದನ್ನು define ಮಾಡುತ್ತೆ; brackets ಜೊತೆ call ಮಾಡಿದಾಗ ಮಾತ್ರ run ಆಗುತ್ತೆ, ಉದಾ. label().",
+   "tts": "Function ಹೆಸರಿರುವ code block. def ಅದನ್ನು define ಮಾಡುತ್ತೆ; brackets ಜೊತೆ call ಮಾಡಿದಾಗ ಮಾತ್ರ run ಆಗುತ್ತೆ, ಉದಾ. label().",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Parameters def line ನ ಹೆಸರುಗಳು; arguments call ನಲ್ಲಿ ಕೊಡುವ values, ಕ್ರಮವಾಗಿ ಅಥವಾ ಹೆಸರಿನಿಂದ ಹೊಂದುತ್ತವೆ.",
+   "tts": "Parameters def line ನ ಹೆಸರುಗಳು; arguments call ನಲ್ಲಿ ಕೊಡುವ values, ಕ್ರಮವಾಗಿ ಅಥವಾ ಹೆಸರಿನಿಂದ ಹೊಂದುತ್ತವೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "return ಫಲಿತಾಂಶವನ್ನು call ಮಾಡಿದವರಿಗೆ ಹಿಂದೆ ಕಳಿಸಿ function ಮುಗಿಸುತ್ತೆ; return ಇಲ್ಲದ function None ಕೊಡುತ್ತೆ.",
+   "tts": "return ಫಲಿತಾಂಶವನ್ನು call ಮಾಡಿದವರಿಗೆ ಹಿಂದೆ ಕಳಿಸಿ function ಮುಗಿಸುತ್ತೆ; return ಇಲ್ಲದ function None ಕೊಡುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "Parameter ಗೆ default value ಇರಬಹುದು, call ನಲ್ಲಿ ಕೊಡದಿದ್ದಾಗ ಅದು ಬಳಕೆಯಾಗುತ್ತೆ.",
+   "tts": "Parameter ಗೆ default value ಇರಬಹುದು, call ನಲ್ಲಿ ಕೊಡದಿದ್ದಾಗ ಅದು ಬಳಕೆಯಾಗುತ್ತೆ.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🧩",
+   "title": "ಒಮ್ಮೆ ಬರೆಯಿರಿ, ಎಲ್ಲೆಡೆ ಬಳಸಿ",
+   "learn": [
+    "def ಇಂದ function define ಮಾಡುವುದು, ಮತ್ತು ಅದನ್ನು call ಮಾಡುವುದು",
+    "Parameters ಇಂದ function ಬೇರೆ ಬೇರೆ values ಜೊತೆ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತೆ",
+    "return ಫಲಿತಾಂಶವನ್ನು ಹೇಗೆ ಹಿಂದೆ ಕಳಿಸುತ್ತೆ, ಮತ್ತು ಅದು print ತರಹ ಯಾಕಲ್ಲ"
+   ],
+   "label": "BP101T · Lesson 2.5",
+   "learnT": "ಈ video ದಲ್ಲಿ"
+  },
+  "lanim": {
+   "title": "What happens when you call a function",
+   "actors": [
+    {
+     "id": "code",
+     "type": "card",
+     "title": "mg_to_g.py",
+     "icon": "⚖️",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "def mg_to_g(mg):",
+      "    grams = mg / 1000",
+      "    return grams",
+      "",
+      "print(mg_to_g(500), \"g\")"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 40,
+      "w": 420,
+      "h": 220
+     },
+     "mobile": {
+      "x": 16,
+      "y": 120,
+      "w": 328,
+      "h": 200
+     }
+    },
+    {
+     "id": "mg",
+     "type": "box",
+     "label": "mg",
+     "value": "500",
+     "color": "amber",
+     "desktop": {
+      "x": 510,
+      "y": 40,
+      "w": 250,
+      "h": 90
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 156,
+      "h": 96
+     }
+    },
+    {
+     "id": "grams",
+     "type": "box",
+     "label": "grams",
+     "value": "0.5",
+     "color": "emerald",
+     "desktop": {
+      "x": 510,
+      "y": 150,
+      "w": 250,
+      "h": 90
+     },
+     "mobile": {
+      "x": 188,
+      "y": 12,
+      "w": 156,
+      "h": 96
+     }
+    },
+    {
+     "id": "ret",
+     "type": "pill",
+     "text": "return 0.5 → back to the call",
+     "color": "emerald",
+     "desktop": {
+      "x": 480,
+      "y": 260,
+      "w": 300,
+      "h": 30
+     },
+     "mobile": {
+      "x": 30,
+      "y": 332,
+      "w": 300,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 310,
+      "w": 720,
+      "h": 120
+     },
+     "mobile": {
+      "x": 16,
+      "y": 380,
+      "w": 328,
+      "h": 130
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "code"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 4
+      },
+      {
+       "do": "show",
+       "target": "mg"
+      },
+      {
+       "do": "pulse",
+       "target": "mg"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 1
+      },
+      {
+       "do": "show",
+       "target": "grams"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 2
+      },
+      {
+       "do": "show",
+       "target": "ret"
+      },
+      {
+       "do": "pulse",
+       "target": "ret"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 4
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "0.5 g"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "ನಿಮ್ಮ ಮೊದಲ function",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "def label():\n    print(\"Store below 25 °C\")\n\nlabel()\nlabel()",
+   "output": "Store below 25 °C\nStore below 25 °C",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "return: ಫಲಿತಾಂಶ ಹಿಂದೆ ಕಳಿಸುವುದು",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "def mg_to_g(mg):\n    return mg / 1000\n\ngrams = mg_to_g(2500)\nprint(grams)",
+   "output": "2.5",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "Default values ಮತ್ತು ಹೆಸರಿನ arguments",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "def child_dose(weight, mg_per_kg=15):\n    return weight * mg_per_kg\n\nprint(child_dose(20))\nprint(child_dose(20, 10))",
+   "output": "300\n200",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "mg_to_g.py",
+   "code": "# A function that converts mg to g\ndef mg_to_g(mg):\n    grams = mg / 1000\n    return grams\n\nprint(mg_to_g(500), \"g\")\nprint(mg_to_g(2500), \"g\")",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {
+      "mg": "500"
+     },
+     "output": null
+    },
+    {
+     "line": 3,
+     "vars": {
+      "grams": "0.5"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {},
+     "output": "0.5 g"
+    },
+    {
+     "line": 7,
+     "vars": {
+      "mg": "2500",
+      "grams": "2.5"
+     },
+     "output": "2.5 g"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "Define ಮಾಡುವ ಮುಂಚೆ function call ಮಾಡುವುದು",
+   "code": "print(mg_to_g(500))\n\ndef mg_to_g(mg):\n    return mg / 1000",
+   "errorLine": 1,
+   "output": "NameError: name 'mg_to_g' is not defined"
+  },
+  "e2": {
+   "title": "ಒಂದು argument ಬಿಡುವುದು",
+   "code": "def child_dose(weight, mg_per_kg):\n    return weight * mg_per_kg\n\nprint(child_dose(20))",
+   "errorLine": 4,
+   "output": "TypeError: child_dose() missing 1 required positional argument: 'mg_per_kg'"
+  },
+  "lrecap": {
+   "items": [
+    "Function ಹೆಸರಿರುವ code block. def ಅದನ್ನು define ಮಾಡುತ್ತೆ; brackets ಜೊತೆ call ಮಾಡಿದಾಗ ಮಾತ್ರ run ಆಗುತ್ತೆ, ಉದಾ. label().",
+    "Parameters def line ನ ಹೆಸರುಗಳು; arguments call ನಲ್ಲಿ ಕೊಡುವ values, ಕ್ರಮವಾಗಿ ಅಥವಾ ಹೆಸರಿನಿಂದ ಹೊಂದುತ್ತವೆ.",
+    "return ಫಲಿತಾಂಶವನ್ನು call ಮಾಡಿದವರಿಗೆ ಹಿಂದೆ ಕಳಿಸಿ function ಮುಗಿಸುತ್ತೆ; return ಇಲ್ಲದ function None ಕೊಡುತ್ತೆ.",
+    "Parameter ಗೆ default value ಇರಬಹುದು, call ನಲ್ಲಿ ಕೊಡದಿದ್ದಾಗ ಅದು ಬಳಕೆಯಾಗುತ್ತೆ."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

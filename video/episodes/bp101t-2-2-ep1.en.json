@@ -1,0 +1,534 @@
+{
+ "course": "bp101t",
+ "lesson": "2-2",
+ "episode": 1,
+ "lang": "en",
+ "engine": "sarvam",
+ "speaker": "ritu_en_edtech",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "Does this medicine need the fridge? And if it does, is the fridge cold enough? One question leads to the next.",
+   "tts": "Does this medicine need the fridge? And if it does, is the fridge cold enough? One question leads to the next.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "Today: nested conditions, an if inside another if.",
+   "tts": "Today: nested conditions, an if inside another if.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-nest-01",
+   "scene": "lanim",
+   "say": "This medicine needs a fridge, and the thermometer shows twelve degrees.",
+   "tts": "This medicine needs a fridge, and the thermometer shows twelve degrees.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-nest-02",
+   "scene": "lanim",
+   "say": "The outer question comes first: does it need a fridge? Yes, so Python steps inside.",
+   "tts": "The outer question comes first: does it need a fridge? Yes, so Python steps inside.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-nest-03",
+   "scene": "lanim",
+   "say": "Only now is the inner question asked: is it eight degrees or colder? Twelve is not.",
+   "tts": "Only now is the inner question asked: is it eight degrees or colder? Twelve is not.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-nest-04",
+   "scene": "lanim",
+   "say": "So the inner else runs. It lines up with the inner if.",
+   "tts": "So the inner else runs. It lines up with the inner if.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-nest-05",
+   "scene": "lanim",
+   "say": "The outer else belongs to the outer if, which was True, so it is skipped.",
+   "tts": "The outer else belongs to the outer if, which was True, so it is skipped.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "The inner if is checked only when the outer one is True. The medicine needs the fridge, but twelve degrees is above eight, so it prints Too warm.",
+   "tts": "The inner if is checked only when the outer one is True. The medicine needs the fridge, but twelve degrees is above eight, so it prints Too warm.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "When there is no inner else, two nested ifs can become one if with and. Both must be True: seventy and on warfarin, so check the INR first.",
+   "tts": "When there is no inner else, two nested ifs can become one if with and. Both must be True: seventy and on warfarin, so check the INR first.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "Check a value before you use it. A weight of zero can't give a dose, so the program asks you to check the weight instead of printing a wrong dose.",
+   "tts": "Check a value before you use it. A weight of zero can't give a dose, so the program asks you to check the weight instead of printing a wrong dose.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "This program asks two questions, one inside the other. First: is the weight sensible? Then: is the patient a child?",
+   "tts": "This program asks two questions, one inside the other. First: is the weight sensible? Then: is the patient a child?",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "The comment says what the program does, and that it is only for learning.",
+   "tts": "The comment says what the program does, and that it is only for learning.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "age stores eight.",
+   "tts": "age stores eight.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "weight stores twenty-four, in kilograms.",
+   "tts": "weight stores twenty-four, in kilograms.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "The outer if checks that the weight is more than zero. Twenty-four is, so Python enters the outer block.",
+   "tts": "The outer if checks that the weight is more than zero. Twenty-four is, so Python enters the outer block.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "Inside it, the inner if asks: is age less than twelve? Eight is, so Python enters the inner block.",
+   "tts": "Inside it, the inner if asks: is age less than twelve? Eight is, so Python enters the inner block.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "dose is fifteen times twenty-four, which is three hundred and sixty.",
+   "tts": "dose is fifteen times twenty-four, which is three hundred and sixty.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "print shows the child dose.",
+   "tts": "print shows the child dose.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "This else has four spaces, so it belongs to the inner if. The inner if was True, so it is skipped.",
+   "tts": "This else has four spaces, so it belongs to the inner if. The inner if was True, so it is skipped.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "This else is at the left edge, so it belongs to the outer if. That was True too, so this is skipped, and the program ends.",
+   "tts": "This else is at the left edge, so it belongs to the outer if. That was True too, so this is skipped, and the program ends.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "An else must line up exactly with its if. Put it at a different indentation, and Python gives an IndentationError.",
+   "tts": "An else must line up exactly with its if. Put it at a different indentation, and Python gives an IndentationError.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "And the line inside the inner if needs eight spaces, four more than the if above it. Otherwise, another IndentationError.",
+   "tts": "And the line inside the inner if needs eight spaces, four more than the if above it. Otherwise, another IndentationError.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "In nested code, how does Python know which if an else belongs to?",
+   "tts": "In nested code, how does Python know which if an else belongs to?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "The answer is C: The indentation. An else pairs with the if at the same indentation.",
+   "tts": "The answer is C: The indentation. An else pairs with the if at the same indentation.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "Let's recap.",
+   "tts": "Let's recap.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "A nested if is an if inside the block of another if or else; the inner condition is checked only when Python reaches it.",
+   "tts": "A nested if is an if inside the block of another if or else; the inner condition is checked only when Python reaches it.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Each level of nesting adds 4 spaces, and an else belongs to the if at the same indentation.",
+   "tts": "Each level of nesting adds 4 spaces, and an else belongs to the if at the same indentation.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "A nested if with no inner else can be written as one if with and; keep nesting to about two levels.",
+   "tts": "A nested if with no inner else can be written as one if with and; keep nesting to about two levels.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "Use the outer block to calculate first, then let an inner if check the result.",
+   "tts": "Use the outer block to calculate first, then let an inner if check the result.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🧊",
+   "title": "One question leads to the next",
+   "learn": [
+    "How to put an if inside another if (a nested condition)",
+    "How indentation shows which else belongs to which if",
+    "When to use a nested if, and when and or elif is simpler"
+   ],
+   "label": "BP101T · Lesson 2.2",
+   "learnT": "In this video"
+  },
+  "lanim": {
+   "title": "Two questions, one inside the other",
+   "actors": [
+    {
+     "id": "code",
+     "type": "card",
+     "title": "storage_check.py",
+     "icon": "💉",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "if needs_fridge:",
+      "    if temp <= 8:",
+      "        print(\"Stored correctly\")",
+      "    else:",
+      "        print(\"Too warm\")",
+      "else:",
+      "    print(\"Room temperature\")"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 40,
+      "w": 420,
+      "h": 270
+     },
+     "mobile": {
+      "x": 16,
+      "y": 120,
+      "w": 328,
+      "h": 240
+     }
+    },
+    {
+     "id": "fridge",
+     "type": "box",
+     "label": "needs_fridge",
+     "value": "True",
+     "color": "emerald",
+     "desktop": {
+      "x": 510,
+      "y": 40,
+      "w": 250,
+      "h": 90
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 156,
+      "h": 96
+     }
+    },
+    {
+     "id": "temp",
+     "type": "box",
+     "label": "temp",
+     "value": "12",
+     "color": "amber",
+     "desktop": {
+      "x": 510,
+      "y": 150,
+      "w": 250,
+      "h": 90
+     },
+     "mobile": {
+      "x": 188,
+      "y": 12,
+      "w": 156,
+      "h": 96
+     }
+    },
+    {
+     "id": "q1",
+     "type": "pill",
+     "text": "Outer: needs_fridge → True",
+     "color": "emerald",
+     "desktop": {
+      "x": 490,
+      "y": 255,
+      "w": 290,
+      "h": 28
+     },
+     "mobile": {
+      "x": 30,
+      "y": 370,
+      "w": 300,
+      "h": 28
+     }
+    },
+    {
+     "id": "q2",
+     "type": "pill",
+     "text": "Inner: 12 <= 8 → False",
+     "color": "rose",
+     "desktop": {
+      "x": 490,
+      "y": 290,
+      "w": 290,
+      "h": 28
+     },
+     "mobile": {
+      "x": 30,
+      "y": 404,
+      "w": 300,
+      "h": 28
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 330,
+      "w": 720,
+      "h": 100
+     },
+     "mobile": {
+      "x": 16,
+      "y": 446,
+      "w": 328,
+      "h": 120
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "fridge"
+      },
+      {
+       "do": "show",
+       "target": "temp"
+      },
+      {
+       "do": "show",
+       "target": "code"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 0
+      },
+      {
+       "do": "show",
+       "target": "q1"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 1
+      },
+      {
+       "do": "show",
+       "target": "q2"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 4
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Too warm"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 5
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "A decision inside a decision",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "needs_fridge = True\ntemp = 12\nif needs_fridge:\n    if temp <= 8:\n        print(\"Stored correctly\")\n    else:\n        print(\"Too warm\")",
+   "output": "Too warm",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "Nested if, or and?",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "age = 70\non_warfarin = True\nif age >= 65 and on_warfarin:\n    print(\"Check INR first\")",
+   "output": "Check INR first",
+   "file": "example.py",
+   "callout": "Two levels of nesting is usually enough. If you go deeper, try and, or, or an elif chain instead."
+  },
+  "c3": {
+   "heading": "Check the value first",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "weight = 0\nif weight > 0:\n    print(\"Dose:\", weight * 15, \"mg\")\nelse:\n    print(\"Check the weight\")",
+   "output": "Check the weight",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "child_dose.py",
+   "code": "# Paracetamol dose (for learning only)\nage = 8\nweight = 24\nif weight > 0:\n    if age < 12:\n        dose = 15 * weight\n        print(\"Child dose:\", dose, \"mg\")\n    else:\n        print(\"Adult dose: 500 mg\")\nelse:\n    print(\"Check the weight\")",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {
+      "age": "8"
+     },
+     "output": null
+    },
+    {
+     "line": 3,
+     "vars": {
+      "weight": "24"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {
+      "dose": "360"
+     },
+     "output": null
+    },
+    {
+     "line": 7,
+     "vars": {},
+     "output": "Child dose: 360 mg"
+    },
+    {
+     "line": 8,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 10,
+     "vars": {},
+     "output": null
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "An else that lines up with nothing",
+   "code": "age = 8\nif age < 12:\n    if age < 2:\n        print(\"Infant\")\n      else:\n        print(\"Child\")",
+   "errorLine": 5,
+   "output": "IndentationError: unindent does not match any outer indentation level"
+  },
+  "e2": {
+   "title": "The inner block is not indented",
+   "code": "age = 8\nif age < 12:\n    if age < 2:\n    print(\"Infant\")",
+   "errorLine": 4,
+   "output": "IndentationError: expected an indented block after 'if' statement on line 3"
+  },
+  "lrecap": {
+   "items": [
+    "A nested if is an if inside the block of another if or else; the inner condition is checked only when Python reaches it.",
+    "Each level of nesting adds 4 spaces, and an else belongs to the if at the same indentation.",
+    "A nested if with no inner else can be written as one if with and; keep nesting to about two levels.",
+    "Use the outer block to calculate first, then let an inner if check the result."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "order": [
+  "lhook",
+  "sting",
+  "lanim",
+  "c1",
+  "c2",
+  "c3",
+  "lwalk",
+  "e1",
+  "e2",
+  "quiz",
+  "lrecap",
+  "end"
+ ],
+ "hold": {
+  "lhook": 1.2,
+  "sting": 2.8,
+  "lanim": 1.2,
+  "c1": 1.8,
+  "c2": 1.8,
+  "c3": 1.8,
+  "lwalk": 1.4,
+  "e1": 1.4,
+  "e2": 1.4,
+  "quiz": 1.4,
+  "lrecap": 1.4,
+  "end": 6
+ },
+ "chapters": {
+  "en": {
+   "lhook": "Intro",
+   "lanim": "How a for loop goes round",
+   "c1": "range(): a run of numbers",
+   "c2": "Adding up with a loop",
+   "c3": "An if inside a loop",
+   "lwalk": "Walkthrough",
+   "e1": "Common errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practise"
+  },
+  "hi": {
+   "lhook": "Intro",
+   "lanim": "मुख्य बात",
+   "c1": "range(): numbers की लड़ी",
+   "c2": "Loop से जोड़ना",
+   "c3": "Loop के अंदर if",
+   "lwalk": "Walkthrough",
+   "e1": "आम errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  },
+  "kn": {
+   "lhook": "Intro",
+   "lanim": "ಮುಖ್ಯ ವಿಷಯ",
+   "c1": "range(): numbers ನ ಸರಣಿ",
+   "c2": "Loop ಇಂದ ಕೂಡಿಸುವುದು",
+   "c3": "Loop ಒಳಗೆ if",
+   "lwalk": "Walkthrough",
+   "e1": "ಸಾಮಾನ್ಯ errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  }
+ },
+ "title": {
+  "en": "for loops",
+  "hi": "for loops",
+  "kn": "for loops"
+ },
+ "quiz": {
+  "en": {
+   "q": "Which numbers does range(1, 4) give?",
+   "options": [
+    "1, 2, 3, 4",
+    "1, 2, 3",
+    "0, 1, 2, 3"
+   ],
+   "answer": 1
+  },
+  "hi": {
+   "q": "range(1, 4) कौन-से numbers देता है?",
+   "options": [
+    "1, 2, 3, 4",
+    "1, 2, 3",
+    "0, 1, 2, 3"
+   ],
+   "answer": 1
+  },
+  "kn": {
+   "q": "range(1, 4) ಯಾವ numbers ಕೊಡುತ್ತೆ?",
+   "options": [
+    "1, 2, 3, 4",
+    "1, 2, 3",
+    "0, 1, 2, 3"
+   ],
+   "answer": 1
+  }
+ },
+ "recap": {
+  "en": [
+   "A for loop runs its indented block once for each value; the loop variable holds the current value, and each run is an iteration.",
+   "range(stop), range(start, stop) and range(start, stop, step) make runs of whole numbers; the stop is never included.",
+   "A for loop can also visit each character of a string or each item of a list.",
+   "To add up, start total = 0 before the loop and use total += value inside it."
+  ],
+  "hi": [
+   "for loop अपना indent किया हुआ block हर value के लिए एक बार चलाता है; loop variable में मौजूदा value रहती है, और हर बार चलना एक iteration है।",
+   "range(stop), range(start, stop) और range(start, stop, step) पूरे numbers की लड़ी बनाते हैं; stop कभी शामिल नहीं होता।",
+   "for loop string के हर character या list के हर item पर भी जा सकता है।",
+   "जोड़ने के लिए loop से पहले total = 0 शुरू कीजिए और अंदर total += value use कीजिए।"
+  ],
+  "kn": [
+   "for loop ತನ್ನ indent ಮಾಡಿದ block ಅನ್ನು ಪ್ರತಿ value ಗೆ ಒಂದು ಸಲ run ಮಾಡುತ್ತೆ; loop variable ನಲ್ಲಿ ಈಗಿನ value ಇರುತ್ತೆ, ಪ್ರತಿ run ಒಂದು iteration.",
+   "range(stop), range(start, stop) ಮತ್ತು range(start, stop, step) ಪೂರ್ಣ numbers ನ ಸರಣಿ ಮಾಡುತ್ತವೆ; stop ಯಾವತ್ತೂ ಸೇರಲ್ಲ.",
+   "for loop string ನ ಪ್ರತಿ character ಅಥವಾ list ನ ಪ್ರತಿ item ಗೂ ಹೋಗಬಹುದು.",
+   "ಕೂಡಿಸಲು loop ಗೆ ಮುಂಚೆ total = 0 ಶುರು ಮಾಡಿ, ಒಳಗೆ total += value ಬಳಸಿ."
+  ]
+ },
+ "next": {
+  "en": {
+   "label": "Next: Lesson 2.4",
+   "title": "while loops, break and continue",
+   "desc": "Practise this lesson with instant feedback, in your language."
+  },
+  "hi": {
+   "label": "आगे: Lesson 2.4",
+   "title": "while loops, break और continue",
+   "desc": "इस lesson की practice कीजिए, तुरंत feedback के साथ, अपनी भाषा में।"
+  },
+  "kn": {
+   "label": "ಮುಂದೆ: Lesson 2.4",
+   "title": "while loops, break ಮತ್ತು continue",
+   "desc": "ಈ lesson ಅನ್ನು ತಕ್ಷಣದ feedback ಜೊತೆ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ practice ಮಾಡಿ."
+  }
+ }
+}

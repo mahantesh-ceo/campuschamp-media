@@ -36,11 +36,12 @@ window.addScenes(({ $, $$, clamp, ap, lerp, esc, show, pop, S, E, bg, T }) => {
   const fontFor = (lines, width, max = 34) => Math.max(20, Math.min(max, Math.floor((width - 120) / (Math.max(...lines.map((l) => l.length), 10) * 0.61))));
   const editor = (id, x, y, w, file, code, opts = {}) => {
     const rows = code.split('\n');
-    const fs = fontFor(rows, w, opts.max || 34);
+    // opts.maxH: height the code rows may take, so long programs shrink instead of running under the subtitles
+    const fs = Math.min(fontFor(rows, w, opts.max || 34), opts.maxH ? Math.floor(opts.maxH / rows.length / 1.9) : 99);
     const rh = Math.round(fs * 1.9);
     return { rh, top: y, html: `<div id="${id}" class="abs" style="left:${x}px;top:${y}px;width:${w}px;opacity:0;border-radius:28px;background:#0b1023;border:1.5px solid #2b3466;box-shadow:0 30px 70px rgba(0,0,0,.5);overflow:hidden">
       <div style="display:flex;align-items:center;gap:10px;padding:16px 24px;background:#111633;border-bottom:1.5px solid #1e293b"><i style="width:14px;height:14px;border-radius:50%;background:#fb7185"></i><i style="width:14px;height:14px;border-radius:50%;background:#fbbf24"></i><i style="width:14px;height:14px;border-radius:50%;background:#34d399"></i><span style="margin-left:12px;color:#94a3b8;font-family:var(--mono);font-variant-ligatures:none;font-size:22px">${esc(file)}</span></div>
-      <div style="padding:16px 0">${rows.map((r, i) => `<div class="row" data-i="${i}" style="height:${rh}px;display:flex;align-items:center;padding:0 26px;font-family:var(--mono);font-variant-ligatures:none;font-size:${fs}px;color:#e2e8f0;white-space:pre">${opts.prompt ? '<span style="color:#34d399">$ </span>' : `<span style="width:${fs * 1.4}px;flex:none;color:#475569">${i + 1}</span>`}${opts.prompt ? esc(r) : hl(r)}</div>`).join('')}</div></div>` };
+      <div style="padding:16px 0">${rows.map((r, i) => `<div class="row" data-i="${i}" style="height:${rh}px;display:flex;align-items:center;padding:0 26px;font-family:var(--mono);font-variant-ligatures:none;font-size:${fs}px;color:#e2e8f0;white-space:pre">${opts.prompt ? '<span style="color:#34d399">$ </span>' : `<span style="width:${fs * 1.4}px;flex:none;color:#475569">${i + 1}</span>`}<span>${opts.prompt ? esc(r) : hl(r)}</span></div>`).join('')}</div></div>` };
   };
   const consoleBox = (id, x, y, w, h, title) => `<div id="${id}" class="abs" style="left:${x}px;top:${y}px;width:${w}px;opacity:0;border-radius:28px;background:#020617;border:1.5px solid #1e293b;overflow:hidden">
       <div style="padding:16px 24px;background:#0f172a;color:#94a3b8;font-family:var(--head);font-weight:700;font-size:24px">${esc(title || D('output') || 'Output')}</div>
@@ -92,7 +93,7 @@ window.addScenes(({ $, $$, clamp, ap, lerp, esc, show, pop, S, E, bg, T }) => {
         const lh = Math.max(16, Math.min(34, (p.h - 46) / Math.max(1, lines.length)));
         return `<div class="act" data-id="${a.id}" style="${base};border-radius:16px;background:#0b1023;border:1.5px solid ${c};overflow:hidden">
             <div style="display:flex;align-items:center;gap:8px;padding:8px 12px;background:${c}26;color:#fff;font-family:var(--head);font-weight:700;font-size:15px"><span>${a.icon || ''}</span>${esc(a.title || '')}</div>
-            <div style="padding:6px 0">${lines.map((l, i) => `<div class="cl" data-i="${i}" style="height:${lh}px;display:flex;align-items:center;padding:0 12px;font-family:${a.mono ? 'var(--mono)' : 'var(--body)'};font-variant-ligatures:none;font-size:${Math.min(16, lh * 0.62)}px;color:#e2e8f0;white-space:pre">${a.mono ? hl(l) : esc(l)}</div>`).join('')}</div></div>`;
+            <div style="padding:6px 0">${lines.map((l, i) => `<div class="cl" data-i="${i}" style="height:${lh}px;display:flex;align-items:center;padding:0 12px;font-family:${a.mono ? 'var(--mono)' : 'var(--body)'};font-variant-ligatures:none;font-size:${Math.min(16, lh * 0.62)}px;color:#e2e8f0;white-space:pre"><span>${a.mono ? hl(l) : esc(l)}</span></div>`).join('')}</div></div>`;
       };
       return `${bg(['#0f2a4a', '#0a1a33', '#040b18'])}
         <svg id="wires" class="abs" style="left:320px;top:120px;width:1280px;height:736px;overflow:visible" viewBox="0 0 800 460"></svg>
@@ -154,7 +155,7 @@ window.addScenes(({ $, $$, clamp, ap, lerp, esc, show, pop, S, E, bg, T }) => {
     build: () => {
       voiceName();
       const d = D(key);
-      let body = '';
+      let body = '', coTop = 740;
       if (d.mode === 'points') {
         body = `<div class="abs" style="left:150px;right:150px;top:330px;display:flex;flex-direction:column;gap:24px">
           ${d.points.map((p, i) => `<div class="step pt" data-i="${i}" style="opacity:0;font-size:40px"><span class="n">${i + 1}</span><span>${esc(p)}</span></div>`).join('')}</div>`;
@@ -162,14 +163,15 @@ window.addScenes(({ $, $$, clamp, ap, lerp, esc, show, pop, S, E, bg, T }) => {
         const ed = editor('ed', 150, 320, 1100, d.file, d.code, { prompt: true, max: 40 });
         body = ed.html;
       } else {
-        const ed = editor('ed', 120, 300, 1060, d.file, d.code);
+        const ed = editor('ed', 120, 300, 1060, d.file, d.code, { maxH: 470 });
+        coTop = Math.max(740, 300 + 82 + d.code.split('\n').length * ed.rh + 28);
         body = ed.html + consoleBox('con', 1230, 300, 570, Math.max(200, d.code.split('\n').length * 58));
       }
       return `${bg(['#123a5c', '#0b2440', '#050f1f'])}
         <p id="kk" class="abs" style="left:150px;top:150px;font-family:var(--head);font-weight:700;font-size:28px;color:#7dd3fc;opacity:0">${esc(d.idea || '')}</p>
         <h2 id="hh" class="abs h" style="left:150px;top:190px;width:1620px;font-size:62px;line-height:1.1;color:#fff;opacity:0">${esc(d.heading || '')}</h2>
         ${body}
-        ${d.callout ? `<div id="co" class="abs tag" style="left:150px;top:${d.mode === 'points' ? 700 : 740}px;max-width:1620px;white-space:normal;font-size:28px;opacity:0;background:rgba(253,230,138,.12);border-color:#fde68a;color:#fef3c7">💡 ${esc(d.callout)}</div>` : ''}`;
+        ${d.callout ? `<div id="co" class="abs tag" style="left:150px;top:${d.mode === 'points' ? 700 : coTop}px;max-width:1620px;white-space:normal;font-size:28px;opacity:0;background:rgba(253,230,138,.12);border-color:#fde68a;color:#fef3c7">💡 ${esc(d.callout)}</div>` : ''}`;
     },
     update: (el, t, s) => {
       const d = D(key);
@@ -198,7 +200,7 @@ window.addScenes(({ $, $$, clamp, ap, lerp, esc, show, pop, S, E, bg, T }) => {
     build: () => {
       voiceName();
       const d = D('lwalk');
-      const ed = editor('ed', 110, 140, 1110, d.file, d.code);
+      const ed = editor('ed', 110, 140, 1110, d.file, d.code, { maxH: 640 });
       return `${bg(['#1e1b4b', '#12103a', '#06051a'])}
         ${ed.html}
         <div id="vars" class="abs" style="left:1260px;top:140px;width:550px;opacity:0;border-radius:28px;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.14);overflow:hidden">

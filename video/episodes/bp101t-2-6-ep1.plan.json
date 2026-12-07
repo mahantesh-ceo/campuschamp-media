@@ -1,0 +1,139 @@
+{
+ "order": [
+  "lhook",
+  "sting",
+  "lanim",
+  "c1",
+  "c2",
+  "c3",
+  "lwalk",
+  "e1",
+  "e2",
+  "quiz",
+  "lrecap",
+  "end"
+ ],
+ "hold": {
+  "lhook": 1.2,
+  "sting": 2.8,
+  "lanim": 1.2,
+  "c1": 1.8,
+  "c2": 1.8,
+  "c3": 1.8,
+  "lwalk": 1.4,
+  "e1": 1.4,
+  "e2": 1.4,
+  "quiz": 1.4,
+  "lrecap": 1.4,
+  "end": 6
+ },
+ "chapters": {
+  "en": {
+   "lhook": "Intro",
+   "lanim": "From inputs to an answer",
+   "c1": "Calculator 1: BMI",
+   "c2": "Calculator 2: children's doses",
+   "c3": "Adding safety checks",
+   "lwalk": "Walkthrough",
+   "e1": "Common errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practise"
+  },
+  "hi": {
+   "lhook": "Intro",
+   "lanim": "मुख्य बात",
+   "c1": "Calculator 1: BMI",
+   "c2": "Calculator 2: बच्चों के doses",
+   "c3": "Safety checks जोड़ना",
+   "lwalk": "Walkthrough",
+   "e1": "आम errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  },
+  "kn": {
+   "lhook": "Intro",
+   "lanim": "ಮುಖ್ಯ ವಿಷಯ",
+   "c1": "Calculator 1: BMI",
+   "c2": "Calculator 2: ಮಕ್ಕಳ doses",
+   "c3": "Safety checks ಸೇರಿಸುವುದು",
+   "lwalk": "Walkthrough",
+   "e1": "ಸಾಮಾನ್ಯ errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  }
+ },
+ "title": {
+  "en": "Project: Dosage and BMI calculators",
+  "hi": "Project: Dosage और BMI calculators",
+  "kn": "Project: Dosage ಮತ್ತು BMI calculators"
+ },
+ "quiz": {
+  "en": {
+   "q": "Which formula is Young's rule?",
+   "options": [
+    "weight ÷ 70 × adult dose",
+    "age ÷ (age + 12) × adult dose",
+    "adult dose ÷ age"
+   ],
+   "answer": 1
+  },
+  "hi": {
+   "q": "Young's rule का formula कौन-सा है?",
+   "options": [
+    "weight ÷ 70 × adult dose",
+    "age ÷ (age + 12) × adult dose",
+    "adult dose ÷ age"
+   ],
+   "answer": 1
+  },
+  "kn": {
+   "q": "Young's rule ನ formula ಯಾವುದು?",
+   "options": [
+    "weight ÷ 70 × adult dose",
+    "age ÷ (age + 12) × adult dose",
+    "adult dose ÷ age"
+   ],
+   "answer": 1
+  }
+ },
+ "recap": {
+  "en": [
+   "Plan a program as small functions, one job each: calculate, classify, show.",
+   "BMI = weight (kg) ÷ height (m)², written weight_kg / height_m  2; an if-elif-else** function returns its category.",
+   "Young's rule (age ÷ (age + 12) × adult dose) and Clark's rule (kg ÷ 70 × adult dose) each become a one-line function; round() tidies the result.",
+   "Put safety checks inside the function: reject impossible inputs and cap doses, using early return."
+  ],
+  "hi": [
+   "Program को छोटे functions में plan कीजिए, हर एक का एक काम: निकालना, बाँटना, दिखाना।",
+   "BMI = weight (kg) ÷ height (m)², लिखा जाता है weight_kg / height_m  2; एक if-elif-else** function उसकी category return करता है।",
+   "Young's rule (age ÷ (age + 12) × adult dose) और Clark's rule (kg ÷ 70 × adult dose) एक-एक line के functions बनते हैं; round() नतीजा साफ़ करता है।",
+   "Safety checks function के अंदर रखिए: असंभव inputs मना कीजिए और doses पर limit लगाइए, जल्दी return से।"
+  ],
+  "kn": [
+   "Program ಅನ್ನು ಚಿಕ್ಕ functions ಆಗಿ plan ಮಾಡಿ, ಪ್ರತಿಯೊಂದಕ್ಕೂ ಒಂದು ಕೆಲಸ: ಲೆಕ್ಕ, ವರ್ಗೀಕರಣ, ತೋರಿಸುವುದು.",
+   "BMI = weight (kg) ÷ height (m)², weight_kg / height_m  2 ಅಂತ ಬರೆಯುತ್ತೇವೆ; ಒಂದು if-elif-else** function ಅದರ category return ಮಾಡುತ್ತೆ.",
+   "Young's rule (age ÷ (age + 12) × adult dose) ಮತ್ತು Clark's rule (kg ÷ 70 × adult dose) ಒಂದೊಂದು line ನ functions ಆಗುತ್ತವೆ; round() ಫಲಿತಾಂಶ ಅಚ್ಚುಕಟ್ಟು ಮಾಡುತ್ತೆ.",
+   "Safety checks ಅನ್ನು function ಒಳಗೆ ಇಡಿ: ಅಸಾಧ್ಯ inputs ತಿರಸ್ಕರಿಸಿ, doses ಗೆ limit ಹಾಕಿ, ಬೇಗ return ಇಂದ."
+  ]
+ },
+ "next": {
+  "en": {
+   "label": "Next: Lesson 3.1",
+   "title": "Lists, indexing and slicing",
+   "desc": "Practise this lesson with instant feedback, in your language."
+  },
+  "hi": {
+   "label": "आगे: Lesson 3.1",
+   "title": "Lists, indexing और slicing",
+   "desc": "इस lesson की practice कीजिए, तुरंत feedback के साथ, अपनी भाषा में।"
+  },
+  "kn": {
+   "label": "ಮುಂದೆ: Lesson 3.1",
+   "title": "Lists, indexing ಮತ್ತು slicing",
+   "desc": "ಈ lesson ಅನ್ನು ತಕ್ಷಣದ feedback ಜೊತೆ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ practice ಮಾಡಿ."
+  }
+ }
+}

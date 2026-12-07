@@ -1,0 +1,540 @@
+{
+ "course": "bp101t",
+ "lesson": "2-3",
+ "episode": 1,
+ "lang": "en",
+ "engine": "sarvam",
+ "speaker": "ritu_en_edtech",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "A patient takes one tablet a day for thirty days. Would you write the same line thirty times?",
+   "tts": "A patient takes one tablet a day for thirty days. Would you write the same line thirty times?",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "Today: the for loop, which repeats a block once for each value.",
+   "tts": "Today: the for loop, which repeats a block once for each value.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-loop-01",
+   "scene": "lanim",
+   "say": "total starts at zero. The loop will go round three times, for days one, two and three.",
+   "tts": "total starts at zero. The loop will go round three times, for days one, two and three.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-loop-02",
+   "scene": "lanim",
+   "say": "First time round, day is one. Two tablets are added, and day one is printed.",
+   "tts": "First time round, day is one. Two tablets are added, and day one is printed.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-loop-03",
+   "scene": "lanim",
+   "say": "Back to the top. day is two, and total grows to four.",
+   "tts": "Back to the top. day is two, and total grows to four.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-loop-04",
+   "scene": "lanim",
+   "say": "Once more: day three, total six.",
+   "tts": "Once more: day three, total six.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-loop-05",
+   "scene": "lanim",
+   "say": "No numbers are left, so the loop ends, and the last line runs just once.",
+   "tts": "No numbers are left, so the loop ends, and the last line runs just once.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "range one to four gives one, two and three. The stop number is never included, so the loop runs three times.",
+   "tts": "range one to four gives one, two and three. The stop number is never included, so the loop runs three times.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "To add up, start the total at zero before the loop, and add each dose inside it. The print is not indented, so it runs once at the end: sixteen fifty milligrams.",
+   "tts": "To add up, start the total at zero before the loop, and add each dose inside it. The print is not indented, so it runs once at the end: sixteen fifty milligrams.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "An if inside the loop picks out the values that matter. Only thirty-eight point four and thirty-nine point one are fevers.",
+   "tts": "An if inside the loop picks out the values that matter. Only thirty-eight point four and thirty-nine point one are fevers.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "This program repeats two lines, once for each day of the course, and keeps a running total.",
+   "tts": "This program repeats two lines, once for each day of the course, and keeps a running total.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "The comment says what the program does.",
+   "tts": "The comment says what the program does.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "total starts at zero, before the loop.",
+   "tts": "total starts at zero, before the loop.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "range one to four gives one, two and three. The loop starts, and day is one.",
+   "tts": "range one to four gives one, two and three. The loop starts, and day is one.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "Two tablets are added to total, so total is two.",
+   "tts": "Two tablets are added to total, so total is two.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "print shows day one.",
+   "tts": "print shows day one.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "The block is finished, so Python goes back to the top of the loop. day becomes two.",
+   "tts": "The block is finished, so Python goes back to the top of the loop. day becomes two.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "total becomes four, and print shows day two.",
+   "tts": "total becomes four, and print shows day two.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "Once more for day three. total becomes six.",
+   "tts": "Once more for day three. total becomes six.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "range has no numbers left, so the loop ends. The last line is not indented, so it runs once, and shows the total.",
+   "tts": "range has no numbers left, so the loop ends. The last line is not indented, so it runs once, and shows the total.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "The for line needs a colon at the end, just like if. Without it, Python stops with a SyntaxError.",
+   "tts": "The for line needs a colon at the end, just like if. Without it, Python stops with a SyntaxError.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "And range needs a number, not text. The text five gives a TypeError; convert it with int first.",
+   "tts": "And range needs a number, not text. The text five gives a TypeError; convert it with int first.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "Which numbers does range(1, 4) give?",
+   "tts": "Which numbers does range(1, 4) give?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "The answer is B: 1, 2, 3. range stops just before the stop number, 4.",
+   "tts": "The answer is B: 1, 2, 3. range stops just before the stop number, 4.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "Let's recap.",
+   "tts": "Let's recap.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "A for loop runs its indented block once for each value; the loop variable holds the current value, and each run is an iteration.",
+   "tts": "A for loop runs its indented block once for each value; the loop variable holds the current value, and each run is an iteration.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "range(stop), range(start, stop) and range(start, stop, step) make runs of whole numbers; the stop is never included.",
+   "tts": "range(stop), range(start, stop) and range(start, stop, step) make runs of whole numbers; the stop is never included.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "A for loop can also visit each character of a string or each item of a list.",
+   "tts": "A for loop can also visit each character of a string or each item of a list.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "To add up, start total = 0 before the loop and use total += value inside it.",
+   "tts": "To add up, start total = 0 before the loop and use total += value inside it.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🔁",
+   "title": "A dosing chart for 30 days",
+   "learn": [
+    "How a for loop repeats a block once for each item",
+    "How range() makes a run of numbers, and why the stop number is left out",
+    "How to loop over the letters of a string and the items of a list"
+   ],
+   "label": "BP101T · Lesson 2.3",
+   "learnT": "In this video"
+  },
+  "lanim": {
+   "title": "How a for loop goes round",
+   "actors": [
+    {
+     "id": "code",
+     "type": "card",
+     "title": "tablet_chart.py",
+     "icon": "💊",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "total = 0",
+      "for day in range(1, 4):",
+      "    total += 2",
+      "    print(f\"Day {day}: 2 tablets\")",
+      "print(\"Tablets needed:\", total)"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 40,
+      "w": 440,
+      "h": 220
+     },
+     "mobile": {
+      "x": 16,
+      "y": 120,
+      "w": 328,
+      "h": 200
+     }
+    },
+    {
+     "id": "day",
+     "type": "box",
+     "label": "day",
+     "value": "1",
+     "color": "amber",
+     "desktop": {
+      "x": 520,
+      "y": 40,
+      "w": 240,
+      "h": 90
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 156,
+      "h": 96
+     }
+    },
+    {
+     "id": "total",
+     "type": "box",
+     "label": "total",
+     "value": "0",
+     "color": "emerald",
+     "desktop": {
+      "x": 520,
+      "y": 150,
+      "w": 240,
+      "h": 90
+     },
+     "mobile": {
+      "x": 188,
+      "y": 12,
+      "w": 156,
+      "h": 96
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 280,
+      "w": 720,
+      "h": 150
+     },
+     "mobile": {
+      "x": 16,
+      "y": 336,
+      "w": 328,
+      "h": 200
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "code"
+      },
+      {
+       "do": "show",
+       "target": "total"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "day"
+      },
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 3
+      },
+      {
+       "do": "setValue",
+       "target": "total",
+       "value": "2"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Day 1: 2 tablets"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 1
+      },
+      {
+       "do": "setValue",
+       "target": "day",
+       "value": "2"
+      },
+      {
+       "do": "setValue",
+       "target": "total",
+       "value": "4"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Day 2: 2 tablets"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "setValue",
+       "target": "day",
+       "value": "3"
+      },
+      {
+       "do": "setValue",
+       "target": "total",
+       "value": "6"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Day 3: 2 tablets"
+      },
+      {
+       "do": "pulse",
+       "target": "total"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 4
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Tablets needed: 6"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "range(): a run of numbers",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "for day in range(1, 4):\n    print(\"Day\", day)",
+   "output": "Day 1\nDay 2\nDay 3",
+   "file": "example.py",
+   "callout": "range(1, 6) stops just before 6, like a slice. For days 1 to 30, write range(1, 31)."
+  },
+  "c2": {
+   "heading": "Adding up with a loop",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "total = 0\nfor dose in [500, 500, 650]:\n    total += dose\nprint(\"Total:\", total, \"mg\")",
+   "output": "Total: 1650 mg",
+   "file": "example.py",
+   "callout": "If total = 0 is inside the loop, it goes back to 0 every time round, and you only get the last value."
+  },
+  "c3": {
+   "heading": "An if inside a loop",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "temps = [37.2, 38.4, 39.1]\nfor t in temps:\n    if t >= 38.0:\n        print(t, \"fever\")",
+   "output": "38.4 fever\n39.1 fever",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "tablet_chart.py",
+   "code": "# 3-day course: 2 tablets a day\ntotal = 0\nfor day in range(1, 4):\n    total += 2\n    print(f\"Day {day}: 2 tablets\")\nprint(\"Tablets needed:\", total)",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {
+      "total": "0"
+     },
+     "output": null
+    },
+    {
+     "line": 3,
+     "vars": {
+      "day": "1"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {
+      "total": "2"
+     },
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {},
+     "output": "Day 1: 2 tablets"
+    },
+    {
+     "line": 3,
+     "vars": {
+      "day": "2"
+     },
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {
+      "total": "4"
+     },
+     "output": "Day 2: 2 tablets"
+    },
+    {
+     "line": 5,
+     "vars": {
+      "day": "3",
+      "total": "6"
+     },
+     "output": "Day 3: 2 tablets"
+    },
+    {
+     "line": 6,
+     "vars": {},
+     "output": "Tablets needed: 6"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "Forgetting the colon",
+   "code": "for day in range(1, 4)\n    print(day)",
+   "errorLine": 1,
+   "output": "SyntaxError: expected ':'"
+  },
+  "e2": {
+   "title": "Giving range() text instead of a number",
+   "code": "days = \"5\"\nfor day in range(days):\n    print(day)",
+   "errorLine": 2,
+   "output": "TypeError: 'str' object cannot be interpreted as an integer"
+  },
+  "lrecap": {
+   "items": [
+    "A for loop runs its indented block once for each value; the loop variable holds the current value, and each run is an iteration.",
+    "range(stop), range(start, stop) and range(start, stop, step) make runs of whole numbers; the stop is never included.",
+    "A for loop can also visit each character of a string or each item of a list.",
+    "To add up, start total = 0 before the loop and use total += value inside it."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

@@ -1,0 +1,575 @@
+{
+ "course": "bp101t",
+ "lesson": "2-4",
+ "episode": 1,
+ "lang": "en",
+ "engine": "sarvam",
+ "speaker": "ritu_en_edtech",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "A drug halves every four hours. How long until only a quarter is left? You don't know how many rounds it takes, and that's the point.",
+   "tts": "A drug halves every four hours. How long until only a quarter is left? You don't know how many rounds it takes, and that's the point.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "Today: the while loop, and how break and continue control a loop.",
+   "tts": "Today: the while loop, and how break and continue control a loop.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-halflife-01",
+   "scene": "lanim",
+   "say": "One hundred milligrams, at zero hours. The while line asks: is it more than ten? Yes.",
+   "tts": "One hundred milligrams, at zero hours. The while line asks: is it more than ten? Yes.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-halflife-02",
+   "scene": "lanim",
+   "say": "Half is removed, and four hours pass. Fifty milligrams.",
+   "tts": "Half is removed, and four hours pass. Fifty milligrams.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-halflife-03",
+   "scene": "lanim",
+   "say": "Still more than ten, so round and round it goes: twenty-five, then twelve point five.",
+   "tts": "Still more than ten, so round and round it goes: twenty-five, then twelve point five.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-halflife-04",
+   "scene": "lanim",
+   "say": "One more halving: six point two five, at sixteen hours. Now the condition is False.",
+   "tts": "One more halving: six point two five, at sixteen hours. Now the condition is False.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-halflife-05",
+   "scene": "lanim",
+   "say": "The loop stops by itself, and the answer is printed: sixteen hours.",
+   "tts": "The loop stops by itself, and the answer is printed: sixteen hours.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "while repeats as long as its condition is True. A hundred halves to fifty, then twenty-five, and twenty-five is not more than twenty-five, so the loop stops: eight hours.",
+   "tts": "while repeats as long as its condition is True. A hundred halves to fifty, then twenty-five, and twenty-five is not more than twenty-five, so the loop stops: eight hours.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "break leaves the loop at once. The second batch has expired, so the loop stops there, and twenty twenty-eight is never checked.",
+   "tts": "break leaves the loop at once. The second batch has expired, so the loop stops there, and twenty twenty-eight is never checked.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "continue skips the rest of one round and moves to the next. The zero reading is skipped, and the other two are printed.",
+   "tts": "continue skips the rest of one round and moves to the next. The zero reading is skipped, and the other two are printed.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "This program repeats until a condition becomes False. We don't know in advance how many rounds that will take.",
+   "tts": "This program repeats until a condition becomes False. We don't know in advance how many rounds that will take.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "The comment states the question.",
+   "tts": "The comment states the question.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "amount starts at one hundred milligrams.",
+   "tts": "amount starts at one hundred milligrams.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "hours starts at zero.",
+   "tts": "hours starts at zero.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "while checks: is the amount more than ten? One hundred is, so Python enters the block.",
+   "tts": "while checks: is the amount more than ten? One hundred is, so Python enters the block.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "The amount is halved, to fifty.",
+   "tts": "The amount is halved, to fifty.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "Four hours have passed.",
+   "tts": "Four hours have passed.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "Back to the while line. Fifty is still more than ten, so it goes round again: twenty-five, then twelve point five. Hours grow to twelve.",
+   "tts": "Back to the while line. Fifty is still more than ten, so it goes round again: twenty-five, then twelve point five. Hours grow to twelve.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "Twelve point five is still more than ten, so one more round: six point two five milligrams, at sixteen hours.",
+   "tts": "Twelve point five is still more than ten, so one more round: six point two five milligrams, at sixteen hours.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "Now: is six point two five more than ten? No. The condition is False, so the loop ends.",
+   "tts": "Now: is six point two five more than ten? No. The condition is False, so the loop ends.",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "print shows the hours.",
+   "tts": "print shows the hours.",
+   "reuse": true
+  },
+  {
+   "id": "../step-12",
+   "scene": "lwalk",
+   "say": "And the amount that is left.",
+   "tts": "And the amount that is left.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "A while loop often uses a counter. Use it before giving it a value, and Python stops with a NameError.",
+   "tts": "A while loop often uses a counter. Use it before giving it a value, and Python stops with a NameError.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "And break only works inside a loop. Put it in a plain if, and you get a SyntaxError: break outside loop.",
+   "tts": "And break only works inside a loop. Put it in a plain if, and you get a SyntaxError: break outside loop.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "What does break do?",
+   "tts": "What does break do?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "The answer is A: Ends the loop immediately. break jumps straight out of the loop; the line after the loop runs next.",
+   "tts": "The answer is A: Ends the loop immediately. break jumps straight out of the loop; the line after the loop runs next.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "Let's recap.",
+   "tts": "Let's recap.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "A while loop repeats its block as long as its condition is True, checking it before every round.",
+   "tts": "A while loop repeats its block as long as its condition is True, checking it before every round.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Use for when you know the values or the count; use while when you repeat until something happens.",
+   "tts": "Use for when you know the values or the count; use while when you repeat until something happens.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "Something inside a while loop must change its condition; otherwise you get an infinite loop.",
+   "tts": "Something inside a while loop must change its condition; otherwise you get an infinite loop.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "break leaves a loop immediately; while True with break keeps asking until an answer is valid.",
+   "tts": "break leaves a loop immediately; while True with break keeps asking until an answer is valid.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "⏳",
+   "title": "How long until the drug is gone?",
+   "learn": [
+    "How a while loop repeats as long as its condition is True",
+    "When to use while and when to use for",
+    "How to make sure a loop ends, and what an infinite loop is"
+   ],
+   "label": "BP101T · Lesson 2.4",
+   "learnT": "In this video"
+  },
+  "lanim": {
+   "title": "Halving until the condition is False",
+   "actors": [
+    {
+     "id": "code",
+     "type": "card",
+     "title": "half_life.py",
+     "icon": "⏳",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "while amount > 10:",
+      "    amount = amount / 2",
+      "    hours += 4",
+      "print(\"Hours:\", hours)"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 40,
+      "w": 420,
+      "h": 190
+     },
+     "mobile": {
+      "x": 16,
+      "y": 120,
+      "w": 328,
+      "h": 180
+     }
+    },
+    {
+     "id": "amount",
+     "type": "box",
+     "label": "amount (mg)",
+     "value": "100",
+     "color": "amber",
+     "desktop": {
+      "x": 510,
+      "y": 40,
+      "w": 250,
+      "h": 90
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 156,
+      "h": 96
+     }
+    },
+    {
+     "id": "hours",
+     "type": "box",
+     "label": "hours",
+     "value": "0",
+     "color": "emerald",
+     "desktop": {
+      "x": 510,
+      "y": 150,
+      "w": 250,
+      "h": 90
+     },
+     "mobile": {
+      "x": 188,
+      "y": 12,
+      "w": 156,
+      "h": 96
+     }
+    },
+    {
+     "id": "cond",
+     "type": "pill",
+     "text": "6.25 > 10 → False: stop",
+     "color": "rose",
+     "desktop": {
+      "x": 480,
+      "y": 260,
+      "w": 300,
+      "h": 30
+     },
+     "mobile": {
+      "x": 30,
+      "y": 312,
+      "w": 300,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 310,
+      "w": 720,
+      "h": 120
+     },
+     "mobile": {
+      "x": 16,
+      "y": 360,
+      "w": 328,
+      "h": 150
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "amount"
+      },
+      {
+       "do": "show",
+       "target": "hours"
+      },
+      {
+       "do": "show",
+       "target": "code"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 1
+      },
+      {
+       "do": "setValue",
+       "target": "amount",
+       "value": "50.0"
+      },
+      {
+       "do": "setValue",
+       "target": "hours",
+       "value": "4"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 0
+      },
+      {
+       "do": "setValue",
+       "target": "amount",
+       "value": "12.5"
+      },
+      {
+       "do": "setValue",
+       "target": "hours",
+       "value": "12"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "setValue",
+       "target": "amount",
+       "value": "6.25"
+      },
+      {
+       "do": "setValue",
+       "target": "hours",
+       "value": "16"
+      },
+      {
+       "do": "show",
+       "target": "cond"
+      },
+      {
+       "do": "pulse",
+       "target": "cond"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 3
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Hours: 16"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Repeat while a condition is True",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "amount = 100\nhours = 0\nwhile amount > 25:\n    amount = amount / 2\n    hours += 4\nprint(hours, \"hours\")",
+   "output": "8 hours",
+   "file": "example.py",
+   "callout": "A loop that repeats its block as long as its condition is True. The condition is checked before every round."
+  },
+  "c2": {
+   "heading": "break: stop the loop now",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "for year in [2027, 2024, 2028]:\n    if year < 2025:\n        print(\"Expired batch found\")\n        break\n    print(year, \"OK\")",
+   "output": "2027 OK\nExpired batch found",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "continue: skip to the next round",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "for t in [37.2, 0, 38.5]:\n    if t == 0:\n        continue\n    print(t)",
+   "output": "37.2\n38.5",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "half_life.py",
+   "code": "# How long until the drug falls below 10 mg?\namount = 100\nhours = 0\nwhile amount > 10:\n    amount = amount / 2\n    hours += 4\nprint(\"Hours:\", hours)\nprint(\"Left:\", amount, \"mg\")",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {
+      "amount": "100"
+     },
+     "output": null
+    },
+    {
+     "line": 3,
+     "vars": {
+      "hours": "0"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {
+      "amount": "50.0"
+     },
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {
+      "hours": "4"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {
+      "amount": "12.5",
+      "hours": "12"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {
+      "amount": "6.25",
+      "hours": "16"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 7,
+     "vars": {},
+     "output": "Hours: 16"
+    },
+    {
+     "line": 8,
+     "vars": {},
+     "output": "Left: 6.25 mg"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "Using a variable before giving it a value",
+   "code": "while doses_given < 3:\n    print(\"Dose\")\n    doses_given += 1",
+   "errorLine": 1,
+   "output": "NameError: name 'doses_given' is not defined"
+  },
+  "e2": {
+   "title": "break outside a loop",
+   "code": "dose = 1200\nif dose > 1000:\n    break",
+   "errorLine": 3,
+   "output": "SyntaxError: 'break' outside loop"
+  },
+  "lrecap": {
+   "items": [
+    "A while loop repeats its block as long as its condition is True, checking it before every round.",
+    "Use for when you know the values or the count; use while when you repeat until something happens.",
+    "Something inside a while loop must change its condition; otherwise you get an infinite loop.",
+    "break leaves a loop immediately; while True with break keeps asking until an answer is valid."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

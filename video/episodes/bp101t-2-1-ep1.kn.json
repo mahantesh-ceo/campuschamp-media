@@ -1,0 +1,485 @@
+{
+ "course": "bp101t",
+ "lesson": "2-1",
+ "episode": 1,
+ "lang": "kn",
+ "engine": "sarvam",
+ "speaker": "chaitra_kn_conversation",
+ "voiceName": "Chaitra",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "ರೋಗಿಯ temperature ಮೂವತ್ತೆಂಟು point ಆರು. Fever ಇದೆಯಾ? ನೀವು ಒಂದು second ನಲ್ಲಿ ತೀರ್ಮಾನಿಸ್ತೀರಿ, ಈಗ Python ಕೂಡ ಮಾಡಬಹುದು.",
+   "tts": "ರೋಗಿಯ temperature ಮೂವತ್ತೆಂಟು point ಆರು. Fever ಇದೆಯಾ? ನೀವು ಒಂದು second ನಲ್ಲಿ ತೀರ್ಮಾನಿಸ್ತೀರಿ, ಈಗ Python ಕೂಡ ಮಾಡಬಹುದು.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "ಇವತ್ತು: if, if-else ಮತ್ತು if-elif-else, program ತೀರ್ಮಾನ ತೆಗೆದುಕೊಳ್ಳುವ ವಿಧಾನ.",
+   "tts": "ಇವತ್ತು: if, if-else ಮತ್ತು if-elif-else, program ತೀರ್ಮಾನ ತೆಗೆದುಕೊಳ್ಳುವ ವಿಧಾನ.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-branch-01",
+   "scene": "lanim",
+   "say": "ಇದು temperature, ಮೂವತ್ತೆಂಟು ಪಾಯಿಂಟ್ ಆರು, ಮತ್ತು ಮೂರು branches ಇರುವ ಒಂದು chain.",
+   "tts": "ಇದು temperature, ಮೂವತ್ತೆಂಟು ಪಾಯಿಂಟ್ ಆರು, ಮತ್ತು ಮೂರು branches ಇರುವ ಒಂದು chain.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-branch-02",
+   "scene": "lanim",
+   "say": "Python ಮೊದಲ ಪ್ರಶ್ನೆ ಕೇಳುತ್ತೆ. ಇದು ಕನಿಷ್ಠ ಮೂವತ್ತೊಂಬತ್ತು ಪಾಯಿಂಟ್ ಐದು ಇದೆಯಾ? ಇಲ್ಲ, ಅದಕ್ಕೇ ಈ branch ಬಿಟ್ಟುಹೋಗುತ್ತೆ.",
+   "tts": "Python ಮೊದಲ ಪ್ರಶ್ನೆ ಕೇಳುತ್ತೆ. ಇದು ಕನಿಷ್ಠ ಮೂವತ್ತೊಂಬತ್ತು ಪಾಯಿಂಟ್ ಐದು ಇದೆಯಾ? ಇಲ್ಲ, ಅದಕ್ಕೇ ಈ branch ಬಿಟ್ಟುಹೋಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-branch-03",
+   "scene": "lanim",
+   "say": "ಅದು elif ಗೆ ಹೋಗುತ್ತೆ. ಇದು ಕನಿಷ್ಠ ಮೂವತ್ತೆಂಟು ಇದೆಯಾ? ಹೌದು.",
+   "tts": "ಅದು elif ಗೆ ಹೋಗುತ್ತೆ. ಇದು ಕನಿಷ್ಠ ಮೂವತ್ತೆಂಟು ಇದೆಯಾ? ಹೌದು.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-branch-04",
+   "scene": "lanim",
+   "say": "ಅದಕ್ಕೇ ಈ block run ಮಾಡಿ, Fever print ಮಾಡುತ್ತೆ.",
+   "tts": "ಅದಕ್ಕೇ ಈ block run ಮಾಡಿ, Fever print ಮಾಡುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-branch-05",
+   "scene": "lanim",
+   "say": "ಒಂದು branch run ಆಗಿದೆ, ಅದಕ್ಕೇ else ಬಿಟ್ಟುಹೋಗುತ್ತೆ. ಯಾವಾಗಲೂ ಒಂದೇ branch run ಆಗುತ್ತೆ.",
+   "tts": "ಒಂದು branch run ಆಗಿದೆ, ಅದಕ್ಕೇ else ಬಿಟ್ಟುಹೋಗುತ್ತೆ. ಯಾವಾಗಲೂ ಒಂದೇ branch run ಆಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "if ತನ್ನ block ಅನ್ನು condition True ಆದಾಗ ಮಾತ್ರ run ಮಾಡುತ್ತೆ. ಮೂವತ್ತೆಂಟು point ಆರು, ಮೂವತ್ತೆಂಟಕ್ಕಿಂತ ಕಡಿಮೆ ಇಲ್ಲ, ಅದಕ್ಕೇ Python Fever print ಮಾಡುತ್ತೆ. ಕೊನೆಯ line indent ಆಗಿಲ್ಲ, ಹಾಗಾಗಿ ಅದು ಯಾವಾಗಲೂ run ಆಗುತ್ತೆ.",
+   "tts": "if ತನ್ನ block ಅನ್ನು condition True ಆದಾಗ ಮಾತ್ರ run ಮಾಡುತ್ತೆ. ಮೂವತ್ತೆಂಟು point ಆರು, ಮೂವತ್ತೆಂಟಕ್ಕಿಂತ ಕಡಿಮೆ ಇಲ್ಲ, ಅದಕ್ಕೇ Python Fever print ಮಾಡುತ್ತೆ. ಕೊನೆಯ line indent ಆಗಿಲ್ಲ, ಹಾಗಾಗಿ ಅದು ಯಾವಾಗಲೂ run ಆಗುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "if-else ಎರಡು ದಾರಿಗಳಲ್ಲಿ ಒಂದನ್ನು ಆರಿಸುತ್ತೆ, ಸರಿಯಾಗಿ ಒಂದೇ block run ಆಗುತ್ತೆ. Stock ಹನ್ನೆರಡು, ಇಪ್ಪತ್ತಕ್ಕಿಂತ ಕಡಿಮೆ, ಅದಕ್ಕೇ Reorder now print ಆಗುತ್ತೆ.",
+   "tts": "if-else ಎರಡು ದಾರಿಗಳಲ್ಲಿ ಒಂದನ್ನು ಆರಿಸುತ್ತೆ, ಸರಿಯಾಗಿ ಒಂದೇ block run ಆಗುತ್ತೆ. Stock ಹನ್ನೆರಡು, ಇಪ್ಪತ್ತಕ್ಕಿಂತ ಕಡಿಮೆ, ಅದಕ್ಕೇ Reorder now print ಆಗುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "if-elif-else ಮೇಲಿಂದ ಕೆಳಗೆ check ಮಾಡಿ ಮೊದಲ True condition ಅನ್ನು ಮಾತ್ರ run ಮಾಡುತ್ತೆ. ನೂರ ಮೂವತ್ನಾಲ್ಕು, ನೂರ ಇಪ್ಪತ್ತು ಅಥವಾ ನೂರ ಮೂವತ್ತಕ್ಕಿಂತ ಕಡಿಮೆ ಇಲ್ಲ, ಅದಕ್ಕೇ else ಗೆ ಬರ್ತೀವಿ: High.",
+   "tts": "if-elif-else ಮೇಲಿಂದ ಕೆಳಗೆ check ಮಾಡಿ ಮೊದಲ True condition ಅನ್ನು ಮಾತ್ರ run ಮಾಡುತ್ತೆ. ನೂರ ಮೂವತ್ನಾಲ್ಕು, ನೂರ ಇಪ್ಪತ್ತು ಅಥವಾ ನೂರ ಮೂವತ್ತಕ್ಕಿಂತ ಕಡಿಮೆ ಇಲ್ಲ, ಅದಕ್ಕೇ else ಗೆ ಬರ್ತೀವಿ: High.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "ಈ program temperature ಓದಿ, ಯಾವ message ತೋರಿಸಬೇಕು ಅಂತ ತೀರ್ಮಾನಿಸುತ್ತೆ. ಮೂರರಲ್ಲಿ ಒಂದೇ message print ಆಗುತ್ತೆ.",
+   "tts": "ಈ program temperature ಓದಿ, ಯಾವ message ತೋರಿಸಬೇಕು ಅಂತ ತೀರ್ಮಾನಿಸುತ್ತೆ. ಮೂರರಲ್ಲಿ ಒಂದೇ message print ಆಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "Comment ಈ program ಏನು ಮಾಡುತ್ತೆ ಅಂತ ಹೇಳುತ್ತೆ.",
+   "tts": "Comment ಈ program ಏನು ಮಾಡುತ್ತೆ ಅಂತ ಹೇಳುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "temp ನಲ್ಲಿ ಮೂವತ್ತೆಂಟು ಪಾಯಿಂಟ್ ಆರು store ಆಗುತ್ತೆ.",
+   "tts": "temp ನಲ್ಲಿ ಮೂವತ್ತೆಂಟು ಪಾಯಿಂಟ್ ಆರು store ಆಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "if ಕೇಳುತ್ತೆ: temp ಕನಿಷ್ಠ ಮೂವತ್ತೊಂಬತ್ತು ಪಾಯಿಂಟ್ ಐದು ಇದೆಯಾ? ಮೂವತ್ತೆಂಟು ಪಾಯಿಂಟ್ ಆರು ಇಲ್ಲ, ಅದಕ್ಕೇ condition False. Python ಕೆಳಗಿನ indent ಮಾಡಿದ line ಬಿಟ್ಟುಬಿಡುತ್ತೆ.",
+   "tts": "if ಕೇಳುತ್ತೆ: temp ಕನಿಷ್ಠ ಮೂವತ್ತೊಂಬತ್ತು ಪಾಯಿಂಟ್ ಐದು ಇದೆಯಾ? ಮೂವತ್ತೆಂಟು ಪಾಯಿಂಟ್ ಆರು ಇಲ್ಲ, ಅದಕ್ಕೇ condition False. Python ಕೆಳಗಿನ indent ಮಾಡಿದ line ಬಿಟ್ಟುಬಿಡುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "ಈಗ elif ಮುಂದಿನ ಪ್ರಶ್ನೆ ಕೇಳುತ್ತೆ: temp ಕನಿಷ್ಠ ಮೂವತ್ತೆಂಟು ಇದೆಯಾ? ಹೌದು. ಈ condition True.",
+   "tts": "ಈಗ elif ಮುಂದಿನ ಪ್ರಶ್ನೆ ಕೇಳುತ್ತೆ: temp ಕನಿಷ್ಠ ಮೂವತ್ತೆಂಟು ಇದೆಯಾ? ಹೌದು. ಈ condition True.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "ಅದಕ್ಕೇ Python elif ಕೆಳಗಿನ block run ಮಾಡಿ, Fever print ಮಾಡುತ್ತೆ.",
+   "tts": "ಅದಕ್ಕೇ Python elif ಕೆಳಗಿನ block run ಮಾಡಿ, Fever print ಮಾಡುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "ಒಂದು block ಈಗಾಗಲೇ run ಆಗಿದೆ, ಅದಕ್ಕೇ Python else ಮತ್ತು ಅದರ ಕೆಳಗಿನ line ಬಿಟ್ಟುಬಿಡುತ್ತೆ.",
+   "tts": "ಒಂದು block ಈಗಾಗಲೇ run ಆಗಿದೆ, ಅದಕ್ಕೇ Python else ಮತ್ತು ಅದರ ಕೆಳಗಿನ line ಬಿಟ್ಟುಬಿಡುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "ಕೊನೆಯ line indent ಆಗಿಲ್ಲ. ಇದು if chain ನ ಹೊರಗಿದೆ, ಅದಕ್ಕೇ ಯಾವಾಗಲೂ run ಆಗುತ್ತೆ.",
+   "tts": "ಕೊನೆಯ line indent ಆಗಿಲ್ಲ. ಇದು if chain ನ ಹೊರಗಿದೆ, ಅದಕ್ಕೇ ಯಾವಾಗಲೂ run ಆಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "if line ನ ಕೊನೆಯಲ್ಲಿ colon ಮರೆತರೆ, Python SyntaxError ಕೊಟ್ಟು ನಿಲ್ಲುತ್ತೆ: colon ಬೇಕು.",
+   "tts": "if line ನ ಕೊನೆಯಲ್ಲಿ colon ಮರೆತರೆ, Python SyntaxError ಕೊಟ್ಟು ನಿಲ್ಲುತ್ತೆ: colon ಬೇಕು.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "ಮತ್ತು if ಕೆಳಗಿನ line ನಾಲ್ಕು spaces ಒಳಗೆ ಇರಬೇಕು. ಇಲ್ಲದಿದ್ದರೆ IndentationError ಬರುತ್ತೆ.",
+   "tts": "ಮತ್ತು if ಕೆಳಗಿನ line ನಾಲ್ಕು spaces ಒಳಗೆ ಇರಬೇಕು. ಇಲ್ಲದಿದ್ದರೆ IndentationError ಬರುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "if-elif-else chain ನಲ್ಲಿ ಎಷ್ಟು blocks run ಆಗುತ್ತವೆ?",
+   "tts": "if-elif-else chain ನಲ್ಲಿ ಎಷ್ಟು blocks run ಆಗುತ್ತವೆ?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "ಸರಿಯಾದ ಉತ್ತರ A: Exactly one. Python ಮೊದಲ True condition ಇರುವ block (ಅಥವಾ else) run ಮಾಡಿ, ಉಳಿದದ್ದನ್ನು ಬಿಟ್ಟುಬಿಡುತ್ತೆ.",
+   "tts": "ಸರಿಯಾದ ಉತ್ತರ A: Exactly one. Python ಮೊದಲ True condition ಇರುವ block (ಅಥವಾ else) run ಮಾಡಿ, ಉಳಿದದ್ದನ್ನು ಬಿಟ್ಟುಬಿಡುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "tts": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "if statement ತನ್ನ condition True ಆದಾಗ ಮಾತ್ರ block run ಮಾಡುತ್ತೆ.",
+   "tts": "if statement ತನ್ನ condition True ಆದಾಗ ಮಾತ್ರ block run ಮಾಡುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "ಪ್ರತಿ if, elif ಮತ್ತು else line colon ಇಂದ ಮುಗಿಯುತ್ತೆ, ಅದರ ಕೆಳಗಿನ block 4 spaces ಇಂದ indent ಆಗಿರುತ್ತೆ.",
+   "tts": "ಪ್ರತಿ if, elif ಮತ್ತು else line colon ಇಂದ ಮುಗಿಯುತ್ತೆ, ಅದರ ಕೆಳಗಿನ block 4 spaces ಇಂದ indent ಆಗಿರುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "if-else ಎರಡರಲ್ಲಿ ಒಂದು ದಾರಿ ಆರಿಸುತ್ತೆ; ಸರಿಯಾಗಿ ಒಂದು block run ಆಗುತ್ತೆ.",
+   "tts": "if-else ಎರಡರಲ್ಲಿ ಒಂದು ದಾರಿ ಆರಿಸುತ್ತೆ; ಸರಿಯಾಗಿ ಒಂದು block run ಆಗುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "if-elif-else conditions ಅನ್ನು ಮೇಲಿಂದ ಕೆಳಗೆ check ಮಾಡಿ ಮೊದಲ True ಒಂದನ್ನೇ run ಮಾಡುತ್ತೆ, ಅದಕ್ಕೇ narrow check ಮೊದಲು ಇಡಿ.",
+   "tts": "if-elif-else conditions ಅನ್ನು ಮೇಲಿಂದ ಕೆಳಗೆ check ಮಾಡಿ ಮೊದಲ True ಒಂದನ್ನೇ run ಮಾಡುತ್ತೆ, ಅದಕ್ಕೇ narrow check ಮೊದಲು ಇಡಿ.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🌡️",
+   "title": "ಇದು ಜ್ವರನಾ?",
+   "learn": [
+    "Condition True ಆದಾಗ ಮಾತ್ರ if ಕೆಲವು lines ಅನ್ನು ಹೇಗೆ run ಮಾಡುತ್ತೆ",
+    "Python ನಲ್ಲಿ colon ಮತ್ತು indentation ಯಾಕೆ ಮುಖ್ಯ",
+    "if-else ಎರಡು ದಾರಿಗಳಲ್ಲಿ ಒಂದನ್ನು ಹೇಗೆ ಆರಿಸುತ್ತೆ"
+   ],
+   "label": "BP101T · Lesson 2.1",
+   "learnT": "ಈ video ದಲ್ಲಿ"
+  },
+  "lanim": {
+   "title": "How Python picks one branch",
+   "actors": [
+    {
+     "id": "code",
+     "type": "card",
+     "title": "fever_check.py",
+     "icon": "🌡️",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "if temp >= 39.5:",
+      "    print(\"High fever\")",
+      "elif temp >= 38.0:",
+      "    print(\"Fever\")",
+      "else:",
+      "    print(\"No fever\")"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 40,
+      "w": 400,
+      "h": 250
+     },
+     "mobile": {
+      "x": 16,
+      "y": 120,
+      "w": 328,
+      "h": 230
+     }
+    },
+    {
+     "id": "temp",
+     "type": "box",
+     "label": "temp",
+     "value": "38.6",
+     "color": "amber",
+     "desktop": {
+      "x": 500,
+      "y": 40,
+      "w": 240,
+      "h": 100
+     },
+     "mobile": {
+      "x": 100,
+      "y": 10,
+      "w": 160,
+      "h": 96
+     }
+    },
+    {
+     "id": "q1",
+     "type": "pill",
+     "text": "38.6 >= 39.5 → False",
+     "color": "rose",
+     "desktop": {
+      "x": 480,
+      "y": 165,
+      "w": 280,
+      "h": 30
+     },
+     "mobile": {
+      "x": 40,
+      "y": 362,
+      "w": 280,
+      "h": 30
+     }
+    },
+    {
+     "id": "q2",
+     "type": "pill",
+     "text": "38.6 >= 38.0 → True",
+     "color": "emerald",
+     "desktop": {
+      "x": 480,
+      "y": 210,
+      "w": 280,
+      "h": 30
+     },
+     "mobile": {
+      "x": 40,
+      "y": 400,
+      "w": 280,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 320,
+      "w": 720,
+      "h": 110
+     },
+     "mobile": {
+      "x": 16,
+      "y": 444,
+      "w": 328,
+      "h": 120
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "temp"
+      },
+      {
+       "do": "show",
+       "target": "code"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 0
+      },
+      {
+       "do": "show",
+       "target": "q1"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 2
+      },
+      {
+       "do": "show",
+       "target": "q2"
+      },
+      {
+       "do": "pulse",
+       "target": "q2"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 3
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Fever"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 4
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "if: ಬೇಕಾದಾಗ ಮಾತ್ರ ಕೆಲವು lines run ಮಾಡಿ",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "temp = 38.6\nif temp >= 38.0:\n    print(\"Fever\")\nprint(\"Check done\")",
+   "output": "Fever\nCheck done",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "if-else: ಎರಡರಲ್ಲಿ ಒಂದು ದಾರಿ",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "stock = 12\nif stock < 20:\n    print(\"Reorder now\")\nelse:\n    print(\"Stock OK\")",
+   "output": "Reorder now",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "if-elif-else: ಹಲವರಲ್ಲಿ ಒಂದು ದಾರಿ",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "systolic = 134\nif systolic < 120:\n    print(\"Normal\")\nelif systolic < 130:\n    print(\"Elevated\")\nelse:\n    print(\"High\")",
+   "output": "High",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "fever_check.py",
+   "code": "# Classify a body temperature\ntemp = 38.6\nif temp >= 39.5:\n    print(\"High fever: refer to a doctor\")\nelif temp >= 38.0:\n    print(\"Fever\")\nelse:\n    print(\"No fever\")\nprint(\"Temperature:\", temp, \"C\")",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {
+      "temp": "38.6"
+     },
+     "output": null
+    },
+    {
+     "line": 3,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {},
+     "output": "Fever"
+    },
+    {
+     "line": 7,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 9,
+     "vars": {},
+     "output": "Temperature: 38.6 C"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "Colon ಮರೆಯುವುದು",
+   "code": "temp = 38.6\nif temp >= 38.0\n    print(\"Fever\")",
+   "errorLine": 2,
+   "output": "SyntaxError: expected ':'"
+  },
+  "e2": {
+   "title": "Block ಅನ್ನು indent ಮಾಡಲು ಮರೆಯುವುದು",
+   "code": "temp = 38.6\nif temp >= 38.0:\nprint(\"Fever\")",
+   "errorLine": 3,
+   "output": "IndentationError: expected an indented block after 'if' statement on line 2"
+  },
+  "lrecap": {
+   "items": [
+    "if statement ತನ್ನ condition True ಆದಾಗ ಮಾತ್ರ block run ಮಾಡುತ್ತೆ.",
+    "ಪ್ರತಿ if, elif ಮತ್ತು else line colon ಇಂದ ಮುಗಿಯುತ್ತೆ, ಅದರ ಕೆಳಗಿನ block 4 spaces ಇಂದ indent ಆಗಿರುತ್ತೆ.",
+    "if-else ಎರಡರಲ್ಲಿ ಒಂದು ದಾರಿ ಆರಿಸುತ್ತೆ; ಸರಿಯಾಗಿ ಒಂದು block run ಆಗುತ್ತೆ.",
+    "if-elif-else conditions ಅನ್ನು ಮೇಲಿಂದ ಕೆಳಗೆ check ಮಾಡಿ ಮೊದಲ True ಒಂದನ್ನೇ run ಮಾಡುತ್ತೆ, ಅದಕ್ಕೇ narrow check ಮೊದಲು ಇಡಿ."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

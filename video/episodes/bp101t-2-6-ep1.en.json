@@ -1,0 +1,562 @@
+{
+ "course": "bp101t",
+ "lesson": "2-6",
+ "episode": 1,
+ "lang": "en",
+ "engine": "sarvam",
+ "speaker": "ritu_en_edtech",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "Every pharmacy counter does these sums: a patient's BMI, and a safe dose for a child.",
+   "tts": "Every pharmacy counter does these sums: a patient's BMI, and a safe dose for a child.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "Today we build both calculators, one small function at a time.",
+   "tts": "Today we build both calculators, one small function at a time.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-pipeline-01",
+   "scene": "lanim",
+   "say": "Two inputs: sixty-eight kilograms, and one point seven metres.",
+   "tts": "Two inputs: sixty-eight kilograms, and one point seven metres.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-pipeline-02",
+   "scene": "lanim",
+   "say": "They go into the bmi function, which divides the weight by the height squared.",
+   "tts": "They go into the bmi function, which divides the weight by the height squared.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-pipeline-03",
+   "scene": "lanim",
+   "say": "It returns twenty-three point five.",
+   "tts": "It returns twenty-three point five.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-pipeline-04",
+   "scene": "lanim",
+   "say": "That number goes into the category function. It is not under eighteen point five, but it is under twenty-five.",
+   "tts": "That number goes into the category function. It is not under eighteen point five, but it is under twenty-five.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-pipeline-05",
+   "scene": "lanim",
+   "say": "So it returns Normal, and the program prints the answer. Two small functions, one clear result.",
+   "tts": "So it returns Normal, and the program prints the answer. Two small functions, one clear result.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "BMI is weight divided by height squared. Seventy-two kilos at one point eight metres gives twenty-two point two.",
+   "tts": "BMI is weight divided by height squared. Seventy-two kilos at one point eight metres gives twenty-two point two.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "Young's rule: age, divided by age plus twelve, times the adult dose. A six-year-old's share of five hundred milligrams is one sixty-seven.",
+   "tts": "Young's rule: age, divided by age plus twelve, times the adult dose. A six-year-old's share of five hundred milligrams is one sixty-seven.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "Put safety checks inside the function. A height of zero is impossible, so the function returns None early instead of crashing or giving a wrong answer.",
+   "tts": "Put safety checks inside the function. A height of zero is impossible, so the function returns None early instead of crashing or giving a wrong answer.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "This is a small, complete program: two functions do the work, and a loop runs them for three patients.",
+   "tts": "This is a small, complete program: two functions do the work, and a loop runs them for three patients.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "The comment names the program.",
+   "tts": "The comment names the program.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "def creates the bmi function: weight divided by height squared. Python remembers it for later.",
+   "tts": "def creates the bmi function: weight divided by height squared. Python remembers it for later.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "def creates the category function, which returns a word for the number. Nothing runs yet.",
+   "tts": "def creates the category function, which returns a word for the number. Nothing runs yet.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "The loop starts with the first weight, fifty kilograms.",
+   "tts": "The loop starts with the first weight, fifty kilograms.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "bmi is called with fifty and one point seven. It returns about seventeen point three.",
+   "tts": "bmi is called with fifty and one point seven. It returns about seventeen point three.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "In the category function, seventeen point three is less than eighteen point five, so it returns Underweight, and the function ends there.",
+   "tts": "In the category function, seventeen point three is less than eighteen point five, so it returns Underweight, and the function ends there.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "print puts it all together, with one decimal place.",
+   "tts": "print puts it all together, with one decimal place.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "Next, sixty-eight kilograms: BMI twenty-three point five. It is not under eighteen point five, but it is under twenty-five, so: Normal.",
+   "tts": "Next, sixty-eight kilograms: BMI twenty-three point five. It is not under eighteen point five, but it is under twenty-five, so: Normal.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "Last, ninety kilograms: BMI thirty-one point one. None of the three conditions is True, so the last return gives Obese.",
+   "tts": "Last, ninety kilograms: BMI thirty-one point one. None of the three conditions is True, so the last return gives Obese.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "Without that check, a height of zero means dividing by zero, and Python stops with a ZeroDivisionError.",
+   "tts": "Without that check, a height of zero means dividing by zero, and Python stops with a ZeroDivisionError.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "And input gives text. Pass the text sixty-eight to the formula, and you get a TypeError; convert it with float first.",
+   "tts": "And input gives text. Pass the text sixty-eight to the formula, and you get a TypeError; convert it with float first.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "Which formula is Young's rule?",
+   "tts": "Which formula is Young's rule?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "The answer is B: age ÷ (age + 12) × adult dose. Young's rule uses age: age ÷ (age + 12) × adult dose.",
+   "tts": "The answer is B: age ÷ (age + 12) × adult dose. Young's rule uses age: age ÷ (age + 12) × adult dose.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "Let's recap.",
+   "tts": "Let's recap.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "Plan a program as small functions, one job each: calculate, classify, show.",
+   "tts": "Plan a program as small functions, one job each: calculate, classify, show.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "BMI = weight (kg) ÷ height (m)², written weight_kg / height_m  2; an if-elif-else** function returns its category.",
+   "tts": "BMI = weight (kg) ÷ height (m)², written weight_kg / height_m  2; an if-elif-else** function returns its category.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "Young's rule (age ÷ (age + 12) × adult dose) and Clark's rule (kg ÷ 70 × adult dose) each become a one-line function; round() tidies the result.",
+   "tts": "Young's rule (age ÷ (age + 12) × adult dose) and Clark's rule (kg ÷ 70 × adult dose) each become a one-line function; round() tidies the result.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "Put safety checks inside the function: reject impossible inputs and cap doses, using early return.",
+   "tts": "Put safety checks inside the function: reject impossible inputs and cap doses, using early return.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🩺",
+   "title": "Build two tools a pharmacy uses",
+   "learn": [
+    "How to plan a program as small functions before writing code",
+    "How to build a BMI calculator that returns a category with if-elif-else",
+    "How to turn Young's rule and Clark's rule into functions"
+   ],
+   "label": "BP101T · Lesson 2.6",
+   "learnT": "In this video"
+  },
+  "lanim": {
+   "title": "From inputs to an answer",
+   "actors": [
+    {
+     "id": "weight",
+     "type": "box",
+     "label": "weight_kg",
+     "value": "68",
+     "color": "amber",
+     "desktop": {
+      "x": 40,
+      "y": 40,
+      "w": 200,
+      "h": 90
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 156,
+      "h": 90
+     }
+    },
+    {
+     "id": "height",
+     "type": "box",
+     "label": "height_m",
+     "value": "1.70",
+     "color": "amber",
+     "desktop": {
+      "x": 40,
+      "y": 160,
+      "w": 200,
+      "h": 90
+     },
+     "mobile": {
+      "x": 188,
+      "y": 12,
+      "w": 156,
+      "h": 90
+     }
+    },
+    {
+     "id": "fbmi",
+     "type": "card",
+     "title": "bmi()",
+     "icon": "⚖️",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "return weight_kg / height_m ** 2"
+     ],
+     "desktop": {
+      "x": 300,
+      "y": 90,
+      "w": 260,
+      "h": 110
+     },
+     "mobile": {
+      "x": 16,
+      "y": 130,
+      "w": 328,
+      "h": 100
+     }
+    },
+    {
+     "id": "b",
+     "type": "box",
+     "label": "b",
+     "value": "23.5",
+     "color": "emerald",
+     "desktop": {
+      "x": 610,
+      "y": 100,
+      "w": 150,
+      "h": 90
+     },
+     "mobile": {
+      "x": 100,
+      "y": 250,
+      "w": 160,
+      "h": 90
+     }
+    },
+    {
+     "id": "fcat",
+     "type": "card",
+     "title": "bmi_category()",
+     "icon": "🏷️",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "< 18.5 → Underweight",
+      "< 25 → Normal",
+      "< 30 → Overweight",
+      "else → Obese"
+     ],
+     "desktop": {
+      "x": 300,
+      "y": 230,
+      "w": 260,
+      "h": 150
+     },
+     "mobile": {
+      "x": 16,
+      "y": 360,
+      "w": 328,
+      "h": 140
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 395,
+      "w": 720,
+      "h": 50
+     },
+     "mobile": {
+      "x": 16,
+      "y": 516,
+      "w": 328,
+      "h": 70
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "weight"
+      },
+      {
+       "do": "show",
+       "target": "height"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "fbmi"
+      },
+      {
+       "do": "connect",
+       "id": "c1",
+       "from": "weight",
+       "to": "fbmi",
+       "label": "",
+       "color": "amber"
+      },
+      {
+       "do": "connect",
+       "id": "c2",
+       "from": "height",
+       "to": "fbmi",
+       "label": "",
+       "color": "amber"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "b"
+      },
+      {
+       "do": "connect",
+       "id": "c3",
+       "from": "fbmi",
+       "to": "b",
+       "label": "return",
+       "color": "emerald"
+      },
+      {
+       "do": "pulse",
+       "target": "b"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "fcat"
+      },
+      {
+       "do": "connect",
+       "id": "c4",
+       "from": "b",
+       "to": "fcat",
+       "label": "",
+       "color": "emerald"
+      },
+      {
+       "do": "highlightLine",
+       "target": "fcat",
+       "line": 1
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "BMI: 23.5 (Normal)"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Calculator 1: BMI",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "def bmi(weight_kg, height_m):\n    return weight_kg / height_m ** 2\n\nprint(round(bmi(72, 1.80), 1))",
+   "output": "22.2",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "Calculator 2: children's doses",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "def youngs_rule(age, adult_dose):\n    return age / (age + 12) * adult_dose\n\nprint(round(youngs_rule(6, 500)))",
+   "output": "167",
+   "file": "example.py",
+   "callout": "round(x) gives the nearest whole number; round(x, 1) keeps one decimal place. round(166.67) is 167."
+  },
+  "c3": {
+   "heading": "Adding safety checks",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "def bmi(weight_kg, height_m):\n    if height_m <= 0:\n        return None\n    return weight_kg / height_m ** 2\n\nprint(bmi(68, 0))",
+   "output": "None",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "bmi_calculator.py",
+   "code": "# BMI calculator\ndef bmi(weight_kg, height_m):\n    return weight_kg / height_m ** 2\n\ndef category(value):\n    if value < 18.5:\n        return \"Underweight\"\n    elif value < 25:\n        return \"Normal\"\n    elif value < 30:\n        return \"Overweight\"\n    return \"Obese\"\n\nfor weight in [50, 68, 90]:\n    b = bmi(weight, 1.70)\n    print(f\"{weight} kg: BMI {b:.1f}, {category(b)}\")",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 14,
+     "vars": {
+      "weight": "50"
+     },
+     "output": null
+    },
+    {
+     "line": 15,
+     "vars": {
+      "b": "17.30"
+     },
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 16,
+     "vars": {},
+     "output": "50 kg: BMI 17.3, Underweight"
+    },
+    {
+     "line": 16,
+     "vars": {
+      "weight": "68",
+      "b": "23.53"
+     },
+     "output": "68 kg: BMI 23.5, Normal"
+    },
+    {
+     "line": 16,
+     "vars": {
+      "weight": "90",
+      "b": "31.14"
+     },
+     "output": "90 kg: BMI 31.1, Obese"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "A height of zero",
+   "code": "def bmi(weight_kg, height_m):\n    return weight_kg / height_m ** 2\n\nprint(bmi(68, 0))",
+   "errorLine": 2,
+   "output": "ZeroDivisionError: division by zero"
+  },
+  "e2": {
+   "title": "A number that is still text",
+   "code": "def bmi(weight_kg, height_m):\n    return weight_kg / height_m ** 2\n\nweight = \"68\"  # typed by the user\nprint(bmi(weight, 1.70))",
+   "errorLine": 2,
+   "output": "TypeError: unsupported operand type(s) for /: 'str' and 'float'"
+  },
+  "lrecap": {
+   "items": [
+    "Plan a program as small functions, one job each: calculate, classify, show.",
+    "BMI = weight (kg) ÷ height (m)², written weight_kg / height_m  2; an if-elif-else** function returns its category.",
+    "Young's rule (age ÷ (age + 12) × adult dose) and Clark's rule (kg ÷ 70 × adult dose) each become a one-line function; round() tidies the result.",
+    "Put safety checks inside the function: reject impossible inputs and cap doses, using early return."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "order": [
+  "lhook",
+  "sting",
+  "lanim",
+  "c1",
+  "c2",
+  "c3",
+  "lwalk",
+  "e1",
+  "e2",
+  "quiz",
+  "lrecap",
+  "end"
+ ],
+ "hold": {
+  "lhook": 1.2,
+  "sting": 2.8,
+  "lanim": 1.2,
+  "c1": 1.8,
+  "c2": 1.8,
+  "c3": 1.8,
+  "lwalk": 1.4,
+  "e1": 1.4,
+  "e2": 1.4,
+  "quiz": 1.4,
+  "lrecap": 1.4,
+  "end": 6
+ },
+ "chapters": {
+  "en": {
+   "lhook": "Intro",
+   "lanim": "How Python picks one branch",
+   "c1": "if: run some lines only when needed",
+   "c2": "if-else: one of two paths",
+   "c3": "if-elif-else: one of many paths",
+   "lwalk": "Walkthrough",
+   "e1": "Common errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practise"
+  },
+  "hi": {
+   "lhook": "Intro",
+   "lanim": "मुख्य बात",
+   "c1": "if: कुछ lines तभी चलाओ जब ज़रूरत हो",
+   "c2": "if-else: दो में से एक रास्ता",
+   "c3": "if-elif-else: कई में से एक रास्ता",
+   "lwalk": "Walkthrough",
+   "e1": "आम errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  },
+  "kn": {
+   "lhook": "Intro",
+   "lanim": "ಮುಖ್ಯ ವಿಷಯ",
+   "c1": "if: ಬೇಕಾದಾಗ ಮಾತ್ರ ಕೆಲವು lines run ಮಾಡಿ",
+   "c2": "if-else: ಎರಡರಲ್ಲಿ ಒಂದು ದಾರಿ",
+   "c3": "if-elif-else: ಹಲವರಲ್ಲಿ ಒಂದು ದಾರಿ",
+   "lwalk": "Walkthrough",
+   "e1": "ಸಾಮಾನ್ಯ errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  }
+ },
+ "title": {
+  "en": "if, if-else and if-elif-else",
+  "hi": "if, if-else और if-elif-else",
+  "kn": "if, if-else ಮತ್ತು if-elif-else"
+ },
+ "quiz": {
+  "en": {
+   "q": "In an if-elif-else chain, how many blocks run?",
+   "options": [
+    "Exactly one",
+    "All the True ones",
+    "At least two"
+   ],
+   "answer": 0
+  },
+  "hi": {
+   "q": "if-elif-else chain में कितने blocks चलते हैं?",
+   "options": [
+    "Exactly one",
+    "All the True ones",
+    "At least two"
+   ],
+   "answer": 0
+  },
+  "kn": {
+   "q": "if-elif-else chain ನಲ್ಲಿ ಎಷ್ಟು blocks run ಆಗುತ್ತವೆ?",
+   "options": [
+    "Exactly one",
+    "All the True ones",
+    "At least two"
+   ],
+   "answer": 0
+  }
+ },
+ "recap": {
+  "en": [
+   "An if statement runs its block only when its condition is True.",
+   "Every if, elif and else line ends with a colon, and the block under it is indented with 4 spaces.",
+   "if-else chooses one of two paths; exactly one block runs.",
+   "if-elif-else checks conditions from top to bottom and runs only the first True one, so put the narrowest check first."
+  ],
+  "hi": [
+   "if statement अपना block तभी चलाता है जब उसकी condition True हो।",
+   "हर if, elif और else line colon पर खत्म होती है, और उसके नीचे का block 4 spaces से indent होता है।",
+   "if-else दो में से एक रास्ता चुनता है; ठीक एक block चलता है।",
+   "if-elif-else conditions को ऊपर से नीचे जाँचता है और सिर्फ़ पहली True वाली चलाता है, इसलिए सबसे narrow check पहले रखिए।"
+  ],
+  "kn": [
+   "if statement ತನ್ನ condition True ಆದಾಗ ಮಾತ್ರ block run ಮಾಡುತ್ತೆ.",
+   "ಪ್ರತಿ if, elif ಮತ್ತು else line colon ಇಂದ ಮುಗಿಯುತ್ತೆ, ಅದರ ಕೆಳಗಿನ block 4 spaces ಇಂದ indent ಆಗಿರುತ್ತೆ.",
+   "if-else ಎರಡರಲ್ಲಿ ಒಂದು ದಾರಿ ಆರಿಸುತ್ತೆ; ಸರಿಯಾಗಿ ಒಂದು block run ಆಗುತ್ತೆ.",
+   "if-elif-else conditions ಅನ್ನು ಮೇಲಿಂದ ಕೆಳಗೆ check ಮಾಡಿ ಮೊದಲ True ಒಂದನ್ನೇ run ಮಾಡುತ್ತೆ, ಅದಕ್ಕೇ narrow check ಮೊದಲು ಇಡಿ."
+  ]
+ },
+ "next": {
+  "en": {
+   "label": "Next: Lesson 2.2",
+   "title": "Nested conditions",
+   "desc": "Practise this lesson with instant feedback, in your language."
+  },
+  "hi": {
+   "label": "आगे: Lesson 2.2",
+   "title": "Nested conditions",
+   "desc": "इस lesson की practice कीजिए, तुरंत feedback के साथ, अपनी भाषा में।"
+  },
+  "kn": {
+   "label": "ಮುಂದೆ: Lesson 2.2",
+   "title": "Nested conditions",
+   "desc": "ಈ lesson ಅನ್ನು ತಕ್ಷಣದ feedback ಜೊತೆ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ practice ಮಾಡಿ."
+  }
+ }
+}

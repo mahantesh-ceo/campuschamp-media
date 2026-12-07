@@ -1,0 +1,499 @@
+{
+ "course": "bp101t",
+ "lesson": "2-5",
+ "episode": 1,
+ "lang": "en",
+ "engine": "sarvam",
+ "speaker": "ritu_en_edtech",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "Converting milligrams to grams, ten times in one program. Write it once, give it a name, and use it everywhere.",
+   "tts": "Converting milligrams to grams, ten times in one program. Write it once, give it a name, and use it everywhere.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "Today: functions, with def, parameters and return.",
+   "tts": "Today: functions, with def, parameters and return.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-call-01",
+   "scene": "lanim",
+   "say": "The def lines only teach Python a new word, m g to g. Nothing runs yet.",
+   "tts": "The def lines only teach Python a new word, m g to g. Nothing runs yet.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-call-02",
+   "scene": "lanim",
+   "say": "The last line calls the function with five hundred. Python jumps into the function, and the parameter m g receives five hundred.",
+   "tts": "The last line calls the function with five hundred. Python jumps into the function, and the parameter m g receives five hundred.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-call-03",
+   "scene": "lanim",
+   "say": "The body works out the grams: zero point five.",
+   "tts": "The body works out the grams: zero point five.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-call-04",
+   "scene": "lanim",
+   "say": "return carries zero point five back to where the function was called.",
+   "tts": "return carries zero point five back to where the function was called.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-call-05",
+   "scene": "lanim",
+   "say": "The call becomes zero point five, and print shows it.",
+   "tts": "The call becomes zero point five, and print shows it.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "def creates a function, and its block runs only when you call it, with brackets. We call label twice, so the line is printed twice.",
+   "tts": "def creates a function, and its block runs only when you call it, with brackets. We call label twice, so the line is printed twice.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "return sends a result back to the caller. mg_to_g of twenty-five hundred returns two point five, which we store in grams and print.",
+   "tts": "return sends a result back to the caller. mg_to_g of twenty-five hundred returns two point five, which we store in grams and print.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "A parameter can have a default value. Leave it out, and fifteen milligrams per kilo is used: three hundred. Pass ten, and you get two hundred.",
+   "tts": "A parameter can have a default value. Leave it out, and fifteen milligrams per kilo is used: three hundred. Pass ten, and you get two hundred.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "This program writes the conversion once, as a function, and uses it twice.",
+   "tts": "This program writes the conversion once, as a function, and uses it twice.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "The comment says what the function does.",
+   "tts": "The comment says what the function does.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "def creates a function named m g to g, with one parameter, m g. Python remembers it, but doesn't run the body yet.",
+   "tts": "def creates a function named m g to g, with one parameter, m g. Python remembers it, but doesn't run the body yet.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "Here the function is called with five hundred. Python jumps into the function, and the parameter m g gets the value five hundred.",
+   "tts": "Here the function is called with five hundred. Python jumps into the function, and the parameter m g gets the value five hundred.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "Inside, grams is five hundred divided by a thousand: zero point five.",
+   "tts": "Inside, grams is five hundred divided by a thousand: zero point five.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "return sends zero point five back to the line that called the function.",
+   "tts": "return sends zero point five back to the line that called the function.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "Back on line six, the call is replaced by its result, and print shows it.",
+   "tts": "Back on line six, the call is replaced by its result, and print shows it.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "The same function is called again, with two thousand five hundred. This time it returns two point five.",
+   "tts": "The same function is called again, with two thousand five hundred. This time it returns two point five.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "Python reads from top to bottom, so call a function only after its def. Call it first, and you get a NameError.",
+   "tts": "Python reads from top to bottom, so call a function only after its def. Call it first, and you get a NameError.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "And give every parameter that has no default. Leave one out, and Python gives a TypeError: missing a required argument.",
+   "tts": "And give every parameter that has no default. Leave one out, and Python gives a TypeError: missing a required argument.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "What does a function give back if it has no return statement?",
+   "tts": "What does a function give back if it has no return statement?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "The answer is C: None. Without return, Python gives back None.",
+   "tts": "The answer is C: None. Without return, Python gives back None.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "Let's recap.",
+   "tts": "Let's recap.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "A function is a named block of code. def defines it; it runs only when you call it with brackets, like label().",
+   "tts": "A function is a named block of code. def defines it; it runs only when you call it with brackets, like label().",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Parameters are the names in the def line; arguments are the values you pass in a call, matched in order or by name.",
+   "tts": "Parameters are the names in the def line; arguments are the values you pass in a call, matched in order or by name.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "return sends a result back to the caller and ends the function; a function without return gives back None.",
+   "tts": "return sends a result back to the caller and ends the function; a function without return gives back None.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "A parameter can have a default value, used when the call leaves it out.",
+   "tts": "A parameter can have a default value, used when the call leaves it out.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🧩",
+   "title": "Write it once, use it everywhere",
+   "learn": [
+    "How to define a function with def, and call it",
+    "How parameters let a function work with different values",
+    "How return sends a result back, and why it is not the same as print"
+   ],
+   "label": "BP101T · Lesson 2.5",
+   "learnT": "In this video"
+  },
+  "lanim": {
+   "title": "What happens when you call a function",
+   "actors": [
+    {
+     "id": "code",
+     "type": "card",
+     "title": "mg_to_g.py",
+     "icon": "⚖️",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "def mg_to_g(mg):",
+      "    grams = mg / 1000",
+      "    return grams",
+      "",
+      "print(mg_to_g(500), \"g\")"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 40,
+      "w": 420,
+      "h": 220
+     },
+     "mobile": {
+      "x": 16,
+      "y": 120,
+      "w": 328,
+      "h": 200
+     }
+    },
+    {
+     "id": "mg",
+     "type": "box",
+     "label": "mg",
+     "value": "500",
+     "color": "amber",
+     "desktop": {
+      "x": 510,
+      "y": 40,
+      "w": 250,
+      "h": 90
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 156,
+      "h": 96
+     }
+    },
+    {
+     "id": "grams",
+     "type": "box",
+     "label": "grams",
+     "value": "0.5",
+     "color": "emerald",
+     "desktop": {
+      "x": 510,
+      "y": 150,
+      "w": 250,
+      "h": 90
+     },
+     "mobile": {
+      "x": 188,
+      "y": 12,
+      "w": 156,
+      "h": 96
+     }
+    },
+    {
+     "id": "ret",
+     "type": "pill",
+     "text": "return 0.5 → back to the call",
+     "color": "emerald",
+     "desktop": {
+      "x": 480,
+      "y": 260,
+      "w": 300,
+      "h": 30
+     },
+     "mobile": {
+      "x": 30,
+      "y": 332,
+      "w": 300,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 310,
+      "w": 720,
+      "h": 120
+     },
+     "mobile": {
+      "x": 16,
+      "y": 380,
+      "w": 328,
+      "h": 130
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "code"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 4
+      },
+      {
+       "do": "show",
+       "target": "mg"
+      },
+      {
+       "do": "pulse",
+       "target": "mg"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 1
+      },
+      {
+       "do": "show",
+       "target": "grams"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 2
+      },
+      {
+       "do": "show",
+       "target": "ret"
+      },
+      {
+       "do": "pulse",
+       "target": "ret"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 4
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "0.5 g"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Your first function",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "def label():\n    print(\"Store below 25 °C\")\n\nlabel()\nlabel()",
+   "output": "Store below 25 °C\nStore below 25 °C",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "return: sending a result back",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "def mg_to_g(mg):\n    return mg / 1000\n\ngrams = mg_to_g(2500)\nprint(grams)",
+   "output": "2.5",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "Default values and named arguments",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "def child_dose(weight, mg_per_kg=15):\n    return weight * mg_per_kg\n\nprint(child_dose(20))\nprint(child_dose(20, 10))",
+   "output": "300\n200",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "mg_to_g.py",
+   "code": "# A function that converts mg to g\ndef mg_to_g(mg):\n    grams = mg / 1000\n    return grams\n\nprint(mg_to_g(500), \"g\")\nprint(mg_to_g(2500), \"g\")",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {
+      "mg": "500"
+     },
+     "output": null
+    },
+    {
+     "line": 3,
+     "vars": {
+      "grams": "0.5"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {},
+     "output": "0.5 g"
+    },
+    {
+     "line": 7,
+     "vars": {
+      "mg": "2500",
+      "grams": "2.5"
+     },
+     "output": "2.5 g"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "Calling a function before defining it",
+   "code": "print(mg_to_g(500))\n\ndef mg_to_g(mg):\n    return mg / 1000",
+   "errorLine": 1,
+   "output": "NameError: name 'mg_to_g' is not defined"
+  },
+  "e2": {
+   "title": "Leaving out an argument",
+   "code": "def child_dose(weight, mg_per_kg):\n    return weight * mg_per_kg\n\nprint(child_dose(20))",
+   "errorLine": 4,
+   "output": "TypeError: child_dose() missing 1 required positional argument: 'mg_per_kg'"
+  },
+  "lrecap": {
+   "items": [
+    "A function is a named block of code. def defines it; it runs only when you call it with brackets, like label().",
+    "Parameters are the names in the def line; arguments are the values you pass in a call, matched in order or by name.",
+    "return sends a result back to the caller and ends the function; a function without return gives back None.",
+    "A parameter can have a default value, used when the call leaves it out."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

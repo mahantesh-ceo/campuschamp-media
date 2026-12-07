@@ -1,0 +1,139 @@
+{
+ "order": [
+  "lhook",
+  "sting",
+  "lanim",
+  "c1",
+  "c2",
+  "c3",
+  "lwalk",
+  "e1",
+  "e2",
+  "quiz",
+  "lrecap",
+  "end"
+ ],
+ "hold": {
+  "lhook": 1.2,
+  "sting": 2.8,
+  "lanim": 1.2,
+  "c1": 1.8,
+  "c2": 1.8,
+  "c3": 1.8,
+  "lwalk": 1.4,
+  "e1": 1.4,
+  "e2": 1.4,
+  "quiz": 1.4,
+  "lrecap": 1.4,
+  "end": 6
+ },
+ "chapters": {
+  "en": {
+   "lhook": "Intro",
+   "lanim": "What happens when you call a function",
+   "c1": "Your first function",
+   "c2": "return: sending a result back",
+   "c3": "Default values and named arguments",
+   "lwalk": "Walkthrough",
+   "e1": "Common errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practise"
+  },
+  "hi": {
+   "lhook": "Intro",
+   "lanim": "मुख्य बात",
+   "c1": "आपका पहला function",
+   "c2": "return: नतीजा वापस भेजना",
+   "c3": "Default values और नाम वाले arguments",
+   "lwalk": "Walkthrough",
+   "e1": "आम errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  },
+  "kn": {
+   "lhook": "Intro",
+   "lanim": "ಮುಖ್ಯ ವಿಷಯ",
+   "c1": "ನಿಮ್ಮ ಮೊದಲ function",
+   "c2": "return: ಫಲಿತಾಂಶ ಹಿಂದೆ ಕಳಿಸುವುದು",
+   "c3": "Default values ಮತ್ತು ಹೆಸರಿನ arguments",
+   "lwalk": "Walkthrough",
+   "e1": "ಸಾಮಾನ್ಯ errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  }
+ },
+ "title": {
+  "en": "Functions",
+  "hi": "Functions",
+  "kn": "Functions"
+ },
+ "quiz": {
+  "en": {
+   "q": "What does a function give back if it has no return statement?",
+   "options": [
+    "0",
+    "An error",
+    "None"
+   ],
+   "answer": 2
+  },
+  "hi": {
+   "q": "return statement न हो तो function क्या वापस देता है?",
+   "options": [
+    "0",
+    "An error",
+    "None"
+   ],
+   "answer": 2
+  },
+  "kn": {
+   "q": "return statement ಇಲ್ಲದಿದ್ದರೆ function ಏನು ಹಿಂದೆ ಕೊಡುತ್ತೆ?",
+   "options": [
+    "0",
+    "An error",
+    "None"
+   ],
+   "answer": 2
+  }
+ },
+ "recap": {
+  "en": [
+   "A function is a named block of code. def defines it; it runs only when you call it with brackets, like label().",
+   "Parameters are the names in the def line; arguments are the values you pass in a call, matched in order or by name.",
+   "return sends a result back to the caller and ends the function; a function without return gives back None.",
+   "A parameter can have a default value, used when the call leaves it out."
+  ],
+  "hi": [
+   "Function code का नाम वाला block है। def उसे define करता है; वह तभी चलता है जब आप उसे brackets के साथ call करें, जैसे label()।",
+   "Parameters def line के नाम हैं; arguments call में दी गई values हैं, जो क्रम से या नाम से मिलती हैं।",
+   "return नतीजा call करने वाले को वापस भेजता है और function खत्म करता है; बिना return का function None देता है।",
+   "Parameter की default value हो सकती है, जो call में न दी जाए तो use होती है।"
+  ],
+  "kn": [
+   "Function ಹೆಸರಿರುವ code block. def ಅದನ್ನು define ಮಾಡುತ್ತೆ; brackets ಜೊತೆ call ಮಾಡಿದಾಗ ಮಾತ್ರ run ಆಗುತ್ತೆ, ಉದಾ. label().",
+   "Parameters def line ನ ಹೆಸರುಗಳು; arguments call ನಲ್ಲಿ ಕೊಡುವ values, ಕ್ರಮವಾಗಿ ಅಥವಾ ಹೆಸರಿನಿಂದ ಹೊಂದುತ್ತವೆ.",
+   "return ಫಲಿತಾಂಶವನ್ನು call ಮಾಡಿದವರಿಗೆ ಹಿಂದೆ ಕಳಿಸಿ function ಮುಗಿಸುತ್ತೆ; return ಇಲ್ಲದ function None ಕೊಡುತ್ತೆ.",
+   "Parameter ಗೆ default value ಇರಬಹುದು, call ನಲ್ಲಿ ಕೊಡದಿದ್ದಾಗ ಅದು ಬಳಕೆಯಾಗುತ್ತೆ."
+  ]
+ },
+ "next": {
+  "en": {
+   "label": "Next: Lesson 2.6",
+   "title": "Project: Dosage and BMI calculators",
+   "desc": "Practise this lesson with instant feedback, in your language."
+  },
+  "hi": {
+   "label": "आगे: Lesson 2.6",
+   "title": "Project: Dosage और BMI calculators",
+   "desc": "इस lesson की practice कीजिए, तुरंत feedback के साथ, अपनी भाषा में।"
+  },
+  "kn": {
+   "label": "ಮುಂದೆ: Lesson 2.6",
+   "title": "Project: Dosage ಮತ್ತು BMI calculators",
+   "desc": "ಈ lesson ಅನ್ನು ತಕ್ಷಣದ feedback ಜೊತೆ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ practice ಮಾಡಿ."
+  }
+ }
+}

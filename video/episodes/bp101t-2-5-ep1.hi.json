@@ -1,0 +1,499 @@
+{
+ "course": "bp101t",
+ "lesson": "2-5",
+ "episode": 1,
+ "lang": "hi",
+ "engine": "sarvam",
+ "speaker": "ritu_hi_conversation",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "एक ही program में दस बार milligram को gram में बदलना। एक बार लिखिए, नाम दीजिए, और हर जगह use कीजिए।",
+   "tts": "एक ही program में दस बार milligram को gram में बदलना। एक बार लिखिए, नाम दीजिए, और हर जगह use कीजिए।",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "आज: functions, def, parameters और return के साथ।",
+   "tts": "आज: functions, def, parameters और return के साथ।",
+   "reuse": false
+  },
+  {
+   "id": "../anim-call-01",
+   "scene": "lanim",
+   "say": "def lines बस Python को एक नया शब्द सिखाती हैं, m g to g। अभी कुछ नहीं चलता।",
+   "tts": "def lines बस Python को एक नया शब्द सिखाती हैं, m g to g। अभी कुछ नहीं चलता।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-call-02",
+   "scene": "lanim",
+   "say": "आखिरी line function को पाँच सौ के साथ call करती है। Python function में कूदता है, और parameter m g को पाँच सौ मिलता है।",
+   "tts": "आखिरी line function को पाँच सौ के साथ call करती है। Python function में कूदता है, और parameter m g को पाँच सौ मिलता है।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-call-03",
+   "scene": "lanim",
+   "say": "Body grams निकालती है: zero दशमलव पाँच।",
+   "tts": "Body grams निकालती है: zero दशमलव पाँच।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-call-04",
+   "scene": "lanim",
+   "say": "return, zero दशमलव पाँच को वहाँ वापस ले जाता है जहाँ function call हुआ था।",
+   "tts": "return, zero दशमलव पाँच को वहाँ वापस ले जाता है जहाँ function call हुआ था।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-call-05",
+   "scene": "lanim",
+   "say": "Call, zero दशमलव पाँच बन जाता है, और print उसे दिखाता है।",
+   "tts": "Call, zero दशमलव पाँच बन जाता है, और print उसे दिखाता है।",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "def function बनाता है, और उसका block तभी चलता है जब आप उसे brackets के साथ call करें। हम label को दो बार call करते हैं, इसलिए line दो बार print होती है।",
+   "tts": "def function बनाता है, और उसका block तभी चलता है जब आप उसे brackets के साथ call करें। हम label को दो बार call करते हैं, इसलिए line दो बार print होती है।",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "return result को call करने वाले तक वापस भेजता है। पच्चीस सौ का mg_to_g, दो point पाँच लौटाता है, जिसे हम grams में रखकर print करते हैं।",
+   "tts": "return result को call करने वाले तक वापस भेजता है। पच्चीस सौ का mg_to_g, दो point पाँच लौटाता है, जिसे हम grams में रखकर print करते हैं।",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "Parameter की default value हो सकती है। उसे छोड़ दिया, तो पंद्रह milligram per kilo लगता है: तीन सौ। दस दिया, तो दो सौ।",
+   "tts": "Parameter की default value हो सकती है। उसे छोड़ दिया, तो पंद्रह milligram per kilo लगता है: तीन सौ। दस दिया, तो दो सौ।",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "यह program conversion को एक बार, function के रूप में लिखता है, और उसे दो बार use करता है।",
+   "tts": "यह program conversion को एक बार, function के रूप में लिखता है, और उसे दो बार use करता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "Comment बताता है कि function क्या करता है।",
+   "tts": "Comment बताता है कि function क्या करता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "def, m g to g नाम का function बनाता है, जिसका एक parameter है, m g। Python उसे याद रखता है, पर body अभी नहीं चलाता।",
+   "tts": "def, m g to g नाम का function बनाता है, जिसका एक parameter है, m g। Python उसे याद रखता है, पर body अभी नहीं चलाता।",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "यहाँ function को पाँच सौ के साथ call किया गया। Python function में कूदता है, और parameter m g को पाँच सौ मिलता है।",
+   "tts": "यहाँ function को पाँच सौ के साथ call किया गया। Python function में कूदता है, और parameter m g को पाँच सौ मिलता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "अंदर, grams है पाँच सौ भाग एक हज़ार: zero दशमलव पाँच।",
+   "tts": "अंदर, grams है पाँच सौ भाग एक हज़ार: zero दशमलव पाँच।",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "return, zero दशमलव पाँच को उस line पर वापस भेजता है जिसने function call किया।",
+   "tts": "return, zero दशमलव पाँच को उस line पर वापस भेजता है जिसने function call किया।",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "Line छह पर वापस, call की जगह उसका नतीजा आ जाता है, और print उसे दिखाता है।",
+   "tts": "Line छह पर वापस, call की जगह उसका नतीजा आ जाता है, और print उसे दिखाता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "वही function फिर call होता है, दो हज़ार पाँच सौ के साथ। इस बार वह दो दशमलव पाँच return करता है।",
+   "tts": "वही function फिर call होता है, दो हज़ार पाँच सौ के साथ। इस बार वह दो दशमलव पाँच return करता है।",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "Python ऊपर से नीचे पढ़ता है, इसलिए function को उसके def के बाद ही call कीजिए। पहले call किया, तो NameError।",
+   "tts": "Python ऊपर से नीचे पढ़ता है, इसलिए function को उसके def के बाद ही call कीजिए। पहले call किया, तो NameError।",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "और बिना default वाले हर parameter की value दीजिए। एक छोड़ा, तो Python TypeError देता है: ज़रूरी argument missing है।",
+   "tts": "और बिना default वाले हर parameter की value दीजिए। एक छोड़ा, तो Python TypeError देता है: ज़रूरी argument missing है।",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "return statement न हो तो function क्या वापस देता है?",
+   "tts": "return statement न हो तो function क्या वापस देता है?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "सही जवाब है C: None। return के बिना Python None वापस देता है।",
+   "tts": "सही जवाब है C: None। return के बिना Python None वापस देता है।",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "चलिए, एक बार दोहरा लेते हैं।",
+   "tts": "चलिए, एक बार दोहरा लेते हैं।",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "Function code का नाम वाला block है। def उसे define करता है; वह तभी चलता है जब आप उसे brackets के साथ call करें, जैसे label()।",
+   "tts": "Function code का नाम वाला block है। def उसे define करता है; वह तभी चलता है जब आप उसे brackets के साथ call करें, जैसे label()।",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Parameters def line के नाम हैं; arguments call में दी गई values हैं, जो क्रम से या नाम से मिलती हैं।",
+   "tts": "Parameters def line के नाम हैं; arguments call में दी गई values हैं, जो क्रम से या नाम से मिलती हैं।",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "return नतीजा call करने वाले को वापस भेजता है और function खत्म करता है; बिना return का function None देता है।",
+   "tts": "return नतीजा call करने वाले को वापस भेजता है और function खत्म करता है; बिना return का function None देता है।",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "Parameter की default value हो सकती है, जो call में न दी जाए तो use होती है।",
+   "tts": "Parameter की default value हो सकती है, जो call में न दी जाए तो use होती है।",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🧩",
+   "title": "एक बार लिखो, हर जगह use करो",
+   "learn": [
+    "def से function define करना, और उसे call करना",
+    "Parameters से function अलग-अलग values के साथ कैसे काम करता है",
+    "return नतीजा वापस कैसे भेजता है, और यह print जैसा क्यों नहीं"
+   ],
+   "label": "BP101T · Lesson 2.5",
+   "learnT": "इस video में"
+  },
+  "lanim": {
+   "title": "What happens when you call a function",
+   "actors": [
+    {
+     "id": "code",
+     "type": "card",
+     "title": "mg_to_g.py",
+     "icon": "⚖️",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "def mg_to_g(mg):",
+      "    grams = mg / 1000",
+      "    return grams",
+      "",
+      "print(mg_to_g(500), \"g\")"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 40,
+      "w": 420,
+      "h": 220
+     },
+     "mobile": {
+      "x": 16,
+      "y": 120,
+      "w": 328,
+      "h": 200
+     }
+    },
+    {
+     "id": "mg",
+     "type": "box",
+     "label": "mg",
+     "value": "500",
+     "color": "amber",
+     "desktop": {
+      "x": 510,
+      "y": 40,
+      "w": 250,
+      "h": 90
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 156,
+      "h": 96
+     }
+    },
+    {
+     "id": "grams",
+     "type": "box",
+     "label": "grams",
+     "value": "0.5",
+     "color": "emerald",
+     "desktop": {
+      "x": 510,
+      "y": 150,
+      "w": 250,
+      "h": 90
+     },
+     "mobile": {
+      "x": 188,
+      "y": 12,
+      "w": 156,
+      "h": 96
+     }
+    },
+    {
+     "id": "ret",
+     "type": "pill",
+     "text": "return 0.5 → back to the call",
+     "color": "emerald",
+     "desktop": {
+      "x": 480,
+      "y": 260,
+      "w": 300,
+      "h": 30
+     },
+     "mobile": {
+      "x": 30,
+      "y": 332,
+      "w": 300,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 310,
+      "w": 720,
+      "h": 120
+     },
+     "mobile": {
+      "x": 16,
+      "y": 380,
+      "w": 328,
+      "h": 130
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "code"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 4
+      },
+      {
+       "do": "show",
+       "target": "mg"
+      },
+      {
+       "do": "pulse",
+       "target": "mg"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 1
+      },
+      {
+       "do": "show",
+       "target": "grams"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 2
+      },
+      {
+       "do": "show",
+       "target": "ret"
+      },
+      {
+       "do": "pulse",
+       "target": "ret"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 4
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "0.5 g"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "आपका पहला function",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "def label():\n    print(\"Store below 25 °C\")\n\nlabel()\nlabel()",
+   "output": "Store below 25 °C\nStore below 25 °C",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "return: नतीजा वापस भेजना",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "def mg_to_g(mg):\n    return mg / 1000\n\ngrams = mg_to_g(2500)\nprint(grams)",
+   "output": "2.5",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "Default values और नाम वाले arguments",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "def child_dose(weight, mg_per_kg=15):\n    return weight * mg_per_kg\n\nprint(child_dose(20))\nprint(child_dose(20, 10))",
+   "output": "300\n200",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "mg_to_g.py",
+   "code": "# A function that converts mg to g\ndef mg_to_g(mg):\n    grams = mg / 1000\n    return grams\n\nprint(mg_to_g(500), \"g\")\nprint(mg_to_g(2500), \"g\")",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {
+      "mg": "500"
+     },
+     "output": null
+    },
+    {
+     "line": 3,
+     "vars": {
+      "grams": "0.5"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {},
+     "output": "0.5 g"
+    },
+    {
+     "line": 7,
+     "vars": {
+      "mg": "2500",
+      "grams": "2.5"
+     },
+     "output": "2.5 g"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "Define करने से पहले function call करना",
+   "code": "print(mg_to_g(500))\n\ndef mg_to_g(mg):\n    return mg / 1000",
+   "errorLine": 1,
+   "output": "NameError: name 'mg_to_g' is not defined"
+  },
+  "e2": {
+   "title": "एक argument छोड़ देना",
+   "code": "def child_dose(weight, mg_per_kg):\n    return weight * mg_per_kg\n\nprint(child_dose(20))",
+   "errorLine": 4,
+   "output": "TypeError: child_dose() missing 1 required positional argument: 'mg_per_kg'"
+  },
+  "lrecap": {
+   "items": [
+    "Function code का नाम वाला block है। def उसे define करता है; वह तभी चलता है जब आप उसे brackets के साथ call करें, जैसे label()।",
+    "Parameters def line के नाम हैं; arguments call में दी गई values हैं, जो क्रम से या नाम से मिलती हैं।",
+    "return नतीजा call करने वाले को वापस भेजता है और function खत्म करता है; बिना return का function None देता है।",
+    "Parameter की default value हो सकती है, जो call में न दी जाए तो use होती है।"
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

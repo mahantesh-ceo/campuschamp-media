@@ -1,0 +1,575 @@
+{
+ "course": "bp101t",
+ "lesson": "2-4",
+ "episode": 1,
+ "lang": "kn",
+ "engine": "sarvam",
+ "speaker": "chaitra_kn_conversation",
+ "voiceName": "Chaitra",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "ಒಂದು ಔಷಧ ಪ್ರತಿ ನಾಲ್ಕು ಗಂಟೆಗೆ ಅರ್ಧ ಆಗುತ್ತೆ. ಕಾಲು ಭಾಗ ಮಾತ್ರ ಉಳಿಯಲು ಎಷ್ಟು ಸಮಯ? ಎಷ್ಟು rounds ಬೇಕು ಅಂತ ಮೊದಲೇ ಗೊತ್ತಿಲ್ಲ, ಅದೇ ವಿಷಯ.",
+   "tts": "ಒಂದು ಔಷಧ ಪ್ರತಿ ನಾಲ್ಕು ಗಂಟೆಗೆ ಅರ್ಧ ಆಗುತ್ತೆ. ಕಾಲು ಭಾಗ ಮಾತ್ರ ಉಳಿಯಲು ಎಷ್ಟು ಸಮಯ? ಎಷ್ಟು rounds ಬೇಕು ಅಂತ ಮೊದಲೇ ಗೊತ್ತಿಲ್ಲ, ಅದೇ ವಿಷಯ.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "ಇವತ್ತು: while loop, ಮತ್ತು break, continue ಇಂದ loop ಅನ್ನು control ಮಾಡುವುದು.",
+   "tts": "ಇವತ್ತು: while loop, ಮತ್ತು break, continue ಇಂದ loop ಅನ್ನು control ಮಾಡುವುದು.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-halflife-01",
+   "scene": "lanim",
+   "say": "ನೂರು milligram, zero ಗಂಟೆಗೆ. while line ಕೇಳುತ್ತೆ: ಇದು ಹತ್ತಕ್ಕಿಂತ ಜಾಸ್ತಿ ಇದೆಯಾ? ಹೌದು.",
+   "tts": "ನೂರು milligram, zero ಗಂಟೆಗೆ. while line ಕೇಳುತ್ತೆ: ಇದು ಹತ್ತಕ್ಕಿಂತ ಜಾಸ್ತಿ ಇದೆಯಾ? ಹೌದು.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-halflife-02",
+   "scene": "lanim",
+   "say": "ಅರ್ಧ ಹೊರಹೋಗುತ್ತೆ, ನಾಲ್ಕು ಗಂಟೆ ಕಳೆಯುತ್ತೆ. ಐವತ್ತು milligram.",
+   "tts": "ಅರ್ಧ ಹೊರಹೋಗುತ್ತೆ, ನಾಲ್ಕು ಗಂಟೆ ಕಳೆಯುತ್ತೆ. ಐವತ್ತು milligram.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-halflife-03",
+   "scene": "lanim",
+   "say": "ಇನ್ನೂ ಹತ್ತಕ್ಕಿಂತ ಜಾಸ್ತಿ, ಅದಕ್ಕೇ ಸುತ್ತುತ್ತಲೇ ಇರುತ್ತೆ: ಇಪ್ಪತ್ತೈದು, ಆಮೇಲೆ ಹನ್ನೆರಡು ಪಾಯಿಂಟ್ ಐದು.",
+   "tts": "ಇನ್ನೂ ಹತ್ತಕ್ಕಿಂತ ಜಾಸ್ತಿ, ಅದಕ್ಕೇ ಸುತ್ತುತ್ತಲೇ ಇರುತ್ತೆ: ಇಪ್ಪತ್ತೈದು, ಆಮೇಲೆ ಹನ್ನೆರಡು ಪಾಯಿಂಟ್ ಐದು.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-halflife-04",
+   "scene": "lanim",
+   "say": "ಇನ್ನೊಂದು ಸಲ ಅರ್ಧ: ಆರು ಪಾಯಿಂಟ್ ಎರಡು ಐದು, ಹದಿನಾರು ಗಂಟೆಗೆ. ಈಗ condition False.",
+   "tts": "ಇನ್ನೊಂದು ಸಲ ಅರ್ಧ: ಆರು ಪಾಯಿಂಟ್ ಎರಡು ಐದು, ಹದಿನಾರು ಗಂಟೆಗೆ. ಈಗ condition False.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-halflife-05",
+   "scene": "lanim",
+   "say": "Loop ತಾನಾಗಿ ನಿಲ್ಲುತ್ತೆ, ಉತ್ತರ print ಆಗುತ್ತೆ: ಹದಿನಾರು ಗಂಟೆ.",
+   "tts": "Loop ತಾನಾಗಿ ನಿಲ್ಲುತ್ತೆ, ಉತ್ತರ print ಆಗುತ್ತೆ: ಹದಿನಾರು ಗಂಟೆ.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "while, condition True ಇರುವವರೆಗೆ ಪುನರಾವರ್ತಿಸುತ್ತೆ. ನೂರು ಅರ್ಧ ಆಗಿ ಐವತ್ತು, ಆಮೇಲೆ ಇಪ್ಪತ್ತೈದು, ಇಪ್ಪತ್ತೈದು ಇಪ್ಪತ್ತೈದಕ್ಕಿಂತ ಹೆಚ್ಚಲ್ಲ, ಅದಕ್ಕೇ loop ನಿಲ್ಲುತ್ತೆ: ಎಂಟು ಗಂಟೆ.",
+   "tts": "while, condition True ಇರುವವರೆಗೆ ಪುನರಾವರ್ತಿಸುತ್ತೆ. ನೂರು ಅರ್ಧ ಆಗಿ ಐವತ್ತು, ಆಮೇಲೆ ಇಪ್ಪತ್ತೈದು, ಇಪ್ಪತ್ತೈದು ಇಪ್ಪತ್ತೈದಕ್ಕಿಂತ ಹೆಚ್ಚಲ್ಲ, ಅದಕ್ಕೇ loop ನಿಲ್ಲುತ್ತೆ: ಎಂಟು ಗಂಟೆ.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "break ತಕ್ಷಣ loop ಇಂದ ಹೊರಗೆ ಬರುತ್ತೆ. ಎರಡನೇ batch expire ಆಗಿದೆ, ಅದಕ್ಕೇ loop ಅಲ್ಲೇ ನಿಲ್ಲುತ್ತೆ, ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೆಂಟು check ಆಗೋದೇ ಇಲ್ಲ.",
+   "tts": "break ತಕ್ಷಣ loop ಇಂದ ಹೊರಗೆ ಬರುತ್ತೆ. ಎರಡನೇ batch expire ಆಗಿದೆ, ಅದಕ್ಕೇ loop ಅಲ್ಲೇ ನಿಲ್ಲುತ್ತೆ, ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೆಂಟು check ಆಗೋದೇ ಇಲ್ಲ.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "continue ಒಂದು round ನ ಉಳಿದ ಭಾಗ ಬಿಟ್ಟು ಮುಂದಿನ round ಗೆ ಹೋಗುತ್ತೆ. ಸೊನ್ನೆ reading ಬಿಟ್ಟುಹೋಗುತ್ತೆ, ಉಳಿದ ಎರಡು print ಆಗುತ್ತವೆ.",
+   "tts": "continue ಒಂದು round ನ ಉಳಿದ ಭಾಗ ಬಿಟ್ಟು ಮುಂದಿನ round ಗೆ ಹೋಗುತ್ತೆ. ಸೊನ್ನೆ reading ಬಿಟ್ಟುಹೋಗುತ್ತೆ, ಉಳಿದ ಎರಡು print ಆಗುತ್ತವೆ.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "ಈ program ಒಂದು condition False ಆಗುವವರೆಗೆ ಪುನರಾವರ್ತಿಸುತ್ತೆ. ಎಷ್ಟು ಸುತ್ತು ಬೇಕು ಅಂತ ಮುಂಚೆಯೇ ಗೊತ್ತಿಲ್ಲ.",
+   "tts": "ಈ program ಒಂದು condition False ಆಗುವವರೆಗೆ ಪುನರಾವರ್ತಿಸುತ್ತೆ. ಎಷ್ಟು ಸುತ್ತು ಬೇಕು ಅಂತ ಮುಂಚೆಯೇ ಗೊತ್ತಿಲ್ಲ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "Comment ಪ್ರಶ್ನೆಯನ್ನು ಹೇಳುತ್ತೆ.",
+   "tts": "Comment ಪ್ರಶ್ನೆಯನ್ನು ಹೇಳುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "amount ನೂರು milligram ಇಂದ ಶುರುವಾಗುತ್ತೆ.",
+   "tts": "amount ನೂರು milligram ಇಂದ ಶುರುವಾಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "hours zero ಇಂದ ಶುರುವಾಗುತ್ತೆ.",
+   "tts": "hours zero ಇಂದ ಶುರುವಾಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "while check ಮಾಡುತ್ತೆ: amount ಹತ್ತಕ್ಕಿಂತ ಜಾಸ್ತಿ ಇದೆಯಾ? ನೂರು ಇದೆ, ಅದಕ್ಕೇ Python block ಒಳಗೆ ಹೋಗುತ್ತೆ.",
+   "tts": "while check ಮಾಡುತ್ತೆ: amount ಹತ್ತಕ್ಕಿಂತ ಜಾಸ್ತಿ ಇದೆಯಾ? ನೂರು ಇದೆ, ಅದಕ್ಕೇ Python block ಒಳಗೆ ಹೋಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "Amount ಅರ್ಧ ಆಗಿ ಐವತ್ತು ಆಗುತ್ತೆ.",
+   "tts": "Amount ಅರ್ಧ ಆಗಿ ಐವತ್ತು ಆಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "ನಾಲ್ಕು ಗಂಟೆ ಕಳೆಯಿತು.",
+   "tts": "ನಾಲ್ಕು ಗಂಟೆ ಕಳೆಯಿತು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "ಮತ್ತೆ while line ಗೆ. ಐವತ್ತು ಇನ್ನೂ ಹತ್ತಕ್ಕಿಂತ ಜಾಸ್ತಿ, ಅದಕ್ಕೇ ಮತ್ತೆ ಸುತ್ತುತ್ತೆ: ಇಪ್ಪತ್ತೈದು, ಆಮೇಲೆ ಹನ್ನೆರಡು ಪಾಯಿಂಟ್ ಐದು. Hours ಹನ್ನೆರಡಕ್ಕೆ ಬೆಳೆಯುತ್ತೆ.",
+   "tts": "ಮತ್ತೆ while line ಗೆ. ಐವತ್ತು ಇನ್ನೂ ಹತ್ತಕ್ಕಿಂತ ಜಾಸ್ತಿ, ಅದಕ್ಕೇ ಮತ್ತೆ ಸುತ್ತುತ್ತೆ: ಇಪ್ಪತ್ತೈದು, ಆಮೇಲೆ ಹನ್ನೆರಡು ಪಾಯಿಂಟ್ ಐದು. Hours ಹನ್ನೆರಡಕ್ಕೆ ಬೆಳೆಯುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "ಹನ್ನೆರಡು ಪಾಯಿಂಟ್ ಐದು ಇನ್ನೂ ಹತ್ತಕ್ಕಿಂತ ಜಾಸ್ತಿ, ಅದಕ್ಕೇ ಇನ್ನೊಂದು ಸುತ್ತು: ಆರು ಪಾಯಿಂಟ್ ಎರಡು ಐದು milligram, ಹದಿನಾರು ಗಂಟೆಗೆ.",
+   "tts": "ಹನ್ನೆರಡು ಪಾಯಿಂಟ್ ಐದು ಇನ್ನೂ ಹತ್ತಕ್ಕಿಂತ ಜಾಸ್ತಿ, ಅದಕ್ಕೇ ಇನ್ನೊಂದು ಸುತ್ತು: ಆರು ಪಾಯಿಂಟ್ ಎರಡು ಐದು milligram, ಹದಿನಾರು ಗಂಟೆಗೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "ಈಗ: ಆರು ಪಾಯಿಂಟ್ ಎರಡು ಐದು, ಹತ್ತಕ್ಕಿಂತ ಜಾಸ್ತಿ ಇದೆಯಾ? ಇಲ್ಲ. Condition False, ಅದಕ್ಕೇ loop ಮುಗಿಯುತ್ತೆ.",
+   "tts": "ಈಗ: ಆರು ಪಾಯಿಂಟ್ ಎರಡು ಐದು, ಹತ್ತಕ್ಕಿಂತ ಜಾಸ್ತಿ ಇದೆಯಾ? ಇಲ್ಲ. Condition False, ಅದಕ್ಕೇ loop ಮುಗಿಯುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "print ಗಂಟೆಗಳನ್ನು ತೋರಿಸುತ್ತೆ.",
+   "tts": "print ಗಂಟೆಗಳನ್ನು ತೋರಿಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-12",
+   "scene": "lwalk",
+   "say": "ಮತ್ತು ಉಳಿದ amount ಅನ್ನು.",
+   "tts": "ಮತ್ತು ಉಳಿದ amount ಅನ್ನು.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "while loop ನಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿ counter ಇರುತ್ತೆ. ಅದಕ್ಕೆ value ಕೊಡದೆ ಬಳಸಿದರೆ, Python NameError ಕೊಟ್ಟು ನಿಲ್ಲುತ್ತೆ.",
+   "tts": "while loop ನಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿ counter ಇರುತ್ತೆ. ಅದಕ್ಕೆ value ಕೊಡದೆ ಬಳಸಿದರೆ, Python NameError ಕೊಟ್ಟು ನಿಲ್ಲುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "ಮತ್ತು break loop ಒಳಗೆ ಮಾತ್ರ ಕೆಲಸ ಮಾಡುತ್ತೆ. ಸಾಮಾನ್ಯ if ನಲ್ಲಿಟ್ಟರೆ SyntaxError ಬರುತ್ತೆ: break outside loop.",
+   "tts": "ಮತ್ತು break loop ಒಳಗೆ ಮಾತ್ರ ಕೆಲಸ ಮಾಡುತ್ತೆ. ಸಾಮಾನ್ಯ if ನಲ್ಲಿಟ್ಟರೆ SyntaxError ಬರುತ್ತೆ: break outside loop.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "break ಏನು ಮಾಡುತ್ತೆ?",
+   "tts": "break ಏನು ಮಾಡುತ್ತೆ?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "ಸರಿಯಾದ ಉತ್ತರ A: Ends the loop immediately. break ನೇರವಾಗಿ loop ಇಂದ ಹೊರಗೆ ಜಿಗಿಯುತ್ತೆ; loop ನಂತರದ line ಮುಂದೆ run ಆಗುತ್ತೆ.",
+   "tts": "ಸರಿಯಾದ ಉತ್ತರ A: Ends the loop immediately. break ನೇರವಾಗಿ loop ಇಂದ ಹೊರಗೆ ಜಿಗಿಯುತ್ತೆ; loop ನಂತರದ line ಮುಂದೆ run ಆಗುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "tts": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "while loop condition True ಆಗಿರುವ ವರೆಗೆ ತನ್ನ block ಪುನರಾವರ್ತಿಸುತ್ತೆ, ಪ್ರತಿ ಸುತ್ತಿಗೆ ಮುಂಚೆ check ಮಾಡುತ್ತಾ.",
+   "tts": "while loop condition True ಆಗಿರುವ ವರೆಗೆ ತನ್ನ block ಪುನರಾವರ್ತಿಸುತ್ತೆ, ಪ್ರತಿ ಸುತ್ತಿಗೆ ಮುಂಚೆ check ಮಾಡುತ್ತಾ.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Values ಅಥವಾ ಎಣಿಕೆ ಗೊತ್ತಿದ್ದರೆ for; ಏನಾದರೂ ಆಗುವವರೆಗೆ ಪುನರಾವರ್ತಿಸಬೇಕಾದರೆ while.",
+   "tts": "Values ಅಥವಾ ಎಣಿಕೆ ಗೊತ್ತಿದ್ದರೆ for; ಏನಾದರೂ ಆಗುವವರೆಗೆ ಪುನರಾವರ್ತಿಸಬೇಕಾದರೆ while.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "while loop ಒಳಗೆ ಏನಾದರೂ condition ಬದಲಾಯಿಸಬೇಕು; ಇಲ್ಲದಿದ್ದರೆ infinite loop ಆಗುತ್ತೆ.",
+   "tts": "while loop ಒಳಗೆ ಏನಾದರೂ condition ಬದಲಾಯಿಸಬೇಕು; ಇಲ್ಲದಿದ್ದರೆ infinite loop ಆಗುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "break loop ಅನ್ನು ತಕ್ಷಣ ಬಿಡುತ್ತೆ; while True ಮತ್ತು break ಸರಿಯಾದ ಉತ್ತರ ಬರುವವರೆಗೆ ಕೇಳುತ್ತಲೇ ಇರುತ್ತವೆ.",
+   "tts": "break loop ಅನ್ನು ತಕ್ಷಣ ಬಿಡುತ್ತೆ; while True ಮತ್ತು break ಸರಿಯಾದ ಉತ್ತರ ಬರುವವರೆಗೆ ಕೇಳುತ್ತಲೇ ಇರುತ್ತವೆ.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "⏳",
+   "title": "ಔಷಧ ಯಾವಾಗ ಖಾಲಿ ಆಗುತ್ತೆ?",
+   "learn": [
+    "Condition True ಆಗಿರುವವರೆಗೆ while loop ಹೇಗೆ ಪುನರಾವರ್ತಿಸುತ್ತೆ",
+    "ಯಾವಾಗ while ಮತ್ತು ಯಾವಾಗ for ಬಳಸಬೇಕು",
+    "Loop ಮುಗಿಯುವುದನ್ನು ಹೇಗೆ ಖಚಿತಪಡಿಸುವುದು, ಮತ್ತು infinite loop ಅಂದರೆ ಏನು"
+   ],
+   "label": "BP101T · Lesson 2.4",
+   "learnT": "ಈ video ದಲ್ಲಿ"
+  },
+  "lanim": {
+   "title": "Halving until the condition is False",
+   "actors": [
+    {
+     "id": "code",
+     "type": "card",
+     "title": "half_life.py",
+     "icon": "⏳",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "while amount > 10:",
+      "    amount = amount / 2",
+      "    hours += 4",
+      "print(\"Hours:\", hours)"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 40,
+      "w": 420,
+      "h": 190
+     },
+     "mobile": {
+      "x": 16,
+      "y": 120,
+      "w": 328,
+      "h": 180
+     }
+    },
+    {
+     "id": "amount",
+     "type": "box",
+     "label": "amount (mg)",
+     "value": "100",
+     "color": "amber",
+     "desktop": {
+      "x": 510,
+      "y": 40,
+      "w": 250,
+      "h": 90
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 156,
+      "h": 96
+     }
+    },
+    {
+     "id": "hours",
+     "type": "box",
+     "label": "hours",
+     "value": "0",
+     "color": "emerald",
+     "desktop": {
+      "x": 510,
+      "y": 150,
+      "w": 250,
+      "h": 90
+     },
+     "mobile": {
+      "x": 188,
+      "y": 12,
+      "w": 156,
+      "h": 96
+     }
+    },
+    {
+     "id": "cond",
+     "type": "pill",
+     "text": "6.25 > 10 → False: stop",
+     "color": "rose",
+     "desktop": {
+      "x": 480,
+      "y": 260,
+      "w": 300,
+      "h": 30
+     },
+     "mobile": {
+      "x": 30,
+      "y": 312,
+      "w": 300,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 310,
+      "w": 720,
+      "h": 120
+     },
+     "mobile": {
+      "x": 16,
+      "y": 360,
+      "w": 328,
+      "h": 150
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "amount"
+      },
+      {
+       "do": "show",
+       "target": "hours"
+      },
+      {
+       "do": "show",
+       "target": "code"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 1
+      },
+      {
+       "do": "setValue",
+       "target": "amount",
+       "value": "50.0"
+      },
+      {
+       "do": "setValue",
+       "target": "hours",
+       "value": "4"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 0
+      },
+      {
+       "do": "setValue",
+       "target": "amount",
+       "value": "12.5"
+      },
+      {
+       "do": "setValue",
+       "target": "hours",
+       "value": "12"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "setValue",
+       "target": "amount",
+       "value": "6.25"
+      },
+      {
+       "do": "setValue",
+       "target": "hours",
+       "value": "16"
+      },
+      {
+       "do": "show",
+       "target": "cond"
+      },
+      {
+       "do": "pulse",
+       "target": "cond"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 3
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Hours: 16"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Condition True ಆಗಿರುವವರೆಗೆ ಪುನರಾವರ್ತಿಸಿ",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "amount = 100\nhours = 0\nwhile amount > 25:\n    amount = amount / 2\n    hours += 4\nprint(hours, \"hours\")",
+   "output": "8 hours",
+   "file": "example.py",
+   "callout": "Condition True ಆಗಿರುವವರೆಗೆ ತನ್ನ block ಪುನರಾವರ್ತಿಸುವ loop. ಪ್ರತಿ ಸುತ್ತಿಗೆ ಮುಂಚೆ condition check ಆಗುತ್ತೆ."
+  },
+  "c2": {
+   "heading": "break: loop ಈಗಲೇ ನಿಲ್ಲಿಸಿ",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "for year in [2027, 2024, 2028]:\n    if year < 2025:\n        print(\"Expired batch found\")\n        break\n    print(year, \"OK\")",
+   "output": "2027 OK\nExpired batch found",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "continue: ಮುಂದಿನ ಸುತ್ತಿಗೆ ಹೋಗಿ",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "for t in [37.2, 0, 38.5]:\n    if t == 0:\n        continue\n    print(t)",
+   "output": "37.2\n38.5",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "half_life.py",
+   "code": "# How long until the drug falls below 10 mg?\namount = 100\nhours = 0\nwhile amount > 10:\n    amount = amount / 2\n    hours += 4\nprint(\"Hours:\", hours)\nprint(\"Left:\", amount, \"mg\")",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {
+      "amount": "100"
+     },
+     "output": null
+    },
+    {
+     "line": 3,
+     "vars": {
+      "hours": "0"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {
+      "amount": "50.0"
+     },
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {
+      "hours": "4"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {
+      "amount": "12.5",
+      "hours": "12"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {
+      "amount": "6.25",
+      "hours": "16"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 7,
+     "vars": {},
+     "output": "Hours: 16"
+    },
+    {
+     "line": 8,
+     "vars": {},
+     "output": "Left: 6.25 mg"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "Value ಕೊಡುವ ಮುಂಚೆ variable ಬಳಸುವುದು",
+   "code": "while doses_given < 3:\n    print(\"Dose\")\n    doses_given += 1",
+   "errorLine": 1,
+   "output": "NameError: name 'doses_given' is not defined"
+  },
+  "e2": {
+   "title": "Loop ಹೊರಗೆ break",
+   "code": "dose = 1200\nif dose > 1000:\n    break",
+   "errorLine": 3,
+   "output": "SyntaxError: 'break' outside loop"
+  },
+  "lrecap": {
+   "items": [
+    "while loop condition True ಆಗಿರುವ ವರೆಗೆ ತನ್ನ block ಪುನರಾವರ್ತಿಸುತ್ತೆ, ಪ್ರತಿ ಸುತ್ತಿಗೆ ಮುಂಚೆ check ಮಾಡುತ್ತಾ.",
+    "Values ಅಥವಾ ಎಣಿಕೆ ಗೊತ್ತಿದ್ದರೆ for; ಏನಾದರೂ ಆಗುವವರೆಗೆ ಪುನರಾವರ್ತಿಸಬೇಕಾದರೆ while.",
+    "while loop ಒಳಗೆ ಏನಾದರೂ condition ಬದಲಾಯಿಸಬೇಕು; ಇಲ್ಲದಿದ್ದರೆ infinite loop ಆಗುತ್ತೆ.",
+    "break loop ಅನ್ನು ತಕ್ಷಣ ಬಿಡುತ್ತೆ; while True ಮತ್ತು break ಸರಿಯಾದ ಉತ್ತರ ಬರುವವರೆಗೆ ಕೇಳುತ್ತಲೇ ಇರುತ್ತವೆ."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

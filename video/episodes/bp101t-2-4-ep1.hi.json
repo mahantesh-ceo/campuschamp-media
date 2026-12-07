@@ -1,0 +1,575 @@
+{
+ "course": "bp101t",
+ "lesson": "2-4",
+ "episode": 1,
+ "lang": "hi",
+ "engine": "sarvam",
+ "speaker": "ritu_hi_conversation",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "एक दवा हर चार घंटे में आधी हो जाती है। सिर्फ चौथाई बचने में कितना समय लगेगा? कितने rounds लगेंगे, ये पहले से पता नहीं, और यही बात है।",
+   "tts": "एक दवा हर चार घंटे में आधी हो जाती है। सिर्फ चौथाई बचने में कितना समय लगेगा? कितने rounds लगेंगे, ये पहले से पता नहीं, और यही बात है।",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "आज: while loop, और break और continue से loop को control करना।",
+   "tts": "आज: while loop, और break और continue से loop को control करना।",
+   "reuse": false
+  },
+  {
+   "id": "../anim-halflife-01",
+   "scene": "lanim",
+   "say": "सौ milligram, zero घंटे पर। while line पूछती है: क्या यह दस से ज़्यादा है? हाँ।",
+   "tts": "सौ milligram, zero घंटे पर। while line पूछती है: क्या यह दस से ज़्यादा है? हाँ।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-halflife-02",
+   "scene": "lanim",
+   "say": "आधा हिस्सा निकल जाता है, और चार घंटे बीतते हैं। पचास milligram।",
+   "tts": "आधा हिस्सा निकल जाता है, और चार घंटे बीतते हैं। पचास milligram।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-halflife-03",
+   "scene": "lanim",
+   "say": "अब भी दस से ज़्यादा, इसलिए यह घूमता रहता है: पच्चीस, फिर बारह दशमलव पाँच।",
+   "tts": "अब भी दस से ज़्यादा, इसलिए यह घूमता रहता है: पच्चीस, फिर बारह दशमलव पाँच।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-halflife-04",
+   "scene": "lanim",
+   "say": "एक बार और आधा: छह दशमलव दो पाँच, सोलह घंटे पर। अब condition False है।",
+   "tts": "एक बार और आधा: छह दशमलव दो पाँच, सोलह घंटे पर। अब condition False है।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-halflife-05",
+   "scene": "lanim",
+   "say": "Loop अपने-आप रुकता है, और जवाब print होता है: सोलह घंटे।",
+   "tts": "Loop अपने-आप रुकता है, और जवाब print होता है: सोलह घंटे।",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "while तब तक दोहराता है जब तक condition True है। सौ आधा होकर पचास, फिर पच्चीस, और पच्चीस, पच्चीस से ज़्यादा नहीं, इसलिए loop रुकता है: आठ घंटे।",
+   "tts": "while तब तक दोहराता है जब तक condition True है। सौ आधा होकर पचास, फिर पच्चीस, और पच्चीस, पच्चीस से ज़्यादा नहीं, इसलिए loop रुकता है: आठ घंटे।",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "break loop से तुरंत बाहर निकलता है। दूसरा batch expire हो चुका है, इसलिए loop वहीं रुकता है, और दो हज़ार अट्ठाईस check ही नहीं होता।",
+   "tts": "break loop से तुरंत बाहर निकलता है। दूसरा batch expire हो चुका है, इसलिए loop वहीं रुकता है, और दो हज़ार अट्ठाईस check ही नहीं होता।",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "continue एक round का बाकी हिस्सा छोड़कर अगले round पर जाता है। शून्य वाली reading छूट जाती है, और बाकी दो print होती हैं।",
+   "tts": "continue एक round का बाकी हिस्सा छोड़कर अगले round पर जाता है। शून्य वाली reading छूट जाती है, और बाकी दो print होती हैं।",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "यह program तब तक दोहराता है जब तक कोई condition False न हो जाए। हमें पहले से नहीं पता कि कितने rounds लगेंगे।",
+   "tts": "यह program तब तक दोहराता है जब तक कोई condition False न हो जाए। हमें पहले से नहीं पता कि कितने rounds लगेंगे।",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "Comment सवाल बताता है।",
+   "tts": "Comment सवाल बताता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "amount सौ milligram से शुरू होता है।",
+   "tts": "amount सौ milligram से शुरू होता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "hours zero से शुरू होता है।",
+   "tts": "hours zero से शुरू होता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "while जाँचता है: क्या amount दस से ज़्यादा है? सौ है, इसलिए Python block में जाता है।",
+   "tts": "while जाँचता है: क्या amount दस से ज़्यादा है? सौ है, इसलिए Python block में जाता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "Amount आधा होकर पचास हो जाता है।",
+   "tts": "Amount आधा होकर पचास हो जाता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "चार घंटे बीत गए।",
+   "tts": "चार घंटे बीत गए।",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "वापस while line पर। पचास अब भी दस से ज़्यादा है, इसलिए फिर घूमता है: पच्चीस, फिर बारह दशमलव पाँच। Hours बढ़कर बारह।",
+   "tts": "वापस while line पर। पचास अब भी दस से ज़्यादा है, इसलिए फिर घूमता है: पच्चीस, फिर बारह दशमलव पाँच। Hours बढ़कर बारह।",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "बारह दशमलव पाँच अब भी दस से ज़्यादा है, इसलिए एक round और: छह दशमलव दो पाँच milligram, सोलह घंटे पर।",
+   "tts": "बारह दशमलव पाँच अब भी दस से ज़्यादा है, इसलिए एक round और: छह दशमलव दो पाँच milligram, सोलह घंटे पर।",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "अब: क्या छह दशमलव दो पाँच, दस से ज़्यादा है? नहीं। Condition False है, इसलिए loop खत्म।",
+   "tts": "अब: क्या छह दशमलव दो पाँच, दस से ज़्यादा है? नहीं। Condition False है, इसलिए loop खत्म।",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "print घंटे दिखाता है।",
+   "tts": "print घंटे दिखाता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-12",
+   "scene": "lwalk",
+   "say": "और जितना amount बचा है।",
+   "tts": "और जितना amount बचा है।",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "while loop में अक्सर counter होता है। उसे value दिए बिना use किया, तो Python NameError पर रुक जाता है।",
+   "tts": "while loop में अक्सर counter होता है। उसे value दिए बिना use किया, तो Python NameError पर रुक जाता है।",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "और break सिर्फ loop के अंदर काम करता है। सादे if में रखा, तो SyntaxError आता है: break outside loop।",
+   "tts": "और break सिर्फ loop के अंदर काम करता है। सादे if में रखा, तो SyntaxError आता है: break outside loop।",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "break क्या करता है?",
+   "tts": "break क्या करता है?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "सही जवाब है A: Ends the loop immediately। break सीधा loop से बाहर कूदता है; loop के बाद वाली line आगे चलती है।",
+   "tts": "सही जवाब है A: Ends the loop immediately। break सीधा loop से बाहर कूदता है; loop के बाद वाली line आगे चलती है।",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "चलिए, एक बार दोहरा लेते हैं।",
+   "tts": "चलिए, एक बार दोहरा लेते हैं।",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "while loop अपना block तब तक दोहराता है जब तक condition True है, हर round से पहले जाँचते हुए।",
+   "tts": "while loop अपना block तब तक दोहराता है जब तक condition True है, हर round से पहले जाँचते हुए।",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Values या गिनती पता हो तो for; कुछ होने तक दोहराना हो तो while।",
+   "tts": "Values या गिनती पता हो तो for; कुछ होने तक दोहराना हो तो while।",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "while loop के अंदर कुछ condition बदलना चाहिए; वरना infinite loop बनता है।",
+   "tts": "while loop के अंदर कुछ condition बदलना चाहिए; वरना infinite loop बनता है।",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "break loop तुरंत छोड़ देता है; while True और break सही जवाब मिलने तक पूछते रहते हैं।",
+   "tts": "break loop तुरंत छोड़ देता है; while True और break सही जवाब मिलने तक पूछते रहते हैं।",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "⏳",
+   "title": "दवा कब तक खत्म होगी?",
+   "learn": [
+    "while loop तब तक कैसे दोहराता है जब तक उसकी condition True है",
+    "कब while और कब for use करें",
+    "Loop खत्म हो, यह कैसे पक्का करें, और infinite loop क्या है"
+   ],
+   "label": "BP101T · Lesson 2.4",
+   "learnT": "इस video में"
+  },
+  "lanim": {
+   "title": "Halving until the condition is False",
+   "actors": [
+    {
+     "id": "code",
+     "type": "card",
+     "title": "half_life.py",
+     "icon": "⏳",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "while amount > 10:",
+      "    amount = amount / 2",
+      "    hours += 4",
+      "print(\"Hours:\", hours)"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 40,
+      "w": 420,
+      "h": 190
+     },
+     "mobile": {
+      "x": 16,
+      "y": 120,
+      "w": 328,
+      "h": 180
+     }
+    },
+    {
+     "id": "amount",
+     "type": "box",
+     "label": "amount (mg)",
+     "value": "100",
+     "color": "amber",
+     "desktop": {
+      "x": 510,
+      "y": 40,
+      "w": 250,
+      "h": 90
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 156,
+      "h": 96
+     }
+    },
+    {
+     "id": "hours",
+     "type": "box",
+     "label": "hours",
+     "value": "0",
+     "color": "emerald",
+     "desktop": {
+      "x": 510,
+      "y": 150,
+      "w": 250,
+      "h": 90
+     },
+     "mobile": {
+      "x": 188,
+      "y": 12,
+      "w": 156,
+      "h": 96
+     }
+    },
+    {
+     "id": "cond",
+     "type": "pill",
+     "text": "6.25 > 10 → False: stop",
+     "color": "rose",
+     "desktop": {
+      "x": 480,
+      "y": 260,
+      "w": 300,
+      "h": 30
+     },
+     "mobile": {
+      "x": 30,
+      "y": 312,
+      "w": 300,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 310,
+      "w": 720,
+      "h": 120
+     },
+     "mobile": {
+      "x": 16,
+      "y": 360,
+      "w": 328,
+      "h": 150
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "amount"
+      },
+      {
+       "do": "show",
+       "target": "hours"
+      },
+      {
+       "do": "show",
+       "target": "code"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 1
+      },
+      {
+       "do": "setValue",
+       "target": "amount",
+       "value": "50.0"
+      },
+      {
+       "do": "setValue",
+       "target": "hours",
+       "value": "4"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 0
+      },
+      {
+       "do": "setValue",
+       "target": "amount",
+       "value": "12.5"
+      },
+      {
+       "do": "setValue",
+       "target": "hours",
+       "value": "12"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "setValue",
+       "target": "amount",
+       "value": "6.25"
+      },
+      {
+       "do": "setValue",
+       "target": "hours",
+       "value": "16"
+      },
+      {
+       "do": "show",
+       "target": "cond"
+      },
+      {
+       "do": "pulse",
+       "target": "cond"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 3
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Hours: 16"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "जब तक condition True है, दोहराओ",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "amount = 100\nhours = 0\nwhile amount > 25:\n    amount = amount / 2\n    hours += 4\nprint(hours, \"hours\")",
+   "output": "8 hours",
+   "file": "example.py",
+   "callout": "ऐसा loop जो तब तक अपना block दोहराता है जब तक condition True है। हर round से पहले condition जाँची जाती है।"
+  },
+  "c2": {
+   "heading": "break: loop अभी रोको",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "for year in [2027, 2024, 2028]:\n    if year < 2025:\n        print(\"Expired batch found\")\n        break\n    print(year, \"OK\")",
+   "output": "2027 OK\nExpired batch found",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "continue: अगले round पर जाओ",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "for t in [37.2, 0, 38.5]:\n    if t == 0:\n        continue\n    print(t)",
+   "output": "37.2\n38.5",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "half_life.py",
+   "code": "# How long until the drug falls below 10 mg?\namount = 100\nhours = 0\nwhile amount > 10:\n    amount = amount / 2\n    hours += 4\nprint(\"Hours:\", hours)\nprint(\"Left:\", amount, \"mg\")",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {
+      "amount": "100"
+     },
+     "output": null
+    },
+    {
+     "line": 3,
+     "vars": {
+      "hours": "0"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {
+      "amount": "50.0"
+     },
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {
+      "hours": "4"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {
+      "amount": "12.5",
+      "hours": "12"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {
+      "amount": "6.25",
+      "hours": "16"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 7,
+     "vars": {},
+     "output": "Hours: 16"
+    },
+    {
+     "line": 8,
+     "vars": {},
+     "output": "Left: 6.25 mg"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "Value देने से पहले variable use करना",
+   "code": "while doses_given < 3:\n    print(\"Dose\")\n    doses_given += 1",
+   "errorLine": 1,
+   "output": "NameError: name 'doses_given' is not defined"
+  },
+  "e2": {
+   "title": "Loop के बाहर break",
+   "code": "dose = 1200\nif dose > 1000:\n    break",
+   "errorLine": 3,
+   "output": "SyntaxError: 'break' outside loop"
+  },
+  "lrecap": {
+   "items": [
+    "while loop अपना block तब तक दोहराता है जब तक condition True है, हर round से पहले जाँचते हुए।",
+    "Values या गिनती पता हो तो for; कुछ होने तक दोहराना हो तो while।",
+    "while loop के अंदर कुछ condition बदलना चाहिए; वरना infinite loop बनता है।",
+    "break loop तुरंत छोड़ देता है; while True और break सही जवाब मिलने तक पूछते रहते हैं।"
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}
