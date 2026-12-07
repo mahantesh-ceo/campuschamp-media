@@ -588,5 +588,33 @@
         }
       }
     }
+  ],
+  "3-6": [
+    {
+      "episode": 1,
+      "placement": "top",
+      "title": {
+        "en": "Structured healthcare datasets",
+        "hi": "Structured healthcare datasets",
+        "kn": "Structured healthcare datasets"
+      },
+      "sources": {
+        "kn": {
+          "mp4": "media/bp101t/3-6/kn/ep1.mp4",
+          "poster": "media/bp101t/3-6/kn/ep1.jpg",
+          "seconds": 255
+        },
+        "hi": {
+          "mp4": "media/bp101t/3-6/hi/ep1.mp4",
+          "poster": "media/bp101t/3-6/hi/ep1.jpg",
+          "seconds": 262
+        },
+        "en": {
+          "mp4": "media/bp101t/3-6/en/ep1.mp4",
+          "poster": "media/bp101t/3-6/en/ep1.jpg",
+          "seconds": 254
+        }
+      }
+    }
   ]
 }
