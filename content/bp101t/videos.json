@@ -560,5 +560,33 @@
         }
       }
     }
+  ],
+  "3-5": [
+    {
+      "episode": 1,
+      "placement": "top",
+      "title": {
+        "en": "Reading and writing CSV files",
+        "hi": "CSV files पढ़ना और लिखना",
+        "kn": "CSV files ಓದುವುದು ಮತ್ತು ಬರೆಯುವುದು"
+      },
+      "sources": {
+        "kn": {
+          "mp4": "media/bp101t/3-5/kn/ep1.mp4",
+          "poster": "media/bp101t/3-5/kn/ep1.jpg",
+          "seconds": 259
+        },
+        "hi": {
+          "mp4": "media/bp101t/3-5/hi/ep1.mp4",
+          "poster": "media/bp101t/3-5/hi/ep1.jpg",
+          "seconds": 268
+        },
+        "en": {
+          "mp4": "media/bp101t/3-5/en/ep1.mp4",
+          "poster": "media/bp101t/3-5/en/ep1.jpg",
+          "seconds": 262
+        }
+      }
+    }
   ]
 }
