@@ -1,0 +1,567 @@
+{
+ "course": "bp101t",
+ "lesson": "5-2",
+ "episode": 1,
+ "lang": "hi",
+ "engine": "sarvam",
+ "speaker": "ritu_hi_conversation",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "बीस tablets एक-एक करके तौली गईं। कोई पहली या आखिरी tablet नहीं है, इसलिए line plot बेमतलब का zigzag होगा।",
+   "tts": "बीस tablets एक-एक करके तौली गईं। कोई पहली या आखिरी tablet नहीं है, इसलिए line plot बेमतलब का zigzag होगा।",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "आज: तीन सवालों के लिए तीन charts। फैलाव के लिए histogram, दो measurements के लिए scatter plot, और groups के लिए box plot।",
+   "tts": "आज: तीन सवालों के लिए तीन charts। फैलाव के लिए histogram, दो measurements के लिए scatter plot, और groups के लिए box plot।",
+   "reuse": false
+  },
+  {
+   "id": "../anim-hist-01",
+   "scene": "lanim",
+   "say": "बीस tablet weights, दो सौ चौवालीस point आठ से दो सौ पचपन point चार milligram तक।",
+   "tts": "बीस tablet weights, दो सौ चौवालीस point आठ से दो सौ पचपन point चार milligram तक।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-hist-02",
+   "scene": "lanim",
+   "say": "पहला step। Range को दो milligram चौड़े बराबर हिस्सों में काटा जाता है। ये bins हैं।",
+   "tts": "पहला step। Range को दो milligram चौड़े बराबर हिस्सों में काटा जाता है। ये bins हैं।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-hist-03",
+   "scene": "lanim",
+   "say": "दूसरा step। हर weight अपने bin में डाला जाता है। दो सौ अड़तालीस point दो, दो सौ अड़तालीस से दो सौ पचास वाले bin में जाता है।",
+   "tts": "दूसरा step। हर weight अपने bin में डाला जाता है। दो सौ अड़तालीस point दो, दो सौ अड़तालीस से दो सौ पचास वाले bin में जाता है।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-hist-04",
+   "scene": "lanim",
+   "say": "तीसरा step। हर bin की गिनती उसके bar की ऊँचाई बनती है।",
+   "tts": "तीसरा step। हर bin की गिनती उसके bar की ऊँचाई बनती है।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-hist-05",
+   "scene": "lanim",
+   "say": "बीच में ऊँचा, किनारों पर छोटा: ज़्यादातर tablets का weight average के पास है। Histogram इसी shape के लिए है।",
+   "tts": "बीच में ऊँचा, किनारों पर छोटा: ज़्यादातर tablets का weight average के पास है। Histogram इसी shape के लिए है।",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "Histogram range को दो milligram चौड़े bins में काटता है और हर bin की tablets गिनता है। बीच का उभार, दो सौ अड़तालीस से दो सौ बावन पर, बताता है कि ज़्यादातर tablets average के पास हैं।",
+   "tts": "Histogram range को दो milligram चौड़े bins में काटता है और हर bin की tablets गिनता है। बीच का उभार, दो सौ अड़तालीस से दो सौ बावन पर, बताता है कि ज़्यादातर tablets average के पास हैं।",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "Scatter plot हर batch का एक dot रखता है और उन्हें जोड़ता नहीं। Dots साथ-साथ ऊपर जाते हैं: ज़्यादा hard tablets disintegrate होने में ज़्यादा time लेती हैं, correlation zero point nine nine।",
+   "tts": "Scatter plot हर batch का एक dot रखता है और उन्हें जोड़ता नहीं। Dots साथ-साथ ऊपर जाते हैं: ज़्यादा hard tablets disintegrate होने में ज़्यादा time लेती हैं, correlation zero point nine nine।",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "Box plot एक group को एक picture में समेटता है। Box के अंदर की line median है: line A की साढ़े अठासी, line B की साढ़े बयासी, और line B का सत्तर पर एक अकेला point भी है।",
+   "tts": "Box plot एक group को एक picture में समेटता है। Box के अंदर की line median है: line A की साढ़े अठासी, line B की साढ़े बयासी, और line B का सत्तर पर एक अकेला point भी है।",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "यह program बीस tablets पर weight variation test चलाता है और उसे chart पर बनाता है।",
+   "tts": "यह program बीस tablets पर weight variation test चलाता है और उसे chart पर बनाता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "बीस weights, milligram में, उसी क्रम में जिसमें तौली गईं। List अगली line में जारी है।",
+   "tts": "बीस weights, milligram में, उसी क्रम में जिसमें तौली गईं। List अगली line में जारी है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "Average weight: sum को गिनती से भाग। Nines की लंबी पूँछ computer के decimals रखने का तरीका है; print करते समय round उसे साफ़ कर देता है।",
+   "tts": "Average weight: sum को गिनती से भाग। Nines की लंबी पूँछ computer के decimals रखने का तरीका है; print करते समय round उसे साफ़ कर देता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "Limits average से पाँच percent दोनों तरफ़ हैं: उसका पंचानवे और एक सौ पाँच percent।",
+   "tts": "Limits average से पाँच percent दोनों तरफ़ हैं: उसका पंचानवे और एक सौ पाँच percent।",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "एक histogram, दो milligram चौड़े bins के साथ, दो सौ चौवालीस से दो सौ छप्पन तक, bars पर black edges के साथ।",
+   "tts": "एक histogram, दो milligram चौड़े bins के साथ, दो सौ चौवालीस से दो सौ छप्पन तक, bars पर black edges के साथ।",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "axvline vertical lines बनाता है: निचली और ऊपरी limit, लाल रंग में।",
+   "tts": "axvline vertical lines बनाता है: निचली और ऊपरी limit, लाल रंग में।",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "Chart। हर bar दोनों लाल lines के काफ़ी अंदर है। फैलाव लगभग ग्यारह milligram है; limits पच्चीस allow करती हैं।",
+   "tts": "Chart। हर bar दोनों लाल lines के काफ़ी अंदर है। फैलाव लगभग ग्यारह milligram है; limits पच्चीस allow करती हैं।",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "Loop हर weight को दोनों limits से check करता है और बाहर वालों को गिनता है।",
+   "tts": "Loop हर weight को दोनों limits से check करता है और बाहर वालों को गिनता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "Average, दो सौ पचास point दो milligram।",
+   "tts": "Average, दो सौ पचास point दो milligram।",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "Limits, दो सौ सैंतीस point सात से दो सौ बासठ point सात।",
+   "tts": "Limits, दो सौ सैंतीस point सात से दो सौ बासठ point सात।",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "बाहर कोई नहीं। Chart और गिनती एक बात कहते हैं: यह batch test का यह हिस्सा pass करता है।",
+   "tts": "बाहर कोई नहीं। Chart और गिनती एक बात कहते हैं: यह batch test का यह हिस्सा pass करता है।",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "Scatter plot में हर x के लिए एक y चाहिए। चार hardness values और तीन times से ValueError आता है।",
+   "tts": "Scatter plot में हर x के लिए एक y चाहिए। चार hardness values और तीन times से ValueError आता है।",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "और हर box के लिए एक label दीजिए। दो boxes और एक label से ValueError आता है।",
+   "tts": "और हर box के लिए एक label दीजिए। दो boxes और एक label से ValueError आता है।",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "आपने 20 tablets तौलीं और देखना चाहते हैं कि weights कैसे फैले हैं। कौन-सा chart?",
+   "tts": "आपने 20 tablets तौलीं और देखना चाहते हैं कि weights कैसे फैले हैं। कौन-सा chart?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "सही जवाब है C: Histogram। Histogram गिनता है कि हर bin में कितनी values हैं, जो एक measurement का फैलाव दिखाता है।",
+   "tts": "सही जवाब है C: Histogram। Histogram गिनता है कि हर bin में कितनी values हैं, जो एक measurement का फैलाव दिखाता है।",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "चलिए, एक बार दोहरा लेते हैं।",
+   "tts": "चलिए, एक बार दोहरा लेते हैं।",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "Histogram दिखाता है कि एक measurement कैसे फैली है: हर bar अपने bin की values गिनता है।",
+   "tts": "Histogram दिखाता है कि एक measurement कैसे फैली है: हर bar अपने bin की values गिनता है।",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Scatter plot दिखाता है कि दो measurements साथ बदलती हैं या नहीं, और correlation minus one से plus one तक होता है। Correlation, cause नहीं है।",
+   "tts": "Scatter plot दिखाता है कि दो measurements साथ बदलती हैं या नहीं, और correlation minus one से plus one तक होता है। Correlation, cause नहीं है।",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "Box plot groups की तुलना करता है: box में median, Q1 से Q3 तक box, और सामान्य extreme values तक whiskers।",
+   "tts": "Box plot groups की तुलना करता है: box में median, Q1 से Q3 तक box, और सामान्य extreme values तक whiskers।",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "Box से IQR के डेढ़ गुने से ज़्यादा दूर के points outliers बनते हैं। Outlier की जाँच होती है, उसे कभी delete या दोबारा test करके हटाया नहीं जाता।",
+   "tts": "Box से IQR के डेढ़ गुने से ज़्यादा दूर के points outliers बनते हैं। Outlier की जाँच होती है, उसे कभी delete या दोबारा test करके हटाया नहीं जाता।",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "📊",
+   "title": "बीस tablets, कोई timeline नहीं",
+   "learn": [
+    "एक measurement का फैलाव histogram से कैसे दिखाएँ: plt.hist() और उसके bins",
+    "Scatter plot से कैसे देखें कि दो measurements साथ बदलती हैं: plt.scatter() और correlation",
+    "Box plots से groups की तुलना कैसे करें: plt.boxplot(), median और quartiles"
+   ],
+   "label": "BP101T · Lesson 5.2",
+   "learnT": "इस video में"
+  },
+  "lanim": {
+   "title": "From weights to bars",
+   "actors": [
+    {
+     "id": "bins",
+     "type": "card",
+     "title": "bins=range(244, 258, 2)",
+     "icon": "📊",
+     "color": "slate",
+     "mono": true,
+     "lines": [
+      "244–246  ",
+      "246–248  ",
+      "248–250  ",
+      "250–252  ",
+      "252–254  ",
+      "254–256  "
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 320,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 172
+     }
+    },
+    {
+     "id": "cut",
+     "type": "pill",
+     "text": "1 · cut the range into bins",
+     "color": "indigo",
+     "desktop": {
+      "x": 400,
+      "y": 44,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 196,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "count",
+     "type": "pill",
+     "text": "2 · count the weights in each bin",
+     "color": "amber",
+     "desktop": {
+      "x": 400,
+      "y": 104,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 236,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "bar",
+     "type": "pill",
+     "text": "3 · bar height = the count",
+     "color": "emerald",
+     "desktop": {
+      "x": 400,
+      "y": 164,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 276,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "The histogram, as text",
+     "desktop": {
+      "x": 40,
+      "y": 244,
+      "w": 720,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 324,
+      "w": 328,
+      "h": 264
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "248.2  251.5  249.8  252.3  247.1  250.6  253.9 ... 20 weights"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "bins"
+      },
+      {
+       "do": "show",
+       "target": "cut"
+      },
+      {
+       "do": "pulse",
+       "target": "cut"
+      },
+      {
+       "do": "scanLines",
+       "target": "bins"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "count"
+      },
+      {
+       "do": "pulse",
+       "target": "count"
+      },
+      {
+       "do": "highlightLine",
+       "target": "bins",
+       "line": 2
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "bar"
+      },
+      {
+       "do": "pulse",
+       "target": "bar"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "244–246  █  1"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "246–248  ██  2"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "248–250  ██████  6"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "250–252  ███████  7"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "252–254  ███  3"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "254–256  █  1"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "plt.hist(weights, bins=range(244, 258, 2))  →  a hill around 250 mg"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Values कैसे फैली हैं: plt.hist()",
+   "mode": "chart",
+   "idea": "मुख्य बात",
+   "code": "import matplotlib.pyplot as plt\nweights = [248.2, 251.5, 249.8, 252.3, 247.1, 250.6, 253.9, 249.0, 246.5, 251.1,\n           250.2, 248.7, 255.4, 249.5, 252.8, 250.9, 244.8, 251.7, 249.9, 250.4]\nplt.hist(weights, bins=range(244, 258, 2), edgecolor=\"black\")\nplt.xlabel(\"Weight (mg)\")\nplt.ylabel(\"Number of tablets\")",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-2/s1.png",
+   "chartAR": 0.7803
+  },
+  "c2": {
+   "heading": "क्या दो measurements साथ बदलती हैं? plt.scatter()",
+   "mode": "chart",
+   "idea": "मुख्य बात",
+   "code": "import matplotlib.pyplot as plt\nimport pandas as pd\nbatches = pd.DataFrame({\n    \"hardness\": [4.1, 4.8, 5.2, 5.5, 6.0, 6.3, 6.8, 7.1, 7.5, 8.0, 8.4, 9.0],\n    \"dt\": [3.2, 4.0, 4.1, 5.0, 5.4, 5.2, 6.3, 6.9, 7.0, 8.1, 8.8, 9.6],\n})\nplt.scatter(batches[\"hardness\"], batches[\"dt\"])\nplt.xlabel(\"Hardness (kN)\")\nplt.ylabel(\"Disintegration time (min)\")",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-2/s2.png",
+   "chartAR": 0.7778
+  },
+  "c3": {
+   "heading": "Groups की तुलना: plt.boxplot()",
+   "mode": "chart",
+   "idea": "मुख्य बात",
+   "code": "import matplotlib.pyplot as plt\nimport statistics\nline_a = [88, 91, 85, 90, 87, 92, 89, 86, 90, 88]\nline_b = [84, 79, 88, 82, 85, 80, 83, 86, 81, 70]\nplt.boxplot([line_a, line_b], labels=[\"Line A\", \"Line B\"])\nplt.ylabel(\"Dissolved at 30 min (%)\")",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-2/s3.png",
+   "chartAR": 0.7337
+  },
+  "lwalk": {
+   "file": "weight_variation.py",
+   "code": "import matplotlib.pyplot as plt\n\n# Weight variation test: 20 tablets weighed one by one (mg)\nweights = [248.2, 251.5, 249.8, 252.3, 247.1, 250.6, 253.9, 249.0, 246.5, 251.1,\n           250.2, 248.7, 255.4, 249.5, 252.8, 250.9, 244.8, 251.7, 249.9, 250.4]\navg = sum(weights) / len(weights)\nlow = avg * 0.95\nhigh = avg * 1.05\n\nplt.hist(weights, bins=range(244, 258, 2), edgecolor=\"black\")\nplt.axvline(low, color=\"red\", linestyle=\"--\")\nplt.axvline(high, color=\"red\", linestyle=\"--\")\nplt.xlabel(\"Weight (mg)\")\nplt.ylabel(\"Number of tablets\")\nplt.title(\"Weight variation, 20 tablets\")\nplt.show()\n\noutside = 0\nfor w in weights:\n    if w < low or w > high:\n        outside = outside + 1\nprint(\"Average:\", round(avg, 1), \"mg\")\nprint(\"Limits:\", round(low, 1), \"to\", round(high, 1), \"mg\")\nprint(\"Outside the limits:\", outside)\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {
+      "weights": "a list of 20 weights"
+     },
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {
+      "avg": "250.21499999999992"
+     },
+     "output": null
+    },
+    {
+     "line": 7,
+     "vars": {
+      "low": "237.70424999999992",
+      "high": "262.72574999999995"
+     },
+     "output": null
+    },
+    {
+     "line": 10,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 11,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 16,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 19,
+     "vars": {
+      "outside": "0"
+     },
+     "output": null
+    },
+    {
+     "line": 22,
+     "vars": {},
+     "output": "Average: 250.2 mg"
+    },
+    {
+     "line": 23,
+     "vars": {},
+     "output": "Limits: 237.7 to 262.7 mg"
+    },
+    {
+     "line": 24,
+     "vars": {},
+     "output": "Outside the limits: 0"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output",
+   "plot": {
+    "src": "../charts/bp101t/5-2/walk.png",
+    "ar": 0.8174,
+    "step": 6
+   }
+  },
+  "e1": {
+   "title": "Scatter plot में x और y का size अलग",
+   "code": "import matplotlib.pyplot as plt\n\nhardness = [4.1, 4.8, 5.2, 5.5]\ndt = [3.2, 4.0, 4.1]\nplt.scatter(hardness, dt)\nplt.show()",
+   "errorLine": 5,
+   "output": "ValueError: x and y must be the same size"
+  },
+  "e2": {
+   "title": "Labels से ज़्यादा boxes",
+   "code": "import matplotlib.pyplot as plt\n\nline_a = [88, 91, 85, 90]\nline_b = [84, 79, 88, 82]\nplt.boxplot([line_a, line_b], labels=[\"Line A\"])\nplt.show()",
+   "errorLine": 5,
+   "output": "ValueError: Dimensions of labels and X must be compatible"
+  },
+  "lrecap": {
+   "items": [
+    "Histogram, plt.hist(values, bins=...), दिखाता है कि एक measurement कैसे फैली है: हर bar अपने bin की values गिनता है।",
+    "Scatter plot, plt.scatter(x, y), दिखाता है कि दो measurements साथ बदलती हैं या नहीं; .corr() correlation देता है, −1 से +1। Correlation, cause नहीं है।",
+    "Box plot, plt.boxplot([a, b], labels=[...]), groups की तुलना करता है: box में median, Q1 से Q3 तक box, सामान्य extreme values तक whiskers।",
+    "Box से 1.5 × IQR से ज़्यादा दूर के points outliers बनते हैं। Outlier की जाँच होती है, उसे कभी delete या दोबारा test करके हटाया नहीं जाता।"
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

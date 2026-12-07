@@ -1,0 +1,589 @@
+{
+ "course": "bp101t",
+ "lesson": "4-4",
+ "episode": 1,
+ "lang": "kn",
+ "engine": "sarvam",
+ "speaker": "chaitra_kn_conversation",
+ "voiceName": "Chaitra",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "ನಿಜವಾದ files ಗಲೀಜಾಗಿ ಬರುತ್ತವೆ: ಒಂದೇ batch ಎರಡು ಸಲ, ಹೆಸರುಗಳು ಬೇರೆ ಬೇರೆ ತರಹ, number column ನಲ್ಲಿ ಪದಗಳು, ಖಾಲಿ cells.",
+   "tts": "ನಿಜವಾದ files ಗಲೀಜಾಗಿ ಬರುತ್ತವೆ: ಒಂದೇ batch ಎರಡು ಸಲ, ಹೆಸರುಗಳು ಬೇರೆ ಬೇರೆ ತರಹ, number column ನಲ್ಲಿ ಪದಗಳು, ಖಾಲಿ cells.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "ಇವತ್ತು: DataFrame ಸ್ವಚ್ಛಗೊಳಿಸುವುದು, ಪ್ರತಿ problem ಅನ್ನು code ಇಂದ ಸರಿಪಡಿಸುವುದು, ಆಗ fix ಮತ್ತೆ ಮಾಡಬಹುದು.",
+   "tts": "ಇವತ್ತು: DataFrame ಸ್ವಚ್ಛಗೊಳಿಸುವುದು, ಪ್ರತಿ problem ಅನ್ನು code ಇಂದ ಸರಿಪಡಿಸುವುದು, ಆಗ fix ಮತ್ತೆ ಮಾಡಬಹುದು.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-clean-01",
+   "scene": "lanim",
+   "say": "Inspection QC file ನಲ್ಲಿ ನಾಲ್ಕು problems ಕಂಡುಹಿಡಿಯಿತು. ಅವನ್ನು ಒಂದೊಂದಾಗಿ ಸ್ವಚ್ಛ ಮಾಡಿ, ಪ್ರತಿಯೊಂದನ್ನೂ code ನ ಒಂದು line ಇಂದ.",
+   "tts": "Inspection QC file ನಲ್ಲಿ ನಾಲ್ಕು problems ಕಂಡುಹಿಡಿಯಿತು. ಅವನ್ನು ಒಂದೊಂದಾಗಿ ಸ್ವಚ್ಛ ಮಾಡಿ, ಪ್ರತಿಯೊಂದನ್ನೂ code ನ ಒಂದು line ಇಂದ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-clean-02",
+   "scene": "lanim",
+   "say": "ಮೊದಲು ಹೆಸರುಗಳು. strip Metformin ನಂತರದ space ತೆಗೆಯುತ್ತೆ, title paracetamol ಗೆ capital P ಕೊಡುತ್ತೆ. ಈಗ ಪ್ರತಿ drug ಗೆ ಒಂದೇ spelling.",
+   "tts": "ಮೊದಲು ಹೆಸರುಗಳು. strip Metformin ನಂತರದ space ತೆಗೆಯುತ್ತೆ, title paracetamol ಗೆ capital P ಕೊಡುತ್ತೆ. ಈಗ ಪ್ರತಿ drug ಗೆ ಒಂದೇ spelling.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-clean-03",
+   "scene": "lanim",
+   "say": "ಮುಂದೆ, number column ನಲ್ಲಿ pending ಪದ. to numeric, errors coerce ಜೊತೆ, ಅದನ್ನು NaN ಮಾಡುತ್ತೆ, dissolution number column ಆಗುತ್ತೆ.",
+   "tts": "ಮುಂದೆ, number column ನಲ್ಲಿ pending ಪದ. to numeric, errors coerce ಜೊತೆ, ಅದನ್ನು NaN ಮಾಡುತ್ತೆ, dissolution number column ಆಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-clean-04",
+   "scene": "lanim",
+   "say": "B ನೂರ ನಾಲ್ಕು ಎರಡು ಸಲ type ಆಗಿತ್ತು. drop duplicates ಮೊದಲ copy ಉಳಿಸುತ್ತೆ, ಹಾಗಾಗಿ batch ಒಮ್ಮೆ ಎಣಿಕೆಯಾಗುತ್ತೆ.",
+   "tts": "B ನೂರ ನಾಲ್ಕು ಎರಡು ಸಲ type ಆಗಿತ್ತು. drop duplicates ಮೊದಲ copy ಉಳಿಸುತ್ತೆ, ಹಾಗಾಗಿ batch ಒಮ್ಮೆ ಎಣಿಕೆಯಾಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-clean-05",
+   "scene": "lanim",
+   "say": "ಕೊನೆಗೆ gaps. subset ಜೊತೆ dropna result ಇಲ್ಲದ batches ಮಾತ್ರ ಬಿಡುತ್ತೆ. fillna ಅಂದಾಜು ತುಂಬುತ್ತೆ, ಆದರೆ analysis copy ನಲ್ಲಿ ಮಾತ್ರ, record ನಲ್ಲಿ ಎಂದೂ ಇಲ್ಲ.",
+   "tts": "ಕೊನೆಗೆ gaps. subset ಜೊತೆ dropna result ಇಲ್ಲದ batches ಮಾತ್ರ ಬಿಡುತ್ತೆ. fillna ಅಂದಾಜು ತುಂಬುತ್ತೆ, ಆದರೆ analysis copy ನಲ್ಲಿ ಮಾತ್ರ, record ನಲ್ಲಿ ಎಂದೂ ಇಲ್ಲ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-clean-06",
+   "scene": "lanim",
+   "say": "Table ಅನ್ನು ಈಗ ನಂಬಬಹುದು. ಅದನ್ನು ಹೊಸ ಹೆಸರಿನಲ್ಲಿ save ಮಾಡಿ, raw file ಬಂದ ಹಾಗೇ ಇಡಿ.",
+   "tts": "Table ಅನ್ನು ಈಗ ನಂಬಬಹುದು. ಅದನ್ನು ಹೊಸ ಹೆಸರಿನಲ್ಲಿ save ಮಾಡಿ, raw file ಬಂದ ಹಾಗೇ ಇಡಿ.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "duplicated ಹಿಂದಿನ row ಅನ್ನು ಪುನರಾವರ್ತಿಸುವ ಪ್ರತಿ row ಅನ್ನು mark ಮಾಡುತ್ತೆ, sum ಅವನ್ನು ಎಣಿಸುತ್ತೆ: ಒಂದು. Duplicates ತೆಗೆದರೆ ಅದು ಹೋಗುತ್ತೆ, ಎರಡು rows ಉಳಿಯುತ್ತವೆ.",
+   "tts": "duplicated ಹಿಂದಿನ row ಅನ್ನು ಪುನರಾವರ್ತಿಸುವ ಪ್ರತಿ row ಅನ್ನು mark ಮಾಡುತ್ತೆ, sum ಅವನ್ನು ಎಣಿಸುತ್ತೆ: ಒಂದು. Duplicates ತೆಗೆದರೆ ಅದು ಹೋಗುತ್ತೆ, ಎರಡು rows ಉಳಿಯುತ್ತವೆ.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "Text methods dot str ಹಿಂದೆ ಇರುತ್ತವೆ. strip ತುದಿಗಳ spaces ತೆಗೆಯುತ್ತೆ, title ಪ್ರತಿ ಹೆಸರಿಗೆ ಒಂದು capital letter ಕೊಡುತ್ತೆ, ಹಾಗಾಗಿ ಎರಡೂ ಔಷಧಗಳು ಒಂದೇ ತರಹ ಕಾಣುತ್ತವೆ.",
+   "tts": "Text methods dot str ಹಿಂದೆ ಇರುತ್ತವೆ. strip ತುದಿಗಳ spaces ತೆಗೆಯುತ್ತೆ, title ಪ್ರತಿ ಹೆಸರಿಗೆ ಒಂದು capital letter ಕೊಡುತ್ತೆ, ಹಾಗಾಗಿ ಎರಡೂ ಔಷಧಗಳು ಒಂದೇ ತರಹ ಕಾಣುತ್ತವೆ.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "pandas text column ಅನ್ನು numbers ಮಾಡಬಹುದು. errors ಅನ್ನು coerce ಇಟ್ಟರೆ pending ತರಹದ ಪದ NaN ಆಗುತ್ತೆ, ಅಂದರೆ missing value, program ನಿಲ್ಲಲ್ಲ.",
+   "tts": "pandas text column ಅನ್ನು numbers ಮಾಡಬಹುದು. errors ಅನ್ನು coerce ಇಟ್ಟರೆ pending ತರಹದ ಪದ NaN ಆಗುತ್ತೆ, ಅಂದರೆ missing value, program ನಿಲ್ಲಲ್ಲ.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "ಈ program QC lab ನ ಅಸ್ತವ್ಯಸ್ತ file ತೆಗೆದುಕೊಂಡು, ಪ್ರತಿ line ನಲ್ಲಿ ಒಂದು problem ಸರಿಪಡಿಸಿ, ಸ್ವಚ್ಛ copy save ಮಾಡುತ್ತೆ.",
+   "tts": "ಈ program QC lab ನ ಅಸ್ತವ್ಯಸ್ತ file ತೆಗೆದುಕೊಂಡು, ಪ್ರತಿ line ನಲ್ಲಿ ಒಂದು problem ಸರಿಪಡಿಸಿ, ಸ್ವಚ್ಛ copy save ಮಾಡುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "File ನ text: ಒಂಬತ್ತು rows, ಅದರಲ್ಲಿ ಪುನರಾವರ್ತಿತ B ನೂರ ನಾಲ್ಕು, ಎರಡು ಅಸ್ತವ್ಯಸ್ತ drug names, pending ಪದ, ಮತ್ತು ಎರಡು ಖಾಲಿ cells. ಹದಿನೈದರಿಂದ ಹದಿನೆಂಟರವರೆಗಿನ lines ಅದನ್ನು save ಮಾಡಿ q c ಗೆ ಓದುತ್ತವೆ.",
+   "tts": "File ನ text: ಒಂಬತ್ತು rows, ಅದರಲ್ಲಿ ಪುನರಾವರ್ತಿತ B ನೂರ ನಾಲ್ಕು, ಎರಡು ಅಸ್ತವ್ಯಸ್ತ drug names, pending ಪದ, ಮತ್ತು ಎರಡು ಖಾಲಿ cells. ಹದಿನೈದರಿಂದ ಹದಿನೆಂಟರವರೆಗಿನ lines ಅದನ್ನು save ಮಾಡಿ q c ಗೆ ಓದುತ್ತವೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "ಮೊದಲು ಹೆಸರುಗಳು. str dot strip ದಾರಿತಪ್ಪಿದ spaces ತೆಗೆಯುತ್ತೆ, str dot title ಪ್ರತಿ ಪದ capital ಮಾಡುತ್ತೆ, ಫಲಿತಾಂಶ ಮತ್ತೆ drug column ಗೆ ಹೋಗುತ್ತೆ.",
+   "tts": "ಮೊದಲು ಹೆಸರುಗಳು. str dot strip ದಾರಿತಪ್ಪಿದ spaces ತೆಗೆಯುತ್ತೆ, str dot title ಪ್ರತಿ ಪದ capital ಮಾಡುತ್ತೆ, ಫಲಿತಾಂಶ ಮತ್ತೆ drug column ಗೆ ಹೋಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "to numeric, errors coerce ಜೊತೆ, dissolution ಅನ್ನು number column ಮಾಡುತ್ತೆ. pending ಪದ NaN ಆಗುತ್ತೆ.",
+   "tts": "to numeric, errors coerce ಜೊತೆ, dissolution ಅನ್ನು number column ಮಾಡುತ್ತೆ. pending ಪದ NaN ಆಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "drop duplicates ಎರಡನೇ B ನೂರ ನಾಲ್ಕು ತೆಗೆಯುತ್ತೆ. ಹೆಸರುಗಳು ಮೊದಲೇ ಸ್ವಚ್ಛವಾಗಿದ್ದವು, ಹಾಗಾಗಿ ಬೇರೆ spelling ನ copy ಕೂಡ ತಪ್ಪಿಸಿಕೊಳ್ಳಲು ಆಗುತ್ತಿರಲಿಲ್ಲ.",
+   "tts": "drop duplicates ಎರಡನೇ B ನೂರ ನಾಲ್ಕು ತೆಗೆಯುತ್ತೆ. ಹೆಸರುಗಳು ಮೊದಲೇ ಸ್ವಚ್ಛವಾಗಿದ್ದವು, ಹಾಗಾಗಿ ಬೇರೆ spelling ನ copy ಕೂಡ ತಪ್ಪಿಸಿಕೊಳ್ಳಲು ಆಗುತ್ತಿರಲಿಲ್ಲ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "ಎಂಟು batches, ಪ್ರತಿಯೊಂದೂ ಒಮ್ಮೆ ಎಣಿಕೆ.",
+   "tts": "ಎಂಟು batches, ಪ್ರತಿಯೊಂದೂ ಒಮ್ಮೆ ಎಣಿಕೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "value counts ಈಗ ಐದಲ್ಲ, ಮೂರು drugs ಕಾಣುತ್ತೆ: ನಾಲ್ಕು Paracetamol, ಮೂರು Metformin, ಒಂದು Amoxicillin.",
+   "tts": "value counts ಈಗ ಐದಲ್ಲ, ಮೂರು drugs ಕಾಣುತ್ತೆ: ನಾಲ್ಕು Paracetamol, ಮೂರು Metformin, ಒಂದು Amoxicillin.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "ಎರಡು dissolution results ಮತ್ತು ಒಂದು hardness result missing. Cleaning ಅವನ್ನು ಸೃಷ್ಟಿಸಲ್ಲ; ಅವು ಕಾಣುವ ಹಾಗೆ ಮಾಡುತ್ತೆ.",
+   "tts": "ಎರಡು dissolution results ಮತ್ತು ಒಂದು hardness result missing. Cleaning ಅವನ್ನು ಸೃಷ್ಟಿಸಲ್ಲ; ಅವು ಕಾಣುವ ಹಾಗೆ ಮಾಡುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "dropna, subset dissolution ಜೊತೆ, dissolution result ಇರುವ ಆರು batches ಉಳಿಸುತ್ತೆ, ಬೇರೇನೂ ಕಳೆಯಲ್ಲ.",
+   "tts": "dropna, subset dissolution ಜೊತೆ, dissolution result ಇರುವ ಆರು batches ಉಳಿಸುತ್ತೆ, ಬೇರೇನೂ ಕಳೆಯಲ್ಲ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "ಆರು batches tested, mean dissolution ಎಂಬತ್ತೈದು point ಆರು ಏಳು percent.",
+   "tts": "ಆರು batches tested, mean dissolution ಎಂಬತ್ತೈದು point ಆರು ಏಳು percent.",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "ಕೊನೆಗೆ, to csv ಸ್ವಚ್ಛ table ಅನ್ನು ಹೊಸ ಹೆಸರಿನಲ್ಲಿ save ಮಾಡುತ್ತೆ. Raw file lab ಕಳಿಸಿದ ಹಾಗೇ ಇರುತ್ತೆ.",
+   "tts": "ಕೊನೆಗೆ, to csv ಸ್ವಚ್ಛ table ಅನ್ನು ಹೊಸ ಹೆಸರಿನಲ್ಲಿ save ಮಾಡುತ್ತೆ. Raw file lab ಕಳಿಸಿದ ಹಾಗೇ ಇರುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "ಇನ್ನೂ ಪದ ಇರುವ column ಅನ್ನು coerce ಇಲ್ಲದೆ ಬದಲಿಸಿದರೆ ValueError ಬರುತ್ತೆ.",
+   "tts": "ಇನ್ನೂ ಪದ ಇರುವ column ಅನ್ನು coerce ಇಲ್ಲದೆ ಬದಲಿಸಿದರೆ ValueError ಬರುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "ಮತ್ತು string methods ಮುಂದೆ dot str ಬೇಕು. Series ಮೇಲೆ ನೇರವಾಗಿ strip call ಮಾಡಿದರೆ AttributeError ಬರುತ್ತೆ.",
+   "tts": "ಮತ್ತು string methods ಮುಂದೆ dot str ಬೇಕು. Series ಮೇಲೆ ನೇರವಾಗಿ strip call ಮಾಡಿದರೆ AttributeError ಬರುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "B107 ನ hardness ಎಂದೂ ಅಳೆದಿಲ್ಲ. Batch record ನಲ್ಲಿ ನೀವು ಏನು ಮಾಡಬೇಕು?",
+   "tts": "B107 ನ hardness ಎಂದೂ ಅಳೆದಿಲ್ಲ. Batch record ನಲ್ಲಿ ನೀವು ಏನು ಮಾಡಬೇಕು?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "ಸರಿಯಾದ ಉತ್ತರ A: Leave it missing and have the batch tested. ತುಂಬಿದ value ಅಂದಾಜು. Record ನಲ್ಲಿ ಅದು ಕಲ್ಪಿತ data; analysis copy ನಲ್ಲಿ ಮಾತ್ರ ತುಂಬಿ, ಮತ್ತು ಹೇಳಿ.",
+   "tts": "ಸರಿಯಾದ ಉತ್ತರ A: Leave it missing and have the batch tested. ತುಂಬಿದ value ಅಂದಾಜು. Record ನಲ್ಲಿ ಅದು ಕಲ್ಪಿತ data; analysis copy ನಲ್ಲಿ ಮಾತ್ರ ತುಂಬಿ, ಮತ್ತು ಹೇಳಿ.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "tts": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "Cleaning table ನ problems ಅನ್ನು code ನಲ್ಲಿ ಸರಿಪಡಿಸುತ್ತೆ, ಪ್ರತಿ ಬದಲಾವಣೆ record ಆಗಿ ಉಳಿದು ಮುಂದಿನ file ಮೇಲೆ ಪುನರಾವರ್ತಿಸಬಹುದು.",
+   "tts": "Cleaning table ನ problems ಅನ್ನು code ನಲ್ಲಿ ಸರಿಪಡಿಸುತ್ತೆ, ಪ್ರತಿ ಬದಲಾವಣೆ record ಆಗಿ ಉಳಿದು ಮುಂದಿನ file ಮೇಲೆ ಪುನರಾವರ್ತಿಸಬಹುದು.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "duplicated ಜೊತೆ sum ಪುನರಾವರ್ತಿತ rows ಎಣಿಸುತ್ತೆ, drop duplicates ಅವನ್ನು ತೆಗೆಯುತ್ತೆ. Copies match ಆಗಲಿ ಅಂತ ಮೊದಲು text ಸ್ವಚ್ಛ ಮಾಡಿ.",
+   "tts": "duplicated ಜೊತೆ sum ಪುನರಾವರ್ತಿತ rows ಎಣಿಸುತ್ತೆ, drop duplicates ಅವನ್ನು ತೆಗೆಯುತ್ತೆ. Copies match ಆಗಲಿ ಅಂತ ಮೊದಲು text ಸ್ವಚ್ಛ ಮಾಡಿ.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "strip ಮತ್ತು title text column ನ ಪ್ರತಿ value ಗೆ ಒಂದೇ spelling ಕೊಡುತ್ತವೆ. Result ಅನ್ನು unique ಇಂದ check ಮಾಡಿ.",
+   "tts": "strip ಮತ್ತು title text column ನ ಪ್ರತಿ value ಗೆ ಒಂದೇ spelling ಕೊಡುತ್ತವೆ. Result ಅನ್ನು unique ಇಂದ check ಮಾಡಿ.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "to numeric, errors ಅನ್ನು coerce ಇಟ್ಟು, text column ಅನ್ನು numbers ಆಗಿ, ಪ್ರತಿ ಪದವನ್ನು NaN ಆಗಿ ಬದಲಿಸುತ್ತೆ. ಹಾಗಾಗಿ ಮೊದಲು ಪದಗಳನ್ನು ನೋಡಿ.",
+   "tts": "to numeric, errors ಅನ್ನು coerce ಇಟ್ಟು, text column ಅನ್ನು numbers ಆಗಿ, ಪ್ರತಿ ಪದವನ್ನು NaN ಆಗಿ ಬದಲಿಸುತ್ತೆ. ಹಾಗಾಗಿ ಮೊದಲು ಪದಗಳನ್ನು ನೋಡಿ.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🧹",
+   "title": "ನಿಜವಾದ files ಕೊಳಕಾಗಿ ಬರುತ್ತವೆ",
+   "learn": [
+    "duplicated() ಮತ್ತು drop_duplicates() ಇಂದ ಪುನರಾವರ್ತಿತ rows ಹುಡುಕಿ ತೆಗೆಯುವುದು ಹೇಗೆ",
+    ".str.strip() ಮತ್ತು .str.title() ಇಂದ text ಸ್ವಚ್ಛ ಮಾಡಿ ಪ್ರತಿ drug ಗೆ ಒಂದೇ spelling ಕೊಡುವುದು ಹೇಗೆ",
+    "pd.to_numeric() ಪದಗಳಿರುವ column ಅನ್ನು numbers ಆಗಿ ಹೇಗೆ ಬದಲಿಸುತ್ತೆ, ಮತ್ತು ಆ ಪದಗಳಿಗೆ ಏನಾಗುತ್ತೆ"
+   ],
+   "label": "BP101T · Lesson 4.4",
+   "learnT": "ಈ video ದಲ್ಲಿ"
+  },
+  "lanim": {
+   "title": "Four problems, four lines",
+   "actors": [
+    {
+     "id": "file",
+     "type": "card",
+     "title": "qc_raw.csv",
+     "icon": "🧹",
+     "color": "slate",
+     "mono": true,
+     "lines": [
+      "batch,drug,assay,dissolution,hardness",
+      "B102,paracetamol,94.1,88,5.8",
+      "B103,Metformin ,101.5,76,7.4",
+      "B104,Metformin,100.3,85,7.0",
+      "B104,Metformin,100.3,85,7.0",
+      "B105,Paracetamol,103.8,pending,6.3"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 390,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 172
+     }
+    },
+    {
+     "id": "p1",
+     "type": "pill",
+     "text": ".str.strip().str.title() · one spelling",
+     "color": "indigo",
+     "desktop": {
+      "x": 450,
+      "y": 30,
+      "w": 310,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 196,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "p2",
+     "type": "pill",
+     "text": "to_numeric(coerce) · word → NaN",
+     "color": "amber",
+     "desktop": {
+      "x": 450,
+      "y": 76,
+      "w": 310,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 232,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "p3",
+     "type": "pill",
+     "text": "drop_duplicates() · count once",
+     "color": "emerald",
+     "desktop": {
+      "x": 450,
+      "y": 122,
+      "w": 310,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 268,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "p4",
+     "type": "pill",
+     "text": "dropna(subset) · fillna() · the gaps",
+     "color": "rose",
+     "desktop": {
+      "x": 450,
+      "y": 168,
+      "w": 310,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 304,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 244,
+      "w": 720,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 346,
+      "w": 328,
+      "h": 242
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "file"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "scanLines",
+       "target": "file"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "p1"
+      },
+      {
+       "do": "pulse",
+       "target": "p1"
+      },
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 1
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "drug: Paracetamol, Metformin, Amoxicillin"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "p2"
+      },
+      {
+       "do": "pulse",
+       "target": "p2"
+      },
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 5
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "dissolution: object → float64"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "p3"
+      },
+      {
+       "do": "pulse",
+       "target": "p3"
+      },
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 4
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "rows: 9 → 8"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "p4"
+      },
+      {
+       "do": "pulse",
+       "target": "p4"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "dissolution tested: 6 of 8"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "saved qc_clean.csv"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Duplicates: duplicated() ಮತ್ತು drop_duplicates()",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import pandas as pd\nqc = pd.DataFrame({\n    \"batch\": [\"B1\", \"B2\", \"B2\"],\n    \"assay\": [99.2, 94.1, 94.1],\n})\nprint(qc.duplicated().sum())\nprint(len(qc.drop_duplicates()))",
+   "output": "1\n2",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "Text ಸ್ವಚ್ಛ ಮಾಡಿ: .str.strip() ಮತ್ತು .str.title()",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import pandas as pd\ndrugs = pd.Series([\" paracetamol \", \"METFORMIN\"])\nclean = drugs.str.strip().str.title()\nprint(clean.tolist())",
+   "output": "['Paracetamol', 'Metformin']",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "Number column ನಲ್ಲಿ ಪದಗಳು: pd.to_numeric()",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import pandas as pd\ndiss = pd.Series([\"82\", \"pending\", \"79\"])\nnums = pd.to_numeric(diss, errors=\"coerce\")\nprint(nums.tolist())",
+   "output": "[82.0, nan, 79.0]",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "clean_qc.py",
+   "code": "import pandas as pd\n\n# The QC lab's file, as it arrived\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,paracetamol,94.1,88,5.8\nB103,Metformin ,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,pending,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,\nB108,Paracetamol,102.2,90,6.6\n\"\"\"\nwith open(\"qc_raw.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_raw.csv\")\nqc[\"drug\"] = qc[\"drug\"].str.strip().str.title()\nqc[\"dissolution\"] = pd.to_numeric(qc[\"dissolution\"], errors=\"coerce\")\nqc = qc.drop_duplicates()\nprint(\"Batches:\", len(qc))\nprint(qc[\"drug\"].value_counts())\nprint(qc.isna().sum())\ntested = qc.dropna(subset=[\"dissolution\"])\nprint(\"Tested:\", len(tested), \"Mean:\", round(tested[\"dissolution\"].mean(), 2))\nqc.to_csv(\"qc_clean.csv\", index=False)\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {
+      "data": "the file's text, 10 lines",
+      "qc": "a DataFrame, 9 rows x 5 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 19,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 20,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 21,
+     "vars": {
+      "qc": "a DataFrame, 8 rows x 5 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 22,
+     "vars": {},
+     "output": "Batches: 8"
+    },
+    {
+     "line": 23,
+     "vars": {},
+     "output": "drug\nParacetamol    4\nMetformin      3\nAmoxicillin    1\nName: count, dtype: int64"
+    },
+    {
+     "line": 24,
+     "vars": {},
+     "output": "batch          0\ndrug           0\nassay          0\ndissolution    2\nhardness       1\ndtype: int64"
+    },
+    {
+     "line": 25,
+     "vars": {
+      "tested": "a DataFrame, 6 rows x 5 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 26,
+     "vars": {},
+     "output": "Tested: 6 Mean: 85.67"
+    },
+    {
+     "line": 27,
+     "vars": {},
+     "output": null
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "ಪದ ಇರುವ column ಅನ್ನು ಬದಲಿಸುವುದು",
+   "code": "import pandas as pd\n\nqc = pd.DataFrame({\"dissolution\": [\"92\", \"88\", \"pending\"]})\nqc[\"dissolution\"] = qc[\"dissolution\"].astype(float)",
+   "errorLine": 4,
+   "output": "ValueError: could not convert string to float: 'pending'"
+  },
+  "e2": {
+   "title": ".str ಇಲ್ಲದೆ string method",
+   "code": "import pandas as pd\n\nqc = pd.DataFrame({\"drug\": [\"Metformin \", \"paracetamol\"]})\nqc[\"drug\"] = qc[\"drug\"].strip()",
+   "errorLine": 4,
+   "output": "AttributeError: 'Series' object has no attribute 'strip'"
+  },
+  "lrecap": {
+   "items": [
+    "Cleaning table ನ problems ಅನ್ನು code ನಲ್ಲಿ ಸರಿಪಡಿಸುತ್ತೆ, ಪ್ರತಿ ಬದಲಾವಣೆ record ಆಗಿ ಉಳಿದು ಮುಂದಿನ file ಮೇಲೆ ಪುನರಾವರ್ತಿಸಬಹುದು.",
+    "duplicated().sum() ಪುನರಾವರ್ತಿತ rows ಎಣಿಸುತ್ತೆ ಮತ್ತು drop_duplicates() ಅವನ್ನು ತೆಗೆಯುತ್ತೆ; copies match ಆಗಲಿ ಅಂತ ಮೊದಲು text ಸ್ವಚ್ಛ ಮಾಡಿ.",
+    ".str.strip().str.title() text column ನ ಪ್ರತಿ value ಗೆ ಒಂದೇ spelling ಕೊಡುತ್ತೆ; list(column.unique()) ಇಂದ check ಮಾಡಿ.",
+    "pd.to_numeric(column, errors=\"coerce\") text column ಅನ್ನು numbers ಆಗಿ, ಮತ್ತು ಪ್ರತಿ ಪದವನ್ನು NaN ಆಗಿ ಬದಲಿಸುತ್ತೆ — ಹಾಗಾಗಿ ಮೊದಲು ಪದಗಳನ್ನು ನೋಡಿ."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

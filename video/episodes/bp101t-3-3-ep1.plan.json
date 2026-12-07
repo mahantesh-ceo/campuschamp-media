@@ -1,0 +1,139 @@
+{
+ "order": [
+  "lhook",
+  "sting",
+  "lanim",
+  "c1",
+  "c2",
+  "c3",
+  "lwalk",
+  "e1",
+  "e2",
+  "quiz",
+  "lrecap",
+  "end"
+ ],
+ "hold": {
+  "lhook": 1.2,
+  "sting": 2.8,
+  "lanim": 1.2,
+  "c1": 1.8,
+  "c2": 1.8,
+  "c3": 1.8,
+  "lwalk": 1.4,
+  "e1": 1.4,
+  "e2": 1.4,
+  "quiz": 1.4,
+  "lrecap": 1.4,
+  "end": 6
+ },
+ "chapters": {
+  "en": {
+   "lhook": "Intro",
+   "lanim": "A list growing and shrinking",
+   "c1": "Adding items to a list",
+   "c2": "Sorting and summarising numbers",
+   "c3": "Counting with a dictionary",
+   "lwalk": "Walkthrough",
+   "e1": "Common errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practise"
+  },
+  "hi": {
+   "lhook": "Intro",
+   "lanim": "मुख्य बात",
+   "c1": "List में items जोड़ना",
+   "c2": "Numbers को sort करना और सार निकालना",
+   "c3": "Dictionary से गिनती",
+   "lwalk": "Walkthrough",
+   "e1": "आम errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  },
+  "kn": {
+   "lhook": "Intro",
+   "lanim": "ಮುಖ್ಯ ವಿಷಯ",
+   "c1": "List ಗೆ items ಸೇರಿಸುವುದು",
+   "c2": "Numbers sort ಮತ್ತು ಸಾರಾಂಶ",
+   "c3": "Dictionary ಇಂದ ಎಣಿಕೆ",
+   "lwalk": "Walkthrough",
+   "e1": "ಸಾಮಾನ್ಯ errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  }
+ },
+ "title": {
+  "en": "Operations on lists and dictionaries",
+  "hi": "Lists और dictionaries पर operations",
+  "kn": "Lists ಮತ್ತು dictionaries ಮೇಲೆ operations"
+ },
+ "quiz": {
+  "en": {
+   "q": "Which method removes the last item of a list and gives it back?",
+   "options": [
+    "remove()",
+    "clear()",
+    "pop()"
+   ],
+   "answer": 2
+  },
+  "hi": {
+   "q": "कौन-सा method list का आखिरी item हटाकर वापस देता है?",
+   "options": [
+    "remove()",
+    "clear()",
+    "pop()"
+   ],
+   "answer": 2
+  },
+  "kn": {
+   "q": "List ನ ಕೊನೆಯ item ತೆಗೆದು ಹಿಂದೆ ಕೊಡುವ method ಯಾವುದು?",
+   "options": [
+    "remove()",
+    "clear()",
+    "pop()"
+   ],
+   "answer": 2
+  }
+ },
+ "recap": {
+  "en": [
+   "Methods are written after a dot. append() adds at the end, insert(i, x) at an index, extend() adds several items.",
+   "remove(x) deletes a value; pop() removes the last item and returns it.",
+   "sorted() returns a new sorted list; sort() sorts in place and returns None. min(), max(), sum() and count() summarise.",
+   "Dictionaries have keys(), values(), items(), update() and pop()."
+  ],
+  "hi": [
+   "Methods dot के बाद लिखे जाते हैं। append() आखिर में जोड़ता है, insert(i, x) किसी index पर, extend() कई items।",
+   "remove(x) एक value हटाता है; pop() आखिरी item हटाकर लौटाता है।",
+   "sorted() नई sorted list देता है; sort() उसी में sort करके None लौटाता है। min(), max(), sum() और count() सार निकालते हैं।",
+   "Dictionaries के पास keys(), values(), items(), update() और pop() हैं।"
+  ],
+  "kn": [
+   "Methods dot ನಂತರ ಬರೆಯುತ್ತಾರೆ. append() ಕೊನೆಗೆ, insert(i, x) ಒಂದು index ನಲ್ಲಿ, extend() ಹಲವು items ಸೇರಿಸುತ್ತೆ.",
+   "remove(x) ಒಂದು value ತೆಗೆಯುತ್ತೆ; pop() ಕೊನೆಯ item ತೆಗೆದು ಕೊಡುತ್ತೆ.",
+   "sorted() ಹೊಸ sorted list ಕೊಡುತ್ತೆ; sort() ಅದರಲ್ಲೇ sort ಮಾಡಿ None ಕೊಡುತ್ತೆ. min(), max(), sum() ಮತ್ತು count() ಸಾರಾಂಶ ಕೊಡುತ್ತವೆ.",
+   "Dictionaries ಗೆ keys(), values(), items(), update() ಮತ್ತು pop() ಇವೆ."
+  ]
+ },
+ "next": {
+  "en": {
+   "label": "Next: Lesson 3.4",
+   "title": "NumPy arrays",
+   "desc": "Practise this lesson with instant feedback, in your language."
+  },
+  "hi": {
+   "label": "आगे: Lesson 3.4",
+   "title": "NumPy arrays",
+   "desc": "इस lesson की practice कीजिए, तुरंत feedback के साथ, अपनी भाषा में।"
+  },
+  "kn": {
+   "label": "ಮುಂದೆ: Lesson 3.4",
+   "title": "NumPy arrays",
+   "desc": "ಈ lesson ಅನ್ನು ತಕ್ಷಣದ feedback ಜೊತೆ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ practice ಮಾಡಿ."
+  }
+ }
+}

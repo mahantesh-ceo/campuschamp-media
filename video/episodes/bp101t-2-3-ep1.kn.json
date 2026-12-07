@@ -164,8 +164,8 @@
   {
    "id": "q1",
    "scene": "quiz",
-   "say": "range(1, 4) ಯಾವ numbers ಕೊಡುತ್ತೆ?",
-   "tts": "range(1, 4) ಯಾವ numbers ಕೊಡುತ್ತೆ?",
+   "say": "range ಒಂದರಿಂದ ನಾಲ್ಕು, ಯಾವ numbers ಕೊಡುತ್ತೆ?",
+   "tts": "range ಒಂದರಿಂದ ನಾಲ್ಕು, ಯಾವ numbers ಕೊಡುತ್ತೆ?",
    "reuse": false
   },
   {
@@ -192,8 +192,8 @@
   {
    "id": "r2",
    "scene": "lrecap",
-   "say": "range(stop), range(start, stop) ಮತ್ತು range(start, stop, step) ಪೂರ್ಣ numbers ನ ಸರಣಿ ಮಾಡುತ್ತವೆ; stop ಯಾವತ್ತೂ ಸೇರಲ್ಲ.",
-   "tts": "range(stop), range(start, stop) ಮತ್ತು range(start, stop, step) ಪೂರ್ಣ numbers ನ ಸರಣಿ ಮಾಡುತ್ತವೆ; stop ಯಾವತ್ತೂ ಸೇರಲ್ಲ.",
+   "say": "range ಗೆ stop; ಅಥವಾ start ಮತ್ತು stop; ಅಥವಾ start, stop ಮತ್ತು step ಕೊಡಬಹುದು. ಅದು ಪೂರ್ಣ numbers ನ ಸರಣಿ ಮಾಡುತ್ತೆ, stop ಯಾವತ್ತೂ ಸೇರಲ್ಲ.",
+   "tts": "range ಗೆ stop; ಅಥವಾ start ಮತ್ತು stop; ಅಥವಾ start, stop ಮತ್ತು step ಕೊಡಬಹುದು. ಅದು ಪೂರ್ಣ numbers ನ ಸರಣಿ ಮಾಡುತ್ತೆ, stop ಯಾವತ್ತೂ ಸೇರಲ್ಲ.",
    "reuse": false
   },
   {
@@ -206,8 +206,8 @@
   {
    "id": "r4",
    "scene": "lrecap",
-   "say": "ಕೂಡಿಸಲು loop ಗೆ ಮುಂಚೆ total = 0 ಶುರು ಮಾಡಿ, ಒಳಗೆ total += value ಬಳಸಿ.",
-   "tts": "ಕೂಡಿಸಲು loop ಗೆ ಮುಂಚೆ total = 0 ಶುರು ಮಾಡಿ, ಒಳಗೆ total += value ಬಳಸಿ.",
+   "say": "ಕೂಡಿಸಲು loop ಗೆ ಮುಂಚೆ total ಅನ್ನು ಸೊನ್ನೆ ಮಾಡಿ, loop ಒಳಗೆ ಪ್ರತಿ value ಅನ್ನು ಅದಕ್ಕೆ ಸೇರಿಸಿ.",
+   "tts": "ಕೂಡಿಸಲು loop ಗೆ ಮುಂಚೆ total ಅನ್ನು ಸೊನ್ನೆ ಮಾಡಿ, loop ಒಳಗೆ ಪ್ರತಿ value ಅನ್ನು ಅದಕ್ಕೆ ಸೇರಿಸಿ.",
    "reuse": false
   }
  ],

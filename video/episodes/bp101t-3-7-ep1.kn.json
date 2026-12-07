@@ -1,0 +1,625 @@
+{
+ "course": "bp101t",
+ "lesson": "3-7",
+ "episode": 1,
+ "lang": "kn",
+ "engine": "sarvam",
+ "speaker": "chaitra_kn_conversation",
+ "voiceName": "Chaitra",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "Lab ಇಂದ ಮೂರು batches ನ results ಬಂದಿವೆ. ಪ್ರತಿ batch release ಅಥವಾ reject ಆಗಬೇಕು, ತೀರ್ಮಾನ ಸರಿಯಾಗಿರಬೇಕು.",
+   "tts": "Lab ಇಂದ ಮೂರು batches ನ results ಬಂದಿವೆ. ಪ್ರತಿ batch release ಅಥವಾ reject ಆಗಬೇಕು, ತೀರ್ಮಾನ ಸರಿಯಾಗಿರಬೇಕು.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "ಇವತ್ತು ಒಂದು ಚಿಕ್ಕ quality-control pipeline ಮಾಡೋಣ: load, check, summarise ಮತ್ತು report.",
+   "tts": "ಇವತ್ತು ಒಂದು ಚಿಕ್ಕ quality-control pipeline ಮಾಡೋಣ: load, check, summarise ಮತ್ತು report.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-pipeline-01",
+   "scene": "lanim",
+   "say": "Quality control ಫಲಿತಾಂಶಗಳು CSV file ಆಗಿ ಬರುತ್ತವೆ: ಪ್ರತಿ batch ಗೆ ಒಂದು row, ಅದರ assay ಮತ್ತು dissolution ಜೊತೆ.",
+   "tts": "Quality control ಫಲಿತಾಂಶಗಳು CSV file ಆಗಿ ಬರುತ್ತವೆ: ಪ್ರತಿ batch ಗೆ ಒಂದು row, ಅದರ assay ಮತ್ತು dissolution ಜೊತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-pipeline-02",
+   "scene": "lanim",
+   "say": "Step ಒಂದು: DictReader ಪ್ರತಿ row ಅನ್ನು dictionary ಆಗಿ ಓದುತ್ತೆ.",
+   "tts": "Step ಒಂದು: DictReader ಪ್ರತಿ row ಅನ್ನು dictionary ಆಗಿ ಓದುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-pipeline-03",
+   "scene": "lanim",
+   "say": "Step ಎರಡು: values text, ಹಾಗಾಗಿ float ಅವನ್ನು numbers ಮಾಡುತ್ತೆ.",
+   "tts": "Step ಎರಡು: values text, ಹಾಗಾಗಿ float ಅವನ್ನು numbers ಮಾಡುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-pipeline-04",
+   "scene": "lanim",
+   "say": "Step ಮೂರು: ಪ್ರತಿ batch specification ಜೊತೆ check ಆಗುತ್ತೆ. B one oh two ನ assay ತೊಂಬತ್ತನಾಲ್ಕು ಪಾಯಿಂಟ್ ಒಂದು, ತೊಂಬತ್ತೈದಕ್ಕಿಂತ ಕೆಳಗೆ, ಹಾಗಾಗಿ fail.",
+   "tts": "Step ಮೂರು: ಪ್ರತಿ batch specification ಜೊತೆ check ಆಗುತ್ತೆ. B one oh two ನ assay ತೊಂಬತ್ತನಾಲ್ಕು ಪಾಯಿಂಟ್ ಒಂದು, ತೊಂಬತ್ತೈದಕ್ಕಿಂತ ಕೆಳಗೆ, ಹಾಗಾಗಿ fail.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-pipeline-05",
+   "scene": "lanim",
+   "say": "B one oh three ಎಪ್ಪತ್ತಾರು percent ಮಾತ್ರ ಕರಗುತ್ತೆ, ಎಂಬತ್ತಕ್ಕಿಂತ ಕೆಳಗೆ. ಇದೂ fail.",
+   "tts": "B one oh three ಎಪ್ಪತ್ತಾರು percent ಮಾತ್ರ ಕರಗುತ್ತೆ, ಎಂಬತ್ತಕ್ಕಿಂತ ಕೆಳಗೆ. ಇದೂ fail.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-pipeline-06",
+   "scene": "lanim",
+   "say": "ಒಂದು batch release ಆಗಬಹುದು, ಎರಡು reject. ಇದು release ನಿರ್ಧಾರ, ನಿಮ್ಮ program ಮಾಡಿದ್ದು.",
+   "tts": "ಒಂದು batch release ಆಗಬಹುದು, ಎರಡು reject. ಇದು release ನಿರ್ಧಾರ, ನಿಮ್ಮ program ಮಾಡಿದ್ದು.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "CSV file ನ values text. float assay ಅನ್ನು number ಮಾಡುತ್ತೆ, ಆಮೇಲೆ ಮಾತ್ರ ಹೋಲಿಸಬಹುದು: ತೊಂಬತ್ನಾಲ್ಕು point ಒಂದು, ತೊಂಬತ್ತೈದಕ್ಕಿಂತ ಕಡಿಮೆ.",
+   "tts": "CSV file ನ values text. float assay ಅನ್ನು number ಮಾಡುತ್ತೆ, ಆಮೇಲೆ ಮಾತ್ರ ಹೋಲಿಸಬಹುದು: ತೊಂಬತ್ನಾಲ್ಕು point ಒಂದು, ತೊಂಬತ್ತೈದಕ್ಕಿಂತ ಕಡಿಮೆ.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "Assay ತೊಂಬತ್ತೈದು ಮತ್ತು ನೂರ ಐದರ ನಡುವೆ ಇರಬೇಕು, Python ಅದನ್ನು ಒಂದೇ chained comparison ಆಗಿ ಬರೆಯಬಹುದು. ತೊಂಬತ್ನಾಲ್ಕು point ಒಂದು fail, ಅದಕ್ಕೇ batch reject.",
+   "tts": "Assay ತೊಂಬತ್ತೈದು ಮತ್ತು ನೂರ ಐದರ ನಡುವೆ ಇರಬೇಕು, Python ಅದನ್ನು ಒಂದೇ chained comparison ಆಗಿ ಬರೆಯಬಹುದು. ತೊಂಬತ್ನಾಲ್ಕು point ಒಂದು fail, ಅದಕ್ಕೇ batch reject.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "NumPy ಎಲ್ಲಾ batches ಅನ್ನು ಒಟ್ಟಿಗೆ summarise ಮಾಡುತ್ತೆ. ಸರಾಸರಿ assay ತೊಂಬತ್ತೆಂಟು point ಮೂರು, fail checks ನ sum ಒಂದು rejected batch ಎಣಿಸುತ್ತೆ.",
+   "tts": "NumPy ಎಲ್ಲಾ batches ಅನ್ನು ಒಟ್ಟಿಗೆ summarise ಮಾಡುತ್ತೆ. ಸರಾಸರಿ assay ತೊಂಬತ್ತೆಂಟು point ಮೂರು, fail checks ನ sum ಒಂದು rejected batch ಎಣಿಸುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "ಈ program tablets ನ ಮೂರು batches ಗೆ release ನಿರ್ಧಾರ ಮಾಡುತ್ತೆ.",
+   "tts": "ಈ program tablets ನ ಮೂರು batches ಗೆ release ನಿರ್ಧಾರ ಮಾಡುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "import csv, CSV module load ಮಾಡುತ್ತೆ.",
+   "tts": "import csv, CSV module load ಮಾಡುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "ಈ ಎರಡು lines lab ಫಲಿತಾಂಶಗಳನ್ನು qc dot csv ಆಗಿ save ಮಾಡುತ್ತವೆ: ಒಂದು header ಮತ್ತು ಮೂರು batches. ನಿಜ ಜೀವನದಲ್ಲಿ ಈ file lab ಇಂದ ಬರುತ್ತೆ.",
+   "tts": "ಈ ಎರಡು lines lab ಫಲಿತಾಂಶಗಳನ್ನು qc dot csv ಆಗಿ save ಮಾಡುತ್ತವೆ: ಒಂದು header ಮತ್ತು ಮೂರು batches. ನಿಜ ಜೀವನದಲ್ಲಿ ಈ file lab ಇಂದ ಬರುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "total batches ಎಣಿಸುತ್ತೆ. ಇದು zero ಇಂದ ಶುರು.",
+   "tts": "total batches ಎಣಿಸುತ್ತೆ. ಇದು zero ಇಂದ ಶುರು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "failed, fail ಆದ batches ನ numbers ಸಂಗ್ರಹಿಸುತ್ತೆ.",
+   "tts": "failed, fail ಆದ batches ನ numbers ಸಂಗ್ರಹಿಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "DictReader ಒಂದು ಸಲಕ್ಕೆ ಒಂದು batch ಕೊಡುತ್ತೆ. ಮೊದಲದು B one oh one.",
+   "tts": "DictReader ಒಂದು ಸಲಕ್ಕೆ ಒಂದು batch ಕೊಡುತ್ತೆ. ಮೊದಲದು B one oh one.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "total ಒಂದು ಆಗುತ್ತೆ.",
+   "tts": "total ಒಂದು ಆಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "Assay ಮತ್ತು dissolution file ನಲ್ಲಿ text, ಹಾಗಾಗಿ float ಅವನ್ನು numbers ಮಾಡುತ್ತೆ: ತೊಂಬತ್ತೊಂಬತ್ತು ಪಾಯಿಂಟ್ ಎರಡು, ಮತ್ತು ತೊಂಬತ್ತೆರಡು.",
+   "tts": "Assay ಮತ್ತು dissolution file ನಲ್ಲಿ text, ಹಾಗಾಗಿ float ಅವನ್ನು numbers ಮಾಡುತ್ತೆ: ತೊಂಬತ್ತೊಂಬತ್ತು ಪಾಯಿಂಟ್ ಎರಡು, ಮತ್ತು ತೊಂಬತ್ತೆರಡು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "ಇದು specification. Assay ತೊಂಬತ್ತೈದು ಇಂದ ನೂರ ಐದು ಹೊರಗೆ ಇದ್ದರೆ, ಅಥವಾ ಎಂಬತ್ತು percent ಗಿಂತ ಕಡಿಮೆ ಕರಗಿದರೆ batch fail. B one oh one ಎರಡೂ tests pass ಮಾಡುತ್ತೆ.",
+   "tts": "ಇದು specification. Assay ತೊಂಬತ್ತೈದು ಇಂದ ನೂರ ಐದು ಹೊರಗೆ ಇದ್ದರೆ, ಅಥವಾ ಎಂಬತ್ತು percent ಗಿಂತ ಕಡಿಮೆ ಕರಗಿದರೆ batch fail. B one oh one ಎರಡೂ tests pass ಮಾಡುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "B one oh two ನ assay ತೊಂಬತ್ತನಾಲ್ಕು ಪಾಯಿಂಟ್ ಒಂದು, limit ಗಿಂತ ಕೆಳಗೆ, ಹಾಗಾಗಿ failed ಗೆ ಸೇರುತ್ತೆ.",
+   "tts": "B one oh two ನ assay ತೊಂಬತ್ತನಾಲ್ಕು ಪಾಯಿಂಟ್ ಒಂದು, limit ಗಿಂತ ಕೆಳಗೆ, ಹಾಗಾಗಿ failed ಗೆ ಸೇರುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "B one oh three ನ assay ಚೆನ್ನಾಗಿದೆ, ಆದರೆ ಎಪ್ಪತ್ತಾರು percent ಮಾತ್ರ ಕರಗುತ್ತೆ. ಇದೂ fail.",
+   "tts": "B one oh three ನ assay ಚೆನ್ನಾಗಿದೆ, ಆದರೆ ಎಪ್ಪತ್ತಾರು percent ಮಾತ್ರ ಕರಗುತ್ತೆ. ಇದೂ fail.",
+   "reuse": true
+  },
+  {
+   "id": "../step-12",
+   "scene": "lwalk",
+   "say": "print fail ಆದ batches list ತೋರಿಸುತ್ತೆ.",
+   "tts": "print fail ಆದ batches list ತೋರಿಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-13",
+   "scene": "lwalk",
+   "say": "ಮೂರು batches ಕಳೆ ಎರಡು failures: ಒಂದು batch release ಆಗಬಹುದು.",
+   "tts": "ಮೂರು batches ಕಳೆ ಎರಡು failures: ಒಂದು batch release ಆಗಬಹುದು.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "ಇನ್ನೂ text ಆಗಿರುವ value ಅನ್ನು number ಜೊತೆ ಹೋಲಿಸಿದರೆ Python TypeError ಕೊಟ್ಟು ನಿಲ್ಲುತ್ತೆ. ಮೊದಲು float ಇಂದ ಬದಲಿಸಿ.",
+   "tts": "ಇನ್ನೂ text ಆಗಿರುವ value ಅನ್ನು number ಜೊತೆ ಹೋಲಿಸಿದರೆ Python TypeError ಕೊಟ್ಟು ನಿಲ್ಲುತ್ತೆ. ಮೊದಲು float ಇಂದ ಬದಲಿಸಿ.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "ಮತ್ತು ಖಾಲಿ cell ಖಾಲಿ text ಕೊಡುತ್ತೆ. float ಅದನ್ನು ಬದಲಿಸಲಾಗಲ್ಲ, ಅದಕ್ಕೇ ValueError. ಬದಲಿಸುವ ಮೊದಲು ಖಾಲಿ cells check ಮಾಡಿ.",
+   "tts": "ಮತ್ತು ಖಾಲಿ cell ಖಾಲಿ text ಕೊಡುತ್ತೆ. float ಅದನ್ನು ಬದಲಿಸಲಾಗಲ್ಲ, ಅದಕ್ಕೇ ValueError. ಬದಲಿಸುವ ಮೊದಲು ಖಾಲಿ cells check ಮಾಡಿ.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "Batch assay OR dissolution test ನಲ್ಲಿ fail ಆದರೆ reject. ಎರಡು fail conditions ಅನ್ನು ಯಾವ operator ಸೇರಿಸುತ್ತೆ?",
+   "tts": "Batch assay OR dissolution test ನಲ್ಲಿ fail ಆದರೆ reject. ಎರಡು fail conditions ಅನ್ನು ಯಾವ operator ಸೇರಿಸುತ್ತೆ?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "ಸರಿಯಾದ ಉತ್ತರ C: or. Reject ಗೆ ಯಾವುದಾದರೂ ಒಂದು test fail ಆದರೆ ಸಾಕು.",
+   "tts": "ಸರಿಯಾದ ಉತ್ತರ C: or. Reject ಗೆ ಯಾವುದಾದರೂ ಒಂದು test fail ಆದರೆ ಸಾಕು.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "tts": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "Data pipeline ಕ್ರಮ: read, convert, check, summarise ಮತ್ತು report.",
+   "tts": "Data pipeline ಕ್ರಮ: read, convert, check, summarise ಮತ್ತು report.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "CSV file ಅನ್ನು DictReader ಇಂದ dictionaries ನ list ಆಗಿ load ಮಾಡಿ, load ಮಾಡುವಾಗಲೇ numbers ಬದಲಿಸಿ.",
+   "tts": "CSV file ಅನ್ನು DictReader ಇಂದ dictionaries ನ list ಆಗಿ load ಮಾಡಿ, load ಮಾಡುವಾಗಲೇ numbers ಬದಲಿಸಿ.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "Specification ಅನ್ನು ಒಂದು function ನಲ್ಲಿ ಇಡಿ; batch ಯಾವುದಾದರೂ test ನಲ್ಲಿ fail ಆದರೆ fail, ಹಾಗಾಗಿ fail ನಿಯಮದಲ್ಲಿ or.",
+   "tts": "Specification ಅನ್ನು ಒಂದು function ನಲ್ಲಿ ಇಡಿ; batch ಯಾವುದಾದರೂ test ನಲ್ಲಿ fail ಆದರೆ fail, ಹಾಗಾಗಿ fail ನಿಯಮದಲ್ಲಿ or.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "NumPy ಇಂದ column ನ ಸಾರಾಂಶ ತೆಗೆಯಿರಿ, mean, min ಮತ್ತು fail checks ನ sum ಇಂದ, groups ಅನ್ನು counting pattern ಇಂದ ಹೋಲಿಸಿ.",
+   "tts": "NumPy ಇಂದ column ನ ಸಾರಾಂಶ ತೆಗೆಯಿರಿ, mean, min ಮತ್ತು fail checks ನ sum ಇಂದ, groups ಅನ್ನು counting pattern ಇಂದ ಹೋಲಿಸಿ.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🧪",
+   "title": "Release ಅಥವಾ reject: ನಿರ್ಧಾರ ನಿಮ್ಮದು",
+   "learn": [
+    "CSV dataset ಅನ್ನು list of dictionaries ಗೆ load ಮಾಡುವುದು, text ಅನ್ನು numbers ಆಗಿ ಬದಲಾಯಿಸುತ್ತಾ",
+    "Function ಇಂದ ಪ್ರತಿ record ಅನ್ನು specification ಜೊತೆ check ಮಾಡುವುದು",
+    "NumPy ಇಂದ column ನ ಸಾರಾಂಶ ಮತ್ತು groups ಹೋಲಿಕೆ"
+   ],
+   "label": "BP101T · Lesson 3.7",
+   "learnT": "ಈ video ದಲ್ಲಿ"
+  },
+  "lanim": {
+   "title": "From the lab's file to a release decision",
+   "actors": [
+    {
+     "id": "file",
+     "type": "card",
+     "title": "qc.csv",
+     "icon": "🧪",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "batch,assay,dissolution",
+      "B101,99.2,92",
+      "B102,94.1,88",
+      "B103,101.5,76"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 30,
+      "w": 340,
+      "h": 160
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 140
+     }
+    },
+    {
+     "id": "s1",
+     "type": "pill",
+     "text": "1. Read each row",
+     "color": "indigo",
+     "desktop": {
+      "x": 410,
+      "y": 40,
+      "w": 350,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 165,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "s2",
+     "type": "pill",
+     "text": "2. Convert text → numbers",
+     "color": "amber",
+     "desktop": {
+      "x": 410,
+      "y": 85,
+      "w": 350,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 205,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "s3",
+     "type": "pill",
+     "text": "3. Check: assay 95–105, dissolution ≥ 80",
+     "color": "emerald",
+     "desktop": {
+      "x": 410,
+      "y": 130,
+      "w": 350,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 245,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "failed",
+     "type": "box",
+     "label": "failed",
+     "value": "[]",
+     "color": "rose",
+     "desktop": {
+      "x": 410,
+      "y": 180,
+      "w": 350,
+      "h": 85
+     },
+     "mobile": {
+      "x": 16,
+      "y": 290,
+      "w": 328,
+      "h": 75
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 290,
+      "w": 720,
+      "h": 150
+     },
+     "mobile": {
+      "x": 16,
+      "y": 380,
+      "w": 328,
+      "h": 170
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "file"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "show",
+       "target": "failed"
+      },
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "s1"
+      },
+      {
+       "do": "pulse",
+       "target": "s1"
+      },
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 1
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "s2"
+      },
+      {
+       "do": "pulse",
+       "target": "s2"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "s3"
+      },
+      {
+       "do": "pulse",
+       "target": "s3"
+      },
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 2
+      },
+      {
+       "do": "setValue",
+       "target": "failed",
+       "value": "['B102']"
+      },
+      {
+       "do": "pulse",
+       "target": "failed"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 3
+      },
+      {
+       "do": "setValue",
+       "target": "failed",
+       "value": "['B102', 'B103']"
+      },
+      {
+       "do": "pulse",
+       "target": "failed"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Failed batches: ['B102', 'B103']"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Passed: 1 of 3"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Step 1: dataset load ಮಾಡಿ",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "row = {\"batch\": \"B12\", \"assay\": \"94.1\"}\nassay = float(row[\"assay\"])\nprint(assay < 95)",
+   "output": "True",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "Step 2: ಪ್ರತಿ batch check ಮಾಡಿ",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "assay = 94.1\nif 95 <= assay <= 105:\n    print(\"Release\")\nelse:\n    print(\"Reject\")",
+   "output": "Reject",
+   "file": "example.py",
+   "callout": "Limits ಬದಲಾದರೆ check() function ಮಾತ್ರ ಬದಲಾಯಿಸಿ. ಅದನ್ನು call ಮಾಡುವ program ನ ಪ್ರತಿ ಭಾಗ ಹೊಸ ನಿಯಮ ಬಳಸುತ್ತೆ."
+  },
+  "c3": {
+   "heading": "Step 3: NumPy ಇಂದ ಸಾರಾಂಶ",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import numpy as np\nassay = np.array([99.2, 94.1, 101.5])\nprint(round(assay.mean(), 1))\nprint((assay < 95).sum())",
+   "output": "98.3\n1",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "qc_check.py",
+   "code": "import csv\n# Quality control results for three batches\nwith open(\"qc.csv\", \"w\") as f:\n    f.write(\"batch,assay,dissolution\\nB101,99.2,92\\nB102,94.1,88\\nB103,101.5,76\\n\")\ntotal = 0\nfailed = []\nwith open(\"qc.csv\") as f:\n    for row in csv.DictReader(f):\n        total += 1\n        assay = float(row[\"assay\"])\n        diss = float(row[\"dissolution\"])\n        if not 95 <= assay <= 105 or diss < 80:\n            failed.append(row[\"batch\"])\nprint(\"Failed batches:\", failed)\nprint(\"Passed:\", total - len(failed), \"of\", total)",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 3,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {
+      "total": "0"
+     },
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {
+      "failed": "[]"
+     },
+     "output": null
+    },
+    {
+     "line": 8,
+     "vars": {
+      "row": "{'batch': 'B101', ...}"
+     },
+     "output": null
+    },
+    {
+     "line": 9,
+     "vars": {
+      "total": "1"
+     },
+     "output": null
+    },
+    {
+     "line": 10,
+     "vars": {
+      "assay": "99.2",
+      "diss": "92.0"
+     },
+     "output": null
+    },
+    {
+     "line": 12,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 13,
+     "vars": {
+      "total": "2",
+      "assay": "94.1",
+      "failed": "['B102']"
+     },
+     "output": null
+    },
+    {
+     "line": 13,
+     "vars": {
+      "total": "3",
+      "diss": "76.0",
+      "failed": "['B102', 'B103']"
+     },
+     "output": null
+    },
+    {
+     "line": 14,
+     "vars": {},
+     "output": "Failed batches: ['B102', 'B103']"
+    },
+    {
+     "line": 15,
+     "vars": {},
+     "output": "Passed: 1 of 3"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "Text ಅನ್ನು number ಜೊತೆ ಹೋಲಿಸುವುದು",
+   "code": "import csv\nwith open(\"qc.csv\", \"w\") as f:\n    f.write(\"batch,assay\\nB101,99.2\\n\")\nwith open(\"qc.csv\") as f:\n    for row in csv.DictReader(f):\n        if row[\"assay\"] < 95:\n            print(row[\"batch\"], \"low\")",
+   "errorLine": 6,
+   "output": "TypeError: '<' not supported between instances of 'str' and 'int'"
+  },
+  "e2": {
+   "title": "File ನಲ್ಲಿ ಖಾಲಿ cell",
+   "code": "import csv\nwith open(\"qc.csv\", \"w\") as f:\n    f.write(\"batch,assay\\nB101,99.2\\nB102,\\n\")\nwith open(\"qc.csv\") as f:\n    for row in csv.DictReader(f):\n        print(row[\"batch\"], float(row[\"assay\"]))",
+   "errorLine": 6,
+   "output": "ValueError: could not convert string to float: ''"
+  },
+  "lrecap": {
+   "items": [
+    "Data pipeline: ಓದು → convert → check → ಸಾರಾಂಶ → report.",
+    "CSV ಅನ್ನು csv.DictReader ಇಂದ list of dictionaries ಗೆ load ಮಾಡಿ, numbers ಅನ್ನು load ಮಾಡುವಾಗಲೇ convert ಮಾಡಿ.",
+    "Specification ಅನ್ನು ಒಂದು function ನಲ್ಲಿ ಇಡಿ; batch ಯಾವುದಾದರೂ test ನಲ್ಲಿ fail ಆದರೆ fail, ಹಾಗಾಗಿ fail ನಿಯಮದಲ್ಲಿ or.",
+    "NumPy ಇಂದ column ಸಾರಾಂಶ (mean(), min(), (arr < 95).sum()), ಎಣಿಕೆಯ pattern ಇಂದ groups ಹೋಲಿಕೆ."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

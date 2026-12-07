@@ -171,8 +171,8 @@
   {
    "id": "r1",
    "scene": "lrecap",
-   "say": "Function code का नाम वाला block है। def उसे define करता है; वह तभी चलता है जब आप उसे brackets के साथ call करें, जैसे label()।",
-   "tts": "Function code का नाम वाला block है। def उसे define करता है; वह तभी चलता है जब आप उसे brackets के साथ call करें, जैसे label()।",
+   "say": "Function code का नाम वाला block है। def उसे define करता है, और वह तभी चलता है जब आप उसे brackets के साथ call करें।",
+   "tts": "Function code का नाम वाला block है। def उसे define करता है, और वह तभी चलता है जब आप उसे brackets के साथ call करें।",
    "reuse": false
   },
   {

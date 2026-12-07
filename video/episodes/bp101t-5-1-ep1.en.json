@@ -1,0 +1,541 @@
+{
+ "course": "bp101t",
+ "lesson": "5-1",
+ "episode": 1,
+ "lang": "en",
+ "engine": "sarvam",
+ "speaker": "ritu_en_edtech",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "Five assay results in a row: one hundred point one, ninety-nine point six, ninety-nine, ninety-eight point seven, ninety-eight point one. Is the drug losing potency?",
+   "tts": "Five assay results in a row: one hundred point one, ninety-nine point six, ninety-nine, ninety-eight point seven, ninety-eight point one. Is the drug losing potency?",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "Today: line plots with Matplotlib, two lines on one chart, and a limit line.",
+   "tts": "Today: line plots with Matplotlib, two lines on one chart, and a limit line.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-lineplot-01",
+   "scene": "lanim",
+   "say": "Two lists of the same length: the months of a stability study, and the assay measured at each.",
+   "tts": "Two lists of the same length: the months of a stability study, and the assay measured at each.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-lineplot-02",
+   "scene": "lanim",
+   "say": "Step one. plot pairs the first x with the first y, the second with the second, and so on.",
+   "tts": "Step one. plot pairs the first x with the first y, the second with the second, and so on.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-lineplot-03",
+   "scene": "lanim",
+   "say": "Step two. Each pair becomes a point: across to the x value, up to the y value.",
+   "tts": "Step two. Each pair becomes a point: across to the x value, up to the y value.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-lineplot-04",
+   "scene": "lanim",
+   "say": "Step three. The points are joined by straight lines, in the order of the lists.",
+   "tts": "Step three. The points are joined by straight lines, in the order of the lists.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-lineplot-05",
+   "scene": "lanim",
+   "say": "The line slopes gently down. About two percent lost in a year: the trend you could not see in a row of numbers.",
+   "tts": "The line slopes gently down. About two percent lost in a year: the trend you could not see in a row of numbers.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "plt dot plot takes the months for x and the assay for y, and joins the five points. Read the y axis: it runs only from ninety-eight to a hundred, so a two percent fall looks steep.",
+   "tts": "plt dot plot takes the months for x and the assay for y, and joins the five points. Read the y axis: it runs only from ninety-eight to a hundred, so a two percent fall looks steep.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "Each plot call adds a line to the same chart, and the legend says which is which. At twenty-five degrees the line is almost flat; at forty degrees it falls five and a half percent in six months.",
+   "tts": "Each plot call adds a line to the same chart, and the legend says which is which. At twenty-five degrees the line is almost flat; at forty degrees it falls five and a half percent in six months.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "axhline draws a horizontal line right across the chart. Here the red dashed line is the ninety-five percent limit, and month six, at ninety-four point six, is below it.",
+   "tts": "axhline draws a horizontal line right across the chart. Here the red dashed line is the ninety-five percent limit, and month six, at ninety-four point six, is below it.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "This program draws one day of a vaccine fridge's temperature log, with its limits.",
+   "tts": "This program draws one day of a vaccine fridge's temperature log, with its limits.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "Matplotlib's plotting module is imported with the short name p l t. Pandas reads the file.",
+   "tts": "Matplotlib's plotting module is imported with the short name p l t. Pandas reads the file.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "Twelve readings, one every two hours. Lines nineteen to twenty two save them and read them into log.",
+   "tts": "Twelve readings, one every two hours. Lines nineteen to twenty two save them and read them into log.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "plot takes hour as x and temperature as y, and puts a circle on every reading.",
+   "tts": "plot takes hour as x and temperature as y, and puts a circle on every reading.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "Two red dashed lines across the chart: the upper limit, eight degrees, and the lower limit, two.",
+   "tts": "Two red dashed lines across the chart: the upper limit, eight degrees, and the lower limit, two.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "Axis labels with units, and a title.",
+   "tts": "Axis labels with units, and a title.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "show finishes the chart. Look at it: one point, at hour twelve, is above the red line. The door was probably left open.",
+   "tts": "show finishes the chart. Look at it: one point, at hour twelve, is above the red line. The door was probably left open.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "A mask, as in lesson 4.5, keeps the rows above eight. The chart showed the problem; the table gives the exact record.",
+   "tts": "A mask, as in lesson 4.5, keeps the rows above eight. The chart showed the problem; the table gives the exact record.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "Twelve readings.",
+   "tts": "Twelve readings.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "One of them above eight degrees.",
+   "tts": "One of them above eight degrees.",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "Hour twelve, nine point four degrees. That excursion goes into the report exactly as measured.",
+   "tts": "Hour twelve, nine point four degrees. That excursion goes into the report exactly as measured.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "x and y must be the same length. Five months and four results give a ValueError.",
+   "tts": "x and y must be the same length. Five months and four results give a ValueError.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "And spell the colour the way Matplotlib knows it. grean isn't a colour, so you get a ValueError.",
+   "tts": "And spell the colour the way Matplotlib knows it. grean isn't a colour, so you get a ValueError.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "What does axhline with ninety-five draw?",
+   "tts": "What does axhline with ninety-five draw?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "The answer is B: a horizontal line across the chart at ninety-five. axhline draws a horizontal line at a y value, used for limits. axvline is vertical.",
+   "tts": "The answer is B: a horizontal line across the chart at ninety-five. axhline draws a horizontal line at a y value, used for limits. axvline is vertical.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "Let's recap.",
+   "tts": "Let's recap.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "Import pyplot as plt, then plt dot plot draws a line plot: a point at each x and y pair, joined in order. plt dot show shows it.",
+   "tts": "Import pyplot as plt, then plt dot plot draws a line plot: a point at each x and y pair, joined in order. plt dot show shows it.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "x and y must have the same length; always pass the real x values, or Matplotlib numbers the points 0, 1, 2 ...",
+   "tts": "x and y must have the same length; always pass the real x values, or Matplotlib numbers the points 0, 1, 2 ...",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "marker, color and linestyle change the look; xlabel, ylabel and title name the axes and the chart.",
+   "tts": "marker, color and linestyle change the look; xlabel, ylabel and title name the axes and the chart.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "Several plot calls draw several lines on one chart; label and legend say which is which.",
+   "tts": "Several plot calls draw several lines on one chart; label and legend say which is which.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "📈",
+   "title": "See the trend, not the numbers",
+   "learn": [
+    "How to draw a line plot with plt.plot(x, y) and show it with plt.show()",
+    "How to change the look of a line: marker, color and linestyle, and name the axes with plt.xlabel() and plt.ylabel()",
+    "How to put two lines on one chart and tell them apart with label= and plt.legend()"
+   ],
+   "label": "BP101T · Lesson 5.1",
+   "learnT": "In this video"
+  },
+  "lanim": {
+   "title": "From two lists to a line",
+   "actors": [
+    {
+     "id": "pairs",
+     "type": "card",
+     "title": "months  ·  assay",
+     "icon": "📈",
+     "color": "slate",
+     "mono": true,
+     "lines": [
+      "x = 0    y = 100.1",
+      "x = 3    y = 99.6",
+      "x = 6    y = 99.0",
+      "x = 9    y = 98.7",
+      "x = 12   y = 98.1"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 320,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 172
+     }
+    },
+    {
+     "id": "pair",
+     "type": "pill",
+     "text": "1 · pair x[i] with y[i]",
+     "color": "indigo",
+     "desktop": {
+      "x": 400,
+      "y": 44,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 196,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "point",
+     "type": "pill",
+     "text": "2 · one point per pair",
+     "color": "amber",
+     "desktop": {
+      "x": 400,
+      "y": 104,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 236,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "join",
+     "type": "pill",
+     "text": "3 · join the points in order",
+     "color": "emerald",
+     "desktop": {
+      "x": 400,
+      "y": 164,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 276,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "What plt.plot draws",
+     "desktop": {
+      "x": 40,
+      "y": 244,
+      "w": 720,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 324,
+      "w": 328,
+      "h": 264
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "pairs"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "scanLines",
+       "target": "pairs"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "pair"
+      },
+      {
+       "do": "pulse",
+       "target": "pair"
+      },
+      {
+       "do": "highlightLine",
+       "target": "pairs",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "point"
+      },
+      {
+       "do": "pulse",
+       "target": "point"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "point at (0, 100.1)"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "point at (3, 99.6)  ·  (6, 99.0)  ·  (9, 98.7)  ·  (12, 98.1)"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "join"
+      },
+      {
+       "do": "pulse",
+       "target": "join"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "(0, 100.1) → (3, 99.6) → (6, 99.0) → (9, 98.7) → (12, 98.1)"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "plt.plot(months, assay)  →  a line that falls slowly"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Your first line plot: plt.plot(x, y)",
+   "mode": "chart",
+   "idea": "Key idea",
+   "code": "import matplotlib.pyplot as plt\nmonths = [0, 3, 6, 9, 12]\nassay = [100.1, 99.6, 99.0, 98.7, 98.1]\nplt.plot(months, assay)",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-1/s1.png",
+   "chartAR": 0.7228
+  },
+  "c2": {
+   "heading": "Two lines on one chart: label= and plt.legend()",
+   "mode": "chart",
+   "idea": "Key idea",
+   "code": "import matplotlib.pyplot as plt\nmonths = [0, 1, 2, 3, 6]\na25 = [100.1, 99.9, 99.8, 99.6, 99.2]\na40 = [100.1, 99.0, 98.1, 97.2, 94.6]\nplt.plot(months, a25, marker=\"o\", label=\"25 °C / 60% RH\")\nplt.plot(months, a40, marker=\"s\", label=\"40 °C / 75% RH\")\nplt.xlabel(\"Month\")\nplt.ylabel(\"Assay (%)\")\nplt.legend()",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-1/s3.png",
+   "chartAR": 0.7579
+  },
+  "c3": {
+   "heading": "A limit line: plt.axhline()",
+   "mode": "chart",
+   "idea": "Key idea",
+   "code": "import matplotlib.pyplot as plt\nmonths = [0, 1, 2, 3, 6]\na25 = [100.1, 99.9, 99.8, 99.6, 99.2]\na40 = [100.1, 99.0, 98.1, 97.2, 94.6]\nplt.plot(months, a40, marker=\"o\")\nplt.axhline(95, color=\"red\", linestyle=\"--\")\nplt.xlabel(\"Month\")\nplt.ylabel(\"Assay (%)\")",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-1/s4.png",
+   "chartAR": 0.7579
+  },
+  "lwalk": {
+   "file": "fridge_log.py",
+   "code": "import pandas as pd\nimport matplotlib.pyplot as plt\n\n# Vaccine fridge readings every 2 hours for one day (allowed: 2 to 8 °C)\ndata = \"\"\"hour,temp\n0,4.8\n2,5.1\n4,4.6\n6,4.9\n8,5.3\n10,6.2\n12,9.4\n14,7.1\n16,5.5\n18,4.7\n20,4.4\n22,4.9\n\"\"\"\nwith open(\"fridge_log.csv\", \"w\") as f:\n    f.write(data)\n\nlog = pd.read_csv(\"fridge_log.csv\")\nplt.plot(log[\"hour\"], log[\"temp\"], marker=\"o\")\nplt.axhline(8, color=\"red\", linestyle=\"--\")\nplt.axhline(2, color=\"red\", linestyle=\"--\")\nplt.xlabel(\"Hour\")\nplt.ylabel(\"Temperature (°C)\")\nplt.title(\"Vaccine fridge, 24 hours\")\nplt.show()\n\nhigh = log[log[\"temp\"] > 8]\nprint(\"Readings:\", len(log))\nprint(\"Above 8 °C:\", len(high))\nprint(high)\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {
+      "log": "a DataFrame, 12 rows x 2 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 23,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 24,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 26,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 29,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 31,
+     "vars": {
+      "high": "a DataFrame, 1 row x 2 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 32,
+     "vars": {},
+     "output": "Readings: 12"
+    },
+    {
+     "line": 33,
+     "vars": {},
+     "output": "Above 8 °C: 1"
+    },
+    {
+     "line": 34,
+     "vars": {},
+     "output": "   hour  temp\n6    12   9.4"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output",
+   "plot": {
+    "src": "../charts/bp101t/5-1/walk.png",
+    "ar": 0.8157,
+    "step": 6
+   }
+  },
+  "e1": {
+   "title": "x and y of different lengths",
+   "code": "import matplotlib.pyplot as plt\n\nmonths = [0, 3, 6, 9, 12]\nassay = [100.1, 99.6, 99.0, 98.7]\nplt.plot(months, assay)\nplt.show()",
+   "errorLine": 5,
+   "output": "ValueError: x and y must have same first dimension, but have shapes (5,) and (4,)"
+  },
+  "e2": {
+   "title": "A colour name Matplotlib does not know",
+   "code": "import matplotlib.pyplot as plt\n\nmonths = [0, 3, 6, 9, 12]\nassay = [100.1, 99.6, 99.0, 98.7, 98.1]\nplt.plot(months, assay, color=\"grean\")\nplt.show()",
+   "errorLine": 5,
+   "output": "ValueError: 'grean' is not a valid value for color: supported inputs are (r, g, b) and (r, g, b, a) 0-1 float tuples; '#rrggbb', '#rrggbbaa', '#rgb', '#rgba' strings; named color strings; string reprs of 0-1 floats for grayscale values; 'C0', 'C1', ... strings for colors of the color cycle; and pairs combining one of the above with an alpha value"
+  },
+  "lrecap": {
+   "items": [
+    "import matplotlib.pyplot as plt, then plt.plot(x, y) draws a line plot: a point at each (x, y) pair, joined in order; plt.show() shows it.",
+    "x and y must have the same length; always pass the real x values, or Matplotlib numbers the points 0, 1, 2 ...",
+    "marker=\"o\", color=\"green\" and linestyle=\"--\" change the look; plt.xlabel(), plt.ylabel() and plt.title() name the axes and the chart.",
+    "Several plt.plot() calls draw several lines on one chart; label= and plt.legend() say which is which."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

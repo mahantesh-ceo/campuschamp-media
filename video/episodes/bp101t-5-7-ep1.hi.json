@@ -1,0 +1,635 @@
+{
+ "course": "bp101t",
+ "lesson": "5-7",
+ "episode": 1,
+ "lang": "hi",
+ "engine": "sarvam",
+ "speaker": "ritu_hi_conversation",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "Chart सच्चा होकर भी गुमराह कर सकता है। Axis की range, points के बीच की line, चुनी गई तुलना: सब reader को एक नतीजे की ओर धकेलते हैं।",
+   "tts": "Chart सच्चा होकर भी गुमराह कर सकता है। Axis की range, points के बीच की line, चुनी गई तुलना: सब reader को एक नतीजे की ओर धकेलते हैं।",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "आज: पहले axes पढ़िए, correlation का मतलब causation नहीं, और पचास percent कम का असली मतलब।",
+   "tts": "आज: पहले axes पढ़िए, correlation का मतलब causation नहीं, और पचास percent कम का असली मतलब।",
+   "reuse": false
+  },
+  {
+   "id": "../anim-readplot-01",
+   "scene": "lanim",
+   "say": "एक batch के पाँच assay results, एक साल में। यही पाँच numbers दो बार बनाए जाएँगे।",
+   "tts": "एक batch के पाँच assay results, एक साल में। यही पाँच numbers दो बार बनाए जाएँगे।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-readplot-02",
+   "scene": "lanim",
+   "say": "Axis A पर, अट्ठानवे से सौ तक, line ऊपर से नीचे तक गिरती है। यह पतन जैसा दिखता है।",
+   "tts": "Axis A पर, अट्ठानवे से सौ तक, line ऊपर से नीचे तक गिरती है। यह पतन जैसा दिखता है।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-readplot-03",
+   "scene": "lanim",
+   "say": "Axis B पर, नब्बे से एक सौ दो तक, वही line लगभग सपाट है।",
+   "tts": "Axis B पर, नब्बे से एक सौ दो तक, वही line लगभग सपाट है।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-readplot-04",
+   "scene": "lanim",
+   "say": "फ़ैसला limit करती है। एक साल बाद batch अब भी पंचानवे से तीन point एक percent ऊपर है।",
+   "tts": "फ़ैसला limit करती है। एक साल बाद batch अब भी पंचानवे से तीन point एक percent ऊपर है।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-readplot-05",
+   "scene": "lanim",
+   "say": "फिर पूछिए कि pattern को और क्या समझा सकता है, और data आपको कितना पक्का होने देता है।",
+   "tts": "फिर पूछिए कि pattern को और क्या समझा सकता है, और data आपको कितना पक्का होने देता है।",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "वही पाँच points, दो बार। अट्ठानवे से सौ तक के y axis पर गिरावट डरावनी लगती है; नब्बे से एक सौ दो तक, पचानवे पर limit के साथ, लगभग सीधी है, तीन percent की गुंजाइश के साथ।",
+   "tts": "वही पाँच points, दो बार। अट्ठानवे से सौ तक के y axis पर गिरावट डरावनी लगती है; नब्बे से एक सौ दो तक, पचानवे पर limit के साथ, लगभग सीधी है, तीन percent की गुंजाइश के साथ।",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "आठ districts: जहाँ dengue cases ज़्यादा, वहाँ paracetamol ज़्यादा बिका, r zero point nine seven। Paracetamol से dengue नहीं होता; dengue से बुखार होता है, और बुखार लोगों को paracetamol खरीदने भेजता है।",
+   "tts": "आठ districts: जहाँ dengue cases ज़्यादा, वहाँ paracetamol ज़्यादा बिका, r zero point nine seven। Paracetamol से dengue नहीं होता; dengue से बुखार होता है, और बुखार लोगों को paracetamol खरीदने भेजता है।",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "Placebo दो percent, दवा एक percent। ये पचास percent relative कमी है, पर absolute कमी एक percentage point: एक heart attack रोकने के लिए सौ patients का साल भर इलाज।",
+   "tts": "Placebo दो percent, दवा एक percent। ये पचास percent relative कमी है, पर absolute कमी एक percentage point: एक heart attack रोकने के लिए सौ patients का साल भर इलाज।",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "यह program stability study को वैसे पढ़ता है जैसे quality reviewer पढ़ेगा: तीन batches, हर एक की trend line, और यह सवाल कि product कितने समय तक अपनी limit में रहता है।",
+   "tts": "यह program stability study को वैसे पढ़ता है जैसे quality reviewer पढ़ेगा: तीन batches, हर एक की trend line, और यह सवाल कि product कितने समय तक अपनी limit में रहता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "Test के महीने, चौबीस तक, NumPy array के रूप में ताकि उन पर गणित कर सकें।",
+   "tts": "Test के महीने, चौबीस तक, NumPy array के रूप में ताकि उन पर गणित कर सकें।",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "एक dictionary: हर batch का नाम उसके assay results की list से जुड़ा है।",
+   "tts": "एक dictionary: हर batch का नाम उसके assay results की list से जुड़ा है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "हर batch का एक रंग, ताकि batch के points और उसकी trend line मेल खाएँ।",
+   "tts": "हर batch का एक रंग, ताकि batch के points और उसकी trend line मेल खाएँ।",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "दो महीने, शून्य और छत्तीस, हर trend line के सिरे। छत्तीस जानबूझकर data से आगे है।",
+   "tts": "दो महीने, शून्य और छत्तीस, हर trend line के सिरे। छत्तीस जानबूझकर data से आगे है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "किसी भी असली जवाब से बड़ी शुरुआती value, ताकि पहला batch उसे बदल दे।",
+   "tts": "किसी भी असली जवाब से बड़ी शुरुआती value, ताकि पहला batch उसे बदल दे।",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "np dot polyfit, degree एक के साथ, इस batch के points से सबसे अच्छी सीधी line ढूँढता है: उसका slope, और महीना शून्य पर वह कहाँ से शुरू होती है।",
+   "tts": "np dot polyfit, degree एक के साथ, इस batch के points से सबसे अच्छी सीधी line ढूँढता है: उसका slope, और महीना शून्य पर वह कहाँ से शुरू होती है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "वह line limit से कहाँ मिलती है: पंचानवे में से start घटाकर, slope से भाग।",
+   "tts": "वह line limit से कहाँ मिलती है: पंचानवे में से start घटाकर, slope से भाग।",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "Trend line, dashed, महीना छत्तीस तक खींची गई।",
+   "tts": "Trend line, dashed, महीना छत्तीस तक खींची गई।",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "Batch B1 के महीना चालीस point पाँच पर पंचानवे percent तक पहुँचने का अनुमान है।",
+   "tts": "Batch B1 के महीना चालीस point पाँच पर पंचानवे percent तक पहुँचने का अनुमान है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "अगर यह batch अब तक के किसी से भी जल्दी पहुँचता है, तो उसे याद रखिए।",
+   "tts": "अगर यह batch अब तक के किसी से भी जल्दी पहुँचता है, तो उसे याद रखिए।",
+   "reuse": true
+  },
+  {
+   "id": "../step-12",
+   "scene": "lwalk",
+   "say": "B2 तेज़ी से गिरता है: महीना छब्बीस point नौ। और B3, महीना चवालीस point सात।",
+   "tts": "B2 तेज़ी से गिरता है: महीना छब्बीस point नौ। और B3, महीना चवालीस point सात।",
+   "reuse": true
+  },
+  {
+   "id": "../step-13",
+   "scene": "lwalk",
+   "say": "Limit लाल line के रूप में, ताकि हर trend उसके सामने पढ़ा जा सके।",
+   "tts": "Limit लाल line के रूप में, ताकि हर trend उसके सामने पढ़ा जा सके।",
+   "reuse": true
+  },
+  {
+   "id": "../step-14",
+   "scene": "lwalk",
+   "say": "महीना चौबीस पर dotted line: इसके दाईं ओर सब अनुमान है, माप नहीं।",
+   "tts": "महीना चौबीस पर dotted line: इसके दाईं ओर सब अनुमान है, माप नहीं।",
+   "reuse": true
+  },
+  {
+   "id": "../step-15",
+   "scene": "lwalk",
+   "say": "y axis नब्बे से एक सौ दो तक, इतना चौड़ा कि limit जगह के साथ दिखे।",
+   "tts": "y axis नब्बे से एक सौ दो तक, इतना चौड़ा कि limit जगह के साथ दिखे।",
+   "reuse": true
+  },
+  {
+   "id": "../step-16",
+   "scene": "lwalk",
+   "say": "तीन गिरते batches। नारंगी वाला, B2, आख़िरी test के ठीक बाद, limit को सबसे पहले काटता है।",
+   "tts": "तीन गिरते batches। नारंगी वाला, B2, आख़िरी test के ठीक बाद, limit को सबसे पहले काटता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-17",
+   "scene": "lwalk",
+   "say": "Shelf life सबसे खराब batch से तय होती है, औसत से नहीं: B2, महीना छब्बीस point नौ पर।",
+   "tts": "Shelf life सबसे खराब batch से तय होती है, औसत से नहीं: B2, महीना छब्बीस point नौ पर।",
+   "reuse": true
+  },
+  {
+   "id": "../step-18",
+   "scene": "lwalk",
+   "say": "वह point data से सिर्फ़ दो point नौ महीने आगे है। किनारे के करीब, और line एक अनुमान है: अगले tests को इसकी पुष्टि करनी होगी।",
+   "tts": "वह point data से सिर्फ़ दो point नौ महीने आगे है। किनारे के करीब, और line एक अनुमान है: अगले tests को इसकी पुष्टि करनी होगी।",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "Trend line के लिए x और y की length बराबर चाहिए। पाँच months और चार results से TypeError आता है।",
+   "tts": "Trend line के लिए x और y की length बराबर चाहिए। पाँच months और चार results से TypeError आता है।",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "और number को round कीजिए, table को नहीं। corrcoef table लौटाता है, इसलिए round करने से पहले zero, one वाली value लीजिए।",
+   "tts": "और number को round कीजिए, table को नहीं। corrcoef table लौटाता है, इसलिए round करने से पहले zero, one वाली value लीजिए।",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "Ice cream की बिक्री और heat stroke cases के बीच correlation zero point nine five है। आप क्या निष्कर्ष निकाल सकते हैं?",
+   "tts": "Ice cream की बिक्री और heat stroke cases के बीच correlation zero point nine five है। आप क्या निष्कर्ष निकाल सकते हैं?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "सही जवाब है A: They rise together; a third factor, hot weather, may drive both। Correlation दिखाता है कि वे साथ चलते हैं, क्यों नहीं। गर्म मौसम दोनों से जुड़ा confounder है।",
+   "tts": "सही जवाब है A: They rise together; a third factor, hot weather, may drive both। Correlation दिखाता है कि वे साथ चलते हैं, क्यों नहीं। गर्म मौसम दोनों से जुड़ा confounder है।",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "चलिए, एक बार दोहरा लेते हैं।",
+   "tts": "चलिए, एक बार दोहरा लेते हैं।",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "Shape से पहले axes के numbers पढ़िए: Matplotlib range को data के हिसाब से fit करता है। बदलाव को उसकी limit से आँकिए, और bar charts 0 से शुरू कीजिए।",
+   "tts": "Shape से पहले axes के numbers पढ़िए: Matplotlib range को data के हिसाब से fit करता है। बदलाव को उसकी limit से आँकिए, और bar charts 0 से शुरू कीजिए।",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Degree one के साथ polyfit सीधी trend line fit करता है। Data से आगे यह extrapolation है, एक अनुमान जिसकी पुष्टि आगे के tests करेंगे।",
+   "tts": "Degree one के साथ polyfit सीधी trend line fit करता है। Data से आगे यह extrapolation है, एक अनुमान जिसकी पुष्टि आगे के tests करेंगे।",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "corrcoef r देता है। मज़बूत correlation न यह दिखाता है कि कौन किसका कारण है, न confounder को खारिज करता है।",
+   "tts": "corrcoef r देता है। मज़बूत correlation न यह दिखाता है कि कौन किसका कारण है, न confounder को खारिज करता है।",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "Means के अंतर की तुलना फैलाव और n से कीजिए; जब error bars बहुत overlap करें, data groups को अलग नहीं कर सकता।",
+   "tts": "Means के अंतर की तुलना फैलाव और n से कीजिए; जब error bars बहुत overlap करें, data groups को अलग नहीं कर सकता।",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🔍",
+   "title": "Chart सच्चा होकर भी गुमराह कर सकता है",
+   "learn": [
+    "Truncated axis chart के संदेश को कैसे बदलता है, और बदलाव को उसकी limit से कैसे परखें",
+    "np.polyfit() से trend line कैसे fit करें, और data से आगे extrapolation में सावधानी क्यों चाहिए",
+    "np.corrcoef() से correlation coefficient कैसे निकालें, और correlation कारण साबित क्यों नहीं करता"
+   ],
+   "label": "BP101T · Lesson 5.7",
+   "learnT": "इस video में"
+  },
+  "lanim": {
+   "title": "Same data, two stories",
+   "actors": [
+    {
+     "id": "data",
+     "type": "card",
+     "title": "Assay, one batch (%)",
+     "icon": "📈",
+     "color": "slate",
+     "mono": true,
+     "lines": [
+      "month  0    3    6    9   12",
+      "assay 100.1 99.6 99.0 98.7 98.1",
+      "axis A: 98 to 100.5",
+      "axis B: 90 to 102",
+      "limit: 95"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 340,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 172
+     }
+    },
+    {
+     "id": "axis",
+     "type": "pill",
+     "text": "1 · read the axis numbers",
+     "color": "indigo",
+     "desktop": {
+      "x": 420,
+      "y": 44,
+      "w": 340,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 196,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "limit",
+     "type": "pill",
+     "text": "2 · compare with the limit",
+     "color": "amber",
+     "desktop": {
+      "x": 420,
+      "y": 104,
+      "w": 340,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 236,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "ask",
+     "type": "pill",
+     "text": "3 · ask what else could explain it",
+     "color": "emerald",
+     "desktop": {
+      "x": 420,
+      "y": 164,
+      "w": 340,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 276,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "What the reader sees",
+     "desktop": {
+      "x": 40,
+      "y": 244,
+      "w": 720,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 324,
+      "w": 328,
+      "h": 264
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "data"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "data",
+       "line": 1
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "axis"
+      },
+      {
+       "do": "pulse",
+       "target": "axis"
+      },
+      {
+       "do": "highlightLine",
+       "target": "data",
+       "line": 2
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Axis A: the line falls the full height"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "data",
+       "line": 3
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Axis B: the line falls gently"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "limit"
+      },
+      {
+       "do": "pulse",
+       "target": "limit"
+      },
+      {
+       "do": "highlightLine",
+       "target": "data",
+       "line": 4
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Drop 2.0 %, still 3.1 % above the limit"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "ask"
+      },
+      {
+       "do": "pulse",
+       "target": "ask"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Shape → numbers → limit → other explanations"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "पहले axes पढ़िए",
+   "mode": "chart",
+   "idea": "मुख्य बात",
+   "code": "import matplotlib.pyplot as plt\nmonths = [0, 3, 6, 9, 12]\nassay = [100.1, 99.6, 99.0, 98.7, 98.1]\nfig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10, 4))\nax1.plot(months, assay, marker=\"o\")\nax1.set_title(\"Automatic axis: looks steep\")\nax1.set_xlabel(\"Month\")\nax1.set_ylabel(\"Assay (%)\")\nax2.plot(months, assay, marker=\"o\")\nax2.axhline(95, color=\"red\", linestyle=\"--\", label=\"Limit 95 %\")\nax2.set_ylim(90, 102)\nax2.set_title(\"With the limit: well inside\")\nax2.set_xlabel(\"Month\")\nax2.legend()",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-7/s1.png",
+   "chartAR": 0.4491
+  },
+  "c2": {
+   "heading": "Correlation कारण नहीं है",
+   "mode": "chart",
+   "idea": "मुख्य बात",
+   "code": "import matplotlib.pyplot as plt\nimport numpy as np\nparacetamol = [120, 180, 260, 310, 150, 400, 220, 350]\ndengue = [14, 25, 30, 44, 15, 52, 31, 40]\nplt.scatter(paracetamol, dengue)\nplt.title(\"Paracetamol sales and dengue cases\")\nplt.xlabel(\"Paracetamol strips sold (hundreds)\")\nplt.ylabel(\"Dengue cases\")",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-7/s3.png",
+   "chartAR": 0.8034
+  },
+  "c3": {
+   "heading": "Relative और absolute: \"50% कम\" का मतलब",
+   "mode": "chart",
+   "idea": "मुख्य बात",
+   "code": "import matplotlib.pyplot as plt\nplacebo = 20 / 1000 * 100\ndrug = 10 / 1000 * 100\nbars = plt.bar([\"Placebo\", \"Drug\"], [placebo, drug])\nplt.bar_label(bars, fmt=\"%.1f %%\")\nplt.title(\"Heart attacks in one year\")\nplt.ylabel(\"Patients (%)\")\nplt.ylim(0, 2.5)",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-7/s5.png",
+   "chartAR": 0.7657
+  },
+  "lwalk": {
+   "file": "stability_trend.py",
+   "code": "import matplotlib.pyplot as plt\nimport numpy as np\n\n# Long-term stability: assay (% of label claim) of three batches (illustrative data)\nmonths = np.array([0, 3, 6, 9, 12, 18, 24])\nbatches = {\n    \"B1\": [100.2, 99.8, 99.3, 99.0, 98.6, 97.9, 97.1],\n    \"B2\": [99.8, 99.2, 98.7, 98.1, 97.6, 96.5, 95.6],\n    \"B3\": [100.5, 100.1, 99.8, 99.3, 99.0, 98.2, 97.6],\n}\ncolors = {\"B1\": \"tab:blue\", \"B2\": \"tab:orange\", \"B3\": \"tab:green\"}\nLIMIT = 95\nfuture = np.array([0, 36])\n\nearliest = 1000\nfor name in batches:\n    assay = batches[name]\n    slope, start = np.polyfit(months, assay, 1)\n    reach = (LIMIT - start) / slope\n    plt.plot(months, assay, \"o\", color=colors[name], label=name)\n    plt.plot(future, slope * future + start, \"--\", color=colors[name])\n    print(name, \"reaches 95 % at month\", round(reach, 1))\n    if reach < earliest:\n        earliest = reach\n        worst = name\n\nplt.axhline(LIMIT, color=\"red\", label=\"Limit 95 %\")\nplt.axvline(24, color=\"gray\", linestyle=\":\", label=\"Last test: month 24\")\nplt.title(\"Stability of three batches\")\nplt.xlabel(\"Month\")\nplt.ylabel(\"Assay (% of label claim)\")\nplt.ylim(90, 102)\nplt.legend(loc=\"lower left\")\nplt.show()\n\nprint(\"Earliest:\", worst, \"at month\", round(earliest, 1))\nprint(\"Months beyond the data:\", round(earliest - 24, 1))\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 11,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 13,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 15,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 18,
+     "vars": {
+      "slope (B1)": "-0.127",
+      "start (B1)": "100.15"
+     },
+     "output": null
+    },
+    {
+     "line": 19,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 21,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 22,
+     "vars": {},
+     "output": "B1 reaches 95 % at month 40.5"
+    },
+    {
+     "line": 23,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 22,
+     "vars": {},
+     "output": "B2 reaches 95 % at month 26.9\nB3 reaches 95 % at month 44.7"
+    },
+    {
+     "line": 27,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 28,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 32,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 34,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 36,
+     "vars": {},
+     "output": "Earliest: B2 at month 26.9"
+    },
+    {
+     "line": 37,
+     "vars": {},
+     "output": "Months beyond the data: 2.9"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output",
+   "plot": {
+    "src": "../charts/bp101t/5-7/walk.png",
+    "ar": 0.7949,
+    "step": 15
+   }
+  },
+  "e1": {
+   "title": "अलग-अलग लंबाई के x और y",
+   "code": "import numpy as np\n\nmonths = [0, 3, 6, 9, 12]\nassay = [100.1, 99.6, 99.0, 98.7]\nslope, start = np.polyfit(months, assay, 1)",
+   "errorLine": 5,
+   "output": "TypeError: expected x and y to have same length"
+  },
+  "e2": {
+   "title": "पूरी correlation table को round करना",
+   "code": "import numpy as np\n\nx = [1, 2, 3, 4]\ny = [2, 4, 5, 8]\nr = np.corrcoef(x, y)\nprint(round(r, 2))",
+   "errorLine": 6,
+   "output": "TypeError: type numpy.ndarray doesn't define __round__ method"
+  },
+  "lrecap": {
+   "items": [
+    "Shape से पहले axes के numbers पढ़िए: Matplotlib range को data के हिसाब से fit करता है। बदलाव को उसकी limit से आँकिए, और bar charts 0 से शुरू कीजिए।",
+    "np.polyfit(x, y, 1) सीधी trend line fit करता है; data से आगे यह extrapolation है, एक अनुमान जिसकी पुष्टि आगे के tests करेंगे।",
+    "np.corrcoef(x, y)[0, 1] r देता है; मज़बूत correlation न यह दिखाता है कि कौन किसका कारण है, न confounder को खारिज करता है।",
+    "Means के अंतर की तुलना फैलाव और n से कीजिए; जब error bars बहुत overlap करें, data groups को अलग नहीं कर सकता।"
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

@@ -1,0 +1,559 @@
+{
+ "course": "bp101t",
+ "lesson": "4-5",
+ "episode": 1,
+ "lang": "kn",
+ "engine": "sarvam",
+ "speaker": "chaitra_kn_conversation",
+ "voiceName": "Chaitra",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "ಯಾವ batches release ಮಾಡಬಹುದು? ನೂರಾರು rows ನಲ್ಲಿ ಪಾಸ್ ಆಗುವವು ಮಾತ್ರ ಬೇಕು.",
+   "tts": "ಯಾವ batches release ಮಾಡಬಹುದು? ನೂರಾರು rows ನಲ್ಲಿ ಪಾಸ್ ಆಗುವವು ಮಾತ್ರ ಬೇಕು.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "ಇವತ್ತು: conditions ಇಂದ DataFrame filter ಮಾಡುವುದು, ಅವನ್ನು ಜೋಡಿಸುವುದು, ಮತ್ತು loc ಇಂದ values set ಮಾಡುವುದು.",
+   "tts": "ಇವತ್ತು: conditions ಇಂದ DataFrame filter ಮಾಡುವುದು, ಅವನ್ನು ಜೋಡಿಸುವುದು, ಮತ್ತು loc ಇಂದ values set ಮಾಡುವುದು.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-mask-01",
+   "scene": "lanim",
+   "say": "ಇದು assay column. Specification ತೊಂಬತ್ತೈದರಿಂದ ನೂರ ಐದು ಅನ್ನುತ್ತೆ. ಯಾವ batches ಅದನ್ನು ಪೂರೈಸುತ್ತವೆ?",
+   "tts": "ಇದು assay column. Specification ತೊಂಬತ್ತೈದರಿಂದ ನೂರ ಐದು ಅನ್ನುತ್ತೆ. ಯಾವ batches ಅದನ್ನು ಪೂರೈಸುತ್ತವೆ?",
+   "reuse": true
+  },
+  {
+   "id": "../anim-mask-02",
+   "scene": "lanim",
+   "say": "between ಪ್ರತಿ value ಅನ್ನು ಒಟ್ಟಿಗೆ check ಮಾಡಿ ಪ್ರತಿ batch ಗೆ True ಅಥವಾ False ಕೊಡುತ್ತೆ. ಉತ್ತರಗಳ ಆ column ಏ mask.",
+   "tts": "between ಪ್ರತಿ value ಅನ್ನು ಒಟ್ಟಿಗೆ check ಮಾಡಿ ಪ್ರತಿ batch ಗೆ True ಅಥವಾ False ಕೊಡುತ್ತೆ. ಉತ್ತರಗಳ ಆ column ಏ mask.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-mask-03",
+   "scene": "lanim",
+   "say": "Tilde mask ಅನ್ನು ತಿರುಗಿಸುತ್ತೆ, ಹಾಗಾಗಿ ಈಗ True limits ಹೊರಗಿನ batches ಅನ್ನು ಗುರುತಿಸುತ್ತೆ: B ನೂರ ಎರಡು ಮತ್ತು B ನೂರ ಎಂಟು.",
+   "tts": "Tilde mask ಅನ್ನು ತಿರುಗಿಸುತ್ತೆ, ಹಾಗಾಗಿ ಈಗ True limits ಹೊರಗಿನ batches ಅನ್ನು ಗುರುತಿಸುತ್ತೆ: B ನೂರ ಎರಡು ಮತ್ತು B ನೂರ ಎಂಟು.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-mask-04",
+   "scene": "lanim",
+   "say": "Mask ಅನ್ನು brackets ಒಳಗೆ ಇಡಿ, True rows ಮಾತ್ರ ಹಾದುಬರುತ್ತವೆ. Table filter ಆಯಿತು.",
+   "tts": "Mask ಅನ್ನು brackets ಒಳಗೆ ಇಡಿ, True rows ಮಾತ್ರ ಹಾದುಬರುತ್ತವೆ. Table filter ಆಯಿತು.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-mask-05",
+   "scene": "lanim",
+   "say": "ಮತ್ತು loc ಜೊತೆ, ಅದೇ mask ಯಾವ rows ಬದಲಿಸಬೇಕು ಅಂತ ಆಯ್ಕೆ ಮಾಡುತ್ತೆ: ಆ ಎರಡು batches Hold ಆಗುತ್ತವೆ, ಉಳಿದವು Release ಆಗಿಯೇ ಇರುತ್ತವೆ.",
+   "tts": "ಮತ್ತು loc ಜೊತೆ, ಅದೇ mask ಯಾವ rows ಬದಲಿಸಬೇಕು ಅಂತ ಆಯ್ಕೆ ಮಾಡುತ್ತೆ: ಆ ಎರಡು batches Hold ಆಗುತ್ತವೆ, ಉಳಿದವು Release ಆಗಿಯೇ ಇರುತ್ತವೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-mask-06",
+   "scene": "lanim",
+   "say": "Condition, mask, filter. Loop ಇಲ್ಲ, if ಇಲ್ಲ, ಮತ್ತು ಇದೇ ಮೂರು steps ಹತ್ತು batches ಗೂ ಹತ್ತು ಸಾವಿರಕ್ಕೂ ಕೆಲಸ ಮಾಡುತ್ತವೆ.",
+   "tts": "Condition, mask, filter. Loop ಇಲ್ಲ, if ಇಲ್ಲ, ಮತ್ತು ಇದೇ ಮೂರು steps ಹತ್ತು batches ಗೂ ಹತ್ತು ಸಾವಿರಕ್ಕೂ ಕೆಲಸ ಮಾಡುತ್ತವೆ.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "Column ಮೇಲಿನ condition ಪ್ರತಿ row ಗೆ True ಅಥವಾ False ಕೊಡುತ್ತೆ. ಅದನ್ನು square brackets ಒಳಗೆ ಇಟ್ಟರೆ True rows ಮಾತ್ರ ಉಳಿಯುತ್ತವೆ: batch B2, ತೊಂಬತ್ನಾಲ್ಕು point ಒಂದು.",
+   "tts": "Column ಮೇಲಿನ condition ಪ್ರತಿ row ಗೆ True ಅಥವಾ False ಕೊಡುತ್ತೆ. ಅದನ್ನು square brackets ಒಳಗೆ ಇಟ್ಟರೆ True rows ಮಾತ್ರ ಉಳಿಯುತ್ತವೆ: batch B2, ತೊಂಬತ್ನಾಲ್ಕು point ಒಂದು.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "ಎರಡು conditions ampersand ಇಂದ ಸೇರುತ್ತವೆ, ಪ್ರತಿಯೊಂದಕ್ಕೂ ತನ್ನದೇ ದುಂಡು brackets ಬೇಕು. ತೊಂಬತ್ತೈದರಿಂದ ನೂರ ಐದರ ಒಳಗೆ B1 ಮಾತ್ರ; B3, ನೂರ ಆರು, ಹೆಚ್ಚು.",
+   "tts": "ಎರಡು conditions ampersand ಇಂದ ಸೇರುತ್ತವೆ, ಪ್ರತಿಯೊಂದಕ್ಕೂ ತನ್ನದೇ ದುಂಡು brackets ಬೇಕು. ತೊಂಬತ್ತೈದರಿಂದ ನೂರ ಐದರ ಒಳಗೆ B1 ಮಾತ್ರ; B3, ನೂರ ಆರು, ಹೆಚ್ಚು.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "loc rows ಮತ್ತು column ಅನ್ನು ಒಟ್ಟಿಗೆ ಆರಿಸುತ್ತೆ, ಹಾಗಾಗಿ values set ಮಾಡಬಹುದು. ಪ್ರತಿ batch Release ಇಂದ ಶುರುವಾಗುತ್ತೆ, ಕಡಿಮೆ ಇರುವುದು Hold ಆಗುತ್ತೆ.",
+   "tts": "loc rows ಮತ್ತು column ಅನ್ನು ಒಟ್ಟಿಗೆ ಆರಿಸುತ್ತೆ, ಹಾಗಾಗಿ values set ಮಾಡಬಹುದು. ಪ್ರತಿ batch Release ಇಂದ ಶುರುವಾಗುತ್ತೆ, ಕಡಿಮೆ ಇರುವುದು Hold ಆಗುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "ಈ program specification ಅನ್ನು ಪ್ರತಿ batch ಮೇಲೆ ಒಟ್ಟಿಗೆ ಅನ್ವಯಿಸಿ ಯಾವುದನ್ನು release ಮಾಡಬಹುದು ಅಂತ ತೀರ್ಮಾನಿಸುತ್ತೆ.",
+   "tts": "ಈ program specification ಅನ್ನು ಪ್ರತಿ batch ಮೇಲೆ ಒಟ್ಟಿಗೆ ಅನ್ವಯಿಸಿ ಯಾವುದನ್ನು release ಮಾಡಬಹುದು ಅಂತ ತೀರ್ಮಾನಿಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "ಸ್ವಚ್ಛ ಮಾಡಿದ QC results: ಹತ್ತು batches, assay, dissolution ಮತ್ತು hardness ಜೊತೆ. ಹದಿನಾರರಿಂದ ಹತ್ತೊಂಬತ್ತರವರೆಗಿನ lines ಅವನ್ನು save ಮಾಡಿ q c ಗೆ ಓದುತ್ತವೆ.",
+   "tts": "ಸ್ವಚ್ಛ ಮಾಡಿದ QC results: ಹತ್ತು batches, assay, dissolution ಮತ್ತು hardness ಜೊತೆ. ಹದಿನಾರರಿಂದ ಹತ್ತೊಂಬತ್ತರವರೆಗಿನ lines ಅವನ್ನು save ಮಾಡಿ q c ಗೆ ಓದುತ್ತವೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "ಇಡೀ specification ಒಂದೇ line ನಲ್ಲಿ. Assay ತೊಂಬತ್ತೈದು ಮತ್ತು ನೂರ ಐದರ ನಡುವೆ, ಮತ್ತು, ampersand ಜೊತೆ, dissolution ಕನಿಷ್ಠ ಎಂಬತ್ತು. ಎರಡನ್ನೂ ಪೂರೈಸುವ ಪ್ರತಿ batch ಗೆ in spec True.",
+   "tts": "ಇಡೀ specification ಒಂದೇ line ನಲ್ಲಿ. Assay ತೊಂಬತ್ತೈದು ಮತ್ತು ನೂರ ಐದರ ನಡುವೆ, ಮತ್ತು, ampersand ಜೊತೆ, dissolution ಕನಿಷ್ಠ ಎಂಬತ್ತು. ಎರಡನ್ನೂ ಪೂರೈಸುವ ಪ್ರತಿ batch ಗೆ in spec True.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "ಹೊಸ status column, ಮೊದಲಿಗೆ ಪ್ರತಿ batch ಗೆ Release.",
+   "tts": "ಹೊಸ status column, ಮೊದಲಿಗೆ ಪ್ರತಿ batch ಗೆ Release.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "Tilde mask ಅನ್ನು ತಿರುಗಿಸುತ್ತೆ. loc spec ಹೊರಗಿನ batches ಆಯ್ಕೆ ಮಾಡಿ ಅವುಗಳ status ಅನ್ನು Hold ಮಾಡುತ್ತೆ.",
+   "tts": "Tilde mask ಅನ್ನು ತಿರುಗಿಸುತ್ತೆ. loc spec ಹೊರಗಿನ batches ಆಯ್ಕೆ ಮಾಡಿ ಅವುಗಳ status ಅನ್ನು Hold ಮಾಡುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "ಮತ್ತೆ loc, ಈ ಸಲ hold ಆದ batches ಅನ್ನು ಕಾರಣ ವಿವರಿಸುವ ಮೂರು columns ಜೊತೆ ಮಾತ್ರ ತೋರಿಸಲು. B ನೂರ ಎರಡು ಮತ್ತು B ನೂರ ಎಂಟು assay ನಲ್ಲಿ fail; B ನೂರ ಮೂರು ಮತ್ತು B ನೂರ ಆರು dissolution ನಲ್ಲಿ.",
+   "tts": "ಮತ್ತೆ loc, ಈ ಸಲ hold ಆದ batches ಅನ್ನು ಕಾರಣ ವಿವರಿಸುವ ಮೂರು columns ಜೊತೆ ಮಾತ್ರ ತೋರಿಸಲು. B ನೂರ ಎರಡು ಮತ್ತು B ನೂರ ಎಂಟು assay ನಲ್ಲಿ fail; B ನೂರ ಮೂರು ಮತ್ತು B ನೂರ ಆರು dissolution ನಲ್ಲಿ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "Status column ಮೇಲೆ value counts: ಆರು release, ನಾಲ್ಕು hold.",
+   "tts": "Status column ಮೇಲೆ value counts: ಆರು release, ನಾಲ್ಕು hold.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "Ampersand ಇಂದ ಜೋಡಿಸಿದ ಎರಡು conditions, ಪ್ರತಿಯೊಂದೂ ತನ್ನದೇ brackets ನಲ್ಲಿ: Paracetamol, ಮತ್ತು released.",
+   "tts": "Ampersand ಇಂದ ಜೋಡಿಸಿದ ಎರಡು conditions, ಪ್ರತಿಯೊಂದೂ ತನ್ನದೇ brackets ನಲ್ಲಿ: Paracetamol, ಮತ್ತು released.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "ಮೂರು Paracetamol batches ಹೊರಗೆ ಹೋಗಬಹುದು: B ನೂರ ಒಂದು, B ನೂರ ಐದು ಮತ್ತು B ನೂರ ಒಂಬತ್ತು.",
+   "tts": "ಮೂರು Paracetamol batches ಹೊರಗೆ ಹೋಗಬಹುದು: B ನೂರ ಒಂದು, B ನೂರ ಐದು ಮತ್ತು B ನೂರ ಒಂಬತ್ತು.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "pandas ನಲ್ಲಿ conditions ampersand ಇಂದ ಸೇರುತ್ತವೆ, and ಪದದಿಂದ ಅಲ್ಲ. and ಬಳಸಿದರೆ ValueError: Series ನ truth value ambiguous.",
+   "tts": "pandas ನಲ್ಲಿ conditions ampersand ಇಂದ ಸೇರುತ್ತವೆ, and ಪದದಿಂದ ಅಲ್ಲ. and ಬಳಸಿದರೆ ValueError: Series ನ truth value ambiguous.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "ಮತ್ತು ಹಲವು columns ಆರಿಸಲು ಅವುಗಳ ಹೆಸರುಗಳನ್ನು list ನಲ್ಲಿ, double square brackets ಒಳಗೆ ಇಡಿ. Single brackets KeyError ಕೊಡುತ್ತವೆ.",
+   "tts": "ಮತ್ತು ಹಲವು columns ಆರಿಸಲು ಅವುಗಳ ಹೆಸರುಗಳನ್ನು list ನಲ್ಲಿ, double square brackets ಒಳಗೆ ಇಡಿ. Single brackets KeyError ಕೊಡುತ್ತವೆ.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "ಒಂದು batch ನ assay ನಿಖರವಾಗಿ ನೂರ ಐದು. ತೊಂಬತ್ತೈದು ಮತ್ತು ನೂರ ಐದರ between ಅದಕ್ಕೆ True ಆಗುತ್ತಾ?",
+   "tts": "ಒಂದು batch ನ assay ನಿಖರವಾಗಿ ನೂರ ಐದು. ತೊಂಬತ್ತೈದು ಮತ್ತು ನೂರ ಐದರ between ಅದಕ್ಕೆ True ಆಗುತ್ತಾ?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "ಸರಿಯಾದ ಉತ್ತರ C: ಹೌದು, between ಎರಡೂ ತುದಿ ಸೇರಿಸುತ್ತೆ. Default ಆಗಿ ಎರಡೂ ತುದಿ ಸೇರುತ್ತವೆ, pharmacopoeial range ತರಹ.",
+   "tts": "ಸರಿಯಾದ ಉತ್ತರ C: ಹೌದು, between ಎರಡೂ ತುದಿ ಸೇರಿಸುತ್ತೆ. Default ಆಗಿ ಎರಡೂ ತುದಿ ಸೇರುತ್ತವೆ, pharmacopoeial range ತರಹ.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "tts": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "Square brackets ನಲ್ಲಿ ಒಂದು column ಹೆಸರು ಒಂದು column ಆಯ್ಕೆ ಮಾಡುತ್ತೆ, ಅಂದರೆ Series. Double brackets ನಲ್ಲಿ ಹೆಸರುಗಳ list ಹಲವು columns, ಅಂದರೆ DataFrame.",
+   "tts": "Square brackets ನಲ್ಲಿ ಒಂದು column ಹೆಸರು ಒಂದು column ಆಯ್ಕೆ ಮಾಡುತ್ತೆ, ಅಂದರೆ Series. Double brackets ನಲ್ಲಿ ಹೆಸರುಗಳ list ಹಲವು columns, ಅಂದರೆ DataFrame.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "assay ತೊಂಬತ್ತೈದಕ್ಕಿಂತ ಕಡಿಮೆ ತರಹದ condition mask ಮಾಡುತ್ತೆ: ಪ್ರತಿ row ಗೆ True ಅಥವಾ False. Mask ನ sum Trues ಎಣಿಸುತ್ತೆ.",
+   "tts": "assay ತೊಂಬತ್ತೈದಕ್ಕಿಂತ ಕಡಿಮೆ ತರಹದ condition mask ಮಾಡುತ್ತೆ: ಪ್ರತಿ row ಗೆ True ಅಥವಾ False. Mask ನ sum Trues ಎಣಿಸುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "Mask ಅನ್ನು square brackets ನಲ್ಲಿ ಇಟ್ಟರೆ table filter ಆಗುತ್ತೆ. True rows ಮಾತ್ರ ಅವುಗಳ labels ಜೊತೆ ಉಳಿಯುತ್ತೆ, original table ಬದಲಾಗಲ್ಲ.",
+   "tts": "Mask ಅನ್ನು square brackets ನಲ್ಲಿ ಇಟ್ಟರೆ table filter ಆಗುತ್ತೆ. True rows ಮಾತ್ರ ಅವುಗಳ labels ಜೊತೆ ಉಳಿಯುತ್ತೆ, original table ಬದಲಾಗಲ್ಲ.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "Masks ಅನ್ನು and, or ಮತ್ತು not ಇಂದ ಜೋಡಿಸಿ, ಪ್ರತಿ condition ತನ್ನ brackets ನಲ್ಲಿ. between range test ಮಾಡುತ್ತೆ, ತುದಿಗಳು ಸೇರಿ, isin list test ಮಾಡುತ್ತೆ.",
+   "tts": "Masks ಅನ್ನು and, or ಮತ್ತು not ಇಂದ ಜೋಡಿಸಿ, ಪ್ರತಿ condition ತನ್ನ brackets ನಲ್ಲಿ. between range test ಮಾಡುತ್ತೆ, ತುದಿಗಳು ಸೇರಿ, isin list test ಮಾಡುತ್ತೆ.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🎯",
+   "title": "ಯಾವ batches release ಮಾಡಬಹುದು?",
+   "learn": [
+    "[\"name\"] ಮತ್ತು [[\"a\", \"b\"]] ಇಂದ ಒಂದು column, ಅಥವಾ ಹಲವು, ಆಯ್ಕೆ ಮಾಡುವುದು ಹೇಗೆ",
+    "qc[\"assay\"] < 95 ತರಹದ condition True ಮತ್ತು False ಗಳ column ಆಗಿ ಹೇಗೆ ಬದಲಾಗುತ್ತೆ, ಅದನ್ನು mask ಅನ್ನುತ್ತಾರೆ, ಮತ್ತು mask rows ಅನ್ನು ಹೇಗೆ filter ಮಾಡುತ್ತೆ",
+    "Conditions ಅನ್ನು & (and), | (or) ಮತ್ತು ~ (not) ಇಂದ ಜೋಡಿಸುವುದು, ಮತ್ತು between() ಹಾಗೂ isin() ಬಳಸುವುದು ಹೇಗೆ"
+   ],
+   "label": "BP101T · Lesson 4.5",
+   "learnT": "ಈ video ದಲ್ಲಿ"
+  },
+  "lanim": {
+   "title": "A mask lets the right rows through",
+   "actors": [
+    {
+     "id": "col",
+     "type": "card",
+     "title": "qc[\"assay\"]",
+     "icon": "📊",
+     "color": "slate",
+     "mono": true,
+     "lines": [
+      "B101    99.2",
+      "B102    94.1",
+      "B103   101.5",
+      "B108   106.2",
+      "B110    96.4"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 300,
+      "h": 186
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 168
+     }
+    },
+    {
+     "id": "m1",
+     "type": "pill",
+     "text": "between(95, 105) → True / False",
+     "color": "indigo",
+     "desktop": {
+      "x": 380,
+      "y": 36,
+      "w": 380,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 192,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "m2",
+     "type": "pill",
+     "text": "~ok → the batches outside",
+     "color": "amber",
+     "desktop": {
+      "x": 380,
+      "y": 84,
+      "w": 380,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 228,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "m3",
+     "type": "pill",
+     "text": "qc[~ok] → keep only those rows",
+     "color": "rose",
+     "desktop": {
+      "x": 380,
+      "y": 132,
+      "w": 380,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 264,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "m4",
+     "type": "pill",
+     "text": "qc.loc[~ok, \"status\"] = \"Hold\"",
+     "color": "emerald",
+     "desktop": {
+      "x": 380,
+      "y": 180,
+      "w": 380,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 300,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 240,
+      "w": 720,
+      "h": 200
+     },
+     "mobile": {
+      "x": 16,
+      "y": 344,
+      "w": 328,
+      "h": 244
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "col"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "scanLines",
+       "target": "col"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "m1"
+      },
+      {
+       "do": "pulse",
+       "target": "m1"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "ok:  True False True False True"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "m2"
+      },
+      {
+       "do": "pulse",
+       "target": "m2"
+      },
+      {
+       "do": "highlightLine",
+       "target": "col",
+       "line": 1
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "~ok: False True False True False"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "m3"
+      },
+      {
+       "do": "pulse",
+       "target": "m3"
+      },
+      {
+       "do": "highlightLine",
+       "target": "col",
+       "line": 3
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "qc[~ok]: B102 94.1, B108 106.2"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "m4"
+      },
+      {
+       "do": "pulse",
+       "target": "m4"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "status: B102 Hold, B108 Hold"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "10 batches checked in one line"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "True ಇರುವ rows ಉಳಿಸಿ",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import pandas as pd\nqc = pd.DataFrame({\n    \"batch\": [\"B1\", \"B2\", \"B3\"],\n    \"assay\": [99.2, 94.1, 101.5],\n})\nlow = qc[\"assay\"] < 95\nprint(qc[low])",
+   "output": "  batch  assay\n1    B2   94.1",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "ಎರಡು conditions: & ಮತ್ತು |",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import pandas as pd\nqc = pd.DataFrame({\n    \"batch\": [\"B1\", \"B2\", \"B3\"],\n    \"assay\": [99.2, 94.1, 106.0],\n})\nok = (qc[\"assay\"] >= 95) & (qc[\"assay\"] <= 105)\nprint(qc[ok][\"batch\"].tolist())",
+   "output": "['B1']",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": ".loc: rows ಮತ್ತು columns ಒಟ್ಟಿಗೆ, ಮತ್ತು values set ಮಾಡುವುದು",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import pandas as pd\nqc = pd.DataFrame({\n    \"batch\": [\"B1\", \"B2\", \"B3\"],\n    \"assay\": [99.2, 94.1, 101.5],\n})\nqc[\"status\"] = \"Release\"\nqc.loc[qc[\"assay\"] < 95, \"status\"] = \"Hold\"\nprint(qc)",
+   "output": "  batch  assay   status\n0    B1   99.2  Release\n1    B2   94.1     Hold\n2    B3  101.5  Release",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "release_check.py",
+   "code": "import pandas as pd\n\n# Cleaned QC results for ten batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,79,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,106.2,91,6.0\nB109,Paracetamol,100.9,87,6.4\nB110,Amoxicillin,96.4,84,5.9\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\nin_spec = qc[\"assay\"].between(95, 105) & (qc[\"dissolution\"] >= 80)\nqc[\"status\"] = \"Release\"\nqc.loc[~in_spec, \"status\"] = \"Hold\"\nprint(qc.loc[~in_spec, [\"batch\", \"assay\", \"dissolution\"]])\nprint(qc[\"status\"].value_counts())\npara = qc[(qc[\"drug\"] == \"Paracetamol\") & (qc[\"status\"] == \"Release\")]\nprint(\"Paracetamol to release:\", list(para[\"batch\"]))\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {
+      "data": "the file's text, 11 lines",
+      "qc": "a DataFrame, 10 rows x 5 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 20,
+     "vars": {
+      "in_spec": "a mask: 6 True, 4 False"
+     },
+     "output": null
+    },
+    {
+     "line": 21,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 22,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 23,
+     "vars": {},
+     "output": "  batch  assay  dissolution\n1  B102   94.1           88\n2  B103  101.5           76\n5  B106   98.7           79\n7  B108  106.2           91"
+    },
+    {
+     "line": 24,
+     "vars": {},
+     "output": "status\nRelease    6\nHold       4\nName: count, dtype: int64"
+    },
+    {
+     "line": 25,
+     "vars": {
+      "para": "a DataFrame, 3 rows x 6 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 26,
+     "vars": {},
+     "output": "Paracetamol to release: ['B101', 'B105', 'B109']"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "& ಬದಲು and",
+   "code": "import pandas as pd\n\nqc = pd.DataFrame({\"assay\": [99.2, 94.1, 106.2], \"dissolution\": [92, 88, 76]})\nprint(qc[(qc[\"assay\"] >= 95) and (qc[\"dissolution\"] >= 80)])",
+   "errorLine": 4,
+   "output": "ValueError: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all()."
+  },
+  "e2": {
+   "title": "Single brackets ನಲ್ಲಿ ಎರಡು column names",
+   "code": "import pandas as pd\n\nqc = pd.DataFrame({\"batch\": [\"B101\", \"B102\"], \"assay\": [99.2, 94.1]})\nprint(qc[\"batch\", \"assay\"])",
+   "errorLine": 4,
+   "output": "KeyError: ('batch', 'assay')"
+  },
+  "lrecap": {
+   "items": [
+    "df[\"a\"] ಒಂದು column ಆಯ್ಕೆ ಮಾಡುತ್ತೆ (Series); df[[\"a\", \"b\"]] ಹಲವು (DataFrame).",
+    "df[\"assay\"] < 95 ತರಹದ condition mask ಮಾಡುತ್ತೆ: ಪ್ರತಿ row ಗೆ True ಅಥವಾ False. mask.sum() Trues ಎಣಿಸುತ್ತೆ.",
+    "df[mask] filter ಮಾಡುತ್ತೆ: True rows ಅನ್ನು ಮಾತ್ರ ಅವುಗಳ labels ಜೊತೆ ಉಳಿಸುತ್ತೆ, df ಅನ್ನು ಬದಲಿಸಲ್ಲ.",
+    "Masks ಅನ್ನು &, | ಮತ್ತು ~ ಇಂದ ಜೋಡಿಸಿ, ಪ್ರತಿ condition brackets ನಲ್ಲಿ; between(low, high) range test ಮಾಡುತ್ತೆ, ತುದಿಗಳು ಸೇರಿ, isin([...]) list test ಮಾಡುತ್ತೆ."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

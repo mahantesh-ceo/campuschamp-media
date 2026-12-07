@@ -171,8 +171,8 @@
   {
    "id": "q2",
    "scene": "quiz-answer",
-   "say": "ಸರಿಯಾದ ಉತ್ತರ B: age ÷ (age + 12) × adult dose. Young's rule ವಯಸ್ಸು ಬಳಸುತ್ತೆ: age ÷ (age + 12) × adult dose.",
-   "tts": "ಸರಿಯಾದ ಉತ್ತರ B: age ÷ (age + 12) × adult dose. Young's rule ವಯಸ್ಸು ಬಳಸುತ್ತೆ: age ÷ (age + 12) × adult dose.",
+   "say": "ಸರಿಯಾದ ಉತ್ತರ B. Young's rule ಮಗುವಿನ ವಯಸ್ಸು ಬಳಸುತ್ತೆ: age, ಭಾಗಿಸು age ಕೂಡಿಸು ಹನ್ನೆರಡು, ಗುಣಿಸು adult dose.",
+   "tts": "ಸರಿಯಾದ ಉತ್ತರ B. Young's rule ಮಗುವಿನ ವಯಸ್ಸು ಬಳಸುತ್ತೆ: age, ಭಾಗಿಸು age ಕೂಡಿಸು ಹನ್ನೆರಡು, ಗುಣಿಸು adult dose.",
    "reuse": false
   },
   {
@@ -192,15 +192,15 @@
   {
    "id": "r2",
    "scene": "lrecap",
-   "say": "BMI = weight (kg) ÷ height (m)², weight_kg / height_m  2 ಅಂತ ಬರೆಯುತ್ತೇವೆ; ಒಂದು if-elif-else** function ಅದರ category return ಮಾಡುತ್ತೆ.",
-   "tts": "BMI = weight (kg) ÷ height (m)², weight_kg / height_m  2 ಅಂತ ಬರೆಯುತ್ತೇವೆ; ಒಂದು if-elif-else** function ಅದರ category return ಮಾಡುತ್ತೆ.",
+   "say": "BMI ಅಂದರೆ kilo ನಲ್ಲಿ weight, ಭಾಗಿಸು meter ನಲ್ಲಿ height ನ square; ಒಂದು if-elif-else function ಅದರ category ಕೊಡುತ್ತೆ.",
+   "tts": "BMI ಅಂದರೆ kilo ನಲ್ಲಿ weight, ಭಾಗಿಸು meter ನಲ್ಲಿ height ನ square; ಒಂದು if-elif-else function ಅದರ category ಕೊಡುತ್ತೆ.",
    "reuse": false
   },
   {
    "id": "r3",
    "scene": "lrecap",
-   "say": "Young's rule (age ÷ (age + 12) × adult dose) ಮತ್ತು Clark's rule (kg ÷ 70 × adult dose) ಒಂದೊಂದು line ನ functions ಆಗುತ್ತವೆ; round() ಫಲಿತಾಂಶ ಅಚ್ಚುಕಟ್ಟು ಮಾಡುತ್ತೆ.",
-   "tts": "Young's rule (age ÷ (age + 12) × adult dose) ಮತ್ತು Clark's rule (kg ÷ 70 × adult dose) ಒಂದೊಂದು line ನ functions ಆಗುತ್ತವೆ; round() ಫಲಿತಾಂಶ ಅಚ್ಚುಕಟ್ಟು ಮಾಡುತ್ತೆ.",
+   "say": "Young's rule ಮತ್ತು Clark's rule ಒಂದೊಂದು line ನ functions ಆಗುತ್ತವೆ, round ಫಲಿತಾಂಶವನ್ನು ಅಚ್ಚುಕಟ್ಟು ಮಾಡುತ್ತೆ.",
+   "tts": "Young's rule ಮತ್ತು Clark's rule ಒಂದೊಂದು line ನ functions ಆಗುತ್ತವೆ, round ಫಲಿತಾಂಶವನ್ನು ಅಚ್ಚುಕಟ್ಟು ಮಾಡುತ್ತೆ.",
    "reuse": false
   },
   {
@@ -551,7 +551,7 @@
   "lrecap": {
    "items": [
     "Program ಅನ್ನು ಚಿಕ್ಕ functions ಆಗಿ plan ಮಾಡಿ, ಪ್ರತಿಯೊಂದಕ್ಕೂ ಒಂದು ಕೆಲಸ: ಲೆಕ್ಕ, ವರ್ಗೀಕರಣ, ತೋರಿಸುವುದು.",
-    "BMI = weight (kg) ÷ height (m)², weight_kg / height_m  2 ಅಂತ ಬರೆಯುತ್ತೇವೆ; ಒಂದು if-elif-else** function ಅದರ category return ಮಾಡುತ್ತೆ.",
+    "BMI = weight (kg) ÷ height (m)², weight_kg / height_m ** 2 ಅಂತ ಬರೆಯುತ್ತೇವೆ; ಒಂದು if-elif-else function ಅದರ category return ಮಾಡುತ್ತೆ.",
     "Young's rule (age ÷ (age + 12) × adult dose) ಮತ್ತು Clark's rule (kg ÷ 70 × adult dose) ಒಂದೊಂದು line ನ functions ಆಗುತ್ತವೆ; round() ಫಲಿತಾಂಶ ಅಚ್ಚುಕಟ್ಟು ಮಾಡುತ್ತೆ.",
     "Safety checks ಅನ್ನು function ಒಳಗೆ ಇಡಿ: ಅಸಾಧ್ಯ inputs ತಿರಸ್ಕರಿಸಿ, doses ಗೆ limit ಹಾಕಿ, ಬೇಗ return ಇಂದ."
    ],

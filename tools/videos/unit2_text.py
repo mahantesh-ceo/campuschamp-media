@@ -242,3 +242,36 @@ EP = {
         },
     },
 }
+
+
+# Lines taken from the lesson text that hold code or maths, said in words instead (the subtitle follows the voice;
+# the recap card on screen keeps the written form)
+SPEAK = {
+    "2-3": {
+        "en": {"q1": "Which numbers does range, one to four, give?",
+               "r2": "range can take a stop; a start and a stop; or a start, a stop and a step. It makes a run of whole numbers, and the stop is never included.",
+               "r4": "To add up, set total to zero before the loop, and add each value to it inside the loop."},
+        "hi": {"q1": "range एक से चार, कौन-से numbers देता है?",
+               "r2": "range को stop; या start और stop; या start, stop और step दे सकते हैं। ये पूरे numbers की लड़ी बनाता है, और stop कभी शामिल नहीं होता।",
+               "r4": "जोड़ने के लिए loop से पहले total को शून्य रखिए, और loop के अंदर हर value उसमें जोड़िए।"},
+        "kn": {"q1": "range ಒಂದರಿಂದ ನಾಲ್ಕು, ಯಾವ numbers ಕೊಡುತ್ತೆ?",
+               "r2": "range ಗೆ stop; ಅಥವಾ start ಮತ್ತು stop; ಅಥವಾ start, stop ಮತ್ತು step ಕೊಡಬಹುದು. ಅದು ಪೂರ್ಣ numbers ನ ಸರಣಿ ಮಾಡುತ್ತೆ, stop ಯಾವತ್ತೂ ಸೇರಲ್ಲ.",
+               "r4": "ಕೂಡಿಸಲು loop ಗೆ ಮುಂಚೆ total ಅನ್ನು ಸೊನ್ನೆ ಮಾಡಿ, loop ಒಳಗೆ ಪ್ರತಿ value ಅನ್ನು ಅದಕ್ಕೆ ಸೇರಿಸಿ."},
+    },
+    "2-5": {
+        "en": {"r1": "A function is a named block of code. def defines it, and it runs only when you call it with brackets."},
+        "hi": {"r1": "Function code का नाम वाला block है। def उसे define करता है, और वह तभी चलता है जब आप उसे brackets के साथ call करें।"},
+        "kn": {"r1": "Function ಹೆಸರಿರುವ code block. def ಅದನ್ನು define ಮಾಡುತ್ತೆ, brackets ಜೊತೆ call ಮಾಡಿದಾಗ ಮಾತ್ರ run ಆಗುತ್ತೆ."},
+    },
+    "2-6": {
+        "en": {"q2": "The answer is B. Young's rule uses the child's age: age, divided by age plus twelve, times the adult dose.",
+               "r2": "BMI is weight in kilos divided by height in metres squared, and an if-elif-else function gives its category.",
+               "r3": "Young's rule and Clark's rule each become a one-line function, and round tidies the result."},
+        "hi": {"q2": "सही जवाब है B। Young's rule बच्चे की उम्र use करता है: age, भाग age जमा बारह, गुणा adult dose।",
+               "r2": "BMI यानी kilo में weight, भाग meter में height का square; और एक if-elif-else function उसकी category बताता है।",
+               "r3": "Young's rule और Clark's rule एक-एक line के functions बनते हैं, और round नतीजे को साफ़ करता है।"},
+        "kn": {"q2": "ಸರಿಯಾದ ಉತ್ತರ B. Young's rule ಮಗುವಿನ ವಯಸ್ಸು ಬಳಸುತ್ತೆ: age, ಭಾಗಿಸು age ಕೂಡಿಸು ಹನ್ನೆರಡು, ಗುಣಿಸು adult dose.",
+               "r2": "BMI ಅಂದರೆ kilo ನಲ್ಲಿ weight, ಭಾಗಿಸು meter ನಲ್ಲಿ height ನ square; ಒಂದು if-elif-else function ಅದರ category ಕೊಡುತ್ತೆ.",
+               "r3": "Young's rule ಮತ್ತು Clark's rule ಒಂದೊಂದು line ನ functions ಆಗುತ್ತವೆ, round ಫಲಿತಾಂಶವನ್ನು ಅಚ್ಚುಕಟ್ಟು ಮಾಡುತ್ತೆ."},
+    },
+}

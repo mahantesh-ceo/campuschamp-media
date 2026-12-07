@@ -164,8 +164,8 @@
   {
    "id": "q1",
    "scene": "quiz",
-   "say": "Which numbers does range(1, 4) give?",
-   "tts": "Which numbers does range(1, 4) give?",
+   "say": "Which numbers does range, one to four, give?",
+   "tts": "Which numbers does range, one to four, give?",
    "reuse": false
   },
   {
@@ -192,8 +192,8 @@
   {
    "id": "r2",
    "scene": "lrecap",
-   "say": "range(stop), range(start, stop) and range(start, stop, step) make runs of whole numbers; the stop is never included.",
-   "tts": "range(stop), range(start, stop) and range(start, stop, step) make runs of whole numbers; the stop is never included.",
+   "say": "range can take a stop; a start and a stop; or a start, a stop and a step. It makes a run of whole numbers, and the stop is never included.",
+   "tts": "range can take a stop; a start and a stop; or a start, a stop and a step. It makes a run of whole numbers, and the stop is never included.",
    "reuse": false
   },
   {
@@ -206,8 +206,8 @@
   {
    "id": "r4",
    "scene": "lrecap",
-   "say": "To add up, start total = 0 before the loop and use total += value inside it.",
-   "tts": "To add up, start total = 0 before the loop and use total += value inside it.",
+   "say": "To add up, set total to zero before the loop, and add each value to it inside the loop.",
+   "tts": "To add up, set total to zero before the loop, and add each value to it inside the loop.",
    "reuse": false
   }
  ],

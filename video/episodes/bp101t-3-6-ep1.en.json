@@ -1,0 +1,583 @@
+{
+ "course": "bp101t",
+ "lesson": "3-6",
+ "episode": 1,
+ "lang": "en",
+ "engine": "sarvam",
+ "speaker": "ritu_en_edtech",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "Every patient visit is a row: an ID, an age, a sugar reading. Thousands of rows make a dataset.",
+   "tts": "Every patient visit is a row: an ID, an age, a sugar reading. Thousands of rows make a dataset.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "Today: how to hold healthcare records in Python, select them, summarise them, and handle missing values.",
+   "tts": "Today: how to hold healthcare records in Python, select them, summarise them, and handle missing values.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-table-01",
+   "scene": "lanim",
+   "say": "A structured dataset is a table. Each row is one report, and each column is a field.",
+   "tts": "A structured dataset is a table. Each row is one report, and each column is a field.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-table-02",
+   "scene": "lanim",
+   "say": "The first report is for Amoxicillin. Its count becomes one.",
+   "tts": "The first report is for Amoxicillin. Its count becomes one.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-table-03",
+   "scene": "lanim",
+   "say": "The second is for Ibuprofen, so Ibuprofen's count becomes one.",
+   "tts": "The second is for Ibuprofen, so Ibuprofen's count becomes one.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-table-04",
+   "scene": "lanim",
+   "say": "The third is Amoxicillin again, and it is serious: anaphylaxis. Amoxicillin goes to two, and serious to one.",
+   "tts": "The third is Amoxicillin again, and it is serious: anaphylaxis. Amoxicillin goes to two, and serious to one.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-table-05",
+   "scene": "lanim",
+   "say": "Three rows, one pass. The same loop would summarise thirty thousand reports.",
+   "tts": "Three rows, one pass. The same loop would summarise thirty thousand reports.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "A dataset can be a list of dictionaries, one per patient. The loop keeps only the patients whose fasting sugar is above one twenty-six: patients one and three.",
+   "tts": "A dataset can be a list of dictionaries, one per patient. The loop keeps only the patients whose fasting sugar is above one twenty-six: patients one and three.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "To summarise by group, add each value into a dictionary keyed by the group. Ward A totals ten days, and ward B two.",
+   "tts": "To summarise by group, add each value into a dictionary keyed by the group. Ward A totals ten days, and ward B two.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "A missing value is often None. Check it with is None before using it, so the loop reports it instead of crashing.",
+   "tts": "A missing value is often None. Check it with is None before using it, so the loop reports it instead of crashing.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "This program summarises adverse drug reaction reports, the kind pharmacists send to the national pharmacovigilance programme.",
+   "tts": "This program summarises adverse drug reaction reports, the kind pharmacists send to the national pharmacovigilance programme.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "The comment says what the data is: A D R reports.",
+   "tts": "The comment says what the data is: A D R reports.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "reports is a list of dictionaries. Each dictionary is one record, with the same three fields: drug, reaction and serious.",
+   "tts": "reports is a list of dictionaries. Each dictionary is one record, with the same three fields: drug, reaction and serious.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "by_drug will count the reports for each drug. It starts empty.",
+   "tts": "by_drug will count the reports for each drug. It starts empty.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "serious will count the serious reactions. It starts at zero.",
+   "tts": "serious will count the serious reactions. It starts at zero.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "The loop takes one record at a time. The first is Amoxicillin, with a rash.",
+   "tts": "The loop takes one record at a time. The first is Amoxicillin, with a rash.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "This is the counting pattern. Amoxicillin is new, so get gives zero, and its count becomes one.",
+   "tts": "This is the counting pattern. Amoxicillin is new, so get gives zero, and its count becomes one.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "A rash isn't marked serious, so the serious count stays at zero.",
+   "tts": "A rash isn't marked serious, so the serious count stays at zero.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "The second record is Ibuprofen. It gets a count of one.",
+   "tts": "The second record is Ibuprofen. It gets a count of one.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "The third is Amoxicillin again, now two. And anaphylaxis is serious, so serious goes up to one.",
+   "tts": "The third is Amoxicillin again, now two. And anaphylaxis is serious, so serious goes up to one.",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "print shows the number of reports for each drug.",
+   "tts": "print shows the number of reports for each drug.",
+   "reuse": true
+  },
+  {
+   "id": "../step-12",
+   "scene": "lwalk",
+   "say": "And one serious reaction, which in real practice must be reported quickly.",
+   "tts": "And one serious reaction, which in real practice must be reported quickly.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "Field names must match exactly, capital letters too. Ask for Sugar with a capital S, and you get a KeyError.",
+   "tts": "Field names must match exactly, capital letters too. Ask for Sugar with a capital S, and you get a KeyError.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "And compare a missing value with a number, and Python gives a TypeError. Check for None first.",
+   "tts": "And compare a missing value with a number, and Python gives a TypeError. Check for None first.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "Which of these directly identifies a patient?",
+   "tts": "Which of these directly identifies a patient?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "The answer is A: Phone number. A phone number points to one person; remove it before analysis.",
+   "tts": "The answer is A: Phone number. A phone number points to one person; remove it before analysis.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "Let's recap.",
+   "tts": "Let's recap.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "Structured data is a table: each row is a record, each column a field.",
+   "tts": "Structured data is a table: each row is a record, each column a field.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "In Python a dataset is a list of dictionaries, and each field of a record is looked up by its name.",
+   "tts": "In Python a dataset is a list of dictionaries, and each field of a record is looked up by its name.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "Select records with a loop and if, and summarise by group with totals and counts using get.",
+   "tts": "Select records with a loop and if, and summarise by group with totals and counts using get.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "Check for missing and impossible values before calculating, and never guess a missing value.",
+   "tts": "Check for missing and impossible values before calculating, and never guess a missing value.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🏥",
+   "title": "Every patient visit is a row",
+   "learn": [
+    "What records, fields and structured data are",
+    "How to hold a dataset as a list of dictionaries, and select records with a condition",
+    "How to summarise by group, like average sugar for men and women"
+   ],
+   "label": "BP101T · Lesson 3.6",
+   "learnT": "In this video"
+  },
+  "lanim": {
+   "title": "Counting through a dataset",
+   "actors": [
+    {
+     "id": "data",
+     "type": "card",
+     "title": "ADR reports",
+     "icon": "🩺",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "drug, reaction, serious",
+      "Amoxicillin, Rash, False",
+      "Ibuprofen, Gastric pain, False",
+      "Amoxicillin, Anaphylaxis, True"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 30,
+      "w": 480,
+      "h": 170
+     },
+     "mobile": {
+      "x": 8,
+      "y": 12,
+      "w": 344,
+      "h": 160
+     }
+    },
+    {
+     "id": "amox",
+     "type": "box",
+     "label": "Amoxicillin",
+     "value": "0",
+     "color": "amber",
+     "desktop": {
+      "x": 40,
+      "y": 225,
+      "w": 220,
+      "h": 80
+     },
+     "mobile": {
+      "x": 16,
+      "y": 190,
+      "w": 156,
+      "h": 80
+     }
+    },
+    {
+     "id": "ibu",
+     "type": "box",
+     "label": "Ibuprofen",
+     "value": "0",
+     "color": "amber",
+     "desktop": {
+      "x": 280,
+      "y": 225,
+      "w": 220,
+      "h": 80
+     },
+     "mobile": {
+      "x": 188,
+      "y": 190,
+      "w": 156,
+      "h": 80
+     }
+    },
+    {
+     "id": "ser",
+     "type": "box",
+     "label": "serious",
+     "value": "0",
+     "color": "rose",
+     "desktop": {
+      "x": 540,
+      "y": 225,
+      "w": 220,
+      "h": 80
+     },
+     "mobile": {
+      "x": 16,
+      "y": 285,
+      "w": 328,
+      "h": 70
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 325,
+      "w": 720,
+      "h": 115
+     },
+     "mobile": {
+      "x": 16,
+      "y": 375,
+      "w": 328,
+      "h": 160
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "data"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "data",
+       "line": 0
+      },
+      {
+       "do": "show",
+       "target": "amox"
+      },
+      {
+       "do": "show",
+       "target": "ibu"
+      },
+      {
+       "do": "show",
+       "target": "ser"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "data",
+       "line": 1
+      },
+      {
+       "do": "setValue",
+       "target": "amox",
+       "value": "1"
+      },
+      {
+       "do": "pulse",
+       "target": "amox"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "data",
+       "line": 2
+      },
+      {
+       "do": "setValue",
+       "target": "ibu",
+       "value": "1"
+      },
+      {
+       "do": "pulse",
+       "target": "ibu"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "data",
+       "line": 3
+      },
+      {
+       "do": "setValue",
+       "target": "amox",
+       "value": "2"
+      },
+      {
+       "do": "setValue",
+       "target": "ser",
+       "value": "1"
+      },
+      {
+       "do": "pulse",
+       "target": "amox"
+      },
+      {
+       "do": "pulse",
+       "target": "ser"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "{'Amoxicillin': 2, 'Ibuprofen': 1}"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Serious reactions: 1"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Selecting records",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "patients = [\n    {\"id\": 1, \"sugar\": 142},\n    {\"id\": 2, \"sugar\": 98},\n    {\"id\": 3, \"sugar\": 160},\n]\nfor p in patients:\n    if p[\"sugar\"] > 126:\n        print(\"Patient\", p[\"id\"])",
+   "output": "Patient 1\nPatient 3",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "Summaries by group",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "stays = [(\"A\", 4), (\"B\", 2), (\"A\", 6)]\ntotal = {}\nfor ward, days in stays:\n    total[ward] = total.get(ward, 0) + days\nprint(total)",
+   "output": "{'A': 10, 'B': 2}",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "Missing and impossible values",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "sugars = [142, None, 98]\nfor s in sugars:\n    if s is None:\n        print(\"missing\")\n    else:\n        print(s)",
+   "output": "142\nmissing\n98",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "adr_reports.py",
+   "code": "# Adverse drug reaction (ADR) reports\nreports = [\n    {\"drug\": \"Amoxicillin\", \"reaction\": \"Rash\", \"serious\": False},\n    {\"drug\": \"Ibuprofen\", \"reaction\": \"Gastric pain\", \"serious\": False},\n    {\"drug\": \"Amoxicillin\", \"reaction\": \"Anaphylaxis\", \"serious\": True},\n]\nby_drug = {}\nserious = 0\nfor r in reports:\n    by_drug[r[\"drug\"]] = by_drug.get(r[\"drug\"], 0) + 1\n    if r[\"serious\"]:\n        serious += 1\nprint(\"Reports per drug:\", by_drug)\nprint(\"Serious reactions:\", serious)",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {
+      "reports": "[3 records]"
+     },
+     "output": null
+    },
+    {
+     "line": 7,
+     "vars": {
+      "by_drug": "{}"
+     },
+     "output": null
+    },
+    {
+     "line": 8,
+     "vars": {
+      "serious": "0"
+     },
+     "output": null
+    },
+    {
+     "line": 9,
+     "vars": {
+      "r": "{'drug': 'Amoxicillin', ...}"
+     },
+     "output": null
+    },
+    {
+     "line": 10,
+     "vars": {
+      "by_drug": "{'Amoxicillin': 1}"
+     },
+     "output": null
+    },
+    {
+     "line": 11,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 10,
+     "vars": {
+      "by_drug": "{'Amoxicillin': 1, 'Ibuprofen': 1}"
+     },
+     "output": null
+    },
+    {
+     "line": 12,
+     "vars": {
+      "by_drug": "{'Amoxicillin': 2, 'Ibuprofen': 1}",
+      "serious": "1"
+     },
+     "output": null
+    },
+    {
+     "line": 13,
+     "vars": {},
+     "output": "Reports per drug: {'Amoxicillin': 2, 'Ibuprofen': 1}"
+    },
+    {
+     "line": 14,
+     "vars": {},
+     "output": "Serious reactions: 1"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "A field name spelled differently",
+   "code": "patients = [{\"id\": \"P01\", \"age\": 54, \"sugar\": 142}]\nprint(patients[0][\"Sugar\"])",
+   "errorLine": 2,
+   "output": "KeyError: 'Sugar'"
+  },
+  "e2": {
+   "title": "Comparing a missing value",
+   "code": "records = [{\"id\": \"P04\", \"age\": 39}, {\"id\": \"P05\", \"age\": None}]\nfor r in records:\n    if r[\"age\"] < 40:\n        print(r[\"id\"], \"is under 40\")",
+   "errorLine": 3,
+   "output": "TypeError: '<' not supported between instances of 'NoneType' and 'int'"
+  },
+  "lrecap": {
+   "items": [
+    "Structured data is a table: each row is a record, each column a field.",
+    "In Python a dataset is a list of dictionaries: patients[0][\"sugar\"] is one field of one record.",
+    "Select records with a loop and if; summarise by group with totals and counts using get().",
+    "Check for missing (is None) and impossible values before calculating; never guess a missing value."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

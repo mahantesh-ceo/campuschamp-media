@@ -1,0 +1,584 @@
+{
+ "course": "bp101t",
+ "lesson": "5-5",
+ "episode": 1,
+ "lang": "en",
+ "engine": "sarvam",
+ "speaker": "ritu_en_edtech",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "Antibiotic A has a hundred and twenty adverse reaction reports; Antibiotic B has forty-five. Is A nearly three times as risky? Not until you ask how many patients took each drug.",
+   "tts": "Antibiotic A has a hundred and twenty adverse reaction reports; Antibiotic B has forty-five. Is A nearly three times as risky? Not until you ask how many patients took each drug.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "Today: bar charts, counts against rates, and stacked bars.",
+   "tts": "Today: bar charts, counts against rates, and stacked bars.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-rates-01",
+   "scene": "lanim",
+   "say": "Antibiotic A has one hundred and twenty ADR reports. Antibiotic B has forty five. Which looks riskier?",
+   "tts": "Antibiotic A has one hundred and twenty ADR reports. Antibiotic B has forty five. Which looks riskier?",
+   "reuse": true
+  },
+  {
+   "id": "../anim-rates-02",
+   "scene": "lanim",
+   "say": "Now ask: out of how many? A was prescribed sixty thousand times. B only nine thousand.",
+   "tts": "Now ask: out of how many? A was prescribed sixty thousand times. B only nine thousand.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-rates-03",
+   "scene": "lanim",
+   "say": "Divide reports by prescriptions, and multiply by a thousand. A has two reports per thousand prescriptions.",
+   "tts": "Divide reports by prescriptions, and multiply by a thousand. A has two reports per thousand prescriptions.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-rates-04",
+   "scene": "lanim",
+   "say": "B has five per thousand. Two and a half times A's rate.",
+   "tts": "B has five per thousand. Two and a half times A's rate.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-rates-05",
+   "scene": "lanim",
+   "say": "By count, A looked worse. By rate, B does. Always ask out of how many before you compare.",
+   "tts": "By count, A looked worse. By rate, B does. Always ask out of how many before you compare.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "Sort the bars, turn them sideways so long names fit, and write the value on each one. Now the reader sees at once: skin rash is the most reported, dizziness the least.",
+   "tts": "Sort the bars, turn them sideways so long names fit, and write the value on each one. Now the reader sees at once: skin rash is the most reported, dizziness the least.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "Divide reports by prescriptions, times a thousand. The two charts tell opposite stories: by count, A looks worst; by rate, A is the lowest, two per thousand, against five for B.",
+   "tts": "Divide reports by prescriptions, times a thousand. The two charts tell opposite stories: by count, A looks worst; by rate, A is the lowest, two per thousand, against five for B.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "A stacked bar splits each bar into non-serious and serious reports. B has fewer reports than A, but one in five of B's reports is serious, against one in twenty for A.",
+   "tts": "A stacked bar splits each bar into non-serious and serious reports. B has fewer reports than A, but one in five of B's reports is serious, against one in twenty for A.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "This program turns a year of ADR reports into rates, so the five antibiotics can be compared fairly.",
+   "tts": "This program turns a year of ADR reports into rates, so the five antibiotics can be compared fairly.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "A DataFrame: one row per antibiotic, with its reports and how many times it was prescribed.",
+   "tts": "A DataFrame: one row per antibiotic, with its reports and how many times it was prescribed.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "A new column: reports divided by prescriptions, times one thousand. Pandas works it out for every row at once.",
+   "tts": "A new column: reports divided by prescriptions, times one thousand. Pandas works it out for every row at once.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "Sorted by rate, smallest first, so the biggest bar ends up on top.",
+   "tts": "Sorted by rate, smallest first, so the biggest bar ends up on top.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "The overall rate for all five together: total reports over total prescriptions, times one thousand.",
+   "tts": "The overall rate for all five together: total reports over total prescriptions, times one thousand.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "Horizontal bars: drug names on the y axis, rates along x.",
+   "tts": "Horizontal bars: drug names on the y axis, rates along x.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "Each rate written at the end of its bar, with one decimal place, and room on the right so the labels fit.",
+   "tts": "Each rate written at the end of its bar, with one decimal place, and room on the right so the labels fit.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "A red dashed vertical line at the overall rate, labelled for the legend.",
+   "tts": "A red dashed vertical line at the overall rate, labelled for the legend.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "The title and the x axis say exactly what the rate is: reports per thousand prescriptions.",
+   "tts": "The title and the x axis say exactly what the rate is: reports per thousand prescriptions.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "The legend, in the lower right, away from the long bars.",
+   "tts": "The legend, in the lower right, away from the long bars.",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "Antibiotic B has the highest rate, five per thousand, although it had one of the fewest reports. Three drugs sit above the red line.",
+   "tts": "Antibiotic B has the highest rate, five per thousand, although it had one of the fewest reports. Three drugs sit above the red line.",
+   "reuse": true
+  },
+  {
+   "id": "../step-12",
+   "scene": "lwalk",
+   "say": "The last row after sorting: the drug with the highest rate.",
+   "tts": "The last row after sorting: the drug with the highest rate.",
+   "reuse": true
+  },
+  {
+   "id": "../step-13",
+   "scene": "lwalk",
+   "say": "Antibiotic B, five point zero.",
+   "tts": "Antibiotic B, five point zero.",
+   "reuse": true
+  },
+  {
+   "id": "../step-14",
+   "scene": "lwalk",
+   "say": "Overall, two point six reports per thousand prescriptions.",
+   "tts": "Overall, two point six reports per thousand prescriptions.",
+   "reuse": true
+  },
+  {
+   "id": "../step-15",
+   "scene": "lwalk",
+   "say": "The drugs above the overall rate: C, E and B. These are signals to look into, not proof that they are less safe.",
+   "tts": "The drugs above the overall rate: C, E and B. These are signals to look into, not proof that they are less safe.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "Every bar needs a value. Four names and three counts give a ValueError.",
+   "tts": "Every bar needs a value. Four names and three counts give a ValueError.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "And check before you divide. A drug with zero prescriptions gives a ZeroDivisionError.",
+   "tts": "And check before you divide. A drug with zero prescriptions gives a ZeroDivisionError.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "Drug X: 200 reports, 100,000 prescriptions. Drug Y: 60 reports, 10,000 prescriptions. Which has the higher reporting rate?",
+   "tts": "Drug X: 200 reports, 100,000 prescriptions. Drug Y: 60 reports, 10,000 prescriptions. Which has the higher reporting rate?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "The answer is A: Y, six per thousand. X is two hundred over a hundred thousand, times a thousand: two. Y is sixty over ten thousand, times a thousand: six. Y has fewer reports but a three times higher rate.",
+   "tts": "The answer is A: Y, six per thousand. X is two hundred over a hundred thousand, times a thousand: two. Y is sixty over ten thousand, times a thousand: six. Y has fewer reports but a three times higher rate.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "Let's recap.",
+   "tts": "Let's recap.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "A bar chart compares separate categories. Sort the bars, write the value on each, and keep the axis starting at zero.",
+   "tts": "A bar chart compares separate categories. Sort the bars, write the value on each, and keep the axis starting at zero.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "A reporting rate, reports divided by prescriptions times a thousand, allows for how much each drug is used. Counts alone make the most-used drug look worst.",
+   "tts": "A reporting rate, reports divided by prescriptions times a thousand, allows for how much each drug is used. Counts alone make the most-used drug look worst.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "Grouped bars sit side by side, half a bar width either side of each position. Stacked bars use bottom to show a total and its parts.",
+   "tts": "Grouped bars sit side by side, half a bar width either side of each position. Stacked bars use bottom to show a total and its parts.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "An ADR is a harmful, unintended response to a medicine at a normal dose; it is serious if it causes death, threatens life, needs hospital care, or causes disability or a birth defect.",
+   "tts": "An ADR is a harmful, unintended response to a medicine at a normal dose; it is serious if it causes death, threatens life, needs hospital care, or causes disability or a birth defect.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "📋",
+   "title": "More reports, more danger?",
+   "learn": [
+    "How to draw bar charts with plt.bar() and plt.barh(), sort them, and write values on them with plt.bar_label()",
+    "Why a reporting rate (reports per 1000 prescriptions) is fairer than a count, and how to work it out",
+    "How to compare two groups with grouped bars and show parts of a whole with stacked bars (bottom=)"
+   ],
+   "label": "BP101T · Lesson 5.5",
+   "learnT": "In this video"
+  },
+  "lanim": {
+   "title": "Counts or rates?",
+   "actors": [
+    {
+     "id": "a",
+     "type": "card",
+     "title": "Antibiotic A",
+     "icon": "💊",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "reports          120",
+      "prescriptions  60000",
+      "per 1000         2.0"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 340,
+      "h": 150
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 130
+     }
+    },
+    {
+     "id": "b",
+     "type": "card",
+     "title": "Antibiotic B",
+     "icon": "💊",
+     "color": "amber",
+     "mono": true,
+     "lines": [
+      "reports           45",
+      "prescriptions   9000",
+      "per 1000         5.0"
+     ],
+     "desktop": {
+      "x": 420,
+      "y": 24,
+      "w": 340,
+      "h": 150
+     },
+     "mobile": {
+      "x": 16,
+      "y": 154,
+      "w": 328,
+      "h": 130
+     }
+    },
+    {
+     "id": "flip",
+     "type": "pill",
+     "text": "the ranking flips",
+     "color": "emerald",
+     "desktop": {
+      "x": 240,
+      "y": 194,
+      "w": 320,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 296,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Working it out",
+     "desktop": {
+      "x": 40,
+      "y": 244,
+      "w": 720,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 338,
+      "w": 328,
+      "h": 250
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "a"
+      },
+      {
+       "do": "show",
+       "target": "b"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "a",
+       "line": 0
+      },
+      {
+       "do": "highlightLine",
+       "target": "b",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "a",
+       "line": 1
+      },
+      {
+       "do": "highlightLine",
+       "target": "b",
+       "line": 1
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "a",
+       "line": 2
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "A: 120 / 60000 * 1000 = 2.0 per 1000"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "b",
+       "line": 2
+      },
+      {
+       "do": "pulse",
+       "target": "b"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "B: 45 / 9000 * 1000 = 5.0 per 1000"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "flip"
+      },
+      {
+       "do": "pulse",
+       "target": "flip"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "→ compare rates, not counts"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Sorted, horizontal bars with labels",
+   "mode": "chart",
+   "idea": "Key idea",
+   "code": "import matplotlib.pyplot as plt\ndata = {\"Nausea\": 38, \"Skin rash\": 46, \"Headache\": 12,\n        \"Diarrhoea\": 21, \"Dizziness\": 9, \"Itching\": 17}\norder = sorted(data, key=data.get)\nvalues = [data[r] for r in order]\nbars = plt.barh(order, values)\nplt.bar_label(bars)\nplt.title(\"Suspected ADR reports by reaction, one year\")\nplt.xlabel(\"Number of reports\")",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-5/s2.png",
+   "chartAR": 0.7635
+  },
+  "c2": {
+   "heading": "Counts or rates?",
+   "mode": "chart",
+   "idea": "Key idea",
+   "code": "import matplotlib.pyplot as plt\ndrugs = [\"Antibiotic A\", \"Antibiotic B\", \"Antibiotic C\"]\nreports = [120, 45, 80]\nprescriptions = [60000, 9000, 25000]\nrates = []\nfor i in range(len(drugs)):\n    rates.append(reports[i] / prescriptions[i] * 1000)\nfig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10, 4))\nax1.bar(drugs, reports)\nax1.set_title(\"Reports\")\nax1.set_ylabel(\"Number of reports\")\nax2.bar(drugs, rates, color=\"orange\")\nax2.set_title(\"Reports per 1000 prescriptions\")\nax2.set_ylabel(\"Rate per 1000\")\nplt.tight_layout()",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-5/s3.png",
+   "chartAR": 0.3941
+  },
+  "c3": {
+   "heading": "Stacked bars: parts of a whole",
+   "mode": "chart",
+   "idea": "Key idea",
+   "code": "import matplotlib.pyplot as plt\ndrugs = [\"Antibiotic A\", \"Antibiotic B\", \"Antibiotic C\"]\nserious = [6, 9, 4]\nnon_serious = [114, 36, 76]\nplt.bar(drugs, non_serious, label=\"Non-serious\")\nplt.bar(drugs, serious, bottom=non_serious, label=\"Serious\", color=\"red\")\nplt.title(\"Suspected ADR reports by seriousness\")\nplt.ylabel(\"Number of reports\")\nplt.legend()",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-5/s5.png",
+   "chartAR": 0.763
+  },
+  "lwalk": {
+   "file": "adr_rates.py",
+   "code": "import matplotlib.pyplot as plt\nimport pandas as pd\n\n# One year of suspected ADR reports for five antibiotics at a hospital (illustrative data)\ndf = pd.DataFrame({\n    \"drug\": [\"Antibiotic A\", \"Antibiotic B\", \"Antibiotic C\", \"Antibiotic D\", \"Antibiotic E\"],\n    \"reports\": [120, 45, 80, 30, 64],\n    \"prescriptions\": [60000, 9000, 25000, 20000, 16000],\n})\ndf[\"rate\"] = df[\"reports\"] / df[\"prescriptions\"] * 1000\ndf = df.sort_values(\"rate\")\noverall = df[\"reports\"].sum() / df[\"prescriptions\"].sum() * 1000\n\nbars = plt.barh(df[\"drug\"], df[\"rate\"])\nplt.bar_label(bars, fmt=\"%.1f\")\nplt.xlim(0, 6)                      # room for the labels\nplt.axvline(overall, color=\"red\", linestyle=\"--\", label=\"All five: \" + str(round(overall, 1)))\nplt.title(\"Suspected ADR reports per 1000 prescriptions, one year\")\nplt.xlabel(\"Reports per 1000 prescriptions\")\nplt.legend(loc=\"lower right\")\nplt.show()\n\ntop = df.iloc[-1]\nprint(\"Highest rate:\", top[\"drug\"], round(top[\"rate\"], 1))\nprint(\"Overall rate:\", round(overall, 1))\nprint(\"Above overall:\", list(df[df[\"rate\"] > overall][\"drug\"]))\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 10,
+     "vars": {
+      "df[\"rate\"]": "[2.0, 5.0, 3.2, 1.5, 4.0]"
+     },
+     "output": null
+    },
+    {
+     "line": 11,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 12,
+     "vars": {
+      "overall": "2.6076923076923078"
+     },
+     "output": null
+    },
+    {
+     "line": 14,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 15,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 17,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 18,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 20,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 21,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 23,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 24,
+     "vars": {},
+     "output": "Highest rate: Antibiotic B 5.0"
+    },
+    {
+     "line": 25,
+     "vars": {},
+     "output": "Overall rate: 2.6"
+    },
+    {
+     "line": 26,
+     "vars": {},
+     "output": "Above overall: ['Antibiotic C', 'Antibiotic E', 'Antibiotic B']"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output",
+   "plot": {
+    "src": "../charts/bp101t/5-5/walk.png",
+    "ar": 0.7457,
+    "step": 10
+   }
+  },
+  "e1": {
+   "title": "Names and values of different lengths",
+   "code": "import matplotlib.pyplot as plt\n\ndrugs = [\"A\", \"B\", \"C\", \"D\"]\nreports = [120, 45, 80]\nplt.bar(drugs, reports)\nplt.show()",
+   "errorLine": 5,
+   "output": "ValueError: shape mismatch: objects cannot be broadcast to a single shape.  Mismatch is between arg 0 with shape (4,) and arg 1 with shape (3,)."
+  },
+  "e2": {
+   "title": "Dividing by zero prescriptions",
+   "code": "reports = [120, 45, 3]\nprescriptions = [60000, 9000, 0]\nfor i in range(3):\n    print(reports[i] / prescriptions[i] * 1000)",
+   "errorLine": 4,
+   "output": "ZeroDivisionError: division by zero"
+  },
+  "lrecap": {
+   "items": [
+    "A bar chart, plt.bar() or plt.barh(), compares separate categories; sort the bars, label them with plt.bar_label(), and keep the axis starting at 0.",
+    "A reporting rate, reports / prescriptions × 1000, allows for how much each drug is used; counts alone make the most-used drug look worst.",
+    "Grouped bars sit side by side at x - width / 2 and x + width / 2, with plt.xticks(x, names); stacked bars use bottom= to show a total and its parts.",
+    "An ADR is a harmful, unintended response to a medicine at a normal dose; it is serious if it causes death, threatens life, needs hospital care, or causes disability or a birth defect."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

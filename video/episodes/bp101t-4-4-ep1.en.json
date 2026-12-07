@@ -1,0 +1,589 @@
+{
+ "course": "bp101t",
+ "lesson": "4-4",
+ "episode": 1,
+ "lang": "en",
+ "engine": "sarvam",
+ "speaker": "ritu_en_edtech",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "Real files arrive dirty: the same batch entered twice, names typed in different ways, words in a number column, empty cells.",
+   "tts": "Real files arrive dirty: the same batch entered twice, names typed in different ways, words in a number column, empty cells.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "Today: cleaning a DataFrame, fixing each problem in code so the fix can be repeated.",
+   "tts": "Today: cleaning a DataFrame, fixing each problem in code so the fix can be repeated.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-clean-01",
+   "scene": "lanim",
+   "say": "Inspection found four problems in the QC file. Clean them one at a time, each with one line of code.",
+   "tts": "Inspection found four problems in the QC file. Clean them one at a time, each with one line of code.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-clean-02",
+   "scene": "lanim",
+   "say": "First the names. strip removes the space after Metformin, and title gives paracetamol its capital P. Now each drug has one spelling.",
+   "tts": "First the names. strip removes the space after Metformin, and title gives paracetamol its capital P. Now each drug has one spelling.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-clean-03",
+   "scene": "lanim",
+   "say": "Next, the word pending in a number column. to numeric with errors coerce turns it into NaN, and dissolution becomes a number column.",
+   "tts": "Next, the word pending in a number column. to numeric with errors coerce turns it into NaN, and dissolution becomes a number column.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-clean-04",
+   "scene": "lanim",
+   "say": "B one oh four was typed twice. drop duplicates keeps the first copy, so the batch is counted once.",
+   "tts": "B one oh four was typed twice. drop duplicates keeps the first copy, so the batch is counted once.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-clean-05",
+   "scene": "lanim",
+   "say": "Last, the gaps. dropna with a subset leaves out only the batches missing a result. fillna puts in an estimate, but only in a copy for analysis, never in a record.",
+   "tts": "Last, the gaps. dropna with a subset leaves out only the batches missing a result. fillna puts in an estimate, but only in a copy for analysis, never in a record.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-clean-06",
+   "scene": "lanim",
+   "say": "The table can now be trusted. Save it under a new name, and keep the raw file exactly as it came.",
+   "tts": "The table can now be trusted. Save it under a new name, and keep the raw file exactly as it came.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "duplicated marks every row that repeats an earlier one, and sum counts them: one. Dropping the duplicates removes it, and two rows are left.",
+   "tts": "duplicated marks every row that repeats an earlier one, and sum counts them: one. Dropping the duplicates removes it, and two rows are left.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "Text methods sit behind dot str. strip removes the spaces at the ends, and title gives each name one capital letter, so both drugs are written the same way.",
+   "tts": "Text methods sit behind dot str. strip removes the spaces at the ends, and title gives each name one capital letter, so both drugs are written the same way.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "pandas can turn a text column into numbers. With errors set to coerce, a word like pending becomes NaN, a missing value, instead of stopping the program.",
+   "tts": "pandas can turn a text column into numbers. With errors set to coerce, a word like pending becomes NaN, a missing value, instead of stopping the program.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "This program takes the QC lab's untidy file, fixes it one problem per line, and saves a clean copy.",
+   "tts": "This program takes the QC lab's untidy file, fixes it one problem per line, and saves a clean copy.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "The file's text: nine rows, with a duplicate B one oh four, two untidy drug names, the word pending, and two empty cells. Lines fifteen to eighteen save it and read it into q c.",
+   "tts": "The file's text: nine rows, with a duplicate B one oh four, two untidy drug names, the word pending, and two empty cells. Lines fifteen to eighteen save it and read it into q c.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "First the names. str dot strip removes the stray spaces, str dot title capitalises each word, and the result goes back into the drug column.",
+   "tts": "First the names. str dot strip removes the stray spaces, str dot title capitalises each word, and the result goes back into the drug column.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "to numeric with errors coerce makes dissolution a number column. The word pending becomes NaN.",
+   "tts": "to numeric with errors coerce makes dissolution a number column. The word pending becomes NaN.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "drop duplicates removes the second B one oh four. The names were tidied first, so a copy spelt differently could not have slipped through.",
+   "tts": "drop duplicates removes the second B one oh four. The names were tidied first, so a copy spelt differently could not have slipped through.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "Eight batches, each counted once.",
+   "tts": "Eight batches, each counted once.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "value counts now finds three drugs, not five: four Paracetamol, three Metformin, one Amoxicillin.",
+   "tts": "value counts now finds three drugs, not five: four Paracetamol, three Metformin, one Amoxicillin.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "Two dissolution results and one hardness result are missing. Cleaning does not make them appear; it makes them visible.",
+   "tts": "Two dissolution results and one hardness result are missing. Cleaning does not make them appear; it makes them visible.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "dropna with subset dissolution keeps the six batches that have a dissolution result, and nothing else is lost.",
+   "tts": "dropna with subset dissolution keeps the six batches that have a dissolution result, and nothing else is lost.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "Six batches tested, with a mean dissolution of eighty five point six seven percent.",
+   "tts": "Six batches tested, with a mean dissolution of eighty five point six seven percent.",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "Finally, to csv saves the clean table under a new name. The raw file stays exactly as the lab sent it.",
+   "tts": "Finally, to csv saves the clean table under a new name. The raw file stays exactly as the lab sent it.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "Convert a column that still has a word in it, without coerce, and you get a ValueError.",
+   "tts": "Convert a column that still has a word in it, without coerce, and you get a ValueError.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "And string methods need dot str in front of them. Call strip straight on a Series, and you get an AttributeError.",
+   "tts": "And string methods need dot str in front of them. Call strip straight on a Series, and you get an AttributeError.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "B107's hardness was never measured. In the batch record, what should you do?",
+   "tts": "B107's hardness was never measured. In the batch record, what should you do?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "The answer is A: Leave it missing and have the batch tested. A filled value is an estimate. In a record it is invented data; fill only in an analysis copy, and say so.",
+   "tts": "The answer is A: Leave it missing and have the batch tested. A filled value is an estimate. In a record it is invented data; fill only in an analysis copy, and say so.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "Let's recap.",
+   "tts": "Let's recap.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "Cleaning fixes a table's problems in code, so every change is recorded and can be repeated on the next file.",
+   "tts": "Cleaning fixes a table's problems in code, so every change is recorded and can be repeated on the next file.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "duplicated with sum counts repeated rows, and drop duplicates removes them. Tidy the text first, so the copies match.",
+   "tts": "duplicated with sum counts repeated rows, and drop duplicates removes them. Tidy the text first, so the copies match.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "strip and title give every value in a text column one spelling. Check the result with unique.",
+   "tts": "strip and title give every value in a text column one spelling. Check the result with unique.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "to numeric with errors set to coerce turns a text column into numbers, and every word into NaN. So look at the words first.",
+   "tts": "to numeric with errors set to coerce turns a text column into numbers, and every word into NaN. So look at the words first.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🧹",
+   "title": "Real files arrive dirty",
+   "learn": [
+    "How to find and remove repeated rows with duplicated() and drop_duplicates()",
+    "How to tidy text with .str.strip() and .str.title() so every drug has one spelling",
+    "How pd.to_numeric() turns a column with words in it into numbers, and what becomes of the words"
+   ],
+   "label": "BP101T · Lesson 4.4",
+   "learnT": "In this video"
+  },
+  "lanim": {
+   "title": "Four problems, four lines",
+   "actors": [
+    {
+     "id": "file",
+     "type": "card",
+     "title": "qc_raw.csv",
+     "icon": "🧹",
+     "color": "slate",
+     "mono": true,
+     "lines": [
+      "batch,drug,assay,dissolution,hardness",
+      "B102,paracetamol,94.1,88,5.8",
+      "B103,Metformin ,101.5,76,7.4",
+      "B104,Metformin,100.3,85,7.0",
+      "B104,Metformin,100.3,85,7.0",
+      "B105,Paracetamol,103.8,pending,6.3"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 390,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 172
+     }
+    },
+    {
+     "id": "p1",
+     "type": "pill",
+     "text": ".str.strip().str.title() · one spelling",
+     "color": "indigo",
+     "desktop": {
+      "x": 450,
+      "y": 30,
+      "w": 310,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 196,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "p2",
+     "type": "pill",
+     "text": "to_numeric(coerce) · word → NaN",
+     "color": "amber",
+     "desktop": {
+      "x": 450,
+      "y": 76,
+      "w": 310,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 232,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "p3",
+     "type": "pill",
+     "text": "drop_duplicates() · count once",
+     "color": "emerald",
+     "desktop": {
+      "x": 450,
+      "y": 122,
+      "w": 310,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 268,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "p4",
+     "type": "pill",
+     "text": "dropna(subset) · fillna() · the gaps",
+     "color": "rose",
+     "desktop": {
+      "x": 450,
+      "y": 168,
+      "w": 310,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 304,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 244,
+      "w": 720,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 346,
+      "w": 328,
+      "h": 242
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "file"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "scanLines",
+       "target": "file"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "p1"
+      },
+      {
+       "do": "pulse",
+       "target": "p1"
+      },
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 1
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "drug: Paracetamol, Metformin, Amoxicillin"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "p2"
+      },
+      {
+       "do": "pulse",
+       "target": "p2"
+      },
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 5
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "dissolution: object → float64"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "p3"
+      },
+      {
+       "do": "pulse",
+       "target": "p3"
+      },
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 4
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "rows: 9 → 8"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "p4"
+      },
+      {
+       "do": "pulse",
+       "target": "p4"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "dissolution tested: 6 of 8"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "saved qc_clean.csv"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Duplicates: duplicated() and drop_duplicates()",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "import pandas as pd\nqc = pd.DataFrame({\n    \"batch\": [\"B1\", \"B2\", \"B2\"],\n    \"assay\": [99.2, 94.1, 94.1],\n})\nprint(qc.duplicated().sum())\nprint(len(qc.drop_duplicates()))",
+   "output": "1\n2",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "Tidy the text: .str.strip() and .str.title()",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "import pandas as pd\ndrugs = pd.Series([\" paracetamol \", \"METFORMIN\"])\nclean = drugs.str.strip().str.title()\nprint(clean.tolist())",
+   "output": "['Paracetamol', 'Metformin']",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "Words in a number column: pd.to_numeric()",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "import pandas as pd\ndiss = pd.Series([\"82\", \"pending\", \"79\"])\nnums = pd.to_numeric(diss, errors=\"coerce\")\nprint(nums.tolist())",
+   "output": "[82.0, nan, 79.0]",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "clean_qc.py",
+   "code": "import pandas as pd\n\n# The QC lab's file, as it arrived\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,paracetamol,94.1,88,5.8\nB103,Metformin ,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,pending,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,\nB108,Paracetamol,102.2,90,6.6\n\"\"\"\nwith open(\"qc_raw.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_raw.csv\")\nqc[\"drug\"] = qc[\"drug\"].str.strip().str.title()\nqc[\"dissolution\"] = pd.to_numeric(qc[\"dissolution\"], errors=\"coerce\")\nqc = qc.drop_duplicates()\nprint(\"Batches:\", len(qc))\nprint(qc[\"drug\"].value_counts())\nprint(qc.isna().sum())\ntested = qc.dropna(subset=[\"dissolution\"])\nprint(\"Tested:\", len(tested), \"Mean:\", round(tested[\"dissolution\"].mean(), 2))\nqc.to_csv(\"qc_clean.csv\", index=False)\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {
+      "data": "the file's text, 10 lines",
+      "qc": "a DataFrame, 9 rows x 5 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 19,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 20,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 21,
+     "vars": {
+      "qc": "a DataFrame, 8 rows x 5 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 22,
+     "vars": {},
+     "output": "Batches: 8"
+    },
+    {
+     "line": 23,
+     "vars": {},
+     "output": "drug\nParacetamol    4\nMetformin      3\nAmoxicillin    1\nName: count, dtype: int64"
+    },
+    {
+     "line": 24,
+     "vars": {},
+     "output": "batch          0\ndrug           0\nassay          0\ndissolution    2\nhardness       1\ndtype: int64"
+    },
+    {
+     "line": 25,
+     "vars": {
+      "tested": "a DataFrame, 6 rows x 5 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 26,
+     "vars": {},
+     "output": "Tested: 6 Mean: 85.67"
+    },
+    {
+     "line": 27,
+     "vars": {},
+     "output": null
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "Converting a column that has a word in it",
+   "code": "import pandas as pd\n\nqc = pd.DataFrame({\"dissolution\": [\"92\", \"88\", \"pending\"]})\nqc[\"dissolution\"] = qc[\"dissolution\"].astype(float)",
+   "errorLine": 4,
+   "output": "ValueError: could not convert string to float: 'pending'"
+  },
+  "e2": {
+   "title": "Using a string method without .str",
+   "code": "import pandas as pd\n\nqc = pd.DataFrame({\"drug\": [\"Metformin \", \"paracetamol\"]})\nqc[\"drug\"] = qc[\"drug\"].strip()",
+   "errorLine": 4,
+   "output": "AttributeError: 'Series' object has no attribute 'strip'"
+  },
+  "lrecap": {
+   "items": [
+    "Cleaning fixes a table's problems in code, so every change is recorded and can be repeated on the next file.",
+    "duplicated().sum() counts repeated rows and drop_duplicates() removes them; tidy the text first so copies match.",
+    ".str.strip().str.title() gives every value in a text column one spelling; check with list(column.unique()).",
+    "pd.to_numeric(column, errors=\"coerce\") turns a text column into numbers, and every word into NaN — so look at the words first."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

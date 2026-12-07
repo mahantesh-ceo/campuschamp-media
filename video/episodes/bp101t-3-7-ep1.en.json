@@ -1,0 +1,624 @@
+{
+ "course": "bp101t",
+ "lesson": "3-7",
+ "episode": 1,
+ "lang": "en",
+ "engine": "sarvam",
+ "speaker": "ritu_en_edtech",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "Three batches came back from the lab. Each one must be released or rejected, and the decision has to be right.",
+   "tts": "Three batches came back from the lab. Each one must be released or rejected, and the decision has to be right.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "Today we build a small quality-control pipeline: load, check, summarise and report.",
+   "tts": "Today we build a small quality-control pipeline: load, check, summarise and report.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-pipeline-01",
+   "scene": "lanim",
+   "say": "The quality control results arrive as a CSV file: one row per batch, with its assay and its dissolution.",
+   "tts": "The quality control results arrive as a CSV file: one row per batch, with its assay and its dissolution.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-pipeline-02",
+   "scene": "lanim",
+   "say": "Step one: DictReader reads each row as a dictionary.",
+   "tts": "Step one: DictReader reads each row as a dictionary.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-pipeline-03",
+   "scene": "lanim",
+   "say": "Step two: the values are text, so float turns them into numbers.",
+   "tts": "Step two: the values are text, so float turns them into numbers.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-pipeline-04",
+   "scene": "lanim",
+   "say": "Step three: each batch is checked against the specification. B one oh two has an assay of ninety four point one, below ninety five, so it fails.",
+   "tts": "Step three: each batch is checked against the specification. B one oh two has an assay of ninety four point one, below ninety five, so it fails.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-pipeline-05",
+   "scene": "lanim",
+   "say": "B one oh three dissolves only seventy six percent, below eighty. It fails too.",
+   "tts": "B one oh three dissolves only seventy six percent, below eighty. It fails too.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-pipeline-06",
+   "scene": "lanim",
+   "say": "One batch can be released, and two are rejected. That is the release decision, made by your program.",
+   "tts": "One batch can be released, and two are rejected. That is the release decision, made by your program.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "Values from a CSV file are text. float turns the assay into a number, and only then can we compare it: ninety-four point one is below ninety-five.",
+   "tts": "Values from a CSV file are text. float turns the assay into a number, and only then can we compare it: ninety-four point one is below ninety-five.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "The assay must be between ninety-five and a hundred and five, and Python can write that as one chained comparison. Ninety-four point one fails, so the batch is rejected.",
+   "tts": "The assay must be between ninety-five and a hundred and five, and Python can write that as one chained comparison. Ninety-four point one fails, so the batch is rejected.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "NumPy summarises all the batches at once. The mean assay is ninety-eight point three, and summing the failed checks counts one rejected batch.",
+   "tts": "NumPy summarises all the batches at once. The mean assay is ninety-eight point three, and summing the failed checks counts one rejected batch.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "This program makes the release decision for three batches of tablets.",
+   "tts": "This program makes the release decision for three batches of tablets.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "import csv loads the CSV module.",
+   "tts": "import csv loads the CSV module.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "These two lines save the lab's results as qc dot csv: a header and three batches. In real life this file would come from the lab.",
+   "tts": "These two lines save the lab's results as qc dot csv: a header and three batches. In real life this file would come from the lab.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "total will count the batches. It starts at zero.",
+   "tts": "total will count the batches. It starts at zero.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "failed will collect the numbers of the batches that fail.",
+   "tts": "failed will collect the numbers of the batches that fail.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "DictReader gives one batch at a time. The first is B one oh one.",
+   "tts": "DictReader gives one batch at a time. The first is B one oh one.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "total goes up to one.",
+   "tts": "total goes up to one.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "The assay and the dissolution are text in the file, so float turns them into numbers: ninety nine point two, and ninety two.",
+   "tts": "The assay and the dissolution are text in the file, so float turns them into numbers: ninety nine point two, and ninety two.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "This is the specification. The batch fails if the assay is outside ninety five to one hundred and five, or if less than eighty percent dissolves. B one oh one passes both tests.",
+   "tts": "This is the specification. The batch fails if the assay is outside ninety five to one hundred and five, or if less than eighty percent dissolves. B one oh one passes both tests.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "B one oh two has an assay of ninety four point one, below the limit, so it is added to failed.",
+   "tts": "B one oh two has an assay of ninety four point one, below the limit, so it is added to failed.",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "B one oh three has a good assay, but only seventy six percent dissolves. It fails too.",
+   "tts": "B one oh three has a good assay, but only seventy six percent dissolves. It fails too.",
+   "reuse": true
+  },
+  {
+   "id": "../step-12",
+   "scene": "lwalk",
+   "say": "print lists the failed batches.",
+   "tts": "print lists the failed batches.",
+   "reuse": true
+  },
+  {
+   "id": "../step-13",
+   "scene": "lwalk",
+   "say": "Three batches minus two failures: one batch can be released.",
+   "tts": "Three batches minus two failures: one batch can be released.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "Compare a value that is still text with a number, and Python stops with a TypeError. Convert it with float first.",
+   "tts": "Compare a value that is still text with a number, and Python stops with a TypeError. Convert it with float first.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "And a blank cell gives empty text. float can't convert it, so you get a ValueError. Check for blanks before converting.",
+   "tts": "And a blank cell gives empty text. float can't convert it, so you get a ValueError. Check for blanks before converting.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "A batch must be rejected if it fails the assay OR the dissolution test. Which operator joins the two fail conditions?",
+   "tts": "A batch must be rejected if it fails the assay OR the dissolution test. Which operator joins the two fail conditions?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "The answer is C: or. Failing any one test is enough to reject the batch.",
+   "tts": "The answer is C: or. Failing any one test is enough to reject the batch.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "Let's recap.",
+   "tts": "Let's recap.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "A data pipeline goes read, convert, check, summarise, and report.",
+   "tts": "A data pipeline goes read, convert, check, summarise, and report.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Load a CSV file with DictReader into a list of dictionaries, converting numbers as you load.",
+   "tts": "Load a CSV file with DictReader into a list of dictionaries, converting numbers as you load.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "Keep the specification in one function; a batch fails if any test fails, so the fail rule uses or.",
+   "tts": "Keep the specification in one function; a batch fails if any test fails, so the fail rule uses or.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "Summarise a column with NumPy, using mean, min and a sum of the failed checks, and compare groups with the counting pattern.",
+   "tts": "Summarise a column with NumPy, using mean, min and a sum of the failed checks, and compare groups with the counting pattern.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🧪",
+   "title": "Release or reject: you decide",
+   "learn": [
+    "How to load a CSV dataset into a list of dictionaries, converting text to numbers",
+    "How to check every record against a specification with a function",
+    "How to summarise a column with NumPy and compare groups"
+   ],
+   "label": "BP101T · Lesson 3.7",
+   "learnT": "In this video"
+  },
+  "lanim": {
+   "title": "From the lab's file to a release decision",
+   "actors": [
+    {
+     "id": "file",
+     "type": "card",
+     "title": "qc.csv",
+     "icon": "🧪",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "batch,assay,dissolution",
+      "B101,99.2,92",
+      "B102,94.1,88",
+      "B103,101.5,76"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 30,
+      "w": 340,
+      "h": 160
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 140
+     }
+    },
+    {
+     "id": "s1",
+     "type": "pill",
+     "text": "1. Read each row",
+     "color": "indigo",
+     "desktop": {
+      "x": 410,
+      "y": 40,
+      "w": 350,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 165,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "s2",
+     "type": "pill",
+     "text": "2. Convert text → numbers",
+     "color": "amber",
+     "desktop": {
+      "x": 410,
+      "y": 85,
+      "w": 350,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 205,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "s3",
+     "type": "pill",
+     "text": "3. Check: assay 95–105, dissolution ≥ 80",
+     "color": "emerald",
+     "desktop": {
+      "x": 410,
+      "y": 130,
+      "w": 350,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 245,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "failed",
+     "type": "box",
+     "label": "failed",
+     "value": "[]",
+     "color": "rose",
+     "desktop": {
+      "x": 410,
+      "y": 180,
+      "w": 350,
+      "h": 85
+     },
+     "mobile": {
+      "x": 16,
+      "y": 290,
+      "w": 328,
+      "h": 75
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 290,
+      "w": 720,
+      "h": 150
+     },
+     "mobile": {
+      "x": 16,
+      "y": 380,
+      "w": 328,
+      "h": 170
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "file"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "show",
+       "target": "failed"
+      },
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "s1"
+      },
+      {
+       "do": "pulse",
+       "target": "s1"
+      },
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 1
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "s2"
+      },
+      {
+       "do": "pulse",
+       "target": "s2"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "s3"
+      },
+      {
+       "do": "pulse",
+       "target": "s3"
+      },
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 2
+      },
+      {
+       "do": "setValue",
+       "target": "failed",
+       "value": "['B102']"
+      },
+      {
+       "do": "pulse",
+       "target": "failed"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 3
+      },
+      {
+       "do": "setValue",
+       "target": "failed",
+       "value": "['B102', 'B103']"
+      },
+      {
+       "do": "pulse",
+       "target": "failed"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Failed batches: ['B102', 'B103']"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Passed: 1 of 3"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Step 1: load the dataset",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "row = {\"batch\": \"B12\", \"assay\": \"94.1\"}\nassay = float(row[\"assay\"])\nprint(assay < 95)",
+   "output": "True",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "Step 2: check each batch",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "assay = 94.1\nif 95 <= assay <= 105:\n    print(\"Release\")\nelse:\n    print(\"Reject\")",
+   "output": "Reject",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "Step 3: summarise with NumPy",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "import numpy as np\nassay = np.array([99.2, 94.1, 101.5])\nprint(round(assay.mean(), 1))\nprint((assay < 95).sum())",
+   "output": "98.3\n1",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "qc_check.py",
+   "code": "import csv\n# Quality control results for three batches\nwith open(\"qc.csv\", \"w\") as f:\n    f.write(\"batch,assay,dissolution\\nB101,99.2,92\\nB102,94.1,88\\nB103,101.5,76\\n\")\ntotal = 0\nfailed = []\nwith open(\"qc.csv\") as f:\n    for row in csv.DictReader(f):\n        total += 1\n        assay = float(row[\"assay\"])\n        diss = float(row[\"dissolution\"])\n        if not 95 <= assay <= 105 or diss < 80:\n            failed.append(row[\"batch\"])\nprint(\"Failed batches:\", failed)\nprint(\"Passed:\", total - len(failed), \"of\", total)",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 3,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {
+      "total": "0"
+     },
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {
+      "failed": "[]"
+     },
+     "output": null
+    },
+    {
+     "line": 8,
+     "vars": {
+      "row": "{'batch': 'B101', ...}"
+     },
+     "output": null
+    },
+    {
+     "line": 9,
+     "vars": {
+      "total": "1"
+     },
+     "output": null
+    },
+    {
+     "line": 10,
+     "vars": {
+      "assay": "99.2",
+      "diss": "92.0"
+     },
+     "output": null
+    },
+    {
+     "line": 12,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 13,
+     "vars": {
+      "total": "2",
+      "assay": "94.1",
+      "failed": "['B102']"
+     },
+     "output": null
+    },
+    {
+     "line": 13,
+     "vars": {
+      "total": "3",
+      "diss": "76.0",
+      "failed": "['B102', 'B103']"
+     },
+     "output": null
+    },
+    {
+     "line": 14,
+     "vars": {},
+     "output": "Failed batches: ['B102', 'B103']"
+    },
+    {
+     "line": 15,
+     "vars": {},
+     "output": "Passed: 1 of 3"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "Comparing text with a number",
+   "code": "import csv\nwith open(\"qc.csv\", \"w\") as f:\n    f.write(\"batch,assay\\nB101,99.2\\n\")\nwith open(\"qc.csv\") as f:\n    for row in csv.DictReader(f):\n        if row[\"assay\"] < 95:\n            print(row[\"batch\"], \"low\")",
+   "errorLine": 6,
+   "output": "TypeError: '<' not supported between instances of 'str' and 'int'"
+  },
+  "e2": {
+   "title": "A blank cell in the file",
+   "code": "import csv\nwith open(\"qc.csv\", \"w\") as f:\n    f.write(\"batch,assay\\nB101,99.2\\nB102,\\n\")\nwith open(\"qc.csv\") as f:\n    for row in csv.DictReader(f):\n        print(row[\"batch\"], float(row[\"assay\"]))",
+   "errorLine": 6,
+   "output": "ValueError: could not convert string to float: ''"
+  },
+  "lrecap": {
+   "items": [
+    "A data pipeline is read → convert → check → summarise → report.",
+    "Load a CSV with csv.DictReader into a list of dictionaries, converting numbers as you load.",
+    "Keep the specification in one function; a batch fails if any test fails, so the fail rule uses or.",
+    "Summarise a column with NumPy (mean(), min(), (arr < 95).sum()) and compare groups with the counting pattern."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

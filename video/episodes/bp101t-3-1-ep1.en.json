@@ -1,0 +1,558 @@
+{
+ "course": "bp101t",
+ "lesson": "3-1",
+ "episode": 1,
+ "lang": "en",
+ "engine": "sarvam",
+ "speaker": "ritu_en_edtech",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "Seven blood sugar readings in one week. Seven separate variables? No. One list, with one name.",
+   "tts": "Seven blood sugar readings in one week. Seven separate variables? No. One list, with one name.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "Today: lists, how to pick one item by its index, and how to slice out a part.",
+   "tts": "Today: lists, how to pick one item by its index, and how to slice out a part.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-index-01",
+   "scene": "lanim",
+   "say": "The list sugar holds five readings. Each one sits in its own numbered place, and the numbering starts at zero.",
+   "tts": "The list sugar holds five readings. Each one sits in its own numbered place, and the numbering starts at zero.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-index-02",
+   "scene": "lanim",
+   "say": "sugar of zero is the first place: one hundred and ten.",
+   "tts": "sugar of zero is the first place: one hundred and ten.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-index-03",
+   "scene": "lanim",
+   "say": "Minus one counts from the end, so sugar of minus one is the last place: one hundred and five.",
+   "tts": "Minus one counts from the end, so sugar of minus one is the last place: one hundred and five.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-index-04",
+   "scene": "lanim",
+   "say": "The slice one to four takes places one, two and three. It stops before place four.",
+   "tts": "The slice one to four takes places one, two and three. It stops before place four.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "Each item in a list has an index, and counting starts at zero. readings zero is the first reading, five point four. Minus one counts from the end, so it gives the last one, five point nine.",
+   "tts": "Each item in a list has an index, and counting starts at zero. readings zero is the first reading, five point four. Minus one counts from the end, so it gives the last one, five point nine.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "A slice takes a part of the list. One colon three starts at index one and stops just before index three, so we get six point one and seven point eight.",
+   "tts": "A slice takes a part of the list. One colon three starts at index one and stops just before index three, so we get six point one and seven point eight.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "A for loop visits every item in order. Here it goes through the three medicines, one line each.",
+   "tts": "A for loop visits every item in order. Here it goes through the three medicines, one line each.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "This program keeps five days of blood sugar readings in one list, then picks readings out by their position.",
+   "tts": "This program keeps five days of blood sugar readings in one list, then picks readings out by their position.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "The comment says what the numbers are: fasting blood sugar, in milligrams per decilitre.",
+   "tts": "The comment says what the numbers are: fasting blood sugar, in milligrams per decilitre.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "Square brackets make a list. sugar now holds five numbers, in the order they were written.",
+   "tts": "Square brackets make a list. sugar now holds five numbers, in the order they were written.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "sugar of zero is the first reading. Python counts positions from zero, so this is one hundred and ten.",
+   "tts": "sugar of zero is the first reading. Python counts positions from zero, so this is one hundred and ten.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "Minus one counts from the end, so sugar of minus one is the last reading: one hundred and five.",
+   "tts": "Minus one counts from the end, so sugar of minus one is the last reading: one hundred and five.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "The slice one to four starts at position one and stops just before position four. That gives three readings.",
+   "tts": "The slice one to four starts at position one and stops just before position four. That gives three readings.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "len counts the items in the list: five readings.",
+   "tts": "len counts the items in the list: five readings.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "Ask for an index past the end of the list, and Python stops with an IndexError: list index out of range.",
+   "tts": "Ask for an index past the end of the list, and Python stops with an IndexError: list index out of range.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "And an index must be a whole number. Use a decimal, and you get a TypeError.",
+   "tts": "And an index must be a whole number. Use a decimal, and you get a TypeError.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "What is the index of the first item in a list?",
+   "tts": "What is the index of the first item in a list?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "The answer is B: 0. Python always counts list positions from 0.",
+   "tts": "The answer is B: 0. Python always counts list positions from 0.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "Let's recap.",
+   "tts": "Let's recap.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "A list holds many items, in order, in one variable, and len counts them.",
+   "tts": "A list holds many items, in order, in one variable, and len counts them.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Indexing picks one item: the first is at index zero, the last at minus one. An index that doesn't exist gives an IndexError.",
+   "tts": "Indexing picks one item: the first is at index zero, the last at minus one. An index that doesn't exist gives an IndexError.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "Lists can be changed: giving an index a new value replaces that item.",
+   "tts": "Lists can be changed: giving an index a new value replaces that item.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "A slice makes a new list from start up to, but not including, stop, and a step of two takes every second item.",
+   "tts": "A slice makes a new list from start up to, but not including, stop, and a step of two takes every second item.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "📋",
+   "title": "Seven readings, one name",
+   "learn": [
+    "How to make a list with square brackets, and count it with len()",
+    "How indexing picks one item by position, starting from 0, and from the end with -1",
+    "How to change an item, because lists are mutable"
+   ],
+   "label": "BP101T · Lesson 3.1",
+   "learnT": "In this video"
+  },
+  "lanim": {
+   "title": "Every item has a numbered place",
+   "actors": [
+    {
+     "id": "code",
+     "type": "card",
+     "title": "sugar_log.py",
+     "icon": "🩸",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "sugar = [110, 126, 98, 140, 105]",
+      "print(sugar[0])",
+      "print(sugar[-1])",
+      "print(sugar[1:4])"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 30,
+      "w": 440,
+      "h": 170
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 160
+     }
+    },
+    {
+     "id": "b0",
+     "type": "box",
+     "label": "[0]",
+     "value": "110",
+     "color": "amber",
+     "desktop": {
+      "x": 40,
+      "y": 220,
+      "w": 130,
+      "h": 80
+     },
+     "mobile": {
+      "x": 16,
+      "y": 190,
+      "w": 60,
+      "h": 80
+     }
+    },
+    {
+     "id": "b1",
+     "type": "box",
+     "label": "[1]",
+     "value": "126",
+     "color": "amber",
+     "desktop": {
+      "x": 185,
+      "y": 220,
+      "w": 130,
+      "h": 80
+     },
+     "mobile": {
+      "x": 83,
+      "y": 190,
+      "w": 60,
+      "h": 80
+     }
+    },
+    {
+     "id": "b2",
+     "type": "box",
+     "label": "[2]",
+     "value": "98",
+     "color": "amber",
+     "desktop": {
+      "x": 330,
+      "y": 220,
+      "w": 130,
+      "h": 80
+     },
+     "mobile": {
+      "x": 150,
+      "y": 190,
+      "w": 60,
+      "h": 80
+     }
+    },
+    {
+     "id": "b3",
+     "type": "box",
+     "label": "[3]",
+     "value": "140",
+     "color": "amber",
+     "desktop": {
+      "x": 475,
+      "y": 220,
+      "w": 130,
+      "h": 80
+     },
+     "mobile": {
+      "x": 217,
+      "y": 190,
+      "w": 60,
+      "h": 80
+     }
+    },
+    {
+     "id": "b4",
+     "type": "box",
+     "label": "[4] or [-1]",
+     "value": "105",
+     "color": "emerald",
+     "desktop": {
+      "x": 620,
+      "y": 220,
+      "w": 140,
+      "h": 80
+     },
+     "mobile": {
+      "x": 284,
+      "y": 190,
+      "w": 60,
+      "h": 80
+     }
+    },
+    {
+     "id": "slice",
+     "type": "pill",
+     "text": "sugar[1:4] → [126, 98, 140]",
+     "color": "indigo",
+     "desktop": {
+      "x": 185,
+      "y": 312,
+      "w": 420,
+      "h": 30
+     },
+     "mobile": {
+      "x": 30,
+      "y": 290,
+      "w": 300,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 355,
+      "w": 720,
+      "h": 90
+     },
+     "mobile": {
+      "x": 16,
+      "y": 340,
+      "w": 328,
+      "h": 160
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "code"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 0
+      },
+      {
+       "do": "show",
+       "target": "b0"
+      },
+      {
+       "do": "show",
+       "target": "b1"
+      },
+      {
+       "do": "show",
+       "target": "b2"
+      },
+      {
+       "do": "show",
+       "target": "b3"
+      },
+      {
+       "do": "show",
+       "target": "b4"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 1
+      },
+      {
+       "do": "pulse",
+       "target": "b0"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "110"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 2
+      },
+      {
+       "do": "pulse",
+       "target": "b4"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "105"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 3
+      },
+      {
+       "do": "pulse",
+       "target": "b1"
+      },
+      {
+       "do": "pulse",
+       "target": "b2"
+      },
+      {
+       "do": "pulse",
+       "target": "b3"
+      },
+      {
+       "do": "show",
+       "target": "slice"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "[126, 98, 140]"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Indexing: picking one item",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "readings = [5.4, 6.1, 7.8, 5.9]\nprint(readings[0])\nprint(readings[-1])",
+   "output": "5.4\n5.9",
+   "file": "example.py",
+   "callout": "A list of 4 items has indexes 0, 1, 2 and 3. Asking for index 4 gives IndexError: list index out of range."
+  },
+  "c2": {
+   "heading": "Slicing: taking a part of a list",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "readings = [5.4, 6.1, 7.8, 5.9]\nprint(readings[1:3])",
+   "output": "[6.1, 7.8]",
+   "file": "example.py",
+   "callout": "stop minus start: bp[1:4] has 4 - 1 = 3 items. Slices work exactly the same way on strings."
+  },
+  "c3": {
+   "heading": "Going through a list",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "meds = [\"Aspirin\", \"Insulin\", \"Digoxin\"]\nfor m in meds:\n    print(\"Give\", m)",
+   "output": "Give Aspirin\nGive Insulin\nGive Digoxin",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "sugar_log.py",
+   "code": "# Fasting blood sugar for 5 days (mg/dL)\nsugar = [110, 126, 98, 140, 105]\nprint(\"First day:\", sugar[0])\nprint(\"Last day:\", sugar[-1])\nprint(\"Middle three:\", sugar[1:4])\nprint(\"Readings:\", len(sugar))",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {
+      "sugar": "[110, 126, 98, 140, 105]"
+     },
+     "output": null
+    },
+    {
+     "line": 3,
+     "vars": {},
+     "output": "First day: 110"
+    },
+    {
+     "line": 4,
+     "vars": {},
+     "output": "Last day: 105"
+    },
+    {
+     "line": 5,
+     "vars": {},
+     "output": "Middle three: [126, 98, 140]"
+    },
+    {
+     "line": 6,
+     "vars": {},
+     "output": "Readings: 5"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "Asking for an index that doesn't exist",
+   "code": "medicines = [\"Paracetamol\", \"Amoxicillin\", \"Cetirizine\"]\nprint(medicines[3])",
+   "errorLine": 2,
+   "output": "IndexError: list index out of range"
+  },
+  "e2": {
+   "title": "Using a decimal number as an index",
+   "code": "doses = [250, 500, 650]\nmiddle = len(doses) / 2\nprint(doses[middle])",
+   "errorLine": 3,
+   "output": "TypeError: list indices must be integers or slices, not float"
+  },
+  "lrecap": {
+   "items": [
+    "A list holds many items, in order, in one variable: drugs = [\"Aspirin\", \"Insulin\"]. len() counts them.",
+    "Indexing picks one item: the first is [0], the last is [-1]. A missing index gives IndexError.",
+    "Lists are mutable: stock[1] = 60 replaces an item.",
+    "A slice list[start:stop] makes a new list up to, but not including, stop; [::2] takes every second item."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

@@ -1,0 +1,595 @@
+{
+ "course": "bp101t",
+ "lesson": "5-3",
+ "episode": 1,
+ "lang": "kn",
+ "engine": "sarvam",
+ "speaker": "chaitra_kn_conversation",
+ "voiceName": "Chaitra",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "ಒಬ್ಬ pharmacist doctor ಗೆ glucose chart ಕಳಿಸ್ತಾರೆ. Fasting line ಯಾವುದು? Units ಏನು? Chart ಉತ್ತರ ಕೊಡದಿದ್ದರೆ, ಅದು fail.",
+   "tts": "ಒಬ್ಬ pharmacist doctor ಗೆ glucose chart ಕಳಿಸ್ತಾರೆ. Fasting line ಯಾವುದು? Units ಏನು? Chart ಉತ್ತರ ಕೊಡದಿದ್ದರೆ, ಅದು fail.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "ಇವತ್ತು: titles, units ಜೊತೆ axis labels, legends, ಮತ್ತು ಪ್ರಾಮಾಣಿಕ axes.",
+   "tts": "ಇವತ್ತು: titles, units ಜೊತೆ axis labels, legends, ಮತ್ತು ಪ್ರಾಮಾಣಿಕ axes.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-anatomy-01",
+   "scene": "lanim",
+   "say": "Doctor ಗೆ ಕೇವಲ ಎರಡು lines ಇರುವ chart ಸಿಗುತ್ತೆ. ಅದನ್ನು ತಾವೇ ಓದಲು ಅವರಿಗೆ ಏನು ಬೇಕು?",
+   "tts": "Doctor ಗೆ ಕೇವಲ ಎರಡು lines ಇರುವ chart ಸಿಗುತ್ತೆ. ಅದನ್ನು ತಾವೇ ಓದಲು ಅವರಿಗೆ ಏನು ಬೇಕು?",
+   "reuse": true
+  },
+  {
+   "id": "../anim-anatomy-02",
+   "scene": "lanim",
+   "say": "ಮೊದಲು, ಹೆಸರುಗಳು. Title chart ಏನು ಎಂದು ಹೇಳುತ್ತೆ. Axis labels ಏನು measure ಆಯಿತು ಎಂದು, units ಜೊತೆ, ಹೇಳುತ್ತವೆ.",
+   "tts": "ಮೊದಲು, ಹೆಸರುಗಳು. Title chart ಏನು ಎಂದು ಹೇಳುತ್ತೆ. Axis labels ಏನು measure ಆಯಿತು ಎಂದು, units ಜೊತೆ, ಹೇಳುತ್ತವೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-anatomy-03",
+   "scene": "lanim",
+   "say": "ಎರಡನೆಯದು, key. ಪ್ರತಿ line ಗೆ label ಸಿಗುತ್ತೆ, ಮತ್ತು legend ಯಾವ ಬಣ್ಣ ಯಾವುದು ಎಂದು ತೋರಿಸುತ್ತೆ.",
+   "tts": "ಎರಡನೆಯದು, key. ಪ್ರತಿ line ಗೆ label ಸಿಗುತ್ತೆ, ಮತ್ತು legend ಯಾವ ಬಣ್ಣ ಯಾವುದು ಎಂದು ತೋರಿಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-anatomy-04",
+   "scene": "lanim",
+   "say": "ಮೂರನೆಯದು, ಕಥೆ. Shade ಮಾಡಿದ band target ತೋರಿಸುತ್ತೆ, ಮತ್ತು arrow dose ಬದಲಾದ ದಿನ ಗುರುತಿಸುತ್ತೆ.",
+   "tts": "ಮೂರನೆಯದು, ಕಥೆ. Shade ಮಾಡಿದ band target ತೋರಿಸುತ್ತೆ, ಮತ್ತು arrow dose ಬದಲಾದ ದಿನ ಗುರುತಿಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-anatomy-05",
+   "scene": "lanim",
+   "say": "ಹೆಸರುಗಳು, key ಮತ್ತು ಕಥೆ. ಈಗ chart ಯಾರೂ ಪಕ್ಕದಲ್ಲಿ ನಿಲ್ಲದೆ doctor ನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸುತ್ತೆ.",
+   "tts": "ಹೆಸರುಗಳು, key ಮತ್ತು ಕಥೆ. ಈಗ chart ಯಾರೂ ಪಕ್ಕದಲ್ಲಿ ನಿಲ್ಲದೆ doctor ನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "title chart ಗೆ ಹೆಸರು ಕೊಡುತ್ತೆ, xlabel ಮತ್ತು ylabel axes ಗೆ ಹೆಸರು ಕೊಡುತ್ತವೆ, unit ಜೊತೆ: milligram per decilitre. Fasting glucose ಮೊದಲ ವಾರದ mean ನೂರ ಎಪ್ಪತ್ತೊಂದು point ಆರರಿಂದ ನೂರ ಮೂವತ್ತೆಂಟಕ್ಕೆ ಇಳಿಯಿತು.",
+   "tts": "title chart ಗೆ ಹೆಸರು ಕೊಡುತ್ತೆ, xlabel ಮತ್ತು ylabel axes ಗೆ ಹೆಸರು ಕೊಡುತ್ತವೆ, unit ಜೊತೆ: milligram per decilitre. Fasting glucose ಮೊದಲ ವಾರದ mean ನೂರ ಎಪ್ಪತ್ತೊಂದು point ಆರರಿಂದ ನೂರ ಮೂವತ್ತೆಂಟಕ್ಕೆ ಇಳಿಯಿತು.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "ಪ್ರತಿ line ಗೆ label, legend key ಎಳೆಯುತ್ತೆ. ಎರಡೂ lines ಬಲಕ್ಕೆ ಇಳಿಯುತ್ತವೆ, ಹಾಗಾಗಿ ಮೇಲಿನ ಬಲ ಮೂಲೆ ಖಾಲಿ, legend ಅಲ್ಲಿ ಹೋಗುತ್ತೆ, ಯಾವ data ನೂ ಮುಚ್ಚಲ್ಲ.",
+   "tts": "ಪ್ರತಿ line ಗೆ label, legend key ಎಳೆಯುತ್ತೆ. ಎರಡೂ lines ಬಲಕ್ಕೆ ಇಳಿಯುತ್ತವೆ, ಹಾಗಾಗಿ ಮೇಲಿನ ಬಲ ಮೂಲೆ ಖಾಲಿ, legend ಅಲ್ಲಿ ಹೋಗುತ್ತೆ, ಯಾವ data ನೂ ಮುಚ್ಚಲ್ಲ.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "ಸೊನ್ನೆಯಿಂದ ಇನ್ನೂರರ ylim ಇಳಿತವನ್ನು ಅದರ ನಿಜವಾದ size ನಲ್ಲಿ ತೋರಿಸುತ್ತೆ: ಐವತ್ತೈದು milligram, ಸುಮಾರು ಮೂವತ್ತು percent. xticks ಪ್ರತಿ ದಿನ mark ಮಾಡುತ್ತೆ, ತಿಳಿ grid values ಓದಲು ಸಹಾಯ ಮಾಡುತ್ತೆ.",
+   "tts": "ಸೊನ್ನೆಯಿಂದ ಇನ್ನೂರರ ylim ಇಳಿತವನ್ನು ಅದರ ನಿಜವಾದ size ನಲ್ಲಿ ತೋರಿಸುತ್ತೆ: ಐವತ್ತೈದು milligram, ಸುಮಾರು ಮೂವತ್ತು percent. xticks ಪ್ರತಿ ದಿನ mark ಮಾಡುತ್ತೆ, ತಿಳಿ grid values ಓದಲು ಸಹಾಯ ಮಾಡುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "ಈ program patient ನ ಎರಡು ವಾರದ glucose readings ಅನ್ನು doctor ತಾನೇ ಓದಬಲ್ಲ chart ಆಗಿ ಮಾಡುತ್ತೆ.",
+   "tts": "ಈ program patient ನ ಎರಡು ವಾರದ glucose readings ಅನ್ನು doctor ತಾನೇ ಓದಬಲ್ಲ chart ಆಗಿ ಮಾಡುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "Data: ದಿನ ಒಂದರಿಂದ ಹದಿನಾಲ್ಕು, fasting readings, ಮತ್ತು meal ಆದ ಎರಡು ಗಂಟೆ ನಂತರದ readings. Patient ಒಂದು code, P ಸೊನ್ನೆ ಒಂದು ಏಳು.",
+   "tts": "Data: ದಿನ ಒಂದರಿಂದ ಹದಿನಾಲ್ಕು, fasting readings, ಮತ್ತು meal ಆದ ಎರಡು ಗಂಟೆ ನಂತರದ readings. Patient ಒಂದು code, P ಸೊನ್ನೆ ಒಂದು ಏಳು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "ಎರಡು lines, ಪ್ರತಿಯೊಂದಕ್ಕೂ ತನ್ನದೇ marker ಮತ್ತು legend ಗಾಗಿ label.",
+   "tts": "ಎರಡು lines, ಪ್ರತಿಯೊಂದಕ್ಕೂ ತನ್ನದೇ marker ಮತ್ತು legend ಗಾಗಿ label.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "ಎಂಬತ್ತರಿಂದ ನೂರ ಮೂವತ್ತರವರೆಗೆ ತಿಳಿ ಹಸಿರು band: fasting target. ಇದಕ್ಕೂ label ಇದೆ, ಹಾಗಾಗಿ ಇದು legend ನಲ್ಲಿ ಬರುತ್ತೆ.",
+   "tts": "ಎಂಬತ್ತರಿಂದ ನೂರ ಮೂವತ್ತರವರೆಗೆ ತಿಳಿ ಹಸಿರು band: fasting target. ಇದಕ್ಕೂ label ಇದೆ, ಹಾಗಾಗಿ ಇದು legend ನಲ್ಲಿ ಬರುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "Day ಎಂಟನ್ನು ತೋರಿಸುವ arrow, note ಜೊತೆ: dose ಸಾವಿರ milligram. Statement ಮುಂದಿನ line ನಲ್ಲಿ ಮುಂದುವರಿಯುತ್ತೆ.",
+   "tts": "Day ಎಂಟನ್ನು ತೋರಿಸುವ arrow, note ಜೊತೆ: dose ಸಾವಿರ milligram. Statement ಮುಂದಿನ line ನಲ್ಲಿ ಮುಂದುವರಿಯುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "Title, ಮತ್ತು ಎರಡೂ axes units ಜೊತೆ ಹೆಸರಿಸಲಾಗಿದೆ.",
+   "tts": "Title, ಮತ್ತು ಎರಡೂ axes units ಜೊತೆ ಹೆಸರಿಸಲಾಗಿದೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "y axis ಸೊನ್ನೆಯಿಂದ, ಇಳಿತ ತನ್ನ ನಿಜವಾದ ಗಾತ್ರದಲ್ಲಿ ಕಾಣುವಂತೆ, ಮತ್ತು ಪ್ರತಿ ದಿನಕ್ಕೆ ಒಂದು tick.",
+   "tts": "y axis ಸೊನ್ನೆಯಿಂದ, ಇಳಿತ ತನ್ನ ನಿಜವಾದ ಗಾತ್ರದಲ್ಲಿ ಕಾಣುವಂತೆ, ಮತ್ತು ಪ್ರತಿ ದಿನಕ್ಕೆ ಒಂದು tick.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "ತಿಳಿ grid, ಮತ್ತು legend ಖಾಲಿ ಕೆಳಗಿನ ಎಡ ಮೂಲೆಯಲ್ಲಿ.",
+   "tts": "ತಿಳಿ grid, ಮತ್ತು legend ಖಾಲಿ ಕೆಳಗಿನ ಎಡ ಮೂಲೆಯಲ್ಲಿ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "Legend ನಲ್ಲಿ ಮೂರು entries: ಎರಡು lines ಮತ್ತು target band.",
+   "tts": "Legend ನಲ್ಲಿ ಮೂರು entries: ಎರಡು lines ಮತ್ತು target band.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "Chart. Dose change ನಂತರ ಎರಡೂ lines ಇಳಿಯುತ್ತವೆ, ಮತ್ತು ಕೊನೆಯ ಎರಡು ದಿನಗಳ ಹೊತ್ತಿಗೆ fasting line ಹಸಿರು band ಒಳಗಿದೆ.",
+   "tts": "Chart. Dose change ನಂತರ ಎರಡೂ lines ಇಳಿಯುತ್ತವೆ, ಮತ್ತು ಕೊನೆಯ ಎರಡು ದಿನಗಳ ಹೊತ್ತಿಗೆ fasting line ಹಸಿರು band ಒಳಗಿದೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "ಪ್ರತಿ ವಾರದ mean fasting reading, slices ಇಂದ: ಮೊದಲ ಏಳು ದಿನ ಮತ್ತು ಕೊನೆಯ ಏಳು.",
+   "tts": "ಪ್ರತಿ ವಾರದ mean fasting reading, slices ಇಂದ: ಮೊದಲ ಏಳು ದಿನ ಮತ್ತು ಕೊನೆಯ ಏಳು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-12",
+   "scene": "lwalk",
+   "say": "ಮೊದಲ ವಾರ, ನೂರ ಎಪ್ಪತ್ತೊಂದು point ಆರು.",
+   "tts": "ಮೊದಲ ವಾರ, ನೂರ ಎಪ್ಪತ್ತೊಂದು point ಆರು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-13",
+   "scene": "lwalk",
+   "say": "ಎರಡನೇ ವಾರ, ನೂರ ಮೂವತ್ತೆಂಟು.",
+   "tts": "ಎರಡನೇ ವಾರ, ನೂರ ಮೂವತ್ತೆಂಟು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-14",
+   "scene": "lwalk",
+   "say": "ಮೂವತ್ತಮೂರು point ಆರು milligram per decilitre ಇಳಿತ. ಯಾವಾಗ ಆಯಿತು ಎಂದು chart ಹೇಳುತ್ತೆ; ಎಷ್ಟು ಎಂದು numbers ಹೇಳುತ್ತವೆ.",
+   "tts": "ಮೂವತ್ತಮೂರು point ಆರು milligram per decilitre ಇಳಿತ. ಯಾವಾಗ ಆಯಿತು ಎಂದು chart ಹೇಳುತ್ತೆ; ಎಷ್ಟು ಎಂದು numbers ಹೇಳುತ್ತವೆ.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "subplots chart ನಲ್ಲಿ title ಅನ್ನು set title ಇಂದ ಹಾಕಬೇಕು. title call ಮಾಡಿದರೆ TypeError.",
+   "tts": "subplots chart ನಲ್ಲಿ title ಅನ್ನು set title ಇಂದ ಹಾಕಬೇಕು. title call ಮಾಡಿದರೆ TypeError.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "ಮತ್ತು ನೀವು ಮಾಡಿದಷ್ಟೇ charts unpack ಮಾಡಿ. ಎರಡು charts ಗೆ ಮೂರು ಹೆಸರು ValueError ಕೊಡುತ್ತೆ.",
+   "tts": "ಮತ್ತು ನೀವು ಮಾಡಿದಷ್ಟೇ charts unpack ಮಾಡಿ. ಎರಡು charts ಗೆ ಮೂರು ಹೆಸರು ValueError ಕೊಡುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "ನೂರ ಎಂಬತ್ತೆರಡರಿಂದ ನೂರ ಇಪ್ಪತ್ತೇಳರ ಇಳಿತದ chart ಮೇಲೆ y limits ಸೊನ್ನೆಯಿಂದ ಇನ್ನೂರು ಯಾಕೆ?",
+   "tts": "ನೂರ ಎಂಬತ್ತೆರಡರಿಂದ ನೂರ ಇಪ್ಪತ್ತೇಳರ ಇಳಿತದ chart ಮೇಲೆ y limits ಸೊನ್ನೆಯಿಂದ ಇನ್ನೂರು ಯಾಕೆ?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "ಸರಿಯಾದ ಉತ್ತರ A: To show the change at its true size. Automatic zoom ಬದಲಾವಣೆಯನ್ನು ಉತ್ಪ್ರೇಕ್ಷಿಸಬಹುದು. 0 ಇಂದ ಶುರು ಮಾಡಿದರೆ ಅದರ ನಿಜವಾದ ಗಾತ್ರ ಕಾಣುತ್ತೆ.",
+   "tts": "ಸರಿಯಾದ ಉತ್ತರ A: To show the change at its true size. Automatic zoom ಬದಲಾವಣೆಯನ್ನು ಉತ್ಪ್ರೇಕ್ಷಿಸಬಹುದು. 0 ಇಂದ ಶುರು ಮಾಡಿದರೆ ಅದರ ನಿಜವಾದ ಗಾತ್ರ ಕಾಣುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "tts": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "title, xlabel ಮತ್ತು ylabel chart ಮತ್ತು ಅದರ axes ಗೆ ಹೆಸರು ಕೊಡುತ್ತವೆ, ಪ್ರತಿ axis label ನಲ್ಲಿ ಅದರ unit ಇರುತ್ತೆ.",
+   "tts": "title, xlabel ಮತ್ತು ylabel chart ಮತ್ತು ಅದರ axes ಗೆ ಹೆಸರು ಕೊಡುತ್ತವೆ, ಪ್ರತಿ axis label ನಲ್ಲಿ ಅದರ unit ಇರುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "ಪ್ರತಿ line ಗೆ label ಕೊಡಿ, plots ಆದ ಮೇಲೆ legend call ಮಾಡಿ, loc ಜೊತೆ, data ಮುಚ್ಚದ ಜಾಗದಲ್ಲಿ.",
+   "tts": "ಪ್ರತಿ line ಗೆ label ಕೊಡಿ, plots ಆದ ಮೇಲೆ legend call ಮಾಡಿ, loc ಜೊತೆ, data ಮುಚ್ಚದ ಜಾಗದಲ್ಲಿ.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "ylim ಪ್ರಾಮಾಣಿಕ range ನಿಗದಿ ಮಾಡುತ್ತೆ, xticks ticks ಇಡುತ್ತೆ, grid values ಓದಲು ಸಹಾಯ ಮಾಡುತ್ತೆ. Chart effect ಅನ್ನು ಉತ್ಪ್ರೇಕ್ಷಿಸಬಾರದು.",
+   "tts": "ylim ಪ್ರಾಮಾಣಿಕ range ನಿಗದಿ ಮಾಡುತ್ತೆ, xticks ticks ಇಡುತ್ತೆ, grid values ಓದಲು ಸಹಾಯ ಮಾಡುತ್ತೆ. Chart effect ಅನ್ನು ಉತ್ಪ್ರೇಕ್ಷಿಸಬಾರದು.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "annotate ಘಟನೆಗಳನ್ನು ತೋರಿಸುತ್ತೆ, text notes ಬರೆಯುತ್ತೆ, axhspan target band shade ಮಾಡುತ್ತೆ.",
+   "tts": "annotate ಘಟನೆಗಳನ್ನು ತೋರಿಸುತ್ತೆ, text notes ಬರೆಯುತ್ತೆ, axhspan target band shade ಮಾಡುತ್ತೆ.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🏷️",
+   "title": "Chart ತಾನೇ ನಿಲ್ಲಬೇಕು",
+   "learn": [
+    "Chart ಮತ್ತು ಅದರ axes ಗೆ units ಜೊತೆ ಹೆಸರು ಕೊಡುವುದು ಹೇಗೆ: plt.title(), plt.xlabel(), plt.ylabel() ಮತ್ತು fontsize",
+    "plt.legend(loc=...) ಇಂದ legend ಎಲ್ಲಿಡುವುದು",
+    "plt.ylim() ಇಂದ ಪ್ರಾಮಾಣಿಕ axis range, plt.xticks() ಇಂದ ticks, ಮತ್ತು grid ಸೇರಿಸುವುದು ಹೇಗೆ"
+   ],
+   "label": "BP101T · Lesson 5.3",
+   "learnT": "ಈ video ದಲ್ಲಿ"
+  },
+  "lanim": {
+   "title": "The parts of a complete chart",
+   "actors": [
+    {
+     "id": "chart",
+     "type": "card",
+     "title": "A chart a doctor can read",
+     "icon": "🩺",
+     "color": "slate",
+     "mono": true,
+     "lines": [
+      "title   what is this?",
+      "xlabel  Day",
+      "ylabel  Glucose (mg/dL)",
+      "legend  which line is which",
+      "note    what happened, when"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 320,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 172
+     }
+    },
+    {
+     "id": "names",
+     "type": "pill",
+     "text": "1 · name it: title and axes",
+     "color": "indigo",
+     "desktop": {
+      "x": 400,
+      "y": 44,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 196,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "key",
+     "type": "pill",
+     "text": "2 · key it: legend",
+     "color": "amber",
+     "desktop": {
+      "x": 400,
+      "y": 104,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 236,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "note",
+     "type": "pill",
+     "text": "3 · explain it: notes and bands",
+     "color": "emerald",
+     "desktop": {
+      "x": 400,
+      "y": 164,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 276,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "The code for each part",
+     "desktop": {
+      "x": 40,
+      "y": 244,
+      "w": 720,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 324,
+      "w": 328,
+      "h": 264
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "chart"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "scanLines",
+       "target": "chart"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "names"
+      },
+      {
+       "do": "pulse",
+       "target": "names"
+      },
+      {
+       "do": "highlightLine",
+       "target": "chart",
+       "line": 2
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "plt.title(\"Blood glucose, patient P-017\")"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "plt.xlabel(\"Day\");  plt.ylabel(\"Glucose (mg/dL)\")"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "key"
+      },
+      {
+       "do": "pulse",
+       "target": "key"
+      },
+      {
+       "do": "highlightLine",
+       "target": "chart",
+       "line": 3
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "plt.plot(days, fasting, label=\"Fasting\");  plt.legend()"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "note"
+      },
+      {
+       "do": "pulse",
+       "target": "note"
+      },
+      {
+       "do": "highlightLine",
+       "target": "chart",
+       "line": 4
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "plt.axhspan(80, 130);  plt.annotate(\"Dose 1000 mg\", xy=(8, 152), ...)"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "→ a chart that stands on its own"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Title ಮತ್ತು axis labels",
+   "mode": "chart",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import matplotlib.pyplot as plt\ndays = list(range(1, 15))\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\nplt.plot(days, fasting, marker=\"o\")\nplt.title(\"Fasting blood glucose, patient P-017\", fontsize=14)\nplt.xlabel(\"Day\")\nplt.ylabel(\"Glucose (mg/dL)\")",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-3/s1.png",
+   "chartAR": 0.7984
+  },
+  "c2": {
+   "heading": "Legends: label= ಮತ್ತು loc=",
+   "mode": "chart",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import matplotlib.pyplot as plt\ndays = list(range(1, 15))\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\npost_meal = [248, 240, 244, 236, 231, 226, 220, 205, 196, 190, 184, 178, 172, 169]\nplt.plot(days, fasting, marker=\"o\", label=\"Fasting\")\nplt.plot(days, post_meal, marker=\"s\", label=\"2 h after a meal\")\nplt.xlabel(\"Day\")\nplt.ylabel(\"Glucose (mg/dL)\")\nplt.legend(loc=\"upper right\")",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-3/s2.png",
+   "chartAR": 0.7539
+  },
+  "c3": {
+   "heading": "ಪ್ರಾಮಾಣಿಕ axes: ylim, xticks ಮತ್ತು grid",
+   "mode": "chart",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import matplotlib.pyplot as plt\ndays = list(range(1, 15))\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\nplt.plot(days, fasting, marker=\"o\")\nplt.xlabel(\"Day\")\nplt.ylabel(\"Glucose (mg/dL)\")\nplt.ylim(0, 200)\nplt.xticks(days)\nplt.grid(True, alpha=0.3)",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-3/s3.png",
+   "chartAR": 0.7627
+  },
+  "lwalk": {
+   "file": "glucose_report.py",
+   "code": "import matplotlib.pyplot as plt\n\n# Patient P-017: blood glucose (mg/dL) for 14 days on metformin.\n# The dose went up from 500 mg to 1000 mg on day 8.\ndays = list(range(1, 15))\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\npost_meal = [248, 240, 244, 236, 231, 226, 220, 205, 196, 190, 184, 178, 172, 169]\n\nplt.plot(days, fasting, marker=\"o\", label=\"Fasting\")\nplt.plot(days, post_meal, marker=\"s\", label=\"2 h after a meal\")\nplt.axhspan(80, 130, color=\"green\", alpha=0.15, label=\"Fasting target\")\nplt.annotate(\"Dose 1000 mg\", xy=(8, 152), xytext=(9, 225),\n             arrowprops={\"arrowstyle\": \"->\"})\nplt.title(\"Blood glucose, patient P-017, days 1 to 14\")\nplt.xlabel(\"Day\")\nplt.ylabel(\"Glucose (mg/dL)\")\nplt.ylim(0, 260)\nplt.xticks(days)\nplt.grid(True, alpha=0.3)\nplt.legend(loc=\"lower left\")\nplt.show()\n\nweek1 = sum(fasting[:7]) / 7\nweek2 = sum(fasting[7:]) / 7\nprint(\"Fasting, week 1:\", round(week1, 1))\nprint(\"Fasting, week 2:\", round(week2, 1))\nprint(\"Change:\", round(week2 - week1, 1))\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {
+      "days": "[1, 2, 3, ..., 14]",
+      "fasting": "a list of 14 readings",
+      "post_meal": "a list of 14 readings"
+     },
+     "output": null
+    },
+    {
+     "line": 9,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 11,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 12,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 14,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 17,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 19,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 20,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 21,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 23,
+     "vars": {
+      "week1": "171.57142857142858",
+      "week2": "138.0"
+     },
+     "output": null
+    },
+    {
+     "line": 25,
+     "vars": {},
+     "output": "Fasting, week 1: 171.6"
+    },
+    {
+     "line": 26,
+     "vars": {},
+     "output": "Fasting, week 2: 138.0"
+    },
+    {
+     "line": 27,
+     "vars": {},
+     "output": "Change: -33.6"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output",
+   "plot": {
+    "src": "../charts/bp101t/5-3/walk.png",
+    "ar": 0.7907,
+    "step": 9
+   }
+  },
+  "e1": {
+   "title": "ax.set_title() ಬದಲು ax.title() ಕರೆಯುವುದು",
+   "code": "import matplotlib.pyplot as plt\n\nfig, ax = plt.subplots()\nax.plot([1, 2, 3], [182, 176, 179])\nax.title(\"Fasting glucose\")\nplt.show()",
+   "errorLine": 5,
+   "output": "TypeError: 'Text' object is not callable"
+  },
+  "e2": {
+   "title": "ಮಾಡಿದ್ದಕ್ಕಿಂತ ಹೆಚ್ಚು charts unpack ಮಾಡುವುದು",
+   "code": "import matplotlib.pyplot as plt\n\nfig, (ax1, ax2, ax3) = plt.subplots(1, 2)\nplt.show()",
+   "errorLine": 3,
+   "output": "ValueError: not enough values to unpack (expected 3, got 2)"
+  },
+  "lrecap": {
+   "items": [
+    "plt.title(), plt.xlabel() ಮತ್ತು plt.ylabel() chart ಮತ್ತು ಅದರ axes ಗೆ ಹೆಸರು ಕೊಡುತ್ತವೆ; ಪ್ರತಿ axis label ನಲ್ಲಿ ಅದರ unit ಇರುತ್ತೆ.",
+    "ಪ್ರತಿ line ಗೆ label= ಕೊಡಿ, ನಂತರ plots ಆದ ಮೇಲೆ plt.legend(loc=...); legend ಅನ್ನು data ಮುಚ್ಚದ ಜಾಗದಲ್ಲಿ ಇಡಿ.",
+    "plt.ylim() ಪ್ರಾಮಾಣಿಕ range ನಿಗದಿ ಮಾಡುತ್ತೆ, plt.xticks() ticks ಇಡುತ್ತೆ ಮತ್ತು plt.grid() values ಓದಲು ಸಹಾಯ ಮಾಡುತ್ತೆ. Chart effect ಅನ್ನು ಉತ್ಪ್ರೇಕ್ಷಿಸಬಾರದು.",
+    "plt.annotate() ಘಟನೆಗಳನ್ನು ತೋರಿಸುತ್ತೆ, plt.text() notes ಬರೆಯುತ್ತೆ ಮತ್ತು plt.axhspan() target band shade ಮಾಡುತ್ತೆ."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

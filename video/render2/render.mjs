@@ -38,7 +38,7 @@ if (flag === '--stills') {
   mkdirSync(out, { recursive: true });
   const { browser, page } = await openPage();
   for (const s of list.split(',').map(Number)) {
-    await page.evaluate((t) => window.renderAt(t), s);
+    await page.evaluate(async (t) => { window.renderAt(t); await Promise.all([...document.images].filter((i) => !i.complete).map((i) => new Promise((r) => { i.onload = i.onerror = r; }))); }, s);
     await page.screenshot({ path: join(out, `still-${String(s).padStart(4, '0')}.png`) });
   }
   await browser.close();
@@ -78,7 +78,7 @@ if (flag === '--stills') {
       '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', part], { stdio: ['pipe', 'inherit', 'inherit'] });
     const { browser, page } = await openPage();
     for (let f = a; f < b; f++) {
-      await page.evaluate((t) => window.renderAt(t), f / T.fps);
+      await page.evaluate(async (t) => { window.renderAt(t); await Promise.all([...document.images].filter((i) => !i.complete).map((i) => new Promise((r) => { i.onload = i.onerror = r; }))); }, f / T.fps);
       const buf = await page.screenshot({ type: 'jpeg', quality: 92 });
       if (!ff.stdin.write(buf)) await new Promise((r) => ff.stdin.once('drain', r));
       if (++done % 500 === 0) console.log(`frame ${done}/${frames} · ${Math.round((Date.now() - t0) / 1000)}s`);

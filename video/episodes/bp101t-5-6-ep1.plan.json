@@ -1,0 +1,139 @@
+{
+ "order": [
+  "lhook",
+  "sting",
+  "lanim",
+  "c1",
+  "c2",
+  "c3",
+  "lwalk",
+  "e1",
+  "e2",
+  "quiz",
+  "lrecap",
+  "end"
+ ],
+ "hold": {
+  "lhook": 1.2,
+  "sting": 2.8,
+  "lanim": 1.2,
+  "c1": 1.8,
+  "c2": 1.8,
+  "c3": 1.8,
+  "lwalk": 1.4,
+  "e1": 1.4,
+  "e2": 1.4,
+  "quiz": 1.4,
+  "lrecap": 1.4,
+  "end": 6
+ },
+ "chapters": {
+  "en": {
+   "lhook": "Intro",
+   "lanim": "Six vessels, one profile",
+   "c1": "A dissolution profile",
+   "c2": "Does the batch pass? Q and stage S1",
+   "c3": "Comparing two products: the similarity factor f2",
+   "lwalk": "Walkthrough",
+   "e1": "Common errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practise"
+  },
+  "hi": {
+   "lhook": "Intro",
+   "lanim": "मुख्य बात",
+   "c1": "Dissolution profile",
+   "c2": "क्या batch pass है? Q और stage S1",
+   "c3": "दो products की तुलना: similarity factor f2",
+   "lwalk": "Walkthrough",
+   "e1": "आम errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  },
+  "kn": {
+   "lhook": "Intro",
+   "lanim": "ಮುಖ್ಯ ವಿಷಯ",
+   "c1": "Dissolution profile",
+   "c2": "Batch pass ಆಗುತ್ತಾ? Q ಮತ್ತು stage S1",
+   "c3": "ಎರಡು products ಹೋಲಿಕೆ: similarity factor f2",
+   "lwalk": "Walkthrough",
+   "e1": "ಸಾಮಾನ್ಯ errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  }
+ },
+ "title": {
+  "en": "Dissolution profiles",
+  "hi": "Dissolution profiles",
+  "kn": "Dissolution profiles"
+ },
+ "quiz": {
+  "en": {
+   "q": "Q = 80% at 30 min. At stage S1, what must each of the six tablets release?",
+   "options": [
+    "At least 75%",
+    "At least 85%",
+    "At least 80%"
+   ],
+   "answer": 1
+  },
+  "hi": {
+   "q": "30 min पर Q = 80%। Stage S1 पर छह में से हर tablet को कितना निकालना चाहिए?",
+   "options": [
+    "At least 75%",
+    "At least 85%",
+    "At least 80%"
+   ],
+   "answer": 1
+  },
+  "kn": {
+   "q": "30 min ನಲ್ಲಿ Q = 80%. Stage S1 ನಲ್ಲಿ ಆರು tablets ಪ್ರತಿಯೊಂದೂ ಎಷ್ಟು ಬಿಡುಗಡೆ ಮಾಡಬೇಕು?",
+   "options": [
+    "At least 75%",
+    "At least 85%",
+    "At least 80%"
+   ],
+   "answer": 1
+  }
+ },
+ "recap": {
+  "en": [
+   "A dissolution profile plots the % of the labelled dose released against time; plot it from 0 to 100% with a tick at every sampling time.",
+   "Keep six tablets as a 2D array; mean(axis=0) and std(axis=0, ddof=1) give the mean and sample SD at each time, and plt.errorbar() shows them.",
+   "With a specification Q, stage S1 needs every tablet at Q + 5% or more; otherwise the test goes to S2. Every result is reported: re-testing to pass is testing into compliance.",
+   "The similarity factor f2 compares two profiles; f2 ≥ 50 means similar. Leave out 0 and use at most one point after both pass 85%."
+  ],
+  "hi": [
+   "Dissolution profile labelled dose का निकला % समय के सामने plot करता है; इसे 0 से 100% तक, हर sampling समय पर tick के साथ plot कीजिए।",
+   "छह tablets को 2D array में रखिए; mean(axis=0) और std(axis=0, ddof=1) हर समय का mean और sample SD देते हैं, और plt.errorbar() उन्हें दिखाता है।",
+   "Specification Q के साथ, stage S1 में हर tablet Q + 5% या ज़्यादा पर चाहिए; नहीं तो test S2 पर जाता है। हर result report होता है: pass करने के लिए दोबारा test करना testing into compliance है।",
+   "Similarity factor f2 दो profiles की तुलना करता है; f2 ≥ 50 मतलब similar। 0 छोड़िए और दोनों के 85% पार करने के बाद ज़्यादा से ज़्यादा एक point use कीजिए।"
+  ],
+  "kn": [
+   "Dissolution profile labelled dose ನ ಬಿಡುಗಡೆಯಾದ % ಅನ್ನು ಸಮಯದ ಎದುರು plot ಮಾಡುತ್ತೆ; ಅದನ್ನು 0 ಇಂದ 100% ವರೆಗೆ, ಪ್ರತಿ sampling ಸಮಯಕ್ಕೆ tick ಜೊತೆ plot ಮಾಡಿ.",
+   "ಆರು tablets ಅನ್ನು 2D array ಆಗಿ ಇಡಿ; mean(axis=0) ಮತ್ತು std(axis=0, ddof=1) ಪ್ರತಿ ಸಮಯದ mean ಮತ್ತು sample SD ಕೊಡುತ್ತವೆ, ಮತ್ತು plt.errorbar() ಅವನ್ನು ತೋರಿಸುತ್ತೆ.",
+   "Specification Q ಜೊತೆ, stage S1 ಗೆ ಪ್ರತಿ tablet Q + 5% ಅಥವಾ ಹೆಚ್ಚು ಬೇಕು; ಇಲ್ಲದಿದ್ದರೆ test S2 ಗೆ ಹೋಗುತ್ತೆ. ಪ್ರತಿ result report ಆಗುತ್ತೆ: pass ಮಾಡಲು ಮತ್ತೆ test ಮಾಡುವುದು testing into compliance.",
+   "Similarity factor f2 ಎರಡು profiles ಹೋಲಿಸುತ್ತೆ; f2 ≥ 50 ಎಂದರೆ similar. 0 ಬಿಡಿ ಮತ್ತು ಎರಡೂ 85% ದಾಟಿದ ನಂತರ ಗರಿಷ್ಠ ಒಂದು point ಬಳಸಿ."
+  ]
+ },
+ "next": {
+  "en": {
+   "label": "Next: Lesson 5.7",
+   "title": "Interpreting plots scientifically",
+   "desc": "Practise this lesson with instant feedback, in your language."
+  },
+  "hi": {
+   "label": "आगे: Lesson 5.7",
+   "title": "Plots को वैज्ञानिक तरीके से पढ़ना",
+   "desc": "इस lesson की practice कीजिए, तुरंत feedback के साथ, अपनी भाषा में।"
+  },
+  "kn": {
+   "label": "ಮುಂದೆ: Lesson 5.7",
+   "title": "Plots ಅನ್ನು ವೈಜ್ಞಾನಿಕವಾಗಿ ಓದುವುದು",
+   "desc": "ಈ lesson ಅನ್ನು ತಕ್ಷಣದ feedback ಜೊತೆ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ practice ಮಾಡಿ."
+  }
+ }
+}

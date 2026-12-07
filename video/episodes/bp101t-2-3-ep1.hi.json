@@ -164,8 +164,8 @@
   {
    "id": "q1",
    "scene": "quiz",
-   "say": "range(1, 4) कौन-से numbers देता है?",
-   "tts": "range(1, 4) कौन-से numbers देता है?",
+   "say": "range एक से चार, कौन-से numbers देता है?",
+   "tts": "range एक से चार, कौन-से numbers देता है?",
    "reuse": false
   },
   {
@@ -192,8 +192,8 @@
   {
    "id": "r2",
    "scene": "lrecap",
-   "say": "range(stop), range(start, stop) और range(start, stop, step) पूरे numbers की लड़ी बनाते हैं; stop कभी शामिल नहीं होता।",
-   "tts": "range(stop), range(start, stop) और range(start, stop, step) पूरे numbers की लड़ी बनाते हैं; stop कभी शामिल नहीं होता।",
+   "say": "range को stop; या start और stop; या start, stop और step दे सकते हैं। ये पूरे numbers की लड़ी बनाता है, और stop कभी शामिल नहीं होता।",
+   "tts": "range को stop; या start और stop; या start, stop और step दे सकते हैं। ये पूरे numbers की लड़ी बनाता है, और stop कभी शामिल नहीं होता।",
    "reuse": false
   },
   {
@@ -206,8 +206,8 @@
   {
    "id": "r4",
    "scene": "lrecap",
-   "say": "जोड़ने के लिए loop से पहले total = 0 शुरू कीजिए और अंदर total += value use कीजिए।",
-   "tts": "जोड़ने के लिए loop से पहले total = 0 शुरू कीजिए और अंदर total += value use कीजिए।",
+   "say": "जोड़ने के लिए loop से पहले total को शून्य रखिए, और loop के अंदर हर value उसमें जोड़िए।",
+   "tts": "जोड़ने के लिए loop से पहले total को शून्य रखिए, और loop के अंदर हर value उसमें जोड़िए।",
    "reuse": false
   }
  ],

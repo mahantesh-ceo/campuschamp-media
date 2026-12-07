@@ -1,0 +1,595 @@
+{
+ "course": "bp101t",
+ "lesson": "5-3",
+ "episode": 1,
+ "lang": "en",
+ "engine": "sarvam",
+ "speaker": "ritu_en_edtech",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "A pharmacist sends a doctor a glucose chart. Which line is fasting? What are the units? If the chart can't answer, it has failed.",
+   "tts": "A pharmacist sends a doctor a glucose chart. Which line is fasting? What are the units? If the chart can't answer, it has failed.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "Today: titles, axis labels with units, legends, and honest axes.",
+   "tts": "Today: titles, axis labels with units, legends, and honest axes.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-anatomy-01",
+   "scene": "lanim",
+   "say": "A doctor gets a chart with two lines and nothing else. What do they need to read it on their own?",
+   "tts": "A doctor gets a chart with two lines and nothing else. What do they need to read it on their own?",
+   "reuse": true
+  },
+  {
+   "id": "../anim-anatomy-02",
+   "scene": "lanim",
+   "say": "First, names. A title says what the chart is. Axis labels say what is measured, with units.",
+   "tts": "First, names. A title says what the chart is. Axis labels say what is measured, with units.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-anatomy-03",
+   "scene": "lanim",
+   "say": "Second, a key. Each line gets a label, and the legend shows which colour is which.",
+   "tts": "Second, a key. Each line gets a label, and the legend shows which colour is which.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-anatomy-04",
+   "scene": "lanim",
+   "say": "Third, the story. A shaded band shows the target, and an arrow marks the day the dose changed.",
+   "tts": "Third, the story. A shaded band shows the target, and an arrow marks the day the dose changed.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-anatomy-05",
+   "scene": "lanim",
+   "say": "Names, a key and the story. Now the chart answers the doctor's questions without anyone standing next to it.",
+   "tts": "Names, a key and the story. Now the chart answers the doctor's questions without anyone standing next to it.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "title names the chart, and xlabel and ylabel name the axes, with the unit: milligrams per decilitre. Fasting glucose fell from a week one mean of one seventy-one point six to one thirty-eight.",
+   "tts": "title names the chart, and xlabel and ylabel name the axes, with the unit: milligrams per decilitre. Fasting glucose fell from a week one mean of one seventy-one point six to one thirty-eight.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "Each line gets a label, and legend draws the key. Both lines fall to the right, so the upper right corner is empty, and the legend goes there, covering no data.",
+   "tts": "Each line gets a label, and legend draws the key. Both lines fall to the right, so the upper right corner is empty, and the legend goes there, covering no data.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "ylim from zero to two hundred shows the fall at its true size: fifty-five milligrams, about thirty percent. xticks marks every day, and a light grid helps you read the values.",
+   "tts": "ylim from zero to two hundred shows the fall at its true size: fifty-five milligrams, about thirty percent. xticks marks every day, and a light grid helps you read the values.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "This program turns two weeks of a patient's glucose readings into a chart a doctor can read on its own.",
+   "tts": "This program turns two weeks of a patient's glucose readings into a chart a doctor can read on its own.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "The data: days one to fourteen, fasting readings, and readings two hours after a meal. The patient is a code, P zero one seven.",
+   "tts": "The data: days one to fourteen, fasting readings, and readings two hours after a meal. The patient is a code, P zero one seven.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "Two lines, each with its own marker and a label for the legend.",
+   "tts": "Two lines, each with its own marker and a label for the legend.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "A faint green band from eighty to one thirty: the fasting target. It has a label too, so it appears in the legend.",
+   "tts": "A faint green band from eighty to one thirty: the fasting target. It has a label too, so it appears in the legend.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "An arrow pointing at day eight, with the note: dose one thousand milligrams. The statement continues on the next line.",
+   "tts": "An arrow pointing at day eight, with the note: dose one thousand milligrams. The statement continues on the next line.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "The title, and both axes named with units.",
+   "tts": "The title, and both axes named with units.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "The y axis from zero, so the fall is shown at its true size, and a tick for every day.",
+   "tts": "The y axis from zero, so the fall is shown at its true size, and a tick for every day.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "A faint grid, and the legend in the empty lower left corner.",
+   "tts": "A faint grid, and the legend in the empty lower left corner.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "Three entries in the legend: the two lines and the target band.",
+   "tts": "Three entries in the legend: the two lines and the target band.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "The chart. Both lines fall after the dose change, and by the last two days the fasting line is inside the green band.",
+   "tts": "The chart. Both lines fall after the dose change, and by the last two days the fasting line is inside the green band.",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "The mean fasting reading of each week, using slices: the first seven days and the last seven.",
+   "tts": "The mean fasting reading of each week, using slices: the first seven days and the last seven.",
+   "reuse": true
+  },
+  {
+   "id": "../step-12",
+   "scene": "lwalk",
+   "say": "Week one, one seventy one point six.",
+   "tts": "Week one, one seventy one point six.",
+   "reuse": true
+  },
+  {
+   "id": "../step-13",
+   "scene": "lwalk",
+   "say": "Week two, one thirty eight.",
+   "tts": "Week two, one thirty eight.",
+   "reuse": true
+  },
+  {
+   "id": "../step-14",
+   "scene": "lwalk",
+   "say": "A fall of thirty three point six milligrams per decilitre. The chart shows when it happened; the numbers say how much.",
+   "tts": "A fall of thirty three point six milligrams per decilitre. The chart shows when it happened; the numbers say how much.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "On a chart from subplots, the title is set with set title. Calling title gives a TypeError.",
+   "tts": "On a chart from subplots, the title is set with set title. Calling title gives a TypeError.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "And unpack only the charts you made. Three names for two charts give a ValueError.",
+   "tts": "And unpack only the charts you made. Three names for two charts give a ValueError.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "Why set the y limits from zero to two hundred on a chart of a fall from one eighty-two to one twenty-seven?",
+   "tts": "Why set the y limits from zero to two hundred on a chart of a fall from one eighty-two to one twenty-seven?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "The answer is A: To show the change at its true size. An automatic zoom can exaggerate a change. Starting from 0 shows its real size.",
+   "tts": "The answer is A: To show the change at its true size. An automatic zoom can exaggerate a change. Starting from 0 shows its real size.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "Let's recap.",
+   "tts": "Let's recap.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "title, xlabel and ylabel name the chart and its axes, and every axis label carries its unit.",
+   "tts": "title, xlabel and ylabel name the chart and its axes, and every axis label carries its unit.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Give each line a label, then call legend after the plots, with loc to put it where it covers no data.",
+   "tts": "Give each line a label, then call legend after the plots, with loc to put it where it covers no data.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "ylim sets an honest range, xticks places the ticks and grid helps reading values. A chart must not exaggerate an effect.",
+   "tts": "ylim sets an honest range, xticks places the ticks and grid helps reading values. A chart must not exaggerate an effect.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "annotate points at events, text writes notes, and axhspan shades a target band.",
+   "tts": "annotate points at events, text writes notes, and axhspan shades a target band.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🏷️",
+   "title": "A chart has to stand on its own",
+   "learn": [
+    "How to name a chart and its axes, with units: plt.title(), plt.xlabel(), plt.ylabel() and fontsize",
+    "How to place a legend with plt.legend(loc=...)",
+    "How to set an honest axis range with plt.ylim(), choose ticks with plt.xticks() and add a grid"
+   ],
+   "label": "BP101T · Lesson 5.3",
+   "learnT": "In this video"
+  },
+  "lanim": {
+   "title": "The parts of a complete chart",
+   "actors": [
+    {
+     "id": "chart",
+     "type": "card",
+     "title": "A chart a doctor can read",
+     "icon": "🩺",
+     "color": "slate",
+     "mono": true,
+     "lines": [
+      "title   what is this?",
+      "xlabel  Day",
+      "ylabel  Glucose (mg/dL)",
+      "legend  which line is which",
+      "note    what happened, when"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 320,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 172
+     }
+    },
+    {
+     "id": "names",
+     "type": "pill",
+     "text": "1 · name it: title and axes",
+     "color": "indigo",
+     "desktop": {
+      "x": 400,
+      "y": 44,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 196,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "key",
+     "type": "pill",
+     "text": "2 · key it: legend",
+     "color": "amber",
+     "desktop": {
+      "x": 400,
+      "y": 104,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 236,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "note",
+     "type": "pill",
+     "text": "3 · explain it: notes and bands",
+     "color": "emerald",
+     "desktop": {
+      "x": 400,
+      "y": 164,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 276,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "The code for each part",
+     "desktop": {
+      "x": 40,
+      "y": 244,
+      "w": 720,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 324,
+      "w": 328,
+      "h": 264
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "chart"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "scanLines",
+       "target": "chart"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "names"
+      },
+      {
+       "do": "pulse",
+       "target": "names"
+      },
+      {
+       "do": "highlightLine",
+       "target": "chart",
+       "line": 2
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "plt.title(\"Blood glucose, patient P-017\")"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "plt.xlabel(\"Day\");  plt.ylabel(\"Glucose (mg/dL)\")"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "key"
+      },
+      {
+       "do": "pulse",
+       "target": "key"
+      },
+      {
+       "do": "highlightLine",
+       "target": "chart",
+       "line": 3
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "plt.plot(days, fasting, label=\"Fasting\");  plt.legend()"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "note"
+      },
+      {
+       "do": "pulse",
+       "target": "note"
+      },
+      {
+       "do": "highlightLine",
+       "target": "chart",
+       "line": 4
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "plt.axhspan(80, 130);  plt.annotate(\"Dose 1000 mg\", xy=(8, 152), ...)"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "→ a chart that stands on its own"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Title and axis labels",
+   "mode": "chart",
+   "idea": "Key idea",
+   "code": "import matplotlib.pyplot as plt\ndays = list(range(1, 15))\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\nplt.plot(days, fasting, marker=\"o\")\nplt.title(\"Fasting blood glucose, patient P-017\", fontsize=14)\nplt.xlabel(\"Day\")\nplt.ylabel(\"Glucose (mg/dL)\")",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-3/s1.png",
+   "chartAR": 0.7984
+  },
+  "c2": {
+   "heading": "Legends: label= and loc=",
+   "mode": "chart",
+   "idea": "Key idea",
+   "code": "import matplotlib.pyplot as plt\ndays = list(range(1, 15))\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\npost_meal = [248, 240, 244, 236, 231, 226, 220, 205, 196, 190, 184, 178, 172, 169]\nplt.plot(days, fasting, marker=\"o\", label=\"Fasting\")\nplt.plot(days, post_meal, marker=\"s\", label=\"2 h after a meal\")\nplt.xlabel(\"Day\")\nplt.ylabel(\"Glucose (mg/dL)\")\nplt.legend(loc=\"upper right\")",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-3/s2.png",
+   "chartAR": 0.7539
+  },
+  "c3": {
+   "heading": "Honest axes: ylim, xticks and grid",
+   "mode": "chart",
+   "idea": "Key idea",
+   "code": "import matplotlib.pyplot as plt\ndays = list(range(1, 15))\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\nplt.plot(days, fasting, marker=\"o\")\nplt.xlabel(\"Day\")\nplt.ylabel(\"Glucose (mg/dL)\")\nplt.ylim(0, 200)\nplt.xticks(days)\nplt.grid(True, alpha=0.3)",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-3/s3.png",
+   "chartAR": 0.7627
+  },
+  "lwalk": {
+   "file": "glucose_report.py",
+   "code": "import matplotlib.pyplot as plt\n\n# Patient P-017: blood glucose (mg/dL) for 14 days on metformin.\n# The dose went up from 500 mg to 1000 mg on day 8.\ndays = list(range(1, 15))\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\npost_meal = [248, 240, 244, 236, 231, 226, 220, 205, 196, 190, 184, 178, 172, 169]\n\nplt.plot(days, fasting, marker=\"o\", label=\"Fasting\")\nplt.plot(days, post_meal, marker=\"s\", label=\"2 h after a meal\")\nplt.axhspan(80, 130, color=\"green\", alpha=0.15, label=\"Fasting target\")\nplt.annotate(\"Dose 1000 mg\", xy=(8, 152), xytext=(9, 225),\n             arrowprops={\"arrowstyle\": \"->\"})\nplt.title(\"Blood glucose, patient P-017, days 1 to 14\")\nplt.xlabel(\"Day\")\nplt.ylabel(\"Glucose (mg/dL)\")\nplt.ylim(0, 260)\nplt.xticks(days)\nplt.grid(True, alpha=0.3)\nplt.legend(loc=\"lower left\")\nplt.show()\n\nweek1 = sum(fasting[:7]) / 7\nweek2 = sum(fasting[7:]) / 7\nprint(\"Fasting, week 1:\", round(week1, 1))\nprint(\"Fasting, week 2:\", round(week2, 1))\nprint(\"Change:\", round(week2 - week1, 1))\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {
+      "days": "[1, 2, 3, ..., 14]",
+      "fasting": "a list of 14 readings",
+      "post_meal": "a list of 14 readings"
+     },
+     "output": null
+    },
+    {
+     "line": 9,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 11,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 12,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 14,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 17,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 19,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 20,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 21,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 23,
+     "vars": {
+      "week1": "171.57142857142858",
+      "week2": "138.0"
+     },
+     "output": null
+    },
+    {
+     "line": 25,
+     "vars": {},
+     "output": "Fasting, week 1: 171.6"
+    },
+    {
+     "line": 26,
+     "vars": {},
+     "output": "Fasting, week 2: 138.0"
+    },
+    {
+     "line": 27,
+     "vars": {},
+     "output": "Change: -33.6"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output",
+   "plot": {
+    "src": "../charts/bp101t/5-3/walk.png",
+    "ar": 0.7907,
+    "step": 9
+   }
+  },
+  "e1": {
+   "title": "Calling ax.title() instead of ax.set_title()",
+   "code": "import matplotlib.pyplot as plt\n\nfig, ax = plt.subplots()\nax.plot([1, 2, 3], [182, 176, 179])\nax.title(\"Fasting glucose\")\nplt.show()",
+   "errorLine": 5,
+   "output": "TypeError: 'Text' object is not callable"
+  },
+  "e2": {
+   "title": "Unpacking more charts than you made",
+   "code": "import matplotlib.pyplot as plt\n\nfig, (ax1, ax2, ax3) = plt.subplots(1, 2)\nplt.show()",
+   "errorLine": 3,
+   "output": "ValueError: not enough values to unpack (expected 3, got 2)"
+  },
+  "lrecap": {
+   "items": [
+    "plt.title(), plt.xlabel() and plt.ylabel() name the chart and its axes; every axis label carries its unit.",
+    "Give each line a label=, then call plt.legend(loc=...) after the plots; put the legend where it covers no data.",
+    "plt.ylim() sets an honest range, plt.xticks() places the ticks and plt.grid() helps reading values. A chart must not exaggerate an effect.",
+    "plt.annotate() points at events, plt.text() writes notes and plt.axhspan() shades a target band."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

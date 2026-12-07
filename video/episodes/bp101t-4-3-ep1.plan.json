@@ -1,0 +1,139 @@
+{
+ "order": [
+  "lhook",
+  "sting",
+  "lanim",
+  "c1",
+  "c2",
+  "c3",
+  "lwalk",
+  "e1",
+  "e2",
+  "quiz",
+  "lrecap",
+  "end"
+ ],
+ "hold": {
+  "lhook": 1.2,
+  "sting": 2.8,
+  "lanim": 1.2,
+  "c1": 1.8,
+  "c2": 1.8,
+  "c3": 1.8,
+  "lwalk": 1.4,
+  "e1": 1.4,
+  "e2": 1.4,
+  "quiz": 1.4,
+  "lrecap": 1.4,
+  "end": 6
+ },
+ "chapters": {
+  "en": {
+   "lhook": "Intro",
+   "lanim": "Five questions to ask a new table",
+   "c1": "Size, names and types: shape, columns, dtypes",
+   "c2": "Numbers at a glance: describe()",
+   "c3": "Text columns and gaps: value_counts() and isna()",
+   "lwalk": "Walkthrough",
+   "e1": "Common errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practise"
+  },
+  "hi": {
+   "lhook": "Intro",
+   "lanim": "मुख्य बात",
+   "c1": "Size, नाम और types: shape, columns, dtypes",
+   "c2": "Numbers एक नज़र में: describe()",
+   "c3": "Text columns और gaps: value_counts() और isna()",
+   "lwalk": "Walkthrough",
+   "e1": "आम errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  },
+  "kn": {
+   "lhook": "Intro",
+   "lanim": "ಮುಖ್ಯ ವಿಷಯ",
+   "c1": "Size, ಹೆಸರುಗಳು ಮತ್ತು types: shape, columns, dtypes",
+   "c2": "Numbers ಒಂದೇ ನೋಟದಲ್ಲಿ: describe()",
+   "c3": "Text columns ಮತ್ತು gaps: value_counts() ಮತ್ತು isna()",
+   "lwalk": "Walkthrough",
+   "e1": "ಸಾಮಾನ್ಯ errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  }
+ },
+ "title": {
+  "en": "Inspecting data",
+  "hi": "Data की जाँच",
+  "kn": "Data ಪರಿಶೀಲನೆ"
+ },
+ "quiz": {
+  "en": {
+   "q": "In qc.info(), the dissolution column shows 7 non-null and the table has 8 rows. What does that tell you?",
+   "options": [
+    "Seven batches failed",
+    "One dissolution result is missing",
+    "There are 7 different values"
+   ],
+   "answer": 1
+  },
+  "hi": {
+   "q": "qc.info() में dissolution column 7 non-null दिखाता है और table में 8 rows हैं। इससे क्या पता चलता है?",
+   "options": [
+    "Seven batches failed",
+    "One dissolution result is missing",
+    "There are 7 different values"
+   ],
+   "answer": 1
+  },
+  "kn": {
+   "q": "qc.info() ನಲ್ಲಿ dissolution column 7 non-null ತೋರಿಸುತ್ತೆ ಮತ್ತು table ನಲ್ಲಿ 8 rows ಇವೆ. ಇದು ಏನು ಹೇಳುತ್ತೆ?",
+   "options": [
+    "Seven batches failed",
+    "One dissolution result is missing",
+    "There are 7 different values"
+   ],
+   "answer": 1
+  }
+ },
+ "recap": {
+  "en": [
+   "Inspect a table before calculating anything: problems hide in the data, not in the code.",
+   "head() and tail() show the first and last rows; shape, columns and dtypes give the size, names and types (object means text).",
+   "info() shows every column's non-null count and type; fewer non-null than rows means missing values.",
+   "describe() gives count, mean, std, min, quartiles and max; read min and max against your limits, because a good mean can hide a failing batch."
+  ],
+  "hi": [
+   "कुछ भी calculate करने से पहले table inspect कीजिए: problems data में छिपती हैं, code में नहीं।",
+   "head() और tail() पहली और आखिरी rows दिखाते हैं; shape, columns और dtypes size, नाम और types देते हैं (object मतलब text)।",
+   "info() हर column का non-null count और type दिखाता है; rows से कम non-null मतलब missing values।",
+   "describe() count, mean, std, min, quartiles और max देता है; min और max को अपनी limits से मिलाइए, क्योंकि अच्छा mean fail batch को छिपा सकता है।"
+  ],
+  "kn": [
+   "ಏನನ್ನಾದರೂ calculate ಮಾಡುವ ಮೊದಲು table inspect ಮಾಡಿ: problems data ನಲ್ಲಿ ಅಡಗಿರುತ್ತವೆ, code ನಲ್ಲಿ ಅಲ್ಲ.",
+   "head() ಮತ್ತು tail() ಮೊದಲ ಮತ್ತು ಕೊನೆಯ rows ತೋರಿಸುತ್ತವೆ; shape, columns ಮತ್ತು dtypes size, ಹೆಸರುಗಳು ಮತ್ತು types ಕೊಡುತ್ತವೆ (object ಅಂದರೆ text).",
+   "info() ಪ್ರತಿ column ನ non-null count ಮತ್ತು type ತೋರಿಸುತ್ತೆ; rows ಗಿಂತ ಕಡಿಮೆ non-null ಅಂದರೆ missing values.",
+   "describe() count, mean, std, min, quartiles ಮತ್ತು max ಕೊಡುತ್ತೆ; min ಮತ್ತು max ಅನ್ನು ನಿಮ್ಮ limits ಜೊತೆ ಹೋಲಿಸಿ, ಯಾಕೆಂದರೆ ಒಳ್ಳೆಯ mean fail batch ಅನ್ನು ಅಡಗಿಸಬಹುದು."
+  ]
+ },
+ "next": {
+  "en": {
+   "label": "Next: Lesson 4.4",
+   "title": "Cleaning data and missing values",
+   "desc": "Practise this lesson with instant feedback, in your language."
+  },
+  "hi": {
+   "label": "आगे: Lesson 4.4",
+   "title": "Data की सफ़ाई और missing values",
+   "desc": "इस lesson की practice कीजिए, तुरंत feedback के साथ, अपनी भाषा में।"
+  },
+  "kn": {
+   "label": "ಮುಂದೆ: Lesson 4.4",
+   "title": "Data ಸ್ವಚ್ಛಗೊಳಿಸುವುದು ಮತ್ತು missing values",
+   "desc": "ಈ lesson ಅನ್ನು ತಕ್ಷಣದ feedback ಜೊತೆ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ practice ಮಾಡಿ."
+  }
+ }
+}

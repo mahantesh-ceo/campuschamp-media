@@ -1,0 +1,584 @@
+{
+ "course": "bp101t",
+ "lesson": "5-5",
+ "episode": 1,
+ "lang": "kn",
+ "engine": "sarvam",
+ "speaker": "chaitra_kn_conversation",
+ "voiceName": "Chaitra",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "Antibiotic A ಗೆ ನೂರ ಇಪ್ಪತ್ತು adverse reaction reports; Antibiotic B ಗೆ ನಲವತ್ತೈದು. A ಸುಮಾರು ಮೂರು ಪಟ್ಟು risky ಆ? ಪ್ರತಿ ಔಷಧ ಎಷ್ಟು patients ತೆಗೆದುಕೊಂಡರು ಅಂತ ಕೇಳುವವರೆಗೆ ಹೇಳಲಾಗಲ್ಲ.",
+   "tts": "Antibiotic A ಗೆ ನೂರ ಇಪ್ಪತ್ತು adverse reaction reports; Antibiotic B ಗೆ ನಲವತ್ತೈದು. A ಸುಮಾರು ಮೂರು ಪಟ್ಟು risky ಆ? ಪ್ರತಿ ಔಷಧ ಎಷ್ಟು patients ತೆಗೆದುಕೊಂಡರು ಅಂತ ಕೇಳುವವರೆಗೆ ಹೇಳಲಾಗಲ್ಲ.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "ಇವತ್ತು: bar charts, counts ಮತ್ತು rates, ಮತ್ತು stacked bars.",
+   "tts": "ಇವತ್ತು: bar charts, counts ಮತ್ತು rates, ಮತ್ತು stacked bars.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-rates-01",
+   "scene": "lanim",
+   "say": "Antibiotic A ಗೆ ನೂರ ಇಪ್ಪತ್ತು ADR reports. Antibiotic B ಗೆ ನಲವತ್ತೈದು. ಯಾವುದು ಹೆಚ್ಚು ಅಪಾಯಕಾರಿಯಾಗಿ ಕಾಣುತ್ತೆ?",
+   "tts": "Antibiotic A ಗೆ ನೂರ ಇಪ್ಪತ್ತು ADR reports. Antibiotic B ಗೆ ನಲವತ್ತೈದು. ಯಾವುದು ಹೆಚ್ಚು ಅಪಾಯಕಾರಿಯಾಗಿ ಕಾಣುತ್ತೆ?",
+   "reuse": true
+  },
+  {
+   "id": "../anim-rates-02",
+   "scene": "lanim",
+   "say": "ಈಗ ಕೇಳಿ: ಎಷ್ಟರಲ್ಲಿ? A ಅರವತ್ತು ಸಾವಿರ ಸಲ prescribe ಆಯಿತು. B ಕೇವಲ ಒಂಬತ್ತು ಸಾವಿರ.",
+   "tts": "ಈಗ ಕೇಳಿ: ಎಷ್ಟರಲ್ಲಿ? A ಅರವತ್ತು ಸಾವಿರ ಸಲ prescribe ಆಯಿತು. B ಕೇವಲ ಒಂಬತ್ತು ಸಾವಿರ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-rates-03",
+   "scene": "lanim",
+   "say": "Reports ಅನ್ನು prescriptions ಇಂದ ಭಾಗಿಸಿ, ಸಾವಿರದಿಂದ ಗುಣಿಸಿ. A ಗೆ ಪ್ರತಿ ಸಾವಿರ prescriptions ಗೆ ಎರಡು reports.",
+   "tts": "Reports ಅನ್ನು prescriptions ಇಂದ ಭಾಗಿಸಿ, ಸಾವಿರದಿಂದ ಗುಣಿಸಿ. A ಗೆ ಪ್ರತಿ ಸಾವಿರ prescriptions ಗೆ ಎರಡು reports.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-rates-04",
+   "scene": "lanim",
+   "say": "B ಗೆ ಪ್ರತಿ ಸಾವಿರಕ್ಕೆ ಐದು. A ಯ rate ನ ಎರಡೂವರೆ ಪಟ್ಟು.",
+   "tts": "B ಗೆ ಪ್ರತಿ ಸಾವಿರಕ್ಕೆ ಐದು. A ಯ rate ನ ಎರಡೂವರೆ ಪಟ್ಟು.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-rates-05",
+   "scene": "lanim",
+   "say": "Count ಇಂದ A ಕೆಟ್ಟದಾಗಿ ಕಂಡಿತು. Rate ಇಂದ B. ಹೋಲಿಸುವ ಮೊದಲು ಯಾವಾಗಲೂ ಕೇಳಿ, ಎಷ್ಟರಲ್ಲಿ.",
+   "tts": "Count ಇಂದ A ಕೆಟ್ಟದಾಗಿ ಕಂಡಿತು. Rate ಇಂದ B. ಹೋಲಿಸುವ ಮೊದಲು ಯಾವಾಗಲೂ ಕೇಳಿ, ಎಷ್ಟರಲ್ಲಿ.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "Bars ಅನ್ನು sort ಮಾಡಿ, ಉದ್ದ ಹೆಸರುಗಳಿಗೆ ಅಡ್ಡವಾಗಿ ತಿರುಗಿಸಿ, ಪ್ರತಿ bar ಮೇಲೆ value ಬರೆಯಿರಿ. ಈಗ reader ತಕ್ಷಣ ನೋಡ್ತಾರೆ: skin rash ಅತಿ ಹೆಚ್ಚು reported, dizziness ಅತಿ ಕಡಿಮೆ.",
+   "tts": "Bars ಅನ್ನು sort ಮಾಡಿ, ಉದ್ದ ಹೆಸರುಗಳಿಗೆ ಅಡ್ಡವಾಗಿ ತಿರುಗಿಸಿ, ಪ್ರತಿ bar ಮೇಲೆ value ಬರೆಯಿರಿ. ಈಗ reader ತಕ್ಷಣ ನೋಡ್ತಾರೆ: skin rash ಅತಿ ಹೆಚ್ಚು reported, dizziness ಅತಿ ಕಡಿಮೆ.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "Reports ಅನ್ನು prescriptions ಇಂದ ಭಾಗಿಸಿ, ಸಾವಿರದಿಂದ ಗುಣಿಸಿ. ಎರಡು charts ವಿರುದ್ಧ ಕಥೆ ಹೇಳುತ್ತವೆ: count ಪ್ರಕಾರ A ಕೆಟ್ಟದಾಗಿ ಕಾಣುತ್ತೆ; rate ಪ್ರಕಾರ A ಅತಿ ಕಡಿಮೆ, ಸಾವಿರಕ್ಕೆ ಎರಡು, B ಗೆ ಐದು.",
+   "tts": "Reports ಅನ್ನು prescriptions ಇಂದ ಭಾಗಿಸಿ, ಸಾವಿರದಿಂದ ಗುಣಿಸಿ. ಎರಡು charts ವಿರುದ್ಧ ಕಥೆ ಹೇಳುತ್ತವೆ: count ಪ್ರಕಾರ A ಕೆಟ್ಟದಾಗಿ ಕಾಣುತ್ತೆ; rate ಪ್ರಕಾರ A ಅತಿ ಕಡಿಮೆ, ಸಾವಿರಕ್ಕೆ ಎರಡು, B ಗೆ ಐದು.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "Stacked bar ಪ್ರತಿ bar ಅನ್ನು non-serious ಮತ್ತು serious reports ಆಗಿ ಹಂಚುತ್ತೆ. B ಗೆ A ಗಿಂತ ಕಡಿಮೆ reports, ಆದರೆ B ಯ ಐದರಲ್ಲಿ ಒಂದು report serious, A ಯ ಇಪ್ಪತ್ತರಲ್ಲಿ ಒಂದು.",
+   "tts": "Stacked bar ಪ್ರತಿ bar ಅನ್ನು non-serious ಮತ್ತು serious reports ಆಗಿ ಹಂಚುತ್ತೆ. B ಗೆ A ಗಿಂತ ಕಡಿಮೆ reports, ಆದರೆ B ಯ ಐದರಲ್ಲಿ ಒಂದು report serious, A ಯ ಇಪ್ಪತ್ತರಲ್ಲಿ ಒಂದು.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "ಈ program ಒಂದು ವರ್ಷದ ADR reports ಅನ್ನು rates ಆಗಿ ಬದಲಿಸುತ್ತೆ, ಐದು antibiotics ಅನ್ನು ನ್ಯಾಯಯುತವಾಗಿ ಹೋಲಿಸಲು.",
+   "tts": "ಈ program ಒಂದು ವರ್ಷದ ADR reports ಅನ್ನು rates ಆಗಿ ಬದಲಿಸುತ್ತೆ, ಐದು antibiotics ಅನ್ನು ನ್ಯಾಯಯುತವಾಗಿ ಹೋಲಿಸಲು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "ಒಂದು DataFrame: ಪ್ರತಿ antibiotic ಗೆ ಒಂದು row, ಅದರ reports ಮತ್ತು ಅದು ಎಷ್ಟು ಸಲ prescribe ಆಯಿತು.",
+   "tts": "ಒಂದು DataFrame: ಪ್ರತಿ antibiotic ಗೆ ಒಂದು row, ಅದರ reports ಮತ್ತು ಅದು ಎಷ್ಟು ಸಲ prescribe ಆಯಿತು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "ಹೊಸ column: reports ಭಾಗಿಸು prescriptions, ಗುಣಿಸು ಸಾವಿರ. Pandas ಇದನ್ನು ಪ್ರತಿ row ಗೆ ಒಟ್ಟಿಗೆ ಲೆಕ್ಕ ಹಾಕುತ್ತೆ.",
+   "tts": "ಹೊಸ column: reports ಭಾಗಿಸು prescriptions, ಗುಣಿಸು ಸಾವಿರ. Pandas ಇದನ್ನು ಪ್ರತಿ row ಗೆ ಒಟ್ಟಿಗೆ ಲೆಕ್ಕ ಹಾಕುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "Rate ಪ್ರಕಾರ sorted, ಅತಿ ಚಿಕ್ಕದು ಮೊದಲು, ಹಾಗಾಗಿ ಅತಿ ದೊಡ್ಡ bar ಮೇಲೆ ಬರುತ್ತೆ.",
+   "tts": "Rate ಪ್ರಕಾರ sorted, ಅತಿ ಚಿಕ್ಕದು ಮೊದಲು, ಹಾಗಾಗಿ ಅತಿ ದೊಡ್ಡ bar ಮೇಲೆ ಬರುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "ಐದೂ ಸೇರಿ overall rate: ಒಟ್ಟು reports ಭಾಗಿಸು ಒಟ್ಟು prescriptions, ಗುಣಿಸು ಸಾವಿರ.",
+   "tts": "ಐದೂ ಸೇರಿ overall rate: ಒಟ್ಟು reports ಭಾಗಿಸು ಒಟ್ಟು prescriptions, ಗುಣಿಸು ಸಾವಿರ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "ಅಡ್ಡ bars: drug ಹೆಸರುಗಳು y axis ಮೇಲೆ, rates x ಉದ್ದಕ್ಕೂ.",
+   "tts": "ಅಡ್ಡ bars: drug ಹೆಸರುಗಳು y axis ಮೇಲೆ, rates x ಉದ್ದಕ್ಕೂ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "ಪ್ರತಿ rate ಅದರ bar ನ ತುದಿಯಲ್ಲಿ, ಒಂದು decimal ಜೊತೆ, ಮತ್ತು labels ಹಿಡಿಸುವಂತೆ ಬಲಕ್ಕೆ ಜಾಗ.",
+   "tts": "ಪ್ರತಿ rate ಅದರ bar ನ ತುದಿಯಲ್ಲಿ, ಒಂದು decimal ಜೊತೆ, ಮತ್ತು labels ಹಿಡಿಸುವಂತೆ ಬಲಕ್ಕೆ ಜಾಗ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "Overall rate ನಲ್ಲಿ ಕೆಂಪು dashed ನಿಂತ line, legend ಗಾಗಿ label ಜೊತೆ.",
+   "tts": "Overall rate ನಲ್ಲಿ ಕೆಂಪು dashed ನಿಂತ line, legend ಗಾಗಿ label ಜೊತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "Title ಮತ್ತು x axis rate ಏನು ಎಂದು ನಿಖರವಾಗಿ ಹೇಳುತ್ತವೆ: ಪ್ರತಿ ಸಾವಿರ prescriptions ಗೆ reports.",
+   "tts": "Title ಮತ್ತು x axis rate ಏನು ಎಂದು ನಿಖರವಾಗಿ ಹೇಳುತ್ತವೆ: ಪ್ರತಿ ಸಾವಿರ prescriptions ಗೆ reports.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "Legend, ಕೆಳಗಿನ ಬಲದಲ್ಲಿ, ಉದ್ದ bars ಇಂದ ದೂರ.",
+   "tts": "Legend, ಕೆಳಗಿನ ಬಲದಲ್ಲಿ, ಉದ್ದ bars ಇಂದ ದೂರ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "Antibiotic B ಗೆ ಅತಿ ಹೆಚ್ಚು rate, ಪ್ರತಿ ಸಾವಿರಕ್ಕೆ ಐದು, ಅದಕ್ಕೆ ಅತಿ ಕಡಿಮೆ reports ಗಳಲ್ಲಿ ಒಂದಿದ್ದರೂ. ಮೂರು drugs ಕೆಂಪು line ಗಿಂತ ಮೇಲಿವೆ.",
+   "tts": "Antibiotic B ಗೆ ಅತಿ ಹೆಚ್ಚು rate, ಪ್ರತಿ ಸಾವಿರಕ್ಕೆ ಐದು, ಅದಕ್ಕೆ ಅತಿ ಕಡಿಮೆ reports ಗಳಲ್ಲಿ ಒಂದಿದ್ದರೂ. ಮೂರು drugs ಕೆಂಪು line ಗಿಂತ ಮೇಲಿವೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-12",
+   "scene": "lwalk",
+   "say": "Sorting ನಂತರ ಕೊನೆಯ row: ಅತಿ ಹೆಚ್ಚು rate ಇರುವ drug.",
+   "tts": "Sorting ನಂತರ ಕೊನೆಯ row: ಅತಿ ಹೆಚ್ಚು rate ಇರುವ drug.",
+   "reuse": true
+  },
+  {
+   "id": "../step-13",
+   "scene": "lwalk",
+   "say": "Antibiotic B, ಐದು point ಸೊನ್ನೆ.",
+   "tts": "Antibiotic B, ಐದು point ಸೊನ್ನೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-14",
+   "scene": "lwalk",
+   "say": "ಒಟ್ಟಾರೆ, ಪ್ರತಿ ಸಾವಿರ prescriptions ಗೆ ಎರಡು point ಆರು reports.",
+   "tts": "ಒಟ್ಟಾರೆ, ಪ್ರತಿ ಸಾವಿರ prescriptions ಗೆ ಎರಡು point ಆರು reports.",
+   "reuse": true
+  },
+  {
+   "id": "../step-15",
+   "scene": "lwalk",
+   "say": "Overall rate ಗಿಂತ ಮೇಲಿನ drugs: C, E ಮತ್ತು B. ಇವು ತನಿಖೆಗೆ ಯೋಗ್ಯ signals, ಅವು ಕಡಿಮೆ ಸುರಕ್ಷಿತ ಎಂಬ ಪುರಾವೆ ಅಲ್ಲ.",
+   "tts": "Overall rate ಗಿಂತ ಮೇಲಿನ drugs: C, E ಮತ್ತು B. ಇವು ತನಿಖೆಗೆ ಯೋಗ್ಯ signals, ಅವು ಕಡಿಮೆ ಸುರಕ್ಷಿತ ಎಂಬ ಪುರಾವೆ ಅಲ್ಲ.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "ಪ್ರತಿ bar ಗೆ ಒಂದು value ಬೇಕು. ನಾಲ್ಕು ಹೆಸರುಗಳು ಮತ್ತು ಮೂರು counts ValueError ಕೊಡುತ್ತವೆ.",
+   "tts": "ಪ್ರತಿ bar ಗೆ ಒಂದು value ಬೇಕು. ನಾಲ್ಕು ಹೆಸರುಗಳು ಮತ್ತು ಮೂರು counts ValueError ಕೊಡುತ್ತವೆ.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "ಮತ್ತು ಭಾಗಿಸುವ ಮುಂಚೆ check ಮಾಡಿ. Zero prescriptions ಇರುವ ಔಷಧ ZeroDivisionError ಕೊಡುತ್ತೆ.",
+   "tts": "ಮತ್ತು ಭಾಗಿಸುವ ಮುಂಚೆ check ಮಾಡಿ. Zero prescriptions ಇರುವ ಔಷಧ ZeroDivisionError ಕೊಡುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "Drug X: 200 reports, 100,000 prescriptions. Drug Y: 60 reports, 10,000 prescriptions. ಯಾವುದರ reporting rate ಹೆಚ್ಚು?",
+   "tts": "Drug X: 200 reports, 100,000 prescriptions. Drug Y: 60 reports, 10,000 prescriptions. ಯಾವುದರ reporting rate ಹೆಚ್ಚು?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "ಸರಿಯಾದ ಉತ್ತರ A: Y, ಸಾವಿರಕ್ಕೆ ಆರು. X ಒಂದು ಲಕ್ಷದಲ್ಲಿ ಇನ್ನೂರು, ಗುಣಿಸು ಸಾವಿರ: ಎರಡು. Y ಹತ್ತು ಸಾವಿರದಲ್ಲಿ ಅರವತ್ತು, ಗುಣಿಸು ಸಾವಿರ: ಆರು. Y ಗೆ ಕಡಿಮೆ reports, ಆದರೆ ಮೂರು ಪಟ್ಟು rate.",
+   "tts": "ಸರಿಯಾದ ಉತ್ತರ A: Y, ಸಾವಿರಕ್ಕೆ ಆರು. X ಒಂದು ಲಕ್ಷದಲ್ಲಿ ಇನ್ನೂರು, ಗುಣಿಸು ಸಾವಿರ: ಎರಡು. Y ಹತ್ತು ಸಾವಿರದಲ್ಲಿ ಅರವತ್ತು, ಗುಣಿಸು ಸಾವಿರ: ಆರು. Y ಗೆ ಕಡಿಮೆ reports, ಆದರೆ ಮೂರು ಪಟ್ಟು rate.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "tts": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "Bar chart ಬೇರೆ ಬೇರೆ categories ಹೋಲಿಸುತ್ತೆ. Bars sort ಮಾಡಿ, ಪ್ರತಿ bar ಮೇಲೆ value ಬರೆಯಿರಿ, axis ಸೊನ್ನೆಯಿಂದ ಶುರುವಾಗಲಿ.",
+   "tts": "Bar chart ಬೇರೆ ಬೇರೆ categories ಹೋಲಿಸುತ್ತೆ. Bars sort ಮಾಡಿ, ಪ್ರತಿ bar ಮೇಲೆ value ಬರೆಯಿರಿ, axis ಸೊನ್ನೆಯಿಂದ ಶುರುವಾಗಲಿ.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Reporting rate, ಅಂದರೆ reports ಭಾಗಿಸು prescriptions ಗುಣಿಸು ಸಾವಿರ, ಪ್ರತಿ ಔಷಧ ಎಷ್ಟು ಬಳಕೆಯಾಯಿತು ಅಂತ ಪರಿಗಣಿಸುತ್ತೆ. ಕೇವಲ counts ಹೆಚ್ಚು ಬಳಸುವ ಔಷಧವನ್ನು ಕೆಟ್ಟದಾಗಿ ತೋರಿಸುತ್ತವೆ.",
+   "tts": "Reporting rate, ಅಂದರೆ reports ಭಾಗಿಸು prescriptions ಗುಣಿಸು ಸಾವಿರ, ಪ್ರತಿ ಔಷಧ ಎಷ್ಟು ಬಳಕೆಯಾಯಿತು ಅಂತ ಪರಿಗಣಿಸುತ್ತೆ. ಕೇವಲ counts ಹೆಚ್ಚು ಬಳಸುವ ಔಷಧವನ್ನು ಕೆಟ್ಟದಾಗಿ ತೋರಿಸುತ್ತವೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "Grouped bars ಪಕ್ಕ ಪಕ್ಕ, ಪ್ರತಿ position ನ ಎರಡೂ ಕಡೆ ಅರ್ಧ bar ಅಗಲದಲ್ಲಿ. Stacked bars ಒಟ್ಟು ಮತ್ತು ಭಾಗಗಳನ್ನು ತೋರಿಸಲು bottom ಬಳಸುತ್ತವೆ.",
+   "tts": "Grouped bars ಪಕ್ಕ ಪಕ್ಕ, ಪ್ರತಿ position ನ ಎರಡೂ ಕಡೆ ಅರ್ಧ bar ಅಗಲದಲ್ಲಿ. Stacked bars ಒಟ್ಟು ಮತ್ತು ಭಾಗಗಳನ್ನು ತೋರಿಸಲು bottom ಬಳಸುತ್ತವೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "ADR ಸಾಮಾನ್ಯ dose ನಲ್ಲಿ ಔಷಧಿಯ ಹಾನಿಕಾರಕ, ಅನಪೇಕ್ಷಿತ ಪ್ರತಿಕ್ರಿಯೆ; ಸಾವು, ಜೀವಕ್ಕೆ ಅಪಾಯ, hospital care, ಅಥವಾ ಅಂಗವೈಕಲ್ಯ ಅಥವಾ ಜನ್ಮ ದೋಷ ಉಂಟಾದರೆ ಅದು serious.",
+   "tts": "ADR ಸಾಮಾನ್ಯ dose ನಲ್ಲಿ ಔಷಧಿಯ ಹಾನಿಕಾರಕ, ಅನಪೇಕ್ಷಿತ ಪ್ರತಿಕ್ರಿಯೆ; ಸಾವು, ಜೀವಕ್ಕೆ ಅಪಾಯ, hospital care, ಅಥವಾ ಅಂಗವೈಕಲ್ಯ ಅಥವಾ ಜನ್ಮ ದೋಷ ಉಂಟಾದರೆ ಅದು serious.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "📋",
+   "title": "ಹೆಚ್ಚು reports, ಹೆಚ್ಚು ಅಪಾಯ?",
+   "learn": [
+    "plt.bar() ಮತ್ತು plt.barh() ಇಂದ bar charts ಬರೆದು, sort ಮಾಡಿ, plt.bar_label() ಇಂದ ಅವುಗಳ ಮೇಲೆ values ಬರೆಯುವುದು ಹೇಗೆ",
+    "Reporting rate (ಪ್ರತಿ 1000 prescriptions ಗೆ reports) count ಗಿಂತ ಯಾಕೆ ನ್ಯಾಯಯುತ, ಮತ್ತು ಅದನ್ನು ಲೆಕ್ಕ ಹಾಕುವುದು ಹೇಗೆ",
+    "Grouped bars ಇಂದ ಎರಡು groups ಹೋಲಿಸುವುದು ಮತ್ತು stacked bars (bottom=) ಇಂದ ಪೂರ್ಣದ ಭಾಗಗಳನ್ನು ತೋರಿಸುವುದು ಹೇಗೆ"
+   ],
+   "label": "BP101T · Lesson 5.5",
+   "learnT": "ಈ video ದಲ್ಲಿ"
+  },
+  "lanim": {
+   "title": "Counts or rates?",
+   "actors": [
+    {
+     "id": "a",
+     "type": "card",
+     "title": "Antibiotic A",
+     "icon": "💊",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "reports          120",
+      "prescriptions  60000",
+      "per 1000         2.0"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 340,
+      "h": 150
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 130
+     }
+    },
+    {
+     "id": "b",
+     "type": "card",
+     "title": "Antibiotic B",
+     "icon": "💊",
+     "color": "amber",
+     "mono": true,
+     "lines": [
+      "reports           45",
+      "prescriptions   9000",
+      "per 1000         5.0"
+     ],
+     "desktop": {
+      "x": 420,
+      "y": 24,
+      "w": 340,
+      "h": 150
+     },
+     "mobile": {
+      "x": 16,
+      "y": 154,
+      "w": 328,
+      "h": 130
+     }
+    },
+    {
+     "id": "flip",
+     "type": "pill",
+     "text": "the ranking flips",
+     "color": "emerald",
+     "desktop": {
+      "x": 240,
+      "y": 194,
+      "w": 320,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 296,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Working it out",
+     "desktop": {
+      "x": 40,
+      "y": 244,
+      "w": 720,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 338,
+      "w": 328,
+      "h": 250
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "a"
+      },
+      {
+       "do": "show",
+       "target": "b"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "a",
+       "line": 0
+      },
+      {
+       "do": "highlightLine",
+       "target": "b",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "a",
+       "line": 1
+      },
+      {
+       "do": "highlightLine",
+       "target": "b",
+       "line": 1
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "a",
+       "line": 2
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "A: 120 / 60000 * 1000 = 2.0 per 1000"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "b",
+       "line": 2
+      },
+      {
+       "do": "pulse",
+       "target": "b"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "B: 45 / 9000 * 1000 = 5.0 per 1000"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "flip"
+      },
+      {
+       "do": "pulse",
+       "target": "flip"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "→ compare rates, not counts"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Sorted, ಅಡ್ಡ bars, labels ಜೊತೆ",
+   "mode": "chart",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import matplotlib.pyplot as plt\ndata = {\"Nausea\": 38, \"Skin rash\": 46, \"Headache\": 12,\n        \"Diarrhoea\": 21, \"Dizziness\": 9, \"Itching\": 17}\norder = sorted(data, key=data.get)\nvalues = [data[r] for r in order]\nbars = plt.barh(order, values)\nplt.bar_label(bars)\nplt.title(\"Suspected ADR reports by reaction, one year\")\nplt.xlabel(\"Number of reports\")",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-5/s2.png",
+   "chartAR": 0.7635
+  },
+  "c2": {
+   "heading": "Counts ಅಥವಾ rates?",
+   "mode": "chart",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import matplotlib.pyplot as plt\ndrugs = [\"Antibiotic A\", \"Antibiotic B\", \"Antibiotic C\"]\nreports = [120, 45, 80]\nprescriptions = [60000, 9000, 25000]\nrates = []\nfor i in range(len(drugs)):\n    rates.append(reports[i] / prescriptions[i] * 1000)\nfig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10, 4))\nax1.bar(drugs, reports)\nax1.set_title(\"Reports\")\nax1.set_ylabel(\"Number of reports\")\nax2.bar(drugs, rates, color=\"orange\")\nax2.set_title(\"Reports per 1000 prescriptions\")\nax2.set_ylabel(\"Rate per 1000\")\nplt.tight_layout()",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-5/s3.png",
+   "chartAR": 0.3941
+  },
+  "c3": {
+   "heading": "Stacked bars: ಪೂರ್ಣದ ಭಾಗಗಳು",
+   "mode": "chart",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import matplotlib.pyplot as plt\ndrugs = [\"Antibiotic A\", \"Antibiotic B\", \"Antibiotic C\"]\nserious = [6, 9, 4]\nnon_serious = [114, 36, 76]\nplt.bar(drugs, non_serious, label=\"Non-serious\")\nplt.bar(drugs, serious, bottom=non_serious, label=\"Serious\", color=\"red\")\nplt.title(\"Suspected ADR reports by seriousness\")\nplt.ylabel(\"Number of reports\")\nplt.legend()",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-5/s5.png",
+   "chartAR": 0.763
+  },
+  "lwalk": {
+   "file": "adr_rates.py",
+   "code": "import matplotlib.pyplot as plt\nimport pandas as pd\n\n# One year of suspected ADR reports for five antibiotics at a hospital (illustrative data)\ndf = pd.DataFrame({\n    \"drug\": [\"Antibiotic A\", \"Antibiotic B\", \"Antibiotic C\", \"Antibiotic D\", \"Antibiotic E\"],\n    \"reports\": [120, 45, 80, 30, 64],\n    \"prescriptions\": [60000, 9000, 25000, 20000, 16000],\n})\ndf[\"rate\"] = df[\"reports\"] / df[\"prescriptions\"] * 1000\ndf = df.sort_values(\"rate\")\noverall = df[\"reports\"].sum() / df[\"prescriptions\"].sum() * 1000\n\nbars = plt.barh(df[\"drug\"], df[\"rate\"])\nplt.bar_label(bars, fmt=\"%.1f\")\nplt.xlim(0, 6)                      # room for the labels\nplt.axvline(overall, color=\"red\", linestyle=\"--\", label=\"All five: \" + str(round(overall, 1)))\nplt.title(\"Suspected ADR reports per 1000 prescriptions, one year\")\nplt.xlabel(\"Reports per 1000 prescriptions\")\nplt.legend(loc=\"lower right\")\nplt.show()\n\ntop = df.iloc[-1]\nprint(\"Highest rate:\", top[\"drug\"], round(top[\"rate\"], 1))\nprint(\"Overall rate:\", round(overall, 1))\nprint(\"Above overall:\", list(df[df[\"rate\"] > overall][\"drug\"]))\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 10,
+     "vars": {
+      "df[\"rate\"]": "[2.0, 5.0, 3.2, 1.5, 4.0]"
+     },
+     "output": null
+    },
+    {
+     "line": 11,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 12,
+     "vars": {
+      "overall": "2.6076923076923078"
+     },
+     "output": null
+    },
+    {
+     "line": 14,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 15,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 17,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 18,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 20,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 21,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 23,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 24,
+     "vars": {},
+     "output": "Highest rate: Antibiotic B 5.0"
+    },
+    {
+     "line": 25,
+     "vars": {},
+     "output": "Overall rate: 2.6"
+    },
+    {
+     "line": 26,
+     "vars": {},
+     "output": "Above overall: ['Antibiotic C', 'Antibiotic E', 'Antibiotic B']"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output",
+   "plot": {
+    "src": "../charts/bp101t/5-5/walk.png",
+    "ar": 0.7457,
+    "step": 10
+   }
+  },
+  "e1": {
+   "title": "ಬೇರೆ ಬೇರೆ ಉದ್ದದ ಹೆಸರುಗಳು ಮತ್ತು values",
+   "code": "import matplotlib.pyplot as plt\n\ndrugs = [\"A\", \"B\", \"C\", \"D\"]\nreports = [120, 45, 80]\nplt.bar(drugs, reports)\nplt.show()",
+   "errorLine": 5,
+   "output": "ValueError: shape mismatch: objects cannot be broadcast to a single shape.  Mismatch is between arg 0 with shape (4,) and arg 1 with shape (3,)."
+  },
+  "e2": {
+   "title": "ಸೊನ್ನೆ prescriptions ಇಂದ ಭಾಗಿಸುವುದು",
+   "code": "reports = [120, 45, 3]\nprescriptions = [60000, 9000, 0]\nfor i in range(3):\n    print(reports[i] / prescriptions[i] * 1000)",
+   "errorLine": 4,
+   "output": "ZeroDivisionError: division by zero"
+  },
+  "lrecap": {
+   "items": [
+    "Bar chart, plt.bar() ಅಥವಾ plt.barh(), ಬೇರೆ ಬೇರೆ categories ಹೋಲಿಸುತ್ತೆ; bars sort ಮಾಡಿ, plt.bar_label() ಇಂದ label ಮಾಡಿ, ಮತ್ತು axis 0 ಇಂದ ಶುರುವಾಗಲಿ.",
+    "Reporting rate, reports / prescriptions × 1000, ಪ್ರತಿ drug ಎಷ್ಟು ಬಳಕೆಯಾಯಿತು ಎಂಬುದನ್ನು ಪರಿಗಣಿಸುತ್ತೆ; ಕೇವಲ counts ಅತಿ ಹೆಚ್ಚು ಬಳಸುವ drug ಅನ್ನು ಅತಿ ಕೆಟ್ಟದಾಗಿ ತೋರಿಸುತ್ತವೆ.",
+    "Grouped bars x - width / 2 ಮತ್ತು x + width / 2 ನಲ್ಲಿ ಪಕ್ಕ ಪಕ್ಕ, plt.xticks(x, names) ಜೊತೆ; stacked bars ಒಟ್ಟು ಮತ್ತು ಅದರ ಭಾಗಗಳನ್ನು ತೋರಿಸಲು bottom= ಬಳಸುತ್ತವೆ.",
+    "ADR ಸಾಮಾನ್ಯ dose ನಲ್ಲಿ ಔಷಧಿಯ ಹಾನಿಕಾರಕ, ಅನಪೇಕ್ಷಿತ ಪ್ರತಿಕ್ರಿಯೆ; ಸಾವು, ಜೀವಕ್ಕೆ ಅಪಾಯ, hospital care, ಅಥವಾ ಅಂಗವೈಕಲ್ಯ ಅಥವಾ ಜನ್ಮ ದೋಷ ಉಂಟಾದರೆ ಅದು serious."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

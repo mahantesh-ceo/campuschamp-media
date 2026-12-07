@@ -1,0 +1,567 @@
+{
+ "course": "bp101t",
+ "lesson": "5-2",
+ "episode": 1,
+ "lang": "kn",
+ "engine": "sarvam",
+ "speaker": "chaitra_kn_conversation",
+ "voiceName": "Chaitra",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "ಇಪ್ಪತ್ತು tablets ಒಂದೊಂದಾಗಿ ತೂಕ ಮಾಡಲಾಯಿತು. ಮೊದಲ ಅಥವಾ ಕೊನೆಯ tablet ಇಲ್ಲ, ಹಾಗಾಗಿ line plot ಅರ್ಥವಿಲ್ಲದ zigzag ಆಗುತ್ತೆ.",
+   "tts": "ಇಪ್ಪತ್ತು tablets ಒಂದೊಂದಾಗಿ ತೂಕ ಮಾಡಲಾಯಿತು. ಮೊದಲ ಅಥವಾ ಕೊನೆಯ tablet ಇಲ್ಲ, ಹಾಗಾಗಿ line plot ಅರ್ಥವಿಲ್ಲದ zigzag ಆಗುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "ಇವತ್ತು: ಮೂರು ಪ್ರಶ್ನೆಗಳಿಗೆ ಮೂರು charts. ಹರಡುವಿಕೆಗೆ histogram, ಎರಡು measurements ಗೆ scatter plot, groups ಗೆ box plot.",
+   "tts": "ಇವತ್ತು: ಮೂರು ಪ್ರಶ್ನೆಗಳಿಗೆ ಮೂರು charts. ಹರಡುವಿಕೆಗೆ histogram, ಎರಡು measurements ಗೆ scatter plot, groups ಗೆ box plot.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-hist-01",
+   "scene": "lanim",
+   "say": "ಇಪ್ಪತ್ತು tablet weights, ಇನ್ನೂರ ನಲವತ್ತನಾಲ್ಕು point ಎಂಟರಿಂದ ಇನ್ನೂರ ಐವತ್ತೈದು point ನಾಲ್ಕು milligram ವರೆಗೆ.",
+   "tts": "ಇಪ್ಪತ್ತು tablet weights, ಇನ್ನೂರ ನಲವತ್ತನಾಲ್ಕು point ಎಂಟರಿಂದ ಇನ್ನೂರ ಐವತ್ತೈದು point ನಾಲ್ಕು milligram ವರೆಗೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-hist-02",
+   "scene": "lanim",
+   "say": "ಮೊದಲ step. Range ಅನ್ನು ಎರಡು milligram ಅಗಲದ ಸಮ ಭಾಗಗಳಾಗಿ ಕತ್ತರಿಸಲಾಗುತ್ತೆ. ಇವು bins.",
+   "tts": "ಮೊದಲ step. Range ಅನ್ನು ಎರಡು milligram ಅಗಲದ ಸಮ ಭಾಗಗಳಾಗಿ ಕತ್ತರಿಸಲಾಗುತ್ತೆ. ಇವು bins.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-hist-03",
+   "scene": "lanim",
+   "say": "ಎರಡನೇ step. ಪ್ರತಿ weight ತನ್ನ bin ಗೆ ಬೀಳುತ್ತೆ. ಇನ್ನೂರ ನಲವತ್ತೆಂಟು point ಎರಡು, ಇನ್ನೂರ ನಲವತ್ತೆಂಟರಿಂದ ಇನ್ನೂರ ಐವತ್ತರ bin ಗೆ ಹೋಗುತ್ತೆ.",
+   "tts": "ಎರಡನೇ step. ಪ್ರತಿ weight ತನ್ನ bin ಗೆ ಬೀಳುತ್ತೆ. ಇನ್ನೂರ ನಲವತ್ತೆಂಟು point ಎರಡು, ಇನ್ನೂರ ನಲವತ್ತೆಂಟರಿಂದ ಇನ್ನೂರ ಐವತ್ತರ bin ಗೆ ಹೋಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-hist-04",
+   "scene": "lanim",
+   "say": "ಮೂರನೇ step. ಪ್ರತಿ bin ನ ಎಣಿಕೆ ಅದರ bar ನ ಎತ್ತರ ಆಗುತ್ತೆ.",
+   "tts": "ಮೂರನೇ step. ಪ್ರತಿ bin ನ ಎಣಿಕೆ ಅದರ bar ನ ಎತ್ತರ ಆಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-hist-05",
+   "scene": "lanim",
+   "say": "ಮಧ್ಯದಲ್ಲಿ ಎತ್ತರ, ಅಂಚುಗಳಲ್ಲಿ ಗಿಡ್ಡ: ಹೆಚ್ಚಿನ tablets ನ weight average ಹತ್ತಿರ. Histogram ಇರುವುದೇ ಈ shape ಗಾಗಿ.",
+   "tts": "ಮಧ್ಯದಲ್ಲಿ ಎತ್ತರ, ಅಂಚುಗಳಲ್ಲಿ ಗಿಡ್ಡ: ಹೆಚ್ಚಿನ tablets ನ weight average ಹತ್ತಿರ. Histogram ಇರುವುದೇ ಈ shape ಗಾಗಿ.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "Histogram range ಅನ್ನು ಎರಡು milligram ಅಗಲದ bins ಆಗಿ ಕತ್ತರಿಸಿ, ಪ್ರತಿ bin ನ tablets ಎಣಿಸುತ್ತೆ. ಮಧ್ಯದ ಗುಡ್ಡ, ಇನ್ನೂರ ನಲವತ್ತೆಂಟರಿಂದ ಇನ್ನೂರ ಐವತ್ತೆರಡು, ಹೆಚ್ಚಿನ tablets average ಹತ್ತಿರ ಇವೆ ಅಂತ ಹೇಳುತ್ತೆ.",
+   "tts": "Histogram range ಅನ್ನು ಎರಡು milligram ಅಗಲದ bins ಆಗಿ ಕತ್ತರಿಸಿ, ಪ್ರತಿ bin ನ tablets ಎಣಿಸುತ್ತೆ. ಮಧ್ಯದ ಗುಡ್ಡ, ಇನ್ನೂರ ನಲವತ್ತೆಂಟರಿಂದ ಇನ್ನೂರ ಐವತ್ತೆರಡು, ಹೆಚ್ಚಿನ tablets average ಹತ್ತಿರ ಇವೆ ಅಂತ ಹೇಳುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "Scatter plot ಪ್ರತಿ batch ಗೆ ಒಂದು dot ಇಡುತ್ತೆ, ಅವನ್ನು ಜೋಡಿಸಲ್ಲ. Dots ಜೊತೆಯಾಗಿ ಏರುತ್ತವೆ: ಹೆಚ್ಚು hard tablets disintegrate ಆಗಲು ಹೆಚ್ಚು time ತೆಗೆದುಕೊಳ್ಳುತ್ತವೆ, correlation zero point nine nine.",
+   "tts": "Scatter plot ಪ್ರತಿ batch ಗೆ ಒಂದು dot ಇಡುತ್ತೆ, ಅವನ್ನು ಜೋಡಿಸಲ್ಲ. Dots ಜೊತೆಯಾಗಿ ಏರುತ್ತವೆ: ಹೆಚ್ಚು hard tablets disintegrate ಆಗಲು ಹೆಚ್ಚು time ತೆಗೆದುಕೊಳ್ಳುತ್ತವೆ, correlation zero point nine nine.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "Box plot ಒಂದು group ಅನ್ನು ಒಂದೇ picture ನಲ್ಲಿ ತೋರಿಸುತ್ತೆ. Box ಒಳಗಿನ line median: line A ಗೆ ಎಂಬತ್ತೆಂಟೂವರೆ, line B ಗೆ ಎಂಬತ್ತೆರಡೂವರೆ, line B ಗೆ ಎಪ್ಪತ್ತರಲ್ಲಿ ಒಂಟಿ point ಕೂಡ ಇದೆ.",
+   "tts": "Box plot ಒಂದು group ಅನ್ನು ಒಂದೇ picture ನಲ್ಲಿ ತೋರಿಸುತ್ತೆ. Box ಒಳಗಿನ line median: line A ಗೆ ಎಂಬತ್ತೆಂಟೂವರೆ, line B ಗೆ ಎಂಬತ್ತೆರಡೂವರೆ, line B ಗೆ ಎಪ್ಪತ್ತರಲ್ಲಿ ಒಂಟಿ point ಕೂಡ ಇದೆ.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "ಈ program ಇಪ್ಪತ್ತು tablets ಮೇಲೆ weight variation test ನಡೆಸಿ ಅದನ್ನು chart ಮೇಲೆ ಬರೆಯುತ್ತೆ.",
+   "tts": "ಈ program ಇಪ್ಪತ್ತು tablets ಮೇಲೆ weight variation test ನಡೆಸಿ ಅದನ್ನು chart ಮೇಲೆ ಬರೆಯುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "ಇಪ್ಪತ್ತು weights, milligram ನಲ್ಲಿ, ತೂಗಿದ ಕ್ರಮದಲ್ಲಿ. List ಮುಂದಿನ line ನಲ್ಲಿ ಮುಂದುವರಿಯುತ್ತೆ.",
+   "tts": "ಇಪ್ಪತ್ತು weights, milligram ನಲ್ಲಿ, ತೂಗಿದ ಕ್ರಮದಲ್ಲಿ. List ಮುಂದಿನ line ನಲ್ಲಿ ಮುಂದುವರಿಯುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "Average weight: sum ಅನ್ನು ಎಣಿಕೆಯಿಂದ ಭಾಗಿಸಿದ್ದು. Nines ನ ಉದ್ದ ಬಾಲ computer decimals ಇಡುವ ರೀತಿ; print ಮಾಡುವಾಗ round ಅದನ್ನು ಅಚ್ಚುಕಟ್ಟು ಮಾಡುತ್ತೆ.",
+   "tts": "Average weight: sum ಅನ್ನು ಎಣಿಕೆಯಿಂದ ಭಾಗಿಸಿದ್ದು. Nines ನ ಉದ್ದ ಬಾಲ computer decimals ಇಡುವ ರೀತಿ; print ಮಾಡುವಾಗ round ಅದನ್ನು ಅಚ್ಚುಕಟ್ಟು ಮಾಡುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "Limits average ಇಂದ ಐದು percent ಎರಡೂ ಬದಿಗೆ: ಅದರ ತೊಂಬತ್ತೈದು ಮತ್ತು ನೂರ ಐದು percent.",
+   "tts": "Limits average ಇಂದ ಐದು percent ಎರಡೂ ಬದಿಗೆ: ಅದರ ತೊಂಬತ್ತೈದು ಮತ್ತು ನೂರ ಐದು percent.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "ಒಂದು histogram, ಎರಡು milligram ಅಗಲದ bins ಜೊತೆ, ಇನ್ನೂರ ನಲವತ್ತನಾಲ್ಕರಿಂದ ಇನ್ನೂರ ಐವತ್ತಾರರವರೆಗೆ, bars ಮೇಲೆ black edges ಜೊತೆ.",
+   "tts": "ಒಂದು histogram, ಎರಡು milligram ಅಗಲದ bins ಜೊತೆ, ಇನ್ನೂರ ನಲವತ್ತನಾಲ್ಕರಿಂದ ಇನ್ನೂರ ಐವತ್ತಾರರವರೆಗೆ, bars ಮೇಲೆ black edges ಜೊತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "axvline vertical lines ಬರೆಯುತ್ತೆ: ಕೆಳಗಿನ ಮತ್ತು ಮೇಲಿನ limit, ಕೆಂಪು ಬಣ್ಣದಲ್ಲಿ.",
+   "tts": "axvline vertical lines ಬರೆಯುತ್ತೆ: ಕೆಳಗಿನ ಮತ್ತು ಮೇಲಿನ limit, ಕೆಂಪು ಬಣ್ಣದಲ್ಲಿ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "Chart. ಪ್ರತಿ bar ಎರಡೂ ಕೆಂಪು lines ನ ಚೆನ್ನಾಗಿ ಒಳಗಿದೆ. ಹರಡುವಿಕೆ ಸುಮಾರು ಹನ್ನೊಂದು milligram; limits ಇಪ್ಪತ್ತೈದು ಅನುಮತಿಸುತ್ತವೆ.",
+   "tts": "Chart. ಪ್ರತಿ bar ಎರಡೂ ಕೆಂಪು lines ನ ಚೆನ್ನಾಗಿ ಒಳಗಿದೆ. ಹರಡುವಿಕೆ ಸುಮಾರು ಹನ್ನೊಂದು milligram; limits ಇಪ್ಪತ್ತೈದು ಅನುಮತಿಸುತ್ತವೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "Loop ಪ್ರತಿ weight ಅನ್ನು ಎರಡೂ limits ಎದುರು check ಮಾಡಿ ಹೊರಗಿನವನ್ನು ಎಣಿಸುತ್ತೆ.",
+   "tts": "Loop ಪ್ರತಿ weight ಅನ್ನು ಎರಡೂ limits ಎದುರು check ಮಾಡಿ ಹೊರಗಿನವನ್ನು ಎಣಿಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "Average, ಇನ್ನೂರ ಐವತ್ತು point ಎರಡು milligram.",
+   "tts": "Average, ಇನ್ನೂರ ಐವತ್ತು point ಎರಡು milligram.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "Limits, ಇನ್ನೂರ ಮೂವತ್ತೇಳು point ಏಳು ಇಂದ ಇನ್ನೂರ ಅರವತ್ತೆರಡು point ಏಳು.",
+   "tts": "Limits, ಇನ್ನೂರ ಮೂವತ್ತೇಳು point ಏಳು ಇಂದ ಇನ್ನೂರ ಅರವತ್ತೆರಡು point ಏಳು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "ಹೊರಗೆ ಯಾವುದೂ ಇಲ್ಲ. Chart ಮತ್ತು ಎಣಿಕೆ ಒಂದೇ ಮಾತು ಹೇಳುತ್ತವೆ: ಈ batch test ನ ಈ ಭಾಗ pass ಮಾಡುತ್ತೆ.",
+   "tts": "ಹೊರಗೆ ಯಾವುದೂ ಇಲ್ಲ. Chart ಮತ್ತು ಎಣಿಕೆ ಒಂದೇ ಮಾತು ಹೇಳುತ್ತವೆ: ಈ batch test ನ ಈ ಭಾಗ pass ಮಾಡುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "Scatter plot ನಲ್ಲಿ ಪ್ರತಿ x ಗೆ ಒಂದು y ಬೇಕು. ನಾಲ್ಕು hardness values ಮತ್ತು ಮೂರು times ValueError ಕೊಡುತ್ತವೆ.",
+   "tts": "Scatter plot ನಲ್ಲಿ ಪ್ರತಿ x ಗೆ ಒಂದು y ಬೇಕು. ನಾಲ್ಕು hardness values ಮತ್ತು ಮೂರು times ValueError ಕೊಡುತ್ತವೆ.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "ಮತ್ತು ಪ್ರತಿ box ಗೆ ಒಂದು label ಕೊಡಿ. ಎರಡು boxes ಮತ್ತು ಒಂದು label ValueError ಕೊಡುತ್ತವೆ.",
+   "tts": "ಮತ್ತು ಪ್ರತಿ box ಗೆ ಒಂದು label ಕೊಡಿ. ಎರಡು boxes ಮತ್ತು ಒಂದು label ValueError ಕೊಡುತ್ತವೆ.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "ನೀವು 20 tablets ತೂಗಿದ್ದೀರಿ ಮತ್ತು weights ಹೇಗೆ ಹರಡಿವೆ ಎಂದು ನೋಡಬೇಕು. ಯಾವ chart?",
+   "tts": "ನೀವು 20 tablets ತೂಗಿದ್ದೀರಿ ಮತ್ತು weights ಹೇಗೆ ಹರಡಿವೆ ಎಂದು ನೋಡಬೇಕು. ಯಾವ chart?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "ಸರಿಯಾದ ಉತ್ತರ C: Histogram. Histogram ಪ್ರತಿ bin ನಲ್ಲಿ ಎಷ್ಟು values ಎಂದು ಎಣಿಸುತ್ತೆ, ಅದು ಒಂದು measurement ನ ಹರಡುವಿಕೆ ತೋರಿಸುತ್ತೆ.",
+   "tts": "ಸರಿಯಾದ ಉತ್ತರ C: Histogram. Histogram ಪ್ರತಿ bin ನಲ್ಲಿ ಎಷ್ಟು values ಎಂದು ಎಣಿಸುತ್ತೆ, ಅದು ಒಂದು measurement ನ ಹರಡುವಿಕೆ ತೋರಿಸುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "tts": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "Histogram ಒಂದು measurement ಹೇಗೆ ಹರಡಿದೆ ಅಂತ ತೋರಿಸುತ್ತೆ: ಪ್ರತಿ bar ತನ್ನ bin ನ values ಎಣಿಸುತ್ತೆ.",
+   "tts": "Histogram ಒಂದು measurement ಹೇಗೆ ಹರಡಿದೆ ಅಂತ ತೋರಿಸುತ್ತೆ: ಪ್ರತಿ bar ತನ್ನ bin ನ values ಎಣಿಸುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Scatter plot ಎರಡು measurements ಜೊತೆಯಾಗಿ ಬದಲಾಗುತ್ತವೆಯೇ ಅಂತ ತೋರಿಸುತ್ತೆ, correlation minus one ಇಂದ plus one ವರೆಗೆ. Correlation ಅಂದರೆ cause ಅಲ್ಲ.",
+   "tts": "Scatter plot ಎರಡು measurements ಜೊತೆಯಾಗಿ ಬದಲಾಗುತ್ತವೆಯೇ ಅಂತ ತೋರಿಸುತ್ತೆ, correlation minus one ಇಂದ plus one ವರೆಗೆ. Correlation ಅಂದರೆ cause ಅಲ್ಲ.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "Box plot groups ಹೋಲಿಸುತ್ತೆ: box ನಲ್ಲಿ median, Q1 ಇಂದ Q3 ವರೆಗೆ box, ಸಾಮಾನ್ಯ extreme values ವರೆಗೆ whiskers.",
+   "tts": "Box plot groups ಹೋಲಿಸುತ್ತೆ: box ನಲ್ಲಿ median, Q1 ಇಂದ Q3 ವರೆಗೆ box, ಸಾಮಾನ್ಯ extreme values ವರೆಗೆ whiskers.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "Box ಇಂದ IQR ನ ಒಂದೂವರೆ ಪಟ್ಟಿಗಿಂತ ಹೆಚ್ಚು ದೂರದ points outliers. Outlier ತನಿಖೆ ಮಾಡಲಾಗುತ್ತೆ, ಎಂದೂ delete ಅಥವಾ ಮರು-test ಮಾಡಿ ತೆಗೆಯುವುದಿಲ್ಲ.",
+   "tts": "Box ಇಂದ IQR ನ ಒಂದೂವರೆ ಪಟ್ಟಿಗಿಂತ ಹೆಚ್ಚು ದೂರದ points outliers. Outlier ತನಿಖೆ ಮಾಡಲಾಗುತ್ತೆ, ಎಂದೂ delete ಅಥವಾ ಮರು-test ಮಾಡಿ ತೆಗೆಯುವುದಿಲ್ಲ.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "📊",
+   "title": "ಇಪ್ಪತ್ತು tablets, timeline ಇಲ್ಲ",
+   "learn": [
+    "ಒಂದು measurement ನ ಹರಡುವಿಕೆಯನ್ನು histogram ಇಂದ ತೋರಿಸುವುದು ಹೇಗೆ: plt.hist() ಮತ್ತು ಅದರ bins",
+    "ಎರಡು measurements ಜೊತೆಯಾಗಿ ಬದಲಾಗುತ್ತವೆಯೇ ಎಂದು scatter plot ಇಂದ ನೋಡುವುದು ಹೇಗೆ: plt.scatter() ಮತ್ತು correlation",
+    "Box plots ಇಂದ groups ಹೋಲಿಸುವುದು ಹೇಗೆ: plt.boxplot(), median ಮತ್ತು quartiles"
+   ],
+   "label": "BP101T · Lesson 5.2",
+   "learnT": "ಈ video ದಲ್ಲಿ"
+  },
+  "lanim": {
+   "title": "From weights to bars",
+   "actors": [
+    {
+     "id": "bins",
+     "type": "card",
+     "title": "bins=range(244, 258, 2)",
+     "icon": "📊",
+     "color": "slate",
+     "mono": true,
+     "lines": [
+      "244–246  ",
+      "246–248  ",
+      "248–250  ",
+      "250–252  ",
+      "252–254  ",
+      "254–256  "
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 320,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 172
+     }
+    },
+    {
+     "id": "cut",
+     "type": "pill",
+     "text": "1 · cut the range into bins",
+     "color": "indigo",
+     "desktop": {
+      "x": 400,
+      "y": 44,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 196,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "count",
+     "type": "pill",
+     "text": "2 · count the weights in each bin",
+     "color": "amber",
+     "desktop": {
+      "x": 400,
+      "y": 104,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 236,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "bar",
+     "type": "pill",
+     "text": "3 · bar height = the count",
+     "color": "emerald",
+     "desktop": {
+      "x": 400,
+      "y": 164,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 276,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "The histogram, as text",
+     "desktop": {
+      "x": 40,
+      "y": 244,
+      "w": 720,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 324,
+      "w": 328,
+      "h": 264
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "248.2  251.5  249.8  252.3  247.1  250.6  253.9 ... 20 weights"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "bins"
+      },
+      {
+       "do": "show",
+       "target": "cut"
+      },
+      {
+       "do": "pulse",
+       "target": "cut"
+      },
+      {
+       "do": "scanLines",
+       "target": "bins"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "count"
+      },
+      {
+       "do": "pulse",
+       "target": "count"
+      },
+      {
+       "do": "highlightLine",
+       "target": "bins",
+       "line": 2
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "bar"
+      },
+      {
+       "do": "pulse",
+       "target": "bar"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "244–246  █  1"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "246–248  ██  2"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "248–250  ██████  6"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "250–252  ███████  7"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "252–254  ███  3"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "254–256  █  1"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "plt.hist(weights, bins=range(244, 258, 2))  →  a hill around 250 mg"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Values ಹೇಗೆ ಹರಡಿವೆ: plt.hist()",
+   "mode": "chart",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import matplotlib.pyplot as plt\nweights = [248.2, 251.5, 249.8, 252.3, 247.1, 250.6, 253.9, 249.0, 246.5, 251.1,\n           250.2, 248.7, 255.4, 249.5, 252.8, 250.9, 244.8, 251.7, 249.9, 250.4]\nplt.hist(weights, bins=range(244, 258, 2), edgecolor=\"black\")\nplt.xlabel(\"Weight (mg)\")\nplt.ylabel(\"Number of tablets\")",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-2/s1.png",
+   "chartAR": 0.7803
+  },
+  "c2": {
+   "heading": "ಎರಡು measurements ಜೊತೆಯಾಗಿ ಬದಲಾಗುತ್ತವೆಯೇ? plt.scatter()",
+   "mode": "chart",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import matplotlib.pyplot as plt\nimport pandas as pd\nbatches = pd.DataFrame({\n    \"hardness\": [4.1, 4.8, 5.2, 5.5, 6.0, 6.3, 6.8, 7.1, 7.5, 8.0, 8.4, 9.0],\n    \"dt\": [3.2, 4.0, 4.1, 5.0, 5.4, 5.2, 6.3, 6.9, 7.0, 8.1, 8.8, 9.6],\n})\nplt.scatter(batches[\"hardness\"], batches[\"dt\"])\nplt.xlabel(\"Hardness (kN)\")\nplt.ylabel(\"Disintegration time (min)\")",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-2/s2.png",
+   "chartAR": 0.7778
+  },
+  "c3": {
+   "heading": "Groups ಹೋಲಿಸುವುದು: plt.boxplot()",
+   "mode": "chart",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import matplotlib.pyplot as plt\nimport statistics\nline_a = [88, 91, 85, 90, 87, 92, 89, 86, 90, 88]\nline_b = [84, 79, 88, 82, 85, 80, 83, 86, 81, 70]\nplt.boxplot([line_a, line_b], labels=[\"Line A\", \"Line B\"])\nplt.ylabel(\"Dissolved at 30 min (%)\")",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-2/s3.png",
+   "chartAR": 0.7337
+  },
+  "lwalk": {
+   "file": "weight_variation.py",
+   "code": "import matplotlib.pyplot as plt\n\n# Weight variation test: 20 tablets weighed one by one (mg)\nweights = [248.2, 251.5, 249.8, 252.3, 247.1, 250.6, 253.9, 249.0, 246.5, 251.1,\n           250.2, 248.7, 255.4, 249.5, 252.8, 250.9, 244.8, 251.7, 249.9, 250.4]\navg = sum(weights) / len(weights)\nlow = avg * 0.95\nhigh = avg * 1.05\n\nplt.hist(weights, bins=range(244, 258, 2), edgecolor=\"black\")\nplt.axvline(low, color=\"red\", linestyle=\"--\")\nplt.axvline(high, color=\"red\", linestyle=\"--\")\nplt.xlabel(\"Weight (mg)\")\nplt.ylabel(\"Number of tablets\")\nplt.title(\"Weight variation, 20 tablets\")\nplt.show()\n\noutside = 0\nfor w in weights:\n    if w < low or w > high:\n        outside = outside + 1\nprint(\"Average:\", round(avg, 1), \"mg\")\nprint(\"Limits:\", round(low, 1), \"to\", round(high, 1), \"mg\")\nprint(\"Outside the limits:\", outside)\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {
+      "weights": "a list of 20 weights"
+     },
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {
+      "avg": "250.21499999999992"
+     },
+     "output": null
+    },
+    {
+     "line": 7,
+     "vars": {
+      "low": "237.70424999999992",
+      "high": "262.72574999999995"
+     },
+     "output": null
+    },
+    {
+     "line": 10,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 11,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 16,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 19,
+     "vars": {
+      "outside": "0"
+     },
+     "output": null
+    },
+    {
+     "line": 22,
+     "vars": {},
+     "output": "Average: 250.2 mg"
+    },
+    {
+     "line": 23,
+     "vars": {},
+     "output": "Limits: 237.7 to 262.7 mg"
+    },
+    {
+     "line": 24,
+     "vars": {},
+     "output": "Outside the limits: 0"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output",
+   "plot": {
+    "src": "../charts/bp101t/5-2/walk.png",
+    "ar": 0.8174,
+    "step": 6
+   }
+  },
+  "e1": {
+   "title": "Scatter plot ನಲ್ಲಿ x ಮತ್ತು y ನ size ಬೇರೆ",
+   "code": "import matplotlib.pyplot as plt\n\nhardness = [4.1, 4.8, 5.2, 5.5]\ndt = [3.2, 4.0, 4.1]\nplt.scatter(hardness, dt)\nplt.show()",
+   "errorLine": 5,
+   "output": "ValueError: x and y must be the same size"
+  },
+  "e2": {
+   "title": "Labels ಗಿಂತ ಹೆಚ್ಚು boxes",
+   "code": "import matplotlib.pyplot as plt\n\nline_a = [88, 91, 85, 90]\nline_b = [84, 79, 88, 82]\nplt.boxplot([line_a, line_b], labels=[\"Line A\"])\nplt.show()",
+   "errorLine": 5,
+   "output": "ValueError: Dimensions of labels and X must be compatible"
+  },
+  "lrecap": {
+   "items": [
+    "Histogram, plt.hist(values, bins=...), ಒಂದು measurement ಹೇಗೆ ಹರಡಿದೆ ಎಂದು ತೋರಿಸುತ್ತೆ: ಪ್ರತಿ bar ತನ್ನ bin ನ values ಎಣಿಸುತ್ತೆ.",
+    "Scatter plot, plt.scatter(x, y), ಎರಡು measurements ಜೊತೆಯಾಗಿ ಬದಲಾಗುತ್ತವೆಯೇ ಎಂದು ತೋರಿಸುತ್ತೆ; .corr() correlation ಕೊಡುತ್ತೆ, −1 ಇಂದ +1. Correlation ಎಂದರೆ cause ಅಲ್ಲ.",
+    "Box plot, plt.boxplot([a, b], labels=[...]), groups ಹೋಲಿಸುತ್ತೆ: box ನಲ್ಲಿ median, Q1 ಇಂದ Q3 ವರೆಗೆ box, ಸಾಮಾನ್ಯ extreme values ವರೆಗೆ whiskers.",
+    "Box ಇಂದ 1.5 × IQR ಗಿಂತ ಹೆಚ್ಚು ದೂರದ points outliers ಆಗಿ ಬರೆಯಲ್ಪಡುತ್ತವೆ. Outlier ತನಿಖೆ ಮಾಡಲಾಗುತ್ತೆ, ಎಂದೂ delete ಅಥವಾ ಮರು-test ಮಾಡಿ ತೆಗೆಯುವುದಿಲ್ಲ."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

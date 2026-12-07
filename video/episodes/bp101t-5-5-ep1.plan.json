@@ -1,0 +1,139 @@
+{
+ "order": [
+  "lhook",
+  "sting",
+  "lanim",
+  "c1",
+  "c2",
+  "c3",
+  "lwalk",
+  "e1",
+  "e2",
+  "quiz",
+  "lrecap",
+  "end"
+ ],
+ "hold": {
+  "lhook": 1.2,
+  "sting": 2.8,
+  "lanim": 1.2,
+  "c1": 1.8,
+  "c2": 1.8,
+  "c3": 1.8,
+  "lwalk": 1.4,
+  "e1": 1.4,
+  "e2": 1.4,
+  "quiz": 1.4,
+  "lrecap": 1.4,
+  "end": 6
+ },
+ "chapters": {
+  "en": {
+   "lhook": "Intro",
+   "lanim": "Counts or rates?",
+   "c1": "Sorted, horizontal bars with labels",
+   "c2": "Counts or rates?",
+   "c3": "Stacked bars: parts of a whole",
+   "lwalk": "Walkthrough",
+   "e1": "Common errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practise"
+  },
+  "hi": {
+   "lhook": "Intro",
+   "lanim": "मुख्य बात",
+   "c1": "Sorted, आड़ी bars, labels के साथ",
+   "c2": "Counts या rates?",
+   "c3": "Stacked bars: पूरे के हिस्से",
+   "lwalk": "Walkthrough",
+   "e1": "आम errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  },
+  "kn": {
+   "lhook": "Intro",
+   "lanim": "ಮುಖ್ಯ ವಿಷಯ",
+   "c1": "Sorted, ಅಡ್ಡ bars, labels ಜೊತೆ",
+   "c2": "Counts ಅಥವಾ rates?",
+   "c3": "Stacked bars: ಪೂರ್ಣದ ಭಾಗಗಳು",
+   "lwalk": "Walkthrough",
+   "e1": "ಸಾಮಾನ್ಯ errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  }
+ },
+ "title": {
+  "en": "ADR reporting rates",
+  "hi": "ADR reporting rates",
+  "kn": "ADR reporting rates"
+ },
+ "quiz": {
+  "en": {
+   "q": "Drug X: 200 reports, 100,000 prescriptions. Drug Y: 60 reports, 10,000 prescriptions. Which has the higher reporting rate?",
+   "options": [
+    "They are equal",
+    "X, 2 per 1000",
+    "Y, 6 per 1000"
+   ],
+   "answer": 2
+  },
+  "hi": {
+   "q": "Drug X: 200 reports, 100,000 prescriptions। Drug Y: 60 reports, 10,000 prescriptions। किसका reporting rate ज़्यादा है?",
+   "options": [
+    "They are equal",
+    "X, 2 per 1000",
+    "Y, 6 per 1000"
+   ],
+   "answer": 2
+  },
+  "kn": {
+   "q": "Drug X: 200 reports, 100,000 prescriptions. Drug Y: 60 reports, 10,000 prescriptions. ಯಾವುದರ reporting rate ಹೆಚ್ಚು?",
+   "options": [
+    "They are equal",
+    "X, 2 per 1000",
+    "Y, 6 per 1000"
+   ],
+   "answer": 2
+  }
+ },
+ "recap": {
+  "en": [
+   "A bar chart, plt.bar() or plt.barh(), compares separate categories; sort the bars, label them with plt.bar_label(), and keep the axis starting at 0.",
+   "A reporting rate, reports / prescriptions × 1000, allows for how much each drug is used; counts alone make the most-used drug look worst.",
+   "Grouped bars sit side by side at x - width / 2 and x + width / 2, with plt.xticks(x, names); stacked bars use bottom= to show a total and its parts.",
+   "An ADR is a harmful, unintended response to a medicine at a normal dose; it is serious if it causes death, threatens life, needs hospital care, or causes disability or a birth defect."
+  ],
+  "hi": [
+   "Bar chart, plt.bar() या plt.barh(), अलग categories की तुलना करता है; bars sort कीजिए, plt.bar_label() से label कीजिए, और axis 0 से शुरू रखिए।",
+   "Reporting rate, reports / prescriptions × 1000, हर drug के use को ध्यान में रखता है; अकेले counts सबसे ज़्यादा use होने वाली drug को सबसे बुरा दिखाते हैं।",
+   "Grouped bars x - width / 2 और x + width / 2 पर साथ-साथ होती हैं, plt.xticks(x, names) के साथ; stacked bars कुल और उसके हिस्से दिखाने के लिए bottom= use करती हैं।",
+   "ADR सामान्य dose पर दवा की हानिकारक, अनचाही प्रतिक्रिया है; यह serious है अगर मृत्यु हो, जान को खतरा हो, hospital care चाहिए हो, या विकलांगता या जन्म दोष हो।"
+  ],
+  "kn": [
+   "Bar chart, plt.bar() ಅಥವಾ plt.barh(), ಬೇರೆ ಬೇರೆ categories ಹೋಲಿಸುತ್ತೆ; bars sort ಮಾಡಿ, plt.bar_label() ಇಂದ label ಮಾಡಿ, ಮತ್ತು axis 0 ಇಂದ ಶುರುವಾಗಲಿ.",
+   "Reporting rate, reports / prescriptions × 1000, ಪ್ರತಿ drug ಎಷ್ಟು ಬಳಕೆಯಾಯಿತು ಎಂಬುದನ್ನು ಪರಿಗಣಿಸುತ್ತೆ; ಕೇವಲ counts ಅತಿ ಹೆಚ್ಚು ಬಳಸುವ drug ಅನ್ನು ಅತಿ ಕೆಟ್ಟದಾಗಿ ತೋರಿಸುತ್ತವೆ.",
+   "Grouped bars x - width / 2 ಮತ್ತು x + width / 2 ನಲ್ಲಿ ಪಕ್ಕ ಪಕ್ಕ, plt.xticks(x, names) ಜೊತೆ; stacked bars ಒಟ್ಟು ಮತ್ತು ಅದರ ಭಾಗಗಳನ್ನು ತೋರಿಸಲು bottom= ಬಳಸುತ್ತವೆ.",
+   "ADR ಸಾಮಾನ್ಯ dose ನಲ್ಲಿ ಔಷಧಿಯ ಹಾನಿಕಾರಕ, ಅನಪೇಕ್ಷಿತ ಪ್ರತಿಕ್ರಿಯೆ; ಸಾವು, ಜೀವಕ್ಕೆ ಅಪಾಯ, hospital care, ಅಥವಾ ಅಂಗವೈಕಲ್ಯ ಅಥವಾ ಜನ್ಮ ದೋಷ ಉಂಟಾದರೆ ಅದು serious."
+  ]
+ },
+ "next": {
+  "en": {
+   "label": "Next: Lesson 5.6",
+   "title": "Dissolution profiles",
+   "desc": "Practise this lesson with instant feedback, in your language."
+  },
+  "hi": {
+   "label": "आगे: Lesson 5.6",
+   "title": "Dissolution profiles",
+   "desc": "इस lesson की practice कीजिए, तुरंत feedback के साथ, अपनी भाषा में।"
+  },
+  "kn": {
+   "label": "ಮುಂದೆ: Lesson 5.6",
+   "title": "Dissolution profiles",
+   "desc": "ಈ lesson ಅನ್ನು ತಕ್ಷಣದ feedback ಜೊತೆ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ practice ಮಾಡಿ."
+  }
+ }
+}

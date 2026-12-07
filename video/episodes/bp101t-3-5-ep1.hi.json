@@ -1,0 +1,517 @@
+{
+ "course": "bp101t",
+ "lesson": "3-5",
+ "episode": 1,
+ "lang": "hi",
+ "engine": "sarvam",
+ "speaker": "ritu_hi_conversation",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "Stock lists, sales, lab results: हर pharmacy इन्हें spreadsheets में रखती है, और हर spreadsheet CSV file के रूप में save हो सकती है।",
+   "tts": "Stock lists, sales, lab results: हर pharmacy इन्हें spreadsheets में रखती है, और हर spreadsheet CSV file के रूप में save हो सकती है।",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "आज: Python से CSV files पढ़ना और लिखना।",
+   "tts": "आज: Python से CSV files पढ़ना और लिखना।",
+   "reuse": false
+  },
+  {
+   "id": "../anim-rows-01",
+   "scene": "lanim",
+   "say": "CSV file सादा text है। पहली line header है। बाकी हर line एक record है, values के बीच commas के साथ।",
+   "tts": "CSV file सादा text है। पहली line header है। बाकी हर line एक record है, values के बीच commas के साथ।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-rows-02",
+   "scene": "lanim",
+   "say": "DictReader पहले header पढ़ता है, और उसके नाम, time और temp, keys के रूप में रखता है।",
+   "tts": "DictReader पहले header पढ़ता है, और उसके नाम, time और temp, keys के रूप में रखता है।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-rows-03",
+   "scene": "lanim",
+   "say": "अगली line एक dictionary बनती है: time zero eight hundred है, और temp सैंतीस दशमलव दो। यह अभी भी text है।",
+   "tts": "अगली line एक dictionary बनती है: time zero eight hundred है, और temp सैंतीस दशमलव दो। यह अभी भी text है।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-rows-04",
+   "scene": "lanim",
+   "say": "float text को number बनाता है, और append उसे list में जोड़ता है।",
+   "tts": "float text को number बनाता है, और append उसे list में जोड़ता है।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-rows-05",
+   "scene": "lanim",
+   "say": "हर line के साथ यही होता है। अब max सबसे ऊँची reading ढूँढ सकता है।",
+   "tts": "हर line के साथ यही होता है। अब max सबसे ऊँची reading ढूँढ सकता है।",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "stock.csv में एक header और दो rows हैं। csv.reader हर line को text values की list के रूप में देता है, पहले header।",
+   "tts": "stock.csv में एक header और दो rows हैं। csv.reader हर line को text values की list के रूप में देता है, पहले header।",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "DictReader header को keys की तरह use करता है, इसलिए field को नाम से माँगते हैं। Strips text हैं, इसलिए दस से गुणा करने से पहले int उन्हें number बनाता है।",
+   "tts": "DictReader header को keys की तरह use करता है, इसलिए field को नाम से माँगते हैं। Strips text हैं, इसलिए दस से गुणा करने से पहले int उन्हें number बनाता है।",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "csv.writer एक बार में एक row लिखता है। File को w mode में खोलने से वो बनती है, और with block काम खत्म होने पर उसे बंद कर देता है।",
+   "tts": "csv.writer एक बार में एक row लिखता है। File को w mode में खोलने से वो बनती है, और with block काम खत्म होने पर उसे बंद कर देता है।",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "यह program एक temperature log को CSV file में save करता है, फिर उसे वापस पढ़कर सबसे ऊँची reading ढूँढता है।",
+   "tts": "यह program एक temperature log को CSV file में save करता है, फिर उसे वापस पढ़कर सबसे ऊँची reading ढूँढता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "import csv, Python का CSV files वाला module load करता है।",
+   "tts": "import csv, Python का CSV files वाला module load करता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "w के साथ open, temps dot csv file को write mode में बनाता है। with उसे अपने आप बंद करेगा।",
+   "tts": "w के साथ open, temps dot csv file को write mode में बनाता है। with उसे अपने आप बंद करेगा।",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "write file में चार lines डालता है: header, time comma temp, और तीन readings। हर backslash n एक line खत्म करता है।",
+   "tts": "write file में चार lines डालता है: header, time comma temp, और तीन readings। हर backslash n एक line खत्म करता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "temps एक खाली list से शुरू होती है, readings को numbers के रूप में जमा करने के लिए तैयार।",
+   "tts": "temps एक खाली list से शुरू होती है, readings को numbers के रूप में जमा करने के लिए तैयार।",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "अब file फिर से खुलती है, इस बार पढ़ने के लिए।",
+   "tts": "अब file फिर से खुलती है, इस बार पढ़ने के लिए।",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "DictReader पहले header पढ़ता है। फिर हर row एक dictionary बनती है। पहली row में time zero eight hundred है, और temp सैंतीस दशमलव दो, अभी भी text।",
+   "tts": "DictReader पहले header पढ़ता है। फिर हर row एक dictionary बनती है। पहली row में time zero eight hundred है, और temp सैंतीस दशमलव दो, अभी भी text।",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "float text को number बनाता है, और append उसे temps में जोड़ता है।",
+   "tts": "float text को number बनाता है, और append उसे temps में जोड़ता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "Loop बाकी दो rows के लिए भी यही करता है।",
+   "tts": "Loop बाकी दो rows के लिए भी यही करता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "print तीनों readings दिखाता है, अब numbers के रूप में।",
+   "tts": "print तीनों readings दिखाता है, अब numbers के रूप में।",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "max सबसे ऊँची ढूँढता है: अड़तीस दशमलव चार, दोपहर में।",
+   "tts": "max सबसे ऊँची ढूँढता है: अड़तीस दशमलव चार, दोपहर में।",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "ऐसी file खोली जो है ही नहीं, चाहे नाम में एक letter गलत हो, तो Python FileNotFoundError पर रुकता है।",
+   "tts": "ऐसी file खोली जो है ही नहीं, चाहे नाम में एक letter गलत हो, तो Python FileNotFoundError पर रुकता है।",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "और header text है, number नहीं। उसे int से बदला, तो ValueError आता है, इसलिए पहले header छोड़िए।",
+   "tts": "और header text है, number नहीं। उसे int से बदला, तो ValueError आता है, इसलिए पहले header छोड़िए।",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "कौन-सा mode file को मिटाए बिना उसके आखिर में lines जोड़ता है?",
+   "tts": "कौन-सा mode file को मिटाए बिना उसके आखिर में lines जोड़ता है?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "सही जवाब है B: a। a का मतलब append mode।",
+   "tts": "सही जवाब है B: a। a का मतलब append mode।",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "चलिए, एक बार दोहरा लेते हैं।",
+   "tts": "चलिए, एक बार दोहरा लेते हैं।",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "CSV file सादा text है: एक header line, फिर हर line में एक record, values commas से अलग।",
+   "tts": "CSV file सादा text है: एक header line, फिर हर line में एक record, values commas से अलग।",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "with open file खोलता है और अपने आप बंद करता है। Modes हैं: r पढ़ने के लिए, w लिखने के लिए, जो file मिटा देता है, और a जोड़ने के लिए।",
+   "tts": "with open file खोलता है और अपने आप बंद करता है। Modes हैं: r पढ़ने के लिए, w लिखने के लिए, जो file मिटा देता है, और a जोड़ने के लिए।",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "csv.reader हर row को list के रूप में देता है, और DictReader header की keys वाली dictionary देता है। next header line छोड़ देता है।",
+   "tts": "csv.reader हर row को list के रूप में देता है, और DictReader header की keys वाली dictionary देता है। next header line छोड़ देता है।",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "csv.writer writerow से rows लिखता है, और file को newline खाली रखकर खोलते हैं।",
+   "tts": "csv.writer writerow से rows लिखता है, और file को newline खाली रखकर खोलते हैं।",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "📄",
+   "title": "वह file जो हर pharmacy के पास पहले से है",
+   "learn": [
+    "CSV file क्या है, और with open() से file खोलना, लिखना और पढ़ना",
+    "File modes \"r\", \"w\" और \"a\" में फ़र्क",
+    "csv.reader और csv.DictReader हर line को list या dictionary कैसे बनाते हैं"
+   ],
+   "label": "BP101T · Lesson 3.5",
+   "learnT": "इस video में"
+  },
+  "lanim": {
+   "title": "From a line of text to a dictionary",
+   "actors": [
+    {
+     "id": "file",
+     "type": "card",
+     "title": "temps.csv",
+     "icon": "📄",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "time,temp",
+      "08:00,37.2",
+      "12:00,38.4",
+      "18:00,37.8"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 30,
+      "w": 440,
+      "h": 170
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 160
+     }
+    },
+    {
+     "id": "temps",
+     "type": "box",
+     "label": "temps",
+     "value": "[]",
+     "color": "emerald",
+     "desktop": {
+      "x": 510,
+      "y": 30,
+      "w": 250,
+      "h": 100
+     },
+     "mobile": {
+      "x": 16,
+      "y": 185,
+      "w": 328,
+      "h": 80
+     }
+    },
+    {
+     "id": "row",
+     "type": "pill",
+     "text": "row = {'time': '08:00', 'temp': '37.2'}",
+     "color": "amber",
+     "desktop": {
+      "x": 40,
+      "y": 215,
+      "w": 440,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 280,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 270,
+      "w": 720,
+      "h": 160
+     },
+     "mobile": {
+      "x": 16,
+      "y": 330,
+      "w": 328,
+      "h": 200
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "file"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "show",
+       "target": "temps"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 1
+      },
+      {
+       "do": "show",
+       "target": "row"
+      },
+      {
+       "do": "pulse",
+       "target": "row"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "setValue",
+       "target": "temps",
+       "value": "[37.2]"
+      },
+      {
+       "do": "pulse",
+       "target": "temps"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 3
+      },
+      {
+       "do": "setValue",
+       "target": "temps",
+       "value": "[37.2, 38.4, 37.8]"
+      },
+      {
+       "do": "pulse",
+       "target": "temps"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Highest: 38.4"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "csv.reader से rows पढ़ना",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "import csv\nwith open(\"stock.csv\") as f:\n    for row in csv.reader(f):\n        print(row)",
+   "output": "['drug', 'strips']\n['Aspirin', '40']\n['Insulin', '12']",
+   "file": "example.py",
+   "callout": "\"120\" + 5 error है। पहले convert कीजिए: पूरे numbers के लिए int(row[1]), decimals के लिए float(...)।"
+  },
+  "c2": {
+   "heading": "Rows को dictionaries की तरह पढ़ना",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "import csv\nwith open(\"stock.csv\") as f:\n    for row in csv.DictReader(f):\n        print(row[\"drug\"], int(row[\"strips\"]) * 10)",
+   "output": "Aspirin 400\nInsulin 120",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "csv.writer से rows लिखना",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "import csv\nwith open(\"order.csv\", \"w\", newline=\"\") as f:\n    w = csv.writer(f)\n    w.writerow([\"drug\", \"strips\"])\n    w.writerow([\"Insulin\", 20])\nprint(\"Saved order.csv\")",
+   "output": "Saved order.csv",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "temp_log.py",
+   "code": "import csv\n# A small temperature log, saved as a CSV file\nwith open(\"temps.csv\", \"w\") as f:\n    f.write(\"time,temp\\n08:00,37.2\\n12:00,38.4\\n18:00,37.8\\n\")\ntemps = []\nwith open(\"temps.csv\") as f:\n    for row in csv.DictReader(f):\n        temps.append(float(row[\"temp\"]))\nprint(\"Readings:\", temps)\nprint(\"Highest:\", max(temps))",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 3,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {
+      "temps": "[]"
+     },
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 7,
+     "vars": {
+      "row": "{'time': '08:00', 'temp': '37.2'}"
+     },
+     "output": null
+    },
+    {
+     "line": 8,
+     "vars": {
+      "temps": "[37.2]"
+     },
+     "output": null
+    },
+    {
+     "line": 8,
+     "vars": {
+      "temps": "[37.2, 38.4, 37.8]"
+     },
+     "output": null
+    },
+    {
+     "line": 9,
+     "vars": {},
+     "output": "Readings: [37.2, 38.4, 37.8]"
+    },
+    {
+     "line": 10,
+     "vars": {},
+     "output": "Highest: 38.4"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "ऐसी file खोलना जो है ही नहीं",
+   "code": "with open(\"stok.csv\") as f:\n    print(f.read())",
+   "errorLine": 1,
+   "output": "FileNotFoundError: [Errno 2] No such file or directory: 'stok.csv'"
+  },
+  "e2": {
+   "title": "Header को number बनाना",
+   "code": "import csv\nwith open(\"stock.csv\", \"w\") as f:\n    f.write(\"drug,strips\\nORS,30\\n\")\nwith open(\"stock.csv\") as f:\n    for row in csv.reader(f):\n        print(int(row[1]))",
+   "errorLine": 6,
+   "output": "ValueError: invalid literal for int() with base 10: 'strips'"
+  },
+  "lrecap": {
+   "items": [
+    "CSV file सादा text है: एक header line, फिर हर line में एक record, values commas से अलग।",
+    "with open(name, mode) as f: file खोलता है और अपने आप बंद करता है। Modes: \"r\" पढ़ना, \"w\" लिखना (मिटाकर), \"a\" जोड़ना।",
+    "csv.reader हर row को list देता है; csv.DictReader header की keys वाली dictionary। next(reader) header छोड़ता है।",
+    "csv.writer writerow() / writerows() से rows लिखता है; newline=\"\" के साथ खोलिए।"
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

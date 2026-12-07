@@ -1,0 +1,534 @@
+{
+ "course": "bp101t",
+ "lesson": "4-6",
+ "episode": 1,
+ "lang": "en",
+ "engine": "sarvam",
+ "speaker": "ritu_en_edtech",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "The production manager doesn't want two hundred rows. She wants one number per drug.",
+   "tts": "The production manager doesn't want two hundred rows. She wants one number per drug.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "Today: grouping and aggregation with groupby, agg, and counting per group.",
+   "tts": "Today: grouping and aggregation with groupby, agg, and counting per group.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-groupby-01",
+   "scene": "lanim",
+   "say": "Here are batches of three drugs, mixed together as the lab recorded them. The question is the mean dissolution of each drug.",
+   "tts": "Here are batches of three drugs, mixed together as the lab recorded them. The question is the mean dissolution of each drug.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-groupby-02",
+   "scene": "lanim",
+   "say": "Step one, split. group by drug sorts the rows into groups that share a drug name. Here are the Metformin rows.",
+   "tts": "Step one, split. group by drug sorts the rows into groups that share a drug name. Here are the Metformin rows.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-groupby-03",
+   "scene": "lanim",
+   "say": "Step two, apply. The mean is worked out inside each group separately: seventy six and eighty five give eighty point five for Metformin.",
+   "tts": "Step two, apply. The mean is worked out inside each group separately: seventy six and eighty five give eighty point five for Metformin.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-groupby-04",
+   "scene": "lanim",
+   "say": "The same happens for every other group, at the same time.",
+   "tts": "The same happens for every other group, at the same time.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-groupby-05",
+   "scene": "lanim",
+   "say": "Step three, combine. The answers are put together into one Series, with the drug names as its labels.",
+   "tts": "Step three, combine. The answers are put together into one Series, with the drug names as its labels.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-groupby-06",
+   "scene": "lanim",
+   "say": "Split, apply, combine: one line of pandas, and twelve rows or twelve thousand become one answer per drug.",
+   "tts": "Split, apply, combine: one line of pandas, and twelve rows or twelve thousand become one answer per drug.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "groupby splits the rows by drug, and mean gives one number for each group: Metformin seventy-six, Paracetamol eighty-five.",
+   "tts": "groupby splits the rows by drug, and mean gives one number for each group: Metformin seventy-six, Paracetamol eighty-five.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "agg gives several statistics per group in one table, here the minimum and maximum dissolution of each drug.",
+   "tts": "agg gives several statistics per group in one table, here the minimum and maximum dissolution of each drug.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "A condition makes a True or False column, and its sum per group counts the failures: both Metformin batches are below eighty, and no Paracetamol batch is.",
+   "tts": "A condition makes a True or False column, and its sum per group counts the failures: both Metformin batches are below eighty, and no Paracetamol batch is.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "This program summarises twelve batches by drug and by production line.",
+   "tts": "This program summarises twelve batches by drug and by production line.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "The QC results: twelve batches of three drugs, each made on line A or line B. Lines eighteen to twenty one save them and read them into q c.",
+   "tts": "The QC results: twelve batches of three drugs, each made on line A or line B. Lines eighteen to twenty one save them and read them into q c.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "A mask column, fail: True for each batch whose dissolution is below eighty.",
+   "tts": "A mask column, fail: True for each batch whose dissolution is below eighty.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "group by drug splits the batches into three groups, and agg works out the count, mean and minimum dissolution of each.",
+   "tts": "group by drug splits the batches into three groups, and agg works out the count, mean and minimum dissolution of each.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "One row per drug. Metformin's minimum, seventy six, and Amoxicillin's, seventy nine, are below the limit. Paracetamol's worst batch passes.",
+   "tts": "One row per drug. Metformin's minimum, seventy six, and Amoxicillin's, seventy nine, are below the limit. Paracetamol's worst batch passes.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "Summing the fail column within each drug counts its failures, because True counts as one.",
+   "tts": "Summing the fail column within each drug counts its failures, because True counts as one.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "Sorted with the largest first: Metformin two, Amoxicillin one, Paracetamol none.",
+   "tts": "Sorted with the largest first: Metformin two, Amoxicillin one, Paracetamol none.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "The mean of a True or False column is the fraction that are True. Times a hundred, it is the failure rate of each line in percent.",
+   "tts": "The mean of a True or False column is the fraction that are True. Times a hundred, it is the failure rate of each line in percent.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "Line A failed one batch in six, sixteen point seven percent. Line B failed two in six, thirty three point three. That is the question for the meeting.",
+   "tts": "Line A failed one batch in six, sixteen point seven percent. Line B failed two in six, thirty three point three. That is the question for the meeting.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "The column you group by must be spelled exactly. Drug with a capital D isn't there, so you get a KeyError.",
+   "tts": "The column you group by must be spelled exactly. Drug with a capital D isn't there, so you get a KeyError.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "And use the names pandas knows. There is no average; it's called mean, and average gives an AttributeError.",
+   "tts": "And use the names pandas knows. There is no average; it's called mean, and average gives an AttributeError.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "You group the QC table by drug, take the dissolution column, and ask for the mean. What do you get back?",
+   "tts": "You group the QC table by drug, take the dissolution column, and ask for the mean. What do you get back?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "The answer is C: One mean dissolution for each drug. groupby splits by drug, mean is applied to each group, and the answers are combined: one per drug.",
+   "tts": "The answer is C: One mean dissolution for each drug. groupby splits by drug, mean is applied to each group, and the answers are combined: one per drug.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "Let's recap.",
+   "tts": "Let's recap.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "groupby splits the rows by a key, applies a function such as mean to each group, and combines the answers: one per group.",
+   "tts": "groupby splits the rows by a key, applies a function such as mean to each group, and combines the answers: one per group.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "agg with a list such as count, mean, min and max gives several statistics per group. Always show the count beside a mean.",
+   "tts": "agg with a list such as count, mean, min and max gives several statistics per group. Always show the count beside a mean.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "size counts the rows in each group. Summing a True or False column per group counts the failures, and its mean is the failure fraction.",
+   "tts": "size counts the rows in each group. Summing a True or False column per group counts the failures, and its mean is the failure fraction.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "Group by a list of keys to get every combination, or lay it out as a grid with a pivot table.",
+   "tts": "Group by a list of keys to get every combination, or lay it out as a grid with a pivot table.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "📊",
+   "title": "One number per drug",
+   "learn": [
+    "How groupby() splits a table into groups and gives one result per group",
+    "How agg() works out several statistics per group at once: count, mean, min and max",
+    "How to count rows per group with size(), and failures per group with the sum of a mask"
+   ],
+   "label": "BP101T · Lesson 4.6",
+   "learnT": "In this video"
+  },
+  "lanim": {
+   "title": "Split, apply, combine",
+   "actors": [
+    {
+     "id": "rows",
+     "type": "card",
+     "title": "qc[[\"drug\", \"dissolution\"]]",
+     "icon": "🧪",
+     "color": "slate",
+     "mono": true,
+     "lines": [
+      "Paracetamol   92",
+      "Metformin     76",
+      "Amoxicillin   79",
+      "Paracetamol   88",
+      "Metformin     85",
+      "Amoxicillin   91"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 320,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 172
+     }
+    },
+    {
+     "id": "split",
+     "type": "pill",
+     "text": "1 · split: one group per drug",
+     "color": "indigo",
+     "desktop": {
+      "x": 400,
+      "y": 44,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 196,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "apply",
+     "type": "pill",
+     "text": "2 · apply: mean() in each group",
+     "color": "amber",
+     "desktop": {
+      "x": 400,
+      "y": 104,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 236,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "combine",
+     "type": "pill",
+     "text": "3 · combine: one answer per drug",
+     "color": "emerald",
+     "desktop": {
+      "x": 400,
+      "y": 164,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 276,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 244,
+      "w": 720,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 324,
+      "w": 328,
+      "h": 264
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "rows"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "scanLines",
+       "target": "rows"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "split"
+      },
+      {
+       "do": "pulse",
+       "target": "split"
+      },
+      {
+       "do": "highlightLine",
+       "target": "rows",
+       "line": 1
+      },
+      {
+       "do": "highlightLine",
+       "target": "rows",
+       "line": 4
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "apply"
+      },
+      {
+       "do": "pulse",
+       "target": "apply"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Metformin: (76 + 85) / 2 = 80.5"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Amoxicillin: (79 + 91) / 2 = 85.0"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Paracetamol: (92 + 88) / 2 = 90.0"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "combine"
+      },
+      {
+       "do": "pulse",
+       "target": "combine"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Amoxicillin 85.0 · Metformin 80.5 · Paracetamol 90.0"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "qc.groupby(\"drug\")[\"dissolution\"].mean()"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "One number per group: groupby()",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "import pandas as pd\nqc = pd.DataFrame({\n    \"drug\": [\"Paracetamol\", \"Metformin\"] * 2,\n    \"diss\": [82, 78, 88, 74],\n})\nprint(qc.groupby(\"drug\")[\"diss\"].mean())",
+   "output": "drug\nMetformin      76.0\nParacetamol    85.0\nName: diss, dtype: float64",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "Several numbers per group: agg()",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "import pandas as pd\nqc = pd.DataFrame({\n    \"drug\": [\"Paracetamol\", \"Metformin\"] * 2,\n    \"diss\": [82, 78, 88, 74],\n})\nprint(qc.groupby(\"drug\")[\"diss\"].agg([\"min\", \"max\"]))",
+   "output": "             min  max\ndrug                 \nMetformin     74   78\nParacetamol   82   88",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "Counting per group: size() and the sum of a mask",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "import pandas as pd\nqc = pd.DataFrame({\n    \"drug\": [\"Paracetamol\", \"Metformin\"] * 2,\n    \"diss\": [82, 78, 88, 74],\n})\nqc[\"fail\"] = qc[\"diss\"] < 80\nprint(qc.groupby(\"drug\")[\"fail\"].sum())",
+   "output": "drug\nMetformin      2\nParacetamol    0\nName: fail, dtype: int64",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "qc_summary.py",
+   "code": "import pandas as pd\n\n# QC results for twelve batches, made on two production lines\ndata = \"\"\"batch,drug,line,assay,dissolution\nB201,Paracetamol,A,99.2,92\nB202,Paracetamol,B,94.1,88\nB203,Metformin,A,101.5,76\nB204,Metformin,B,100.3,85\nB205,Paracetamol,A,103.8,90\nB206,Amoxicillin,B,98.7,79\nB207,Metformin,A,97.9,83\nB208,Amoxicillin,A,102.2,91\nB209,Paracetamol,B,100.9,87\nB210,Amoxicillin,B,96.4,84\nB211,Metformin,B,99.6,78\nB212,Paracetamol,A,98.5,93\n\"\"\"\nwith open(\"qc_lines.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_lines.csv\")\nqc[\"fail\"] = qc[\"dissolution\"] < 80\nsummary = qc.groupby(\"drug\")[\"dissolution\"].agg([\"count\", \"mean\", \"min\"])\nprint(summary.round(1))\nfails = qc.groupby(\"drug\")[\"fail\"].sum()\nprint(fails.sort_values(ascending=False))\nrate = qc.groupby(\"line\")[\"fail\"].mean() * 100\nprint(rate.round(1))\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {
+      "data": "the file's text, 13 lines",
+      "qc": "a DataFrame, 12 rows x 5 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 22,
+     "vars": {
+      "qc": "a DataFrame, 12 rows x 6 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 23,
+     "vars": {
+      "summary": "a DataFrame, 3 rows x 3 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 24,
+     "vars": {},
+     "output": "             count  mean  min\ndrug                         \nAmoxicillin      3  84.7   79\nMetformin        4  80.5   76\nParacetamol      5  90.0   87"
+    },
+    {
+     "line": 25,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 26,
+     "vars": {},
+     "output": "drug\nMetformin      2\nAmoxicillin    1\nParacetamol    0\nName: fail, dtype: int64"
+    },
+    {
+     "line": 27,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 28,
+     "vars": {},
+     "output": "line\nA    16.7\nB    33.3\nName: fail, dtype: float64"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "Grouping by a column that is not there",
+   "code": "import pandas as pd\n\nqc = pd.DataFrame({\"drug\": [\"Metformin\", \"Metformin\"], \"assay\": [101.5, 97.9]})\nprint(qc.groupby(\"Drug\")[\"assay\"].mean())",
+   "errorLine": 4,
+   "output": "KeyError: 'Drug'"
+  },
+  "e2": {
+   "title": "A statistic pandas does not know",
+   "code": "import pandas as pd\n\nqc = pd.DataFrame({\"drug\": [\"Metformin\", \"Metformin\"], \"assay\": [101.5, 97.9]})\nprint(qc.groupby(\"drug\")[\"assay\"].agg([\"mean\", \"average\"]))",
+   "errorLine": 4,
+   "output": "AttributeError: 'SeriesGroupBy' object has no attribute 'average'"
+  },
+  "lrecap": {
+   "items": [
+    "df.groupby(\"key\")[\"col\"].mean() splits the rows by key, applies the mean to each group and combines the answers: one per group.",
+    ".agg([\"count\", \"mean\", \"min\", \"max\"]) gives several statistics per group; always show the count beside a mean.",
+    "size() counts rows per group; summing a True/False column per group counts failures, and its mean is the failure fraction.",
+    "Group by a list of keys for every combination, or lay it out as a grid with pd.pivot_table(df, values, index, columns, aggfunc)."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "order": [
+  "lhook",
+  "sting",
+  "lanim",
+  "c1",
+  "c2",
+  "c3",
+  "lwalk",
+  "e1",
+  "e2",
+  "quiz",
+  "lrecap",
+  "end"
+ ],
+ "hold": {
+  "lhook": 1.2,
+  "sting": 2.8,
+  "lanim": 1.2,
+  "c1": 1.8,
+  "c2": 1.8,
+  "c3": 1.8,
+  "lwalk": 1.4,
+  "e1": 1.4,
+  "e2": 1.4,
+  "quiz": 1.4,
+  "lrecap": 1.4,
+  "end": 6
+ },
+ "chapters": {
+  "en": {
+   "lhook": "Intro",
+   "lanim": "Split, apply, combine",
+   "c1": "One number per group: groupby()",
+   "c2": "Several numbers per group: agg()",
+   "c3": "Counting per group: size() and the sum of a mask",
+   "lwalk": "Walkthrough",
+   "e1": "Common errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practise"
+  },
+  "hi": {
+   "lhook": "Intro",
+   "lanim": "मुख्य बात",
+   "c1": "हर group का एक number: groupby()",
+   "c2": "हर group के कई numbers: agg()",
+   "c3": "हर group की गिनती: size() और mask का sum",
+   "lwalk": "Walkthrough",
+   "e1": "आम errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  },
+  "kn": {
+   "lhook": "Intro",
+   "lanim": "ಮುಖ್ಯ ವಿಷಯ",
+   "c1": "ಪ್ರತಿ group ಗೆ ಒಂದು number: groupby()",
+   "c2": "ಪ್ರತಿ group ಗೆ ಹಲವು numbers: agg()",
+   "c3": "ಪ್ರತಿ group ನ ಎಣಿಕೆ: size() ಮತ್ತು mask ನ sum",
+   "lwalk": "Walkthrough",
+   "e1": "ಸಾಮಾನ್ಯ errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  }
+ },
+ "title": {
+  "en": "Grouping and aggregation",
+  "hi": "Grouping और aggregation",
+  "kn": "Grouping ಮತ್ತು aggregation"
+ },
+ "quiz": {
+  "en": {
+   "q": "What does qc.groupby(\"drug\")[\"dissolution\"].mean() return?",
+   "options": [
+    "The mean dissolution of all batches",
+    "A table of every batch, sorted by drug",
+    "One mean dissolution for each drug"
+   ],
+   "answer": 2
+  },
+  "hi": {
+   "q": "qc.groupby(\"drug\")[\"dissolution\"].mean() क्या लौटाता है?",
+   "options": [
+    "The mean dissolution of all batches",
+    "A table of every batch, sorted by drug",
+    "One mean dissolution for each drug"
+   ],
+   "answer": 2
+  },
+  "kn": {
+   "q": "qc.groupby(\"drug\")[\"dissolution\"].mean() ಏನು ಕೊಡುತ್ತೆ?",
+   "options": [
+    "The mean dissolution of all batches",
+    "A table of every batch, sorted by drug",
+    "One mean dissolution for each drug"
+   ],
+   "answer": 2
+  }
+ },
+ "recap": {
+  "en": [
+   "df.groupby(\"key\")[\"col\"].mean() splits the rows by key, applies the mean to each group and combines the answers: one per group.",
+   ".agg([\"count\", \"mean\", \"min\", \"max\"]) gives several statistics per group; always show the count beside a mean.",
+   "size() counts rows per group; summing a True/False column per group counts failures, and its mean is the failure fraction.",
+   "Group by a list of keys for every combination, or lay it out as a grid with pd.pivot_table(df, values, index, columns, aggfunc)."
+  ],
+  "hi": [
+   "df.groupby(\"key\")[\"col\"].mean() rows को key से split करता है, हर group पर mean apply करता है और जवाब combine करता है: हर group का एक।",
+   ".agg([\"count\", \"mean\", \"min\", \"max\"]) हर group के कई statistics देता है; mean के साथ हमेशा count दिखाइए।",
+   "size() हर group की rows गिनता है; True/False column का हर group में sum failures गिनता है, और उसका mean failure fraction है।",
+   "हर combination के लिए keys की list से group कीजिए, या pd.pivot_table(df, values, index, columns, aggfunc) से grid बनाइए।"
+  ],
+  "kn": [
+   "df.groupby(\"key\")[\"col\"].mean() rows ಅನ್ನು key ಇಂದ split ಮಾಡಿ, ಪ್ರತಿ group ಮೇಲೆ mean apply ಮಾಡಿ, ಉತ್ತರಗಳನ್ನು combine ಮಾಡುತ್ತೆ: ಪ್ರತಿ group ಗೆ ಒಂದು.",
+   ".agg([\"count\", \"mean\", \"min\", \"max\"]) ಪ್ರತಿ group ಗೆ ಹಲವು statistics ಕೊಡುತ್ತೆ; mean ಪಕ್ಕ ಯಾವಾಗಲೂ count ತೋರಿಸಿ.",
+   "size() ಪ್ರತಿ group ನ rows ಎಣಿಸುತ್ತೆ; True/False column ನ ಪ್ರತಿ group sum failures ಎಣಿಸುತ್ತೆ, ಅದರ mean failure ಭಾಗ.",
+   "ಪ್ರತಿ combination ಗೆ keys ನ list ಇಂದ group ಮಾಡಿ, ಅಥವಾ pd.pivot_table(df, values, index, columns, aggfunc) ಇಂದ grid ಮಾಡಿ."
+  ]
+ },
+ "next": {
+  "en": {
+   "label": "Next: Lesson 5.1",
+   "title": "Line plots",
+   "desc": "Practise this lesson with instant feedback, in your language."
+  },
+  "hi": {
+   "label": "आगे: Lesson 5.1",
+   "title": "Line plots",
+   "desc": "इस lesson की practice कीजिए, तुरंत feedback के साथ, अपनी भाषा में।"
+  },
+  "kn": {
+   "label": "ಮುಂದೆ: Lesson 5.1",
+   "title": "Line plots",
+   "desc": "ಈ lesson ಅನ್ನು ತಕ್ಷಣದ feedback ಜೊತೆ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ practice ಮಾಡಿ."
+  }
+ }
+}

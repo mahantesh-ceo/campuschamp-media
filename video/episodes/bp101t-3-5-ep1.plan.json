@@ -1,0 +1,139 @@
+{
+ "order": [
+  "lhook",
+  "sting",
+  "lanim",
+  "c1",
+  "c2",
+  "c3",
+  "lwalk",
+  "e1",
+  "e2",
+  "quiz",
+  "lrecap",
+  "end"
+ ],
+ "hold": {
+  "lhook": 1.2,
+  "sting": 2.8,
+  "lanim": 1.2,
+  "c1": 1.8,
+  "c2": 1.8,
+  "c3": 1.8,
+  "lwalk": 1.4,
+  "e1": 1.4,
+  "e2": 1.4,
+  "quiz": 1.4,
+  "lrecap": 1.4,
+  "end": 6
+ },
+ "chapters": {
+  "en": {
+   "lhook": "Intro",
+   "lanim": "From a line of text to a dictionary",
+   "c1": "Reading rows with csv.reader",
+   "c2": "Reading rows as dictionaries",
+   "c3": "Writing rows with csv.writer",
+   "lwalk": "Walkthrough",
+   "e1": "Common errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practise"
+  },
+  "hi": {
+   "lhook": "Intro",
+   "lanim": "मुख्य बात",
+   "c1": "csv.reader से rows पढ़ना",
+   "c2": "Rows को dictionaries की तरह पढ़ना",
+   "c3": "csv.writer से rows लिखना",
+   "lwalk": "Walkthrough",
+   "e1": "आम errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  },
+  "kn": {
+   "lhook": "Intro",
+   "lanim": "ಮುಖ್ಯ ವಿಷಯ",
+   "c1": "csv.reader ಇಂದ rows ಓದುವುದು",
+   "c2": "Rows ಅನ್ನು dictionaries ಆಗಿ ಓದುವುದು",
+   "c3": "csv.writer ಇಂದ rows ಬರೆಯುವುದು",
+   "lwalk": "Walkthrough",
+   "e1": "ಸಾಮಾನ್ಯ errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  }
+ },
+ "title": {
+  "en": "Reading and writing CSV files",
+  "hi": "CSV files पढ़ना और लिखना",
+  "kn": "CSV files ಓದುವುದು ಮತ್ತು ಬರೆಯುವುದು"
+ },
+ "quiz": {
+  "en": {
+   "q": "Which mode adds lines to the end of a file without erasing it?",
+   "options": [
+    "\"r\"",
+    "\"a\"",
+    "\"w\""
+   ],
+   "answer": 1
+  },
+  "hi": {
+   "q": "कौन-सा mode file को मिटाए बिना उसके आखिर में lines जोड़ता है?",
+   "options": [
+    "\"r\"",
+    "\"a\"",
+    "\"w\""
+   ],
+   "answer": 1
+  },
+  "kn": {
+   "q": "File ಅಳಿಸದೆ ಅದರ ಕೊನೆಗೆ lines ಸೇರಿಸುವ mode ಯಾವುದು?",
+   "options": [
+    "\"r\"",
+    "\"a\"",
+    "\"w\""
+   ],
+   "answer": 1
+  }
+ },
+ "recap": {
+  "en": [
+   "A CSV file is plain text: a header line, then one record per line with values separated by commas.",
+   "with open(name, mode) as f: opens a file and closes it automatically. Modes: \"r\" read, \"w\" write (erases), \"a\" append.",
+   "csv.reader gives each row as a list; csv.DictReader gives a dictionary keyed by the header. next(reader) skips the header.",
+   "csv.writer with writerow() / writerows() writes rows; open with newline=\"\"."
+  ],
+  "hi": [
+   "CSV file सादा text है: एक header line, फिर हर line में एक record, values commas से अलग।",
+   "with open(name, mode) as f: file खोलता है और अपने आप बंद करता है। Modes: \"r\" पढ़ना, \"w\" लिखना (मिटाकर), \"a\" जोड़ना।",
+   "csv.reader हर row को list देता है; csv.DictReader header की keys वाली dictionary। next(reader) header छोड़ता है।",
+   "csv.writer writerow() / writerows() से rows लिखता है; newline=\"\" के साथ खोलिए।"
+  ],
+  "kn": [
+   "CSV file ಸರಳ text: ಒಂದು header line, ನಂತರ ಪ್ರತಿ line ನಲ್ಲಿ ಒಂದು record, values commas ಇಂದ ಬೇರೆ.",
+   "with open(name, mode) as f: file open ಮಾಡಿ ತಾನಾಗೇ close ಮಾಡುತ್ತೆ. Modes: \"r\" ಓದು, \"w\" ಬರೆ (ಅಳಿಸಿ), \"a\" ಸೇರಿಸು.",
+   "csv.reader ಪ್ರತಿ row ಅನ್ನು list ಆಗಿ; csv.DictReader header keys ಇರುವ dictionary ಆಗಿ ಕೊಡುತ್ತೆ. next(reader) header ಬಿಡುತ್ತೆ.",
+   "csv.writer writerow() / writerows() ಇಂದ rows ಬರೆಯುತ್ತೆ; newline=\"\" ಜೊತೆ open ಮಾಡಿ."
+  ]
+ },
+ "next": {
+  "en": {
+   "label": "Next: Lesson 3.6",
+   "title": "Structured healthcare datasets",
+   "desc": "Practise this lesson with instant feedback, in your language."
+  },
+  "hi": {
+   "label": "आगे: Lesson 3.6",
+   "title": "Structured healthcare datasets",
+   "desc": "इस lesson की practice कीजिए, तुरंत feedback के साथ, अपनी भाषा में।"
+  },
+  "kn": {
+   "label": "ಮುಂದೆ: Lesson 3.6",
+   "title": "Structured healthcare datasets",
+   "desc": "ಈ lesson ಅನ್ನು ತಕ್ಷಣದ feedback ಜೊತೆ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ practice ಮಾಡಿ."
+  }
+ }
+}

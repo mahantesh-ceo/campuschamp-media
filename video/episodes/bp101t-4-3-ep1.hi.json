@@ -1,0 +1,584 @@
+{
+ "course": "bp101t",
+ "lesson": "4-3",
+ "episode": 1,
+ "lang": "hi",
+ "engine": "sarvam",
+ "speaker": "ritu_hi_conversation",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "Lab file से कुछ भी गणना करने से पहले उसे देखिए। कितनी rows? कौन-से types? कुछ missing तो नहीं?",
+   "tts": "Lab file से कुछ भी गणना करने से पहले उसे देखिए। कितनी rows? कौन-से types? कुछ missing तो नहीं?",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "आज: shape, dtypes, describe और isna से DataFrame की जाँच।",
+   "tts": "आज: shape, dtypes, describe और isna से DataFrame की जाँच।",
+   "reuse": false
+  },
+  {
+   "id": "../anim-inspect-01",
+   "scene": "lanim",
+   "say": "QC lab से एक नई file आई है। कुछ भी calculate करने से पहले, उससे पाँच सवाल पूछिए।",
+   "tts": "QC lab से एक नई file आई है। कुछ भी calculate करने से पहले, उससे पाँच सवाल पूछिए।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-inspect-02",
+   "scene": "lanim",
+   "say": "एक: यह दिखती कैसी है? head पहली rows दिखाता है, और आप check करते हैं कि columns समझ में आते हैं।",
+   "tts": "एक: यह दिखती कैसी है? head पहली rows दिखाता है, और आप check करते हैं कि columns समझ में आते हैं।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-inspect-03",
+   "scene": "lanim",
+   "say": "दो: यह कितनी बड़ी है? shape कहता है आठ batches और पाँच columns।",
+   "tts": "दो: यह कितनी बड़ी है? shape कहता है आठ batches और पाँच columns।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-inspect-04",
+   "scene": "lanim",
+   "say": "तीन: numbers या text? dtypes dissolution को दशमलव type दिखाता है, जबकि file में पूर्ण संख्याएँ हैं। उसमें कुछ missing है।",
+   "tts": "तीन: numbers या text? dtypes dissolution को दशमलव type दिखाता है, जबकि file में पूर्ण संख्याएँ हैं। उसमें कुछ missing है।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-inspect-05",
+   "scene": "lanim",
+   "say": "चार: limits के अंदर? describe अच्छा mean assay दिखाता है, पर minimum चौरानवे point एक, पंचानवे से नीचे।",
+   "tts": "चार: limits के अंदर? describe अच्छा mean assay दिखाता है, पर minimum चौरानवे point एक, पंचानवे से नीचे।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-inspect-06",
+   "scene": "lanim",
+   "say": "पाँच: क्या missing है? B एक सौ छह का dissolution result नहीं है, और B एक सौ आठ का hardness नहीं। अब आप जानते हैं कि किसी भी number पर भरोसा करने से पहले क्या ठीक करना है।",
+   "tts": "पाँच: क्या missing है? B एक सौ छह का dissolution result नहीं है, और B एक सौ आठ का hardness नहीं। अब आप जानते हैं कि किसी भी number पर भरोसा करने से पहले क्या ठीक करना है।",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "shape rows और columns देता है: चार batches, दो columns। Assay column float चौंसठ है, decimal type, और missing value को वैसे भी यही चाहिए।",
+   "tts": "shape rows और columns देता है: चार batches, दो columns। Assay column float चौंसठ है, decimal type, और missing value को वैसे भी यही चाहिए।",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "describe एक ही call में count, mean, फैलाव, minimum, quartiles और maximum देता है। Minimum चौरानवे point एक, पचानवे से कम है, इसलिए कम से कम एक batch fail है।",
+   "tts": "describe एक ही call में count, mean, फैलाव, minimum, quartiles और maximum देता है। Minimum चौरानवे point एक, पचानवे से कम है, इसलिए कम से कम एक batch fail है।",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "isna हर missing value को True बनाता है, और sum उन्हें गिनता है: एक assay result missing है।",
+   "tts": "isna हर missing value को True बनाता है, और sum उन्हें गिनता है: एक assay result missing है।",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "यह program QC results के आठ batches पढ़ता है और कुछ भी calculate होने से पहले उन्हें inspect करता है।",
+   "tts": "यह program QC results के आठ batches पढ़ता है और कुछ भी calculate होने से पहले उन्हें inspect करता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "pandas, pd के रूप में।",
+   "tts": "pandas, pd के रूप में।",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "Triple quotes file का text कई lines में रखते हैं: एक header और आठ batches। B एक सौ छह को ध्यान से देखिए, उसका dissolution result नहीं है, और B एक सौ आठ का hardness नहीं है।",
+   "tts": "Triple quotes file का text कई lines में रखते हैं: एक header और आठ batches। B एक सौ छह को ध्यान से देखिए, उसका dissolution result नहीं है, और B एक सौ आठ का hardness नहीं है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "ये दो lines text को CSV file के रूप में save करती हैं, lab के उसे भेजने की जगह।",
+   "tts": "ये दो lines text को CSV file के रूप में save करती हैं, lab के उसे भेजने की जगह।",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "read csv उसे q c नाम के DataFrame में load करता है।",
+   "tts": "read csv उसे q c नाम के DataFrame में load करता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "पहले, size: आठ batches, पाँच columns।",
+   "tts": "पहले, size: आठ batches, पाँच columns।",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "head तीन पहली तीन rows दिखाता है। Dissolution बानवे point शून्य print होता है, एक दशमलव, जबकि file में पूर्ण संख्याएँ हैं। यह column में कहीं gap होने का निशान है।",
+   "tts": "head तीन पहली तीन rows दिखाता है। Dissolution बानवे point शून्य print होता है, एक दशमलव, जबकि file में पूर्ण संख्याएँ हैं। यह column में कहीं gap होने का निशान है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "value counts हर drug के batches गिनता है: तीन, तीन और दो।",
+   "tts": "value counts हर drug के batches गिनता है: तीन, तीन और दो।",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "और is n a, जोड़कर, हर column के missing cells गिनता है: एक dissolution और एक hardness result। अब आप जानते हैं कि किसी भी average पर भरोसा करने से पहले क्या ठीक करना है।",
+   "tts": "और is n a, जोड़कर, हर column के missing cells गिनता है: एक dissolution और एक hardness result। अब आप जानते हैं कि किसी भी average पर भरोसा करने से पहले क्या ठीक करना है।",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "shape एक value है, method नहीं। उसे गोल brackets के साथ लिखा, जैसे call कर रहे हों, तो Python TypeError देता है।",
+   "tts": "shape एक value है, method नहीं। उसे गोल brackets के साथ लिखा, जैसे call कर रहे हों, तो Python TypeError देता है।",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "और describe एक method है। उसके गोल brackets भूलकर उस पर square brackets लगाए, तो भी TypeError आता है।",
+   "tts": "और describe एक method है। उसके गोल brackets भूलकर उस पर square brackets लगाए, तो भी TypeError आता है।",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "info में dissolution column सात non-null values दिखाता है, और table में आठ rows हैं। इससे क्या पता चलता है?",
+   "tts": "info में dissolution column सात non-null values दिखाता है, और table में आठ rows हैं। इससे क्या पता चलता है?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "सही जवाब है B: One dissolution result is missing। Non-null मतलब भरा हुआ। 8 में से 7 भरे मतलब एक value missing है।",
+   "tts": "सही जवाब है B: One dissolution result is missing। Non-null मतलब भरा हुआ। 8 में से 7 भरे मतलब एक value missing है।",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "चलिए, एक बार दोहरा लेते हैं।",
+   "tts": "चलिए, एक बार दोहरा लेते हैं।",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "कुछ भी calculate करने से पहले table inspect कीजिए: problems data में छिपती हैं, code में नहीं।",
+   "tts": "कुछ भी calculate करने से पहले table inspect कीजिए: problems data में छिपती हैं, code में नहीं।",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "head और tail पहली और आखिरी rows दिखाते हैं। shape, columns और dtypes size, नाम और types देते हैं। Object मतलब text।",
+   "tts": "head और tail पहली और आखिरी rows दिखाते हैं। shape, columns और dtypes size, नाम और types देते हैं। Object मतलब text।",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "info हर column का non-null count और type दिखाता है। Rows से कम non-null values मतलब missing values।",
+   "tts": "info हर column का non-null count और type दिखाता है। Rows से कम non-null values मतलब missing values।",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "describe count, mean, standard deviation, minimum, quartiles और maximum देता है। Minimum और maximum को अपनी limits से मिलाइए, क्योंकि अच्छा mean fail batch को छिपा सकता है।",
+   "tts": "describe count, mean, standard deviation, minimum, quartiles और maximum देता है। Minimum और maximum को अपनी limits से मिलाइए, क्योंकि अच्छा mean fail batch को छिपा सकता है।",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🔍",
+   "title": "Calculate करने से पहले देखिए",
+   "learn": [
+    "head() और tail() से पहली और आखिरी rows कैसे देखें",
+    "shape, columns और dtypes से table का size, column के नाम और column के types कैसे पढ़ें",
+    "info() और describe() पूरी table को एक screen पर कैसे summarise करते हैं, और उनके numbers क्या बताते हैं"
+   ],
+   "label": "BP101T · Lesson 4.3",
+   "learnT": "इस video में"
+  },
+  "lanim": {
+   "title": "Five questions to ask a new table",
+   "actors": [
+    {
+     "id": "file",
+     "type": "card",
+     "title": "qc_batches.csv",
+     "icon": "🧪",
+     "color": "slate",
+     "mono": true,
+     "lines": [
+      "batch,drug,assay,dissolution,hardness",
+      "B101,Paracetamol,99.2,92,6.1",
+      "B102,Paracetamol,94.1,88,5.8",
+      "B106,Amoxicillin,98.7,,5.5",
+      "B108,Amoxicillin,102.2,91,"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 380,
+      "h": 170
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 150
+     }
+    },
+    {
+     "id": "q1",
+     "type": "pill",
+     "text": "head() · what does it look like?",
+     "color": "indigo",
+     "desktop": {
+      "x": 450,
+      "y": 24,
+      "w": 310,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 172,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "q2",
+     "type": "pill",
+     "text": "shape · how big is it?",
+     "color": "indigo",
+     "desktop": {
+      "x": 450,
+      "y": 64,
+      "w": 310,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 208,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "q3",
+     "type": "pill",
+     "text": "dtypes · numbers or text?",
+     "color": "amber",
+     "desktop": {
+      "x": 450,
+      "y": 104,
+      "w": 310,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 244,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "q4",
+     "type": "pill",
+     "text": "describe() · inside the limits?",
+     "color": "emerald",
+     "desktop": {
+      "x": 450,
+      "y": 144,
+      "w": 310,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 280,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "q5",
+     "type": "pill",
+     "text": "isna().sum() · what is missing?",
+     "color": "rose",
+     "desktop": {
+      "x": 450,
+      "y": 184,
+      "w": 310,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 316,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 234,
+      "w": 720,
+      "h": 206
+     },
+     "mobile": {
+      "x": 16,
+      "y": 356,
+      "w": 328,
+      "h": 232
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "file"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "scanLines",
+       "target": "file"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "q1"
+      },
+      {
+       "do": "pulse",
+       "target": "q1"
+      },
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "q2"
+      },
+      {
+       "do": "pulse",
+       "target": "q2"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "shape: (8, 5)"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "q3"
+      },
+      {
+       "do": "pulse",
+       "target": "q3"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "dissolution    float64"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "q4"
+      },
+      {
+       "do": "pulse",
+       "target": "q4"
+      },
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 2
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "assay  mean 99.71  min 94.10"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "q5"
+      },
+      {
+       "do": "pulse",
+       "target": "q5"
+      },
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 3
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "missing: dissolution 1, hardness 1"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Size, नाम और types: shape, columns, dtypes",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "import pandas as pd\nqc = pd.DataFrame({\n    \"batch\": [\"B1\", \"B2\", \"B3\", \"B4\"],\n    \"assay\": [99.2, 94.1, 101.5, None],\n})\nprint(qc.shape)\nprint(qc[\"assay\"].dtype)",
+   "output": "(4, 2)\nfloat64",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "Numbers एक नज़र में: describe()",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "import pandas as pd\nassay = pd.Series([99.2, 94.1, 101.5, 98.0])\nprint(assay.describe().round(1))",
+   "output": "count      4.0\nmean      98.2\nstd        3.1\nmin       94.1\n25%       97.0\n50%       98.6\n75%       99.8\nmax      101.5\ndtype: float64",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "Text columns और gaps: value_counts() और isna()",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "import pandas as pd\nassay = pd.Series([99.2, 94.1, None, 98.0])\nprint(assay.isna().sum())",
+   "output": "1",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "inspect_qc.py",
+   "code": "import pandas as pd\n\n# The QC lab's results for eight batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,102.2,91,\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\nprint(\"Rows, columns:\", qc.shape)\nprint(qc.head(3))\nprint(qc[\"drug\"].value_counts())\nprint(qc.isna().sum())\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {
+      "pd": "<the pandas library>"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {
+      "data": "the file's text, 9 lines"
+     },
+     "output": null
+    },
+    {
+     "line": 14,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 17,
+     "vars": {
+      "qc": "a DataFrame, 8 rows x 5 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 18,
+     "vars": {},
+     "output": "Rows, columns: (8, 5)"
+    },
+    {
+     "line": 19,
+     "vars": {},
+     "output": "  batch         drug  assay  dissolution  hardness\n0  B101  Paracetamol   99.2         92.0       6.1\n1  B102  Paracetamol   94.1         88.0       5.8\n2  B103    Metformin  101.5         76.0       7.4"
+    },
+    {
+     "line": 20,
+     "vars": {},
+     "output": "drug\nParacetamol    3\nMetformin      3\nAmoxicillin    2\nName: count, dtype: int64"
+    },
+    {
+     "line": 21,
+     "vars": {},
+     "output": "batch          0\ndrug           0\nassay          0\ndissolution    1\nhardness       1\ndtype: int64"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "shape को method की तरह call करना",
+   "code": "import pandas as pd\n\nqc = pd.DataFrame({\"assay\": [99.2, 94.1, 101.5]})\nprint(qc.shape())",
+   "errorLine": 4,
+   "output": "TypeError: 'tuple' object is not callable"
+  },
+  "e2": {
+   "title": "describe() के brackets भूल जाना",
+   "code": "import pandas as pd\n\nqc = pd.DataFrame({\"assay\": [99.2, 94.1, 101.5]})\nprint(qc.describe[\"assay\"])",
+   "errorLine": 4,
+   "output": "TypeError: 'method' object is not subscriptable"
+  },
+  "lrecap": {
+   "items": [
+    "कुछ भी calculate करने से पहले table inspect कीजिए: problems data में छिपती हैं, code में नहीं।",
+    "head() और tail() पहली और आखिरी rows दिखाते हैं; shape, columns और dtypes size, नाम और types देते हैं (object मतलब text)।",
+    "info() हर column का non-null count और type दिखाता है; rows से कम non-null मतलब missing values।",
+    "describe() count, mean, std, min, quartiles और max देता है; min और max को अपनी limits से मिलाइए, क्योंकि अच्छा mean fail batch को छिपा सकता है।"
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

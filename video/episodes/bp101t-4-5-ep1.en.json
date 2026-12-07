@@ -1,0 +1,559 @@
+{
+ "course": "bp101t",
+ "lesson": "4-5",
+ "episode": 1,
+ "lang": "en",
+ "engine": "sarvam",
+ "speaker": "ritu_en_edtech",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "Which batches can we release? Out of hundreds of rows, you need only the ones that pass.",
+   "tts": "Which batches can we release? Out of hundreds of rows, you need only the ones that pass.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "Today: filtering a DataFrame with conditions, combining them, and setting values with loc.",
+   "tts": "Today: filtering a DataFrame with conditions, combining them, and setting values with loc.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-mask-01",
+   "scene": "lanim",
+   "say": "Here is the assay column. The specification says ninety five to a hundred and five. Which batches meet it?",
+   "tts": "Here is the assay column. The specification says ninety five to a hundred and five. Which batches meet it?",
+   "reuse": true
+  },
+  {
+   "id": "../anim-mask-02",
+   "scene": "lanim",
+   "say": "between checks every value at once and gives back a True or False for each batch. That column of answers is the mask.",
+   "tts": "between checks every value at once and gives back a True or False for each batch. That column of answers is the mask.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-mask-03",
+   "scene": "lanim",
+   "say": "Tilde turns the mask around, so now True marks the batches outside the limits: B one oh two and B one oh eight.",
+   "tts": "Tilde turns the mask around, so now True marks the batches outside the limits: B one oh two and B one oh eight.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-mask-04",
+   "scene": "lanim",
+   "say": "Put the mask inside the brackets, and only the True rows come through. The table is filtered.",
+   "tts": "Put the mask inside the brackets, and only the True rows come through. The table is filtered.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-mask-05",
+   "scene": "lanim",
+   "say": "And with loc, the same mask chooses which rows to change: those two batches are marked Hold, and the rest stay Release.",
+   "tts": "And with loc, the same mask chooses which rows to change: those two batches are marked Hold, and the rest stay Release.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-mask-06",
+   "scene": "lanim",
+   "say": "Condition, mask, filter. No loop, no if, and the same three steps work on ten batches or ten thousand.",
+   "tts": "Condition, mask, filter. No loop, no if, and the same three steps work on ten batches or ten thousand.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "A condition on a column gives True or False for every row. Put it inside square brackets, and only the True rows are kept: batch B2, at ninety-four point one.",
+   "tts": "A condition on a column gives True or False for every row. Put it inside square brackets, and only the True rows are kept: batch B2, at ninety-four point one.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "Two conditions are joined with an ampersand, and each one needs its own round brackets. Only B1 is inside ninety-five to a hundred and five; B3, at a hundred and six, is too high.",
+   "tts": "Two conditions are joined with an ampersand, and each one needs its own round brackets. Only B1 is inside ninety-five to a hundred and five; B3, at a hundred and six, is too high.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "loc picks rows and a column together, so you can set values. Every batch starts as Release, and the low one is changed to Hold.",
+   "tts": "loc picks rows and a column together, so you can set values. Every batch starts as Release, and the low one is changed to Hold.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "This program applies the specification to every batch at once and decides which can be released.",
+   "tts": "This program applies the specification to every batch at once and decides which can be released.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "The cleaned QC results: ten batches, with assay, dissolution and hardness. Lines sixteen to nineteen save them and read them into q c.",
+   "tts": "The cleaned QC results: ten batches, with assay, dissolution and hardness. Lines sixteen to nineteen save them and read them into q c.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "The whole specification in one line. Assay between ninety five and a hundred and five, and, with the ampersand, dissolution at least eighty. in spec is True for each batch that meets both.",
+   "tts": "The whole specification in one line. Assay between ninety five and a hundred and five, and, with the ampersand, dissolution at least eighty. in spec is True for each batch that meets both.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "A new status column, set to Release for every batch to begin with.",
+   "tts": "A new status column, set to Release for every batch to begin with.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "Tilde turns the mask around. loc picks the batches not in spec and sets their status to Hold.",
+   "tts": "Tilde turns the mask around. loc picks the batches not in spec and sets their status to Hold.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "loc again, this time to show the held batches with just the three columns that explain them. B one oh two and B one oh eight fail assay; B one oh three and B one oh six fail dissolution.",
+   "tts": "loc again, this time to show the held batches with just the three columns that explain them. B one oh two and B one oh eight fail assay; B one oh three and B one oh six fail dissolution.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "value counts on the status column: six to release, four on hold.",
+   "tts": "value counts on the status column: six to release, four on hold.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "Two conditions joined by the ampersand, each in its own brackets: Paracetamol, and released.",
+   "tts": "Two conditions joined by the ampersand, each in its own brackets: Paracetamol, and released.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "Three Paracetamol batches can go out: B one oh one, B one oh five and B one oh nine.",
+   "tts": "Three Paracetamol batches can go out: B one oh one, B one oh five and B one oh nine.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "pandas conditions are joined with the ampersand, not with the word and. Use and, and you get a ValueError: the truth value of a Series is ambiguous.",
+   "tts": "pandas conditions are joined with the ampersand, not with the word and. Use and, and you get a ValueError: the truth value of a Series is ambiguous.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "And to pick several columns, put their names in a list, inside double square brackets. Single brackets give a KeyError.",
+   "tts": "And to pick several columns, put their names in a list, inside double square brackets. Single brackets give a KeyError.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "A batch has an assay of exactly one hundred and five. Is between ninety-five and one hundred and five True for it?",
+   "tts": "A batch has an assay of exactly one hundred and five. Is between ninety-five and one hundred and five True for it?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "The answer is C: Yes, between includes both ends. By default it includes both ends, as a pharmacopoeial range does.",
+   "tts": "The answer is C: Yes, between includes both ends. By default it includes both ends, as a pharmacopoeial range does.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "Let's recap.",
+   "tts": "Let's recap.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "One column name in square brackets selects one column, a Series. A list of names in double brackets selects several, a DataFrame.",
+   "tts": "One column name in square brackets selects one column, a Series. A list of names in double brackets selects several, a DataFrame.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "A condition such as assay less than ninety-five makes a mask: True or False for every row. Summing the mask counts the Trues.",
+   "tts": "A condition such as assay less than ninety-five makes a mask: True or False for every row. Summing the mask counts the Trues.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "Putting the mask in square brackets filters the table. It keeps only the True rows, with their labels, and leaves the original unchanged.",
+   "tts": "Putting the mask in square brackets filters the table. It keeps only the True rows, with their labels, and leaves the original unchanged.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "Combine masks with and, or and not, each condition in its own brackets. between tests a range, ends included, and isin tests a list.",
+   "tts": "Combine masks with and, or and not, each condition in its own brackets. between tests a range, ends included, and isin tests a list.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🎯",
+   "title": "Which batches can we release?",
+   "learn": [
+    "How to select one column, or several, with [\"name\"] and [[\"a\", \"b\"]]",
+    "How a condition like qc[\"assay\"] < 95 becomes a column of True and False, called a mask, and how a mask filters rows",
+    "How to combine conditions with & (and), | (or) and ~ (not), and use between() and isin()"
+   ],
+   "label": "BP101T · Lesson 4.5",
+   "learnT": "In this video"
+  },
+  "lanim": {
+   "title": "A mask lets the right rows through",
+   "actors": [
+    {
+     "id": "col",
+     "type": "card",
+     "title": "qc[\"assay\"]",
+     "icon": "📊",
+     "color": "slate",
+     "mono": true,
+     "lines": [
+      "B101    99.2",
+      "B102    94.1",
+      "B103   101.5",
+      "B108   106.2",
+      "B110    96.4"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 300,
+      "h": 186
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 168
+     }
+    },
+    {
+     "id": "m1",
+     "type": "pill",
+     "text": "between(95, 105) → True / False",
+     "color": "indigo",
+     "desktop": {
+      "x": 380,
+      "y": 36,
+      "w": 380,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 192,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "m2",
+     "type": "pill",
+     "text": "~ok → the batches outside",
+     "color": "amber",
+     "desktop": {
+      "x": 380,
+      "y": 84,
+      "w": 380,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 228,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "m3",
+     "type": "pill",
+     "text": "qc[~ok] → keep only those rows",
+     "color": "rose",
+     "desktop": {
+      "x": 380,
+      "y": 132,
+      "w": 380,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 264,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "m4",
+     "type": "pill",
+     "text": "qc.loc[~ok, \"status\"] = \"Hold\"",
+     "color": "emerald",
+     "desktop": {
+      "x": 380,
+      "y": 180,
+      "w": 380,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 300,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 240,
+      "w": 720,
+      "h": 200
+     },
+     "mobile": {
+      "x": 16,
+      "y": 344,
+      "w": 328,
+      "h": 244
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "col"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "scanLines",
+       "target": "col"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "m1"
+      },
+      {
+       "do": "pulse",
+       "target": "m1"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "ok:  True False True False True"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "m2"
+      },
+      {
+       "do": "pulse",
+       "target": "m2"
+      },
+      {
+       "do": "highlightLine",
+       "target": "col",
+       "line": 1
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "~ok: False True False True False"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "m3"
+      },
+      {
+       "do": "pulse",
+       "target": "m3"
+      },
+      {
+       "do": "highlightLine",
+       "target": "col",
+       "line": 3
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "qc[~ok]: B102 94.1, B108 106.2"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "m4"
+      },
+      {
+       "do": "pulse",
+       "target": "m4"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "status: B102 Hold, B108 Hold"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "10 batches checked in one line"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Keep the rows where it is True",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "import pandas as pd\nqc = pd.DataFrame({\n    \"batch\": [\"B1\", \"B2\", \"B3\"],\n    \"assay\": [99.2, 94.1, 101.5],\n})\nlow = qc[\"assay\"] < 95\nprint(qc[low])",
+   "output": "  batch  assay\n1    B2   94.1",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "Two conditions: & and |",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "import pandas as pd\nqc = pd.DataFrame({\n    \"batch\": [\"B1\", \"B2\", \"B3\"],\n    \"assay\": [99.2, 94.1, 106.0],\n})\nok = (qc[\"assay\"] >= 95) & (qc[\"assay\"] <= 105)\nprint(qc[ok][\"batch\"].tolist())",
+   "output": "['B1']",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": ".loc: rows and columns together, and setting values",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "import pandas as pd\nqc = pd.DataFrame({\n    \"batch\": [\"B1\", \"B2\", \"B3\"],\n    \"assay\": [99.2, 94.1, 101.5],\n})\nqc[\"status\"] = \"Release\"\nqc.loc[qc[\"assay\"] < 95, \"status\"] = \"Hold\"\nprint(qc)",
+   "output": "  batch  assay   status\n0    B1   99.2  Release\n1    B2   94.1     Hold\n2    B3  101.5  Release",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "release_check.py",
+   "code": "import pandas as pd\n\n# Cleaned QC results for ten batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,79,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,106.2,91,6.0\nB109,Paracetamol,100.9,87,6.4\nB110,Amoxicillin,96.4,84,5.9\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\nin_spec = qc[\"assay\"].between(95, 105) & (qc[\"dissolution\"] >= 80)\nqc[\"status\"] = \"Release\"\nqc.loc[~in_spec, \"status\"] = \"Hold\"\nprint(qc.loc[~in_spec, [\"batch\", \"assay\", \"dissolution\"]])\nprint(qc[\"status\"].value_counts())\npara = qc[(qc[\"drug\"] == \"Paracetamol\") & (qc[\"status\"] == \"Release\")]\nprint(\"Paracetamol to release:\", list(para[\"batch\"]))\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {
+      "data": "the file's text, 11 lines",
+      "qc": "a DataFrame, 10 rows x 5 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 20,
+     "vars": {
+      "in_spec": "a mask: 6 True, 4 False"
+     },
+     "output": null
+    },
+    {
+     "line": 21,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 22,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 23,
+     "vars": {},
+     "output": "  batch  assay  dissolution\n1  B102   94.1           88\n2  B103  101.5           76\n5  B106   98.7           79\n7  B108  106.2           91"
+    },
+    {
+     "line": 24,
+     "vars": {},
+     "output": "status\nRelease    6\nHold       4\nName: count, dtype: int64"
+    },
+    {
+     "line": 25,
+     "vars": {
+      "para": "a DataFrame, 3 rows x 6 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 26,
+     "vars": {},
+     "output": "Paracetamol to release: ['B101', 'B105', 'B109']"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "Using and instead of &",
+   "code": "import pandas as pd\n\nqc = pd.DataFrame({\"assay\": [99.2, 94.1, 106.2], \"dissolution\": [92, 88, 76]})\nprint(qc[(qc[\"assay\"] >= 95) and (qc[\"dissolution\"] >= 80)])",
+   "errorLine": 4,
+   "output": "ValueError: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all()."
+  },
+  "e2": {
+   "title": "Two column names in single brackets",
+   "code": "import pandas as pd\n\nqc = pd.DataFrame({\"batch\": [\"B101\", \"B102\"], \"assay\": [99.2, 94.1]})\nprint(qc[\"batch\", \"assay\"])",
+   "errorLine": 4,
+   "output": "KeyError: ('batch', 'assay')"
+  },
+  "lrecap": {
+   "items": [
+    "df[\"a\"] selects one column (a Series); df[[\"a\", \"b\"]] selects several (a DataFrame).",
+    "A condition such as df[\"assay\"] < 95 makes a mask: True or False for every row. mask.sum() counts the Trues.",
+    "df[mask] filters: it keeps only the True rows, with their labels, and leaves df unchanged.",
+    "Combine masks with &, | and ~, each condition in brackets; between(low, high) tests a range, ends included, and isin([...]) tests a list."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

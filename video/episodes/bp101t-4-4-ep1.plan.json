@@ -1,0 +1,139 @@
+{
+ "order": [
+  "lhook",
+  "sting",
+  "lanim",
+  "c1",
+  "c2",
+  "c3",
+  "lwalk",
+  "e1",
+  "e2",
+  "quiz",
+  "lrecap",
+  "end"
+ ],
+ "hold": {
+  "lhook": 1.2,
+  "sting": 2.8,
+  "lanim": 1.2,
+  "c1": 1.8,
+  "c2": 1.8,
+  "c3": 1.8,
+  "lwalk": 1.4,
+  "e1": 1.4,
+  "e2": 1.4,
+  "quiz": 1.4,
+  "lrecap": 1.4,
+  "end": 6
+ },
+ "chapters": {
+  "en": {
+   "lhook": "Intro",
+   "lanim": "Four problems, four lines",
+   "c1": "Duplicates: duplicated() and drop_duplicates()",
+   "c2": "Tidy the text: .str.strip() and .str.title()",
+   "c3": "Words in a number column: pd.to_numeric()",
+   "lwalk": "Walkthrough",
+   "e1": "Common errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practise"
+  },
+  "hi": {
+   "lhook": "Intro",
+   "lanim": "मुख्य बात",
+   "c1": "Duplicates: duplicated() और drop_duplicates()",
+   "c2": "Text साफ़ कीजिए: .str.strip() और .str.title()",
+   "c3": "Number column में शब्द: pd.to_numeric()",
+   "lwalk": "Walkthrough",
+   "e1": "आम errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  },
+  "kn": {
+   "lhook": "Intro",
+   "lanim": "ಮುಖ್ಯ ವಿಷಯ",
+   "c1": "Duplicates: duplicated() ಮತ್ತು drop_duplicates()",
+   "c2": "Text ಸ್ವಚ್ಛ ಮಾಡಿ: .str.strip() ಮತ್ತು .str.title()",
+   "c3": "Number column ನಲ್ಲಿ ಪದಗಳು: pd.to_numeric()",
+   "lwalk": "Walkthrough",
+   "e1": "ಸಾಮಾನ್ಯ errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  }
+ },
+ "title": {
+  "en": "Cleaning data and missing values",
+  "hi": "Data की सफ़ाई और missing values",
+  "kn": "Data ಸ್ವಚ್ಛಗೊಳಿಸುವುದು ಮತ್ತು missing values"
+ },
+ "quiz": {
+  "en": {
+   "q": "B107's hardness was never measured. In the batch record, what should you do?",
+   "options": [
+    "Leave it missing and have the batch tested",
+    "Fill it with the median",
+    "Delete B107 from the record"
+   ],
+   "answer": 0
+  },
+  "hi": {
+   "q": "B107 का hardness कभी मापा नहीं गया। Batch record में आपको क्या करना चाहिए?",
+   "options": [
+    "Leave it missing and have the batch tested",
+    "Fill it with the median",
+    "Delete B107 from the record"
+   ],
+   "answer": 0
+  },
+  "kn": {
+   "q": "B107 ನ hardness ಎಂದೂ ಅಳೆದಿಲ್ಲ. Batch record ನಲ್ಲಿ ನೀವು ಏನು ಮಾಡಬೇಕು?",
+   "options": [
+    "Leave it missing and have the batch tested",
+    "Fill it with the median",
+    "Delete B107 from the record"
+   ],
+   "answer": 0
+  }
+ },
+ "recap": {
+  "en": [
+   "Cleaning fixes a table's problems in code, so every change is recorded and can be repeated on the next file.",
+   "duplicated().sum() counts repeated rows and drop_duplicates() removes them; tidy the text first so copies match.",
+   ".str.strip().str.title() gives every value in a text column one spelling; check with list(column.unique()).",
+   "pd.to_numeric(column, errors=\"coerce\") turns a text column into numbers, and every word into NaN — so look at the words first."
+  ],
+  "hi": [
+   "Cleaning table की problems को code में ठीक करता है, ताकि हर बदलाव record रहे और अगली file पर दोहराया जा सके।",
+   "duplicated().sum() दोहराई rows गिनता है और drop_duplicates() उन्हें हटाता है; पहले text साफ़ कीजिए ताकि copies match करें।",
+   ".str.strip().str.title() text column की हर value को एक spelling देता है; list(column.unique()) से check कीजिए।",
+   "pd.to_numeric(column, errors=\"coerce\") text column को numbers में बदलता है, और हर शब्द को NaN में — इसलिए पहले शब्द देखिए।"
+  ],
+  "kn": [
+   "Cleaning table ನ problems ಅನ್ನು code ನಲ್ಲಿ ಸರಿಪಡಿಸುತ್ತೆ, ಪ್ರತಿ ಬದಲಾವಣೆ record ಆಗಿ ಉಳಿದು ಮುಂದಿನ file ಮೇಲೆ ಪುನರಾವರ್ತಿಸಬಹುದು.",
+   "duplicated().sum() ಪುನರಾವರ್ತಿತ rows ಎಣಿಸುತ್ತೆ ಮತ್ತು drop_duplicates() ಅವನ್ನು ತೆಗೆಯುತ್ತೆ; copies match ಆಗಲಿ ಅಂತ ಮೊದಲು text ಸ್ವಚ್ಛ ಮಾಡಿ.",
+   ".str.strip().str.title() text column ನ ಪ್ರತಿ value ಗೆ ಒಂದೇ spelling ಕೊಡುತ್ತೆ; list(column.unique()) ಇಂದ check ಮಾಡಿ.",
+   "pd.to_numeric(column, errors=\"coerce\") text column ಅನ್ನು numbers ಆಗಿ, ಮತ್ತು ಪ್ರತಿ ಪದವನ್ನು NaN ಆಗಿ ಬದಲಿಸುತ್ತೆ — ಹಾಗಾಗಿ ಮೊದಲು ಪದಗಳನ್ನು ನೋಡಿ."
+  ]
+ },
+ "next": {
+  "en": {
+   "label": "Next: Lesson 4.5",
+   "title": "Filtering and selecting data",
+   "desc": "Practise this lesson with instant feedback, in your language."
+  },
+  "hi": {
+   "label": "आगे: Lesson 4.5",
+   "title": "Data filter और select करना",
+   "desc": "इस lesson की practice कीजिए, तुरंत feedback के साथ, अपनी भाषा में।"
+  },
+  "kn": {
+   "label": "ಮುಂದೆ: Lesson 4.5",
+   "title": "Data filter ಮತ್ತು select ಮಾಡುವುದು",
+   "desc": "ಈ lesson ಅನ್ನು ತಕ್ಷಣದ feedback ಜೊತೆ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ practice ಮಾಡಿ."
+  }
+ }
+}

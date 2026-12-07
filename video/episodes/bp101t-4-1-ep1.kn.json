@@ -1,0 +1,594 @@
+{
+ "course": "bp101t",
+ "lesson": "4-1",
+ "episode": 1,
+ "lang": "kn",
+ "engine": "sarvam",
+ "speaker": "chaitra_kn_conversation",
+ "voiceName": "Chaitra",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "Stock register ಪ್ರತಿ ಔಷಧವನ್ನು ಹೆಸರಿಂದ ಬರೆಯುತ್ತೆ. ಸಾಮಾನ್ಯ list ಗೆ positions ಮಾತ್ರ ಗೊತ್ತು; pandas Series ಗೆ ಪ್ರತಿ value ನ ಹೆಸರು ಗೊತ್ತು.",
+   "tts": "Stock register ಪ್ರತಿ ಔಷಧವನ್ನು ಹೆಸರಿಂದ ಬರೆಯುತ್ತೆ. ಸಾಮಾನ್ಯ list ಗೆ positions ಮಾತ್ರ ಗೊತ್ತು; pandas Series ಗೆ ಪ್ರತಿ value ನ ಹೆಸರು ಗೊತ್ತು.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "ಇವತ್ತು: pandas Series ಮತ್ತು DataFrames, ಈ unit ಪೂರ್ತಿ ಇವುಗಳ ಮೇಲೆ ನಿಂತಿದೆ.",
+   "tts": "ಇವತ್ತು: pandas Series ಮತ್ತು DataFrames, ಈ unit ಪೂರ್ತಿ ಇವುಗಳ ಮೇಲೆ ನಿಂತಿದೆ.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-table-01",
+   "scene": "lanim",
+   "say": "Unit ಮೂರರಲ್ಲಿ ನಾಲ್ಕು stock counts ಒಂದು list ನಲ್ಲಿ ಇದ್ದವು. Numbers ಇವೆ, ಆದರೆ ಪ್ರತಿ number ಯಾವ medicine ದು ಅಂತ list ನಲ್ಲಿ ಎಲ್ಲೂ ಇಲ್ಲ.",
+   "tts": "Unit ಮೂರರಲ್ಲಿ ನಾಲ್ಕು stock counts ಒಂದು list ನಲ್ಲಿ ಇದ್ದವು. Numbers ಇವೆ, ಆದರೆ ಪ್ರತಿ number ಯಾವ medicine ದು ಅಂತ list ನಲ್ಲಿ ಎಲ್ಲೂ ಇಲ್ಲ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-table-02",
+   "scene": "lanim",
+   "say": "pandas ಪ್ರತಿ value ಗೂ ಒಂದು label ಸೇರಿಸುತ್ತೆ. ಎಲ್ಲಾ labels ಸೇರಿ index.",
+   "tts": "pandas ಪ್ರತಿ value ಗೂ ಒಂದು label ಸೇರಿಸುತ್ತೆ. ಎಲ್ಲಾ labels ಸೇರಿ index.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-table-03",
+   "scene": "lanim",
+   "say": "ಈಗ ಇದು Series: ಒಂದು column, ಪ್ರತಿ number ತನ್ನ medicine ಹೆಸರನ್ನು ಹೊತ್ತಿದೆ. Metformin ಸೊನ್ನೆ, ಅಂದರೆ ಆ shelf ಖಾಲಿ.",
+   "tts": "ಈಗ ಇದು Series: ಒಂದು column, ಪ್ರತಿ number ತನ್ನ medicine ಹೆಸರನ್ನು ಹೊತ್ತಿದೆ. Metformin ಸೊನ್ನೆ, ಅಂದರೆ ಆ shelf ಖಾಲಿ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-table-04",
+   "scene": "lanim",
+   "say": "Price ಎರಡನೇ Series, ಅದೇ ನಾಲ್ಕು labels ಜೊತೆ.",
+   "tts": "Price ಎರಡನೇ Series, ಅದೇ ನಾಲ್ಕು labels ಜೊತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-table-05",
+   "scene": "lanim",
+   "say": "ಎರಡು Series ಅನ್ನು label ಗೆ label ಹೊಂದಿಸಿ ಪಕ್ಕ ಪಕ್ಕ ಇಡಿ, ನಿಮ್ಮ ಬಳಿ DataFrame: ಇಡೀ register ಒಂದು table ಆಗಿ.",
+   "tts": "ಎರಡು Series ಅನ್ನು label ಗೆ label ಹೊಂದಿಸಿ ಪಕ್ಕ ಪಕ್ಕ ಇಡಿ, ನಿಮ್ಮ ಬಳಿ DataFrame: ಇಡೀ register ಒಂದು table ಆಗಿ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-table-06",
+   "scene": "lanim",
+   "say": "ನಾಲ್ಕು rows, ಎರಡು columns. ಈಗ ಒಂದು object ಇಡೀ register ಹಿಡಿದಿದೆ, ಈ unit ನ ಪ್ರತಿ ಪ್ರಶ್ನೆಯನ್ನೂ ಅದಕ್ಕೇ ಕೇಳಲಾಗುತ್ತೆ.",
+   "tts": "ನಾಲ್ಕು rows, ಎರಡು columns. ಈಗ ಒಂದು object ಇಡೀ register ಹಿಡಿದಿದೆ, ಈ unit ನ ಪ್ರತಿ ಪ್ರಶ್ನೆಯನ್ನೂ ಅದಕ್ಕೇ ಕೇಳಲಾಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "Series ಅಂದರೆ values ನ ಒಂದು column, ಪ್ರತಿ value ಗೆ ಒಂದು label. print ಪ್ರತಿ ಔಷಧದ ಹೆಸರನ್ನು ಅದರ stock ಜೊತೆ ತೋರಿಸುತ್ತೆ, ಕೊನೆಯಲ್ಲಿ type.",
+   "tts": "Series ಅಂದರೆ values ನ ಒಂದು column, ಪ್ರತಿ value ಗೆ ಒಂದು label. print ಪ್ರತಿ ಔಷಧದ ಹೆಸರನ್ನು ಅದರ stock ಜೊತೆ ತೋರಿಸುತ್ತೆ, ಕೊನೆಯಲ್ಲಿ type.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "Index ಇಂದ ಹೆಸರಿನಿಂದ ಕೇಳಬಹುದು, position ಇಂದ ಅಲ್ಲ. Metformin ಕೇಳಿದರೆ ನಲವತ್ತೈದು ಸಿಗುತ್ತೆ.",
+   "tts": "Index ಇಂದ ಹೆಸರಿನಿಂದ ಕೇಳಬಹುದು, position ಇಂದ ಅಲ್ಲ. Metformin ಕೇಳಿದರೆ ನಲವತ್ತೈದು ಸಿಗುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "DataFrame ಒಂದು table: ಹಲವು columns, ಒಂದೇ index. shape ಎರಡು rows ಮತ್ತು ಎರಡು columns ಕೊಡುತ್ತೆ, price column ನ ಮೊತ್ತ ಐವತ್ತೈದು.",
+   "tts": "DataFrame ಒಂದು table: ಹಲವು columns, ಒಂದೇ index. shape ಎರಡು rows ಮತ್ತು ಎರಡು columns ಕೊಡುತ್ತೆ, price column ನ ಮೊತ್ತ ಐವತ್ತೈದು.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "ಈ program ಒಂದು pharmacy ಯ stock register ಕಟ್ಟುತ್ತೆ: ಮೊದಲು ಒಂದು column ಅನ್ನು Series ಆಗಿ, ನಂತರ ಇಡೀ table ಅನ್ನು DataFrame ಆಗಿ.",
+   "tts": "ಈ program ಒಂದು pharmacy ಯ stock register ಕಟ್ಟುತ್ತೆ: ಮೊದಲು ಒಂದು column ಅನ್ನು Series ಆಗಿ, ನಂತರ ಇಡೀ table ಅನ್ನು DataFrame ಆಗಿ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "pandas tables ಗಾಗಿ library. ಎಲ್ಲರೂ ಅದನ್ನು pd ಅನ್ನುವ ಹೆಸರಿನಲ್ಲಿ import ಮಾಡುತ್ತಾರೆ, ಹಾಗಾಗಿ ನೀವು ಓದುವ ಬಹುತೇಕ ಪ್ರತಿ pandas program ಈ line ಇಂದಲೇ ಶುರು.",
+   "tts": "pandas tables ಗಾಗಿ library. ಎಲ್ಲರೂ ಅದನ್ನು pd ಅನ್ನುವ ಹೆಸರಿನಲ್ಲಿ import ಮಾಡುತ್ತಾರೆ, ಹಾಗಾಗಿ ನೀವು ಓದುವ ಬಹುತೇಕ ಪ್ರತಿ pandas program ಈ line ಇಂದಲೇ ಶುರು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "pd dot Series values ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ, index ಪ್ರತಿ value ಗೆ ಒಂದು label. ನಾಲ್ಕು stock counts, ನಾಲ್ಕು medicines ಹೆಸರುಗಳು.",
+   "tts": "pd dot Series values ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ, index ಪ್ರತಿ value ಗೆ ಒಂದು label. ನಾಲ್ಕು stock counts, ನಾಲ್ಕು medicines ಹೆಸರುಗಳು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "Series print ಮಾಡಿದಾಗ labels ಎಡಕ್ಕೆ, values ಬಲಕ್ಕೆ ಕಾಣುತ್ತವೆ. ಕೊನೆಯ line column ನಲ್ಲಿ ಪೂರ್ಣ ಸಂಖ್ಯೆಗಳಿವೆ ಅಂತ ಹೇಳುತ್ತೆ.",
+   "tts": "Series print ಮಾಡಿದಾಗ labels ಎಡಕ್ಕೆ, values ಬಲಕ್ಕೆ ಕಾಣುತ್ತವೆ. ಕೊನೆಯ line column ನಲ್ಲಿ ಪೂರ್ಣ ಸಂಖ್ಯೆಗಳಿವೆ ಅಂತ ಹೇಳುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "ಈಗ ಹೆಸರಿನಿಂದ ಕೇಳಿ. Metformin ನ stock ಸೊನ್ನೆ, ಅಂದರೆ ಆ shelf ಖಾಲಿ.",
+   "tts": "ಈಗ ಹೆಸರಿನಿಂದ ಕೇಳಿ. Metformin ನ stock ಸೊನ್ನೆ, ಅಂದರೆ ಆ shelf ಖಾಲಿ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "pd dot DataFrame ಒಂದು dictionary ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ: ಪ್ರತಿ key column ಹೆಸರಾಗುತ್ತೆ. Stock column ಮೊದಲೇ medicines ಹೆಸರುಗಳನ್ನು ಹೊತ್ತಿದೆ, ಹಾಗಾಗಿ table index ಅನ್ನು ಅಲ್ಲಿಂದಲೇ ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ.",
+   "tts": "pd dot DataFrame ಒಂದು dictionary ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ: ಪ್ರತಿ key column ಹೆಸರಾಗುತ್ತೆ. Stock column ಮೊದಲೇ medicines ಹೆಸರುಗಳನ್ನು ಹೊತ್ತಿದೆ, ಹಾಗಾಗಿ table index ಅನ್ನು ಅಲ್ಲಿಂದಲೇ ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "Print ಮಾಡಿದರೆ ಇದೇ register: ಪ್ರತಿ medicine ಗೆ ಒಂದು row, ಅದರ ಬಗ್ಗೆ ಗೊತ್ತಿರುವ ಪ್ರತಿ ವಿಷಯಕ್ಕೆ ಒಂದು column.",
+   "tts": "Print ಮಾಡಿದರೆ ಇದೇ register: ಪ್ರತಿ medicine ಗೆ ಒಂದು row, ಅದರ ಬಗ್ಗೆ ಗೊತ್ತಿರುವ ಪ್ರತಿ ವಿಷಯಕ್ಕೆ ಒಂದು column.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "shape ನಲ್ಲಿ ಮೊದಲು rows, ನಂತರ columns: ನಾಲ್ಕು medicines, ಎರಡು columns.",
+   "tts": "shape ನಲ್ಲಿ ಮೊದಲು rows, ನಂತರ columns: ನಾಲ್ಕು medicines, ಎರಡು columns.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "ಮತ್ತು columns ಅವುಗಳ ಹೆಸರು ಕೊಡುತ್ತೆ. ಕೆಲವೇ lines, ಇಡೀ register ನೀವು ಪ್ರಶ್ನೆ ಕೇಳಬಹುದಾದ ಒಂದು object.",
+   "tts": "ಮತ್ತು columns ಅವುಗಳ ಹೆಸರು ಕೊಡುತ್ತೆ. ಕೆಲವೇ lines, ಇಡೀ register ನೀವು ಪ್ರಶ್ನೆ ಕೇಳಬಹುದಾದ ಒಂದು object.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "Index ನಲ್ಲಿ ಇಲ್ಲದ label ಕೇಳಿದರೆ, ಒಂದು ಅಕ್ಷರ ತಪ್ಪಿದರೂ, pandas KeyError ಕೊಡುತ್ತೆ.",
+   "tts": "Index ನಲ್ಲಿ ಇಲ್ಲದ label ಕೇಳಿದರೆ, ಒಂದು ಅಕ್ಷರ ತಪ್ಪಿದರೂ, pandas KeyError ಕೊಡುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "ಮತ್ತು ಹೊಸ DataFrame ನ ಪ್ರತಿ column ಒಂದೇ length ಇರಬೇಕು. ಇಲ್ಲದಿದ್ದರೆ ValueError ಬರುತ್ತೆ.",
+   "tts": "ಮತ್ತು ಹೊಸ DataFrame ನ ಪ್ರತಿ column ಒಂದೇ length ಇರಬೇಕು. ಇಲ್ಲದಿದ್ದರೆ ValueError ಬರುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "DataFrame ಅಂದರೆ ಏನು?",
+   "tts": "DataFrame ಅಂದರೆ ಏನು?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "ಸರಿಯಾದ ಉತ್ತರ B: A table: several columns sharing one index. DataFrame ನ ಪ್ರತಿ column ಒಂದು Series, ಎಲ್ಲವೂ ಒಂದೇ index ಹಂಚಿಕೊಳ್ಳುತ್ತವೆ, ಅದೇ row ಅನ್ನು ಒಟ್ಟಿಗೆ ಇಡುತ್ತೆ.",
+   "tts": "ಸರಿಯಾದ ಉತ್ತರ B: A table: several columns sharing one index. DataFrame ನ ಪ್ರತಿ column ಒಂದು Series, ಎಲ್ಲವೂ ಒಂದೇ index ಹಂಚಿಕೊಳ್ಳುತ್ತವೆ, ಅದೇ row ಅನ್ನು ಒಟ್ಟಿಗೆ ಇಡುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "tts": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "Series ಅಂದರೆ values ನ ಒಂದು column, ಪ್ರತಿ value ಗೂ ಒಂದು label; ಎಲ್ಲಾ labels ಸೇರಿ index.",
+   "tts": "Series ಅಂದರೆ values ನ ಒಂದು column, ಪ್ರತಿ value ಗೂ ಒಂದು label; ಎಲ್ಲಾ labels ಸೇರಿ index.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Index ಇಂದ value ಅನ್ನು ಅದರ ಹೆಸರಿನಿಂದ ಕೇಳಬಹುದು, Metformin ತರಹ. Label ನಿಖರವಾಗಿ match ಆಗಬೇಕು, ಇಲ್ಲದಿದ್ದರೆ KeyError ಬರುತ್ತೆ.",
+   "tts": "Index ಇಂದ value ಅನ್ನು ಅದರ ಹೆಸರಿನಿಂದ ಕೇಳಬಹುದು, Metformin ತರಹ. Label ನಿಖರವಾಗಿ match ಆಗಬೇಕು, ಇಲ್ಲದಿದ್ದರೆ KeyError ಬರುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "DataFrame ಒಂದು table: ಒಂದೇ index ಹಂಚಿಕೊಳ್ಳುವ ಹಲವು columns, ಹಾಗಾಗಿ ಪ್ರತಿ row ಒಟ್ಟಿಗೆ ಇರುತ್ತೆ. ಅದರ ಪ್ರತಿ column ಒಂದು Series.",
+   "tts": "DataFrame ಒಂದು table: ಒಂದೇ index ಹಂಚಿಕೊಳ್ಳುವ ಹಲವು columns, ಹಾಗಾಗಿ ಪ್ರತಿ row ಒಟ್ಟಿಗೆ ಇರುತ್ತೆ. ಅದರ ಪ್ರತಿ column ಒಂದು Series.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "Table ಬಳಸುವ ಮುಂಚೆ ನೋಡಿ: shape rows ಮತ್ತು columns ಕೊಡುತ್ತೆ, columns ಹೆಸರುಗಳನ್ನು ಕೊಡುತ್ತೆ, square brackets ನಲ್ಲಿ column ಹೆಸರು ಆ column ಕೊಡುತ್ತೆ.",
+   "tts": "Table ಬಳಸುವ ಮುಂಚೆ ನೋಡಿ: shape rows ಮತ್ತು columns ಕೊಡುತ್ತೆ, columns ಹೆಸರುಗಳನ್ನು ಕೊಡುತ್ತೆ, square brackets ನಲ್ಲಿ column ಹೆಸರು ಆ column ಕೊಡುತ್ತೆ.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🗂️",
+   "title": "ತನ್ನ medicines ಅನ್ನು ತಿಳಿದಿರುವ register",
+   "learn": [
+    "Series ಅಂದರೆ ಏನು: values ನ ಒಂದು column, ಪ್ರತಿ value ಜೊತೆ ಒಂದು label",
+    "Index ಬಳಸಿ position ಬದಲು ಹೆಸರಿನಿಂದ ಕೇಳುವುದು, stock[\"Metformin\"] ತರಹ",
+    "DataFrame ಅಂದರೆ ಏನು: ಒಂದೇ index ಹಂಚಿಕೊಳ್ಳುವ ಹಲವು columns, ಅಂದರೆ ಒಂದು table"
+   ],
+   "label": "BP101T · Lesson 4.1",
+   "learnT": "ಈ video ದಲ್ಲಿ"
+  },
+  "lanim": {
+   "title": "From a list to a table",
+   "actors": [
+    {
+     "id": "list",
+     "type": "card",
+     "title": "a plain list",
+     "icon": "📝",
+     "color": "slate",
+     "mono": true,
+     "lines": [
+      "[120, 45, 0, 310]",
+      "position  0   1  2   3"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 330,
+      "h": 86
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 76
+     }
+    },
+    {
+     "id": "p1",
+     "type": "pill",
+     "text": "Give every value a label",
+     "color": "indigo",
+     "desktop": {
+      "x": 40,
+      "y": 122,
+      "w": 330,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 98,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "series",
+     "type": "card",
+     "title": "stock · a Series",
+     "icon": "💊",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "Paracetamol    120",
+      "Amoxicillin     45",
+      "Metformin        0",
+      "Cetirizine     310"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 164,
+      "w": 330,
+      "h": 150
+     },
+     "mobile": {
+      "x": 16,
+      "y": 136,
+      "w": 328,
+      "h": 124
+     }
+    },
+    {
+     "id": "p2",
+     "type": "pill",
+     "text": "A second column, the same labels",
+     "color": "amber",
+     "desktop": {
+      "x": 430,
+      "y": 122,
+      "w": 330,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 268,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "price",
+     "type": "card",
+     "title": "price · a Series",
+     "icon": "₹",
+     "color": "amber",
+     "mono": true,
+     "lines": [
+      "Paracetamol   10.5",
+      "Amoxicillin   85.0",
+      "Metformin     24.0",
+      "Cetirizine    34.5"
+     ],
+     "desktop": {
+      "x": 430,
+      "y": 164,
+      "w": 330,
+      "h": 150
+     },
+     "mobile": {
+      "x": 16,
+      "y": 306,
+      "w": 328,
+      "h": 124
+     }
+    },
+    {
+     "id": "frame",
+     "type": "box",
+     "label": "register",
+     "value": "a DataFrame · 4 rows × 2 columns",
+     "color": "emerald",
+     "desktop": {
+      "x": 430,
+      "y": 24,
+      "w": 330,
+      "h": 86
+     },
+     "mobile": {
+      "x": 16,
+      "y": 438,
+      "w": 328,
+      "h": 70
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 334,
+      "w": 720,
+      "h": 104
+     },
+     "mobile": {
+      "x": 16,
+      "y": 516,
+      "w": 328,
+      "h": 74
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "list"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "list",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "p1"
+      },
+      {
+       "do": "pulse",
+       "target": "p1"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "series"
+      },
+      {
+       "do": "pulse",
+       "target": "series"
+      },
+      {
+       "do": "highlightLine",
+       "target": "series",
+       "line": 2
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "p2"
+      },
+      {
+       "do": "show",
+       "target": "price"
+      },
+      {
+       "do": "pulse",
+       "target": "price"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "frame"
+      },
+      {
+       "do": "connect",
+       "id": "c1",
+       "from": "series",
+       "to": "frame",
+       "color": "indigo"
+      },
+      {
+       "do": "connect",
+       "id": "c2",
+       "from": "price",
+       "to": "frame",
+       "color": "amber"
+      },
+      {
+       "do": "pulse",
+       "target": "frame"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Rows, columns: (4, 2)"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Columns: ['stock', 'price']"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Total strips: 475"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Series: ಒಂದು column, ಪ್ರತಿ value ಗೆ ಒಂದು label",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import pandas as pd\nstock = pd.Series(\n    [120, 45, 0],\n    index=[\"Paracetamol\", \"Metformin\", \"Insulin\"],\n)\nprint(stock)",
+   "output": "Paracetamol    120\nMetformin       45\nInsulin          0\ndtype: int64",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "Index: position ಅಲ್ಲ, ಹೆಸರಿನಿಂದ ಕೇಳಿ",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import pandas as pd\nstock = pd.Series(\n    [120, 45, 0],\n    index=[\"Paracetamol\", \"Metformin\", \"Insulin\"],\n)\nprint(stock[\"Metformin\"])",
+   "output": "45",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "DataFrame: ಹಲವು columns, ಒಂದು table",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import pandas as pd\nregister = pd.DataFrame({\n    \"drug\": [\"Paracetamol\", \"Metformin\"],\n    \"price\": [20, 35],\n})\nprint(register.shape)\nprint(register[\"price\"].sum())",
+   "output": "(2, 2)\n55",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "stock_register.py",
+   "code": "import pandas as pd\n\n# Stock in the pharmacy, in strips of 10 tablets\nstock = pd.Series(\n    [120, 45, 0, 310],\n    index=[\"Paracetamol\", \"Amoxicillin\", \"Metformin\", \"Cetirizine\"],\n)\nprint(stock)\nprint(\"Metformin strips:\", stock[\"Metformin\"])\n\n# The same four medicines, now with price as well\nregister = pd.DataFrame({\"stock\": stock, \"price\": [10.5, 85.0, 24.0, 34.5]})\nprint(register)\nprint(\"Rows, columns:\", register.shape)\nprint(\"Columns:\", list(register.columns))\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {
+      "pd": "<the pandas library>"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {
+      "stock": "a Series of 4 values"
+     },
+     "output": null
+    },
+    {
+     "line": 8,
+     "vars": {},
+     "output": "Paracetamol    120\nAmoxicillin     45\nMetformin        0\nCetirizine     310\ndtype: int64"
+    },
+    {
+     "line": 9,
+     "vars": {},
+     "output": "Metformin strips: 0"
+    },
+    {
+     "line": 12,
+     "vars": {
+      "register": "a DataFrame, 4 rows x 2 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 13,
+     "vars": {},
+     "output": "             stock  price\nParacetamol    120   10.5\nAmoxicillin     45   85.0\nMetformin        0   24.0\nCetirizine     310   34.5"
+    },
+    {
+     "line": 14,
+     "vars": {},
+     "output": "Rows, columns: (4, 2)"
+    },
+    {
+     "line": 15,
+     "vars": {},
+     "output": "Columns: ['stock', 'price']"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "Index ನಲ್ಲಿ ಇಲ್ಲದ label",
+   "code": "import pandas as pd\n\nstock = pd.Series(\n    [120, 45, 0, 310],\n    index=[\"Paracetamol\", \"Amoxicillin\", \"Metformin\", \"Cetirizine\"],\n)\nprint(stock[\"Paracetmol\"])",
+   "errorLine": 7,
+   "output": "KeyError: 'Paracetmol'"
+  },
+  "e2": {
+   "title": "ಬೇರೆ ಬೇರೆ length ನ columns",
+   "code": "import pandas as pd\n\nregister = pd.DataFrame({\n    \"medicine\": [\"Paracetamol\", \"Amoxicillin\", \"Metformin\"],\n    \"stock\": [120, 45],\n})\nprint(register)",
+   "errorLine": 3,
+   "output": "ValueError: All arrays must be of the same length"
+  },
+  "lrecap": {
+   "items": [
+    "Series ಅಂದರೆ values ನ ಒಂದು column, ಪ್ರತಿ value ಗೂ ಒಂದು label; ಎಲ್ಲಾ labels ಸೇರಿ index.",
+    "Index ಇಂದ ಹೆಸರಿನಿಂದ ಕೇಳಬಹುದು — stock[\"Metformin\"] — label ನಿಖರವಾಗಿ match ಆಗಬೇಕು, ಇಲ್ಲದಿದ್ದರೆ KeyError.",
+    "DataFrame ಒಂದು table: ಒಂದೇ index ಹಂಚಿಕೊಳ್ಳುವ ಹಲವು columns, ಹಾಗಾಗಿ ಪ್ರತಿ row ಒಟ್ಟಿಗೆ ಇರುತ್ತೆ. ಅದರ ಪ್ರತಿ column ಒಂದು Series.",
+    "Table ಬಳಸುವ ಮುಂಚೆ ನೋಡಿ: (rows, columns) ಗೆ shape, ಹೆಸರುಗಳಿಗೆ columns, ಒಂದು column ಗೆ df[\"name\"]."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

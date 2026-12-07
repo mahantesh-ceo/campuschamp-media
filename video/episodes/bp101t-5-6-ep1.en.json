@@ -1,0 +1,641 @@
+{
+ "course": "bp101t",
+ "lesson": "5-6",
+ "episode": 1,
+ "lang": "en",
+ "engine": "sarvam",
+ "speaker": "ritu_en_edtech",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "A tablet does nothing until its drug dissolves. So six tablets go into six vessels of warm liquid, and samples are taken at fixed times.",
+   "tts": "A tablet does nothing until its drug dissolves. So six tablets go into six vessels of warm liquid, and samples are taken at fixed times.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "Today: dissolution profiles, the stage S1 test, and comparing two products with f2.",
+   "tts": "Today: dissolution profiles, the stage S1 test, and comparing two products with f2.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-dissolution-01",
+   "scene": "lanim",
+   "say": "Six tablets drop into six vessels of warm liquid, at body temperature, and the paddles start turning.",
+   "tts": "Six tablets drop into six vessels of warm liquid, at body temperature, and the paddles start turning.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-dissolution-02",
+   "scene": "lanim",
+   "say": "At five minutes, a sample from each vessel. Some tablets break up faster than others: twenty four to thirty six percent.",
+   "tts": "At five minutes, a sample from each vessel. Some tablets break up faster than others: twenty four to thirty six percent.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-dissolution-03",
+   "scene": "lanim",
+   "say": "By fifteen minutes the drug is pouring out. The tablets are still a few percent apart.",
+   "tts": "By fifteen minutes the drug is pouring out. The tablets are still a few percent apart.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-dissolution-04",
+   "scene": "lanim",
+   "say": "Each time point becomes a mean and a standard deviation, and the means make the profile.",
+   "tts": "Each time point becomes a mean and a standard deviation, and the means make the profile.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-dissolution-05",
+   "scene": "lanim",
+   "say": "Then the profile is judged: against the specification Q, and against the reference product.",
+   "tts": "Then the profile is judged: against the specification Q, and against the reference product.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "Time on the x axis, percent of the dose released on the y axis, from zero to a hundred. This immediate-release tablet reaches eighty-two percent at twenty minutes and levels off near ninety-eight.",
+   "tts": "Time on the x axis, percent of the dose released on the y axis, from zero to a hundred. This immediate-release tablet reaches eighty-two percent at twenty minutes and levels off near ninety-eight.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "With Q at eighty percent, stage S1 needs every tablet at eighty-five or more. Tablet V4 released eighty-three: above Q, but below the dashed line, so the batch goes to stage S2.",
+   "tts": "With Q at eighty percent, stage S1 needs every tablet at eighty-five or more. Tablet V4 released eighty-three: above Q, but below the dashed line, so the batch goes to stage S2.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "The similarity factor f2 compares two profiles. Here the test runs a few percent below the reference, and f2 is sixty-two point three. Fifty or more means similar.",
+   "tts": "The similarity factor f2 compares two profiles. Here the test runs a few percent below the reference, and f2 is sixty-two point three. Fifty or more means similar.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "This program compares a generic batch with the reference brand, from six tablets of each, the way a lab reports it.",
+   "tts": "This program compares a generic batch with the reference brand, from six tablets of each, the way a lab reports it.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "The sampling times, in minutes, as a NumPy array.",
+   "tts": "The sampling times, in minutes, as a NumPy array.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "The reference results: a table with one row per tablet and one column per time.",
+   "tts": "The reference results: a table with one row per tablet and one column per time.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "The test batch, laid out the same way.",
+   "tts": "The test batch, laid out the same way.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "A function for the similarity factor, f two.",
+   "tts": "A function for the similarity factor, f two.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "It adds up the squared differences between the two profiles, point by point.",
+   "tts": "It adds up the squared differences between the two profiles, point by point.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "Then turns the average difference into a score: one hundred when the profiles are identical, lower as they move apart.",
+   "tts": "Then turns the average difference into a score: one hundred when the profiles are identical, lower as they move apart.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "The mean at each time point, worked out down each column with axis equals zero.",
+   "tts": "The mean at each time point, worked out down each column with axis equals zero.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "The test batch's standard deviation at each time, with ddof equals one for a sample of six tablets.",
+   "tts": "The test batch's standard deviation at each time, with ddof equals one for a sample of six tablets.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "The reference mean, as a line with markers.",
+   "tts": "The reference mean, as a line with markers.",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "The test mean with error bars, one standard deviation up and down, and small caps on the ends.",
+   "tts": "The test mean with error bars, one standard deviation up and down, and small caps on the ends.",
+   "reuse": true
+  },
+  {
+   "id": "../step-12",
+   "scene": "lwalk",
+   "say": "A red dashed line at Q, eighty percent.",
+   "tts": "A red dashed line at Q, eighty percent.",
+   "reuse": true
+  },
+  {
+   "id": "../step-13",
+   "scene": "lwalk",
+   "say": "The legend in the lower right, the empty corner of a rising curve.",
+   "tts": "The legend in the lower right, the empty corner of a rising curve.",
+   "reuse": true
+  },
+  {
+   "id": "../step-14",
+   "scene": "lwalk",
+   "say": "The test batch dissolves a little more slowly at first, then matches the reference from thirty minutes on.",
+   "tts": "The test batch dissolves a little more slowly at first, then matches the reference from thirty minutes on.",
+   "reuse": true
+  },
+  {
+   "id": "../step-15",
+   "scene": "lwalk",
+   "say": "f two from the points between five and thirty minutes, positions one to five.",
+   "tts": "f two from the points between five and thirty minutes, positions one to five.",
+   "reuse": true
+  },
+  {
+   "id": "../step-16",
+   "scene": "lwalk",
+   "say": "f two is sixty two point three.",
+   "tts": "f two is sixty two point three.",
+   "reuse": true
+  },
+  {
+   "id": "../step-17",
+   "scene": "lwalk",
+   "say": "Fifty or more counts as similar, so the profiles are similar.",
+   "tts": "Fifty or more counts as similar, so the profiles are similar.",
+   "reuse": true
+  },
+  {
+   "id": "../step-18",
+   "scene": "lwalk",
+   "say": "The slowest test tablet released eighty six percent at thirty minutes. Every tablet is reported, including the lowest.",
+   "tts": "The slowest test tablet released eighty six percent at thirty minutes. Every tablet is reported, including the lowest.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "Lists don't subtract. ref minus test gives a TypeError; make them NumPy arrays first.",
+   "tts": "Lists don't subtract. ref minus test gives a TypeError; make them NumPy arrays first.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "And count the columns. Three time points have positions zero to two, so column three gives an IndexError.",
+   "tts": "And count the columns. Three time points have positions zero to two, so column three gives an IndexError.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "Q is eighty percent at thirty minutes. At stage S1, what must each of the six tablets release?",
+   "tts": "Q is eighty percent at thirty minutes. At stage S1, what must each of the six tablets release?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "The answer is B: at least eighty-five percent. Stage S1 needs every tablet at Q plus five, here eighty-five. Otherwise the test goes on to S2.",
+   "tts": "The answer is B: at least eighty-five percent. Stage S1 needs every tablet at Q plus five, here eighty-five. Otherwise the test goes on to S2.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "Let's recap.",
+   "tts": "Let's recap.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "A dissolution profile plots the % of the labelled dose released against time; plot it from 0 to 100% with a tick at every sampling time.",
+   "tts": "A dissolution profile plots the % of the labelled dose released against time; plot it from 0 to 100% with a tick at every sampling time.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Keep six tablets as a 2D array. The mean and standard deviation down each column give the values at each time, and errorbar shows them.",
+   "tts": "Keep six tablets as a 2D array. The mean and standard deviation down each column give the values at each time, and errorbar shows them.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "With a specification Q, stage S1 needs every tablet at Q plus five or more; otherwise the test goes to S2. Every result is reported: re-testing to pass is testing into compliance.",
+   "tts": "With a specification Q, stage S1 needs every tablet at Q plus five or more; otherwise the test goes to S2. Every result is reported: re-testing to pass is testing into compliance.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "The similarity factor f2 compares two profiles; f2 ≥ 50 means similar. Leave out 0 and use at most one point after both pass 85%.",
+   "tts": "The similarity factor f2 compares two profiles; f2 ≥ 50 means similar. Leave out 0 and use at most one point after both pass 85%.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🧪",
+   "title": "Before a tablet can work, it has to dissolve",
+   "learn": [
+    "How to plot a dissolution profile and read the time to reach a level",
+    "How to work out the mean and sample standard deviation of six tablets with axis=0 and ddof=1, and draw them with plt.errorbar()",
+    "How to check a batch against its Q value with the stage S1 rule, and why every result must be reported"
+   ],
+   "label": "BP101T · Lesson 5.6",
+   "learnT": "In this video"
+  },
+  "lanim": {
+   "title": "Six vessels, one profile",
+   "actors": [
+    {
+     "id": "bath",
+     "type": "card",
+     "title": "Dissolution bath, 37 °C",
+     "icon": "🧪",
+     "color": "slate",
+     "mono": true,
+     "lines": [
+      "         V1 V2 V3 V4 V5 V6",
+      "5 min    26 32 36 28 24 34",
+      "15 min   68 74 78 70 66 76",
+      "30 min   89 92 94 90 88 93",
+      "mean at 30 min = 91"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 340,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 172
+     }
+    },
+    {
+     "id": "sample",
+     "type": "pill",
+     "text": "1 · sample at set times",
+     "color": "indigo",
+     "desktop": {
+      "x": 420,
+      "y": 44,
+      "w": 340,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 196,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "summarise",
+     "type": "pill",
+     "text": "2 · mean ± SD per time",
+     "color": "amber",
+     "desktop": {
+      "x": 420,
+      "y": 104,
+      "w": 340,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 236,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "judge",
+     "type": "pill",
+     "text": "3 · compare with Q",
+     "color": "emerald",
+     "desktop": {
+      "x": 420,
+      "y": 164,
+      "w": 340,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 276,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "The lab's numbers",
+     "desktop": {
+      "x": 40,
+      "y": 244,
+      "w": 720,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 324,
+      "w": 328,
+      "h": 264
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "bath"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "bath",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "sample"
+      },
+      {
+       "do": "pulse",
+       "target": "sample"
+      },
+      {
+       "do": "highlightLine",
+       "target": "bath",
+       "line": 1
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "5 min: 24 to 36 %  (wide spread)"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "bath",
+       "line": 2
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "15 min: 66 to 78 %"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "summarise"
+      },
+      {
+       "do": "pulse",
+       "target": "summarise"
+      },
+      {
+       "do": "highlightLine",
+       "target": "bath",
+       "line": 4
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "30 min: mean 91 %, every tablet 88 % or more"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "judge"
+      },
+      {
+       "do": "pulse",
+       "target": "judge"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Q = 80 %  →  S1 limit 85 %: pass"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "A dissolution profile",
+   "mode": "chart",
+   "idea": "Key idea",
+   "code": "import matplotlib.pyplot as plt\ntimes = [0, 5, 10, 15, 20, 30, 45, 60]\nreleased = [0, 30, 55, 72, 82, 91, 96, 98]\nplt.plot(times, released, marker=\"o\")\nplt.title(\"Dissolution profile, batch R-21\")\nplt.xlabel(\"Time (min)\")\nplt.ylabel(\"Drug released (%)\")\nplt.ylim(0, 105)\nplt.xticks(times)",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-6/s1.png",
+   "chartAR": 0.7949
+  },
+  "c2": {
+   "heading": "Does the batch pass? Q and stage S1",
+   "mode": "chart",
+   "idea": "Key idea",
+   "code": "import matplotlib.pyplot as plt\nvessels = [\"V1\", \"V2\", \"V3\", \"V4\", \"V5\", \"V6\"]\nat_30 = [92, 95, 88, 83, 94, 90]\nQ = 80\nplt.bar(vessels, at_30)\nplt.axhline(Q + 5, color=\"orange\", linestyle=\"--\", label=\"S1 limit: Q + 5 = 85 %\")\nplt.axhline(Q, color=\"red\", label=\"Q = 80 %\")\nplt.title(\"Batch R-22, 30 min\")\nplt.ylabel(\"Drug released (%)\")\nplt.ylim(0, 115)\nplt.legend(loc=\"upper center\", ncol=2)",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-6/s3.png",
+   "chartAR": 0.7614
+  },
+  "c3": {
+   "heading": "Comparing two products: the similarity factor f2",
+   "mode": "chart",
+   "idea": "Key idea",
+   "code": "import matplotlib.pyplot as plt\nimport math\ntimes = [0, 5, 10, 15, 20, 30, 45, 60]\nref = [0, 30, 55, 72, 82, 91, 96, 98]\ntest = [0, 24, 47, 66, 78, 89, 95, 98]\nplt.plot(times, ref, marker=\"o\", label=\"Reference (R)\")\nplt.plot(times, test, marker=\"s\", label=\"Test (T)\")\nplt.title(\"Reference vs test\")\nplt.xlabel(\"Time (min)\")\nplt.ylabel(\"Drug released (%)\")\nplt.ylim(0, 105)\nplt.legend(loc=\"lower right\")",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-6/s4.png",
+   "chartAR": 0.794
+  },
+  "lwalk": {
+   "file": "dissolution_report.py",
+   "code": "import matplotlib.pyplot as plt\nimport numpy as np\nimport math\n\n# % released from 6 tablets each: reference brand (R) and a generic test batch (T).\n# One row per tablet, one column per time point (illustrative data).\ntimes = np.array([0, 5, 10, 15, 20, 30, 45, 60])\nref = np.array([\n    [0, 26, 51, 68, 80, 89, 94, 97],\n    [0, 32, 57, 74, 83, 92, 97, 98],\n    [0, 36, 61, 78, 85, 94, 99, 99],\n    [0, 28, 53, 70, 81, 90, 95, 98],\n    [0, 24, 49, 66, 79, 88, 93, 97],\n    [0, 34, 59, 76, 84, 93, 98, 99],\n])\ntest = np.array([\n    [0, 26, 49, 67, 79, 90, 96, 99],\n    [0, 20, 43, 64, 76, 87, 93, 97],\n    [0, 28, 51, 68, 80, 91, 97, 98],\n    [0, 22, 45, 65, 77, 88, 94, 98],\n    [0, 30, 53, 69, 81, 92, 98, 99],\n    [0, 18, 41, 63, 75, 86, 92, 97],\n])\n\ndef f2(r, t):\n    total = 0\n    for i in range(len(r)):\n        total = total + (r[i] - t[i]) ** 2\n    return 50 * math.log10(100 / math.sqrt(1 + total / len(r)))\n\nref_mean = ref.mean(axis=0)\ntest_mean = test.mean(axis=0)\ntest_sd = test.std(axis=0, ddof=1)\n\nplt.plot(times, ref_mean, marker=\"o\", label=\"Reference (R), mean\")\nplt.errorbar(times, test_mean, yerr=test_sd, marker=\"s\", capsize=4, label=\"Test (T), mean ± SD\")\nplt.axhline(80, color=\"red\", linestyle=\"--\", label=\"Q = 80 %\")\nplt.title(\"Dissolution, 6 tablets each\")\nplt.xlabel(\"Time (min)\")\nplt.ylabel(\"Drug released (%)\")\nplt.ylim(0, 105)\nplt.legend(loc=\"lower right\")\nplt.show()\n\nscore = f2(ref_mean[1:6], test_mean[1:6])\nprint(\"f2:\", round(score, 1))\nprint(\"Similar (f2 >= 50):\", score >= 50)\nprint(\"Lowest test tablet at 30 min:\", test[:, 5].min(), \"%\")\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 7,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 8,
+     "vars": {
+      "ref.shape": "(6, 8)"
+     },
+     "output": null
+    },
+    {
+     "line": 16,
+     "vars": {
+      "test.shape": "(6, 8)"
+     },
+     "output": null
+    },
+    {
+     "line": 25,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 28,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 29,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 31,
+     "vars": {
+      "ref_mean": "[0. 30. 55. 72. 82. 91. 96. 98.]",
+      "test_mean": "[0. 24. 47. 66. 78. 89. 95. 98.]"
+     },
+     "output": null
+    },
+    {
+     "line": 33,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 35,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 36,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 37,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 42,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 43,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 45,
+     "vars": {
+      "score": "62.30360320760423"
+     },
+     "output": null
+    },
+    {
+     "line": 46,
+     "vars": {},
+     "output": "f2: 62.3"
+    },
+    {
+     "line": 47,
+     "vars": {},
+     "output": "Similar (f2 >= 50): True"
+    },
+    {
+     "line": 48,
+     "vars": {},
+     "output": "Lowest test tablet at 30 min: 86 %"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output",
+   "plot": {
+    "src": "../charts/bp101t/5-6/walk.png",
+    "ar": 0.794,
+    "step": 13
+   }
+  },
+  "e1": {
+   "title": "Subtracting two lists",
+   "code": "ref = [30, 55, 72]\ntest = [24, 47, 66]\ndiff = ref - test",
+   "errorLine": 3,
+   "output": "TypeError: unsupported operand type(s) for -: 'list' and 'list'"
+  },
+  "e2": {
+   "title": "A column that isn't there",
+   "code": "import numpy as np\n\ntest = np.array([[0, 26, 49], [0, 20, 43]])\nprint(test[:, 3])",
+   "errorLine": 4,
+   "output": "IndexError: index 3 is out of bounds for axis 1 with size 3"
+  },
+  "lrecap": {
+   "items": [
+    "A dissolution profile plots the % of the labelled dose released against time; plot it from 0 to 100% with a tick at every sampling time.",
+    "Keep six tablets as a 2D array; mean(axis=0) and std(axis=0, ddof=1) give the mean and sample SD at each time, and plt.errorbar() shows them.",
+    "With a specification Q, stage S1 needs every tablet at Q + 5% or more; otherwise the test goes to S2. Every result is reported: re-testing to pass is testing into compliance.",
+    "The similarity factor f2 compares two profiles; f2 ≥ 50 means similar. Leave out 0 and use at most one point after both pass 85%."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

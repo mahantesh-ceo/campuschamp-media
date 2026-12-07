@@ -1,0 +1,541 @@
+{
+ "course": "bp101t",
+ "lesson": "5-1",
+ "episode": 1,
+ "lang": "hi",
+ "engine": "sarvam",
+ "speaker": "ritu_hi_conversation",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "लगातार पाँच assay results: सौ point एक, निन्यानवे point छह, निन्यानवे, अट्ठानवे point सात, अट्ठानवे point एक। क्या दवा की potency घट रही है?",
+   "tts": "लगातार पाँच assay results: सौ point एक, निन्यानवे point छह, निन्यानवे, अट्ठानवे point सात, अट्ठानवे point एक। क्या दवा की potency घट रही है?",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "आज: Matplotlib से line plots, एक chart पर दो lines, और एक limit line।",
+   "tts": "आज: Matplotlib से line plots, एक chart पर दो lines, और एक limit line।",
+   "reuse": false
+  },
+  {
+   "id": "../anim-lineplot-01",
+   "scene": "lanim",
+   "say": "बराबर length की दो lists: stability study के months, और हर एक पर measure हुआ assay।",
+   "tts": "बराबर length की दो lists: stability study के months, और हर एक पर measure हुआ assay।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-lineplot-02",
+   "scene": "lanim",
+   "say": "पहला step। plot पहले x को पहले y से जोड़ता है, दूसरे को दूसरे से, और आगे।",
+   "tts": "पहला step। plot पहले x को पहले y से जोड़ता है, दूसरे को दूसरे से, और आगे।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-lineplot-03",
+   "scene": "lanim",
+   "say": "दूसरा step। हर जोड़ी एक point बनती है: x value तक आगे, y value तक ऊपर।",
+   "tts": "दूसरा step। हर जोड़ी एक point बनती है: x value तक आगे, y value तक ऊपर।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-lineplot-04",
+   "scene": "lanim",
+   "say": "तीसरा step। Points lists के क्रम में सीधी lines से जुड़ते हैं।",
+   "tts": "तीसरा step। Points lists के क्रम में सीधी lines से जुड़ते हैं।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-lineplot-05",
+   "scene": "lanim",
+   "say": "Line धीरे-धीरे नीचे जाती है। एक साल में लगभग दो percent कम: वह trend जो numbers की line में नहीं दिखता था।",
+   "tts": "Line धीरे-धीरे नीचे जाती है। एक साल में लगभग दो percent कम: वह trend जो numbers की line में नहीं दिखता था।",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "plt dot plot x के लिए months और y के लिए assay लेता है, और पाँचों points जोड़ देता है। y axis पढ़िए: वो सिर्फ़ अट्ठानवे से सौ तक है, इसलिए दो percent की गिरावट तेज़ दिखती है।",
+   "tts": "plt dot plot x के लिए months और y के लिए assay लेता है, और पाँचों points जोड़ देता है। y axis पढ़िए: वो सिर्फ़ अट्ठानवे से सौ तक है, इसलिए दो percent की गिरावट तेज़ दिखती है।",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "हर plot call उसी chart में एक line जोड़ता है, और legend बताता है कौन-सी line कौन-सी है। पच्चीस degree पर line लगभग सीधी है; चालीस degree पर छह महीने में साढ़े पाँच percent गिरती है।",
+   "tts": "हर plot call उसी chart में एक line जोड़ता है, और legend बताता है कौन-सी line कौन-सी है। पच्चीस degree पर line लगभग सीधी है; चालीस degree पर छह महीने में साढ़े पाँच percent गिरती है।",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "axhline पूरे chart के आर-पार एक horizontal line खींचता है। यहाँ लाल dashed line पचानवे percent की limit है, और छठा महीना, चौरानवे point छह, उसके नीचे है।",
+   "tts": "axhline पूरे chart के आर-पार एक horizontal line खींचता है। यहाँ लाल dashed line पचानवे percent की limit है, और छठा महीना, चौरानवे point छह, उसके नीचे है।",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "यह program vaccine fridge के temperature log का एक दिन, उसकी limits के साथ, chart पर बनाता है।",
+   "tts": "यह program vaccine fridge के temperature log का एक दिन, उसकी limits के साथ, chart पर बनाता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "Matplotlib का plotting module छोटे नाम p l t से import होता है। Pandas file पढ़ता है।",
+   "tts": "Matplotlib का plotting module छोटे नाम p l t से import होता है। Pandas file पढ़ता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "बारह readings, हर दो घंटे पर एक। Lines उन्नीस से बाईस उन्हें save करके log में पढ़ती हैं।",
+   "tts": "बारह readings, हर दो घंटे पर एक। Lines उन्नीस से बाईस उन्हें save करके log में पढ़ती हैं।",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "plot hour को x और temperature को y लेता है, और हर reading पर एक circle लगाता है।",
+   "tts": "plot hour को x और temperature को y लेता है, और हर reading पर एक circle लगाता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "Chart के आर-पार दो लाल dashed lines: ऊपरी limit, आठ degree, और निचली limit, दो।",
+   "tts": "Chart के आर-पार दो लाल dashed lines: ऊपरी limit, आठ degree, और निचली limit, दो।",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "Units के साथ axis labels, और एक title।",
+   "tts": "Units के साथ axis labels, और एक title।",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "show chart पूरा करता है। उसे देखिए: एक point, hour बारह पर, लाल line से ऊपर है। शायद दरवाज़ा खुला रह गया था।",
+   "tts": "show chart पूरा करता है। उसे देखिए: एक point, hour बारह पर, लाल line से ऊपर है। शायद दरवाज़ा खुला रह गया था।",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "एक mask, जैसा lesson 4.5 में, आठ से ऊपर की rows रखता है। Chart ने problem दिखाई; table सटीक record देती है।",
+   "tts": "एक mask, जैसा lesson 4.5 में, आठ से ऊपर की rows रखता है। Chart ने problem दिखाई; table सटीक record देती है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "बारह readings।",
+   "tts": "बारह readings।",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "उनमें से एक आठ degree से ऊपर।",
+   "tts": "उनमें से एक आठ degree से ऊपर।",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "Hour बारह, नौ point चार degree। यह excursion report में बिल्कुल वैसे ही जाता है जैसा measure हुआ।",
+   "tts": "Hour बारह, नौ point चार degree। यह excursion report में बिल्कुल वैसे ही जाता है जैसा measure हुआ।",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "x और y की length बराबर होनी चाहिए। पाँच months और चार results से ValueError आता है।",
+   "tts": "x और y की length बराबर होनी चाहिए। पाँच months और चार results से ValueError आता है।",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "और colour का नाम वैसे लिखिए जैसे Matplotlib जानता है। grean कोई colour नहीं है, इसलिए ValueError आता है।",
+   "tts": "और colour का नाम वैसे लिखिए जैसे Matplotlib जानता है। grean कोई colour नहीं है, इसलिए ValueError आता है।",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "पचानवे के साथ axhline क्या बनाता है?",
+   "tts": "पचानवे के साथ axhline क्या बनाता है?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "सही जवाब है B: पचानवे पर chart के आर-पार एक horizontal line। axhline किसी y value पर horizontal line बनाता है, limits के लिए। axvline vertical है।",
+   "tts": "सही जवाब है B: पचानवे पर chart के आर-पार एक horizontal line। axhline किसी y value पर horizontal line बनाता है, limits के लिए। axvline vertical है।",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "चलिए, एक बार दोहरा लेते हैं।",
+   "tts": "चलिए, एक बार दोहरा लेते हैं।",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "pyplot को plt नाम से import कीजिए, फिर plt dot plot line plot बनाता है: हर x और y जोड़ी पर एक point, क्रम से जुड़े। plt dot show उसे दिखाता है।",
+   "tts": "pyplot को plt नाम से import कीजिए, फिर plt dot plot line plot बनाता है: हर x और y जोड़ी पर एक point, क्रम से जुड़े। plt dot show उसे दिखाता है।",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "x और y की length बराबर होनी चाहिए; हमेशा असली x values दीजिए, वरना Matplotlib points को 0, 1, 2 ... number देता है।",
+   "tts": "x और y की length बराबर होनी चाहिए; हमेशा असली x values दीजिए, वरना Matplotlib points को 0, 1, 2 ... number देता है।",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "marker, color और linestyle look बदलते हैं; xlabel, ylabel और title axes और chart को नाम देते हैं।",
+   "tts": "marker, color और linestyle look बदलते हैं; xlabel, ylabel और title axes और chart को नाम देते हैं।",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "कई plot calls एक chart पर कई lines बनाते हैं; label और legend बताते हैं कौन-सी line कौन-सी है।",
+   "tts": "कई plot calls एक chart पर कई lines बनाते हैं; label और legend बताते हैं कौन-सी line कौन-सी है।",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "📈",
+   "title": "Numbers नहीं, trend देखिए",
+   "learn": [
+    "plt.plot(x, y) से line plot कैसे बनाएँ और plt.show() से कैसे दिखाएँ",
+    "Line का look कैसे बदलें: marker, color और linestyle, और plt.xlabel() व plt.ylabel() से axes को नाम कैसे दें",
+    "एक chart पर दो lines कैसे रखें और label= व plt.legend() से उन्हें अलग कैसे पहचानें"
+   ],
+   "label": "BP101T · Lesson 5.1",
+   "learnT": "इस video में"
+  },
+  "lanim": {
+   "title": "From two lists to a line",
+   "actors": [
+    {
+     "id": "pairs",
+     "type": "card",
+     "title": "months  ·  assay",
+     "icon": "📈",
+     "color": "slate",
+     "mono": true,
+     "lines": [
+      "x = 0    y = 100.1",
+      "x = 3    y = 99.6",
+      "x = 6    y = 99.0",
+      "x = 9    y = 98.7",
+      "x = 12   y = 98.1"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 320,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 172
+     }
+    },
+    {
+     "id": "pair",
+     "type": "pill",
+     "text": "1 · pair x[i] with y[i]",
+     "color": "indigo",
+     "desktop": {
+      "x": 400,
+      "y": 44,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 196,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "point",
+     "type": "pill",
+     "text": "2 · one point per pair",
+     "color": "amber",
+     "desktop": {
+      "x": 400,
+      "y": 104,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 236,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "join",
+     "type": "pill",
+     "text": "3 · join the points in order",
+     "color": "emerald",
+     "desktop": {
+      "x": 400,
+      "y": 164,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 276,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "What plt.plot draws",
+     "desktop": {
+      "x": 40,
+      "y": 244,
+      "w": 720,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 324,
+      "w": 328,
+      "h": 264
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "pairs"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "scanLines",
+       "target": "pairs"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "pair"
+      },
+      {
+       "do": "pulse",
+       "target": "pair"
+      },
+      {
+       "do": "highlightLine",
+       "target": "pairs",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "point"
+      },
+      {
+       "do": "pulse",
+       "target": "point"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "point at (0, 100.1)"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "point at (3, 99.6)  ·  (6, 99.0)  ·  (9, 98.7)  ·  (12, 98.1)"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "join"
+      },
+      {
+       "do": "pulse",
+       "target": "join"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "(0, 100.1) → (3, 99.6) → (6, 99.0) → (9, 98.7) → (12, 98.1)"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "plt.plot(months, assay)  →  a line that falls slowly"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "आपका पहला line plot: plt.plot(x, y)",
+   "mode": "chart",
+   "idea": "मुख्य बात",
+   "code": "import matplotlib.pyplot as plt\nmonths = [0, 3, 6, 9, 12]\nassay = [100.1, 99.6, 99.0, 98.7, 98.1]\nplt.plot(months, assay)",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-1/s1.png",
+   "chartAR": 0.7228
+  },
+  "c2": {
+   "heading": "एक chart पर दो lines: label= और plt.legend()",
+   "mode": "chart",
+   "idea": "मुख्य बात",
+   "code": "import matplotlib.pyplot as plt\nmonths = [0, 1, 2, 3, 6]\na25 = [100.1, 99.9, 99.8, 99.6, 99.2]\na40 = [100.1, 99.0, 98.1, 97.2, 94.6]\nplt.plot(months, a25, marker=\"o\", label=\"25 °C / 60% RH\")\nplt.plot(months, a40, marker=\"s\", label=\"40 °C / 75% RH\")\nplt.xlabel(\"Month\")\nplt.ylabel(\"Assay (%)\")\nplt.legend()",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-1/s3.png",
+   "chartAR": 0.7579
+  },
+  "c3": {
+   "heading": "Limit line: plt.axhline()",
+   "mode": "chart",
+   "idea": "मुख्य बात",
+   "code": "import matplotlib.pyplot as plt\nmonths = [0, 1, 2, 3, 6]\na25 = [100.1, 99.9, 99.8, 99.6, 99.2]\na40 = [100.1, 99.0, 98.1, 97.2, 94.6]\nplt.plot(months, a40, marker=\"o\")\nplt.axhline(95, color=\"red\", linestyle=\"--\")\nplt.xlabel(\"Month\")\nplt.ylabel(\"Assay (%)\")",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-1/s4.png",
+   "chartAR": 0.7579
+  },
+  "lwalk": {
+   "file": "fridge_log.py",
+   "code": "import pandas as pd\nimport matplotlib.pyplot as plt\n\n# Vaccine fridge readings every 2 hours for one day (allowed: 2 to 8 °C)\ndata = \"\"\"hour,temp\n0,4.8\n2,5.1\n4,4.6\n6,4.9\n8,5.3\n10,6.2\n12,9.4\n14,7.1\n16,5.5\n18,4.7\n20,4.4\n22,4.9\n\"\"\"\nwith open(\"fridge_log.csv\", \"w\") as f:\n    f.write(data)\n\nlog = pd.read_csv(\"fridge_log.csv\")\nplt.plot(log[\"hour\"], log[\"temp\"], marker=\"o\")\nplt.axhline(8, color=\"red\", linestyle=\"--\")\nplt.axhline(2, color=\"red\", linestyle=\"--\")\nplt.xlabel(\"Hour\")\nplt.ylabel(\"Temperature (°C)\")\nplt.title(\"Vaccine fridge, 24 hours\")\nplt.show()\n\nhigh = log[log[\"temp\"] > 8]\nprint(\"Readings:\", len(log))\nprint(\"Above 8 °C:\", len(high))\nprint(high)\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {
+      "log": "a DataFrame, 12 rows x 2 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 23,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 24,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 26,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 29,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 31,
+     "vars": {
+      "high": "a DataFrame, 1 row x 2 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 32,
+     "vars": {},
+     "output": "Readings: 12"
+    },
+    {
+     "line": 33,
+     "vars": {},
+     "output": "Above 8 °C: 1"
+    },
+    {
+     "line": 34,
+     "vars": {},
+     "output": "   hour  temp\n6    12   9.4"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output",
+   "plot": {
+    "src": "../charts/bp101t/5-1/walk.png",
+    "ar": 0.8157,
+    "step": 6
+   }
+  },
+  "e1": {
+   "title": "x और y की length अलग",
+   "code": "import matplotlib.pyplot as plt\n\nmonths = [0, 3, 6, 9, 12]\nassay = [100.1, 99.6, 99.0, 98.7]\nplt.plot(months, assay)\nplt.show()",
+   "errorLine": 5,
+   "output": "ValueError: x and y must have same first dimension, but have shapes (5,) and (4,)"
+  },
+  "e2": {
+   "title": "ऐसा colour name जो Matplotlib नहीं जानता",
+   "code": "import matplotlib.pyplot as plt\n\nmonths = [0, 3, 6, 9, 12]\nassay = [100.1, 99.6, 99.0, 98.7, 98.1]\nplt.plot(months, assay, color=\"grean\")\nplt.show()",
+   "errorLine": 5,
+   "output": "ValueError: 'grean' is not a valid value for color: supported inputs are (r, g, b) and (r, g, b, a) 0-1 float tuples; '#rrggbb', '#rrggbbaa', '#rgb', '#rgba' strings; named color strings; string reprs of 0-1 floats for grayscale values; 'C0', 'C1', ... strings for colors of the color cycle; and pairs combining one of the above with an alpha value"
+  },
+  "lrecap": {
+   "items": [
+    "import matplotlib.pyplot as plt, फिर plt.plot(x, y) line plot बनाता है: हर (x, y) जोड़ी पर एक point, क्रम से जुड़े; plt.show() उसे दिखाता है।",
+    "x और y की length बराबर होनी चाहिए; हमेशा असली x values दीजिए, वरना Matplotlib points को 0, 1, 2 ... number देता है।",
+    "marker=\"o\", color=\"green\" और linestyle=\"--\" look बदलते हैं; plt.xlabel(), plt.ylabel() और plt.title() axes और chart को नाम देते हैं।",
+    "कई plt.plot() calls एक chart पर कई lines बनाते हैं; label= और plt.legend() बताते हैं कौन-सी कौन-सी है।"
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

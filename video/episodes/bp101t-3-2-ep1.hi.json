@@ -1,0 +1,534 @@
+{
+ "course": "bp101t",
+ "lesson": "3-2",
+ "episode": 1,
+ "lang": "hi",
+ "engine": "sarvam",
+ "speaker": "ritu_hi_conversation",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "Insulin shelf पर कहाँ है, और कितनी strips बची हैं? आप उसे नाम से ढूँढते हैं, number से नहीं।",
+   "tts": "Insulin shelf पर कहाँ है, और कितनी strips बची हैं? आप उसे नाम से ढूँढते हैं, number से नहीं।",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "आज: tuples, उन records के लिए जो कभी नहीं बदलते, और dictionaries, जिनसे नाम से चीज़ें ढूँढते हैं।",
+   "tts": "आज: tuples, उन records के लिए जो कभी नहीं बदलते, और dictionaries, जिनसे नाम से चीज़ें ढूँढते हैं।",
+   "reuse": false
+  },
+  {
+   "id": "../anim-lookup-01",
+   "scene": "lanim",
+   "say": "Dictionary pairs रखती है। हर drug का नाम key है, और उसका dose value।",
+   "tts": "Dictionary pairs रखती है। हर drug का नाम key है, और उसका dose value।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-lookup-02",
+   "scene": "lanim",
+   "say": "Python सीधे key Ibuprofen पर जाता है और उसकी value लौटाता है, चार सौ। कोई position नहीं गिननी पड़ती।",
+   "tts": "Python सीधे key Ibuprofen पर जाता है और उसकी value लौटाता है, चार सौ। कोई position नहीं गिननी पड़ती।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-lookup-03",
+   "scene": "lanim",
+   "say": "नई key को value देने से नया pair जुड़ता है: Amoxicillin, पाँच सौ।",
+   "tts": "नई key को value देने से नया pair जुड़ता है: Amoxicillin, पाँच सौ।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-lookup-04",
+   "scene": "lanim",
+   "say": "in keys check करता है। Aspirin उनमें नहीं है, इसलिए जवाब False है।",
+   "tts": "in keys check करता है। Aspirin उनमें नहीं है, इसलिए जवाब False है।",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "Tuple गोल brackets में लिखा जाता है, और बदला नहीं जा सकता। Unpacking एक ही line में हर value को अपना नाम देता है: एक सौ अट्ठाईस और चौरासी।",
+   "tts": "Tuple गोल brackets में लिखा जाता है, और बदला नहीं जा सकता। Unpacking एक ही line में हर value को अपना नाम देता है: एक सौ अट्ठाईस और चौरासी।",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "Dictionary हर key को एक value से जोड़ता है, curly brackets के अंदर। Key Insulin माँगिए, तो उसकी value मिलती है, बारह।",
+   "tts": "Dictionary हर key को एक value से जोड़ता है, curly brackets के अंदर। Key Insulin माँगिए, तो उसकी value मिलती है, बारह।",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "get किसी key को सुरक्षित तरीके से ढूँढता है। Digoxin stock में नहीं है, इसलिए error के बजाय get हमारी दी हुई default value लौटाता है, शून्य।",
+   "tts": "get किसी key को सुरक्षित तरीके से ढूँढता है। Digoxin stock में नहीं है, इसलिए error के बजाय get हमारी दी हुई default value लौटाता है, शून्य।",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "यह program एक छोटी formulary है। यह drug के नाम से dose ढूँढता है, और फिर एक नई drug जोड़ता है।",
+   "tts": "यह program एक छोटी formulary है। यह drug के नाम से dose ढूँढता है, और फिर एक नई drug जोड़ता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "Comment बताता है कि doses milligrams में हैं और drug के नाम से ढूँढे जाते हैं।",
+   "tts": "Comment बताता है कि doses milligrams में हैं और drug के नाम से ढूँढे जाते हैं।",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "Curly braces dictionary बनाते हैं। हर drug का नाम key है, और उसका dose value है। तीन pairs हैं।",
+   "tts": "Curly braces dictionary बनाते हैं। हर drug का नाम key है, और उसका dose value है। तीन pairs हैं।",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "drug में वह नाम है जो हमें ढूँढना है: Ibuprofen।",
+   "tts": "drug में वह नाम है जो हमें ढूँढना है: Ibuprofen।",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "doses of drug, key Ibuprofen ढूँढता है और उसकी value देता है, चार सौ। कोई position नहीं गिननी।",
+   "tts": "doses of drug, key Ibuprofen ढूँढता है और उसकी value देता है, चार सौ। कोई position नहीं गिननी।",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "Amoxicillin अभी key नहीं है, इसलिए यह line नया pair जोड़ती है: Amoxicillin, पाँच सौ।",
+   "tts": "Amoxicillin अभी key नहीं है, इसलिए यह line नया pair जोड़ती है: Amoxicillin, पाँच सौ।",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "len pairs गिनता है। अब चार drugs हैं।",
+   "tts": "len pairs गिनता है। अब चार drugs हैं।",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "in keys check करता है। Aspirin उनमें नहीं है, इसलिए False print होता है।",
+   "tts": "in keys check करता है। Aspirin उनमें नहीं है, इसलिए False print होता है।",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "Square brackets में ऐसी key दी जो है ही नहीं, तो Python KeyError पर रुक जाता है।",
+   "tts": "Square brackets में ऐसी key दी जो है ही नहीं, तो Python KeyError पर रुक जाता है।",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "और tuple बदला नहीं जा सकता। उसके किसी item को नई value दी, तो TypeError आता है।",
+   "tts": "और tuple बदला नहीं जा सकता। उसके किसी item को नई value दी, तो TypeError आता है।",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "जो key है ही नहीं, उसे माँगने पर dictionary क्या देती है?",
+   "tts": "जो key है ही नहीं, उसे माँगने पर dictionary क्या देती है?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "सही जवाब है A: KeyError। Missing key KeyError देती है, और get इससे बचाता है।",
+   "tts": "सही जवाब है A: KeyError। Missing key KeyError देती है, और get इससे बचाता है।",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "चलिए, एक बार दोहरा लेते हैं।",
+   "tts": "चलिए, एक बार दोहरा लेते हैं।",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "Tuple गोल brackets में लिखा जाता है। उसे list की तरह पढ़ते हैं, पर बदल नहीं सकते।",
+   "tts": "Tuple गोल brackets में लिखा जाता है। उसे list की तरह पढ़ते हैं, पर बदल नहीं सकते।",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Unpacking एक line में tuple को अलग-अलग variables में बाँट देता है।",
+   "tts": "Unpacking एक line में tuple को अलग-अलग variables में बाँट देता है।",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "Dictionary curly brackets में key और value के जोड़े रखती है, और value को उसकी key से ढूँढते हैं।",
+   "tts": "Dictionary curly brackets में key और value के जोड़े रखती है, और value को उसकी key से ढूँढते हैं।",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "Key को value देने से वो update होती है, या नई हो तो जुड़ जाती है। Keys unique होती हैं, और capital letters मायने रखते हैं।",
+   "tts": "Key को value देने से वो update होती है, या नई हो तो जुड़ जाती है। Keys unique होती हैं, और capital letters मायने रखते हैं।",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "📇",
+   "title": "नाम से ढूँढो, number से नहीं",
+   "learn": [
+    "Tuple एक fixed record कैसे रखता है, और उसे क्यों नहीं बदल सकते",
+    "Tuple को अलग variables में unpack करना",
+    "Dictionary key: value pairs कैसे रखती है, जो key से ढूँढे जाते हैं"
+   ],
+   "label": "BP101T · Lesson 3.2",
+   "learnT": "इस video में"
+  },
+  "lanim": {
+   "title": "Looking a value up by its key",
+   "actors": [
+    {
+     "id": "code",
+     "type": "card",
+     "title": "formulary.py",
+     "icon": "💊",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "doses = {\"Paracetamol\": 500,",
+      "         \"Ibuprofen\": 400,",
+      "         \"Cetirizine\": 10}",
+      "print(doses[\"Ibuprofen\"])",
+      "doses[\"Amoxicillin\"] = 500",
+      "print(\"Aspirin\" in doses)"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 30,
+      "w": 440,
+      "h": 220
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 190
+     }
+    },
+    {
+     "id": "kp",
+     "type": "box",
+     "label": "\"Paracetamol\"",
+     "value": "500",
+     "color": "amber",
+     "desktop": {
+      "x": 510,
+      "y": 30,
+      "w": 250,
+      "h": 75
+     },
+     "mobile": {
+      "x": 16,
+      "y": 215,
+      "w": 156,
+      "h": 75
+     }
+    },
+    {
+     "id": "ki",
+     "type": "box",
+     "label": "\"Ibuprofen\"",
+     "value": "400",
+     "color": "amber",
+     "desktop": {
+      "x": 510,
+      "y": 115,
+      "w": 250,
+      "h": 75
+     },
+     "mobile": {
+      "x": 188,
+      "y": 215,
+      "w": 156,
+      "h": 75
+     }
+    },
+    {
+     "id": "kc",
+     "type": "box",
+     "label": "\"Cetirizine\"",
+     "value": "10",
+     "color": "amber",
+     "desktop": {
+      "x": 510,
+      "y": 200,
+      "w": 250,
+      "h": 75
+     },
+     "mobile": {
+      "x": 16,
+      "y": 300,
+      "w": 156,
+      "h": 75
+     }
+    },
+    {
+     "id": "ka",
+     "type": "box",
+     "label": "\"Amoxicillin\"",
+     "value": "500",
+     "color": "emerald",
+     "desktop": {
+      "x": 510,
+      "y": 285,
+      "w": 250,
+      "h": 75
+     },
+     "mobile": {
+      "x": 188,
+      "y": 300,
+      "w": 156,
+      "h": 75
+     }
+    },
+    {
+     "id": "find",
+     "type": "pill",
+     "text": "doses[\"Ibuprofen\"] → 400",
+     "color": "indigo",
+     "desktop": {
+      "x": 40,
+      "y": 265,
+      "w": 440,
+      "h": 30
+     },
+     "mobile": {
+      "x": 30,
+      "y": 385,
+      "w": 300,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 310,
+      "w": 440,
+      "h": 130
+     },
+     "mobile": {
+      "x": 16,
+      "y": 425,
+      "w": 328,
+      "h": 160
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "code"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 0
+      },
+      {
+       "do": "show",
+       "target": "kp"
+      },
+      {
+       "do": "show",
+       "target": "ki"
+      },
+      {
+       "do": "show",
+       "target": "kc"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 3
+      },
+      {
+       "do": "pulse",
+       "target": "ki"
+      },
+      {
+       "do": "show",
+       "target": "find"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "400"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 4
+      },
+      {
+       "do": "show",
+       "target": "ka"
+      },
+      {
+       "do": "pulse",
+       "target": "ka"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 5
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "False"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Tuple को unpack करना",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "bp = (128, 84)\nsystolic, diastolic = bp\nprint(\"Systolic:\", systolic)\nprint(\"Diastolic:\", diastolic)",
+   "output": "Systolic: 128\nDiastolic: 84",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "Dictionaries: key और value",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "stock = {\"Aspirin\": 40, \"Insulin\": 12}\nprint(stock[\"Insulin\"])",
+   "output": "12",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "सुरक्षित lookup और loop",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "stock = {\"Aspirin\": 40, \"Insulin\": 12}\nprint(stock.get(\"Digoxin\", 0))",
+   "output": "0",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "formulary.py",
+   "code": "# Adult doses (mg), looked up by drug name\ndoses = {\"Paracetamol\": 500, \"Ibuprofen\": 400, \"Cetirizine\": 10}\ndrug = \"Ibuprofen\"\nprint(drug, doses[drug], \"mg\")\ndoses[\"Amoxicillin\"] = 500\nprint(len(doses), \"drugs\")\nprint(\"Aspirin\" in doses)",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {
+      "doses": "{3 pairs}"
+     },
+     "output": null
+    },
+    {
+     "line": 3,
+     "vars": {
+      "drug": "'Ibuprofen'"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {},
+     "output": "Ibuprofen 400 mg"
+    },
+    {
+     "line": 5,
+     "vars": {
+      "doses": "{4 pairs}"
+     },
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {},
+     "output": "4 drugs"
+    },
+    {
+     "line": 7,
+     "vars": {},
+     "output": "False"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "ऐसी key ढूँढना जो है ही नहीं",
+   "code": "doses = {\"Paracetamol\": 500, \"Ibuprofen\": 400}\nprint(doses[\"Aspirin\"])",
+   "errorLine": 2,
+   "output": "KeyError: 'Aspirin'"
+  },
+  "e2": {
+   "title": "Tuple का item बदलना",
+   "code": "bp = (128, 84)\nbp[0] = 130",
+   "errorLine": 2,
+   "output": "TypeError: 'tuple' object does not support item assignment"
+  },
+  "lrecap": {
+   "items": [
+    "Tuple round brackets में लिखा जाता है, (128, 84); उसे list की तरह पढ़ते हैं पर बदल नहीं सकते।",
+    "Unpacking tuple को variables में बाँटता है: name, strength = (\"Amoxicillin\", 500)।",
+    "Dictionary curly braces में key: value pairs रखती है और key से ढूँढी जाती है: doses[\"Ibuprofen\"]।",
+    "d[key] = value मौजूदा key को update करता है या नई जोड़ता है; keys unique और case-sensitive हैं।"
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

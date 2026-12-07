@@ -1,0 +1,534 @@
+{
+ "course": "bp101t",
+ "lesson": "4-6",
+ "episode": 1,
+ "lang": "kn",
+ "engine": "sarvam",
+ "speaker": "chaitra_kn_conversation",
+ "voiceName": "Chaitra",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "Production manager ಗೆ ಇನ್ನೂರು rows ಬೇಡ. ಅವರಿಗೆ ಪ್ರತಿ ಔಷಧಕ್ಕೆ ಒಂದು number ಬೇಕು.",
+   "tts": "Production manager ಗೆ ಇನ್ನೂರು rows ಬೇಡ. ಅವರಿಗೆ ಪ್ರತಿ ಔಷಧಕ್ಕೆ ಒಂದು number ಬೇಕು.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "ಇವತ್ತು: groupby, agg, ಮತ್ತು ಪ್ರತಿ group ಎಣಿಕೆಯಿಂದ grouping ಮತ್ತು aggregation.",
+   "tts": "ಇವತ್ತು: groupby, agg, ಮತ್ತು ಪ್ರತಿ group ಎಣಿಕೆಯಿಂದ grouping ಮತ್ತು aggregation.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-groupby-01",
+   "scene": "lanim",
+   "say": "ಇಲ್ಲಿ ಮೂರು drugs ನ batches ಇವೆ, lab record ಮಾಡಿದ ಹಾಗೆ ಬೆರೆತು. ಪ್ರಶ್ನೆ ಪ್ರತಿ drug ನ mean dissolution.",
+   "tts": "ಇಲ್ಲಿ ಮೂರು drugs ನ batches ಇವೆ, lab record ಮಾಡಿದ ಹಾಗೆ ಬೆರೆತು. ಪ್ರಶ್ನೆ ಪ್ರತಿ drug ನ mean dissolution.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-groupby-02",
+   "scene": "lanim",
+   "say": "ಮೊದಲ step, split. group by drug rows ಅನ್ನು ಒಂದೇ drug name ಇರುವ groups ಆಗಿ ವಿಂಗಡಿಸುತ್ತೆ. ಇವು Metformin rows.",
+   "tts": "ಮೊದಲ step, split. group by drug rows ಅನ್ನು ಒಂದೇ drug name ಇರುವ groups ಆಗಿ ವಿಂಗಡಿಸುತ್ತೆ. ಇವು Metformin rows.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-groupby-03",
+   "scene": "lanim",
+   "say": "ಎರಡನೇ step, apply. Mean ಪ್ರತಿ group ಒಳಗೆ ಪ್ರತ್ಯೇಕವಾಗಿ ಲೆಕ್ಕವಾಗುತ್ತೆ: ಎಪ್ಪತ್ತಾರು ಮತ್ತು ಎಂಬತ್ತೈದು Metformin ಗೆ ಎಂಬತ್ತು point ಐದು ಕೊಡುತ್ತವೆ.",
+   "tts": "ಎರಡನೇ step, apply. Mean ಪ್ರತಿ group ಒಳಗೆ ಪ್ರತ್ಯೇಕವಾಗಿ ಲೆಕ್ಕವಾಗುತ್ತೆ: ಎಪ್ಪತ್ತಾರು ಮತ್ತು ಎಂಬತ್ತೈದು Metformin ಗೆ ಎಂಬತ್ತು point ಐದು ಕೊಡುತ್ತವೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-groupby-04",
+   "scene": "lanim",
+   "say": "ಉಳಿದ ಪ್ರತಿ group ಗೂ ಇದೇ ಆಗುತ್ತೆ, ಒಂದೇ ಸಮಯದಲ್ಲಿ.",
+   "tts": "ಉಳಿದ ಪ್ರತಿ group ಗೂ ಇದೇ ಆಗುತ್ತೆ, ಒಂದೇ ಸಮಯದಲ್ಲಿ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-groupby-05",
+   "scene": "lanim",
+   "say": "ಮೂರನೇ step, combine. ಉತ್ತರಗಳನ್ನು ಒಂದು Series ಆಗಿ ಜೋಡಿಸಲಾಗುತ್ತೆ, drug names ಅದರ labels ಆಗಿ.",
+   "tts": "ಮೂರನೇ step, combine. ಉತ್ತರಗಳನ್ನು ಒಂದು Series ಆಗಿ ಜೋಡಿಸಲಾಗುತ್ತೆ, drug names ಅದರ labels ಆಗಿ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-groupby-06",
+   "scene": "lanim",
+   "say": "Split, apply, combine: pandas ನ ಒಂದು line, ಹನ್ನೆರಡು rows ಆಗಲಿ ಹನ್ನೆರಡು ಸಾವಿರ ಆಗಲಿ, ಪ್ರತಿ drug ಗೆ ಒಂದು ಉತ್ತರ.",
+   "tts": "Split, apply, combine: pandas ನ ಒಂದು line, ಹನ್ನೆರಡು rows ಆಗಲಿ ಹನ್ನೆರಡು ಸಾವಿರ ಆಗಲಿ, ಪ್ರತಿ drug ಗೆ ಒಂದು ಉತ್ತರ.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "groupby rows ಅನ್ನು ಔಷಧದ ಪ್ರಕಾರ ಹಂಚುತ್ತೆ, mean ಪ್ರತಿ group ಗೆ ಒಂದು number ಕೊಡುತ್ತೆ: Metformin ಎಪ್ಪತ್ತಾರು, Paracetamol ಎಂಬತ್ತೈದು.",
+   "tts": "groupby rows ಅನ್ನು ಔಷಧದ ಪ್ರಕಾರ ಹಂಚುತ್ತೆ, mean ಪ್ರತಿ group ಗೆ ಒಂದು number ಕೊಡುತ್ತೆ: Metformin ಎಪ್ಪತ್ತಾರು, Paracetamol ಎಂಬತ್ತೈದು.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "agg ಒಂದೇ table ನಲ್ಲಿ ಪ್ರತಿ group ಗೆ ಹಲವು statistics ಕೊಡುತ್ತೆ, ಇಲ್ಲಿ ಪ್ರತಿ ಔಷಧದ minimum ಮತ್ತು maximum dissolution.",
+   "tts": "agg ಒಂದೇ table ನಲ್ಲಿ ಪ್ರತಿ group ಗೆ ಹಲವು statistics ಕೊಡುತ್ತೆ, ಇಲ್ಲಿ ಪ್ರತಿ ಔಷಧದ minimum ಮತ್ತು maximum dissolution.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "Condition True ಅಥವಾ False column ಮಾಡುತ್ತೆ, ಪ್ರತಿ group ನಲ್ಲಿ ಅದರ sum failures ಎಣಿಸುತ್ತೆ: Metformin ನ ಎರಡೂ batches ಎಂಬತ್ತಕ್ಕಿಂತ ಕೆಳಗೆ, Paracetamol ನದು ಯಾವುದೂ ಇಲ್ಲ.",
+   "tts": "Condition True ಅಥವಾ False column ಮಾಡುತ್ತೆ, ಪ್ರತಿ group ನಲ್ಲಿ ಅದರ sum failures ಎಣಿಸುತ್ತೆ: Metformin ನ ಎರಡೂ batches ಎಂಬತ್ತಕ್ಕಿಂತ ಕೆಳಗೆ, Paracetamol ನದು ಯಾವುದೂ ಇಲ್ಲ.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "ಈ program ಹನ್ನೆರಡು batches ಅನ್ನು drug ಮತ್ತು production line ಇಂದ summarise ಮಾಡುತ್ತೆ.",
+   "tts": "ಈ program ಹನ್ನೆರಡು batches ಅನ್ನು drug ಮತ್ತು production line ಇಂದ summarise ಮಾಡುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "QC results: ಮೂರು drugs ನ ಹನ್ನೆರಡು batches, ಪ್ರತಿಯೊಂದೂ line A ಅಥವಾ line B ಮೇಲೆ ಮಾಡಿದ್ದು. ಹದಿನೆಂಟರಿಂದ ಇಪ್ಪತ್ತೊಂದರವರೆಗಿನ lines ಅವನ್ನು save ಮಾಡಿ q c ಗೆ ಓದುತ್ತವೆ.",
+   "tts": "QC results: ಮೂರು drugs ನ ಹನ್ನೆರಡು batches, ಪ್ರತಿಯೊಂದೂ line A ಅಥವಾ line B ಮೇಲೆ ಮಾಡಿದ್ದು. ಹದಿನೆಂಟರಿಂದ ಇಪ್ಪತ್ತೊಂದರವರೆಗಿನ lines ಅವನ್ನು save ಮಾಡಿ q c ಗೆ ಓದುತ್ತವೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "fail ಅನ್ನುವ mask column: dissolution ಎಂಬತ್ತಕ್ಕಿಂತ ಕಡಿಮೆ ಇರುವ ಪ್ರತಿ batch ಗೆ True.",
+   "tts": "fail ಅನ್ನುವ mask column: dissolution ಎಂಬತ್ತಕ್ಕಿಂತ ಕಡಿಮೆ ಇರುವ ಪ್ರತಿ batch ಗೆ True.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "group by drug batches ಅನ್ನು ಮೂರು groups ಆಗಿ ವಿಭಜಿಸುತ್ತೆ, ಮತ್ತು agg ಪ್ರತಿಯೊಂದರ count, mean ಮತ್ತು minimum dissolution ಲೆಕ್ಕ ಹಾಕುತ್ತೆ.",
+   "tts": "group by drug batches ಅನ್ನು ಮೂರು groups ಆಗಿ ವಿಭಜಿಸುತ್ತೆ, ಮತ್ತು agg ಪ್ರತಿಯೊಂದರ count, mean ಮತ್ತು minimum dissolution ಲೆಕ್ಕ ಹಾಕುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "ಪ್ರತಿ drug ಗೆ ಒಂದು row. Metformin ನ minimum, ಎಪ್ಪತ್ತಾರು, ಮತ್ತು Amoxicillin ನದು, ಎಪ್ಪತ್ತೊಂಬತ್ತು, limit ಗಿಂತ ಕೆಳಗೆ. Paracetamol ನ ಅತ್ಯಂತ ಕೆಟ್ಟ batch pass.",
+   "tts": "ಪ್ರತಿ drug ಗೆ ಒಂದು row. Metformin ನ minimum, ಎಪ್ಪತ್ತಾರು, ಮತ್ತು Amoxicillin ನದು, ಎಪ್ಪತ್ತೊಂಬತ್ತು, limit ಗಿಂತ ಕೆಳಗೆ. Paracetamol ನ ಅತ್ಯಂತ ಕೆಟ್ಟ batch pass.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "ಪ್ರತಿ drug ಒಳಗೆ fail column ನ sum ಅದರ failures ಎಣಿಸುತ್ತೆ, ಯಾಕೆಂದರೆ True ಒಂದು ಅಂತ ಎಣಿಕೆ.",
+   "tts": "ಪ್ರತಿ drug ಒಳಗೆ fail column ನ sum ಅದರ failures ಎಣಿಸುತ್ತೆ, ಯಾಕೆಂದರೆ True ಒಂದು ಅಂತ ಎಣಿಕೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "ದೊಡ್ಡದು ಮೊದಲು sort ಮಾಡಿದ್ದು: Metformin ಎರಡು, Amoxicillin ಒಂದು, Paracetamol ಇಲ್ಲ.",
+   "tts": "ದೊಡ್ಡದು ಮೊದಲು sort ಮಾಡಿದ್ದು: Metformin ಎರಡು, Amoxicillin ಒಂದು, Paracetamol ಇಲ್ಲ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "True ಅಥವಾ False column ನ mean True ಆಗಿರುವ ಭಾಗ. ನೂರರಿಂದ ಗುಣಿಸಿದರೆ ಪ್ರತಿ line ನ percent failure rate.",
+   "tts": "True ಅಥವಾ False column ನ mean True ಆಗಿರುವ ಭಾಗ. ನೂರರಿಂದ ಗುಣಿಸಿದರೆ ಪ್ರತಿ line ನ percent failure rate.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "Line A ಆರರಲ್ಲಿ ಒಂದು batch fail, ಹದಿನಾರು point ಏಳು percent. Line B ಆರರಲ್ಲಿ ಎರಡು, ಮೂವತ್ತಮೂರು point ಮೂರು. Meeting ನ ಪ್ರಶ್ನೆ ಇದೇ.",
+   "tts": "Line A ಆರರಲ್ಲಿ ಒಂದು batch fail, ಹದಿನಾರು point ಏಳು percent. Line B ಆರರಲ್ಲಿ ಎರಡು, ಮೂವತ್ತಮೂರು point ಮೂರು. Meeting ನ ಪ್ರಶ್ನೆ ಇದೇ.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "Group ಮಾಡುವ column ಹೆಸರು ನಿಖರವಾಗಿರಬೇಕು. Capital D ಇರುವ Drug ಇಲ್ಲ, ಅದಕ್ಕೇ KeyError.",
+   "tts": "Group ಮಾಡುವ column ಹೆಸರು ನಿಖರವಾಗಿರಬೇಕು. Capital D ಇರುವ Drug ಇಲ್ಲ, ಅದಕ್ಕೇ KeyError.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "ಮತ್ತು pandas ಗೆ ಗೊತ್ತಿರುವ ಹೆಸರುಗಳನ್ನು ಬಳಸಿ. average ಇಲ್ಲ; ಅದನ್ನು mean ಅಂತಾರೆ, average AttributeError ಕೊಡುತ್ತೆ.",
+   "tts": "ಮತ್ತು pandas ಗೆ ಗೊತ್ತಿರುವ ಹೆಸರುಗಳನ್ನು ಬಳಸಿ. average ಇಲ್ಲ; ಅದನ್ನು mean ಅಂತಾರೆ, average AttributeError ಕೊಡುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "QC table ಅನ್ನು drug ಇಂದ group ಮಾಡಿ, dissolution column ತೆಗೆದುಕೊಂಡು, mean ಕೇಳುತ್ತೀರಿ. ಏನು ಸಿಗುತ್ತೆ?",
+   "tts": "QC table ಅನ್ನು drug ಇಂದ group ಮಾಡಿ, dissolution column ತೆಗೆದುಕೊಂಡು, mean ಕೇಳುತ್ತೀರಿ. ಏನು ಸಿಗುತ್ತೆ?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "ಸರಿಯಾದ ಉತ್ತರ C: One mean dissolution for each drug. groupby drug ಇಂದ ವಿಭಜಿಸುತ್ತೆ, ಪ್ರತಿ group ಮೇಲೆ mean ಅನ್ವಯವಾಗುತ್ತೆ, ಉತ್ತರಗಳು ಜೋಡಣೆ: ಪ್ರತಿ drug ಗೆ ಒಂದು.",
+   "tts": "ಸರಿಯಾದ ಉತ್ತರ C: One mean dissolution for each drug. groupby drug ಇಂದ ವಿಭಜಿಸುತ್ತೆ, ಪ್ರತಿ group ಮೇಲೆ mean ಅನ್ವಯವಾಗುತ್ತೆ, ಉತ್ತರಗಳು ಜೋಡಣೆ: ಪ್ರತಿ drug ಗೆ ಒಂದು.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "tts": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "groupby rows ಅನ್ನು key ಇಂದ ಹಂಚುತ್ತೆ, ಪ್ರತಿ group ಮೇಲೆ mean ತರಹದ function ಹಚ್ಚುತ್ತೆ, ಉತ್ತರಗಳನ್ನು ಜೋಡಿಸುತ್ತೆ: ಪ್ರತಿ group ಗೆ ಒಂದು.",
+   "tts": "groupby rows ಅನ್ನು key ಇಂದ ಹಂಚುತ್ತೆ, ಪ್ರತಿ group ಮೇಲೆ mean ತರಹದ function ಹಚ್ಚುತ್ತೆ, ಉತ್ತರಗಳನ್ನು ಜೋಡಿಸುತ್ತೆ: ಪ್ರತಿ group ಗೆ ಒಂದು.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "count, mean, min ಮತ್ತು max ತರಹದ list ಜೊತೆ agg ಪ್ರತಿ group ಗೆ ಹಲವು statistics ಕೊಡುತ್ತೆ. Mean ಪಕ್ಕ ಯಾವಾಗಲೂ count ತೋರಿಸಿ.",
+   "tts": "count, mean, min ಮತ್ತು max ತರಹದ list ಜೊತೆ agg ಪ್ರತಿ group ಗೆ ಹಲವು statistics ಕೊಡುತ್ತೆ. Mean ಪಕ್ಕ ಯಾವಾಗಲೂ count ತೋರಿಸಿ.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "size ಪ್ರತಿ group ನ rows ಎಣಿಸುತ್ತೆ. ಪ್ರತಿ group ನಲ್ಲಿ True ಅಥವಾ False column ನ sum failures ಎಣಿಸುತ್ತೆ, ಅದರ mean failure fraction.",
+   "tts": "size ಪ್ರತಿ group ನ rows ಎಣಿಸುತ್ತೆ. ಪ್ರತಿ group ನಲ್ಲಿ True ಅಥವಾ False column ನ sum failures ಎಣಿಸುತ್ತೆ, ಅದರ mean failure fraction.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "ಪ್ರತಿ combination ಗೆ keys ನ list ಇಂದ group ಮಾಡಿ, ಅಥವಾ pivot table ಇಂದ grid ಆಗಿ ತೋರಿಸಿ.",
+   "tts": "ಪ್ರತಿ combination ಗೆ keys ನ list ಇಂದ group ಮಾಡಿ, ಅಥವಾ pivot table ಇಂದ grid ಆಗಿ ತೋರಿಸಿ.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "📊",
+   "title": "ಪ್ರತಿ drug ಗೆ ಒಂದು number",
+   "learn": [
+    "groupby() table ಅನ್ನು groups ಆಗಿ ಹೇಗೆ ವಿಭಜಿಸಿ ಪ್ರತಿ group ಗೆ ಒಂದು ಫಲಿತಾಂಶ ಕೊಡುತ್ತೆ",
+    "agg() ಪ್ರತಿ group ಗೆ ಹಲವು statistics ಅನ್ನು ಒಟ್ಟಿಗೆ ಹೇಗೆ ಲೆಕ್ಕ ಹಾಕುತ್ತೆ: count, mean, min ಮತ್ತು max",
+    "size() ಇಂದ ಪ್ರತಿ group ನ rows, ಮತ್ತು mask ನ sum ಇಂದ ಪ್ರತಿ group ನ failures ಎಣಿಸುವುದು ಹೇಗೆ"
+   ],
+   "label": "BP101T · Lesson 4.6",
+   "learnT": "ಈ video ದಲ್ಲಿ"
+  },
+  "lanim": {
+   "title": "Split, apply, combine",
+   "actors": [
+    {
+     "id": "rows",
+     "type": "card",
+     "title": "qc[[\"drug\", \"dissolution\"]]",
+     "icon": "🧪",
+     "color": "slate",
+     "mono": true,
+     "lines": [
+      "Paracetamol   92",
+      "Metformin     76",
+      "Amoxicillin   79",
+      "Paracetamol   88",
+      "Metformin     85",
+      "Amoxicillin   91"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 320,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 172
+     }
+    },
+    {
+     "id": "split",
+     "type": "pill",
+     "text": "1 · split: one group per drug",
+     "color": "indigo",
+     "desktop": {
+      "x": 400,
+      "y": 44,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 196,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "apply",
+     "type": "pill",
+     "text": "2 · apply: mean() in each group",
+     "color": "amber",
+     "desktop": {
+      "x": 400,
+      "y": 104,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 236,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "combine",
+     "type": "pill",
+     "text": "3 · combine: one answer per drug",
+     "color": "emerald",
+     "desktop": {
+      "x": 400,
+      "y": 164,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 276,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 244,
+      "w": 720,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 324,
+      "w": 328,
+      "h": 264
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "rows"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "scanLines",
+       "target": "rows"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "split"
+      },
+      {
+       "do": "pulse",
+       "target": "split"
+      },
+      {
+       "do": "highlightLine",
+       "target": "rows",
+       "line": 1
+      },
+      {
+       "do": "highlightLine",
+       "target": "rows",
+       "line": 4
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "apply"
+      },
+      {
+       "do": "pulse",
+       "target": "apply"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Metformin: (76 + 85) / 2 = 80.5"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Amoxicillin: (79 + 91) / 2 = 85.0"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Paracetamol: (92 + 88) / 2 = 90.0"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "combine"
+      },
+      {
+       "do": "pulse",
+       "target": "combine"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Amoxicillin 85.0 · Metformin 80.5 · Paracetamol 90.0"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "qc.groupby(\"drug\")[\"dissolution\"].mean()"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "ಪ್ರತಿ group ಗೆ ಒಂದು number: groupby()",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import pandas as pd\nqc = pd.DataFrame({\n    \"drug\": [\"Paracetamol\", \"Metformin\"] * 2,\n    \"diss\": [82, 78, 88, 74],\n})\nprint(qc.groupby(\"drug\")[\"diss\"].mean())",
+   "output": "drug\nMetformin      76.0\nParacetamol    85.0\nName: diss, dtype: float64",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "ಪ್ರತಿ group ಗೆ ಹಲವು numbers: agg()",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import pandas as pd\nqc = pd.DataFrame({\n    \"drug\": [\"Paracetamol\", \"Metformin\"] * 2,\n    \"diss\": [82, 78, 88, 74],\n})\nprint(qc.groupby(\"drug\")[\"diss\"].agg([\"min\", \"max\"]))",
+   "output": "             min  max\ndrug                 \nMetformin     74   78\nParacetamol   82   88",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "ಪ್ರತಿ group ನ ಎಣಿಕೆ: size() ಮತ್ತು mask ನ sum",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import pandas as pd\nqc = pd.DataFrame({\n    \"drug\": [\"Paracetamol\", \"Metformin\"] * 2,\n    \"diss\": [82, 78, 88, 74],\n})\nqc[\"fail\"] = qc[\"diss\"] < 80\nprint(qc.groupby(\"drug\")[\"fail\"].sum())",
+   "output": "drug\nMetformin      2\nParacetamol    0\nName: fail, dtype: int64",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "qc_summary.py",
+   "code": "import pandas as pd\n\n# QC results for twelve batches, made on two production lines\ndata = \"\"\"batch,drug,line,assay,dissolution\nB201,Paracetamol,A,99.2,92\nB202,Paracetamol,B,94.1,88\nB203,Metformin,A,101.5,76\nB204,Metformin,B,100.3,85\nB205,Paracetamol,A,103.8,90\nB206,Amoxicillin,B,98.7,79\nB207,Metformin,A,97.9,83\nB208,Amoxicillin,A,102.2,91\nB209,Paracetamol,B,100.9,87\nB210,Amoxicillin,B,96.4,84\nB211,Metformin,B,99.6,78\nB212,Paracetamol,A,98.5,93\n\"\"\"\nwith open(\"qc_lines.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_lines.csv\")\nqc[\"fail\"] = qc[\"dissolution\"] < 80\nsummary = qc.groupby(\"drug\")[\"dissolution\"].agg([\"count\", \"mean\", \"min\"])\nprint(summary.round(1))\nfails = qc.groupby(\"drug\")[\"fail\"].sum()\nprint(fails.sort_values(ascending=False))\nrate = qc.groupby(\"line\")[\"fail\"].mean() * 100\nprint(rate.round(1))\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {
+      "data": "the file's text, 13 lines",
+      "qc": "a DataFrame, 12 rows x 5 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 22,
+     "vars": {
+      "qc": "a DataFrame, 12 rows x 6 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 23,
+     "vars": {
+      "summary": "a DataFrame, 3 rows x 3 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 24,
+     "vars": {},
+     "output": "             count  mean  min\ndrug                         \nAmoxicillin      3  84.7   79\nMetformin        4  80.5   76\nParacetamol      5  90.0   87"
+    },
+    {
+     "line": 25,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 26,
+     "vars": {},
+     "output": "drug\nMetformin      2\nAmoxicillin    1\nParacetamol    0\nName: fail, dtype: int64"
+    },
+    {
+     "line": 27,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 28,
+     "vars": {},
+     "output": "line\nA    16.7\nB    33.3\nName: fail, dtype: float64"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "ಇಲ್ಲದ column ಇಂದ group ಮಾಡುವುದು",
+   "code": "import pandas as pd\n\nqc = pd.DataFrame({\"drug\": [\"Metformin\", \"Metformin\"], \"assay\": [101.5, 97.9]})\nprint(qc.groupby(\"Drug\")[\"assay\"].mean())",
+   "errorLine": 4,
+   "output": "KeyError: 'Drug'"
+  },
+  "e2": {
+   "title": "pandas ಗೆ ಗೊತ್ತಿಲ್ಲದ statistic",
+   "code": "import pandas as pd\n\nqc = pd.DataFrame({\"drug\": [\"Metformin\", \"Metformin\"], \"assay\": [101.5, 97.9]})\nprint(qc.groupby(\"drug\")[\"assay\"].agg([\"mean\", \"average\"]))",
+   "errorLine": 4,
+   "output": "AttributeError: 'SeriesGroupBy' object has no attribute 'average'"
+  },
+  "lrecap": {
+   "items": [
+    "df.groupby(\"key\")[\"col\"].mean() rows ಅನ್ನು key ಇಂದ split ಮಾಡಿ, ಪ್ರತಿ group ಮೇಲೆ mean apply ಮಾಡಿ, ಉತ್ತರಗಳನ್ನು combine ಮಾಡುತ್ತೆ: ಪ್ರತಿ group ಗೆ ಒಂದು.",
+    ".agg([\"count\", \"mean\", \"min\", \"max\"]) ಪ್ರತಿ group ಗೆ ಹಲವು statistics ಕೊಡುತ್ತೆ; mean ಪಕ್ಕ ಯಾವಾಗಲೂ count ತೋರಿಸಿ.",
+    "size() ಪ್ರತಿ group ನ rows ಎಣಿಸುತ್ತೆ; True/False column ನ ಪ್ರತಿ group sum failures ಎಣಿಸುತ್ತೆ, ಅದರ mean failure ಭಾಗ.",
+    "ಪ್ರತಿ combination ಗೆ keys ನ list ಇಂದ group ಮಾಡಿ, ಅಥವಾ pd.pivot_table(df, values, index, columns, aggfunc) ಇಂದ grid ಮಾಡಿ."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

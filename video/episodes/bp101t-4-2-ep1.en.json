@@ -1,0 +1,555 @@
+{
+ "course": "bp101t",
+ "lesson": "4-2",
+ "episode": 1,
+ "lang": "en",
+ "engine": "sarvam",
+ "speaker": "ritu_en_edtech",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "Nobody types a thousand rows of stock into a program. The data is already in a CSV file or an Excel workbook.",
+   "tts": "Nobody types a thousand rows of stock into a program. The data is already in a CSV file or an Excel workbook.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "Today: reading CSV and Excel files into pandas in one line, and writing results back out.",
+   "tts": "Today: reading CSV and Excel files into pandas in one line, and writing results back out.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-readcsv-01",
+   "scene": "lanim",
+   "say": "The store's stock arrives as a CSV file: plain text, with commas between the values.",
+   "tts": "The store's stock arrives as a CSV file: plain text, with commas between the values.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-readcsv-02",
+   "scene": "lanim",
+   "say": "read csv takes the first line, the header, and turns it into the column names.",
+   "tts": "read csv takes the first line, the header, and turns it into the column names.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-readcsv-03",
+   "scene": "lanim",
+   "say": "Every other line is split at its commas into the values of one row.",
+   "tts": "Every other line is split at its commas into the values of one row.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-readcsv-04",
+   "scene": "lanim",
+   "say": "Columns that hold only numbers are stored as numbers, so there is no float to write.",
+   "tts": "Columns that hold only numbers are stored as numbers, so there is no float to write.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-readcsv-05",
+   "scene": "lanim",
+   "say": "With index col set to medicine, the names become the row labels, and the file is now a DataFrame.",
+   "tts": "With index col set to medicine, the names become the row labels, and the file is now a DataFrame.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-readcsv-06",
+   "scene": "lanim",
+   "say": "One line read the whole file. The stock column can be added straight away: four hundred and seventy five strips.",
+   "tts": "One line read the whole file. The stock column can be added straight away: four hundred and seventy five strips.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "pandas reads the whole file into a DataFrame in one line. The header becomes the column names, and the numbers are already numbers.",
+   "tts": "pandas reads the whole file into a DataFrame in one line. The header becomes the column names, and the numbers are already numbers.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "Choosing the drug column as the index labels each row by its drug, so you can ask for Metformin's strips by name: forty-five.",
+   "tts": "Choosing the drug column as the index labels each row by its drug, so you can ask for Metformin's strips by name: forty-five.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "Writing the table out saves it as a new CSV file. index equals False leaves out the row numbers, so reading it back gives the same three rows and two columns.",
+   "tts": "Writing the table out saves it as a new CSV file. index equals False leaves out the row numbers, so reading it back gives the same three rows and two columns.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "This program reads a pharmacy's stock file into a DataFrame and answers a question about it.",
+   "tts": "This program reads a pharmacy's stock file into a DataFrame and answers a question about it.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "First, pandas, under its usual short name pd.",
+   "tts": "First, pandas, under its usual short name pd.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "These lines only create the file, standing in for the store sending it to you. In real work the file would already be on your computer.",
+   "tts": "These lines only create the file, standing in for the store sending it to you. In real work the file would already be on your computer.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "The first line of the file is the header: the names of the four columns, separated by commas.",
+   "tts": "The first line of the file is the header: the names of the four columns, separated by commas.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "Then one line per medicine: its name, stock, price and expiry month.",
+   "tts": "Then one line per medicine: its name, stock, price and expiry month.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "Here is the whole import: read csv, with index col set to medicine, so the names become the row labels.",
+   "tts": "Here is the whole import: read csv, with index col set to medicine, so the names become the row labels.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "The register, read from the file. The word medicine on its own line is the name of the index.",
+   "tts": "The register, read from the file. The word medicine on its own line is the name of the index.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "Four rows and three columns. The medicine names are labels now, so they are not counted as a column.",
+   "tts": "Four rows and three columns. The medicine names are labels now, so they are not counted as a column.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "And because stock arrived as numbers, it can be added straight away: four hundred and seventy five strips. No float anywhere.",
+   "tts": "And because stock arrived as numbers, it can be added straight away: four hundred and seventy five strips. No float anywhere.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "A file name has to match exactly, capital letters too. Stock with a capital S doesn't exist, so pandas gives a FileNotFoundError.",
+   "tts": "A file name has to match exactly, capital letters too. Stock with a capital S doesn't exist, so pandas gives a FileNotFoundError.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "And if you ask for a column the file doesn't have, pandas stops with a ValueError.",
+   "tts": "And if you ask for a column the file doesn't have, pandas stops with a ValueError.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "pandas reads a workbook with two sheets, March and April, without naming a sheet. Which sheet does it read?",
+   "tts": "pandas reads a workbook with two sheets, March and April, without naming a sheet. Which sheet does it read?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "The answer is C: March, the first. Without a sheet name, pandas reads the first sheet. Name the sheet you want.",
+   "tts": "The answer is C: March, the first. Without a sheet name, pandas reads the first sheet. Name the sheet you want.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "Let's recap.",
+   "tts": "Let's recap.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "pandas reads a CSV file into a DataFrame in one line: the header becomes column names, lines become rows, and number columns become numbers.",
+   "tts": "pandas reads a CSV file into a DataFrame in one line: the header becomes column names, lines become rows, and number columns become numbers.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "index col makes a column the row labels, and use cols reads only the columns you list.",
+   "tts": "index col makes a column the row labels, and use cols reads only the columns you list.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "sep sets the separator. Instrument files are often tab-separated. If you get one column after reading, the separator is wrong.",
+   "tts": "sep sets the separator. Instrument files are often tab-separated. If you get one column after reading, the separator is wrong.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "For an Excel workbook, give the sheet name to read one sheet. Without it, you get the first sheet.",
+   "tts": "For an Excel workbook, give the sheet name to read one sheet. Without it, you get the first sheet.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "📥",
+   "title": "Nobody types the data in",
+   "learn": [
+    "How to read a CSV file into a DataFrame with pd.read_csv(), numbers arriving as numbers",
+    "How to choose the row labels with index_col, and only the columns you need with usecols",
+    "How to read files split by something other than commas, like tab-separated instrument exports, with sep"
+   ],
+   "label": "BP101T · Lesson 4.2",
+   "learnT": "In this video"
+  },
+  "lanim": {
+   "title": "From a file to a table",
+   "actors": [
+    {
+     "id": "file",
+     "type": "card",
+     "title": "stock.csv",
+     "icon": "📄",
+     "color": "slate",
+     "mono": true,
+     "lines": [
+      "medicine,stock,price,expiry",
+      "Paracetamol,120,10.5,2027-03",
+      "Amoxicillin,45,85.0,2026-08",
+      "Metformin,0,24.0,2027-11"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 340,
+      "h": 150
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 130
+     }
+    },
+    {
+     "id": "s1",
+     "type": "pill",
+     "text": "1. Header → column names",
+     "color": "indigo",
+     "desktop": {
+      "x": 420,
+      "y": 30,
+      "w": 340,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 152,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "s2",
+     "type": "pill",
+     "text": "2. Split each line at the commas",
+     "color": "amber",
+     "desktop": {
+      "x": 420,
+      "y": 74,
+      "w": 340,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 190,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "s3",
+     "type": "pill",
+     "text": "3. Number columns become numbers",
+     "color": "emerald",
+     "desktop": {
+      "x": 420,
+      "y": 118,
+      "w": 340,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 228,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "frame",
+     "type": "card",
+     "title": "register · a DataFrame",
+     "icon": "📊",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "             stock  price   expiry",
+      "Paracetamol    120   10.5  2027-03",
+      "Amoxicillin     45   85.0  2026-08",
+      "Metformin        0   24.0  2027-11"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 190,
+      "w": 720,
+      "h": 140
+     },
+     "mobile": {
+      "x": 16,
+      "y": 268,
+      "w": 328,
+      "h": 150
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 344,
+      "w": 720,
+      "h": 100
+     },
+     "mobile": {
+      "x": 16,
+      "y": 428,
+      "w": 328,
+      "h": 160
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "file"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "scanLines",
+       "target": "file"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "s1"
+      },
+      {
+       "do": "pulse",
+       "target": "s1"
+      },
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "s2"
+      },
+      {
+       "do": "pulse",
+       "target": "s2"
+      },
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 1
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "s3"
+      },
+      {
+       "do": "pulse",
+       "target": "s3"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "frame"
+      },
+      {
+       "do": "connect",
+       "id": "c1",
+       "from": "file",
+       "to": "frame",
+       "color": "indigo"
+      },
+      {
+       "do": "pulse",
+       "target": "frame"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Rows, columns: (4, 3)"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Total strips: 475"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "One line instead of a loop",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "import pandas as pd\nstock = pd.read_csv(\"stock.csv\")\nprint(stock)",
+   "output": "          drug  strips\n0  Paracetamol     120\n1    Metformin      45\n2      Insulin       0",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "Choose the labels and the columns: index_col and usecols",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "import pandas as pd\nstock = pd.read_csv(\"stock.csv\", index_col=\"drug\")\nprint(stock[\"strips\"][\"Metformin\"])",
+   "output": "45",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "Writing results out: to_csv",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "import pandas as pd\nstock = pd.read_csv(\"stock.csv\")\nstock.to_csv(\"backup.csv\", index=False)\nprint(pd.read_csv(\"backup.csv\").shape)",
+   "output": "(3, 2)",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "stock_import.py",
+   "code": "import pandas as pd\n\n# The store sends today's stock as a CSV file\nwith open(\"stock.csv\", \"w\") as f:\n    f.write(\"medicine,stock,price,expiry\\n\")\n    f.write(\"Paracetamol,120,10.5,2027-03\\n\")\n    f.write(\"Amoxicillin,45,85.0,2026-08\\n\")\n    f.write(\"Metformin,0,24.0,2027-11\\n\")\n    f.write(\"Cetirizine,310,34.5,2026-12\\n\")\n\nregister = pd.read_csv(\"stock.csv\", index_col=\"medicine\")\nprint(register)\nprint(\"Rows, columns:\", register.shape)\nprint(\"Total strips:\", register[\"stock\"].sum())\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {
+      "pd": "<the pandas library>"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 11,
+     "vars": {
+      "register": "a DataFrame, 4 rows x 3 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 12,
+     "vars": {},
+     "output": "             stock  price   expiry\nmedicine                          \nParacetamol    120   10.5  2027-03\nAmoxicillin     45   85.0  2026-08\nMetformin        0   24.0  2027-11\nCetirizine     310   34.5  2026-12"
+    },
+    {
+     "line": 13,
+     "vars": {},
+     "output": "Rows, columns: (4, 3)"
+    },
+    {
+     "line": 14,
+     "vars": {},
+     "output": "Total strips: 475"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "A file name that does not exist",
+   "code": "import pandas as pd\n\nregister = pd.read_csv(\"Stock.csv\")",
+   "errorLine": 3,
+   "output": "FileNotFoundError: [Errno 2] No such file or directory: 'Stock.csv'"
+  },
+  "e2": {
+   "title": "A column in usecols that the file does not have",
+   "code": "import pandas as pd\n\nwith open(\"stock.csv\", \"w\") as f:\n    f.write(\"medicine,stock,price\\nParacetamol,120,10.5\\n\")\nregister = pd.read_csv(\"stock.csv\", usecols=[\"medicine\", \"Stock\"])",
+   "errorLine": 5,
+   "output": "ValueError: Usecols do not match columns, columns expected but not found: ['Stock']"
+  },
+  "lrecap": {
+   "items": [
+    "pd.read_csv(\"file.csv\") reads a CSV file into a DataFrame in one line: header to column names, lines to rows, number columns to numbers.",
+    "index_col makes a column the row labels; usecols reads only the columns you list.",
+    "sep sets the separator. Instrument files are often tab-separated (sep=\"\\t\"); one column after reading means the separator is wrong.",
+    "pd.read_excel(\"file.xlsx\", sheet_name=\"April\") reads one sheet of a workbook; without sheet_name you get the first sheet."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

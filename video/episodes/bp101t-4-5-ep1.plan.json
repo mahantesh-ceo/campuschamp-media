@@ -1,0 +1,139 @@
+{
+ "order": [
+  "lhook",
+  "sting",
+  "lanim",
+  "c1",
+  "c2",
+  "c3",
+  "lwalk",
+  "e1",
+  "e2",
+  "quiz",
+  "lrecap",
+  "end"
+ ],
+ "hold": {
+  "lhook": 1.2,
+  "sting": 2.8,
+  "lanim": 1.2,
+  "c1": 1.8,
+  "c2": 1.8,
+  "c3": 1.8,
+  "lwalk": 1.4,
+  "e1": 1.4,
+  "e2": 1.4,
+  "quiz": 1.4,
+  "lrecap": 1.4,
+  "end": 6
+ },
+ "chapters": {
+  "en": {
+   "lhook": "Intro",
+   "lanim": "A mask lets the right rows through",
+   "c1": "Keep the rows where it is True",
+   "c2": "Two conditions: & and |",
+   "c3": ".loc: rows and columns together, and setting values",
+   "lwalk": "Walkthrough",
+   "e1": "Common errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practise"
+  },
+  "hi": {
+   "lhook": "Intro",
+   "lanim": "मुख्य बात",
+   "c1": "जहाँ True है वे rows रखिए",
+   "c2": "दो conditions: & और |",
+   "c3": ".loc: rows और columns एक साथ, और values set करना",
+   "lwalk": "Walkthrough",
+   "e1": "आम errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  },
+  "kn": {
+   "lhook": "Intro",
+   "lanim": "ಮುಖ್ಯ ವಿಷಯ",
+   "c1": "True ಇರುವ rows ಉಳಿಸಿ",
+   "c2": "ಎರಡು conditions: & ಮತ್ತು |",
+   "c3": ".loc: rows ಮತ್ತು columns ಒಟ್ಟಿಗೆ, ಮತ್ತು values set ಮಾಡುವುದು",
+   "lwalk": "Walkthrough",
+   "e1": "ಸಾಮಾನ್ಯ errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  }
+ },
+ "title": {
+  "en": "Filtering and selecting data",
+  "hi": "Data filter और select करना",
+  "kn": "Data filter ಮತ್ತು select ಮಾಡುವುದು"
+ },
+ "quiz": {
+  "en": {
+   "q": "A batch has an assay of exactly 105.0. Is qc[\"assay\"].between(95, 105) True for it?",
+   "options": [
+    "No, 105 is the limit",
+    "It raises an error",
+    "Yes, between() includes both ends"
+   ],
+   "answer": 2
+  },
+  "hi": {
+   "q": "एक batch का assay ठीक 105.0 है। क्या उसके लिए qc[\"assay\"].between(95, 105) True है?",
+   "options": [
+    "No, 105 is the limit",
+    "It raises an error",
+    "Yes, between() includes both ends"
+   ],
+   "answer": 2
+  },
+  "kn": {
+   "q": "ಒಂದು batch ನ assay ನಿಖರವಾಗಿ 105.0. ಅದಕ್ಕೆ qc[\"assay\"].between(95, 105) True ಆಗುತ್ತಾ?",
+   "options": [
+    "No, 105 is the limit",
+    "It raises an error",
+    "Yes, between() includes both ends"
+   ],
+   "answer": 2
+  }
+ },
+ "recap": {
+  "en": [
+   "df[\"a\"] selects one column (a Series); df[[\"a\", \"b\"]] selects several (a DataFrame).",
+   "A condition such as df[\"assay\"] < 95 makes a mask: True or False for every row. mask.sum() counts the Trues.",
+   "df[mask] filters: it keeps only the True rows, with their labels, and leaves df unchanged.",
+   "Combine masks with &, | and ~, each condition in brackets; between(low, high) tests a range, ends included, and isin([...]) tests a list."
+  ],
+  "hi": [
+   "df[\"a\"] एक column चुनता है (Series); df[[\"a\", \"b\"]] कई चुनता है (DataFrame)।",
+   "df[\"assay\"] < 95 जैसी condition mask बनाती है: हर row के लिए True या False। mask.sum() Trues गिनता है।",
+   "df[mask] filter करता है: सिर्फ़ True rows उनके labels के साथ रखता है, और df को नहीं बदलता।",
+   "Masks को &, | और ~ से जोड़िए, हर condition brackets में; between(low, high) range test करता है, सिरे शामिल, और isin([...]) list test करता है।"
+  ],
+  "kn": [
+   "df[\"a\"] ಒಂದು column ಆಯ್ಕೆ ಮಾಡುತ್ತೆ (Series); df[[\"a\", \"b\"]] ಹಲವು (DataFrame).",
+   "df[\"assay\"] < 95 ತರಹದ condition mask ಮಾಡುತ್ತೆ: ಪ್ರತಿ row ಗೆ True ಅಥವಾ False. mask.sum() Trues ಎಣಿಸುತ್ತೆ.",
+   "df[mask] filter ಮಾಡುತ್ತೆ: True rows ಅನ್ನು ಮಾತ್ರ ಅವುಗಳ labels ಜೊತೆ ಉಳಿಸುತ್ತೆ, df ಅನ್ನು ಬದಲಿಸಲ್ಲ.",
+   "Masks ಅನ್ನು &, | ಮತ್ತು ~ ಇಂದ ಜೋಡಿಸಿ, ಪ್ರತಿ condition brackets ನಲ್ಲಿ; between(low, high) range test ಮಾಡುತ್ತೆ, ತುದಿಗಳು ಸೇರಿ, isin([...]) list test ಮಾಡುತ್ತೆ."
+  ]
+ },
+ "next": {
+  "en": {
+   "label": "Next: Lesson 4.6",
+   "title": "Grouping and aggregation",
+   "desc": "Practise this lesson with instant feedback, in your language."
+  },
+  "hi": {
+   "label": "आगे: Lesson 4.6",
+   "title": "Grouping और aggregation",
+   "desc": "इस lesson की practice कीजिए, तुरंत feedback के साथ, अपनी भाषा में।"
+  },
+  "kn": {
+   "label": "ಮುಂದೆ: Lesson 4.6",
+   "title": "Grouping ಮತ್ತು aggregation",
+   "desc": "ಈ lesson ಅನ್ನು ತಕ್ಷಣದ feedback ಜೊತೆ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ practice ಮಾಡಿ."
+  }
+ }
+}

@@ -1,0 +1,555 @@
+{
+ "course": "bp101t",
+ "lesson": "4-2",
+ "episode": 1,
+ "lang": "kn",
+ "engine": "sarvam",
+ "speaker": "chaitra_kn_conversation",
+ "voiceName": "Chaitra",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "ಸಾವಿರ rows stock ಅನ್ನು ಯಾರೂ program ಗೆ type ಮಾಡಲ್ಲ. Data ಮೊದಲೇ CSV file ಅಥವಾ Excel workbook ನಲ್ಲಿ ಇರುತ್ತೆ.",
+   "tts": "ಸಾವಿರ rows stock ಅನ್ನು ಯಾರೂ program ಗೆ type ಮಾಡಲ್ಲ. Data ಮೊದಲೇ CSV file ಅಥವಾ Excel workbook ನಲ್ಲಿ ಇರುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "ಇವತ್ತು: CSV ಮತ್ತು Excel files ಅನ್ನು ಒಂದೇ line ನಲ್ಲಿ pandas ಗೆ ಓದುವುದು, ಮತ್ತು results ವಾಪಸ್ ಬರೆಯುವುದು.",
+   "tts": "ಇವತ್ತು: CSV ಮತ್ತು Excel files ಅನ್ನು ಒಂದೇ line ನಲ್ಲಿ pandas ಗೆ ಓದುವುದು, ಮತ್ತು results ವಾಪಸ್ ಬರೆಯುವುದು.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-readcsv-01",
+   "scene": "lanim",
+   "say": "Store ನ stock ಒಂದು CSV file ಆಗಿ ಬರುತ್ತೆ: ಸಾದಾ text, values ನಡುವೆ commas.",
+   "tts": "Store ನ stock ಒಂದು CSV file ಆಗಿ ಬರುತ್ತೆ: ಸಾದಾ text, values ನಡುವೆ commas.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-readcsv-02",
+   "scene": "lanim",
+   "say": "read csv ಮೊದಲ line, header, ತೆಗೆದುಕೊಂಡು ಅದನ್ನು column ಹೆಸರುಗಳಾಗಿ ಮಾಡುತ್ತೆ.",
+   "tts": "read csv ಮೊದಲ line, header, ತೆಗೆದುಕೊಂಡು ಅದನ್ನು column ಹೆಸರುಗಳಾಗಿ ಮಾಡುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-readcsv-03",
+   "scene": "lanim",
+   "say": "ಉಳಿದ ಪ್ರತಿ line ತನ್ನ commas ನಲ್ಲಿ ಬೇರ್ಪಟ್ಟು ಒಂದು row ನ values ಆಗುತ್ತೆ.",
+   "tts": "ಉಳಿದ ಪ್ರತಿ line ತನ್ನ commas ನಲ್ಲಿ ಬೇರ್ಪಟ್ಟು ಒಂದು row ನ values ಆಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-readcsv-04",
+   "scene": "lanim",
+   "say": "Numbers ಮಾತ್ರ ಇರುವ columns numbers ಆಗಿ ಇಡಲಾಗುತ್ತವೆ, ಹಾಗಾಗಿ float ಬರೆಯುವ ಅಗತ್ಯ ಇಲ್ಲ.",
+   "tts": "Numbers ಮಾತ್ರ ಇರುವ columns numbers ಆಗಿ ಇಡಲಾಗುತ್ತವೆ, ಹಾಗಾಗಿ float ಬರೆಯುವ ಅಗತ್ಯ ಇಲ್ಲ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-readcsv-05",
+   "scene": "lanim",
+   "say": "index col ಅನ್ನು medicine ಆಗಿಟ್ಟಾಗ ಹೆಸರುಗಳು row labels ಆಗುತ್ತವೆ, file ಈಗ ಒಂದು DataFrame.",
+   "tts": "index col ಅನ್ನು medicine ಆಗಿಟ್ಟಾಗ ಹೆಸರುಗಳು row labels ಆಗುತ್ತವೆ, file ಈಗ ಒಂದು DataFrame.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-readcsv-06",
+   "scene": "lanim",
+   "say": "ಒಂದು line ಇಡೀ file ಓದಿತು. Stock column ತಕ್ಷಣ ಕೂಡಿಸಬಹುದು: ನಾನೂರ ಎಪ್ಪತ್ತೈದು strips.",
+   "tts": "ಒಂದು line ಇಡೀ file ಓದಿತು. Stock column ತಕ್ಷಣ ಕೂಡಿಸಬಹುದು: ನಾನೂರ ಎಪ್ಪತ್ತೈದು strips.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "pandas ಇಡೀ file ಅನ್ನು ಒಂದೇ line ನಲ್ಲಿ DataFrame ಆಗಿ ಓದುತ್ತೆ. Header column ಹೆಸರುಗಳಾಗುತ್ತೆ, numbers ಮೊದಲೇ numbers ಆಗಿರುತ್ತವೆ.",
+   "tts": "pandas ಇಡೀ file ಅನ್ನು ಒಂದೇ line ನಲ್ಲಿ DataFrame ಆಗಿ ಓದುತ್ತೆ. Header column ಹೆಸರುಗಳಾಗುತ್ತೆ, numbers ಮೊದಲೇ numbers ಆಗಿರುತ್ತವೆ.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "Drug column ಅನ್ನು index ಆಗಿ ಆರಿಸಿದರೆ ಪ್ರತಿ row ಗೆ ಅದರ ಔಷಧದ label ಬರುತ್ತೆ, ಹಾಗಾಗಿ Metformin ನ strips ಅನ್ನು ಹೆಸರಿಂದ ಕೇಳಬಹುದು: ನಲವತ್ತೈದು.",
+   "tts": "Drug column ಅನ್ನು index ಆಗಿ ಆರಿಸಿದರೆ ಪ್ರತಿ row ಗೆ ಅದರ ಔಷಧದ label ಬರುತ್ತೆ, ಹಾಗಾಗಿ Metformin ನ strips ಅನ್ನು ಹೆಸರಿಂದ ಕೇಳಬಹುದು: ನಲವತ್ತೈದು.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "Table ಅನ್ನು ಹೊರಗೆ ಬರೆದರೆ ಅದು ಹೊಸ CSV file ಆಗಿ save ಆಗುತ್ತೆ. index ಸಮ False row numbers ಬಿಡುತ್ತೆ, ಹಾಗಾಗಿ ವಾಪಸ್ ಓದಿದಾಗ ಅದೇ ಮೂರು rows ಮತ್ತು ಎರಡು columns ಸಿಗುತ್ತವೆ.",
+   "tts": "Table ಅನ್ನು ಹೊರಗೆ ಬರೆದರೆ ಅದು ಹೊಸ CSV file ಆಗಿ save ಆಗುತ್ತೆ. index ಸಮ False row numbers ಬಿಡುತ್ತೆ, ಹಾಗಾಗಿ ವಾಪಸ್ ಓದಿದಾಗ ಅದೇ ಮೂರು rows ಮತ್ತು ಎರಡು columns ಸಿಗುತ್ತವೆ.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "ಈ program pharmacy ಯ stock file ಅನ್ನು DataFrame ಗೆ ಓದಿ ಅದರ ಬಗ್ಗೆ ಒಂದು ಪ್ರಶ್ನೆಗೆ ಉತ್ತರಿಸುತ್ತೆ.",
+   "tts": "ಈ program pharmacy ಯ stock file ಅನ್ನು DataFrame ಗೆ ಓದಿ ಅದರ ಬಗ್ಗೆ ಒಂದು ಪ್ರಶ್ನೆಗೆ ಉತ್ತರಿಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "ಮೊದಲು pandas, ಅದರ ಸಾಮಾನ್ಯ ಸಣ್ಣ ಹೆಸರು pd ಜೊತೆ.",
+   "tts": "ಮೊದಲು pandas, ಅದರ ಸಾಮಾನ್ಯ ಸಣ್ಣ ಹೆಸರು pd ಜೊತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "ಈ lines file ಅನ್ನು ಮಾತ್ರ ಮಾಡುತ್ತವೆ, store ಅದನ್ನು ಕಳಿಸುವ ಬದಲಿಗೆ. ನಿಜವಾದ ಕೆಲಸದಲ್ಲಿ file ಮೊದಲೇ ನಿಮ್ಮ computer ನಲ್ಲಿ ಇರುತ್ತೆ.",
+   "tts": "ಈ lines file ಅನ್ನು ಮಾತ್ರ ಮಾಡುತ್ತವೆ, store ಅದನ್ನು ಕಳಿಸುವ ಬದಲಿಗೆ. ನಿಜವಾದ ಕೆಲಸದಲ್ಲಿ file ಮೊದಲೇ ನಿಮ್ಮ computer ನಲ್ಲಿ ಇರುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "File ನ ಮೊದಲ line header: ನಾಲ್ಕು columns ಹೆಸರುಗಳು, commas ಇಂದ ಬೇರ್ಪಟ್ಟು.",
+   "tts": "File ನ ಮೊದಲ line header: ನಾಲ್ಕು columns ಹೆಸರುಗಳು, commas ಇಂದ ಬೇರ್ಪಟ್ಟು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "ನಂತರ ಪ್ರತಿ medicine ಗೆ ಒಂದು line: ಅದರ ಹೆಸರು, stock, price ಮತ್ತು expiry ತಿಂಗಳು.",
+   "tts": "ನಂತರ ಪ್ರತಿ medicine ಗೆ ಒಂದು line: ಅದರ ಹೆಸರು, stock, price ಮತ್ತು expiry ತಿಂಗಳು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "ಇದೇ ಇಡೀ import: read csv, index col ಅನ್ನು medicine ಆಗಿಟ್ಟು, ಹೆಸರುಗಳು row labels ಆಗಲಿ ಅಂತ.",
+   "tts": "ಇದೇ ಇಡೀ import: read csv, index col ಅನ್ನು medicine ಆಗಿಟ್ಟು, ಹೆಸರುಗಳು row labels ಆಗಲಿ ಅಂತ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "File ಇಂದ ಓದಿದ register. ತನ್ನದೇ line ನಲ್ಲಿರುವ medicine ಪದ index ನ ಹೆಸರು.",
+   "tts": "File ಇಂದ ಓದಿದ register. ತನ್ನದೇ line ನಲ್ಲಿರುವ medicine ಪದ index ನ ಹೆಸರು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "ನಾಲ್ಕು rows ಮತ್ತು ಮೂರು columns. Medicines ಹೆಸರುಗಳು ಈಗ labels, ಹಾಗಾಗಿ ಅವನ್ನು column ಅಂತ ಎಣಿಸಲ್ಲ.",
+   "tts": "ನಾಲ್ಕು rows ಮತ್ತು ಮೂರು columns. Medicines ಹೆಸರುಗಳು ಈಗ labels, ಹಾಗಾಗಿ ಅವನ್ನು column ಅಂತ ಎಣಿಸಲ್ಲ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "Stock numbers ಆಗಿ ಬಂದಿದ್ದರಿಂದ ತಕ್ಷಣ ಕೂಡಿಸಬಹುದು: ನಾನೂರ ಎಪ್ಪತ್ತೈದು strips. ಎಲ್ಲೂ float ಇಲ್ಲ.",
+   "tts": "Stock numbers ಆಗಿ ಬಂದಿದ್ದರಿಂದ ತಕ್ಷಣ ಕೂಡಿಸಬಹುದು: ನಾನೂರ ಎಪ್ಪತ್ತೈದು strips. ಎಲ್ಲೂ float ಇಲ್ಲ.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "File ಹೆಸರು ನಿಖರವಾಗಿ match ಆಗಬೇಕು, capital letters ಕೂಡ. Capital S ಇರುವ Stock file ಇಲ್ಲ, ಅದಕ್ಕೇ pandas FileNotFoundError ಕೊಡುತ್ತೆ.",
+   "tts": "File ಹೆಸರು ನಿಖರವಾಗಿ match ಆಗಬೇಕು, capital letters ಕೂಡ. Capital S ಇರುವ Stock file ಇಲ್ಲ, ಅದಕ್ಕೇ pandas FileNotFoundError ಕೊಡುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "ಮತ್ತು file ನಲ್ಲಿ ಇಲ್ಲದ column ಕೇಳಿದರೆ pandas ValueError ಕೊಟ್ಟು ನಿಲ್ಲುತ್ತೆ.",
+   "tts": "ಮತ್ತು file ನಲ್ಲಿ ಇಲ್ಲದ column ಕೇಳಿದರೆ pandas ValueError ಕೊಟ್ಟು ನಿಲ್ಲುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "pandas ಎರಡು sheets, March ಮತ್ತು April, ಇರುವ workbook ಅನ್ನು sheet ಹೆಸರು ಕೊಡದೆ ಓದುತ್ತೆ. ಯಾವ sheet ಓದುತ್ತೆ?",
+   "tts": "pandas ಎರಡು sheets, March ಮತ್ತು April, ಇರುವ workbook ಅನ್ನು sheet ಹೆಸರು ಕೊಡದೆ ಓದುತ್ತೆ. ಯಾವ sheet ಓದುತ್ತೆ?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "ಸರಿಯಾದ ಉತ್ತರ C: March, ಮೊದಲ sheet. Sheet ಹೆಸರು ಕೊಡದಿದ್ದರೆ pandas ಮೊದಲ sheet ಓದುತ್ತೆ. ಬೇಕಾದ sheet ಹೆಸರು ಕೊಡಿ.",
+   "tts": "ಸರಿಯಾದ ಉತ್ತರ C: March, ಮೊದಲ sheet. Sheet ಹೆಸರು ಕೊಡದಿದ್ದರೆ pandas ಮೊದಲ sheet ಓದುತ್ತೆ. ಬೇಕಾದ sheet ಹೆಸರು ಕೊಡಿ.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "tts": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "pandas ಒಂದೇ line ನಲ್ಲಿ CSV file ಅನ್ನು DataFrame ಗೆ ಓದುತ್ತೆ: header column ಹೆಸರುಗಳಾಗುತ್ತೆ, lines rows ಆಗುತ್ತೆ, number columns numbers ಆಗುತ್ತೆ.",
+   "tts": "pandas ಒಂದೇ line ನಲ್ಲಿ CSV file ಅನ್ನು DataFrame ಗೆ ಓದುತ್ತೆ: header column ಹೆಸರುಗಳಾಗುತ್ತೆ, lines rows ಆಗುತ್ತೆ, number columns numbers ಆಗುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "index col ಒಂದು column ಅನ್ನು row labels ಮಾಡುತ್ತೆ, use cols ನೀವು list ಮಾಡಿದ columns ಮಾತ್ರ ಓದುತ್ತೆ.",
+   "tts": "index col ಒಂದು column ಅನ್ನು row labels ಮಾಡುತ್ತೆ, use cols ನೀವು list ಮಾಡಿದ columns ಮಾತ್ರ ಓದುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "sep separator ನಿರ್ಧರಿಸುತ್ತೆ. Instrument files ಹೆಚ್ಚಾಗಿ tab-separated. ಓದಿದ ಮೇಲೆ ಒಂದೇ column ಬಂದರೆ separator ತಪ್ಪು.",
+   "tts": "sep separator ನಿರ್ಧರಿಸುತ್ತೆ. Instrument files ಹೆಚ್ಚಾಗಿ tab-separated. ಓದಿದ ಮೇಲೆ ಒಂದೇ column ಬಂದರೆ separator ತಪ್ಪು.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "Excel workbook ನಲ್ಲಿ ಒಂದು sheet ಓದಲು sheet ಹೆಸರು ಕೊಡಿ. ಕೊಡದಿದ್ದರೆ ಮೊದಲ sheet ಸಿಗುತ್ತೆ.",
+   "tts": "Excel workbook ನಲ್ಲಿ ಒಂದು sheet ಓದಲು sheet ಹೆಸರು ಕೊಡಿ. ಕೊಡದಿದ್ದರೆ ಮೊದಲ sheet ಸಿಗುತ್ತೆ.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "📥",
+   "title": "Data ಯಾರೂ type ಮಾಡಲ್ಲ",
+   "learn": [
+    "CSV file ಅನ್ನು pd.read_csv() ಇಂದ DataFrame ಗೆ ಓದುವುದು, numbers numbers ಆಗಿಯೇ ಬರುತ್ತವೆ",
+    "index_col ಇಂದ row labels ಆರಿಸುವುದು, usecols ಇಂದ ಬೇಕಾದ columns ಮಾತ್ರ",
+    "Comma ಬಿಟ್ಟು ಬೇರೆ ಯಾವುದರಿಂದ ಬೇರ್ಪಟ್ಟ files ಓದುವುದು, tab-separated instrument exports ತರಹ, sep ಇಂದ"
+   ],
+   "label": "BP101T · Lesson 4.2",
+   "learnT": "ಈ video ದಲ್ಲಿ"
+  },
+  "lanim": {
+   "title": "From a file to a table",
+   "actors": [
+    {
+     "id": "file",
+     "type": "card",
+     "title": "stock.csv",
+     "icon": "📄",
+     "color": "slate",
+     "mono": true,
+     "lines": [
+      "medicine,stock,price,expiry",
+      "Paracetamol,120,10.5,2027-03",
+      "Amoxicillin,45,85.0,2026-08",
+      "Metformin,0,24.0,2027-11"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 340,
+      "h": 150
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 130
+     }
+    },
+    {
+     "id": "s1",
+     "type": "pill",
+     "text": "1. Header → column names",
+     "color": "indigo",
+     "desktop": {
+      "x": 420,
+      "y": 30,
+      "w": 340,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 152,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "s2",
+     "type": "pill",
+     "text": "2. Split each line at the commas",
+     "color": "amber",
+     "desktop": {
+      "x": 420,
+      "y": 74,
+      "w": 340,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 190,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "s3",
+     "type": "pill",
+     "text": "3. Number columns become numbers",
+     "color": "emerald",
+     "desktop": {
+      "x": 420,
+      "y": 118,
+      "w": 340,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 228,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "frame",
+     "type": "card",
+     "title": "register · a DataFrame",
+     "icon": "📊",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "             stock  price   expiry",
+      "Paracetamol    120   10.5  2027-03",
+      "Amoxicillin     45   85.0  2026-08",
+      "Metformin        0   24.0  2027-11"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 190,
+      "w": 720,
+      "h": 140
+     },
+     "mobile": {
+      "x": 16,
+      "y": 268,
+      "w": 328,
+      "h": 150
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 344,
+      "w": 720,
+      "h": 100
+     },
+     "mobile": {
+      "x": 16,
+      "y": 428,
+      "w": 328,
+      "h": 160
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "file"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "scanLines",
+       "target": "file"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "s1"
+      },
+      {
+       "do": "pulse",
+       "target": "s1"
+      },
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "s2"
+      },
+      {
+       "do": "pulse",
+       "target": "s2"
+      },
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 1
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "s3"
+      },
+      {
+       "do": "pulse",
+       "target": "s3"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "frame"
+      },
+      {
+       "do": "connect",
+       "id": "c1",
+       "from": "file",
+       "to": "frame",
+       "color": "indigo"
+      },
+      {
+       "do": "pulse",
+       "target": "frame"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Rows, columns: (4, 3)"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Total strips: 475"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Loop ಬದಲು ಒಂದು line",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import pandas as pd\nstock = pd.read_csv(\"stock.csv\")\nprint(stock)",
+   "output": "          drug  strips\n0  Paracetamol     120\n1    Metformin      45\n2      Insulin       0",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "Labels ಮತ್ತು columns ಆರಿಸಿ: index_col ಮತ್ತು usecols",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import pandas as pd\nstock = pd.read_csv(\"stock.csv\", index_col=\"drug\")\nprint(stock[\"strips\"][\"Metformin\"])",
+   "output": "45",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "ಫಲಿತಾಂಶ ಬರೆಯುವುದು: to_csv",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import pandas as pd\nstock = pd.read_csv(\"stock.csv\")\nstock.to_csv(\"backup.csv\", index=False)\nprint(pd.read_csv(\"backup.csv\").shape)",
+   "output": "(3, 2)",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "stock_import.py",
+   "code": "import pandas as pd\n\n# The store sends today's stock as a CSV file\nwith open(\"stock.csv\", \"w\") as f:\n    f.write(\"medicine,stock,price,expiry\\n\")\n    f.write(\"Paracetamol,120,10.5,2027-03\\n\")\n    f.write(\"Amoxicillin,45,85.0,2026-08\\n\")\n    f.write(\"Metformin,0,24.0,2027-11\\n\")\n    f.write(\"Cetirizine,310,34.5,2026-12\\n\")\n\nregister = pd.read_csv(\"stock.csv\", index_col=\"medicine\")\nprint(register)\nprint(\"Rows, columns:\", register.shape)\nprint(\"Total strips:\", register[\"stock\"].sum())\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {
+      "pd": "<the pandas library>"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 11,
+     "vars": {
+      "register": "a DataFrame, 4 rows x 3 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 12,
+     "vars": {},
+     "output": "             stock  price   expiry\nmedicine                          \nParacetamol    120   10.5  2027-03\nAmoxicillin     45   85.0  2026-08\nMetformin        0   24.0  2027-11\nCetirizine     310   34.5  2026-12"
+    },
+    {
+     "line": 13,
+     "vars": {},
+     "output": "Rows, columns: (4, 3)"
+    },
+    {
+     "line": 14,
+     "vars": {},
+     "output": "Total strips: 475"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "ಇಲ್ಲದ file ಹೆಸರು",
+   "code": "import pandas as pd\n\nregister = pd.read_csv(\"Stock.csv\")",
+   "errorLine": 3,
+   "output": "FileNotFoundError: [Errno 2] No such file or directory: 'Stock.csv'"
+  },
+  "e2": {
+   "title": "File ನಲ್ಲಿ ಇಲ್ಲದ column usecols ನಲ್ಲಿ",
+   "code": "import pandas as pd\n\nwith open(\"stock.csv\", \"w\") as f:\n    f.write(\"medicine,stock,price\\nParacetamol,120,10.5\\n\")\nregister = pd.read_csv(\"stock.csv\", usecols=[\"medicine\", \"Stock\"])",
+   "errorLine": 5,
+   "output": "ValueError: Usecols do not match columns, columns expected but not found: ['Stock']"
+  },
+  "lrecap": {
+   "items": [
+    "pd.read_csv(\"file.csv\") CSV file ಅನ್ನು ಒಂದೇ line ನಲ್ಲಿ DataFrame ಗೆ ಓದುತ್ತೆ: header ಇಂದ column ಹೆಸರುಗಳು, lines ಇಂದ rows, number columns ಇಂದ numbers.",
+    "index_col ಒಂದು column ಅನ್ನು row labels ಮಾಡುತ್ತೆ; usecols list ನ columns ಮಾತ್ರ ಓದುತ್ತೆ.",
+    "sep separator ನಿರ್ಧರಿಸುತ್ತೆ. Instrument files ಹೆಚ್ಚಾಗಿ tab-separated (sep=\"\\t\"); ಓದಿದ ಮೇಲೆ ಒಂದು column ಅಂದರೆ separator ತಪ್ಪು.",
+    "pd.read_excel(\"file.xlsx\", sheet_name=\"April\") workbook ನ ಒಂದು sheet ಓದುತ್ತೆ; sheet_name ಇಲ್ಲದೆ ಮೊದಲ sheet."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

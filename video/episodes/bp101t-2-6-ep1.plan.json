@@ -102,19 +102,19 @@
  "recap": {
   "en": [
    "Plan a program as small functions, one job each: calculate, classify, show.",
-   "BMI = weight (kg) ÷ height (m)², written weight_kg / height_m  2; an if-elif-else** function returns its category.",
+   "BMI = weight (kg) ÷ height (m)², written weight_kg / height_m ** 2; an if-elif-else function returns its category.",
    "Young's rule (age ÷ (age + 12) × adult dose) and Clark's rule (kg ÷ 70 × adult dose) each become a one-line function; round() tidies the result.",
    "Put safety checks inside the function: reject impossible inputs and cap doses, using early return."
   ],
   "hi": [
    "Program को छोटे functions में plan कीजिए, हर एक का एक काम: निकालना, बाँटना, दिखाना।",
-   "BMI = weight (kg) ÷ height (m)², लिखा जाता है weight_kg / height_m  2; एक if-elif-else** function उसकी category return करता है।",
+   "BMI = weight (kg) ÷ height (m)², लिखा जाता है weight_kg / height_m ** 2; एक if-elif-else function उसकी category return करता है।",
    "Young's rule (age ÷ (age + 12) × adult dose) और Clark's rule (kg ÷ 70 × adult dose) एक-एक line के functions बनते हैं; round() नतीजा साफ़ करता है।",
    "Safety checks function के अंदर रखिए: असंभव inputs मना कीजिए और doses पर limit लगाइए, जल्दी return से।"
   ],
   "kn": [
    "Program ಅನ್ನು ಚಿಕ್ಕ functions ಆಗಿ plan ಮಾಡಿ, ಪ್ರತಿಯೊಂದಕ್ಕೂ ಒಂದು ಕೆಲಸ: ಲೆಕ್ಕ, ವರ್ಗೀಕರಣ, ತೋರಿಸುವುದು.",
-   "BMI = weight (kg) ÷ height (m)², weight_kg / height_m  2 ಅಂತ ಬರೆಯುತ್ತೇವೆ; ಒಂದು if-elif-else** function ಅದರ category return ಮಾಡುತ್ತೆ.",
+   "BMI = weight (kg) ÷ height (m)², weight_kg / height_m ** 2 ಅಂತ ಬರೆಯುತ್ತೇವೆ; ಒಂದು if-elif-else function ಅದರ category return ಮಾಡುತ್ತೆ.",
    "Young's rule (age ÷ (age + 12) × adult dose) ಮತ್ತು Clark's rule (kg ÷ 70 × adult dose) ಒಂದೊಂದು line ನ functions ಆಗುತ್ತವೆ; round() ಫಲಿತಾಂಶ ಅಚ್ಚುಕಟ್ಟು ಮಾಡುತ್ತೆ.",
    "Safety checks ಅನ್ನು function ಒಳಗೆ ಇಡಿ: ಅಸಾಧ್ಯ inputs ತಿರಸ್ಕರಿಸಿ, doses ಗೆ limit ಹಾಕಿ, ಬೇಗ return ಇಂದ."
   ]

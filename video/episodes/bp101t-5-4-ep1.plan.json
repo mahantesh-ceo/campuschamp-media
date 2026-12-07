@@ -1,0 +1,139 @@
+{
+ "order": [
+  "lhook",
+  "sting",
+  "lanim",
+  "c1",
+  "c2",
+  "c3",
+  "lwalk",
+  "e1",
+  "e2",
+  "quiz",
+  "lrecap",
+  "end"
+ ],
+ "hold": {
+  "lhook": 1.2,
+  "sting": 2.8,
+  "lanim": 1.2,
+  "c1": 1.8,
+  "c2": 1.8,
+  "c3": 1.8,
+  "lwalk": 1.4,
+  "e1": 1.4,
+  "e2": 1.4,
+  "quiz": 1.4,
+  "lrecap": 1.4,
+  "end": 6
+ },
+ "chapters": {
+  "en": {
+   "lhook": "Intro",
+   "lanim": "The life of a dose",
+   "c1": "Cmax and Tmax",
+   "c2": "The therapeutic window",
+   "c3": "AUC: the area under the curve",
+   "lwalk": "Walkthrough",
+   "e1": "Common errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practise"
+  },
+  "hi": {
+   "lhook": "Intro",
+   "lanim": "मुख्य बात",
+   "c1": "Cmax और Tmax",
+   "c2": "Therapeutic window",
+   "c3": "AUC: curve के नीचे का क्षेत्रफल",
+   "lwalk": "Walkthrough",
+   "e1": "आम errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  },
+  "kn": {
+   "lhook": "Intro",
+   "lanim": "ಮುಖ್ಯ ವಿಷಯ",
+   "c1": "Cmax ಮತ್ತು Tmax",
+   "c2": "Therapeutic window",
+   "c3": "AUC: curve ಕೆಳಗಿನ ವಿಸ್ತೀರ್ಣ",
+   "lwalk": "Walkthrough",
+   "e1": "ಸಾಮಾನ್ಯ errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  }
+ },
+ "title": {
+  "en": "Concentration–time curves",
+  "hi": "Concentration–time curves",
+  "kn": "Concentration–time curves"
+ },
+ "quiz": {
+  "en": {
+   "q": "On a concentration–time curve, what is Tmax?",
+   "options": [
+    "The highest concentration",
+    "The time the drug is fully removed",
+    "The time the highest concentration was reached"
+   ],
+   "answer": 2
+  },
+  "hi": {
+   "q": "Concentration–time curve पर Tmax क्या है?",
+   "options": [
+    "The highest concentration",
+    "The time the drug is fully removed",
+    "The time the highest concentration was reached"
+   ],
+   "answer": 2
+  },
+  "kn": {
+   "q": "Concentration–time curve ಮೇಲೆ Tmax ಎಂದರೇನು?",
+   "options": [
+    "The highest concentration",
+    "The time the drug is fully removed",
+    "The time the highest concentration was reached"
+   ],
+   "answer": 2
+  }
+ },
+ "recap": {
+  "en": [
+   "A concentration–time curve plots plasma concentration against time after a dose: it rises during absorption, peaks, then falls during elimination.",
+   "Cmax is max(conc) and Tmax is times[conc.index(cmax)]; Cmax is the highest measured value, not a guess between samples.",
+   "The therapeutic window, from MEC to MTC, is shaded with plt.axhspan(); the time the curve stays above MEC guides the dosing interval.",
+   "AUC, the total exposure, is worked out with the trapezoidal rule (or np.trapz()) and shaded with plt.fill_between()."
+  ],
+  "hi": [
+   "Concentration–time curve dose के बाद समय के सामने plasma concentration plot करता है: absorption में उठता है, peak पर पहुँचता है, फिर elimination में गिरता है।",
+   "Cmax max(conc) है और Tmax times[conc.index(cmax)]; Cmax सबसे ऊँची मापी गई value है, samples के बीच का अनुमान नहीं।",
+   "MEC से MTC तक की therapeutic window plt.axhspan() से shade होती है; curve MEC से ऊपर जितनी देर रहता है वह dosing interval तय करने में मदद करता है।",
+   "AUC, कुल exposure, trapezoidal rule (या np.trapz()) से निकलता है और plt.fill_between() से shade होता है।"
+  ],
+  "kn": [
+   "Concentration–time curve dose ನಂತರ ಸಮಯದ ಎದುರು plasma concentration plot ಮಾಡುತ್ತೆ: absorption ನಲ್ಲಿ ಏರುತ್ತೆ, peak ತಲುಪುತ್ತೆ, ನಂತರ elimination ನಲ್ಲಿ ಇಳಿಯುತ್ತೆ.",
+   "Cmax max(conc) ಮತ್ತು Tmax times[conc.index(cmax)]; Cmax ಅತಿ ಹೆಚ್ಚು ಅಳೆದ value, samples ನಡುವಿನ ಅಂದಾಜು ಅಲ್ಲ.",
+   "MEC ಇಂದ MTC ವರೆಗಿನ therapeutic window plt.axhspan() ಇಂದ shade ಆಗುತ್ತೆ; curve MEC ಗಿಂತ ಮೇಲೆ ಇರುವ ಸಮಯ dosing interval ಗೆ ದಾರಿ ತೋರಿಸುತ್ತೆ.",
+   "AUC, ಒಟ್ಟು exposure, trapezoidal rule (ಅಥವಾ np.trapz()) ಇಂದ ಲೆಕ್ಕವಾಗಿ plt.fill_between() ಇಂದ shade ಆಗುತ್ತೆ."
+  ]
+ },
+ "next": {
+  "en": {
+   "label": "Next: Lesson 5.5",
+   "title": "ADR reporting rates",
+   "desc": "Practise this lesson with instant feedback, in your language."
+  },
+  "hi": {
+   "label": "आगे: Lesson 5.5",
+   "title": "ADR reporting rates",
+   "desc": "इस lesson की practice कीजिए, तुरंत feedback के साथ, अपनी भाषा में।"
+  },
+  "kn": {
+   "label": "ಮುಂದೆ: Lesson 5.5",
+   "title": "ADR reporting rates",
+   "desc": "ಈ lesson ಅನ್ನು ತಕ್ಷಣದ feedback ಜೊತೆ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ practice ಮಾಡಿ."
+  }
+ }
+}

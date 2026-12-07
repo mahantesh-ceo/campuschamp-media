@@ -1,0 +1,139 @@
+{
+ "order": [
+  "lhook",
+  "sting",
+  "lanim",
+  "c1",
+  "c2",
+  "c3",
+  "lwalk",
+  "e1",
+  "e2",
+  "quiz",
+  "lrecap",
+  "end"
+ ],
+ "hold": {
+  "lhook": 1.2,
+  "sting": 2.8,
+  "lanim": 1.2,
+  "c1": 1.8,
+  "c2": 1.8,
+  "c3": 1.8,
+  "lwalk": 1.4,
+  "e1": 1.4,
+  "e2": 1.4,
+  "quiz": 1.4,
+  "lrecap": 1.4,
+  "end": 6
+ },
+ "chapters": {
+  "en": {
+   "lhook": "Intro",
+   "lanim": "One operation, every item",
+   "c1": "Maths on the whole array",
+   "c2": "Statistics in one word",
+   "c3": "Filtering with a condition",
+   "lwalk": "Walkthrough",
+   "e1": "Common errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practise"
+  },
+  "hi": {
+   "lhook": "Intro",
+   "lanim": "मुख्य बात",
+   "c1": "पूरे array पर maths",
+   "c2": "एक शब्द में statistics",
+   "c3": "Condition से filter करना",
+   "lwalk": "Walkthrough",
+   "e1": "आम errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  },
+  "kn": {
+   "lhook": "Intro",
+   "lanim": "ಮುಖ್ಯ ವಿಷಯ",
+   "c1": "ಇಡೀ array ಮೇಲೆ maths",
+   "c2": "ಒಂದೇ ಪದದಲ್ಲಿ statistics",
+   "c3": "Condition ಇಂದ filter",
+   "lwalk": "Walkthrough",
+   "e1": "ಸಾಮಾನ್ಯ errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  }
+ },
+ "title": {
+  "en": "NumPy arrays",
+  "hi": "NumPy arrays",
+  "kn": "NumPy arrays"
+ },
+ "quiz": {
+  "en": {
+   "q": "What does import numpy as np do?",
+   "options": [
+    "Installs NumPy",
+    "Nothing",
+    "Loads NumPy so you can use it as np"
+   ],
+   "answer": 2
+  },
+  "hi": {
+   "q": "import numpy as np क्या करता है?",
+   "options": [
+    "Installs NumPy",
+    "Nothing",
+    "Loads NumPy so you can use it as np"
+   ],
+   "answer": 2
+  },
+  "kn": {
+   "q": "import numpy as np ಏನು ಮಾಡುತ್ತೆ?",
+   "options": [
+    "Installs NumPy",
+    "Nothing",
+    "Loads NumPy so you can use it as np"
+   ],
+   "answer": 2
+  }
+ },
+ "recap": {
+  "en": [
+   "NumPy is loaded with import numpy as np; np.array(list) makes an array of one type.",
+   "Maths on an array is vectorised: doses / 1000 converts every item, with no loop. On a list, * 2 repeats instead.",
+   "Two arrays of the same length combine item by item: weight * mg_per_kg.",
+   "mean(), max(), min(), sum() and std() summarise readings in one word."
+  ],
+  "hi": [
+   "NumPy import numpy as np से load होता है; np.array(list) एक type का array बनाता है।",
+   "Array पर maths vectorised है: doses / 1000 हर item बदलता है, बिना loop के। List पर * 2 दोहराता है।",
+   "बराबर length के दो arrays item-दर-item जुड़ते हैं: weight * mg_per_kg।",
+   "mean(), max(), min(), sum() और std() एक शब्द में readings का सार देते हैं।"
+  ],
+  "kn": [
+   "NumPy import numpy as np ಇಂದ load ಆಗುತ್ತೆ; np.array(list) ಒಂದೇ type ನ array ಮಾಡುತ್ತೆ.",
+   "Array ಮೇಲಿನ maths vectorised: doses / 1000 ಪ್ರತಿ item ಬದಲಾಯಿಸುತ್ತೆ, loop ಇಲ್ಲದೆ. List ಮೇಲೆ * 2 ಪುನರಾವರ್ತಿಸುತ್ತೆ.",
+   "ಸಮ length ನ ಎರಡು arrays item-by-item ಸೇರುತ್ತವೆ: weight * mg_per_kg.",
+   "mean(), max(), min(), sum() ಮತ್ತು std() ಒಂದೇ ಪದದಲ್ಲಿ readings ನ ಸಾರಾಂಶ ಕೊಡುತ್ತವೆ."
+  ]
+ },
+ "next": {
+  "en": {
+   "label": "Next: Lesson 3.5",
+   "title": "Reading and writing CSV files",
+   "desc": "Practise this lesson with instant feedback, in your language."
+  },
+  "hi": {
+   "label": "आगे: Lesson 3.5",
+   "title": "CSV files पढ़ना और लिखना",
+   "desc": "इस lesson की practice कीजिए, तुरंत feedback के साथ, अपनी भाषा में।"
+  },
+  "kn": {
+   "label": "ಮುಂದೆ: Lesson 3.5",
+   "title": "CSV files ಓದುವುದು ಮತ್ತು ಬರೆಯುವುದು",
+   "desc": "ಈ lesson ಅನ್ನು ತಕ್ಷಣದ feedback ಜೊತೆ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ practice ಮಾಡಿ."
+  }
+ }
+}

@@ -171,8 +171,8 @@
   {
    "id": "r1",
    "scene": "lrecap",
-   "say": "A function is a named block of code. def defines it; it runs only when you call it with brackets, like label().",
-   "tts": "A function is a named block of code. def defines it; it runs only when you call it with brackets, like label().",
+   "say": "A function is a named block of code. def defines it, and it runs only when you call it with brackets.",
+   "tts": "A function is a named block of code. def defines it, and it runs only when you call it with brackets.",
    "reuse": false
   },
   {

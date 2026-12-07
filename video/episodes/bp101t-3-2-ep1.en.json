@@ -1,0 +1,534 @@
+{
+ "course": "bp101t",
+ "lesson": "3-2",
+ "episode": 1,
+ "lang": "en",
+ "engine": "sarvam",
+ "speaker": "ritu_en_edtech",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "Where is Insulin on the shelf, and how many strips are left? You look it up by its name, not by a number.",
+   "tts": "Where is Insulin on the shelf, and how many strips are left? You look it up by its name, not by a number.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "Today: tuples, for records that never change, and dictionaries, for looking things up by name.",
+   "tts": "Today: tuples, for records that never change, and dictionaries, for looking things up by name.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-lookup-01",
+   "scene": "lanim",
+   "say": "A dictionary stores pairs. Each drug name is a key, and its dose is the value.",
+   "tts": "A dictionary stores pairs. Each drug name is a key, and its dose is the value.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-lookup-02",
+   "scene": "lanim",
+   "say": "Python goes straight to the key Ibuprofen and gives back its value, four hundred. There are no positions to count.",
+   "tts": "Python goes straight to the key Ibuprofen and gives back its value, four hundred. There are no positions to count.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-lookup-03",
+   "scene": "lanim",
+   "say": "Assigning to a new key adds a new pair: Amoxicillin, five hundred.",
+   "tts": "Assigning to a new key adds a new pair: Amoxicillin, five hundred.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-lookup-04",
+   "scene": "lanim",
+   "say": "in checks the keys. Aspirin isn't one of them, so the answer is False.",
+   "tts": "in checks the keys. Aspirin isn't one of them, so the answer is False.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "A tuple is written with round brackets, and it can't be changed. Unpacking gives each value its own name in one line: one twenty-eight and eighty-four.",
+   "tts": "A tuple is written with round brackets, and it can't be changed. Unpacking gives each value its own name in one line: one twenty-eight and eighty-four.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "A dictionary pairs each key with a value, inside curly brackets. Ask for the key Insulin, and you get its value, twelve.",
+   "tts": "A dictionary pairs each key with a value, inside curly brackets. Ask for the key Insulin, and you get its value, twelve.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "get looks up a key safely. Digoxin is not in the stock, so instead of an error, get returns the default we gave it, zero.",
+   "tts": "get looks up a key safely. Digoxin is not in the stock, so instead of an error, get returns the default we gave it, zero.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "This program is a tiny formulary. It finds a dose by the drug's name, and then adds a new drug.",
+   "tts": "This program is a tiny formulary. It finds a dose by the drug's name, and then adds a new drug.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "The comment says the doses are in milligrams and are looked up by drug name.",
+   "tts": "The comment says the doses are in milligrams and are looked up by drug name.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "Curly braces make a dictionary. Each drug name is a key, and its dose is the value. There are three pairs.",
+   "tts": "Curly braces make a dictionary. Each drug name is a key, and its dose is the value. There are three pairs.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "drug holds the name we want to look up: Ibuprofen.",
+   "tts": "drug holds the name we want to look up: Ibuprofen.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "doses of drug finds the key Ibuprofen and gives its value, four hundred. No positions to count.",
+   "tts": "doses of drug finds the key Ibuprofen and gives its value, four hundred. No positions to count.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "Amoxicillin isn't a key yet, so this line adds a new pair: Amoxicillin, five hundred.",
+   "tts": "Amoxicillin isn't a key yet, so this line adds a new pair: Amoxicillin, five hundred.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "len counts the pairs. There are now four drugs.",
+   "tts": "len counts the pairs. There are now four drugs.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "in checks the keys. Aspirin isn't one of them, so it prints False.",
+   "tts": "in checks the keys. Aspirin isn't one of them, so it prints False.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "Use square brackets with a key that isn't there, and Python stops with a KeyError.",
+   "tts": "Use square brackets with a key that isn't there, and Python stops with a KeyError.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "And a tuple can't be changed. Give one of its items a new value, and you get a TypeError.",
+   "tts": "And a tuple can't be changed. Give one of its items a new value, and you get a TypeError.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "What does a dictionary give when you ask for a key that isn't there?",
+   "tts": "What does a dictionary give when you ask for a key that isn't there?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "The answer is A: KeyError. A missing key raises a KeyError, and get avoids it.",
+   "tts": "The answer is A: KeyError. A missing key raises a KeyError, and get avoids it.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "Let's recap.",
+   "tts": "Let's recap.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "A tuple is written in round brackets. It is read like a list, but it can't be changed.",
+   "tts": "A tuple is written in round brackets. It is read like a list, but it can't be changed.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Unpacking splits a tuple into separate variables in one line.",
+   "tts": "Unpacking splits a tuple into separate variables in one line.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "A dictionary stores key and value pairs in curly brackets, and you look a value up by its key.",
+   "tts": "A dictionary stores key and value pairs in curly brackets, and you look a value up by its key.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "Giving a key a value updates it, or adds it if it is new. Keys are unique, and capital letters matter.",
+   "tts": "Giving a key a value updates it, or adds it if it is new. Keys are unique, and capital letters matter.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "📇",
+   "title": "Look it up by name, not by number",
+   "learn": [
+    "How a tuple stores a fixed record, and why it can't be changed",
+    "How to unpack a tuple into separate variables",
+    "How a dictionary stores key: value pairs, looked up by key"
+   ],
+   "label": "BP101T · Lesson 3.2",
+   "learnT": "In this video"
+  },
+  "lanim": {
+   "title": "Looking a value up by its key",
+   "actors": [
+    {
+     "id": "code",
+     "type": "card",
+     "title": "formulary.py",
+     "icon": "💊",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "doses = {\"Paracetamol\": 500,",
+      "         \"Ibuprofen\": 400,",
+      "         \"Cetirizine\": 10}",
+      "print(doses[\"Ibuprofen\"])",
+      "doses[\"Amoxicillin\"] = 500",
+      "print(\"Aspirin\" in doses)"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 30,
+      "w": 440,
+      "h": 220
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 190
+     }
+    },
+    {
+     "id": "kp",
+     "type": "box",
+     "label": "\"Paracetamol\"",
+     "value": "500",
+     "color": "amber",
+     "desktop": {
+      "x": 510,
+      "y": 30,
+      "w": 250,
+      "h": 75
+     },
+     "mobile": {
+      "x": 16,
+      "y": 215,
+      "w": 156,
+      "h": 75
+     }
+    },
+    {
+     "id": "ki",
+     "type": "box",
+     "label": "\"Ibuprofen\"",
+     "value": "400",
+     "color": "amber",
+     "desktop": {
+      "x": 510,
+      "y": 115,
+      "w": 250,
+      "h": 75
+     },
+     "mobile": {
+      "x": 188,
+      "y": 215,
+      "w": 156,
+      "h": 75
+     }
+    },
+    {
+     "id": "kc",
+     "type": "box",
+     "label": "\"Cetirizine\"",
+     "value": "10",
+     "color": "amber",
+     "desktop": {
+      "x": 510,
+      "y": 200,
+      "w": 250,
+      "h": 75
+     },
+     "mobile": {
+      "x": 16,
+      "y": 300,
+      "w": 156,
+      "h": 75
+     }
+    },
+    {
+     "id": "ka",
+     "type": "box",
+     "label": "\"Amoxicillin\"",
+     "value": "500",
+     "color": "emerald",
+     "desktop": {
+      "x": 510,
+      "y": 285,
+      "w": 250,
+      "h": 75
+     },
+     "mobile": {
+      "x": 188,
+      "y": 300,
+      "w": 156,
+      "h": 75
+     }
+    },
+    {
+     "id": "find",
+     "type": "pill",
+     "text": "doses[\"Ibuprofen\"] → 400",
+     "color": "indigo",
+     "desktop": {
+      "x": 40,
+      "y": 265,
+      "w": 440,
+      "h": 30
+     },
+     "mobile": {
+      "x": 30,
+      "y": 385,
+      "w": 300,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 310,
+      "w": 440,
+      "h": 130
+     },
+     "mobile": {
+      "x": 16,
+      "y": 425,
+      "w": 328,
+      "h": 160
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "code"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 0
+      },
+      {
+       "do": "show",
+       "target": "kp"
+      },
+      {
+       "do": "show",
+       "target": "ki"
+      },
+      {
+       "do": "show",
+       "target": "kc"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 3
+      },
+      {
+       "do": "pulse",
+       "target": "ki"
+      },
+      {
+       "do": "show",
+       "target": "find"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "400"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 4
+      },
+      {
+       "do": "show",
+       "target": "ka"
+      },
+      {
+       "do": "pulse",
+       "target": "ka"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 5
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "False"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Unpacking a tuple",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "bp = (128, 84)\nsystolic, diastolic = bp\nprint(\"Systolic:\", systolic)\nprint(\"Diastolic:\", diastolic)",
+   "output": "Systolic: 128\nDiastolic: 84",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "Dictionaries: key and value",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "stock = {\"Aspirin\": 40, \"Insulin\": 12}\nprint(stock[\"Insulin\"])",
+   "output": "12",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "Safe lookups and looping",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "stock = {\"Aspirin\": 40, \"Insulin\": 12}\nprint(stock.get(\"Digoxin\", 0))",
+   "output": "0",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "formulary.py",
+   "code": "# Adult doses (mg), looked up by drug name\ndoses = {\"Paracetamol\": 500, \"Ibuprofen\": 400, \"Cetirizine\": 10}\ndrug = \"Ibuprofen\"\nprint(drug, doses[drug], \"mg\")\ndoses[\"Amoxicillin\"] = 500\nprint(len(doses), \"drugs\")\nprint(\"Aspirin\" in doses)",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {
+      "doses": "{3 pairs}"
+     },
+     "output": null
+    },
+    {
+     "line": 3,
+     "vars": {
+      "drug": "'Ibuprofen'"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {},
+     "output": "Ibuprofen 400 mg"
+    },
+    {
+     "line": 5,
+     "vars": {
+      "doses": "{4 pairs}"
+     },
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {},
+     "output": "4 drugs"
+    },
+    {
+     "line": 7,
+     "vars": {},
+     "output": "False"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "Looking up a key that isn't there",
+   "code": "doses = {\"Paracetamol\": 500, \"Ibuprofen\": 400}\nprint(doses[\"Aspirin\"])",
+   "errorLine": 2,
+   "output": "KeyError: 'Aspirin'"
+  },
+  "e2": {
+   "title": "Changing an item of a tuple",
+   "code": "bp = (128, 84)\nbp[0] = 130",
+   "errorLine": 2,
+   "output": "TypeError: 'tuple' object does not support item assignment"
+  },
+  "lrecap": {
+   "items": [
+    "A tuple is written in round brackets, (128, 84); it is read like a list but cannot be changed.",
+    "Unpacking splits a tuple into variables: name, strength = (\"Amoxicillin\", 500).",
+    "A dictionary stores key: value pairs in curly braces and is looked up by key: doses[\"Ibuprofen\"].",
+    "d[key] = value updates an existing key or adds a new one; keys are unique and case-sensitive."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

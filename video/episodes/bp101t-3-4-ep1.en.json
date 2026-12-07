@@ -1,0 +1,543 @@
+{
+ "course": "bp101t",
+ "lesson": "3-4",
+ "episode": 1,
+ "lang": "en",
+ "engine": "sarvam",
+ "speaker": "ritu_en_edtech",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "Convert five hundred doses from milligrams to grams. With a list, that's a loop. With NumPy, it's one line.",
+   "tts": "Convert five hundred doses from milligrams to grams. With a list, that's a loop. With NumPy, it's one line.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "Today: NumPy arrays, maths on a whole array at once, statistics, and filtering.",
+   "tts": "Today: NumPy arrays, maths on a whole array at once, statistics, and filtering.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-vector-01",
+   "scene": "lanim",
+   "say": "The array holds three doses in milligrams, side by side.",
+   "tts": "The array holds three doses in milligrams, side by side.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-vector-02",
+   "scene": "lanim",
+   "say": "Dividing the array by a thousand divides every item at the same time. There is no loop.",
+   "tts": "Dividing the array by a thousand divides every item at the same time. There is no loop.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-vector-03",
+   "scene": "lanim",
+   "say": "print shows the new array, in grams.",
+   "tts": "print shows the new array, in grams.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-vector-04",
+   "scene": "lanim",
+   "say": "With a plain list, you would need a for loop to do the same. With five hundred patients, the array is far faster.",
+   "tts": "With a plain list, you would need a for loop to do the same. With five hundred patients, the array is far faster.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "An array does maths on every value at once. Divide by a thousand, and all three doses turn into grams together, with no loop.",
+   "tts": "An array does maths on every value at once. Divide by a thousand, and all three doses turn into grams together, with no loop.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "Statistics take one word. mean gives the average tablet weight, two fifty, and max minus min gives the spread, ten milligrams.",
+   "tts": "Statistics take one word. mean gives the average tablet weight, two fifty, and max minus min gives the spread, ten milligrams.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "A condition inside the square brackets keeps only the values that pass. Two tablets weigh less than two fifty: two forty-eight and two forty-five.",
+   "tts": "A condition inside the square brackets keeps only the values that pass. Two tablets weigh less than two fifty: two forty-eight and two forty-five.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "This program does a quick quality check on six tablets from one batch.",
+   "tts": "This program does a quick quality check on six tablets from one batch.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "import numpy as n p loads NumPy, under the short name n p.",
+   "tts": "import numpy as n p loads NumPy, under the short name n p.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "The comment says these are tablet weights in milligrams.",
+   "tts": "The comment says these are tablet weights in milligrams.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "n p dot array turns the list of six weights into a NumPy array, called w.",
+   "tts": "n p dot array turns the list of six weights into a NumPy array, called w.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "w dot mean adds all six weights and divides by six. The average is exactly five hundred.",
+   "tts": "w dot mean adds all six weights and divides by six. The average is exactly five hundred.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "min and max give the lightest and heaviest tablets: four eighty eight and five ten.",
+   "tts": "min and max give the lightest and heaviest tablets: four eighty eight and five ten.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "This mask keeps tablets below four ninety, or above five ten. Each condition is in brackets, joined by the bar sign, which means or.",
+   "tts": "This mask keeps tablets below four ninety, or above five ten. Each condition is in brackets, joined by the bar sign, which means or.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "Only one tablet, four eighty eight milligrams, is outside the limit.",
+   "tts": "Only one tablet, four eighty eight milligrams, is outside the limit.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "NumPy has to be imported first. Use np without import numpy as np, and Python stops with a NameError.",
+   "tts": "NumPy has to be imported first. Use np without import numpy as np, and Python stops with a NameError.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "And two arrays combined value by value must be the same length. Three values with two gives a ValueError.",
+   "tts": "And two arrays combined value by value must be the same length. Three values with two gives a ValueError.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "What does import numpy as np do?",
+   "tts": "What does import numpy as np do?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "The answer is C: Loads NumPy so you can use it as np. It loads the library under the short name np.",
+   "tts": "The answer is C: Loads NumPy so you can use it as np. It loads the library under the short name np.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "Let's recap.",
+   "tts": "Let's recap.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "NumPy is loaded with import numpy as np, and np.array turns a list into an array of one type.",
+   "tts": "NumPy is loaded with import numpy as np, and np.array turns a list into an array of one type.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Maths on an array is vectorised: dividing by a thousand converts every item with no loop. On a list, multiplying by two repeats the list instead.",
+   "tts": "Maths on an array is vectorised: dividing by a thousand converts every item with no loop. On a list, multiplying by two repeats the list instead.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "Two arrays of the same length combine item by item, like weight times milligrams per kilo.",
+   "tts": "Two arrays of the same length combine item by item, like weight times milligrams per kilo.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "mean, max, min, sum and std summarise readings in one word.",
+   "tts": "mean, max, min, sum and std summarise readings in one word.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🔢",
+   "title": "One line for five hundred patients",
+   "learn": [
+    "How to import NumPy and make an array from a list",
+    "How vectorised maths works on every item at once, and why a list behaves differently",
+    "How to get the mean, max, min and standard deviation of readings"
+   ],
+   "label": "BP101T · Lesson 3.4",
+   "learnT": "In this video"
+  },
+  "lanim": {
+   "title": "One operation, every item",
+   "actors": [
+    {
+     "id": "code",
+     "type": "card",
+     "title": "convert.py",
+     "icon": "🧮",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "import numpy as np",
+      "mg = np.array([250, 500, 650])",
+      "g = mg / 1000",
+      "print(g)"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 30,
+      "w": 440,
+      "h": 170
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 160
+     }
+    },
+    {
+     "id": "b0",
+     "type": "box",
+     "label": "mg[0]",
+     "value": "250",
+     "color": "amber",
+     "desktop": {
+      "x": 40,
+      "y": 220,
+      "w": 140,
+      "h": 80
+     },
+     "mobile": {
+      "x": 16,
+      "y": 190,
+      "w": 100,
+      "h": 80
+     }
+    },
+    {
+     "id": "b1",
+     "type": "box",
+     "label": "mg[1]",
+     "value": "500",
+     "color": "amber",
+     "desktop": {
+      "x": 195,
+      "y": 220,
+      "w": 140,
+      "h": 80
+     },
+     "mobile": {
+      "x": 130,
+      "y": 190,
+      "w": 100,
+      "h": 80
+     }
+    },
+    {
+     "id": "b2",
+     "type": "box",
+     "label": "mg[2]",
+     "value": "650",
+     "color": "amber",
+     "desktop": {
+      "x": 350,
+      "y": 220,
+      "w": 140,
+      "h": 80
+     },
+     "mobile": {
+      "x": 244,
+      "y": 190,
+      "w": 100,
+      "h": 80
+     }
+    },
+    {
+     "id": "op",
+     "type": "pill",
+     "text": "÷ 1000 → all three at once",
+     "color": "emerald",
+     "desktop": {
+      "x": 510,
+      "y": 245,
+      "w": 260,
+      "h": 30
+     },
+     "mobile": {
+      "x": 30,
+      "y": 285,
+      "w": 300,
+      "h": 30
+     }
+    },
+    {
+     "id": "loop",
+     "type": "pill",
+     "text": "A list would need a for loop",
+     "color": "rose",
+     "desktop": {
+      "x": 510,
+      "y": 60,
+      "w": 260,
+      "h": 30
+     },
+     "mobile": {
+      "x": 30,
+      "y": 325,
+      "w": 300,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 320,
+      "w": 720,
+      "h": 120
+     },
+     "mobile": {
+      "x": 16,
+      "y": 370,
+      "w": 328,
+      "h": 160
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "code"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 1
+      },
+      {
+       "do": "show",
+       "target": "b0"
+      },
+      {
+       "do": "show",
+       "target": "b1"
+      },
+      {
+       "do": "show",
+       "target": "b2"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 2
+      },
+      {
+       "do": "show",
+       "target": "op"
+      },
+      {
+       "do": "setValue",
+       "target": "b0",
+       "value": "0.25"
+      },
+      {
+       "do": "setValue",
+       "target": "b1",
+       "value": "0.5"
+      },
+      {
+       "do": "setValue",
+       "target": "b2",
+       "value": "0.65"
+      },
+      {
+       "do": "pulse",
+       "target": "b0"
+      },
+      {
+       "do": "pulse",
+       "target": "b1"
+      },
+      {
+       "do": "pulse",
+       "target": "b2"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 3
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "[0.25 0.5  0.65]"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "loop"
+      },
+      {
+       "do": "pulse",
+       "target": "loop"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Maths on the whole array",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "import numpy as np\nmg = np.array([250, 500, 650])\nprint(mg / 1000)",
+   "output": "[0.25 0.5  0.65]",
+   "file": "example.py",
+   "callout": "A list repeats; an array calculates. Convert readings with np.array() before doing maths on them."
+  },
+  "c2": {
+   "heading": "Statistics in one word",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "import numpy as np\nweights = np.array([248, 252, 255, 245])\nprint(weights.mean())\nprint(weights.max() - weights.min())",
+   "output": "250.0\n10",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "Filtering with a condition",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "import numpy as np\nweights = np.array([248, 252, 255, 245])\nprint(weights[weights < 250])",
+   "output": "[248 245]",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "tablet_qc.py",
+   "code": "import numpy as np\n# Weights (mg) of 6 tablets from one batch\nw = np.array([498, 503, 495, 510, 488, 506])\nprint(\"Average:\", w.mean())\nprint(\"Range:\", w.min(), \"to\", w.max())\nout = w[(w < 490) | (w > 510)]\nprint(\"Out of limit:\", out)",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 3,
+     "vars": {
+      "w": "[498 503 495 510 488 506]"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {},
+     "output": "Average: 500.0"
+    },
+    {
+     "line": 5,
+     "vars": {},
+     "output": "Range: 488 to 510"
+    },
+    {
+     "line": 6,
+     "vars": {
+      "out": "[488]"
+     },
+     "output": null
+    },
+    {
+     "line": 7,
+     "vars": {},
+     "output": "Out of limit: [488]"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "Using np without importing it",
+   "code": "doses = np.array([250, 500])\nprint(doses)",
+   "errorLine": 1,
+   "output": "NameError: name 'np' is not defined"
+  },
+  "e2": {
+   "title": "Combining arrays of different lengths",
+   "code": "import numpy as np\nweight = np.array([12, 20, 35])\nmg_per_kg = np.array([15, 10])\nprint(weight * mg_per_kg)",
+   "errorLine": 4,
+   "output": "ValueError: operands could not be broadcast together with shapes (3,) (2,)"
+  },
+  "lrecap": {
+   "items": [
+    "NumPy is loaded with import numpy as np; np.array(list) makes an array of one type.",
+    "Maths on an array is vectorised: doses / 1000 converts every item, with no loop. On a list, * 2 repeats instead.",
+    "Two arrays of the same length combine item by item: weight * mg_per_kg.",
+    "mean(), max(), min(), sum() and std() summarise readings in one word."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

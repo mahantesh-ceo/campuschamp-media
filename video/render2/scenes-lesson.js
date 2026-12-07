@@ -1,7 +1,7 @@
 // Data-driven lesson episodes (Unit I lessons 1.2 onwards). Every scene reads its words, code and
 // animation from T().data, written by tools/videos/unit1_build.py, so one set of scenes serves
 // every lesson and language. Shared sting, quiz and end card come from scenes.js.
-window.addScenes(({ $, $$, clamp, ap, lerp, esc, show, pop, S, E, bg, T }) => {
+window.addScenes(({ $, $$, clamp, ease, ap, lerp, esc, show, pop, S, E, bg, T }) => {
   const D = (k) => (T().data || {})[k] || {};
   const dur = (s, k) => (s.lines[k] || {}).dur || 1;
   const COL = { amber: '#fbbf24', emerald: '#34d399', indigo: '#818cf8', rose: '#fb7185' };
@@ -37,11 +37,13 @@ window.addScenes(({ $, $$, clamp, ap, lerp, esc, show, pop, S, E, bg, T }) => {
   const editor = (id, x, y, w, file, code, opts = {}) => {
     const rows = code.split('\n');
     // opts.maxH: height the code rows may take, so long programs shrink instead of running under the subtitles
-    const fs = Math.min(fontFor(rows, w, opts.max || 34), opts.maxH ? Math.floor(opts.maxH / rows.length / 1.9) : 99);
+    // opts.view: at most this many rows show at once; a longer program scrolls (see lwalk) instead of shrinking
+    const view = opts.view ? Math.min(opts.view, rows.length) : rows.length;
+    const fs = Math.min(fontFor(rows, w, opts.max || 34), opts.maxH ? Math.floor(opts.maxH / view / 1.9) : 99);
     const rh = Math.round(fs * 1.9);
     return { rh, top: y, html: `<div id="${id}" class="abs" style="left:${x}px;top:${y}px;width:${w}px;opacity:0;border-radius:28px;background:#0b1023;border:1.5px solid #2b3466;box-shadow:0 30px 70px rgba(0,0,0,.5);overflow:hidden">
       <div style="display:flex;align-items:center;gap:10px;padding:16px 24px;background:#111633;border-bottom:1.5px solid #1e293b"><i style="width:14px;height:14px;border-radius:50%;background:#fb7185"></i><i style="width:14px;height:14px;border-radius:50%;background:#fbbf24"></i><i style="width:14px;height:14px;border-radius:50%;background:#34d399"></i><span style="margin-left:12px;color:#94a3b8;font-family:var(--mono);font-variant-ligatures:none;font-size:22px">${esc(file)}</span></div>
-      <div style="padding:16px 0">${rows.map((r, i) => `<div class="row" data-i="${i}" style="height:${rh}px;display:flex;align-items:center;padding:0 26px;font-family:var(--mono);font-variant-ligatures:none;font-size:${fs}px;color:#e2e8f0;white-space:pre">${opts.prompt ? '<span style="color:#34d399">$ </span>' : `<span style="width:${fs * 1.4}px;flex:none;color:#475569">${i + 1}</span>`}<span>${opts.prompt ? esc(r) : hl(r)}</span></div>`).join('')}</div></div>` };
+      <div style="padding:16px 0"><div style="height:${view * rh}px;overflow:hidden"><div class="rowsin">${rows.map((r, i) => `<div class="row" data-i="${i}" style="height:${rh}px;display:flex;align-items:center;padding:0 26px;font-family:var(--mono);font-variant-ligatures:none;font-size:${fs}px;color:#e2e8f0;white-space:pre">${opts.prompt ? '<span style="color:#34d399">$ </span>' : `<span style="width:${fs * (String(rows.length).length * 0.62 + 0.9)}px;flex:none;color:#475569">${i + 1}</span>`}<span>${opts.prompt ? esc(r) : hl(r)}</span></div>`).join('')}</div></div></div></div>` };
   };
   const consoleBox = (id, x, y, w, h, title) => `<div id="${id}" class="abs" style="left:${x}px;top:${y}px;width:${w}px;opacity:0;border-radius:28px;background:#020617;border:1.5px solid #1e293b;overflow:hidden">
       <div style="padding:16px 24px;background:#0f172a;color:#94a3b8;font-family:var(--head);font-weight:700;font-size:24px">${esc(title || D('output') || 'Output')}</div>
@@ -159,19 +161,25 @@ window.addScenes(({ $, $$, clamp, ap, lerp, esc, show, pop, S, E, bg, T }) => {
       if (d.mode === 'points') {
         body = `<div class="abs" style="left:150px;right:150px;top:330px;display:flex;flex-direction:column;gap:24px">
           ${d.points.map((p, i) => `<div class="step pt" data-i="${i}" style="opacity:0;font-size:40px"><span class="n">${i + 1}</span><span>${esc(p)}</span></div>`).join('')}</div>`;
+      } else if (d.mode === 'chart') {
+        // the lines that draw a chart, full width; the chart Matplotlib drew then comes up over them
+        const ed = editor('ed', 150, 290, 1620, d.file, d.code, { maxH: 540 });
+        const ar = d.chartAR || 0.72;
+        const cw = Math.min(1040, 584 / ar + 36), ch = (cw - 36) * ar + 36;
+        body = ed.html + `<div id="chart" class="abs" style="left:${1800 - cw}px;top:270px;width:${cw}px;height:${ch}px;opacity:0;border-radius:24px;background:#fff;padding:18px;box-shadow:0 40px 90px rgba(0,0,0,.6)"><img src="${esc(d.chart)}" style="display:block;width:100%;height:100%;object-fit:contain"></div>`;
       } else if (d.mode === 'terminal') {
         const ed = editor('ed', 150, 320, 1100, d.file, d.code, { prompt: true, max: 40 });
         body = ed.html;
       } else {
         const ed = editor('ed', 120, 300, 1060, d.file, d.code, { maxH: 470 });
         coTop = Math.max(740, 300 + 82 + d.code.split('\n').length * ed.rh + 28);
-        body = ed.html + consoleBox('con', 1230, 300, 570, Math.max(200, d.code.split('\n').length * 58));
+        body = ed.html + consoleBox('con', 1230, 300, 570, Math.max(200, d.code.split('\n').length * 58, (d.output || '').split('\n').length * 48 + 90));
       }
       return `${bg(['#123a5c', '#0b2440', '#050f1f'])}
         <p id="kk" class="abs" style="left:150px;top:150px;font-family:var(--head);font-weight:700;font-size:28px;color:#7dd3fc;opacity:0">${esc(d.idea || '')}</p>
         <h2 id="hh" class="abs h" style="left:150px;top:190px;width:1620px;font-size:62px;line-height:1.1;color:#fff;opacity:0">${esc(d.heading || '')}</h2>
         ${body}
-        ${d.callout ? `<div id="co" class="abs tag" style="left:150px;top:${d.mode === 'points' ? 700 : coTop}px;max-width:1620px;white-space:normal;font-size:28px;opacity:0;background:rgba(253,230,138,.12);border-color:#fde68a;color:#fef3c7">💡 ${esc(d.callout)}</div>` : ''}`;
+        ${d.callout && d.mode !== 'chart' ? `<div id="co" class="abs tag" style="left:150px;top:${d.mode === 'points' ? 700 : coTop}px;max-width:1620px;white-space:normal;font-size:28px;opacity:0;background:rgba(253,230,138,.12);border-color:#fde68a;color:#fef3c7">💡 ${esc(d.callout)}</div>` : ''}`;
     },
     update: (el, t, s) => {
       const d = D(key);
@@ -182,8 +190,14 @@ window.addScenes(({ $, $$, clamp, ap, lerp, esc, show, pop, S, E, bg, T }) => {
       else {
         show($('#ed', el), ap(t, s.start + 0.4, 0.6), 24, 0.98);
         const rows = $$('.row', el);
-        const per = (dd * 0.7) / Math.max(1, rows.length);
+        const per = (dd * (d.mode === 'chart' ? 0.4 : 0.7)) / Math.max(1, rows.length);
         rows.forEach((r, i) => glowRow(r, t > a0 + i * per && t < a0 + (i + 1) * per + 0.2 ? 1 : 0, '253,230,138'));
+        if ($('#chart', el)) {
+          const pc = ap(t, a0 + dd * 0.42, 0.6);
+          show($('#chart', el), pc, 30, 0.94);
+          const e = $('#ed', el);
+          e.style.opacity = String(parseFloat(e.style.opacity || 0) * (1 - 0.7 * pc));
+        }
         if ($('#con', el)) {
           show($('#con', el), ap(t, s.start + 0.6, 0.6), 24, 0.98);
           const outs = (d.output || '').split('\n');
@@ -196,17 +210,19 @@ window.addScenes(({ $, $$, clamp, ap, lerp, esc, show, pop, S, E, bg, T }) => {
   });
 
   // ---------- the walkthrough: the program runs line by line ----------
+  const WALK_VIEW = 16; // rows of a walkthrough shown at once
   const lwalk = {
     build: () => {
       voiceName();
       const d = D('lwalk');
-      const ed = editor('ed', 110, 140, 1110, d.file, d.code, { maxH: 640 });
+      const ed = editor('ed', 110, 140, 1110, d.file, d.code, { maxH: 640, view: WALK_VIEW });
       return `${bg(['#1e1b4b', '#12103a', '#06051a'])}
         ${ed.html}
         <div id="vars" class="abs" style="left:1260px;top:140px;width:550px;opacity:0;border-radius:28px;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.14);overflow:hidden">
           <div style="padding:16px 24px;background:rgba(255,255,255,.06);color:#c7d2fe;font-family:var(--head);font-weight:700;font-size:24px">${esc(d.varsT || 'Variables')}</div>
           <div class="vl" style="padding:14px 24px;min-height:200px;display:flex;flex-direction:column;gap:10px"></div></div>
         ${consoleBox('con', 1260, 470, 550, 290, d.outT)}
+        ${d.plot ? `<div id="wchart" class="abs" style="left:1260px;top:140px;width:550px;height:${Math.min(420, 514 * (d.plot.ar || 0.72)) + 36}px;opacity:0;border-radius:24px;background:#fff;padding:18px;box-shadow:0 30px 70px rgba(0,0,0,.5)"><img src="${esc(d.plot.src)}" style="display:block;width:100%;height:100%;object-fit:contain"></div>` : ''}
         <div id="ptr" class="abs" style="left:66px;top:0;opacity:0;width:40px;height:40px;border-radius:50%;background:#fde68a;color:#1f2937;display:grid;place-items:center;font-weight:800;font-size:18px;box-shadow:0 10px 30px rgba(0,0,0,.35)">▶</div>`;
     },
     update: (el, t, s) => {
@@ -216,23 +232,42 @@ window.addScenes(({ $, $$, clamp, ap, lerp, esc, show, pop, S, E, bg, T }) => {
       show($('#con', el), ap(t, s.start + 0.5, 0.6), 24, 0.98);
       const rows = $$('.row', el);
       const rh = rows.length ? rows[0].offsetHeight : 60;
-      let cur = -1;
+      let cur = -1, off = 0, tgt = 0;
+      const n = rows.length, view = Math.min(WALK_VIEW, n);
       const vars = {}, outs = [];
       d.steps.forEach((st, k) => {
         const a0 = S(s, k);
         if (t < a0) return;
-        if (st.line) cur = st.line - 1;
+        if (st.line) {
+          cur = st.line - 1;
+          // long programs scroll so the current line sits in the middle of the window
+          const from = tgt;
+          tgt = clamp(cur - Math.floor(view / 2), 0, n - view);
+          off = lerp(from, tgt, ease(clamp((t - a0) / 0.5, 0, 1)));
+        }
         Object.assign(vars, st.vars || {});
         if (st.output && t > a0 + dur(s, k) * 0.5) outs.push(st.output);
       });
       rows.forEach((r, i) => glowRow(r, i === cur ? 1 : 0, '253,230,138'));
       const ptr = $('#ptr', el);
       ptr.style.opacity = cur >= 0 ? 1 : 0;
-      ptr.style.top = `${140 + 64 + 16 + cur * rh + (rh - 40) / 2}px`;
+      const rin = $('.rowsin', el);
+      if (rin) rin.style.transform = `translateY(${-off * rh}px)`;
+      ptr.style.top = `${140 + 64 + 16 + (cur - off) * rh + (rh - 40) / 2}px`;
       $('#vars .vl', el).innerHTML = Object.entries(vars).map(([k, v]) => `<div style="display:flex;gap:14px;align-items:baseline;font-family:var(--mono);font-variant-ligatures:none;font-size:${String(v).length > 22 ? 22 : 28}px;color:#e2e8f0"><span style="color:#a5b4fc">${esc(k)}</span><span style="color:#64748b">=</span><span style="color:#fef3c7;white-space:pre">${esc(v)}</span></div>`).join('');
+      if (d.plot) {
+        const pc = ap(t, S(s, d.plot.step), 0.6);
+        const ch = Math.min(420, 514 * (d.plot.ar || 0.72)) + 36;
+        show($('#wchart', el), pc, 24, 0.96);
+        const v = $('#vars', el);
+        v.style.opacity = String(parseFloat(v.style.opacity || 0) * (1 - pc));
+        const c = $('#con', el);
+        c.style.top = `${lerp(470, 140 + ch + 24, pc)}px`;
+        $('#con .out', el).style.height = `${lerp(290, 860 - (140 + ch + 24) - 60, pc)}px`;
+      }
       const o = $('#con .out', el);
       o.textContent = outs.join('\n');
-      o.style.fontSize = outs.length > 7 ? '22px' : '28px';
+      o.style.fontSize = outs.join('\n').split('\n').length > (d.plot ? 4 : 7) ? '22px' : '28px';
     },
   };
 

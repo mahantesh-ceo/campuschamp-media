@@ -9,10 +9,17 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..", "..")
 sys.path.insert(0, HERE)
 from unit1_text import TITLE  # noqa: E402
+import importlib  # noqa: E402
+import glob as _glob  # noqa: E402
+
+# Units II onwards each keep their episode text in unitN_text.py; merge them all
+for _f in sorted(_glob.glob(os.path.join(HERE, "unit[2-9]_text.py"))):
+    _m = importlib.import_module(os.path.basename(_f)[:-3])
+    TITLE.update(_m.TITLE)
 
 p = os.path.join(ROOT, "content", "bp101t", "videos.json")
 V = json.load(open(p, encoding="utf-8"))
-for lesson in ["1-2", "1-3", "1-4", "1-5", "1-6", "1-7"]:
+for lesson in sys.argv[1:] or ["1-2", "1-3", "1-4", "1-5", "1-6", "1-7"]:
     sources = {}
     for lang in ["kn", "hi", "en"]:
         mp4 = f"media/bp101t/{lesson}/{lang}/ep1.mp4"

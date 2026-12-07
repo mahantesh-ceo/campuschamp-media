@@ -171,8 +171,8 @@
   {
    "id": "q2",
    "scene": "quiz-answer",
-   "say": "The answer is B: age ÷ (age + 12) × adult dose. Young's rule uses age: age ÷ (age + 12) × adult dose.",
-   "tts": "The answer is B: age ÷ (age + 12) × adult dose. Young's rule uses age: age ÷ (age + 12) × adult dose.",
+   "say": "The answer is B. Young's rule uses the child's age: age, divided by age plus twelve, times the adult dose.",
+   "tts": "The answer is B. Young's rule uses the child's age: age, divided by age plus twelve, times the adult dose.",
    "reuse": false
   },
   {
@@ -192,15 +192,15 @@
   {
    "id": "r2",
    "scene": "lrecap",
-   "say": "BMI = weight (kg) ÷ height (m)², written weight_kg / height_m  2; an if-elif-else** function returns its category.",
-   "tts": "BMI = weight (kg) ÷ height (m)², written weight_kg / height_m  2; an if-elif-else** function returns its category.",
+   "say": "BMI is weight in kilos divided by height in metres squared, and an if-elif-else function gives its category.",
+   "tts": "BMI is weight in kilos divided by height in metres squared, and an if-elif-else function gives its category.",
    "reuse": false
   },
   {
    "id": "r3",
    "scene": "lrecap",
-   "say": "Young's rule (age ÷ (age + 12) × adult dose) and Clark's rule (kg ÷ 70 × adult dose) each become a one-line function; round() tidies the result.",
-   "tts": "Young's rule (age ÷ (age + 12) × adult dose) and Clark's rule (kg ÷ 70 × adult dose) each become a one-line function; round() tidies the result.",
+   "say": "Young's rule and Clark's rule each become a one-line function, and round tidies the result.",
+   "tts": "Young's rule and Clark's rule each become a one-line function, and round tidies the result.",
    "reuse": false
   },
   {
@@ -551,7 +551,7 @@
   "lrecap": {
    "items": [
     "Plan a program as small functions, one job each: calculate, classify, show.",
-    "BMI = weight (kg) ÷ height (m)², written weight_kg / height_m  2; an if-elif-else** function returns its category.",
+    "BMI = weight (kg) ÷ height (m)², written weight_kg / height_m ** 2; an if-elif-else function returns its category.",
     "Young's rule (age ÷ (age + 12) × adult dose) and Clark's rule (kg ÷ 70 × adult dose) each become a one-line function; round() tidies the result.",
     "Put safety checks inside the function: reject impossible inputs and cap doses, using early return."
    ],

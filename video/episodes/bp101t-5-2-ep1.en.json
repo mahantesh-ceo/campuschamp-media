@@ -1,0 +1,567 @@
+{
+ "course": "bp101t",
+ "lesson": "5-2",
+ "episode": 1,
+ "lang": "en",
+ "engine": "sarvam",
+ "speaker": "ritu_en_edtech",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "Twenty tablets weighed one by one. There's no first or last tablet, so a line plot would be a meaningless zigzag.",
+   "tts": "Twenty tablets weighed one by one. There's no first or last tablet, so a line plot would be a meaningless zigzag.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "Today: three charts for three questions. Histograms for spread, scatter plots for two measurements, and box plots for groups.",
+   "tts": "Today: three charts for three questions. Histograms for spread, scatter plots for two measurements, and box plots for groups.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-hist-01",
+   "scene": "lanim",
+   "say": "Twenty tablet weights, from two hundred forty four point eight to two hundred fifty five point four milligrams.",
+   "tts": "Twenty tablet weights, from two hundred forty four point eight to two hundred fifty five point four milligrams.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-hist-02",
+   "scene": "lanim",
+   "say": "Step one. The range is cut into equal slices, two milligrams wide. These are the bins.",
+   "tts": "Step one. The range is cut into equal slices, two milligrams wide. These are the bins.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-hist-03",
+   "scene": "lanim",
+   "say": "Step two. Each weight is dropped into its bin. Two hundred forty eight point two goes in the bin from two forty eight to two fifty.",
+   "tts": "Step two. Each weight is dropped into its bin. Two hundred forty eight point two goes in the bin from two forty eight to two fifty.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-hist-04",
+   "scene": "lanim",
+   "say": "Step three. Each bin's count becomes the height of its bar.",
+   "tts": "Step three. Each bin's count becomes the height of its bar.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-hist-05",
+   "scene": "lanim",
+   "say": "Tall in the middle, short at the edges: most tablets weigh close to the average. That shape is what the histogram is for.",
+   "tts": "Tall in the middle, short at the edges: most tablets weigh close to the average. That shape is what the histogram is for.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "A histogram cuts the range into bins, two milligrams wide, and counts the tablets in each. The hill in the middle, at two forty-eight to two fifty-two, says most tablets are close to the average.",
+   "tts": "A histogram cuts the range into bins, two milligrams wide, and counts the tablets in each. The hill in the middle, at two forty-eight to two fifty-two, says most tablets are close to the average.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "A scatter plot puts one dot per batch and doesn't join them. The dots rise together: harder tablets take longer to disintegrate, with a correlation of zero point nine nine.",
+   "tts": "A scatter plot puts one dot per batch and doesn't join them. The dots rise together: harder tablets take longer to disintegrate, with a correlation of zero point nine nine.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "A box plot sums up a group in one picture. The line in the box is the median: eighty-eight and a half for line A, eighty-two and a half for line B, which also has a lone point at seventy.",
+   "tts": "A box plot sums up a group in one picture. The line in the box is the median: eighty-eight and a half for line A, eighty-two and a half for line B, which also has a lone point at seventy.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "This program runs the weight variation test on twenty tablets and draws it.",
+   "tts": "This program runs the weight variation test on twenty tablets and draws it.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "The twenty weights, in milligrams, in the order they were weighed. The list continues on the next line.",
+   "tts": "The twenty weights, in milligrams, in the order they were weighed. The list continues on the next line.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "The average weight: the sum divided by the count. The long tail of nines is how a computer stores decimals; round() tidies it when we print.",
+   "tts": "The average weight: the sum divided by the count. The long tail of nines is how a computer stores decimals; round() tidies it when we print.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "The limits are five percent either side of the average: ninety five and a hundred and five percent of it.",
+   "tts": "The limits are five percent either side of the average: ninety five and a hundred and five percent of it.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "A histogram, with bins two milligrams wide from two hundred forty four to two hundred fifty six, and black edges on the bars.",
+   "tts": "A histogram, with bins two milligrams wide from two hundred forty four to two hundred fifty six, and black edges on the bars.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "axvline draws vertical lines: the lower and upper limits, in red.",
+   "tts": "axvline draws vertical lines: the lower and upper limits, in red.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "The chart. Every bar sits well inside the two red lines. The spread is about eleven milligrams; the limits allow twenty five.",
+   "tts": "The chart. Every bar sits well inside the two red lines. The spread is about eleven milligrams; the limits allow twenty five.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "The loop checks each weight against both limits and counts the ones outside.",
+   "tts": "The loop checks each weight against both limits and counts the ones outside.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "The average, two hundred fifty point two milligrams.",
+   "tts": "The average, two hundred fifty point two milligrams.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "The limits, two thirty seven point seven to two sixty two point seven.",
+   "tts": "The limits, two thirty seven point seven to two sixty two point seven.",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "None outside. The chart and the count agree: this batch passes this part of the test.",
+   "tts": "None outside. The chart and the count agree: this batch passes this part of the test.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "A scatter plot needs one y for every x. Four hardness values and three times give a ValueError.",
+   "tts": "A scatter plot needs one y for every x. Four hardness values and three times give a ValueError.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "And give one label for every box. Two boxes with one label give a ValueError.",
+   "tts": "And give one label for every box. Two boxes with one label give a ValueError.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "You weighed 20 tablets and want to see how the weights are spread. Which chart?",
+   "tts": "You weighed 20 tablets and want to see how the weights are spread. Which chart?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "The answer is C: Histogram. A histogram counts how many values fall in each bin, which shows the spread of one measurement.",
+   "tts": "The answer is C: Histogram. A histogram counts how many values fall in each bin, which shows the spread of one measurement.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "Let's recap.",
+   "tts": "Let's recap.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "A histogram shows how one measurement is spread: each bar counts the values in its bin.",
+   "tts": "A histogram shows how one measurement is spread: each bar counts the values in its bin.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "A scatter plot shows whether two measurements move together, and the correlation runs from minus one to plus one. Correlation is not cause.",
+   "tts": "A scatter plot shows whether two measurements move together, and the correlation runs from minus one to plus one. Correlation is not cause.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "A box plot compares groups: the median in the box, the box from Q1 to Q3, and whiskers to the extreme normal values.",
+   "tts": "A box plot compares groups: the median in the box, the box from Q1 to Q3, and whiskers to the extreme normal values.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "Points more than one and a half times the IQR beyond the box are drawn as outliers. An outlier is investigated, never deleted or retested away.",
+   "tts": "Points more than one and a half times the IQR beyond the box are drawn as outliers. An outlier is investigated, never deleted or retested away.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "📊",
+   "title": "Twenty tablets, no timeline",
+   "learn": [
+    "How to show the spread of one measurement with a histogram: plt.hist() and its bins",
+    "How to see whether two measurements move together with a scatter plot: plt.scatter() and the correlation",
+    "How to compare groups with box plots: plt.boxplot(), the median and the quartiles"
+   ],
+   "label": "BP101T · Lesson 5.2",
+   "learnT": "In this video"
+  },
+  "lanim": {
+   "title": "From weights to bars",
+   "actors": [
+    {
+     "id": "bins",
+     "type": "card",
+     "title": "bins=range(244, 258, 2)",
+     "icon": "📊",
+     "color": "slate",
+     "mono": true,
+     "lines": [
+      "244–246  ",
+      "246–248  ",
+      "248–250  ",
+      "250–252  ",
+      "252–254  ",
+      "254–256  "
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 320,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 172
+     }
+    },
+    {
+     "id": "cut",
+     "type": "pill",
+     "text": "1 · cut the range into bins",
+     "color": "indigo",
+     "desktop": {
+      "x": 400,
+      "y": 44,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 196,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "count",
+     "type": "pill",
+     "text": "2 · count the weights in each bin",
+     "color": "amber",
+     "desktop": {
+      "x": 400,
+      "y": 104,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 236,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "bar",
+     "type": "pill",
+     "text": "3 · bar height = the count",
+     "color": "emerald",
+     "desktop": {
+      "x": 400,
+      "y": 164,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 276,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "The histogram, as text",
+     "desktop": {
+      "x": 40,
+      "y": 244,
+      "w": 720,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 324,
+      "w": 328,
+      "h": 264
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "248.2  251.5  249.8  252.3  247.1  250.6  253.9 ... 20 weights"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "bins"
+      },
+      {
+       "do": "show",
+       "target": "cut"
+      },
+      {
+       "do": "pulse",
+       "target": "cut"
+      },
+      {
+       "do": "scanLines",
+       "target": "bins"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "count"
+      },
+      {
+       "do": "pulse",
+       "target": "count"
+      },
+      {
+       "do": "highlightLine",
+       "target": "bins",
+       "line": 2
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "bar"
+      },
+      {
+       "do": "pulse",
+       "target": "bar"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "244–246  █  1"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "246–248  ██  2"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "248–250  ██████  6"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "250–252  ███████  7"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "252–254  ███  3"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "254–256  █  1"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "plt.hist(weights, bins=range(244, 258, 2))  →  a hill around 250 mg"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "How values are spread: plt.hist()",
+   "mode": "chart",
+   "idea": "Key idea",
+   "code": "import matplotlib.pyplot as plt\nweights = [248.2, 251.5, 249.8, 252.3, 247.1, 250.6, 253.9, 249.0, 246.5, 251.1,\n           250.2, 248.7, 255.4, 249.5, 252.8, 250.9, 244.8, 251.7, 249.9, 250.4]\nplt.hist(weights, bins=range(244, 258, 2), edgecolor=\"black\")\nplt.xlabel(\"Weight (mg)\")\nplt.ylabel(\"Number of tablets\")",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-2/s1.png",
+   "chartAR": 0.7803
+  },
+  "c2": {
+   "heading": "Do two measurements move together? plt.scatter()",
+   "mode": "chart",
+   "idea": "Key idea",
+   "code": "import matplotlib.pyplot as plt\nimport pandas as pd\nbatches = pd.DataFrame({\n    \"hardness\": [4.1, 4.8, 5.2, 5.5, 6.0, 6.3, 6.8, 7.1, 7.5, 8.0, 8.4, 9.0],\n    \"dt\": [3.2, 4.0, 4.1, 5.0, 5.4, 5.2, 6.3, 6.9, 7.0, 8.1, 8.8, 9.6],\n})\nplt.scatter(batches[\"hardness\"], batches[\"dt\"])\nplt.xlabel(\"Hardness (kN)\")\nplt.ylabel(\"Disintegration time (min)\")",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-2/s2.png",
+   "chartAR": 0.7778
+  },
+  "c3": {
+   "heading": "Comparing groups: plt.boxplot()",
+   "mode": "chart",
+   "idea": "Key idea",
+   "code": "import matplotlib.pyplot as plt\nimport statistics\nline_a = [88, 91, 85, 90, 87, 92, 89, 86, 90, 88]\nline_b = [84, 79, 88, 82, 85, 80, 83, 86, 81, 70]\nplt.boxplot([line_a, line_b], labels=[\"Line A\", \"Line B\"])\nplt.ylabel(\"Dissolved at 30 min (%)\")",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-2/s3.png",
+   "chartAR": 0.7337
+  },
+  "lwalk": {
+   "file": "weight_variation.py",
+   "code": "import matplotlib.pyplot as plt\n\n# Weight variation test: 20 tablets weighed one by one (mg)\nweights = [248.2, 251.5, 249.8, 252.3, 247.1, 250.6, 253.9, 249.0, 246.5, 251.1,\n           250.2, 248.7, 255.4, 249.5, 252.8, 250.9, 244.8, 251.7, 249.9, 250.4]\navg = sum(weights) / len(weights)\nlow = avg * 0.95\nhigh = avg * 1.05\n\nplt.hist(weights, bins=range(244, 258, 2), edgecolor=\"black\")\nplt.axvline(low, color=\"red\", linestyle=\"--\")\nplt.axvline(high, color=\"red\", linestyle=\"--\")\nplt.xlabel(\"Weight (mg)\")\nplt.ylabel(\"Number of tablets\")\nplt.title(\"Weight variation, 20 tablets\")\nplt.show()\n\noutside = 0\nfor w in weights:\n    if w < low or w > high:\n        outside = outside + 1\nprint(\"Average:\", round(avg, 1), \"mg\")\nprint(\"Limits:\", round(low, 1), \"to\", round(high, 1), \"mg\")\nprint(\"Outside the limits:\", outside)\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {
+      "weights": "a list of 20 weights"
+     },
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {
+      "avg": "250.21499999999992"
+     },
+     "output": null
+    },
+    {
+     "line": 7,
+     "vars": {
+      "low": "237.70424999999992",
+      "high": "262.72574999999995"
+     },
+     "output": null
+    },
+    {
+     "line": 10,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 11,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 16,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 19,
+     "vars": {
+      "outside": "0"
+     },
+     "output": null
+    },
+    {
+     "line": 22,
+     "vars": {},
+     "output": "Average: 250.2 mg"
+    },
+    {
+     "line": 23,
+     "vars": {},
+     "output": "Limits: 237.7 to 262.7 mg"
+    },
+    {
+     "line": 24,
+     "vars": {},
+     "output": "Outside the limits: 0"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output",
+   "plot": {
+    "src": "../charts/bp101t/5-2/walk.png",
+    "ar": 0.8174,
+    "step": 6
+   }
+  },
+  "e1": {
+   "title": "x and y of different sizes in a scatter plot",
+   "code": "import matplotlib.pyplot as plt\n\nhardness = [4.1, 4.8, 5.2, 5.5]\ndt = [3.2, 4.0, 4.1]\nplt.scatter(hardness, dt)\nplt.show()",
+   "errorLine": 5,
+   "output": "ValueError: x and y must be the same size"
+  },
+  "e2": {
+   "title": "More boxes than labels",
+   "code": "import matplotlib.pyplot as plt\n\nline_a = [88, 91, 85, 90]\nline_b = [84, 79, 88, 82]\nplt.boxplot([line_a, line_b], labels=[\"Line A\"])\nplt.show()",
+   "errorLine": 5,
+   "output": "ValueError: Dimensions of labels and X must be compatible"
+  },
+  "lrecap": {
+   "items": [
+    "A histogram, plt.hist(values, bins=...), shows how one measurement is spread: each bar counts the values in its bin.",
+    "A scatter plot, plt.scatter(x, y), shows whether two measurements move together; .corr() gives the correlation, from −1 to +1. Correlation is not cause.",
+    "A box plot, plt.boxplot([a, b], labels=[...]), compares groups: the median in the box, the box from Q1 to Q3, whiskers to the extreme normal values.",
+    "Points more than 1.5 × IQR beyond the box are drawn as outliers. An outlier is investigated, never deleted or retested away."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

@@ -1,0 +1,543 @@
+{
+ "course": "bp101t",
+ "lesson": "3-4",
+ "episode": 1,
+ "lang": "hi",
+ "engine": "sarvam",
+ "speaker": "ritu_hi_conversation",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "पाँच सौ doses को milligram से gram में बदलना है। List से ये loop है। NumPy से, एक line।",
+   "tts": "पाँच सौ doses को milligram से gram में बदलना है। List से ये loop है। NumPy से, एक line।",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "आज: NumPy arrays, पूरे array पर एक साथ गणित, statistics, और filtering।",
+   "tts": "आज: NumPy arrays, पूरे array पर एक साथ गणित, statistics, और filtering।",
+   "reuse": false
+  },
+  {
+   "id": "../anim-vector-01",
+   "scene": "lanim",
+   "say": "Array में तीन doses हैं, milligrams में, एक के बगल में एक।",
+   "tts": "Array में तीन doses हैं, milligrams में, एक के बगल में एक।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-vector-02",
+   "scene": "lanim",
+   "say": "Array को हज़ार से divide करने पर हर item एक ही समय पर divide होता है। कोई loop नहीं।",
+   "tts": "Array को हज़ार से divide करने पर हर item एक ही समय पर divide होता है। कोई loop नहीं।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-vector-03",
+   "scene": "lanim",
+   "say": "print नया array दिखाता है, grams में।",
+   "tts": "print नया array दिखाता है, grams में।",
+   "reuse": true
+  },
+  {
+   "id": "../anim-vector-04",
+   "scene": "lanim",
+   "say": "सादी list के साथ यही करने के लिए for loop चाहिए होता। पाँच सौ patients के साथ array कहीं तेज़ है।",
+   "tts": "सादी list के साथ यही करने के लिए for loop चाहिए होता। पाँच सौ patients के साथ array कहीं तेज़ है।",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "Array हर value पर एक साथ गणित करता है। एक हज़ार से भाग दीजिए, और तीनों doses एक साथ gram में बदल जाती हैं, बिना loop के।",
+   "tts": "Array हर value पर एक साथ गणित करता है। एक हज़ार से भाग दीजिए, और तीनों doses एक साथ gram में बदल जाती हैं, बिना loop के।",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "Statistics एक शब्द में। mean tablets का औसत weight देता है, दो सौ पचास, और max माइनस min फैलाव देता है, दस milligram।",
+   "tts": "Statistics एक शब्द में। mean tablets का औसत weight देता है, दो सौ पचास, और max माइनस min फैलाव देता है, दस milligram।",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "Square brackets के अंदर condition सिर्फ पास होने वाली values रखती है। दो tablets का weight दो सौ पचास से कम है: दो सौ अड़तालीस और दो सौ पैंतालीस।",
+   "tts": "Square brackets के अंदर condition सिर्फ पास होने वाली values रखती है। दो tablets का weight दो सौ पचास से कम है: दो सौ अड़तालीस और दो सौ पैंतालीस।",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "यह program एक batch की छह tablets की quality जल्दी check करता है।",
+   "tts": "यह program एक batch की छह tablets की quality जल्दी check करता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "import numpy as n p, NumPy को छोटे नाम n p से load करता है।",
+   "tts": "import numpy as n p, NumPy को छोटे नाम n p से load करता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "Comment बताता है कि ये tablets के वज़न milligrams में हैं।",
+   "tts": "Comment बताता है कि ये tablets के वज़न milligrams में हैं।",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "n p dot array छह वज़नों की list को NumPy array w में बदलता है।",
+   "tts": "n p dot array छह वज़नों की list को NumPy array w में बदलता है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "w dot mean छहों वज़न जोड़कर छह से divide करता है। Average ठीक पाँच सौ है।",
+   "tts": "w dot mean छहों वज़न जोड़कर छह से divide करता है। Average ठीक पाँच सौ है।",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "min और max सबसे हल्की और सबसे भारी tablet देते हैं: चार सौ अट्ठासी और पाँच सौ दस।",
+   "tts": "min और max सबसे हल्की और सबसे भारी tablet देते हैं: चार सौ अट्ठासी और पाँच सौ दस।",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "यह mask चार सौ नब्बे से कम, या पाँच सौ दस से ज़्यादा वाली tablets रखता है। हर condition brackets में है, bar के निशान से जुड़ी, जिसका मतलब है or।",
+   "tts": "यह mask चार सौ नब्बे से कम, या पाँच सौ दस से ज़्यादा वाली tablets रखता है। हर condition brackets में है, bar के निशान से जुड़ी, जिसका मतलब है or।",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "सिर्फ़ एक tablet, चार सौ अट्ठासी milligrams, limit से बाहर है।",
+   "tts": "सिर्फ़ एक tablet, चार सौ अट्ठासी milligrams, limit से बाहर है।",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "NumPy पहले import करना होता है। import numpy as np के बिना np use किया, तो Python NameError पर रुकता है।",
+   "tts": "NumPy पहले import करना होता है। import numpy as np के बिना np use किया, तो Python NameError पर रुकता है।",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "और value-by-value जुड़ने वाले दो arrays की length बराबर होनी चाहिए। तीन values के साथ दो, ValueError देता है।",
+   "tts": "और value-by-value जुड़ने वाले दो arrays की length बराबर होनी चाहिए। तीन values के साथ दो, ValueError देता है।",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "import numpy as np क्या करता है?",
+   "tts": "import numpy as np क्या करता है?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "सही जवाब है C: Loads NumPy so you can use it as np। यह library को छोटे नाम np से load करता है।",
+   "tts": "सही जवाब है C: Loads NumPy so you can use it as np। यह library को छोटे नाम np से load करता है।",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "चलिए, एक बार दोहरा लेते हैं।",
+   "tts": "चलिए, एक बार दोहरा लेते हैं।",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "NumPy import numpy as np से load होता है, और np.array एक list को एक ही type के array में बदलता है।",
+   "tts": "NumPy import numpy as np से load होता है, और np.array एक list को एक ही type के array में बदलता है।",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Array पर गणित vectorised होता है: हज़ार से भाग देने पर हर item बिना loop के बदल जाता है। List को दो से गुणा करने पर list दोहराई जाती है।",
+   "tts": "Array पर गणित vectorised होता है: हज़ार से भाग देने पर हर item बिना loop के बदल जाता है। List को दो से गुणा करने पर list दोहराई जाती है।",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "एक ही length के दो arrays item-by-item जुड़ते हैं, जैसे weight गुणा milligram per kilo।",
+   "tts": "एक ही length के दो arrays item-by-item जुड़ते हैं, जैसे weight गुणा milligram per kilo।",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "mean, max, min, sum और std एक शब्द में readings का सार देते हैं।",
+   "tts": "mean, max, min, sum और std एक शब्द में readings का सार देते हैं।",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🔢",
+   "title": "पाँच सौ patients के लिए एक line",
+   "learn": [
+    "NumPy import करना और list से array बनाना",
+    "Vectorised maths हर item पर एक साथ कैसे चलता है, और list अलग क्यों बर्ताव करती है",
+    "Readings का mean, max, min और standard deviation निकालना"
+   ],
+   "label": "BP101T · Lesson 3.4",
+   "learnT": "इस video में"
+  },
+  "lanim": {
+   "title": "One operation, every item",
+   "actors": [
+    {
+     "id": "code",
+     "type": "card",
+     "title": "convert.py",
+     "icon": "🧮",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "import numpy as np",
+      "mg = np.array([250, 500, 650])",
+      "g = mg / 1000",
+      "print(g)"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 30,
+      "w": 440,
+      "h": 170
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 160
+     }
+    },
+    {
+     "id": "b0",
+     "type": "box",
+     "label": "mg[0]",
+     "value": "250",
+     "color": "amber",
+     "desktop": {
+      "x": 40,
+      "y": 220,
+      "w": 140,
+      "h": 80
+     },
+     "mobile": {
+      "x": 16,
+      "y": 190,
+      "w": 100,
+      "h": 80
+     }
+    },
+    {
+     "id": "b1",
+     "type": "box",
+     "label": "mg[1]",
+     "value": "500",
+     "color": "amber",
+     "desktop": {
+      "x": 195,
+      "y": 220,
+      "w": 140,
+      "h": 80
+     },
+     "mobile": {
+      "x": 130,
+      "y": 190,
+      "w": 100,
+      "h": 80
+     }
+    },
+    {
+     "id": "b2",
+     "type": "box",
+     "label": "mg[2]",
+     "value": "650",
+     "color": "amber",
+     "desktop": {
+      "x": 350,
+      "y": 220,
+      "w": 140,
+      "h": 80
+     },
+     "mobile": {
+      "x": 244,
+      "y": 190,
+      "w": 100,
+      "h": 80
+     }
+    },
+    {
+     "id": "op",
+     "type": "pill",
+     "text": "÷ 1000 → all three at once",
+     "color": "emerald",
+     "desktop": {
+      "x": 510,
+      "y": 245,
+      "w": 260,
+      "h": 30
+     },
+     "mobile": {
+      "x": 30,
+      "y": 285,
+      "w": 300,
+      "h": 30
+     }
+    },
+    {
+     "id": "loop",
+     "type": "pill",
+     "text": "A list would need a for loop",
+     "color": "rose",
+     "desktop": {
+      "x": 510,
+      "y": 60,
+      "w": 260,
+      "h": 30
+     },
+     "mobile": {
+      "x": 30,
+      "y": 325,
+      "w": 300,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 320,
+      "w": 720,
+      "h": 120
+     },
+     "mobile": {
+      "x": 16,
+      "y": 370,
+      "w": 328,
+      "h": 160
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "code"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 1
+      },
+      {
+       "do": "show",
+       "target": "b0"
+      },
+      {
+       "do": "show",
+       "target": "b1"
+      },
+      {
+       "do": "show",
+       "target": "b2"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 2
+      },
+      {
+       "do": "show",
+       "target": "op"
+      },
+      {
+       "do": "setValue",
+       "target": "b0",
+       "value": "0.25"
+      },
+      {
+       "do": "setValue",
+       "target": "b1",
+       "value": "0.5"
+      },
+      {
+       "do": "setValue",
+       "target": "b2",
+       "value": "0.65"
+      },
+      {
+       "do": "pulse",
+       "target": "b0"
+      },
+      {
+       "do": "pulse",
+       "target": "b1"
+      },
+      {
+       "do": "pulse",
+       "target": "b2"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 3
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "[0.25 0.5  0.65]"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "loop"
+      },
+      {
+       "do": "pulse",
+       "target": "loop"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "पूरे array पर maths",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "import numpy as np\nmg = np.array([250, 500, 650])\nprint(mg / 1000)",
+   "output": "[0.25 0.5  0.65]",
+   "file": "example.py",
+   "callout": "List दोहराती है; array हिसाब लगाता है। Readings पर maths करने से पहले उन्हें np.array() से बदलिए।"
+  },
+  "c2": {
+   "heading": "एक शब्द में statistics",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "import numpy as np\nweights = np.array([248, 252, 255, 245])\nprint(weights.mean())\nprint(weights.max() - weights.min())",
+   "output": "250.0\n10",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "Condition से filter करना",
+   "mode": "code",
+   "idea": "मुख्य बात",
+   "code": "import numpy as np\nweights = np.array([248, 252, 255, 245])\nprint(weights[weights < 250])",
+   "output": "[248 245]",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "tablet_qc.py",
+   "code": "import numpy as np\n# Weights (mg) of 6 tablets from one batch\nw = np.array([498, 503, 495, 510, 488, 506])\nprint(\"Average:\", w.mean())\nprint(\"Range:\", w.min(), \"to\", w.max())\nout = w[(w < 490) | (w > 510)]\nprint(\"Out of limit:\", out)",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 3,
+     "vars": {
+      "w": "[498 503 495 510 488 506]"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {},
+     "output": "Average: 500.0"
+    },
+    {
+     "line": 5,
+     "vars": {},
+     "output": "Range: 488 to 510"
+    },
+    {
+     "line": 6,
+     "vars": {
+      "out": "[488]"
+     },
+     "output": null
+    },
+    {
+     "line": 7,
+     "vars": {},
+     "output": "Out of limit: [488]"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "Import किए बिना np use करना",
+   "code": "doses = np.array([250, 500])\nprint(doses)",
+   "errorLine": 1,
+   "output": "NameError: name 'np' is not defined"
+  },
+  "e2": {
+   "title": "अलग length के arrays जोड़ना",
+   "code": "import numpy as np\nweight = np.array([12, 20, 35])\nmg_per_kg = np.array([15, 10])\nprint(weight * mg_per_kg)",
+   "errorLine": 4,
+   "output": "ValueError: operands could not be broadcast together with shapes (3,) (2,)"
+  },
+  "lrecap": {
+   "items": [
+    "NumPy import numpy as np से load होता है; np.array(list) एक type का array बनाता है।",
+    "Array पर maths vectorised है: doses / 1000 हर item बदलता है, बिना loop के। List पर * 2 दोहराता है।",
+    "बराबर length के दो arrays item-दर-item जुड़ते हैं: weight * mg_per_kg।",
+    "mean(), max(), min(), sum() और std() एक शब्द में readings का सार देते हैं।"
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

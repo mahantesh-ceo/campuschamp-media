@@ -1,0 +1,139 @@
+{
+ "order": [
+  "lhook",
+  "sting",
+  "lanim",
+  "c1",
+  "c2",
+  "c3",
+  "lwalk",
+  "e1",
+  "e2",
+  "quiz",
+  "lrecap",
+  "end"
+ ],
+ "hold": {
+  "lhook": 1.2,
+  "sting": 2.8,
+  "lanim": 1.2,
+  "c1": 1.8,
+  "c2": 1.8,
+  "c3": 1.8,
+  "lwalk": 1.4,
+  "e1": 1.4,
+  "e2": 1.4,
+  "quiz": 1.4,
+  "lrecap": 1.4,
+  "end": 6
+ },
+ "chapters": {
+  "en": {
+   "lhook": "Intro",
+   "lanim": "Counting through a dataset",
+   "c1": "Selecting records",
+   "c2": "Summaries by group",
+   "c3": "Missing and impossible values",
+   "lwalk": "Walkthrough",
+   "e1": "Common errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practise"
+  },
+  "hi": {
+   "lhook": "Intro",
+   "lanim": "मुख्य बात",
+   "c1": "Records चुनना",
+   "c2": "Group के हिसाब से सार",
+   "c3": "Missing और असंभव values",
+   "lwalk": "Walkthrough",
+   "e1": "आम errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  },
+  "kn": {
+   "lhook": "Intro",
+   "lanim": "ಮುಖ್ಯ ವಿಷಯ",
+   "c1": "Records ಆರಿಸುವುದು",
+   "c2": "Group ಪ್ರಕಾರ ಸಾರಾಂಶ",
+   "c3": "Missing ಮತ್ತು ಅಸಾಧ್ಯ values",
+   "lwalk": "Walkthrough",
+   "e1": "ಸಾಮಾನ್ಯ errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  }
+ },
+ "title": {
+  "en": "Structured healthcare datasets",
+  "hi": "Structured healthcare datasets",
+  "kn": "Structured healthcare datasets"
+ },
+ "quiz": {
+  "en": {
+   "q": "Which of these directly identifies a patient?",
+   "options": [
+    "Phone number",
+    "Age",
+    "Blood group"
+   ],
+   "answer": 0
+  },
+  "hi": {
+   "q": "इनमें से कौन-सी चीज़ सीधे patient की पहचान कराती है?",
+   "options": [
+    "Phone number",
+    "Age",
+    "Blood group"
+   ],
+   "answer": 0
+  },
+  "kn": {
+   "q": "ಇವುಗಳಲ್ಲಿ ಯಾವುದು patient ಅನ್ನು ನೇರವಾಗಿ ಗುರುತಿಸುತ್ತೆ?",
+   "options": [
+    "Phone number",
+    "Age",
+    "Blood group"
+   ],
+   "answer": 0
+  }
+ },
+ "recap": {
+  "en": [
+   "Structured data is a table: each row is a record, each column a field.",
+   "In Python a dataset is a list of dictionaries: patients[0][\"sugar\"] is one field of one record.",
+   "Select records with a loop and if; summarise by group with totals and counts using get().",
+   "Check for missing (is None) and impossible values before calculating; never guess a missing value."
+  ],
+  "hi": [
+   "Structured data एक table है: हर row एक record, हर column एक field।",
+   "Python में dataset एक list of dictionaries है: patients[0][\"sugar\"] एक record का एक field है।",
+   "Loop और if से records चुनिए; get() से totals और counts बनाकर group के हिसाब से सार निकालिए।",
+   "हिसाब से पहले missing (is None) और असंभव values check कीजिए; missing value का कभी अंदाज़ा मत लगाइए।"
+  ],
+  "kn": [
+   "Structured data ಒಂದು table: ಪ್ರತಿ row ಒಂದು record, ಪ್ರತಿ column ಒಂದು field.",
+   "Python ನಲ್ಲಿ dataset ಒಂದು list of dictionaries: patients[0][\"sugar\"] ಒಂದು record ನ ಒಂದು field.",
+   "Loop ಮತ್ತು if ಇಂದ records ಆರಿಸಿ; get() ಇಂದ totals ಮತ್ತು counts ಮಾಡಿ group ಪ್ರಕಾರ ಸಾರಾಂಶ ತೆಗೆಯಿರಿ.",
+   "ಲೆಕ್ಕದ ಮುಂಚೆ missing (is None) ಮತ್ತು ಅಸಾಧ್ಯ values check ಮಾಡಿ; missing value ಅನ್ನು ಯಾವತ್ತೂ ಊಹಿಸಬೇಡಿ."
+  ]
+ },
+ "next": {
+  "en": {
+   "label": "Next: Lesson 3.7",
+   "title": "Working with a pharmaceutical dataset",
+   "desc": "Practise this lesson with instant feedback, in your language."
+  },
+  "hi": {
+   "label": "आगे: Lesson 3.7",
+   "title": "Pharmaceutical dataset के साथ काम",
+   "desc": "इस lesson की practice कीजिए, तुरंत feedback के साथ, अपनी भाषा में।"
+  },
+  "kn": {
+   "label": "ಮುಂದೆ: Lesson 3.7",
+   "title": "Pharmaceutical dataset ಜೊತೆ ಕೆಲಸ",
+   "desc": "ಈ lesson ಅನ್ನು ತಕ್ಷಣದ feedback ಜೊತೆ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ practice ಮಾಡಿ."
+  }
+ }
+}

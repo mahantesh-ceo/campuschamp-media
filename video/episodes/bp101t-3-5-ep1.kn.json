@@ -1,0 +1,517 @@
+{
+ "course": "bp101t",
+ "lesson": "3-5",
+ "episode": 1,
+ "lang": "kn",
+ "engine": "sarvam",
+ "speaker": "chaitra_kn_conversation",
+ "voiceName": "Chaitra",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "Stock lists, sales, lab results: ಪ್ರತಿ pharmacy ಇವನ್ನು spreadsheets ನಲ್ಲಿ ಇಡುತ್ತೆ, ಪ್ರತಿ spreadsheet ಅನ್ನು CSV file ಆಗಿ save ಮಾಡಬಹುದು.",
+   "tts": "Stock lists, sales, lab results: ಪ್ರತಿ pharmacy ಇವನ್ನು spreadsheets ನಲ್ಲಿ ಇಡುತ್ತೆ, ಪ್ರತಿ spreadsheet ಅನ್ನು CSV file ಆಗಿ save ಮಾಡಬಹುದು.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "ಇವತ್ತು: Python ಇಂದ CSV files ಓದುವುದು ಮತ್ತು ಬರೆಯುವುದು.",
+   "tts": "ಇವತ್ತು: Python ಇಂದ CSV files ಓದುವುದು ಮತ್ತು ಬರೆಯುವುದು.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-rows-01",
+   "scene": "lanim",
+   "say": "CSV file ಸರಳ text. ಮೊದಲ line header. ಉಳಿದ ಪ್ರತಿ line ಒಂದು record, values ನಡುವೆ commas.",
+   "tts": "CSV file ಸರಳ text. ಮೊದಲ line header. ಉಳಿದ ಪ್ರತಿ line ಒಂದು record, values ನಡುವೆ commas.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-rows-02",
+   "scene": "lanim",
+   "say": "DictReader ಮೊದಲು header ಓದಿ, ಅದರ ಹೆಸರುಗಳಾದ time ಮತ್ತು temp ಅನ್ನು keys ಆಗಿ ಇಡುತ್ತೆ.",
+   "tts": "DictReader ಮೊದಲು header ಓದಿ, ಅದರ ಹೆಸರುಗಳಾದ time ಮತ್ತು temp ಅನ್ನು keys ಆಗಿ ಇಡುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-rows-03",
+   "scene": "lanim",
+   "say": "ಮುಂದಿನ line ಒಂದು dictionary ಆಗುತ್ತೆ: time zero eight hundred, temp ಮೂವತ್ತೇಳು ಪಾಯಿಂಟ್ ಎರಡು. ಇದು ಇನ್ನೂ text.",
+   "tts": "ಮುಂದಿನ line ಒಂದು dictionary ಆಗುತ್ತೆ: time zero eight hundred, temp ಮೂವತ್ತೇಳು ಪಾಯಿಂಟ್ ಎರಡು. ಇದು ಇನ್ನೂ text.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-rows-04",
+   "scene": "lanim",
+   "say": "float text ಅನ್ನು number ಮಾಡುತ್ತೆ, append ಅದನ್ನು list ಗೆ ಸೇರಿಸುತ್ತೆ.",
+   "tts": "float text ಅನ್ನು number ಮಾಡುತ್ತೆ, append ಅದನ್ನು list ಗೆ ಸೇರಿಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-rows-05",
+   "scene": "lanim",
+   "say": "ಪ್ರತಿ line ಗೂ ಇದೇ ಆಗುತ್ತೆ. ಈಗ max ಅತಿ ಹೆಚ್ಚಿನ reading ಹುಡುಕಬಹುದು.",
+   "tts": "ಪ್ರತಿ line ಗೂ ಇದೇ ಆಗುತ್ತೆ. ಈಗ max ಅತಿ ಹೆಚ್ಚಿನ reading ಹುಡುಕಬಹುದು.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "stock.csv ನಲ್ಲಿ ಒಂದು header ಮತ್ತು ಎರಡು rows ಇವೆ. csv.reader ಪ್ರತಿ line ಅನ್ನು text values ನ list ಆಗಿ ಕೊಡುತ್ತೆ, ಮೊದಲು header.",
+   "tts": "stock.csv ನಲ್ಲಿ ಒಂದು header ಮತ್ತು ಎರಡು rows ಇವೆ. csv.reader ಪ್ರತಿ line ಅನ್ನು text values ನ list ಆಗಿ ಕೊಡುತ್ತೆ, ಮೊದಲು header.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "DictReader header ಅನ್ನು keys ಆಗಿ ಬಳಸುತ್ತೆ, ಹಾಗಾಗಿ field ಅನ್ನು ಹೆಸರಿಂದ ಕೇಳ್ತೀವಿ. Strips text, ಅದಕ್ಕೇ ಹತ್ತರಿಂದ ಗುಣಿಸುವ ಮೊದಲು int ಅವನ್ನು number ಮಾಡುತ್ತೆ.",
+   "tts": "DictReader header ಅನ್ನು keys ಆಗಿ ಬಳಸುತ್ತೆ, ಹಾಗಾಗಿ field ಅನ್ನು ಹೆಸರಿಂದ ಕೇಳ್ತೀವಿ. Strips text, ಅದಕ್ಕೇ ಹತ್ತರಿಂದ ಗುಣಿಸುವ ಮೊದಲು int ಅವನ್ನು number ಮಾಡುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "csv.writer ಒಮ್ಮೆಗೆ ಒಂದು row ಬರೆಯುತ್ತೆ. File ಅನ್ನು w mode ನಲ್ಲಿ ತೆರೆದರೆ ಅದು ಆಗುತ್ತೆ, ಕೆಲಸ ಮುಗಿದಾಗ with block ಅದನ್ನು ಮುಚ್ಚುತ್ತೆ.",
+   "tts": "csv.writer ಒಮ್ಮೆಗೆ ಒಂದು row ಬರೆಯುತ್ತೆ. File ಅನ್ನು w mode ನಲ್ಲಿ ತೆರೆದರೆ ಅದು ಆಗುತ್ತೆ, ಕೆಲಸ ಮುಗಿದಾಗ with block ಅದನ್ನು ಮುಚ್ಚುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "ಈ program ಒಂದು temperature log ಅನ್ನು CSV file ಆಗಿ save ಮಾಡಿ, ಮತ್ತೆ ಓದಿ ಅತಿ ಹೆಚ್ಚಿನ reading ಹುಡುಕುತ್ತೆ.",
+   "tts": "ಈ program ಒಂದು temperature log ಅನ್ನು CSV file ಆಗಿ save ಮಾಡಿ, ಮತ್ತೆ ಓದಿ ಅತಿ ಹೆಚ್ಚಿನ reading ಹುಡುಕುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "import csv, Python ನ CSV files module load ಮಾಡುತ್ತೆ.",
+   "tts": "import csv, Python ನ CSV files module load ಮಾಡುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "w ಜೊತೆ open, temps dot csv file ಅನ್ನು write mode ನಲ್ಲಿ ಮಾಡುತ್ತೆ. with ಅದನ್ನು ತಾನಾಗೇ close ಮಾಡುತ್ತೆ.",
+   "tts": "w ಜೊತೆ open, temps dot csv file ಅನ್ನು write mode ನಲ್ಲಿ ಮಾಡುತ್ತೆ. with ಅದನ್ನು ತಾನಾಗೇ close ಮಾಡುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "write file ಗೆ ನಾಲ್ಕು lines ಹಾಕುತ್ತೆ: header, time comma temp, ಮತ್ತು ಮೂರು readings. ಪ್ರತಿ backslash n ಒಂದು line ಮುಗಿಸುತ್ತೆ.",
+   "tts": "write file ಗೆ ನಾಲ್ಕು lines ಹಾಕುತ್ತೆ: header, time comma temp, ಮತ್ತು ಮೂರು readings. ಪ್ರತಿ backslash n ಒಂದು line ಮುಗಿಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "temps ಖಾಲಿ list ಆಗಿ ಶುರು, readings ಅನ್ನು numbers ಆಗಿ ಸಂಗ್ರಹಿಸಲು ಸಿದ್ಧ.",
+   "tts": "temps ಖಾಲಿ list ಆಗಿ ಶುರು, readings ಅನ್ನು numbers ಆಗಿ ಸಂಗ್ರಹಿಸಲು ಸಿದ್ಧ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "ಈಗ file ಮತ್ತೆ open ಆಗುತ್ತೆ, ಈ ಸಲ ಓದಲು.",
+   "tts": "ಈಗ file ಮತ್ತೆ open ಆಗುತ್ತೆ, ಈ ಸಲ ಓದಲು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "DictReader ಮೊದಲು header ಓದುತ್ತೆ. ನಂತರ ಪ್ರತಿ row ಒಂದು dictionary ಆಗುತ್ತೆ. ಮೊದಲ row ನಲ್ಲಿ time zero eight hundred, temp ಮೂವತ್ತೇಳು ಪಾಯಿಂಟ್ ಎರಡು, ಇನ್ನೂ text.",
+   "tts": "DictReader ಮೊದಲು header ಓದುತ್ತೆ. ನಂತರ ಪ್ರತಿ row ಒಂದು dictionary ಆಗುತ್ತೆ. ಮೊದಲ row ನಲ್ಲಿ time zero eight hundred, temp ಮೂವತ್ತೇಳು ಪಾಯಿಂಟ್ ಎರಡು, ಇನ್ನೂ text.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "float text ಅನ್ನು number ಮಾಡುತ್ತೆ, append ಅದನ್ನು temps ಗೆ ಸೇರಿಸುತ್ತೆ.",
+   "tts": "float text ಅನ್ನು number ಮಾಡುತ್ತೆ, append ಅದನ್ನು temps ಗೆ ಸೇರಿಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "Loop ಉಳಿದ ಎರಡು rows ಗೂ ಇದನ್ನೇ ಮಾಡುತ್ತೆ.",
+   "tts": "Loop ಉಳಿದ ಎರಡು rows ಗೂ ಇದನ್ನೇ ಮಾಡುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "print ಮೂರೂ readings ತೋರಿಸುತ್ತೆ, ಈಗ numbers ಆಗಿ.",
+   "tts": "print ಮೂರೂ readings ತೋರಿಸುತ್ತೆ, ಈಗ numbers ಆಗಿ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "max ಅತಿ ಹೆಚ್ಚಿನದನ್ನು ಹುಡುಕುತ್ತೆ: ಮೂವತ್ತೆಂಟು ಪಾಯಿಂಟ್ ನಾಲ್ಕು, ಮಧ್ಯಾಹ್ನ.",
+   "tts": "max ಅತಿ ಹೆಚ್ಚಿನದನ್ನು ಹುಡುಕುತ್ತೆ: ಮೂವತ್ತೆಂಟು ಪಾಯಿಂಟ್ ನಾಲ್ಕು, ಮಧ್ಯಾಹ್ನ.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "ಇಲ್ಲದ file ತೆರೆದರೆ, ಹೆಸರಿನಲ್ಲಿ ಒಂದು ಅಕ್ಷರ ತಪ್ಪಿದರೂ, Python FileNotFoundError ಕೊಟ್ಟು ನಿಲ್ಲುತ್ತೆ.",
+   "tts": "ಇಲ್ಲದ file ತೆರೆದರೆ, ಹೆಸರಿನಲ್ಲಿ ಒಂದು ಅಕ್ಷರ ತಪ್ಪಿದರೂ, Python FileNotFoundError ಕೊಟ್ಟು ನಿಲ್ಲುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "ಮತ್ತು header text, number ಅಲ್ಲ. ಅದನ್ನು int ಇಂದ ಬದಲಿಸಿದರೆ ValueError ಬರುತ್ತೆ, ಅದಕ್ಕೇ ಮೊದಲು header ಬಿಟ್ಟುಬಿಡಿ.",
+   "tts": "ಮತ್ತು header text, number ಅಲ್ಲ. ಅದನ್ನು int ಇಂದ ಬದಲಿಸಿದರೆ ValueError ಬರುತ್ತೆ, ಅದಕ್ಕೇ ಮೊದಲು header ಬಿಟ್ಟುಬಿಡಿ.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "File ಅಳಿಸದೆ ಅದರ ಕೊನೆಗೆ lines ಸೇರಿಸುವ mode ಯಾವುದು?",
+   "tts": "File ಅಳಿಸದೆ ಅದರ ಕೊನೆಗೆ lines ಸೇರಿಸುವ mode ಯಾವುದು?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "ಸರಿಯಾದ ಉತ್ತರ B: a. a ಅಂದರೆ append mode.",
+   "tts": "ಸರಿಯಾದ ಉತ್ತರ B: a. a ಅಂದರೆ append mode.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "tts": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "CSV file ಸರಳ text: ಒಂದು header line, ನಂತರ ಪ್ರತಿ line ನಲ್ಲಿ ಒಂದು record, values commas ಇಂದ ಬೇರೆ.",
+   "tts": "CSV file ಸರಳ text: ಒಂದು header line, ನಂತರ ಪ್ರತಿ line ನಲ್ಲಿ ಒಂದು record, values commas ಇಂದ ಬೇರೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "with open file ತೆರೆದು ತಾನಾಗಿ ಮುಚ್ಚುತ್ತೆ. Modes: r ಓದಲು, w ಬರೆಯಲು, ಅದು file ಅಳಿಸುತ್ತೆ, ಮತ್ತು a ಸೇರಿಸಲು.",
+   "tts": "with open file ತೆರೆದು ತಾನಾಗಿ ಮುಚ್ಚುತ್ತೆ. Modes: r ಓದಲು, w ಬರೆಯಲು, ಅದು file ಅಳಿಸುತ್ತೆ, ಮತ್ತು a ಸೇರಿಸಲು.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "csv.reader ಪ್ರತಿ row ಅನ್ನು list ಆಗಿ ಕೊಡುತ್ತೆ, DictReader header keys ಇರುವ dictionary ಕೊಡುತ್ತೆ. next header line ಬಿಟ್ಟುಬಿಡುತ್ತೆ.",
+   "tts": "csv.reader ಪ್ರತಿ row ಅನ್ನು list ಆಗಿ ಕೊಡುತ್ತೆ, DictReader header keys ಇರುವ dictionary ಕೊಡುತ್ತೆ. next header line ಬಿಟ್ಟುಬಿಡುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "csv.writer writerow ಇಂದ rows ಬರೆಯುತ್ತೆ, file ಅನ್ನು newline ಖಾಲಿ ಇಟ್ಟು ತೆರೆಯುತ್ತೇವೆ.",
+   "tts": "csv.writer writerow ಇಂದ rows ಬರೆಯುತ್ತೆ, file ಅನ್ನು newline ಖಾಲಿ ಇಟ್ಟು ತೆರೆಯುತ್ತೇವೆ.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "📄",
+   "title": "ಪ್ರತಿ pharmacy ಹತ್ತಿರ ಈಗಾಗಲೇ ಇರುವ file",
+   "learn": [
+    "CSV file ಅಂದ್ರೆ ಏನು, ಮತ್ತು with open() ಇಂದ file ತೆರೆಯುವುದು, ಬರೆಯುವುದು, ಓದುವುದು",
+    "File modes \"r\", \"w\" ಮತ್ತು \"a\" ನಡುವಿನ ವ್ಯತ್ಯಾಸ",
+    "csv.reader ಮತ್ತು csv.DictReader ಪ್ರತಿ line ಅನ್ನು list ಅಥವಾ dictionary ಆಗಿ ಹೇಗೆ ಬದಲಾಯಿಸುತ್ತವೆ"
+   ],
+   "label": "BP101T · Lesson 3.5",
+   "learnT": "ಈ video ದಲ್ಲಿ"
+  },
+  "lanim": {
+   "title": "From a line of text to a dictionary",
+   "actors": [
+    {
+     "id": "file",
+     "type": "card",
+     "title": "temps.csv",
+     "icon": "📄",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "time,temp",
+      "08:00,37.2",
+      "12:00,38.4",
+      "18:00,37.8"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 30,
+      "w": 440,
+      "h": 170
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 160
+     }
+    },
+    {
+     "id": "temps",
+     "type": "box",
+     "label": "temps",
+     "value": "[]",
+     "color": "emerald",
+     "desktop": {
+      "x": 510,
+      "y": 30,
+      "w": 250,
+      "h": 100
+     },
+     "mobile": {
+      "x": 16,
+      "y": 185,
+      "w": 328,
+      "h": 80
+     }
+    },
+    {
+     "id": "row",
+     "type": "pill",
+     "text": "row = {'time': '08:00', 'temp': '37.2'}",
+     "color": "amber",
+     "desktop": {
+      "x": 40,
+      "y": 215,
+      "w": 440,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 280,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 270,
+      "w": 720,
+      "h": 160
+     },
+     "mobile": {
+      "x": 16,
+      "y": 330,
+      "w": 328,
+      "h": 200
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "file"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "show",
+       "target": "temps"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 1
+      },
+      {
+       "do": "show",
+       "target": "row"
+      },
+      {
+       "do": "pulse",
+       "target": "row"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "setValue",
+       "target": "temps",
+       "value": "[37.2]"
+      },
+      {
+       "do": "pulse",
+       "target": "temps"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "file",
+       "line": 3
+      },
+      {
+       "do": "setValue",
+       "target": "temps",
+       "value": "[37.2, 38.4, 37.8]"
+      },
+      {
+       "do": "pulse",
+       "target": "temps"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Highest: 38.4"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "csv.reader ಇಂದ rows ಓದುವುದು",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import csv\nwith open(\"stock.csv\") as f:\n    for row in csv.reader(f):\n        print(row)",
+   "output": "['drug', 'strips']\n['Aspirin', '40']\n['Insulin', '12']",
+   "file": "example.py",
+   "callout": "\"120\" + 5 error. ಮೊದಲು convert ಮಾಡಿ: ಪೂರ್ಣ numbers ಗೆ int(row[1]), decimals ಗೆ float(...)."
+  },
+  "c2": {
+   "heading": "Rows ಅನ್ನು dictionaries ಆಗಿ ಓದುವುದು",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import csv\nwith open(\"stock.csv\") as f:\n    for row in csv.DictReader(f):\n        print(row[\"drug\"], int(row[\"strips\"]) * 10)",
+   "output": "Aspirin 400\nInsulin 120",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "csv.writer ಇಂದ rows ಬರೆಯುವುದು",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import csv\nwith open(\"order.csv\", \"w\", newline=\"\") as f:\n    w = csv.writer(f)\n    w.writerow([\"drug\", \"strips\"])\n    w.writerow([\"Insulin\", 20])\nprint(\"Saved order.csv\")",
+   "output": "Saved order.csv",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "temp_log.py",
+   "code": "import csv\n# A small temperature log, saved as a CSV file\nwith open(\"temps.csv\", \"w\") as f:\n    f.write(\"time,temp\\n08:00,37.2\\n12:00,38.4\\n18:00,37.8\\n\")\ntemps = []\nwith open(\"temps.csv\") as f:\n    for row in csv.DictReader(f):\n        temps.append(float(row[\"temp\"]))\nprint(\"Readings:\", temps)\nprint(\"Highest:\", max(temps))",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 3,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {
+      "temps": "[]"
+     },
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 7,
+     "vars": {
+      "row": "{'time': '08:00', 'temp': '37.2'}"
+     },
+     "output": null
+    },
+    {
+     "line": 8,
+     "vars": {
+      "temps": "[37.2]"
+     },
+     "output": null
+    },
+    {
+     "line": 8,
+     "vars": {
+      "temps": "[37.2, 38.4, 37.8]"
+     },
+     "output": null
+    },
+    {
+     "line": 9,
+     "vars": {},
+     "output": "Readings: [37.2, 38.4, 37.8]"
+    },
+    {
+     "line": 10,
+     "vars": {},
+     "output": "Highest: 38.4"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "ಇಲ್ಲದ file open ಮಾಡುವುದು",
+   "code": "with open(\"stok.csv\") as f:\n    print(f.read())",
+   "errorLine": 1,
+   "output": "FileNotFoundError: [Errno 2] No such file or directory: 'stok.csv'"
+  },
+  "e2": {
+   "title": "Header ಅನ್ನು number ಮಾಡುವುದು",
+   "code": "import csv\nwith open(\"stock.csv\", \"w\") as f:\n    f.write(\"drug,strips\\nORS,30\\n\")\nwith open(\"stock.csv\") as f:\n    for row in csv.reader(f):\n        print(int(row[1]))",
+   "errorLine": 6,
+   "output": "ValueError: invalid literal for int() with base 10: 'strips'"
+  },
+  "lrecap": {
+   "items": [
+    "CSV file ಸರಳ text: ಒಂದು header line, ನಂತರ ಪ್ರತಿ line ನಲ್ಲಿ ಒಂದು record, values commas ಇಂದ ಬೇರೆ.",
+    "with open(name, mode) as f: file open ಮಾಡಿ ತಾನಾಗೇ close ಮಾಡುತ್ತೆ. Modes: \"r\" ಓದು, \"w\" ಬರೆ (ಅಳಿಸಿ), \"a\" ಸೇರಿಸು.",
+    "csv.reader ಪ್ರತಿ row ಅನ್ನು list ಆಗಿ; csv.DictReader header keys ಇರುವ dictionary ಆಗಿ ಕೊಡುತ್ತೆ. next(reader) header ಬಿಡುತ್ತೆ.",
+    "csv.writer writerow() / writerows() ಇಂದ rows ಬರೆಯುತ್ತೆ; newline=\"\" ಜೊತೆ open ಮಾಡಿ."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

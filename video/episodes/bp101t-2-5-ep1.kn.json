@@ -171,8 +171,8 @@
   {
    "id": "r1",
    "scene": "lrecap",
-   "say": "Function ಹೆಸರಿರುವ code block. def ಅದನ್ನು define ಮಾಡುತ್ತೆ; brackets ಜೊತೆ call ಮಾಡಿದಾಗ ಮಾತ್ರ run ಆಗುತ್ತೆ, ಉದಾ. label().",
-   "tts": "Function ಹೆಸರಿರುವ code block. def ಅದನ್ನು define ಮಾಡುತ್ತೆ; brackets ಜೊತೆ call ಮಾಡಿದಾಗ ಮಾತ್ರ run ಆಗುತ್ತೆ, ಉದಾ. label().",
+   "say": "Function ಹೆಸರಿರುವ code block. def ಅದನ್ನು define ಮಾಡುತ್ತೆ, brackets ಜೊತೆ call ಮಾಡಿದಾಗ ಮಾತ್ರ run ಆಗುತ್ತೆ.",
+   "tts": "Function ಹೆಸರಿರುವ code block. def ಅದನ್ನು define ಮಾಡುತ್ತೆ, brackets ಜೊತೆ call ಮಾಡಿದಾಗ ಮಾತ್ರ run ಆಗುತ್ತೆ.",
    "reuse": false
   },
   {

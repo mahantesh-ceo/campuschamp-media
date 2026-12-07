@@ -1,0 +1,560 @@
+{
+ "course": "bp101t",
+ "lesson": "3-3",
+ "episode": 1,
+ "lang": "kn",
+ "engine": "sarvam",
+ "speaker": "chaitra_kn_conversation",
+ "voiceName": "Chaitra",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "ರೋಗಿಗಳು queue ಗೆ ಸೇರ್ತಾರೆ, ಔಷಧಗಳು ಮಾರಾಟ ಆಗ್ತವೆ, stock ಏರಿಳಿಯುತ್ತೆ. Pharmacy counter ಯಾವತ್ತೂ ನಿಲ್ಲಲ್ಲ, ಅದರ data ಕೂಡ.",
+   "tts": "ರೋಗಿಗಳು queue ಗೆ ಸೇರ್ತಾರೆ, ಔಷಧಗಳು ಮಾರಾಟ ಆಗ್ತವೆ, stock ಏರಿಳಿಯುತ್ತೆ. Pharmacy counter ಯಾವತ್ತೂ ನಿಲ್ಲಲ್ಲ, ಅದರ data ಕೂಡ.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "ಇವತ್ತು: lists ಮತ್ತು dictionaries ನಲ್ಲಿ ಸೇರಿಸುವುದು, ತೆಗೆಯುವುದು, sort ಮಾಡುವುದು ಮತ್ತು ಎಣಿಸುವುದು.",
+   "tts": "ಇವತ್ತು: lists ಮತ್ತು dictionaries ನಲ್ಲಿ ಸೇರಿಸುವುದು, ತೆಗೆಯುವುದು, sort ಮಾಡುವುದು ಮತ್ತು ಎಣಿಸುವುದು.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-grow-01",
+   "scene": "lanim",
+   "say": "low ಖಾಲಿ list ಆಗಿ ಶುರು, ಇನ್ನೂ ಒಳಗೆ ಏನೂ ಇಲ್ಲ.",
+   "tts": "low ಖಾಲಿ list ಆಗಿ ಶುರು, ಇನ್ನೂ ಒಳಗೆ ಏನೂ ಇಲ್ಲ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-grow-02",
+   "scene": "lanim",
+   "say": "append Cetirizine ಅನ್ನು ಕೊನೆಗೆ ಸೇರಿಸುತ್ತೆ. ಈಗ list ನಲ್ಲಿ ಒಂದು item, index zero ನಲ್ಲಿ.",
+   "tts": "append Cetirizine ಅನ್ನು ಕೊನೆಗೆ ಸೇರಿಸುತ್ತೆ. ಈಗ list ನಲ್ಲಿ ಒಂದು item, index zero ನಲ್ಲಿ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-grow-03",
+   "scene": "lanim",
+   "say": "append ಅದರ ನಂತರ ORS ಸೇರಿಸುತ್ತೆ, index ಒಂದರಲ್ಲಿ.",
+   "tts": "append ಅದರ ನಂತರ ORS ಸೇರಿಸುತ್ತೆ, index ಒಂದರಲ್ಲಿ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-grow-04",
+   "scene": "lanim",
+   "say": "pop ಕೊನೆಯ item ಅನ್ನು list ಇಂದ ತೆಗೆದು ಹಿಂದೆ ಕೊಡುತ್ತೆ, ಹಾಗಾಗಿ print ORS ತೋರಿಸುತ್ತೆ.",
+   "tts": "pop ಕೊನೆಯ item ಅನ್ನು list ಇಂದ ತೆಗೆದು ಹಿಂದೆ ಕೊಡುತ್ತೆ, ಹಾಗಾಗಿ print ORS ತೋರಿಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-grow-05",
+   "scene": "lanim",
+   "say": "List ನಲ್ಲಿ Cetirizine ಮಾತ್ರ ಉಳಿದಿದೆ.",
+   "tts": "List ನಲ್ಲಿ Cetirizine ಮಾತ್ರ ಉಳಿದಿದೆ.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "append list ನ ಕೊನೆಗೆ ಒಂದು item ಸೇರಿಸುತ್ತೆ. Rahul ಮತ್ತು Asha ನಂತರ Imran queue ಗೆ ಸೇರ್ತಾರೆ.",
+   "tts": "append list ನ ಕೊನೆಗೆ ಒಂದು item ಸೇರಿಸುತ್ತೆ. Rahul ಮತ್ತು Asha ನಂತರ Imran queue ಗೆ ಸೇರ್ತಾರೆ.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "sort list ಅನ್ನು ಕ್ರಮದಲ್ಲಿ ಜೋಡಿಸುತ್ತೆ, list ಅನ್ನೇ ಬದಲಿಸುತ್ತೆ. ಆಮೇಲೆ sum ಎಲ್ಲಾ doses ಕೂಡಿಸುತ್ತೆ: ಒಂದು ಸಾವಿರದ ನಾನೂರು milligram.",
+   "tts": "sort list ಅನ್ನು ಕ್ರಮದಲ್ಲಿ ಜೋಡಿಸುತ್ತೆ, list ಅನ್ನೇ ಬದಲಿಸುತ್ತೆ. ಆಮೇಲೆ sum ಎಲ್ಲಾ doses ಕೂಡಿಸುತ್ತೆ: ಒಂದು ಸಾವಿರದ ನಾನೂರು milligram.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "ಎಣಿಸಲು ಖಾಲಿ dictionary ಇಂದ ಶುರು ಮಾಡಿ. ಪ್ರತಿ sale ಗೆ ಈಗಿನ ಎಣಿಕೆ ತಗೊಳ್ಳಿ, ಹೊಸ ಔಷಧ ಆದರೆ ಸೊನ್ನೆ, ಮತ್ತು ಒಂದು ಸೇರಿಸಿ. Aspirin ಎರಡು ಸಲ ಮಾರಾಟ ಆಯ್ತು.",
+   "tts": "ಎಣಿಸಲು ಖಾಲಿ dictionary ಇಂದ ಶುರು ಮಾಡಿ. ಪ್ರತಿ sale ಗೆ ಈಗಿನ ಎಣಿಕೆ ತಗೊಳ್ಳಿ, ಹೊಸ ಔಷಧ ಆದರೆ ಸೊನ್ನೆ, ಮತ್ತು ಒಂದು ಸೇರಿಸಿ. Aspirin ಎರಡು ಸಲ ಮಾರಾಟ ಆಯ್ತು.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "ಈ program stock ಕಡಿಮೆ ಇರುವ ಪ್ರತಿ drug ಹುಡುಕಿ, reorder list ಮಾಡುತ್ತೆ.",
+   "tts": "ಈ program stock ಕಡಿಮೆ ಇರುವ ಪ್ರತಿ drug ಹುಡುಕಿ, reorder list ಮಾಡುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "Comment ನಿಯಮ ಹೇಳುತ್ತೆ: ಐವತ್ತು strips ಗಿಂತ ಕಡಿಮೆ ಇರುವ ಎಲ್ಲವನ್ನೂ reorder ಮಾಡು.",
+   "tts": "Comment ನಿಯಮ ಹೇಳುತ್ತೆ: ಐವತ್ತು strips ಗಿಂತ ಕಡಿಮೆ ಇರುವ ಎಲ್ಲವನ್ನೂ reorder ಮಾಡು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "stock, drug ಹೆಸರುಗಳು ಮತ್ತು shelf ಮೇಲಿನ strips ಸಂಖ್ಯೆಯ dictionary.",
+   "tts": "stock, drug ಹೆಸರುಗಳು ಮತ್ತು shelf ಮೇಲಿನ strips ಸಂಖ್ಯೆಯ dictionary.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "low ಖಾಲಿ list ಆಗಿ ಶುರು. Reorder ಮಾಡಬೇಕಾದ drugs ಇದಕ್ಕೆ ಸೇರುತ್ತವೆ.",
+   "tts": "low ಖಾಲಿ list ಆಗಿ ಶುರು. Reorder ಮಾಡಬೇಕಾದ drugs ಇದಕ್ಕೆ ಸೇರುತ್ತವೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "items ಒಂದು ಸಲಕ್ಕೆ ಒಂದು pair ಕೊಡುತ್ತೆ. ಮೊದಲದು Paracetamol, ನೂರ ಇಪ್ಪತ್ತು strips.",
+   "tts": "items ಒಂದು ಸಲಕ್ಕೆ ಒಂದು pair ಕೊಡುತ್ತೆ. ಮೊದಲದು Paracetamol, ನೂರ ಇಪ್ಪತ್ತು strips.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "ನೂರ ಇಪ್ಪತ್ತು ಐವತ್ತಕ್ಕಿಂತ ಕಡಿಮೆ ಅಲ್ಲ, ಹಾಗಾಗಿ ಏನೂ ಸೇರಲ್ಲ.",
+   "tts": "ನೂರ ಇಪ್ಪತ್ತು ಐವತ್ತಕ್ಕಿಂತ ಕಡಿಮೆ ಅಲ್ಲ, ಹಾಗಾಗಿ ಏನೂ ಸೇರಲ್ಲ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "ಮುಂದೆ Cetirizine, ನಲವತ್ತೈದು. ಇದು ಐವತ್ತಕ್ಕಿಂತ ಕಡಿಮೆ, ಹಾಗಾಗಿ append ಇದನ್ನು low ಗೆ ಸೇರಿಸುತ್ತೆ.",
+   "tts": "ಮುಂದೆ Cetirizine, ನಲವತ್ತೈದು. ಇದು ಐವತ್ತಕ್ಕಿಂತ ಕಡಿಮೆ, ಹಾಗಾಗಿ append ಇದನ್ನು low ಗೆ ಸೇರಿಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "ನಂತರ ORS, ಇಪ್ಪತ್ತು. ಇದೂ ಸೇರುತ್ತೆ.",
+   "tts": "ನಂತರ ORS, ಇಪ್ಪತ್ತು. ಇದೂ ಸೇರುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "sort list ಅನ್ನು alphabetical ಕ್ರಮಕ್ಕೆ ತರುತ್ತೆ, list ಅನ್ನೇ ಬದಲಾಯಿಸಿ.",
+   "tts": "sort list ಅನ್ನು alphabetical ಕ್ರಮಕ್ಕೆ ತರುತ್ತೆ, list ಅನ್ನೇ ಬದಲಾಯಿಸಿ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "print reorder list ತೋರಿಸುತ್ತೆ.",
+   "tts": "print reorder list ತೋರಿಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "len ಅದನ್ನು ಎಣಿಸುತ್ತೆ: reorder ಗೆ ಎರಡು items.",
+   "tts": "len ಅದನ್ನು ಎಣಿಸುತ್ತೆ: reorder ಗೆ ಎರಡು items.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "remove ಒಂದು value ಅನ್ನು ಹೆಸರಿಂದ ತೆಗೆಯುತ್ತೆ. List ನಲ್ಲಿ ಇಲ್ಲದ್ದನ್ನು ತೆಗೆಯಲು ಹೇಳಿದರೆ ValueError ಬರುತ್ತೆ.",
+   "tts": "remove ಒಂದು value ಅನ್ನು ಹೆಸರಿಂದ ತೆಗೆಯುತ್ತೆ. List ನಲ್ಲಿ ಇಲ್ಲದ್ದನ್ನು ತೆಗೆಯಲು ಹೇಳಿದರೆ ValueError ಬರುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "ಮತ್ತು sort list ಅನ್ನು ಬದಲಿಸಿ None ಕೊಡುತ್ತೆ. ಆ result ಅನ್ನು list ತರಹ ಬಳಸಿದರೆ Python TypeError ಕೊಡುತ್ತೆ.",
+   "tts": "ಮತ್ತು sort list ಅನ್ನು ಬದಲಿಸಿ None ಕೊಡುತ್ತೆ. ಆ result ಅನ್ನು list ತರಹ ಬಳಸಿದರೆ Python TypeError ಕೊಡುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "List ನ ಕೊನೆಯ item ತೆಗೆದು ಹಿಂದೆ ಕೊಡುವ method ಯಾವುದು?",
+   "tts": "List ನ ಕೊನೆಯ item ತೆಗೆದು ಹಿಂದೆ ಕೊಡುವ method ಯಾವುದು?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "ಸರಿಯಾದ ಉತ್ತರ C: pop. Index ಇಲ್ಲದೆ pop ಕೊನೆಯ item ತೆಗೆದು ವಾಪಸ್ ಕೊಡುತ್ತೆ.",
+   "tts": "ಸರಿಯಾದ ಉತ್ತರ C: pop. Index ಇಲ್ಲದೆ pop ಕೊನೆಯ item ತೆಗೆದು ವಾಪಸ್ ಕೊಡುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "tts": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "Methods ಅನ್ನು dot ನಂತರ ಬರೆಯುತ್ತೇವೆ. append ಕೊನೆಗೆ ಸೇರಿಸುತ್ತೆ, insert ಒಂದು position ನಲ್ಲಿ, extend ಹಲವು items ಸೇರಿಸುತ್ತೆ.",
+   "tts": "Methods ಅನ್ನು dot ನಂತರ ಬರೆಯುತ್ತೇವೆ. append ಕೊನೆಗೆ ಸೇರಿಸುತ್ತೆ, insert ಒಂದು position ನಲ್ಲಿ, extend ಹಲವು items ಸೇರಿಸುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "remove ಒಂದು value ತೆಗೆಯುತ್ತೆ, pop ಕೊನೆಯ item ತೆಗೆದು ವಾಪಸ್ ಕೊಡುತ್ತೆ.",
+   "tts": "remove ಒಂದು value ತೆಗೆಯುತ್ತೆ, pop ಕೊನೆಯ item ತೆಗೆದು ವಾಪಸ್ ಕೊಡುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "sorted ಹೊಸ sorted list ಕೊಡುತ್ತೆ, sort ಅದೇ list ಅನ್ನು sort ಮಾಡಿ None ಕೊಡುತ್ತೆ. min, max, sum ಮತ್ತು count list ನ ಸಾರಾಂಶ ಕೊಡುತ್ತವೆ.",
+   "tts": "sorted ಹೊಸ sorted list ಕೊಡುತ್ತೆ, sort ಅದೇ list ಅನ್ನು sort ಮಾಡಿ None ಕೊಡುತ್ತೆ. min, max, sum ಮತ್ತು count list ನ ಸಾರಾಂಶ ಕೊಡುತ್ತವೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "Dictionaries ಗೂ ತಮ್ಮದೇ methods ಇವೆ: keys, values, items, update ಮತ್ತು pop.",
+   "tts": "Dictionaries ಗೂ ತಮ್ಮದೇ methods ಇವೆ: keys, values, items, update ಮತ್ತು pop.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🛒",
+   "title": "Pharmacy counter ಯಾವತ್ತೂ ನಿಲ್ಲಲ್ಲ",
+   "learn": [
+    "append(), insert() ಮತ್ತು extend() ಇಂದ items ಸೇರಿಸುವುದು",
+    "remove() ಮತ್ತು pop() ಇಂದ items ತೆಗೆಯುವುದು",
+    "Sort ಮಾಡುವುದು, min(), max(), sum() ಮತ್ತು count() ಇಂದ numbers ಸಾರಾಂಶ"
+   ],
+   "label": "BP101T · Lesson 3.3",
+   "learnT": "ಈ video ದಲ್ಲಿ"
+  },
+  "lanim": {
+   "title": "A list growing and shrinking",
+   "actors": [
+    {
+     "id": "code",
+     "type": "card",
+     "title": "reorder.py",
+     "icon": "📦",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "low = []",
+      "low.append(\"Cetirizine\")",
+      "low.append(\"ORS\")",
+      "print(low.pop())",
+      "print(low)"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 30,
+      "w": 440,
+      "h": 200
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 170
+     }
+    },
+    {
+     "id": "empty",
+     "type": "pill",
+     "text": "low = [ ]  (empty)",
+     "color": "indigo",
+     "desktop": {
+      "x": 510,
+      "y": 40,
+      "w": 250,
+      "h": 30
+     },
+     "mobile": {
+      "x": 30,
+      "y": 200,
+      "w": 300,
+      "h": 30
+     }
+    },
+    {
+     "id": "s0",
+     "type": "box",
+     "label": "[0]",
+     "value": "Cetirizine",
+     "color": "amber",
+     "desktop": {
+      "x": 510,
+      "y": 40,
+      "w": 250,
+      "h": 80
+     },
+     "mobile": {
+      "x": 16,
+      "y": 195,
+      "w": 156,
+      "h": 80
+     }
+    },
+    {
+     "id": "s1",
+     "type": "box",
+     "label": "[1]",
+     "value": "ORS",
+     "color": "emerald",
+     "desktop": {
+      "x": 510,
+      "y": 135,
+      "w": 250,
+      "h": 80
+     },
+     "mobile": {
+      "x": 188,
+      "y": 195,
+      "w": 156,
+      "h": 80
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 255,
+      "w": 720,
+      "h": 180
+     },
+     "mobile": {
+      "x": 16,
+      "y": 300,
+      "w": 328,
+      "h": 200
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "code"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 0
+      },
+      {
+       "do": "show",
+       "target": "empty"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 1
+      },
+      {
+       "do": "hide",
+       "target": "empty"
+      },
+      {
+       "do": "show",
+       "target": "s0"
+      },
+      {
+       "do": "pulse",
+       "target": "s0"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 2
+      },
+      {
+       "do": "show",
+       "target": "s1"
+      },
+      {
+       "do": "pulse",
+       "target": "s1"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 3
+      },
+      {
+       "do": "hide",
+       "target": "s1"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "ORS"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 4
+      },
+      {
+       "do": "pulse",
+       "target": "s0"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "['Cetirizine']"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "List ಗೆ items ಸೇರಿಸುವುದು",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "queue = [\"Rahul\", \"Asha\"]\nqueue.append(\"Imran\")\nprint(queue)",
+   "output": "['Rahul', 'Asha', 'Imran']",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "Numbers sort ಮತ್ತು ಸಾರಾಂಶ",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "doses = [500, 250, 650]\ndoses.sort()\nprint(doses)\nprint(\"Total:\", sum(doses))",
+   "output": "[250, 500, 650]\nTotal: 1400",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "Dictionary ಇಂದ ಎಣಿಕೆ",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "sold = [\"Aspirin\", \"Insulin\", \"Aspirin\"]\ncounts = {}\nfor d in sold:\n    counts[d] = counts.get(d, 0) + 1\nprint(counts)",
+   "output": "{'Aspirin': 2, 'Insulin': 1}",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "reorder.py",
+   "code": "# Restock alert: find drugs below 50 strips\nstock = {\"Paracetamol\": 120, \"Cetirizine\": 45, \"ORS\": 20}\nlow = []\nfor drug, qty in stock.items():\n    if qty < 50:\n        low.append(drug)\nlow.sort()\nprint(\"Reorder:\", low)\nprint(\"Items to reorder:\", len(low))",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {
+      "stock": "{3 pairs}"
+     },
+     "output": null
+    },
+    {
+     "line": 3,
+     "vars": {
+      "low": "[]"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {
+      "drug": "'Paracetamol'",
+      "qty": "120"
+     },
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {
+      "drug": "'Cetirizine'",
+      "qty": "45",
+      "low": "['Cetirizine']"
+     },
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {
+      "drug": "'ORS'",
+      "qty": "20",
+      "low": "['Cetirizine', 'ORS']"
+     },
+     "output": null
+    },
+    {
+     "line": 7,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 8,
+     "vars": {},
+     "output": "Reorder: ['Cetirizine', 'ORS']"
+    },
+    {
+     "line": 9,
+     "vars": {},
+     "output": "Items to reorder: 2"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "List ನಲ್ಲಿ ಇಲ್ಲದ value ತೆಗೆಯುವುದು",
+   "code": "cart = [\"Paracetamol\", \"ORS\"]\ncart.remove(\"Aspirin\")",
+   "errorLine": 2,
+   "output": "ValueError: list.remove(x): x not in list"
+  },
+  "e2": {
+   "title": "sort() ನ ಫಲಿತಾಂಶ ಬಳಸುವುದು",
+   "code": "sugar = [140, 98, 126]\nlowest = sugar.sort()\nprint(lowest[0])",
+   "errorLine": 3,
+   "output": "TypeError: 'NoneType' object is not subscriptable"
+  },
+  "lrecap": {
+   "items": [
+    "Methods dot ನಂತರ ಬರೆಯುತ್ತಾರೆ. append() ಕೊನೆಗೆ, insert(i, x) ಒಂದು index ನಲ್ಲಿ, extend() ಹಲವು items ಸೇರಿಸುತ್ತೆ.",
+    "remove(x) ಒಂದು value ತೆಗೆಯುತ್ತೆ; pop() ಕೊನೆಯ item ತೆಗೆದು ಕೊಡುತ್ತೆ.",
+    "sorted() ಹೊಸ sorted list ಕೊಡುತ್ತೆ; sort() ಅದರಲ್ಲೇ sort ಮಾಡಿ None ಕೊಡುತ್ತೆ. min(), max(), sum() ಮತ್ತು count() ಸಾರಾಂಶ ಕೊಡುತ್ತವೆ.",
+    "Dictionaries ಗೆ keys(), values(), items(), update() ಮತ್ತು pop() ಇವೆ."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

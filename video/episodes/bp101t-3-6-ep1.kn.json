@@ -1,0 +1,583 @@
+{
+ "course": "bp101t",
+ "lesson": "3-6",
+ "episode": 1,
+ "lang": "kn",
+ "engine": "sarvam",
+ "speaker": "chaitra_kn_conversation",
+ "voiceName": "Chaitra",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "ಪ್ರತಿ ರೋಗಿಯ visit ಒಂದು row: ಒಂದು ID, ವಯಸ್ಸು, sugar reading. ಸಾವಿರಾರು rows ಸೇರಿ dataset ಆಗುತ್ತೆ.",
+   "tts": "ಪ್ರತಿ ರೋಗಿಯ visit ಒಂದು row: ಒಂದು ID, ವಯಸ್ಸು, sugar reading. ಸಾವಿರಾರು rows ಸೇರಿ dataset ಆಗುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "ಇವತ್ತು: Python ನಲ್ಲಿ healthcare records ಅನ್ನು ಹೇಗೆ ಇಡುವುದು, ಆರಿಸುವುದು, summarise ಮಾಡುವುದು, ಮತ್ತು missing values ನಿಭಾಯಿಸುವುದು.",
+   "tts": "ಇವತ್ತು: Python ನಲ್ಲಿ healthcare records ಅನ್ನು ಹೇಗೆ ಇಡುವುದು, ಆರಿಸುವುದು, summarise ಮಾಡುವುದು, ಮತ್ತು missing values ನಿಭಾಯಿಸುವುದು.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-table-01",
+   "scene": "lanim",
+   "say": "Structured dataset ಒಂದು table. ಪ್ರತಿ row ಒಂದು report, ಪ್ರತಿ column ಒಂದು field.",
+   "tts": "Structured dataset ಒಂದು table. ಪ್ರತಿ row ಒಂದು report, ಪ್ರತಿ column ಒಂದು field.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-table-02",
+   "scene": "lanim",
+   "say": "ಮೊದಲ report Amoxicillin ದು. ಅದರ ಎಣಿಕೆ ಒಂದು ಆಗುತ್ತೆ.",
+   "tts": "ಮೊದಲ report Amoxicillin ದು. ಅದರ ಎಣಿಕೆ ಒಂದು ಆಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-table-03",
+   "scene": "lanim",
+   "say": "ಎರಡನೇದು Ibuprofen ದು, ಹಾಗಾಗಿ Ibuprofen ಎಣಿಕೆ ಒಂದು ಆಗುತ್ತೆ.",
+   "tts": "ಎರಡನೇದು Ibuprofen ದು, ಹಾಗಾಗಿ Ibuprofen ಎಣಿಕೆ ಒಂದು ಆಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-table-04",
+   "scene": "lanim",
+   "say": "ಮೂರನೇದು ಮತ್ತೆ Amoxicillin, ಮತ್ತು serious: anaphylaxis. Amoxicillin ಎರಡಕ್ಕೆ, serious ಒಂದಕ್ಕೆ ಹೋಗುತ್ತೆ.",
+   "tts": "ಮೂರನೇದು ಮತ್ತೆ Amoxicillin, ಮತ್ತು serious: anaphylaxis. Amoxicillin ಎರಡಕ್ಕೆ, serious ಒಂದಕ್ಕೆ ಹೋಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-table-05",
+   "scene": "lanim",
+   "say": "ಮೂರು rows, ಒಂದೇ ಸುತ್ತು. ಇದೇ loop ಮೂವತ್ತು ಸಾವಿರ reports ನ ಸಾರಾಂಶ ಮಾಡುತ್ತೆ.",
+   "tts": "ಮೂರು rows, ಒಂದೇ ಸುತ್ತು. ಇದೇ loop ಮೂವತ್ತು ಸಾವಿರ reports ನ ಸಾರಾಂಶ ಮಾಡುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "Dataset ಅನ್ನು dictionaries ನ ಒಂದು list ಆಗಿ ಇಡಬಹುದು, ಪ್ರತಿ ರೋಗಿಗೆ ಒಂದು. Fasting sugar ನೂರ ಇಪ್ಪತ್ತಾರಕ್ಕಿಂತ ಹೆಚ್ಚಿರುವ ರೋಗಿಗಳನ್ನು ಮಾತ್ರ loop ಇಡುತ್ತೆ: ರೋಗಿ ಒಂದು ಮತ್ತು ಮೂರು.",
+   "tts": "Dataset ಅನ್ನು dictionaries ನ ಒಂದು list ಆಗಿ ಇಡಬಹುದು, ಪ್ರತಿ ರೋಗಿಗೆ ಒಂದು. Fasting sugar ನೂರ ಇಪ್ಪತ್ತಾರಕ್ಕಿಂತ ಹೆಚ್ಚಿರುವ ರೋಗಿಗಳನ್ನು ಮಾತ್ರ loop ಇಡುತ್ತೆ: ರೋಗಿ ಒಂದು ಮತ್ತು ಮೂರು.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "Group ಪ್ರಕಾರ summary ಗೆ, ಪ್ರತಿ value ಅನ್ನು group key ಇರುವ dictionary ಗೆ ಸೇರಿಸಿ. Ward A ಒಟ್ಟು ಹತ್ತು ದಿನ, ward B ಎರಡು.",
+   "tts": "Group ಪ್ರಕಾರ summary ಗೆ, ಪ್ರತಿ value ಅನ್ನು group key ಇರುವ dictionary ಗೆ ಸೇರಿಸಿ. Ward A ಒಟ್ಟು ಹತ್ತು ದಿನ, ward B ಎರಡು.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "Missing value ಸಾಮಾನ್ಯವಾಗಿ None. ಬಳಸುವ ಮೊದಲು is None ಇಂದ check ಮಾಡಿ, ಆಗ loop crash ಆಗುವ ಬದಲು ಅದನ್ನು ತಿಳಿಸುತ್ತೆ.",
+   "tts": "Missing value ಸಾಮಾನ್ಯವಾಗಿ None. ಬಳಸುವ ಮೊದಲು is None ಇಂದ check ಮಾಡಿ, ಆಗ loop crash ಆಗುವ ಬದಲು ಅದನ್ನು ತಿಳಿಸುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "ಈ program adverse drug reaction reports ನ ಸಾರಾಂಶ ಮಾಡುತ್ತೆ, pharmacists ರಾಷ್ಟ್ರೀಯ pharmacovigilance programme ಗೆ ಕಳಿಸುವ ತರಹದ reports.",
+   "tts": "ಈ program adverse drug reaction reports ನ ಸಾರಾಂಶ ಮಾಡುತ್ತೆ, pharmacists ರಾಷ್ಟ್ರೀಯ pharmacovigilance programme ಗೆ ಕಳಿಸುವ ತರಹದ reports.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "Comment data ಏನು ಅಂತ ಹೇಳುತ್ತೆ: A D R reports.",
+   "tts": "Comment data ಏನು ಅಂತ ಹೇಳುತ್ತೆ: A D R reports.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "reports dictionaries ನ list. ಪ್ರತಿ dictionary ಒಂದು record, ಅದೇ ಮೂರು fields ಜೊತೆ: drug, reaction ಮತ್ತು serious.",
+   "tts": "reports dictionaries ನ list. ಪ್ರತಿ dictionary ಒಂದು record, ಅದೇ ಮೂರು fields ಜೊತೆ: drug, reaction ಮತ್ತು serious.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "by_drug ಪ್ರತಿ drug ನ reports ಎಣಿಸುತ್ತೆ. ಇದು ಖಾಲಿಯಾಗಿ ಶುರು.",
+   "tts": "by_drug ಪ್ರತಿ drug ನ reports ಎಣಿಸುತ್ತೆ. ಇದು ಖಾಲಿಯಾಗಿ ಶುರು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "serious, serious reactions ಎಣಿಸುತ್ತೆ. ಇದು zero ಇಂದ ಶುರು.",
+   "tts": "serious, serious reactions ಎಣಿಸುತ್ತೆ. ಇದು zero ಇಂದ ಶುರು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "Loop ಒಂದು ಸಲಕ್ಕೆ ಒಂದು record ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ. ಮೊದಲದು Amoxicillin, rash ಜೊತೆ.",
+   "tts": "Loop ಒಂದು ಸಲಕ್ಕೆ ಒಂದು record ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ. ಮೊದಲದು Amoxicillin, rash ಜೊತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "ಇದು ಎಣಿಕೆಯ pattern. Amoxicillin ಹೊಸದು, ಹಾಗಾಗಿ get zero ಕೊಡುತ್ತೆ, ಅದರ ಎಣಿಕೆ ಒಂದು ಆಗುತ್ತೆ.",
+   "tts": "ಇದು ಎಣಿಕೆಯ pattern. Amoxicillin ಹೊಸದು, ಹಾಗಾಗಿ get zero ಕೊಡುತ್ತೆ, ಅದರ ಎಣಿಕೆ ಒಂದು ಆಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "Rash serious ಅಲ್ಲ, ಹಾಗಾಗಿ serious ಎಣಿಕೆ zero ನಲ್ಲೇ ಇರುತ್ತೆ.",
+   "tts": "Rash serious ಅಲ್ಲ, ಹಾಗಾಗಿ serious ಎಣಿಕೆ zero ನಲ್ಲೇ ಇರುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "ಎರಡನೇ record Ibuprofen. ಅದರ ಎಣಿಕೆ ಒಂದು ಆಗುತ್ತೆ.",
+   "tts": "ಎರಡನೇ record Ibuprofen. ಅದರ ಎಣಿಕೆ ಒಂದು ಆಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "ಮೂರನೇದು ಮತ್ತೆ Amoxicillin, ಈಗ ಎರಡು. Anaphylaxis serious, ಹಾಗಾಗಿ serious ಒಂದು ಆಗುತ್ತೆ.",
+   "tts": "ಮೂರನೇದು ಮತ್ತೆ Amoxicillin, ಈಗ ಎರಡು. Anaphylaxis serious, ಹಾಗಾಗಿ serious ಒಂದು ಆಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "print ಪ್ರತಿ drug ನ reports ಸಂಖ್ಯೆ ತೋರಿಸುತ್ತೆ.",
+   "tts": "print ಪ್ರತಿ drug ನ reports ಸಂಖ್ಯೆ ತೋರಿಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-12",
+   "scene": "lwalk",
+   "say": "ಮತ್ತು ಒಂದು serious reaction, ನಿಜ practice ನಲ್ಲಿ ಇದನ್ನು ಬೇಗ report ಮಾಡಬೇಕು.",
+   "tts": "ಮತ್ತು ಒಂದು serious reaction, ನಿಜ practice ನಲ್ಲಿ ಇದನ್ನು ಬೇಗ report ಮಾಡಬೇಕು.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "Field ಹೆಸರುಗಳು ನಿಖರವಾಗಿ match ಆಗಬೇಕು, capital letters ಕೂಡ. Capital S ಇರುವ Sugar ಕೇಳಿದರೆ KeyError ಬರುತ್ತೆ.",
+   "tts": "Field ಹೆಸರುಗಳು ನಿಖರವಾಗಿ match ಆಗಬೇಕು, capital letters ಕೂಡ. Capital S ಇರುವ Sugar ಕೇಳಿದರೆ KeyError ಬರುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "ಮತ್ತು missing value ಅನ್ನು number ಜೊತೆ ಹೋಲಿಸಿದರೆ Python TypeError ಕೊಡುತ್ತೆ. ಮೊದಲು None check ಮಾಡಿ.",
+   "tts": "ಮತ್ತು missing value ಅನ್ನು number ಜೊತೆ ಹೋಲಿಸಿದರೆ Python TypeError ಕೊಡುತ್ತೆ. ಮೊದಲು None check ಮಾಡಿ.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "ಇವುಗಳಲ್ಲಿ ಯಾವುದು patient ಅನ್ನು ನೇರವಾಗಿ ಗುರುತಿಸುತ್ತೆ?",
+   "tts": "ಇವುಗಳಲ್ಲಿ ಯಾವುದು patient ಅನ್ನು ನೇರವಾಗಿ ಗುರುತಿಸುತ್ತೆ?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "ಸರಿಯಾದ ಉತ್ತರ A: Phone number. Phone number ಒಬ್ಬ ವ್ಯಕ್ತಿಯನ್ನು ಸೂಚಿಸುತ್ತೆ; analysis ಮುಂಚೆ ತೆಗೆಯಿರಿ.",
+   "tts": "ಸರಿಯಾದ ಉತ್ತರ A: Phone number. Phone number ಒಬ್ಬ ವ್ಯಕ್ತಿಯನ್ನು ಸೂಚಿಸುತ್ತೆ; analysis ಮುಂಚೆ ತೆಗೆಯಿರಿ.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "tts": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "Structured data ಒಂದು table: ಪ್ರತಿ row ಒಂದು record, ಪ್ರತಿ column ಒಂದು field.",
+   "tts": "Structured data ಒಂದು table: ಪ್ರತಿ row ಒಂದು record, ಪ್ರತಿ column ಒಂದು field.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Python ನಲ್ಲಿ dataset ಅಂದರೆ dictionaries ನ list, record ನ ಪ್ರತಿ field ಅನ್ನು ಅದರ ಹೆಸರಿಂದ ಹುಡುಕ್ತೀವಿ.",
+   "tts": "Python ನಲ್ಲಿ dataset ಅಂದರೆ dictionaries ನ list, record ನ ಪ್ರತಿ field ಅನ್ನು ಅದರ ಹೆಸರಿಂದ ಹುಡುಕ್ತೀವಿ.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "Records ಅನ್ನು loop ಮತ್ತು if ಇಂದ ಆರಿಸಿ, get ಬಳಸಿ totals ಮತ್ತು counts ಇಂದ group ಪ್ರಕಾರ summary ಮಾಡಿ.",
+   "tts": "Records ಅನ್ನು loop ಮತ್ತು if ಇಂದ ಆರಿಸಿ, get ಬಳಸಿ totals ಮತ್ತು counts ಇಂದ group ಪ್ರಕಾರ summary ಮಾಡಿ.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "ಲೆಕ್ಕದ ಮೊದಲು missing ಮತ್ತು ಅಸಾಧ್ಯ values check ಮಾಡಿ, missing value ಅನ್ನು ಯಾವತ್ತೂ ಊಹಿಸಬೇಡಿ.",
+   "tts": "ಲೆಕ್ಕದ ಮೊದಲು missing ಮತ್ತು ಅಸಾಧ್ಯ values check ಮಾಡಿ, missing value ಅನ್ನು ಯಾವತ್ತೂ ಊಹಿಸಬೇಡಿ.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🏥",
+   "title": "ಪ್ರತಿ patient visit ಒಂದು row",
+   "learn": [
+    "Records, fields ಮತ್ತು structured data ಅಂದ್ರೆ ಏನು",
+    "Dataset ಅನ್ನು list of dictionaries ಆಗಿ ಇಡುವುದು, condition ಇಂದ records ಆರಿಸುವುದು",
+    "Group ಪ್ರಕಾರ ಸಾರಾಂಶ, ಗಂಡಸರು ಮತ್ತು ಹೆಂಗಸರ average sugar ತರಹ"
+   ],
+   "label": "BP101T · Lesson 3.6",
+   "learnT": "ಈ video ದಲ್ಲಿ"
+  },
+  "lanim": {
+   "title": "Counting through a dataset",
+   "actors": [
+    {
+     "id": "data",
+     "type": "card",
+     "title": "ADR reports",
+     "icon": "🩺",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "drug, reaction, serious",
+      "Amoxicillin, Rash, False",
+      "Ibuprofen, Gastric pain, False",
+      "Amoxicillin, Anaphylaxis, True"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 30,
+      "w": 480,
+      "h": 170
+     },
+     "mobile": {
+      "x": 8,
+      "y": 12,
+      "w": 344,
+      "h": 160
+     }
+    },
+    {
+     "id": "amox",
+     "type": "box",
+     "label": "Amoxicillin",
+     "value": "0",
+     "color": "amber",
+     "desktop": {
+      "x": 40,
+      "y": 225,
+      "w": 220,
+      "h": 80
+     },
+     "mobile": {
+      "x": 16,
+      "y": 190,
+      "w": 156,
+      "h": 80
+     }
+    },
+    {
+     "id": "ibu",
+     "type": "box",
+     "label": "Ibuprofen",
+     "value": "0",
+     "color": "amber",
+     "desktop": {
+      "x": 280,
+      "y": 225,
+      "w": 220,
+      "h": 80
+     },
+     "mobile": {
+      "x": 188,
+      "y": 190,
+      "w": 156,
+      "h": 80
+     }
+    },
+    {
+     "id": "ser",
+     "type": "box",
+     "label": "serious",
+     "value": "0",
+     "color": "rose",
+     "desktop": {
+      "x": 540,
+      "y": 225,
+      "w": 220,
+      "h": 80
+     },
+     "mobile": {
+      "x": 16,
+      "y": 285,
+      "w": 328,
+      "h": 70
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 325,
+      "w": 720,
+      "h": 115
+     },
+     "mobile": {
+      "x": 16,
+      "y": 375,
+      "w": 328,
+      "h": 160
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "data"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "data",
+       "line": 0
+      },
+      {
+       "do": "show",
+       "target": "amox"
+      },
+      {
+       "do": "show",
+       "target": "ibu"
+      },
+      {
+       "do": "show",
+       "target": "ser"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "data",
+       "line": 1
+      },
+      {
+       "do": "setValue",
+       "target": "amox",
+       "value": "1"
+      },
+      {
+       "do": "pulse",
+       "target": "amox"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "data",
+       "line": 2
+      },
+      {
+       "do": "setValue",
+       "target": "ibu",
+       "value": "1"
+      },
+      {
+       "do": "pulse",
+       "target": "ibu"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "data",
+       "line": 3
+      },
+      {
+       "do": "setValue",
+       "target": "amox",
+       "value": "2"
+      },
+      {
+       "do": "setValue",
+       "target": "ser",
+       "value": "1"
+      },
+      {
+       "do": "pulse",
+       "target": "amox"
+      },
+      {
+       "do": "pulse",
+       "target": "ser"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "{'Amoxicillin': 2, 'Ibuprofen': 1}"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Serious reactions: 1"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Records ಆರಿಸುವುದು",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "patients = [\n    {\"id\": 1, \"sugar\": 142},\n    {\"id\": 2, \"sugar\": 98},\n    {\"id\": 3, \"sugar\": 160},\n]\nfor p in patients:\n    if p[\"sugar\"] > 126:\n        print(\"Patient\", p[\"id\"])",
+   "output": "Patient 1\nPatient 3",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "Group ಪ್ರಕಾರ ಸಾರಾಂಶ",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "stays = [(\"A\", 4), (\"B\", 2), (\"A\", 6)]\ntotal = {}\nfor ward, days in stays:\n    total[ward] = total.get(ward, 0) + days\nprint(total)",
+   "output": "{'A': 10, 'B': 2}",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "Missing ಮತ್ತು ಅಸಾಧ್ಯ values",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "sugars = [142, None, 98]\nfor s in sugars:\n    if s is None:\n        print(\"missing\")\n    else:\n        print(s)",
+   "output": "142\nmissing\n98",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "adr_reports.py",
+   "code": "# Adverse drug reaction (ADR) reports\nreports = [\n    {\"drug\": \"Amoxicillin\", \"reaction\": \"Rash\", \"serious\": False},\n    {\"drug\": \"Ibuprofen\", \"reaction\": \"Gastric pain\", \"serious\": False},\n    {\"drug\": \"Amoxicillin\", \"reaction\": \"Anaphylaxis\", \"serious\": True},\n]\nby_drug = {}\nserious = 0\nfor r in reports:\n    by_drug[r[\"drug\"]] = by_drug.get(r[\"drug\"], 0) + 1\n    if r[\"serious\"]:\n        serious += 1\nprint(\"Reports per drug:\", by_drug)\nprint(\"Serious reactions:\", serious)",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {
+      "reports": "[3 records]"
+     },
+     "output": null
+    },
+    {
+     "line": 7,
+     "vars": {
+      "by_drug": "{}"
+     },
+     "output": null
+    },
+    {
+     "line": 8,
+     "vars": {
+      "serious": "0"
+     },
+     "output": null
+    },
+    {
+     "line": 9,
+     "vars": {
+      "r": "{'drug': 'Amoxicillin', ...}"
+     },
+     "output": null
+    },
+    {
+     "line": 10,
+     "vars": {
+      "by_drug": "{'Amoxicillin': 1}"
+     },
+     "output": null
+    },
+    {
+     "line": 11,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 10,
+     "vars": {
+      "by_drug": "{'Amoxicillin': 1, 'Ibuprofen': 1}"
+     },
+     "output": null
+    },
+    {
+     "line": 12,
+     "vars": {
+      "by_drug": "{'Amoxicillin': 2, 'Ibuprofen': 1}",
+      "serious": "1"
+     },
+     "output": null
+    },
+    {
+     "line": 13,
+     "vars": {},
+     "output": "Reports per drug: {'Amoxicillin': 2, 'Ibuprofen': 1}"
+    },
+    {
+     "line": 14,
+     "vars": {},
+     "output": "Serious reactions: 1"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "Field ಹೆಸರು ಬೇರೆ spelling ನಲ್ಲಿ",
+   "code": "patients = [{\"id\": \"P01\", \"age\": 54, \"sugar\": 142}]\nprint(patients[0][\"Sugar\"])",
+   "errorLine": 2,
+   "output": "KeyError: 'Sugar'"
+  },
+  "e2": {
+   "title": "Missing value ಹೋಲಿಸುವುದು",
+   "code": "records = [{\"id\": \"P04\", \"age\": 39}, {\"id\": \"P05\", \"age\": None}]\nfor r in records:\n    if r[\"age\"] < 40:\n        print(r[\"id\"], \"is under 40\")",
+   "errorLine": 3,
+   "output": "TypeError: '<' not supported between instances of 'NoneType' and 'int'"
+  },
+  "lrecap": {
+   "items": [
+    "Structured data ಒಂದು table: ಪ್ರತಿ row ಒಂದು record, ಪ್ರತಿ column ಒಂದು field.",
+    "Python ನಲ್ಲಿ dataset ಒಂದು list of dictionaries: patients[0][\"sugar\"] ಒಂದು record ನ ಒಂದು field.",
+    "Loop ಮತ್ತು if ಇಂದ records ಆರಿಸಿ; get() ಇಂದ totals ಮತ್ತು counts ಮಾಡಿ group ಪ್ರಕಾರ ಸಾರಾಂಶ ತೆಗೆಯಿರಿ.",
+    "ಲೆಕ್ಕದ ಮುಂಚೆ missing (is None) ಮತ್ತು ಅಸಾಧ್ಯ values check ಮಾಡಿ; missing value ಅನ್ನು ಯಾವತ್ತೂ ಊಹಿಸಬೇಡಿ."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

@@ -1,0 +1,558 @@
+{
+ "course": "bp101t",
+ "lesson": "3-1",
+ "episode": 1,
+ "lang": "kn",
+ "engine": "sarvam",
+ "speaker": "chaitra_kn_conversation",
+ "voiceName": "Chaitra",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "ಒಂದು ವಾರದಲ್ಲಿ sugar ನ ಏಳು readings. ಏಳು ಬೇರೆ variables ಬೇಕಾ? ಇಲ್ಲ. ಒಂದು list, ಒಂದು ಹೆಸರು.",
+   "tts": "ಒಂದು ವಾರದಲ್ಲಿ sugar ನ ಏಳು readings. ಏಳು ಬೇರೆ variables ಬೇಕಾ? ಇಲ್ಲ. ಒಂದು list, ಒಂದು ಹೆಸರು.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "ಇವತ್ತು: lists, index ಇಂದ ಒಂದು item ತೆಗೆಯುವುದು, ಮತ್ತು slice ಇಂದ ಒಂದು ಭಾಗ ತೆಗೆಯುವುದು.",
+   "tts": "ಇವತ್ತು: lists, index ಇಂದ ಒಂದು item ತೆಗೆಯುವುದು, ಮತ್ತು slice ಇಂದ ಒಂದು ಭಾಗ ತೆಗೆಯುವುದು.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-index-01",
+   "scene": "lanim",
+   "say": "List sugar ನಲ್ಲಿ ಐದು readings ಇವೆ. ಪ್ರತಿ reading ತನ್ನದೇ numbered ಜಾಗದಲ್ಲಿ ಇದೆ, numbering zero ಇಂದ ಶುರು.",
+   "tts": "List sugar ನಲ್ಲಿ ಐದು readings ಇವೆ. ಪ್ರತಿ reading ತನ್ನದೇ numbered ಜಾಗದಲ್ಲಿ ಇದೆ, numbering zero ಇಂದ ಶುರು.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-index-02",
+   "scene": "lanim",
+   "say": "sugar of zero ಮೊದಲ ಜಾಗ: ನೂರ ಹತ್ತು.",
+   "tts": "sugar of zero ಮೊದಲ ಜಾಗ: ನೂರ ಹತ್ತು.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-index-03",
+   "scene": "lanim",
+   "say": "Minus one ಕೊನೆಯಿಂದ ಎಣಿಸುತ್ತೆ, ಹಾಗಾಗಿ sugar of minus one ಕೊನೆಯ ಜಾಗ: ನೂರ ಐದು.",
+   "tts": "Minus one ಕೊನೆಯಿಂದ ಎಣಿಸುತ್ತೆ, ಹಾಗಾಗಿ sugar of minus one ಕೊನೆಯ ಜಾಗ: ನೂರ ಐದು.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-index-04",
+   "scene": "lanim",
+   "say": "Slice one to four ಜಾಗ ಒಂದು, ಎರಡು ಮತ್ತು ಮೂರು ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ. ಜಾಗ ನಾಲ್ಕರ ಮುಂಚೆ ನಿಲ್ಲುತ್ತೆ.",
+   "tts": "Slice one to four ಜಾಗ ಒಂದು, ಎರಡು ಮತ್ತು ಮೂರು ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ. ಜಾಗ ನಾಲ್ಕರ ಮುಂಚೆ ನಿಲ್ಲುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "List ನ ಪ್ರತಿ item ಗೆ ಒಂದು index ಇರುತ್ತೆ, ಎಣಿಕೆ ಸೊನ್ನೆಯಿಂದ ಶುರು. readings ಸೊನ್ನೆ ಮೊದಲ reading, ಐದು point ನಾಲ್ಕು. Minus ಒಂದು ಕೊನೆಯಿಂದ ಎಣಿಸುತ್ತೆ, ಅದಕ್ಕೇ ಕೊನೆಯ reading ಕೊಡುತ್ತೆ, ಐದು point ಒಂಬತ್ತು.",
+   "tts": "List ನ ಪ್ರತಿ item ಗೆ ಒಂದು index ಇರುತ್ತೆ, ಎಣಿಕೆ ಸೊನ್ನೆಯಿಂದ ಶುರು. readings ಸೊನ್ನೆ ಮೊದಲ reading, ಐದು point ನಾಲ್ಕು. Minus ಒಂದು ಕೊನೆಯಿಂದ ಎಣಿಸುತ್ತೆ, ಅದಕ್ಕೇ ಕೊನೆಯ reading ಕೊಡುತ್ತೆ, ಐದು point ಒಂಬತ್ತು.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "Slice list ನ ಒಂದು ಭಾಗ ತೆಗೆಯುತ್ತೆ. ಒಂದು colon ಮೂರು, index ಒಂದರಿಂದ ಶುರುವಾಗಿ index ಮೂರಕ್ಕಿಂತ ಸ್ವಲ್ಪ ಮುಂಚೆ ನಿಲ್ಲುತ್ತೆ, ಅದಕ್ಕೇ ಆರು point ಒಂದು ಮತ್ತು ಏಳು point ಎಂಟು ಸಿಗುತ್ತೆ.",
+   "tts": "Slice list ನ ಒಂದು ಭಾಗ ತೆಗೆಯುತ್ತೆ. ಒಂದು colon ಮೂರು, index ಒಂದರಿಂದ ಶುರುವಾಗಿ index ಮೂರಕ್ಕಿಂತ ಸ್ವಲ್ಪ ಮುಂಚೆ ನಿಲ್ಲುತ್ತೆ, ಅದಕ್ಕೇ ಆರು point ಒಂದು ಮತ್ತು ಏಳು point ಎಂಟು ಸಿಗುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "for loop ಪ್ರತಿ item ಅನ್ನು ಕ್ರಮವಾಗಿ ನೋಡುತ್ತೆ. ಇಲ್ಲಿ ಮೂರೂ ಔಷಧಗಳನ್ನು, ಒಂದೊಂದು line ನಲ್ಲಿ ಕೊಡುತ್ತೆ.",
+   "tts": "for loop ಪ್ರತಿ item ಅನ್ನು ಕ್ರಮವಾಗಿ ನೋಡುತ್ತೆ. ಇಲ್ಲಿ ಮೂರೂ ಔಷಧಗಳನ್ನು, ಒಂದೊಂದು line ನಲ್ಲಿ ಕೊಡುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "ಈ program ಐದು ದಿನದ blood sugar readings ಅನ್ನು ಒಂದು list ನಲ್ಲಿ ಇಡುತ್ತೆ, ನಂತರ ಅವುಗಳ position ಪ್ರಕಾರ readings ತೆಗೆಯುತ್ತೆ.",
+   "tts": "ಈ program ಐದು ದಿನದ blood sugar readings ಅನ್ನು ಒಂದು list ನಲ್ಲಿ ಇಡುತ್ತೆ, ನಂತರ ಅವುಗಳ position ಪ್ರಕಾರ readings ತೆಗೆಯುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "Comment ಈ numbers ಏನು ಅಂತ ಹೇಳುತ್ತೆ: fasting blood sugar, milligrams per decilitre ನಲ್ಲಿ.",
+   "tts": "Comment ಈ numbers ಏನು ಅಂತ ಹೇಳುತ್ತೆ: fasting blood sugar, milligrams per decilitre ನಲ್ಲಿ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "Square brackets list ಮಾಡುತ್ತವೆ. sugar ನಲ್ಲಿ ಈಗ ಐದು numbers, ಬರೆದ ಕ್ರಮದಲ್ಲೇ.",
+   "tts": "Square brackets list ಮಾಡುತ್ತವೆ. sugar ನಲ್ಲಿ ಈಗ ಐದು numbers, ಬರೆದ ಕ್ರಮದಲ್ಲೇ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "sugar of zero ಮೊದಲ reading. Python positions ಅನ್ನು zero ಇಂದ ಎಣಿಸುತ್ತೆ, ಹಾಗಾಗಿ ಇದು ನೂರ ಹತ್ತು.",
+   "tts": "sugar of zero ಮೊದಲ reading. Python positions ಅನ್ನು zero ಇಂದ ಎಣಿಸುತ್ತೆ, ಹಾಗಾಗಿ ಇದು ನೂರ ಹತ್ತು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "Minus one ಕೊನೆಯಿಂದ ಎಣಿಸುತ್ತೆ, ಹಾಗಾಗಿ sugar of minus one ಕೊನೆಯ reading: ನೂರ ಐದು.",
+   "tts": "Minus one ಕೊನೆಯಿಂದ ಎಣಿಸುತ್ತೆ, ಹಾಗಾಗಿ sugar of minus one ಕೊನೆಯ reading: ನೂರ ಐದು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "Slice one to four, position ಒಂದರಿಂದ ಶುರುವಾಗಿ position ನಾಲ್ಕಕ್ಕೆ ಸ್ವಲ್ಪ ಮುಂಚೆ ನಿಲ್ಲುತ್ತೆ. ಇದರಿಂದ ಮೂರು readings ಸಿಗುತ್ತವೆ.",
+   "tts": "Slice one to four, position ಒಂದರಿಂದ ಶುರುವಾಗಿ position ನಾಲ್ಕಕ್ಕೆ ಸ್ವಲ್ಪ ಮುಂಚೆ ನಿಲ್ಲುತ್ತೆ. ಇದರಿಂದ ಮೂರು readings ಸಿಗುತ್ತವೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "len list ನ items ಎಣಿಸುತ್ತೆ: ಐದು readings.",
+   "tts": "len list ನ items ಎಣಿಸುತ್ತೆ: ಐದು readings.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "List ನ ಕೊನೆಯನ್ನು ಮೀರಿದ index ಕೇಳಿದರೆ, Python IndexError ಕೊಟ್ಟು ನಿಲ್ಲುತ್ತೆ: list index out of range.",
+   "tts": "List ನ ಕೊನೆಯನ್ನು ಮೀರಿದ index ಕೇಳಿದರೆ, Python IndexError ಕೊಟ್ಟು ನಿಲ್ಲುತ್ತೆ: list index out of range.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "ಮತ್ತು index ಪೂರ್ಣ number ಆಗಿರಬೇಕು. Decimal ಕೊಟ್ಟರೆ TypeError ಬರುತ್ತೆ.",
+   "tts": "ಮತ್ತು index ಪೂರ್ಣ number ಆಗಿರಬೇಕು. Decimal ಕೊಟ್ಟರೆ TypeError ಬರುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "List ನ ಮೊದಲ item ನ index ಯಾವುದು?",
+   "tts": "List ನ ಮೊದಲ item ನ index ಯಾವುದು?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "ಸರಿಯಾದ ಉತ್ತರ B: 0. Python list positions ಅನ್ನು ಯಾವಾಗಲೂ 0 ಇಂದ ಎಣಿಸುತ್ತೆ.",
+   "tts": "ಸರಿಯಾದ ಉತ್ತರ B: 0. Python list positions ಅನ್ನು ಯಾವಾಗಲೂ 0 ಇಂದ ಎಣಿಸುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "tts": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "List ಹಲವು items ಅನ್ನು ಕ್ರಮವಾಗಿ ಒಂದು variable ನಲ್ಲಿ ಇಡುತ್ತೆ, len ಅವನ್ನು ಎಣಿಸುತ್ತೆ.",
+   "tts": "List ಹಲವು items ಅನ್ನು ಕ್ರಮವಾಗಿ ಒಂದು variable ನಲ್ಲಿ ಇಡುತ್ತೆ, len ಅವನ್ನು ಎಣಿಸುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Indexing ಒಂದು item ಆರಿಸುತ್ತೆ: ಮೊದಲನೆಯದು index ಸೊನ್ನೆ, ಕೊನೆಯದು minus ಒಂದು. ಇಲ್ಲದ index IndexError ಕೊಡುತ್ತೆ.",
+   "tts": "Indexing ಒಂದು item ಆರಿಸುತ್ತೆ: ಮೊದಲನೆಯದು index ಸೊನ್ನೆ, ಕೊನೆಯದು minus ಒಂದು. ಇಲ್ಲದ index IndexError ಕೊಡುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "Lists ಬದಲಿಸಬಹುದು: ಒಂದು index ಗೆ ಹೊಸ value ಕೊಟ್ಟರೆ ಆ item ಬದಲಾಗುತ್ತೆ.",
+   "tts": "Lists ಬದಲಿಸಬಹುದು: ಒಂದು index ಗೆ ಹೊಸ value ಕೊಟ್ಟರೆ ಆ item ಬದಲಾಗುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "Slice start ಇಂದ stop ವರೆಗೆ ಹೊಸ list ಮಾಡುತ್ತೆ, stop ಸೇರಲ್ಲ; step ಎರಡು ಪ್ರತಿ ಎರಡನೇ item ತಗೊಳ್ಳುತ್ತೆ.",
+   "tts": "Slice start ಇಂದ stop ವರೆಗೆ ಹೊಸ list ಮಾಡುತ್ತೆ, stop ಸೇರಲ್ಲ; step ಎರಡು ಪ್ರತಿ ಎರಡನೇ item ತಗೊಳ್ಳುತ್ತೆ.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "📋",
+   "title": "ಏಳು readings, ಒಂದೇ ಹೆಸರು",
+   "learn": [
+    "Square brackets ಇಂದ list ಮಾಡುವುದು, len() ಇಂದ ಎಣಿಸುವುದು",
+    "Indexing ಇಂದ position ಪ್ರಕಾರ ಒಂದು item ಆರಿಸುವುದು, 0 ಇಂದ ಶುರು ಮಾಡಿ, ಕೊನೆಯಿಂದ -1 ಇಂದ",
+    "ಒಂದು item ಅನ್ನು ಬದಲಾಯಿಸುವುದು, ಯಾಕಂದ್ರೆ lists mutable"
+   ],
+   "label": "BP101T · Lesson 3.1",
+   "learnT": "ಈ video ದಲ್ಲಿ"
+  },
+  "lanim": {
+   "title": "Every item has a numbered place",
+   "actors": [
+    {
+     "id": "code",
+     "type": "card",
+     "title": "sugar_log.py",
+     "icon": "🩸",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "sugar = [110, 126, 98, 140, 105]",
+      "print(sugar[0])",
+      "print(sugar[-1])",
+      "print(sugar[1:4])"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 30,
+      "w": 440,
+      "h": 170
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 160
+     }
+    },
+    {
+     "id": "b0",
+     "type": "box",
+     "label": "[0]",
+     "value": "110",
+     "color": "amber",
+     "desktop": {
+      "x": 40,
+      "y": 220,
+      "w": 130,
+      "h": 80
+     },
+     "mobile": {
+      "x": 16,
+      "y": 190,
+      "w": 60,
+      "h": 80
+     }
+    },
+    {
+     "id": "b1",
+     "type": "box",
+     "label": "[1]",
+     "value": "126",
+     "color": "amber",
+     "desktop": {
+      "x": 185,
+      "y": 220,
+      "w": 130,
+      "h": 80
+     },
+     "mobile": {
+      "x": 83,
+      "y": 190,
+      "w": 60,
+      "h": 80
+     }
+    },
+    {
+     "id": "b2",
+     "type": "box",
+     "label": "[2]",
+     "value": "98",
+     "color": "amber",
+     "desktop": {
+      "x": 330,
+      "y": 220,
+      "w": 130,
+      "h": 80
+     },
+     "mobile": {
+      "x": 150,
+      "y": 190,
+      "w": 60,
+      "h": 80
+     }
+    },
+    {
+     "id": "b3",
+     "type": "box",
+     "label": "[3]",
+     "value": "140",
+     "color": "amber",
+     "desktop": {
+      "x": 475,
+      "y": 220,
+      "w": 130,
+      "h": 80
+     },
+     "mobile": {
+      "x": 217,
+      "y": 190,
+      "w": 60,
+      "h": 80
+     }
+    },
+    {
+     "id": "b4",
+     "type": "box",
+     "label": "[4] or [-1]",
+     "value": "105",
+     "color": "emerald",
+     "desktop": {
+      "x": 620,
+      "y": 220,
+      "w": 140,
+      "h": 80
+     },
+     "mobile": {
+      "x": 284,
+      "y": 190,
+      "w": 60,
+      "h": 80
+     }
+    },
+    {
+     "id": "slice",
+     "type": "pill",
+     "text": "sugar[1:4] → [126, 98, 140]",
+     "color": "indigo",
+     "desktop": {
+      "x": 185,
+      "y": 312,
+      "w": 420,
+      "h": 30
+     },
+     "mobile": {
+      "x": 30,
+      "y": 290,
+      "w": 300,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 355,
+      "w": 720,
+      "h": 90
+     },
+     "mobile": {
+      "x": 16,
+      "y": 340,
+      "w": 328,
+      "h": 160
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "code"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 0
+      },
+      {
+       "do": "show",
+       "target": "b0"
+      },
+      {
+       "do": "show",
+       "target": "b1"
+      },
+      {
+       "do": "show",
+       "target": "b2"
+      },
+      {
+       "do": "show",
+       "target": "b3"
+      },
+      {
+       "do": "show",
+       "target": "b4"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 1
+      },
+      {
+       "do": "pulse",
+       "target": "b0"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "110"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 2
+      },
+      {
+       "do": "pulse",
+       "target": "b4"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "105"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "code",
+       "line": 3
+      },
+      {
+       "do": "pulse",
+       "target": "b1"
+      },
+      {
+       "do": "pulse",
+       "target": "b2"
+      },
+      {
+       "do": "pulse",
+       "target": "b3"
+      },
+      {
+       "do": "show",
+       "target": "slice"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "[126, 98, 140]"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Indexing: ಒಂದು item ಆರಿಸುವುದು",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "readings = [5.4, 6.1, 7.8, 5.9]\nprint(readings[0])\nprint(readings[-1])",
+   "output": "5.4\n5.9",
+   "file": "example.py",
+   "callout": "4 items ಇರುವ list ನ indexes 0, 1, 2 ಮತ್ತು 3. Index 4 ಕೇಳಿದರೆ IndexError: list index out of range ಬರುತ್ತೆ."
+  },
+  "c2": {
+   "heading": "Slicing: list ನ ಒಂದು ಭಾಗ ತೆಗೆಯುವುದು",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "readings = [5.4, 6.1, 7.8, 5.9]\nprint(readings[1:3])",
+   "output": "[6.1, 7.8]",
+   "file": "example.py",
+   "callout": "stop ಕಳೆ start: bp[1:4] ನಲ್ಲಿ 4 - 1 = 3 items. Slices strings ಮೇಲೂ ಇದೇ ತರಹ ಕೆಲಸ ಮಾಡುತ್ತವೆ."
+  },
+  "c3": {
+   "heading": "List ನ ಪ್ರತಿ item ಮೂಲಕ ಹೋಗುವುದು",
+   "mode": "code",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "meds = [\"Aspirin\", \"Insulin\", \"Digoxin\"]\nfor m in meds:\n    print(\"Give\", m)",
+   "output": "Give Aspirin\nGive Insulin\nGive Digoxin",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "sugar_log.py",
+   "code": "# Fasting blood sugar for 5 days (mg/dL)\nsugar = [110, 126, 98, 140, 105]\nprint(\"First day:\", sugar[0])\nprint(\"Last day:\", sugar[-1])\nprint(\"Middle three:\", sugar[1:4])\nprint(\"Readings:\", len(sugar))",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 2,
+     "vars": {
+      "sugar": "[110, 126, 98, 140, 105]"
+     },
+     "output": null
+    },
+    {
+     "line": 3,
+     "vars": {},
+     "output": "First day: 110"
+    },
+    {
+     "line": 4,
+     "vars": {},
+     "output": "Last day: 105"
+    },
+    {
+     "line": 5,
+     "vars": {},
+     "output": "Middle three: [126, 98, 140]"
+    },
+    {
+     "line": 6,
+     "vars": {},
+     "output": "Readings: 5"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "ಇಲ್ಲದ index ಕೇಳುವುದು",
+   "code": "medicines = [\"Paracetamol\", \"Amoxicillin\", \"Cetirizine\"]\nprint(medicines[3])",
+   "errorLine": 2,
+   "output": "IndexError: list index out of range"
+  },
+  "e2": {
+   "title": "Index ಆಗಿ decimal number ಬಳಸುವುದು",
+   "code": "doses = [250, 500, 650]\nmiddle = len(doses) / 2\nprint(doses[middle])",
+   "errorLine": 3,
+   "output": "TypeError: list indices must be integers or slices, not float"
+  },
+  "lrecap": {
+   "items": [
+    "List ಹಲವು items ಅನ್ನು, ಕ್ರಮವಾಗಿ, ಒಂದೇ variable ನಲ್ಲಿ ಇಡುತ್ತೆ: drugs = [\"Aspirin\", \"Insulin\"]. len() ಅವನ್ನು ಎಣಿಸುತ್ತೆ.",
+    "Indexing ಒಂದು item ಆರಿಸುತ್ತೆ: ಮೊದಲದು [0], ಕೊನೆಯದು [-1]. ಇಲ್ಲದ index IndexError ಕೊಡುತ್ತೆ.",
+    "Lists mutable: stock[1] = 60 ಒಂದು item ಬದಲಾಯಿಸುತ್ತೆ.",
+    "Slice list[start:stop] ಹೊಸ list ಮಾಡುತ್ತೆ, stop ವರೆಗೆ ಆದರೆ ಅದನ್ನು ಸೇರಿಸದೆ; [::2] ಪ್ರತಿ ಎರಡನೇ item."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

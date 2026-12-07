@@ -1,0 +1,641 @@
+{
+ "course": "bp101t",
+ "lesson": "5-6",
+ "episode": 1,
+ "lang": "kn",
+ "engine": "sarvam",
+ "speaker": "chaitra_kn_conversation",
+ "voiceName": "Chaitra",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "ಔಷಧ ಕರಗುವವರೆಗೆ tablet ಏನೂ ಮಾಡಲ್ಲ. ಹಾಗಾಗಿ ಆರು tablets ಬೆಚ್ಚಗಿನ liquid ನ ಆರು vessels ಗೆ ಹೋಗುತ್ತವೆ, ನಿಗದಿತ ಸಮಯದಲ್ಲಿ samples ತೆಗೆಯಲಾಗುತ್ತೆ.",
+   "tts": "ಔಷಧ ಕರಗುವವರೆಗೆ tablet ಏನೂ ಮಾಡಲ್ಲ. ಹಾಗಾಗಿ ಆರು tablets ಬೆಚ್ಚಗಿನ liquid ನ ಆರು vessels ಗೆ ಹೋಗುತ್ತವೆ, ನಿಗದಿತ ಸಮಯದಲ್ಲಿ samples ತೆಗೆಯಲಾಗುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "ಇವತ್ತು: dissolution profiles, stage S1 test, ಮತ್ತು f2 ಇಂದ ಎರಡು products ಹೋಲಿಕೆ.",
+   "tts": "ಇವತ್ತು: dissolution profiles, stage S1 test, ಮತ್ತು f2 ಇಂದ ಎರಡು products ಹೋಲಿಕೆ.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-dissolution-01",
+   "scene": "lanim",
+   "say": "ಆರು tablets ಬೆಚ್ಚಗಿನ liquid ನ ಆರು vessels ಗೆ, ದೇಹದ ತಾಪಮಾನದಲ್ಲಿ, ಬೀಳುತ್ತವೆ, ಮತ್ತು paddles ತಿರುಗಲು ಶುರುವಾಗುತ್ತವೆ.",
+   "tts": "ಆರು tablets ಬೆಚ್ಚಗಿನ liquid ನ ಆರು vessels ಗೆ, ದೇಹದ ತಾಪಮಾನದಲ್ಲಿ, ಬೀಳುತ್ತವೆ, ಮತ್ತು paddles ತಿರುಗಲು ಶುರುವಾಗುತ್ತವೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-dissolution-02",
+   "scene": "lanim",
+   "say": "ಐದು ನಿಮಿಷದಲ್ಲಿ ಪ್ರತಿ vessel ಇಂದ sample. ಕೆಲವು tablets ಇತರಕ್ಕಿಂತ ವೇಗವಾಗಿ ಒಡೆಯುತ್ತವೆ: ಇಪ್ಪತ್ನಾಲ್ಕರಿಂದ ಮೂವತ್ತಾರು percent.",
+   "tts": "ಐದು ನಿಮಿಷದಲ್ಲಿ ಪ್ರತಿ vessel ಇಂದ sample. ಕೆಲವು tablets ಇತರಕ್ಕಿಂತ ವೇಗವಾಗಿ ಒಡೆಯುತ್ತವೆ: ಇಪ್ಪತ್ನಾಲ್ಕರಿಂದ ಮೂವತ್ತಾರು percent.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-dissolution-03",
+   "scene": "lanim",
+   "say": "ಹದಿನೈದು ನಿಮಿಷದ ಹೊತ್ತಿಗೆ drug ವೇಗವಾಗಿ ಹೊರಬರುತ್ತಿದೆ. Tablets ಇನ್ನೂ ಕೆಲವು percent ಅಂತರದಲ್ಲಿವೆ.",
+   "tts": "ಹದಿನೈದು ನಿಮಿಷದ ಹೊತ್ತಿಗೆ drug ವೇಗವಾಗಿ ಹೊರಬರುತ್ತಿದೆ. Tablets ಇನ್ನೂ ಕೆಲವು percent ಅಂತರದಲ್ಲಿವೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-dissolution-04",
+   "scene": "lanim",
+   "say": "ಪ್ರತಿ time point ಒಂದು mean ಮತ್ತು ಒಂದು standard deviation ಆಗುತ್ತೆ, ಮತ್ತು means ಇಂದ profile ಆಗುತ್ತೆ.",
+   "tts": "ಪ್ರತಿ time point ಒಂದು mean ಮತ್ತು ಒಂದು standard deviation ಆಗುತ್ತೆ, ಮತ್ತು means ಇಂದ profile ಆಗುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-dissolution-05",
+   "scene": "lanim",
+   "say": "ನಂತರ profile ಅನ್ನು ನಿರ್ಣಯಿಸಲಾಗುತ್ತೆ: specification Q ಎದುರು, ಮತ್ತು reference product ಎದುರು.",
+   "tts": "ನಂತರ profile ಅನ್ನು ನಿರ್ಣಯಿಸಲಾಗುತ್ತೆ: specification Q ಎದುರು, ಮತ್ತು reference product ಎದುರು.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "x axis ನಲ್ಲಿ time, y axis ನಲ್ಲಿ release ಆದ dose ನ percent, ಸೊನ್ನೆಯಿಂದ ನೂರರವರೆಗೆ. ಈ immediate-release tablet ಇಪ್ಪತ್ತು minute ನಲ್ಲಿ ಎಂಬತ್ತೆರಡು percent ತಲುಪಿ, ತೊಂಬತ್ತೆಂಟರ ಹತ್ತಿರ ಸ್ಥಿರವಾಗುತ್ತೆ.",
+   "tts": "x axis ನಲ್ಲಿ time, y axis ನಲ್ಲಿ release ಆದ dose ನ percent, ಸೊನ್ನೆಯಿಂದ ನೂರರವರೆಗೆ. ಈ immediate-release tablet ಇಪ್ಪತ್ತು minute ನಲ್ಲಿ ಎಂಬತ್ತೆರಡು percent ತಲುಪಿ, ತೊಂಬತ್ತೆಂಟರ ಹತ್ತಿರ ಸ್ಥಿರವಾಗುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "Q ಎಂಬತ್ತು percent ಆದರೆ, stage S1 ನಲ್ಲಿ ಪ್ರತಿ tablet ಎಂಬತ್ತೈದು ಅಥವಾ ಹೆಚ್ಚು ಬೇಕು. Tablet V4 ಎಂಬತ್ತಮೂರು release ಮಾಡಿತು: Q ಗಿಂತ ಮೇಲೆ, ಆದರೆ dashed line ಕೆಳಗೆ, ಹಾಗಾಗಿ batch stage S2 ಗೆ ಹೋಗುತ್ತೆ.",
+   "tts": "Q ಎಂಬತ್ತು percent ಆದರೆ, stage S1 ನಲ್ಲಿ ಪ್ರತಿ tablet ಎಂಬತ್ತೈದು ಅಥವಾ ಹೆಚ್ಚು ಬೇಕು. Tablet V4 ಎಂಬತ್ತಮೂರು release ಮಾಡಿತು: Q ಗಿಂತ ಮೇಲೆ, ಆದರೆ dashed line ಕೆಳಗೆ, ಹಾಗಾಗಿ batch stage S2 ಗೆ ಹೋಗುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "Similarity factor f2 ಎರಡು profiles ಹೋಲಿಸುತ್ತೆ. ಇಲ್ಲಿ test, reference ಗಿಂತ ಕೆಲವು percent ಕೆಳಗೆ ಇದೆ, f2 ಅರವತ್ತೆರಡು point ಮೂರು. ಐವತ್ತು ಅಥವಾ ಹೆಚ್ಚು ಅಂದರೆ similar.",
+   "tts": "Similarity factor f2 ಎರಡು profiles ಹೋಲಿಸುತ್ತೆ. ಇಲ್ಲಿ test, reference ಗಿಂತ ಕೆಲವು percent ಕೆಳಗೆ ಇದೆ, f2 ಅರವತ್ತೆರಡು point ಮೂರು. ಐವತ್ತು ಅಥವಾ ಹೆಚ್ಚು ಅಂದರೆ similar.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "ಈ program ಒಂದು generic batch ಅನ್ನು reference brand ಜೊತೆ ಹೋಲಿಸುತ್ತೆ, ಎರಡರ ಆರಾರು tablets ಇಂದ, lab report ಮಾಡುವಂತೆ.",
+   "tts": "ಈ program ಒಂದು generic batch ಅನ್ನು reference brand ಜೊತೆ ಹೋಲಿಸುತ್ತೆ, ಎರಡರ ಆರಾರು tablets ಇಂದ, lab report ಮಾಡುವಂತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "Sampling ಸಮಯಗಳು, ನಿಮಿಷಗಳಲ್ಲಿ, NumPy array ಆಗಿ.",
+   "tts": "Sampling ಸಮಯಗಳು, ನಿಮಿಷಗಳಲ್ಲಿ, NumPy array ಆಗಿ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "Reference ನ results: ಪ್ರತಿ tablet ಗೆ ಒಂದು row ಮತ್ತು ಪ್ರತಿ ಸಮಯಕ್ಕೆ ಒಂದು column ಇರುವ table.",
+   "tts": "Reference ನ results: ಪ್ರತಿ tablet ಗೆ ಒಂದು row ಮತ್ತು ಪ್ರತಿ ಸಮಯಕ್ಕೆ ಒಂದು column ಇರುವ table.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "Test batch, ಅದೇ ರೀತಿ ಇಡಲಾಗಿದೆ.",
+   "tts": "Test batch, ಅದೇ ರೀತಿ ಇಡಲಾಗಿದೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "Similarity factor, f two, ನ function.",
+   "tts": "Similarity factor, f two, ನ function.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "ಇದು ಎರಡು profiles ನಡುವಿನ squared differences ಅನ್ನು point ಇಂದ point ಕೂಡಿಸುತ್ತೆ.",
+   "tts": "ಇದು ಎರಡು profiles ನಡುವಿನ squared differences ಅನ್ನು point ಇಂದ point ಕೂಡಿಸುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "ನಂತರ ಸರಾಸರಿ ವ್ಯತ್ಯಾಸವನ್ನು score ಆಗಿ ಬದಲಿಸುತ್ತೆ: profiles ಒಂದೇ ಆಗಿದ್ದರೆ ನೂರು, ದೂರವಾದಂತೆ ಕಡಿಮೆ.",
+   "tts": "ನಂತರ ಸರಾಸರಿ ವ್ಯತ್ಯಾಸವನ್ನು score ಆಗಿ ಬದಲಿಸುತ್ತೆ: profiles ಒಂದೇ ಆಗಿದ್ದರೆ ನೂರು, ದೂರವಾದಂತೆ ಕಡಿಮೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "ಪ್ರತಿ time point ನಲ್ಲಿ mean, axis ಸಮ ಸೊನ್ನೆ ಜೊತೆ ಪ್ರತಿ column ನಲ್ಲಿ ಕೆಳಗೆ ಲೆಕ್ಕ ಹಾಕಲಾಗಿದೆ.",
+   "tts": "ಪ್ರತಿ time point ನಲ್ಲಿ mean, axis ಸಮ ಸೊನ್ನೆ ಜೊತೆ ಪ್ರತಿ column ನಲ್ಲಿ ಕೆಳಗೆ ಲೆಕ್ಕ ಹಾಕಲಾಗಿದೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "Test batch ನ ಪ್ರತಿ ಸಮಯದ standard deviation, ಆರು tablets ನ sample ಗೆ ddof ಸಮ ಒಂದು ಜೊತೆ.",
+   "tts": "Test batch ನ ಪ್ರತಿ ಸಮಯದ standard deviation, ಆರು tablets ನ sample ಗೆ ddof ಸಮ ಒಂದು ಜೊತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "Reference mean, markers ಇರುವ line ಆಗಿ.",
+   "tts": "Reference mean, markers ಇರುವ line ಆಗಿ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "Test mean, error bars ಜೊತೆ, ಒಂದು standard deviation ಮೇಲೆ ಮತ್ತು ಕೆಳಗೆ, ತುದಿಗಳಲ್ಲಿ ಸಣ್ಣ caps.",
+   "tts": "Test mean, error bars ಜೊತೆ, ಒಂದು standard deviation ಮೇಲೆ ಮತ್ತು ಕೆಳಗೆ, ತುದಿಗಳಲ್ಲಿ ಸಣ್ಣ caps.",
+   "reuse": true
+  },
+  {
+   "id": "../step-12",
+   "scene": "lwalk",
+   "say": "Q, ಎಂಬತ್ತು percent, ನಲ್ಲಿ ಕೆಂಪು dashed line.",
+   "tts": "Q, ಎಂಬತ್ತು percent, ನಲ್ಲಿ ಕೆಂಪು dashed line.",
+   "reuse": true
+  },
+  {
+   "id": "../step-13",
+   "scene": "lwalk",
+   "say": "Legend ಕೆಳಗಿನ ಬಲದಲ್ಲಿ, ಏರುವ curve ನ ಖಾಲಿ ಮೂಲೆ.",
+   "tts": "Legend ಕೆಳಗಿನ ಬಲದಲ್ಲಿ, ಏರುವ curve ನ ಖಾಲಿ ಮೂಲೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-14",
+   "scene": "lwalk",
+   "say": "Test batch ಶುರುವಿನಲ್ಲಿ ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಕರಗುತ್ತೆ, ನಂತರ ಮೂವತ್ತು ನಿಮಿಷದಿಂದ reference ಗೆ ಹೊಂದುತ್ತೆ.",
+   "tts": "Test batch ಶುರುವಿನಲ್ಲಿ ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಕರಗುತ್ತೆ, ನಂತರ ಮೂವತ್ತು ನಿಮಿಷದಿಂದ reference ಗೆ ಹೊಂದುತ್ತೆ.",
+   "reuse": true
+  },
+  {
+   "id": "../step-15",
+   "scene": "lwalk",
+   "say": "ಐದರಿಂದ ಮೂವತ್ತು ನಿಮಿಷದ points ಇಂದ f two, positions ಒಂದರಿಂದ ಐದು.",
+   "tts": "ಐದರಿಂದ ಮೂವತ್ತು ನಿಮಿಷದ points ಇಂದ f two, positions ಒಂದರಿಂದ ಐದು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-16",
+   "scene": "lwalk",
+   "say": "f two ಅರವತ್ತೆರಡು point ಮೂರು.",
+   "tts": "f two ಅರವತ್ತೆರಡು point ಮೂರು.",
+   "reuse": true
+  },
+  {
+   "id": "../step-17",
+   "scene": "lwalk",
+   "say": "ಐವತ್ತು ಅಥವಾ ಹೆಚ್ಚು similar ಎಂದು ಪರಿಗಣನೆ, ಹಾಗಾಗಿ profiles similar.",
+   "tts": "ಐವತ್ತು ಅಥವಾ ಹೆಚ್ಚು similar ಎಂದು ಪರಿಗಣನೆ, ಹಾಗಾಗಿ profiles similar.",
+   "reuse": true
+  },
+  {
+   "id": "../step-18",
+   "scene": "lwalk",
+   "say": "ಅತಿ ನಿಧಾನ test tablet ಮೂವತ್ತು ನಿಮಿಷದಲ್ಲಿ ಎಂಬತ್ತಾರು percent ಬಿಡುಗಡೆ ಮಾಡಿತು. ಪ್ರತಿ tablet report ಆಗುತ್ತೆ, ಅತಿ ಕಡಿಮೆಯದೂ.",
+   "tts": "ಅತಿ ನಿಧಾನ test tablet ಮೂವತ್ತು ನಿಮಿಷದಲ್ಲಿ ಎಂಬತ್ತಾರು percent ಬಿಡುಗಡೆ ಮಾಡಿತು. ಪ್ರತಿ tablet report ಆಗುತ್ತೆ, ಅತಿ ಕಡಿಮೆಯದೂ.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "Lists ಕಳೆಯಲು ಆಗಲ್ಲ. ref minus test TypeError ಕೊಡುತ್ತೆ; ಮೊದಲು ಅವನ್ನು NumPy arrays ಮಾಡಿ.",
+   "tts": "Lists ಕಳೆಯಲು ಆಗಲ್ಲ. ref minus test TypeError ಕೊಡುತ್ತೆ; ಮೊದಲು ಅವನ್ನು NumPy arrays ಮಾಡಿ.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "ಮತ್ತು columns ಎಣಿಸಿ. ಮೂರು time points ನ positions ಸೊನ್ನೆಯಿಂದ ಎರಡು, ಹಾಗಾಗಿ column ಮೂರು IndexError ಕೊಡುತ್ತೆ.",
+   "tts": "ಮತ್ತು columns ಎಣಿಸಿ. ಮೂರು time points ನ positions ಸೊನ್ನೆಯಿಂದ ಎರಡು, ಹಾಗಾಗಿ column ಮೂರು IndexError ಕೊಡುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "ಮೂವತ್ತು minute ನಲ್ಲಿ Q ಎಂಬತ್ತು percent. Stage S1 ನಲ್ಲಿ ಆರು tablets ಪ್ರತಿಯೊಂದೂ ಎಷ್ಟು release ಮಾಡಬೇಕು?",
+   "tts": "ಮೂವತ್ತು minute ನಲ್ಲಿ Q ಎಂಬತ್ತು percent. Stage S1 ನಲ್ಲಿ ಆರು tablets ಪ್ರತಿಯೊಂದೂ ಎಷ್ಟು release ಮಾಡಬೇಕು?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "ಸರಿಯಾದ ಉತ್ತರ B: ಕನಿಷ್ಠ ಎಂಬತ್ತೈದು percent. Stage S1 ಗೆ ಪ್ರತಿ tablet Q plus ಐದು ಬೇಕು, ಇಲ್ಲಿ ಎಂಬತ್ತೈದು. ಇಲ್ಲದಿದ್ದರೆ test S2 ಗೆ ಹೋಗುತ್ತೆ.",
+   "tts": "ಸರಿಯಾದ ಉತ್ತರ B: ಕನಿಷ್ಠ ಎಂಬತ್ತೈದು percent. Stage S1 ಗೆ ಪ್ರತಿ tablet Q plus ಐದು ಬೇಕು, ಇಲ್ಲಿ ಎಂಬತ್ತೈದು. ಇಲ್ಲದಿದ್ದರೆ test S2 ಗೆ ಹೋಗುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "tts": "ಒಮ್ಮೆ recap ಮಾಡೋಣ.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "Dissolution profile labelled dose ನ ಬಿಡುಗಡೆಯಾದ % ಅನ್ನು ಸಮಯದ ಎದುರು plot ಮಾಡುತ್ತೆ; ಅದನ್ನು 0 ಇಂದ 100% ವರೆಗೆ, ಪ್ರತಿ sampling ಸಮಯಕ್ಕೆ tick ಜೊತೆ plot ಮಾಡಿ.",
+   "tts": "Dissolution profile labelled dose ನ ಬಿಡುಗಡೆಯಾದ % ಅನ್ನು ಸಮಯದ ಎದುರು plot ಮಾಡುತ್ತೆ; ಅದನ್ನು 0 ಇಂದ 100% ವರೆಗೆ, ಪ್ರತಿ sampling ಸಮಯಕ್ಕೆ tick ಜೊತೆ plot ಮಾಡಿ.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "ಆರು tablets ಅನ್ನು 2D array ಆಗಿ ಇಡಿ. ಪ್ರತಿ column ನ mean ಮತ್ತು standard deviation ಪ್ರತಿ ಸಮಯದ values ಕೊಡುತ್ತವೆ, errorbar ಅವನ್ನು ತೋರಿಸುತ್ತೆ.",
+   "tts": "ಆರು tablets ಅನ್ನು 2D array ಆಗಿ ಇಡಿ. ಪ್ರತಿ column ನ mean ಮತ್ತು standard deviation ಪ್ರತಿ ಸಮಯದ values ಕೊಡುತ್ತವೆ, errorbar ಅವನ್ನು ತೋರಿಸುತ್ತೆ.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "Specification Q ಜೊತೆ, stage S1 ಗೆ ಪ್ರತಿ tablet Q plus ಐದು ಅಥವಾ ಹೆಚ್ಚು ಬೇಕು; ಇಲ್ಲದಿದ್ದರೆ test S2 ಗೆ. ಪ್ರತಿ result report ಆಗುತ್ತೆ: pass ಮಾಡಲು ಮತ್ತೆ test ಮಾಡುವುದು testing into compliance.",
+   "tts": "Specification Q ಜೊತೆ, stage S1 ಗೆ ಪ್ರತಿ tablet Q plus ಐದು ಅಥವಾ ಹೆಚ್ಚು ಬೇಕು; ಇಲ್ಲದಿದ್ದರೆ test S2 ಗೆ. ಪ್ರತಿ result report ಆಗುತ್ತೆ: pass ಮಾಡಲು ಮತ್ತೆ test ಮಾಡುವುದು testing into compliance.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "Similarity factor f2 ಎರಡು profiles ಹೋಲಿಸುತ್ತೆ; f2 ≥ 50 ಎಂದರೆ similar. 0 ಬಿಡಿ ಮತ್ತು ಎರಡೂ 85% ದಾಟಿದ ನಂತರ ಗರಿಷ್ಠ ಒಂದು point ಬಳಸಿ.",
+   "tts": "Similarity factor f2 ಎರಡು profiles ಹೋಲಿಸುತ್ತೆ; f2 ≥ 50 ಎಂದರೆ similar. 0 ಬಿಡಿ ಮತ್ತು ಎರಡೂ 85% ದಾಟಿದ ನಂತರ ಗರಿಷ್ಠ ಒಂದು point ಬಳಸಿ.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🧪",
+   "title": "Tablet ಕೆಲಸ ಮಾಡುವ ಮೊದಲು ಅದು ಕರಗಬೇಕು",
+   "learn": [
+    "Dissolution profile plot ಮಾಡಿ ಒಂದು level ತಲುಪುವ ಸಮಯ ಓದುವುದು ಹೇಗೆ",
+    "axis=0 ಮತ್ತು ddof=1 ಇಂದ ಆರು tablets ನ mean ಮತ್ತು sample standard deviation ಲೆಕ್ಕ ಹಾಕಿ, plt.errorbar() ಇಂದ ತೋರಿಸುವುದು ಹೇಗೆ",
+    "Stage S1 rule ಇಂದ batch ಅನ್ನು ಅದರ Q value ಜೊತೆ ಪರೀಕ್ಷಿಸುವುದು ಹೇಗೆ, ಮತ್ತು ಪ್ರತಿ result report ಮಾಡುವುದು ಯಾಕೆ ಮುಖ್ಯ"
+   ],
+   "label": "BP101T · Lesson 5.6",
+   "learnT": "ಈ video ದಲ್ಲಿ"
+  },
+  "lanim": {
+   "title": "Six vessels, one profile",
+   "actors": [
+    {
+     "id": "bath",
+     "type": "card",
+     "title": "Dissolution bath, 37 °C",
+     "icon": "🧪",
+     "color": "slate",
+     "mono": true,
+     "lines": [
+      "         V1 V2 V3 V4 V5 V6",
+      "5 min    26 32 36 28 24 34",
+      "15 min   68 74 78 70 66 76",
+      "30 min   89 92 94 90 88 93",
+      "mean at 30 min = 91"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 340,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 172
+     }
+    },
+    {
+     "id": "sample",
+     "type": "pill",
+     "text": "1 · sample at set times",
+     "color": "indigo",
+     "desktop": {
+      "x": 420,
+      "y": 44,
+      "w": 340,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 196,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "summarise",
+     "type": "pill",
+     "text": "2 · mean ± SD per time",
+     "color": "amber",
+     "desktop": {
+      "x": 420,
+      "y": 104,
+      "w": 340,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 236,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "judge",
+     "type": "pill",
+     "text": "3 · compare with Q",
+     "color": "emerald",
+     "desktop": {
+      "x": 420,
+      "y": 164,
+      "w": 340,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 276,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "The lab's numbers",
+     "desktop": {
+      "x": 40,
+      "y": 244,
+      "w": 720,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 324,
+      "w": 328,
+      "h": 264
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "bath"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "bath",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "sample"
+      },
+      {
+       "do": "pulse",
+       "target": "sample"
+      },
+      {
+       "do": "highlightLine",
+       "target": "bath",
+       "line": 1
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "5 min: 24 to 36 %  (wide spread)"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "highlightLine",
+       "target": "bath",
+       "line": 2
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "15 min: 66 to 78 %"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "summarise"
+      },
+      {
+       "do": "pulse",
+       "target": "summarise"
+      },
+      {
+       "do": "highlightLine",
+       "target": "bath",
+       "line": 4
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "30 min: mean 91 %, every tablet 88 % or more"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "judge"
+      },
+      {
+       "do": "pulse",
+       "target": "judge"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Q = 80 %  →  S1 limit 85 %: pass"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Dissolution profile",
+   "mode": "chart",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import matplotlib.pyplot as plt\ntimes = [0, 5, 10, 15, 20, 30, 45, 60]\nreleased = [0, 30, 55, 72, 82, 91, 96, 98]\nplt.plot(times, released, marker=\"o\")\nplt.title(\"Dissolution profile, batch R-21\")\nplt.xlabel(\"Time (min)\")\nplt.ylabel(\"Drug released (%)\")\nplt.ylim(0, 105)\nplt.xticks(times)",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-6/s1.png",
+   "chartAR": 0.7949
+  },
+  "c2": {
+   "heading": "Batch pass ಆಗುತ್ತಾ? Q ಮತ್ತು stage S1",
+   "mode": "chart",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import matplotlib.pyplot as plt\nvessels = [\"V1\", \"V2\", \"V3\", \"V4\", \"V5\", \"V6\"]\nat_30 = [92, 95, 88, 83, 94, 90]\nQ = 80\nplt.bar(vessels, at_30)\nplt.axhline(Q + 5, color=\"orange\", linestyle=\"--\", label=\"S1 limit: Q + 5 = 85 %\")\nplt.axhline(Q, color=\"red\", label=\"Q = 80 %\")\nplt.title(\"Batch R-22, 30 min\")\nplt.ylabel(\"Drug released (%)\")\nplt.ylim(0, 115)\nplt.legend(loc=\"upper center\", ncol=2)",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-6/s3.png",
+   "chartAR": 0.7614
+  },
+  "c3": {
+   "heading": "ಎರಡು products ಹೋಲಿಕೆ: similarity factor f2",
+   "mode": "chart",
+   "idea": "ಮುಖ್ಯ ವಿಷಯ",
+   "code": "import matplotlib.pyplot as plt\nimport math\ntimes = [0, 5, 10, 15, 20, 30, 45, 60]\nref = [0, 30, 55, 72, 82, 91, 96, 98]\ntest = [0, 24, 47, 66, 78, 89, 95, 98]\nplt.plot(times, ref, marker=\"o\", label=\"Reference (R)\")\nplt.plot(times, test, marker=\"s\", label=\"Test (T)\")\nplt.title(\"Reference vs test\")\nplt.xlabel(\"Time (min)\")\nplt.ylabel(\"Drug released (%)\")\nplt.ylim(0, 105)\nplt.legend(loc=\"lower right\")",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-6/s4.png",
+   "chartAR": 0.794
+  },
+  "lwalk": {
+   "file": "dissolution_report.py",
+   "code": "import matplotlib.pyplot as plt\nimport numpy as np\nimport math\n\n# % released from 6 tablets each: reference brand (R) and a generic test batch (T).\n# One row per tablet, one column per time point (illustrative data).\ntimes = np.array([0, 5, 10, 15, 20, 30, 45, 60])\nref = np.array([\n    [0, 26, 51, 68, 80, 89, 94, 97],\n    [0, 32, 57, 74, 83, 92, 97, 98],\n    [0, 36, 61, 78, 85, 94, 99, 99],\n    [0, 28, 53, 70, 81, 90, 95, 98],\n    [0, 24, 49, 66, 79, 88, 93, 97],\n    [0, 34, 59, 76, 84, 93, 98, 99],\n])\ntest = np.array([\n    [0, 26, 49, 67, 79, 90, 96, 99],\n    [0, 20, 43, 64, 76, 87, 93, 97],\n    [0, 28, 51, 68, 80, 91, 97, 98],\n    [0, 22, 45, 65, 77, 88, 94, 98],\n    [0, 30, 53, 69, 81, 92, 98, 99],\n    [0, 18, 41, 63, 75, 86, 92, 97],\n])\n\ndef f2(r, t):\n    total = 0\n    for i in range(len(r)):\n        total = total + (r[i] - t[i]) ** 2\n    return 50 * math.log10(100 / math.sqrt(1 + total / len(r)))\n\nref_mean = ref.mean(axis=0)\ntest_mean = test.mean(axis=0)\ntest_sd = test.std(axis=0, ddof=1)\n\nplt.plot(times, ref_mean, marker=\"o\", label=\"Reference (R), mean\")\nplt.errorbar(times, test_mean, yerr=test_sd, marker=\"s\", capsize=4, label=\"Test (T), mean ± SD\")\nplt.axhline(80, color=\"red\", linestyle=\"--\", label=\"Q = 80 %\")\nplt.title(\"Dissolution, 6 tablets each\")\nplt.xlabel(\"Time (min)\")\nplt.ylabel(\"Drug released (%)\")\nplt.ylim(0, 105)\nplt.legend(loc=\"lower right\")\nplt.show()\n\nscore = f2(ref_mean[1:6], test_mean[1:6])\nprint(\"f2:\", round(score, 1))\nprint(\"Similar (f2 >= 50):\", score >= 50)\nprint(\"Lowest test tablet at 30 min:\", test[:, 5].min(), \"%\")\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 7,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 8,
+     "vars": {
+      "ref.shape": "(6, 8)"
+     },
+     "output": null
+    },
+    {
+     "line": 16,
+     "vars": {
+      "test.shape": "(6, 8)"
+     },
+     "output": null
+    },
+    {
+     "line": 25,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 28,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 29,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 31,
+     "vars": {
+      "ref_mean": "[0. 30. 55. 72. 82. 91. 96. 98.]",
+      "test_mean": "[0. 24. 47. 66. 78. 89. 95. 98.]"
+     },
+     "output": null
+    },
+    {
+     "line": 33,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 35,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 36,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 37,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 42,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 43,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 45,
+     "vars": {
+      "score": "62.30360320760423"
+     },
+     "output": null
+    },
+    {
+     "line": 46,
+     "vars": {},
+     "output": "f2: 62.3"
+    },
+    {
+     "line": 47,
+     "vars": {},
+     "output": "Similar (f2 >= 50): True"
+    },
+    {
+     "line": 48,
+     "vars": {},
+     "output": "Lowest test tablet at 30 min: 86 %"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output",
+   "plot": {
+    "src": "../charts/bp101t/5-6/walk.png",
+    "ar": 0.794,
+    "step": 13
+   }
+  },
+  "e1": {
+   "title": "ಎರಡು lists ಕಳೆಯುವುದು",
+   "code": "ref = [30, 55, 72]\ntest = [24, 47, 66]\ndiff = ref - test",
+   "errorLine": 3,
+   "output": "TypeError: unsupported operand type(s) for -: 'list' and 'list'"
+  },
+  "e2": {
+   "title": "ಇಲ್ಲದ column",
+   "code": "import numpy as np\n\ntest = np.array([[0, 26, 49], [0, 20, 43]])\nprint(test[:, 3])",
+   "errorLine": 4,
+   "output": "IndexError: index 3 is out of bounds for axis 1 with size 3"
+  },
+  "lrecap": {
+   "items": [
+    "Dissolution profile labelled dose ನ ಬಿಡುಗಡೆಯಾದ % ಅನ್ನು ಸಮಯದ ಎದುರು plot ಮಾಡುತ್ತೆ; ಅದನ್ನು 0 ಇಂದ 100% ವರೆಗೆ, ಪ್ರತಿ sampling ಸಮಯಕ್ಕೆ tick ಜೊತೆ plot ಮಾಡಿ.",
+    "ಆರು tablets ಅನ್ನು 2D array ಆಗಿ ಇಡಿ; mean(axis=0) ಮತ್ತು std(axis=0, ddof=1) ಪ್ರತಿ ಸಮಯದ mean ಮತ್ತು sample SD ಕೊಡುತ್ತವೆ, ಮತ್ತು plt.errorbar() ಅವನ್ನು ತೋರಿಸುತ್ತೆ.",
+    "Specification Q ಜೊತೆ, stage S1 ಗೆ ಪ್ರತಿ tablet Q + 5% ಅಥವಾ ಹೆಚ್ಚು ಬೇಕು; ಇಲ್ಲದಿದ್ದರೆ test S2 ಗೆ ಹೋಗುತ್ತೆ. ಪ್ರತಿ result report ಆಗುತ್ತೆ: pass ಮಾಡಲು ಮತ್ತೆ test ಮಾಡುವುದು testing into compliance.",
+    "Similarity factor f2 ಎರಡು profiles ಹೋಲಿಸುತ್ತೆ; f2 ≥ 50 ಎಂದರೆ similar. 0 ಬಿಡಿ ಮತ್ತು ಎರಡೂ 85% ದಾಟಿದ ನಂತರ ಗರಿಷ್ಠ ಒಂದು point ಬಳಸಿ."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

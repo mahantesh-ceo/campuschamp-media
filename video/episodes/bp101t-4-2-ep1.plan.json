@@ -1,0 +1,139 @@
+{
+ "order": [
+  "lhook",
+  "sting",
+  "lanim",
+  "c1",
+  "c2",
+  "c3",
+  "lwalk",
+  "e1",
+  "e2",
+  "quiz",
+  "lrecap",
+  "end"
+ ],
+ "hold": {
+  "lhook": 1.2,
+  "sting": 2.8,
+  "lanim": 1.2,
+  "c1": 1.8,
+  "c2": 1.8,
+  "c3": 1.8,
+  "lwalk": 1.4,
+  "e1": 1.4,
+  "e2": 1.4,
+  "quiz": 1.4,
+  "lrecap": 1.4,
+  "end": 6
+ },
+ "chapters": {
+  "en": {
+   "lhook": "Intro",
+   "lanim": "From a file to a table",
+   "c1": "One line instead of a loop",
+   "c2": "Choose the labels and the columns: index_col and usecols",
+   "c3": "Writing results out: to_csv",
+   "lwalk": "Walkthrough",
+   "e1": "Common errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practise"
+  },
+  "hi": {
+   "lhook": "Intro",
+   "lanim": "मुख्य बात",
+   "c1": "Loop की जगह एक line",
+   "c2": "Labels और columns चुनिए: index_col और usecols",
+   "c3": "नतीजे लिखना: to_csv",
+   "lwalk": "Walkthrough",
+   "e1": "आम errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  },
+  "kn": {
+   "lhook": "Intro",
+   "lanim": "ಮುಖ್ಯ ವಿಷಯ",
+   "c1": "Loop ಬದಲು ಒಂದು line",
+   "c2": "Labels ಮತ್ತು columns ಆರಿಸಿ: index_col ಮತ್ತು usecols",
+   "c3": "ಫಲಿತಾಂಶ ಬರೆಯುವುದು: to_csv",
+   "lwalk": "Walkthrough",
+   "e1": "ಸಾಮಾನ್ಯ errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  }
+ },
+ "title": {
+  "en": "Reading CSV and Excel files",
+  "hi": "CSV और Excel files पढ़ना",
+  "kn": "CSV ಮತ್ತು Excel files ಓದುವುದು"
+ },
+ "quiz": {
+  "en": {
+   "q": "pd.read_excel(\"purchase.xlsx\") is run on a workbook with sheets March and April. Which sheet is read?",
+   "options": [
+    "Both",
+    "April, the latest",
+    "March, the first"
+   ],
+   "answer": 2
+  },
+  "hi": {
+   "q": "March और April sheets वाली workbook पर pd.read_excel(\"purchase.xlsx\") चलाया। कौन-सी sheet पढ़ी जाती है?",
+   "options": [
+    "Both",
+    "April, the latest",
+    "March, the first"
+   ],
+   "answer": 2
+  },
+  "kn": {
+   "q": "March ಮತ್ತು April sheets ಇರುವ workbook ಮೇಲೆ pd.read_excel(\"purchase.xlsx\") ಓಡಿಸಲಾಯಿತು. ಯಾವ sheet ಓದಲಾಗುತ್ತೆ?",
+   "options": [
+    "Both",
+    "April, the latest",
+    "March, the first"
+   ],
+   "answer": 2
+  }
+ },
+ "recap": {
+  "en": [
+   "pd.read_csv(\"file.csv\") reads a CSV file into a DataFrame in one line: header to column names, lines to rows, number columns to numbers.",
+   "index_col makes a column the row labels; usecols reads only the columns you list.",
+   "sep sets the separator. Instrument files are often tab-separated (sep=\"\\t\"); one column after reading means the separator is wrong.",
+   "pd.read_excel(\"file.xlsx\", sheet_name=\"April\") reads one sheet of a workbook; without sheet_name you get the first sheet."
+  ],
+  "hi": [
+   "pd.read_csv(\"file.csv\") CSV file को एक line में DataFrame में पढ़ता है: header से column के नाम, lines से rows, number columns से numbers।",
+   "index_col एक column को row labels बनाता है; usecols सिर्फ़ list वाले columns पढ़ता है।",
+   "sep separator तय करता है। Instrument files अक्सर tab-separated होती हैं (sep=\"\\t\"); पढ़ने के बाद एक column मतलब separator गलत।",
+   "pd.read_excel(\"file.xlsx\", sheet_name=\"April\") workbook की एक sheet पढ़ता है; sheet_name के बिना पहली sheet मिलती है।"
+  ],
+  "kn": [
+   "pd.read_csv(\"file.csv\") CSV file ಅನ್ನು ಒಂದೇ line ನಲ್ಲಿ DataFrame ಗೆ ಓದುತ್ತೆ: header ಇಂದ column ಹೆಸರುಗಳು, lines ಇಂದ rows, number columns ಇಂದ numbers.",
+   "index_col ಒಂದು column ಅನ್ನು row labels ಮಾಡುತ್ತೆ; usecols list ನ columns ಮಾತ್ರ ಓದುತ್ತೆ.",
+   "sep separator ನಿರ್ಧರಿಸುತ್ತೆ. Instrument files ಹೆಚ್ಚಾಗಿ tab-separated (sep=\"\\t\"); ಓದಿದ ಮೇಲೆ ಒಂದು column ಅಂದರೆ separator ತಪ್ಪು.",
+   "pd.read_excel(\"file.xlsx\", sheet_name=\"April\") workbook ನ ಒಂದು sheet ಓದುತ್ತೆ; sheet_name ಇಲ್ಲದೆ ಮೊದಲ sheet."
+  ]
+ },
+ "next": {
+  "en": {
+   "label": "Next: Lesson 4.3",
+   "title": "Inspecting data",
+   "desc": "Practise this lesson with instant feedback, in your language."
+  },
+  "hi": {
+   "label": "आगे: Lesson 4.3",
+   "title": "Data की जाँच",
+   "desc": "इस lesson की practice कीजिए, तुरंत feedback के साथ, अपनी भाषा में।"
+  },
+  "kn": {
+   "label": "ಮುಂದೆ: Lesson 4.3",
+   "title": "Data ಪರಿಶೀಲನೆ",
+   "desc": "ಈ lesson ಅನ್ನು ತಕ್ಷಣದ feedback ಜೊತೆ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ practice ಮಾಡಿ."
+  }
+ }
+}

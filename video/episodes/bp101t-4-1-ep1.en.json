@@ -1,0 +1,594 @@
+{
+ "course": "bp101t",
+ "lesson": "4-1",
+ "episode": 1,
+ "lang": "en",
+ "engine": "sarvam",
+ "speaker": "ritu_en_edtech",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "A stock register lists each medicine by name. A plain list only knows positions; a pandas Series knows the name of every value.",
+   "tts": "A stock register lists each medicine by name. A plain list only knows positions; a pandas Series knows the name of every value.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "Today: pandas Series and DataFrames, the tables the rest of this unit is built on.",
+   "tts": "Today: pandas Series and DataFrames, the tables the rest of this unit is built on.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-table-01",
+   "scene": "lanim",
+   "say": "In Unit three, four stock counts lived in a list. The numbers are there, but nothing in the list says which medicine each one belongs to.",
+   "tts": "In Unit three, four stock counts lived in a list. The numbers are there, but nothing in the list says which medicine each one belongs to.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-table-02",
+   "scene": "lanim",
+   "say": "pandas adds a label to every value. The labels together are called the index.",
+   "tts": "pandas adds a label to every value. The labels together are called the index.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-table-03",
+   "scene": "lanim",
+   "say": "Now it is a Series: one column, and every number carries its medicine's name. Metformin is zero, so that shelf is empty.",
+   "tts": "Now it is a Series: one column, and every number carries its medicine's name. Metformin is zero, so that shelf is empty.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-table-04",
+   "scene": "lanim",
+   "say": "Price is a second Series, with the same four labels.",
+   "tts": "Price is a second Series, with the same four labels.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-table-05",
+   "scene": "lanim",
+   "say": "Put the two Series side by side, matched label to label, and you have a DataFrame: the register as one table.",
+   "tts": "Put the two Series side by side, matched label to label, and you have a DataFrame: the register as one table.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-table-06",
+   "scene": "lanim",
+   "say": "Four rows, two columns. One object now holds the whole register, and every question in this unit will be asked of it.",
+   "tts": "Four rows, two columns. One object now holds the whole register, and every question in this unit will be asked of it.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "A Series is one column of values, with a label for each one. print shows every medicine's name beside its stock, and the type at the end.",
+   "tts": "A Series is one column of values, with a label for each one. print shows every medicine's name beside its stock, and the type at the end.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "The index lets you ask by name, not by position. Asking for Metformin gives forty-five.",
+   "tts": "The index lets you ask by name, not by position. Asking for Metformin gives forty-five.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "A DataFrame is a table: several columns sharing one index. shape gives two rows and two columns, and the price column adds up to fifty-five.",
+   "tts": "A DataFrame is a table: several columns sharing one index. shape gives two rows and two columns, and the price column adds up to fifty-five.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "This program builds a pharmacy's stock register: first one column as a Series, then the whole table as a DataFrame.",
+   "tts": "This program builds a pharmacy's stock register: first one column as a Series, then the whole table as a DataFrame.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "pandas is the library for tables. Everyone imports it as pd, so almost every pandas program you will ever read starts with this line.",
+   "tts": "pandas is the library for tables. Everyone imports it as pd, so almost every pandas program you will ever read starts with this line.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "pd dot Series takes the values, and index takes a label for each one. Four stock counts, four medicine names.",
+   "tts": "pd dot Series takes the values, and index takes a label for each one. Four stock counts, four medicine names.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "Printing a Series shows the labels on the left and the values on the right. The last line says the column holds whole numbers.",
+   "tts": "Printing a Series shows the labels on the left and the values on the right. The last line says the column holds whole numbers.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "Now ask by name. Metformin's stock is zero, so that shelf is empty.",
+   "tts": "Now ask by name. Metformin's stock is zero, so that shelf is empty.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "pd dot DataFrame takes a dictionary: each key becomes a column name. The stock column already carries the medicine names, so the table takes its index from there.",
+   "tts": "pd dot DataFrame takes a dictionary: each key becomes a column name. The stock column already carries the medicine names, so the table takes its index from there.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "Printed, it is the register: one row per medicine, one column per thing you know about it.",
+   "tts": "Printed, it is the register: one row per medicine, one column per thing you know about it.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "shape is rows first, then columns: four medicines, two columns.",
+   "tts": "shape is rows first, then columns: four medicines, two columns.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "And columns gives their names. A handful of lines, and the whole register is one object you can ask questions of.",
+   "tts": "And columns gives their names. A handful of lines, and the whole register is one object you can ask questions of.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "Ask for a label that isn't in the index, even with one letter missing, and pandas gives a KeyError.",
+   "tts": "Ask for a label that isn't in the index, even with one letter missing, and pandas gives a KeyError.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "And every column of a new DataFrame must have the same length. Otherwise you get a ValueError.",
+   "tts": "And every column of a new DataFrame must have the same length. Otherwise you get a ValueError.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "What is a DataFrame?",
+   "tts": "What is a DataFrame?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "The answer is B: A table: several columns sharing one index. Each column of a DataFrame is a Series, and they share one index, which is what holds a row together.",
+   "tts": "The answer is B: A table: several columns sharing one index. Each column of a DataFrame is a Series, and they share one index, which is what holds a row together.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "Let's recap.",
+   "tts": "Let's recap.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "A Series is one column of values where every value has a label; the labels together are the index.",
+   "tts": "A Series is one column of values where every value has a label; the labels together are the index.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "The index lets you ask for a value by its name, like Metformin. The label must match exactly, or you get a KeyError.",
+   "tts": "The index lets you ask for a value by its name, like Metformin. The label must match exactly, or you get a KeyError.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "A DataFrame is a table: several columns that share one index, so each row stays together. Every column of it is a Series.",
+   "tts": "A DataFrame is a table: several columns that share one index, so each row stays together. Every column of it is a Series.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "Look at a table before you use it: shape gives rows and columns, columns gives the names, and one column name in square brackets gives that column.",
+   "tts": "Look at a table before you use it: shape gives rows and columns, columns gives the names, and one column name in square brackets gives that column.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🗂️",
+   "title": "The register that knows its own medicines",
+   "learn": [
+    "What a Series is: one column of values where every value carries a label",
+    "How the index lets you ask by name, like stock[\"Metformin\"], instead of by position",
+    "What a DataFrame is: many columns sharing one index, which is a table"
+   ],
+   "label": "BP101T · Lesson 4.1",
+   "learnT": "In this video"
+  },
+  "lanim": {
+   "title": "From a list to a table",
+   "actors": [
+    {
+     "id": "list",
+     "type": "card",
+     "title": "a plain list",
+     "icon": "📝",
+     "color": "slate",
+     "mono": true,
+     "lines": [
+      "[120, 45, 0, 310]",
+      "position  0   1  2   3"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 330,
+      "h": 86
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 76
+     }
+    },
+    {
+     "id": "p1",
+     "type": "pill",
+     "text": "Give every value a label",
+     "color": "indigo",
+     "desktop": {
+      "x": 40,
+      "y": 122,
+      "w": 330,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 98,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "series",
+     "type": "card",
+     "title": "stock · a Series",
+     "icon": "💊",
+     "color": "indigo",
+     "mono": true,
+     "lines": [
+      "Paracetamol    120",
+      "Amoxicillin     45",
+      "Metformin        0",
+      "Cetirizine     310"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 164,
+      "w": 330,
+      "h": 150
+     },
+     "mobile": {
+      "x": 16,
+      "y": 136,
+      "w": 328,
+      "h": 124
+     }
+    },
+    {
+     "id": "p2",
+     "type": "pill",
+     "text": "A second column, the same labels",
+     "color": "amber",
+     "desktop": {
+      "x": 430,
+      "y": 122,
+      "w": 330,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 268,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "price",
+     "type": "card",
+     "title": "price · a Series",
+     "icon": "₹",
+     "color": "amber",
+     "mono": true,
+     "lines": [
+      "Paracetamol   10.5",
+      "Amoxicillin   85.0",
+      "Metformin     24.0",
+      "Cetirizine    34.5"
+     ],
+     "desktop": {
+      "x": 430,
+      "y": 164,
+      "w": 330,
+      "h": 150
+     },
+     "mobile": {
+      "x": 16,
+      "y": 306,
+      "w": 328,
+      "h": 124
+     }
+    },
+    {
+     "id": "frame",
+     "type": "box",
+     "label": "register",
+     "value": "a DataFrame · 4 rows × 2 columns",
+     "color": "emerald",
+     "desktop": {
+      "x": 430,
+      "y": 24,
+      "w": 330,
+      "h": 86
+     },
+     "mobile": {
+      "x": 16,
+      "y": 438,
+      "w": 328,
+      "h": 70
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "Output",
+     "desktop": {
+      "x": 40,
+      "y": 334,
+      "w": 720,
+      "h": 104
+     },
+     "mobile": {
+      "x": 16,
+      "y": 516,
+      "w": 328,
+      "h": 74
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "list"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "list",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "p1"
+      },
+      {
+       "do": "pulse",
+       "target": "p1"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "series"
+      },
+      {
+       "do": "pulse",
+       "target": "series"
+      },
+      {
+       "do": "highlightLine",
+       "target": "series",
+       "line": 2
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "p2"
+      },
+      {
+       "do": "show",
+       "target": "price"
+      },
+      {
+       "do": "pulse",
+       "target": "price"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "frame"
+      },
+      {
+       "do": "connect",
+       "id": "c1",
+       "from": "series",
+       "to": "frame",
+       "color": "indigo"
+      },
+      {
+       "do": "connect",
+       "id": "c2",
+       "from": "price",
+       "to": "frame",
+       "color": "amber"
+      },
+      {
+       "do": "pulse",
+       "target": "frame"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Rows, columns: (4, 2)"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Columns: ['stock', 'price']"
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Total strips: 475"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "A Series: one column, with a label for every value",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "import pandas as pd\nstock = pd.Series(\n    [120, 45, 0],\n    index=[\"Paracetamol\", \"Metformin\", \"Insulin\"],\n)\nprint(stock)",
+   "output": "Paracetamol    120\nMetformin       45\nInsulin          0\ndtype: int64",
+   "file": "example.py"
+  },
+  "c2": {
+   "heading": "The index: ask by name, not by position",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "import pandas as pd\nstock = pd.Series(\n    [120, 45, 0],\n    index=[\"Paracetamol\", \"Metformin\", \"Insulin\"],\n)\nprint(stock[\"Metformin\"])",
+   "output": "45",
+   "file": "example.py"
+  },
+  "c3": {
+   "heading": "A DataFrame: many columns, one table",
+   "mode": "code",
+   "idea": "Key idea",
+   "code": "import pandas as pd\nregister = pd.DataFrame({\n    \"drug\": [\"Paracetamol\", \"Metformin\"],\n    \"price\": [20, 35],\n})\nprint(register.shape)\nprint(register[\"price\"].sum())",
+   "output": "(2, 2)\n55",
+   "file": "example.py"
+  },
+  "lwalk": {
+   "file": "stock_register.py",
+   "code": "import pandas as pd\n\n# Stock in the pharmacy, in strips of 10 tablets\nstock = pd.Series(\n    [120, 45, 0, 310],\n    index=[\"Paracetamol\", \"Amoxicillin\", \"Metformin\", \"Cetirizine\"],\n)\nprint(stock)\nprint(\"Metformin strips:\", stock[\"Metformin\"])\n\n# The same four medicines, now with price as well\nregister = pd.DataFrame({\"stock\": stock, \"price\": [10.5, 85.0, 24.0, 34.5]})\nprint(register)\nprint(\"Rows, columns:\", register.shape)\nprint(\"Columns:\", list(register.columns))\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 1,
+     "vars": {
+      "pd": "<the pandas library>"
+     },
+     "output": null
+    },
+    {
+     "line": 4,
+     "vars": {
+      "stock": "a Series of 4 values"
+     },
+     "output": null
+    },
+    {
+     "line": 8,
+     "vars": {},
+     "output": "Paracetamol    120\nAmoxicillin     45\nMetformin        0\nCetirizine     310\ndtype: int64"
+    },
+    {
+     "line": 9,
+     "vars": {},
+     "output": "Metformin strips: 0"
+    },
+    {
+     "line": 12,
+     "vars": {
+      "register": "a DataFrame, 4 rows x 2 columns"
+     },
+     "output": null
+    },
+    {
+     "line": 13,
+     "vars": {},
+     "output": "             stock  price\nParacetamol    120   10.5\nAmoxicillin     45   85.0\nMetformin        0   24.0\nCetirizine     310   34.5"
+    },
+    {
+     "line": 14,
+     "vars": {},
+     "output": "Rows, columns: (4, 2)"
+    },
+    {
+     "line": 15,
+     "vars": {},
+     "output": "Columns: ['stock', 'price']"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output"
+  },
+  "e1": {
+   "title": "A label that is not in the index",
+   "code": "import pandas as pd\n\nstock = pd.Series(\n    [120, 45, 0, 310],\n    index=[\"Paracetamol\", \"Amoxicillin\", \"Metformin\", \"Cetirizine\"],\n)\nprint(stock[\"Paracetmol\"])",
+   "errorLine": 7,
+   "output": "KeyError: 'Paracetmol'"
+  },
+  "e2": {
+   "title": "Columns of different lengths",
+   "code": "import pandas as pd\n\nregister = pd.DataFrame({\n    \"medicine\": [\"Paracetamol\", \"Amoxicillin\", \"Metformin\"],\n    \"stock\": [120, 45],\n})\nprint(register)",
+   "errorLine": 3,
+   "output": "ValueError: All arrays must be of the same length"
+  },
+  "lrecap": {
+   "items": [
+    "A Series is one column of values where every value has a label; the labels together are the index.",
+    "The index lets you ask by name — stock[\"Metformin\"] — and a label must match exactly or you get a KeyError.",
+    "A DataFrame is a table: several columns that share one index, so each row stays together. Every column of it is a Series.",
+    "Look at a table before you use it: shape for (rows, columns), columns for the names, df[\"name\"] for one column."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

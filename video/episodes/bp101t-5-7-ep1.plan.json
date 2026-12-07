@@ -1,0 +1,139 @@
+{
+ "order": [
+  "lhook",
+  "sting",
+  "lanim",
+  "c1",
+  "c2",
+  "c3",
+  "lwalk",
+  "e1",
+  "e2",
+  "quiz",
+  "lrecap",
+  "end"
+ ],
+ "hold": {
+  "lhook": 1.2,
+  "sting": 2.8,
+  "lanim": 1.2,
+  "c1": 1.8,
+  "c2": 1.8,
+  "c3": 1.8,
+  "lwalk": 1.4,
+  "e1": 1.4,
+  "e2": 1.4,
+  "quiz": 1.4,
+  "lrecap": 1.4,
+  "end": 6
+ },
+ "chapters": {
+  "en": {
+   "lhook": "Intro",
+   "lanim": "Same data, two stories",
+   "c1": "Read the axes first",
+   "c2": "Correlation is not causation",
+   "c3": "Relative and absolute: what \"50% fewer\" means",
+   "lwalk": "Walkthrough",
+   "e1": "Common errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practise"
+  },
+  "hi": {
+   "lhook": "Intro",
+   "lanim": "मुख्य बात",
+   "c1": "पहले axes पढ़िए",
+   "c2": "Correlation कारण नहीं है",
+   "c3": "Relative और absolute: \"50% कम\" का मतलब",
+   "lwalk": "Walkthrough",
+   "e1": "आम errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  },
+  "kn": {
+   "lhook": "Intro",
+   "lanim": "ಮುಖ್ಯ ವಿಷಯ",
+   "c1": "ಮೊದಲು axes ಓದಿ",
+   "c2": "Correlation ಕಾರಣವಲ್ಲ",
+   "c3": "Relative ಮತ್ತು absolute: \"50% ಕಡಿಮೆ\" ಅರ್ಥವೇನು",
+   "lwalk": "Walkthrough",
+   "e1": "ಸಾಮಾನ್ಯ errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  }
+ },
+ "title": {
+  "en": "Interpreting plots scientifically",
+  "hi": "Plots को वैज्ञानिक तरीके से पढ़ना",
+  "kn": "Plots ಅನ್ನು ವೈಜ್ಞಾನಿಕವಾಗಿ ಓದುವುದು"
+ },
+ "quiz": {
+  "en": {
+   "q": "r = 0.95 between ice cream sales and heat stroke cases. What can you conclude?",
+   "options": [
+    "They rise together; a third factor, hot weather, may drive both",
+    "Ice cream causes heat stroke",
+    "Heat stroke causes ice cream sales"
+   ],
+   "answer": 0
+  },
+  "hi": {
+   "q": "Ice cream की बिक्री और heat stroke cases के बीच r = 0.95। आप क्या निष्कर्ष निकाल सकते हैं?",
+   "options": [
+    "They rise together; a third factor, hot weather, may drive both",
+    "Ice cream causes heat stroke",
+    "Heat stroke causes ice cream sales"
+   ],
+   "answer": 0
+  },
+  "kn": {
+   "q": "Ice cream ಮಾರಾಟ ಮತ್ತು heat stroke cases ನಡುವೆ r = 0.95. ನೀವು ಏನು ತೀರ್ಮಾನಿಸಬಹುದು?",
+   "options": [
+    "They rise together; a third factor, hot weather, may drive both",
+    "Ice cream causes heat stroke",
+    "Heat stroke causes ice cream sales"
+   ],
+   "answer": 0
+  }
+ },
+ "recap": {
+  "en": [
+   "Read the numbers on the axes before the shape: Matplotlib fits the range to the data. Judge a change against its limit, and start bar charts at 0.",
+   "np.polyfit(x, y, 1) fits a straight trend line; beyond the data it is extrapolation, a prediction that later tests must confirm.",
+   "np.corrcoef(x, y)[0, 1] gives r; a strong correlation does not show which causes which, or rule out a confounder.",
+   "Compare a difference in means with the spread and n; when error bars overlap heavily, the data can't separate the groups."
+  ],
+  "hi": [
+   "Shape से पहले axes के numbers पढ़िए: Matplotlib range को data के हिसाब से fit करता है। बदलाव को उसकी limit से आँकिए, और bar charts 0 से शुरू कीजिए।",
+   "np.polyfit(x, y, 1) सीधी trend line fit करता है; data से आगे यह extrapolation है, एक अनुमान जिसकी पुष्टि आगे के tests करेंगे।",
+   "np.corrcoef(x, y)[0, 1] r देता है; मज़बूत correlation न यह दिखाता है कि कौन किसका कारण है, न confounder को खारिज करता है।",
+   "Means के अंतर की तुलना फैलाव और n से कीजिए; जब error bars बहुत overlap करें, data groups को अलग नहीं कर सकता।"
+  ],
+  "kn": [
+   "Shape ಗಿಂತ ಮೊದಲು axes ನ numbers ಓದಿ: Matplotlib range ಅನ್ನು data ಗೆ ತಕ್ಕಂತೆ fit ಮಾಡುತ್ತೆ. ಬದಲಾವಣೆಯನ್ನು ಅದರ limit ಜೊತೆ ನಿರ್ಣಯಿಸಿ, ಮತ್ತು bar charts ಅನ್ನು 0 ಇಂದ ಶುರು ಮಾಡಿ.",
+   "np.polyfit(x, y, 1) ನೇರ trend line fit ಮಾಡುತ್ತೆ; data ಆಚೆಗೆ ಅದು extrapolation, ಮುಂದಿನ tests ದೃಢೀಕರಿಸಬೇಕಾದ ಊಹೆ.",
+   "np.corrcoef(x, y)[0, 1] r ಕೊಡುತ್ತೆ; ಬಲವಾದ correlation ಯಾವುದು ಯಾವುದಕ್ಕೆ ಕಾರಣ ಎಂದು ತೋರಿಸುವುದಿಲ್ಲ, confounder ಅನ್ನು ತಳ್ಳಿಹಾಕುವುದೂ ಇಲ್ಲ.",
+   "Means ನ ವ್ಯತ್ಯಾಸವನ್ನು ಹರಡುವಿಕೆ ಮತ್ತು n ಜೊತೆ ಹೋಲಿಸಿ; error bars ಹೆಚ್ಚು overlap ಆದಾಗ data groups ಅನ್ನು ಬೇರ್ಪಡಿಸಲಾಗದು."
+  ]
+ },
+ "next": {
+  "en": {
+   "label": "BP101T · all five units done",
+   "title": "Now practise every lesson",
+   "desc": "Practise this lesson with instant feedback, in your language."
+  },
+  "hi": {
+   "label": "BP101T · पाँचों units पूरे",
+   "title": "अब हर lesson की practice कीजिए",
+   "desc": "इस lesson की practice कीजिए, तुरंत feedback के साथ, अपनी भाषा में।"
+  },
+  "kn": {
+   "label": "BP101T · ಐದೂ units ಮುಗಿದವು",
+   "title": "ಈಗ ಪ್ರತಿ lesson practice ಮಾಡಿ",
+   "desc": "ಈ lesson ಅನ್ನು ತಕ್ಷಣದ feedback ಜೊತೆ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ practice ಮಾಡಿ."
+  }
+ }
+}

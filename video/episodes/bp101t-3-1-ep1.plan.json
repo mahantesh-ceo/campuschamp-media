@@ -1,0 +1,139 @@
+{
+ "order": [
+  "lhook",
+  "sting",
+  "lanim",
+  "c1",
+  "c2",
+  "c3",
+  "lwalk",
+  "e1",
+  "e2",
+  "quiz",
+  "lrecap",
+  "end"
+ ],
+ "hold": {
+  "lhook": 1.2,
+  "sting": 2.8,
+  "lanim": 1.2,
+  "c1": 1.8,
+  "c2": 1.8,
+  "c3": 1.8,
+  "lwalk": 1.4,
+  "e1": 1.4,
+  "e2": 1.4,
+  "quiz": 1.4,
+  "lrecap": 1.4,
+  "end": 6
+ },
+ "chapters": {
+  "en": {
+   "lhook": "Intro",
+   "lanim": "Every item has a numbered place",
+   "c1": "Indexing: picking one item",
+   "c2": "Slicing: taking a part of a list",
+   "c3": "Going through a list",
+   "lwalk": "Walkthrough",
+   "e1": "Common errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practise"
+  },
+  "hi": {
+   "lhook": "Intro",
+   "lanim": "मुख्य बात",
+   "c1": "Indexing: एक item चुनना",
+   "c2": "Slicing: list का एक हिस्सा लेना",
+   "c3": "List के हर item से गुज़रना",
+   "lwalk": "Walkthrough",
+   "e1": "आम errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  },
+  "kn": {
+   "lhook": "Intro",
+   "lanim": "ಮುಖ್ಯ ವಿಷಯ",
+   "c1": "Indexing: ಒಂದು item ಆರಿಸುವುದು",
+   "c2": "Slicing: list ನ ಒಂದು ಭಾಗ ತೆಗೆಯುವುದು",
+   "c3": "List ನ ಪ್ರತಿ item ಮೂಲಕ ಹೋಗುವುದು",
+   "lwalk": "Walkthrough",
+   "e1": "ಸಾಮಾನ್ಯ errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  }
+ },
+ "title": {
+  "en": "Lists, indexing and slicing",
+  "hi": "Lists, indexing और slicing",
+  "kn": "Lists, indexing ಮತ್ತು slicing"
+ },
+ "quiz": {
+  "en": {
+   "q": "What is the index of the first item in a list?",
+   "options": [
+    "1",
+    "0",
+    "It depends on the list"
+   ],
+   "answer": 1
+  },
+  "hi": {
+   "q": "List के पहले item का index क्या है?",
+   "options": [
+    "1",
+    "0",
+    "It depends on the list"
+   ],
+   "answer": 1
+  },
+  "kn": {
+   "q": "List ನ ಮೊದಲ item ನ index ಯಾವುದು?",
+   "options": [
+    "1",
+    "0",
+    "It depends on the list"
+   ],
+   "answer": 1
+  }
+ },
+ "recap": {
+  "en": [
+   "A list holds many items, in order, in one variable: drugs = [\"Aspirin\", \"Insulin\"]. len() counts them.",
+   "Indexing picks one item: the first is [0], the last is [-1]. A missing index gives IndexError.",
+   "Lists are mutable: stock[1] = 60 replaces an item.",
+   "A slice list[start:stop] makes a new list up to, but not including, stop; [::2] takes every second item."
+  ],
+  "hi": [
+   "List कई items को, क्रम से, एक variable में रखती है: drugs = [\"Aspirin\", \"Insulin\"]। len() उन्हें गिनता है।",
+   "Indexing एक item चुनता है: पहला [0] है, आखिरी [-1]। न होने वाला index IndexError देता है।",
+   "Lists mutable हैं: stock[1] = 60 एक item बदल देता है।",
+   "Slice list[start:stop] नई list बनाता है, stop तक पर उसे शामिल किए बिना; [::2] हर दूसरा item लेता है।"
+  ],
+  "kn": [
+   "List ಹಲವು items ಅನ್ನು, ಕ್ರಮವಾಗಿ, ಒಂದೇ variable ನಲ್ಲಿ ಇಡುತ್ತೆ: drugs = [\"Aspirin\", \"Insulin\"]. len() ಅವನ್ನು ಎಣಿಸುತ್ತೆ.",
+   "Indexing ಒಂದು item ಆರಿಸುತ್ತೆ: ಮೊದಲದು [0], ಕೊನೆಯದು [-1]. ಇಲ್ಲದ index IndexError ಕೊಡುತ್ತೆ.",
+   "Lists mutable: stock[1] = 60 ಒಂದು item ಬದಲಾಯಿಸುತ್ತೆ.",
+   "Slice list[start:stop] ಹೊಸ list ಮಾಡುತ್ತೆ, stop ವರೆಗೆ ಆದರೆ ಅದನ್ನು ಸೇರಿಸದೆ; [::2] ಪ್ರತಿ ಎರಡನೇ item."
+  ]
+ },
+ "next": {
+  "en": {
+   "label": "Next: Lesson 3.2",
+   "title": "Tuples and dictionaries",
+   "desc": "Practise this lesson with instant feedback, in your language."
+  },
+  "hi": {
+   "label": "आगे: Lesson 3.2",
+   "title": "Tuples और dictionaries",
+   "desc": "इस lesson की practice कीजिए, तुरंत feedback के साथ, अपनी भाषा में।"
+  },
+  "kn": {
+   "label": "ಮುಂದೆ: Lesson 3.2",
+   "title": "Tuples ಮತ್ತು dictionaries",
+   "desc": "ಈ lesson ಅನ್ನು ತಕ್ಷಣದ feedback ಜೊತೆ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ practice ಮಾಡಿ."
+  }
+ }
+}

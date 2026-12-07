@@ -17,24 +17,32 @@ ROOT = os.path.join(HERE, "..", "..")
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from unit1_text import EP, ICON, TITLE, WORDS  # noqa: E402
-import unit2_text  # noqa: E402
+SPEAK, _NEXT = {}, {}
+import importlib  # noqa: E402
+import glob as _glob  # noqa: E402
 
-EP = {**EP, **unit2_text.EP}
-ICON = {**ICON, **unit2_text.ICON}
-TITLE = {**TITLE, **unit2_text.TITLE}
+# Units II onwards each keep their episode text in unitN_text.py; merge them all
+for _f in sorted(_glob.glob(os.path.join(HERE, "unit[2-9]_text.py"))):
+    _m = importlib.import_module(os.path.basename(_f)[:-3])
+    EP.update(_m.EP); ICON.update(_m.ICON); TITLE.update(_m.TITLE); SPEAK.update(_m.SPEAK); _NEXT.update(_m.NEXT)
 
 LANGS = ["en", "hi", "kn"]
 SPEAKERS = {"en": "ritu_en_edtech", "hi": "ritu_hi_conversation", "kn": "chaitra_kn_conversation"}
 VOICE = {"en": "Ritu", "hi": "Ritu", "kn": "Chaitra"}
-NEXT = {"1-2": "1-3", "1-3": "1-4", "1-4": "1-5", "1-5": "1-6", "1-6": "1-7", "1-7": "2-1", **unit2_text.NEXT}
+LAST = {"en": {"label": "BP101T · all five units done", "title": "Now practise every lesson"},
+        "hi": {"label": "BP101T · पाँचों units पूरे", "title": "अब हर lesson की practice कीजिए"},
+        "kn": {"label": "BP101T · ಐದೂ units ಮುಗಿದವು", "title": "ಈಗ ಪ್ರತಿ lesson practice ಮಾಡಿ"}}
+NEXT = {"1-2": "1-3", "1-3": "1-4", "1-4": "1-5", "1-5": "1-6", "1-6": "1-7", "1-7": "2-1", **_NEXT}
 NATIVE_PY = {"hi": "पाइथन", "kn": "ಪೈಥಾನ್"}
 
 
 def plain(md):
-    s = md.replace("\\*", "\x00")
+    """Markdown to plain text. Code spans are set aside first, so an operator like ** inside them survives."""
+    code = []
+    s = re.sub(r"`([^`]*)`", lambda m: code.append(m.group(1)) or f"\x01{len(code) - 1}\x01", md.replace("\\*", "\x00"))
     s = re.sub(r"\*\*(.+?)\*\*", r"\1", s)
-    s = re.sub(r"`([^`]*)`", r"\1", s)
     s = re.sub(r"(?<!\w)\*(\S.*?)\*(?!\w)", r"\1", s)
+    s = re.sub(r"\x01(\d+)\x01", lambda m: code[int(m.group(1))], s)
     return s.replace("\x00", "*").strip()
 
 
@@ -80,6 +88,10 @@ def episode(lesson, lang):
         c = {"heading": plain(ex["heading"]), "mode": mode, "idea": W["idea"]}
         if mode == "points":
             c["points"] = cfg["points"][lang][k]
+        elif mode == "chart":  # the lines that draw a chart, and the chart they draw (video/charts, made at 2x)
+            c["code"], c["file"] = code, "example.py"
+            name = re.search(r"charts/(\w+)\.png", en["explanation"][ix]["md"]).group(1)
+            c["chart"], c["chartAR"] = chart(lesson, name)
         else:
             c["code"] = code
             c["output"] = "" if mode == "terminal" else (out if out is not None else run(code))
@@ -94,6 +106,9 @@ def episode(lesson, lang):
         add(f"../step-{k + 1:02d}", "lwalk", s, True)
     data["lwalk"] = {"file": w["filename"], "code": w["code"], "steps": [{"line": s.get("line"), "vars": s.get("vars", {}), "output": s.get("output")} for s in w["steps"]],
                      "varsT": W["vars"], "outT": W["output"]}
+    if w.get("plot"):  # the program draws a chart: it comes up at this step, as on the lesson page
+        src, ar = chart(lesson, "walk")
+        data["lwalk"]["plot"] = {"src": src, "ar": ar, "step": w["plot"].get("step", len(w["steps"]) - 1)}
 
     # two errors
     for k, ex in enumerate(en["errors"]["examples"][:2]):
@@ -114,10 +129,22 @@ def episode(lesson, lang):
     for k, s in enumerate(recap):
         add(f"r{k + 1}", "lrecap", s)
     data["lrecap"] = {"items": recap, "title": W["recap"]}
+    for l in lines:  # lines from the lesson text that are said in words instead of code
+        if l["id"] in SPEAK.get(lesson, {}).get(lang, {}):
+            l["say"] = l["tts"] = SPEAK[lesson][lang][l["id"]]
     data["output"] = W["output"]
     return {"course": "bp101t", "lesson": lesson, "episode": 1, "lang": lang, "engine": "sarvam", "speaker": SPEAKERS[lang],
             "voiceName": VOICE[lang], "lines": lines, "data": data,
             "quiz": {"q": qtext, "options": options, "answer": ans}, "recap": recap}
+
+
+def chart(lesson, name):
+    """Path of a chart as the render page (video/render2/index.html) sees it, and its height / width."""
+    path = os.path.join(ROOT, "video", "charts", "bp101t", lesson, name + ".png")
+    with open(path, "rb") as f:
+        head = f.read(24)  # PNG header: width and height are big-endian at bytes 16-24
+    w, h = int.from_bytes(head[16:20], "big"), int.from_bytes(head[20:24], "big")
+    return f"../charts/bp101t/{lesson}/{name}.png", round(h / w, 4)
 
 
 def plan(lesson, eps):
@@ -131,8 +158,11 @@ def plan(lesson, eps):
         title[lang] = TITLE[lesson][lang]
         quiz[lang] = E.pop("quiz")
         recap[lang] = E.pop("recap")
-        n = NEXT[lesson]
-        nxt[lang] = {"label": W["next"].format(n=n.replace("-", ".")), "title": TITLE[n][lang], "desc": W["desc"]}
+        n = NEXT.get(lesson)
+        if n:
+            nxt[lang] = {"label": W["next"].format(n=n.replace("-", ".")), "title": TITLE[n][lang], "desc": W["desc"]}
+        else:  # the last lesson of the course
+            nxt[lang] = {**LAST[lang], "desc": W["desc"]}
     return {"order": ["lhook", "sting", "lanim", "c1", "c2", "c3", "lwalk", "e1", "e2", "quiz", "lrecap", "end"],
             "hold": {"lhook": 1.2, "sting": 2.8, "lanim": 1.2, "c1": 1.8, "c2": 1.8, "c3": 1.8, "lwalk": 1.4, "e1": 1.4, "e2": 1.4,
                      "quiz": 1.4, "lrecap": 1.4, "end": 6},

@@ -1,0 +1,605 @@
+{
+ "course": "bp101t",
+ "lesson": "5-4",
+ "episode": 1,
+ "lang": "en",
+ "engine": "sarvam",
+ "speaker": "ritu_en_edtech",
+ "voiceName": "Ritu",
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "lhook",
+   "say": "A volunteer swallows a five hundred milligram tablet, and blood samples are taken for twenty-four hours. Plotted against time, they tell the whole story of the dose.",
+   "tts": "A volunteer swallows a five hundred milligram tablet, and blood samples are taken for twenty-four hours. Plotted against time, they tell the whole story of the dose.",
+   "reuse": false
+  },
+  {
+   "id": "h2",
+   "scene": "lhook",
+   "say": "Today: concentration–time curves, Cmax and Tmax, the therapeutic window, and the area under the curve.",
+   "tts": "Today: concentration–time curves, Cmax and Tmax, the therapeutic window, and the area under the curve.",
+   "reuse": false
+  },
+  {
+   "id": "../anim-ctcurve-01",
+   "scene": "lanim",
+   "say": "A volunteer swallows a tablet. At first there is no drug in the blood at all.",
+   "tts": "A volunteer swallows a tablet. At first there is no drug in the blood at all.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-ctcurve-02",
+   "scene": "lanim",
+   "say": "The tablet dissolves, and the drug enters the blood faster than the body removes it. The curve rises.",
+   "tts": "The tablet dissolves, and the drug enters the blood faster than the body removes it. The curve rises.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-ctcurve-03",
+   "scene": "lanim",
+   "say": "For a moment, drug in and drug out are equal. That is the peak: Cmax, seven point two, at Tmax, one and a half hours.",
+   "tts": "For a moment, drug in and drug out are equal. That is the peak: Cmax, seven point two, at Tmax, one and a half hours.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-ctcurve-04",
+   "scene": "lanim",
+   "say": "Then the body wins. The concentration falls, and halves every four hours: six at four hours, three at eight.",
+   "tts": "Then the body wins. The concentration falls, and halves every four hours: six at four hours, three at eight.",
+   "reuse": true
+  },
+  {
+   "id": "../anim-ctcurve-05",
+   "scene": "lanim",
+   "say": "Add up the whole area under the curve, and you have the AUC: the total exposure to the drug.",
+   "tts": "Add up the whole area under the curve, and you have the AUC: the total exposure to the drug.",
+   "reuse": true
+  },
+  {
+   "id": "c1",
+   "scene": "c1",
+   "say": "max finds the highest concentration, seven point two micrograms per millilitre: that's Cmax. Its position in the list points to the matching time, one and a half hours: that's Tmax.",
+   "tts": "max finds the highest concentration, seven point two micrograms per millilitre: that's Cmax. Its position in the list points to the matching time, one and a half hours: that's Tmax.",
+   "reuse": false
+  },
+  {
+   "id": "c2",
+   "scene": "c2",
+   "say": "The green band runs from the minimum effective concentration, two, to the minimum toxic concentration, ten. The curve stays in the window from half an hour to eight hours.",
+   "tts": "The green band runs from the minimum effective concentration, two, to the minimum toxic concentration, ten. The curve stays in the window from half an hour to eight hours.",
+   "reuse": false
+  },
+  {
+   "id": "c3",
+   "scene": "c3",
+   "say": "The area under the curve is the total exposure. The trapezoidal rule adds up the strips between samples: sixty-one point one microgram hours per millilitre over twenty-four hours.",
+   "tts": "The area under the curve is the total exposure. The trapezoidal rule adds up the strips between samples: sixty-one point one microgram hours per millilitre over twenty-four hours.",
+   "reuse": false
+  },
+  {
+   "id": "../step-01",
+   "scene": "lwalk",
+   "say": "This program compares a generic tablet with the original brand, from one volunteer's blood samples.",
+   "tts": "This program compares a generic tablet with the original brand, from one volunteer's blood samples.",
+   "reuse": true
+  },
+  {
+   "id": "../step-02",
+   "scene": "lwalk",
+   "say": "The sampling times in hours: every half hour at first, then further apart.",
+   "tts": "The sampling times in hours: every half hour at first, then further apart.",
+   "reuse": true
+  },
+  {
+   "id": "../step-03",
+   "scene": "lwalk",
+   "say": "The concentrations for the reference product and the test product, sample by sample.",
+   "tts": "The concentrations for the reference product and the test product, sample by sample.",
+   "reuse": true
+  },
+  {
+   "id": "../step-04",
+   "scene": "lwalk",
+   "say": "A function for the area under the curve, so the same rule is used for both products.",
+   "tts": "A function for the area under the curve, so the same rule is used for both products.",
+   "reuse": true
+  },
+  {
+   "id": "../step-05",
+   "scene": "lwalk",
+   "say": "The trapezoidal rule: each strip's width times the average of its two heights, added up.",
+   "tts": "The trapezoidal rule: each strip's width times the average of its two heights, added up.",
+   "reuse": true
+  },
+  {
+   "id": "../step-06",
+   "scene": "lwalk",
+   "say": "Both curves, each with its own marker and label.",
+   "tts": "Both curves, each with its own marker and label.",
+   "reuse": true
+  },
+  {
+   "id": "../step-07",
+   "scene": "lwalk",
+   "say": "A red dashed line at two micrograms per millilitre, the minimum effective concentration.",
+   "tts": "A red dashed line at two micrograms per millilitre, the minimum effective concentration.",
+   "reuse": true
+  },
+  {
+   "id": "../step-08",
+   "scene": "lwalk",
+   "say": "The title, with the volunteer's code, and both axes with units.",
+   "tts": "The title, with the volunteer's code, and both axes with units.",
+   "reuse": true
+  },
+  {
+   "id": "../step-09",
+   "scene": "lwalk",
+   "say": "The legend names the three lines.",
+   "tts": "The legend names the three lines.",
+   "reuse": true
+  },
+  {
+   "id": "../step-10",
+   "scene": "lwalk",
+   "say": "The chart. The test product rises more slowly and peaks a little lower and later, at two hours. From three hours on, the curves almost match.",
+   "tts": "The chart. The test product rises more slowly and peaks a little lower and later, at two hours. From three hours on, the curves almost match.",
+   "reuse": true
+  },
+  {
+   "id": "../step-11",
+   "scene": "lwalk",
+   "say": "The test Cmax as a percentage of the reference Cmax: six point nine over seven point two.",
+   "tts": "The test Cmax as a percentage of the reference Cmax: six point nine over seven point two.",
+   "reuse": true
+  },
+  {
+   "id": "../step-12",
+   "scene": "lwalk",
+   "say": "The same for AUC, using the function for both products.",
+   "tts": "The same for AUC, using the function for both products.",
+   "reuse": true
+  },
+  {
+   "id": "../step-13",
+   "scene": "lwalk",
+   "say": "Cmax ratio, ninety five point eight percent.",
+   "tts": "Cmax ratio, ninety five point eight percent.",
+   "reuse": true
+  },
+  {
+   "id": "../step-14",
+   "scene": "lwalk",
+   "say": "AUC ratio, ninety five point nine percent.",
+   "tts": "AUC ratio, ninety five point nine percent.",
+   "reuse": true
+  },
+  {
+   "id": "../step-15",
+   "scene": "lwalk",
+   "say": "Both ratios are inside eighty to one hundred and twenty five percent. That is one volunteer: a real study needs many, and a statistical test on all of them.",
+   "tts": "Both ratios are inside eighty to one hundred and twenty five percent. That is one volunteer: a real study needs many, and a statistical test on all of them.",
+   "reuse": true
+  },
+  {
+   "id": "e1",
+   "scene": "e1",
+   "say": "A NumPy array has no index method. Calling it gives an AttributeError; use argmax instead.",
+   "tts": "A NumPy array has no index method. Calling it gives an AttributeError; use argmax instead.",
+   "reuse": false
+  },
+  {
+   "id": "e2",
+   "scene": "e2",
+   "say": "And the log of zero doesn't exist. The zero hour sample gives a ValueError, so leave it out of a log scale.",
+   "tts": "And the log of zero doesn't exist. The zero hour sample gives a ValueError, so leave it out of a log scale.",
+   "reuse": false
+  },
+  {
+   "id": "q1",
+   "scene": "quiz",
+   "say": "On a concentration–time curve, what is Tmax?",
+   "tts": "On a concentration–time curve, what is Tmax?",
+   "reuse": false
+  },
+  {
+   "id": "q2",
+   "scene": "quiz-answer",
+   "say": "The answer is C: The time the highest concentration was reached. Cmax is the highest concentration; Tmax is when it was reached.",
+   "tts": "The answer is C: The time the highest concentration was reached. Cmax is the highest concentration; Tmax is when it was reached.",
+   "reuse": false
+  },
+  {
+   "id": "r0",
+   "scene": "lrecap",
+   "say": "Let's recap.",
+   "tts": "Let's recap.",
+   "reuse": false
+  },
+  {
+   "id": "r1",
+   "scene": "lrecap",
+   "say": "A concentration–time curve plots plasma concentration against time after a dose: it rises during absorption, peaks, then falls during elimination.",
+   "tts": "A concentration–time curve plots plasma concentration against time after a dose: it rises during absorption, peaks, then falls during elimination.",
+   "reuse": false
+  },
+  {
+   "id": "r2",
+   "scene": "lrecap",
+   "say": "Cmax is the highest concentration, and Tmax is the time at the same position in the list. Cmax is the highest measured value, not a guess between samples.",
+   "tts": "Cmax is the highest concentration, and Tmax is the time at the same position in the list. Cmax is the highest measured value, not a guess between samples.",
+   "reuse": false
+  },
+  {
+   "id": "r3",
+   "scene": "lrecap",
+   "say": "The therapeutic window, from MEC to MTC, is shaded with axhspan. The time the curve stays above MEC guides the dosing interval.",
+   "tts": "The therapeutic window, from MEC to MTC, is shaded with axhspan. The time the curve stays above MEC guides the dosing interval.",
+   "reuse": false
+  },
+  {
+   "id": "r4",
+   "scene": "lrecap",
+   "say": "The AUC, the total exposure, is worked out with the trapezoidal rule, and shaded with fill between.",
+   "tts": "The AUC, the total exposure, is worked out with the trapezoidal rule, and shaded with fill between.",
+   "reuse": false
+  }
+ ],
+ "data": {
+  "hook": {
+   "icon": "🩸",
+   "title": "One curve, the whole story of a dose",
+   "learn": [
+    "How to plot a concentration–time curve and read its rise, peak and fall",
+    "How to find Cmax and Tmax with max() and list.index(), and mark the peak",
+    "How to show the therapeutic window with plt.axhspan() and find how long the drug stays in it"
+   ],
+   "label": "BP101T · Lesson 5.4",
+   "learnT": "In this video"
+  },
+  "lanim": {
+   "title": "The life of a dose",
+   "actors": [
+    {
+     "id": "log",
+     "type": "card",
+     "title": "Volunteer V-03, 500 mg",
+     "icon": "💉",
+     "color": "slate",
+     "mono": true,
+     "lines": [
+      "0 h     0.0   tablet swallowed",
+      "1 h     6.8   absorbing",
+      "1.5 h   7.2   peak",
+      "4 h     6.0   falling",
+      "8 h     3.0   half of 6.0"
+     ],
+     "desktop": {
+      "x": 40,
+      "y": 24,
+      "w": 320,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 12,
+      "w": 328,
+      "h": 172
+     }
+    },
+    {
+     "id": "rise",
+     "type": "pill",
+     "text": "1 · rise: absorption wins",
+     "color": "indigo",
+     "desktop": {
+      "x": 400,
+      "y": 44,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 196,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "peak",
+     "type": "pill",
+     "text": "2 · peak: Cmax at Tmax",
+     "color": "amber",
+     "desktop": {
+      "x": 400,
+      "y": 104,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 236,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "fall",
+     "type": "pill",
+     "text": "3 · fall: halves every half-life",
+     "color": "emerald",
+     "desktop": {
+      "x": 400,
+      "y": 164,
+      "w": 360,
+      "h": 30
+     },
+     "mobile": {
+      "x": 16,
+      "y": 276,
+      "w": 328,
+      "h": 30
+     }
+    },
+    {
+     "id": "out",
+     "type": "terminal",
+     "title": "What the curve tells you",
+     "desktop": {
+      "x": 40,
+      "y": 244,
+      "w": 720,
+      "h": 196
+     },
+     "mobile": {
+      "x": 16,
+      "y": 324,
+      "w": 328,
+      "h": 264
+     }
+    }
+   ],
+   "steps": [
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "log"
+      },
+      {
+       "do": "show",
+       "target": "out"
+      },
+      {
+       "do": "highlightLine",
+       "target": "log",
+       "line": 0
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "rise"
+      },
+      {
+       "do": "pulse",
+       "target": "rise"
+      },
+      {
+       "do": "highlightLine",
+       "target": "log",
+       "line": 1
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "rising: absorption > elimination"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "peak"
+      },
+      {
+       "do": "pulse",
+       "target": "peak"
+      },
+      {
+       "do": "highlightLine",
+       "target": "log",
+       "line": 2
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "Cmax = max(conc) = 7.2    Tmax = 1.5 h"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "show",
+       "target": "fall"
+      },
+      {
+       "do": "pulse",
+       "target": "fall"
+      },
+      {
+       "do": "highlightLine",
+       "target": "log",
+       "line": 4
+      },
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "half-life = 4 h"
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "appendOutput",
+       "target": "out",
+       "text": "AUC = 61.1 µg·h/mL  (total exposure)"
+      }
+     ]
+    }
+   ]
+  },
+  "c1": {
+   "heading": "Cmax and Tmax",
+   "mode": "chart",
+   "idea": "Key idea",
+   "code": "import matplotlib.pyplot as plt\ntimes = [0, 0.5, 1, 1.5, 2, 3, 4, 6, 8, 12, 24]\nconc = [0.0, 4.9, 6.8, 7.2, 7.1, 6.7, 6.0, 4.2, 3.0, 1.5, 0.2]\ncmax = max(conc)\ni = conc.index(cmax)\ntmax = times[i]\nplt.plot(times, conc, marker=\"o\")\nplt.annotate(\"Cmax \" + str(cmax), xy=(tmax, cmax), xytext=(5, 7.8),\n             arrowprops={\"arrowstyle\": \"->\"})\nplt.xlabel(\"Time after dose (h)\")\nplt.ylabel(\"Plasma concentration (µg/mL)\")\nplt.ylim(0, 9)",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-4/s2.png",
+   "chartAR": 0.7798
+  },
+  "c2": {
+   "heading": "The therapeutic window",
+   "mode": "chart",
+   "idea": "Key idea",
+   "code": "import matplotlib.pyplot as plt\ntimes = [0, 0.5, 1, 1.5, 2, 3, 4, 6, 8, 12, 24]\nconc = [0.0, 4.9, 6.8, 7.2, 7.1, 6.7, 6.0, 4.2, 3.0, 1.5, 0.2]\nMEC = 2\nMTC = 10\nplt.plot(times, conc, marker=\"o\", label=\"Plasma concentration\")\nplt.axhspan(MEC, MTC, color=\"green\", alpha=0.15, label=\"Therapeutic window\")\nplt.xlabel(\"Time after dose (h)\")\nplt.ylabel(\"Plasma concentration (µg/mL)\")\nplt.ylim(0, 12)\nplt.legend()",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-4/s3.png",
+   "chartAR": 0.7722
+  },
+  "c3": {
+   "heading": "AUC: the area under the curve",
+   "mode": "chart",
+   "idea": "Key idea",
+   "code": "import matplotlib.pyplot as plt\nimport numpy as np\ntimes = [0, 0.5, 1, 1.5, 2, 3, 4, 6, 8, 12, 24]\nconc = [0.0, 4.9, 6.8, 7.2, 7.1, 6.7, 6.0, 4.2, 3.0, 1.5, 0.2]\nauc = 0\nfor i in range(len(times) - 1):\n    width = times[i + 1] - times[i]\n    auc = auc + width * (conc[i] + conc[i + 1]) / 2\nplt.plot(times, conc, marker=\"o\")\nplt.fill_between(times, conc, alpha=0.3)\nplt.xlabel(\"Time after dose (h)\")\nplt.ylabel(\"Plasma concentration (µg/mL)\")",
+   "file": "example.py",
+   "chart": "../charts/bp101t/5-4/s4.png",
+   "chartAR": 0.7708
+  },
+  "lwalk": {
+   "file": "bioequivalence.py",
+   "code": "import matplotlib.pyplot as plt\n\n# Volunteer V-03: plasma concentration (µg/mL) after a 500 mg tablet of\n# the reference product (R) and, on another day, a generic test product (T).\ntimes = [0, 0.5, 1, 1.5, 2, 3, 4, 6, 8, 12, 24]\nref = [0.0, 4.9, 6.8, 7.2, 7.1, 6.7, 6.0, 4.2, 3.0, 1.5, 0.2]\ntest = [0.0, 3.6, 5.6, 6.5, 6.9, 6.6, 5.9, 4.1, 2.9, 1.5, 0.2]\n\ndef auc(t, c):\n    total = 0\n    for i in range(len(t) - 1):\n        total = total + (t[i + 1] - t[i]) * (c[i] + c[i + 1]) / 2\n    return total\n\nplt.plot(times, ref, marker=\"o\", label=\"Reference (R)\")\nplt.plot(times, test, marker=\"s\", label=\"Test (T)\")\nplt.axhline(2, color=\"red\", linestyle=\"--\", label=\"MEC 2 µg/mL\")\nplt.title(\"Volunteer V-03: test vs reference, 500 mg\")\nplt.xlabel(\"Time after dose (h)\")\nplt.ylabel(\"Plasma concentration (µg/mL)\")\nplt.legend()\nplt.show()\n\ncmax_ratio = max(test) / max(ref) * 100\nauc_ratio = auc(times, test) / auc(times, ref) * 100\nprint(\"Cmax T/R:\", round(cmax_ratio, 1), \"%\")\nprint(\"AUC T/R:\", round(auc_ratio, 1), \"%\")\nprint(\"Inside 80-125%:\", 80 <= cmax_ratio <= 125 and 80 <= auc_ratio <= 125)\n",
+   "steps": [
+    {
+     "line": null,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 5,
+     "vars": {
+      "times": "[0, 0.5, 1, 1.5, 2, 3, 4, 6, 8, 12, 24]"
+     },
+     "output": null
+    },
+    {
+     "line": 6,
+     "vars": {
+      "ref": "a list of 11 readings",
+      "test": "a list of 11 readings"
+     },
+     "output": null
+    },
+    {
+     "line": 9,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 12,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 15,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 17,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 18,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 21,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 22,
+     "vars": {},
+     "output": null
+    },
+    {
+     "line": 24,
+     "vars": {
+      "cmax_ratio": "95.83333333333334"
+     },
+     "output": null
+    },
+    {
+     "line": 25,
+     "vars": {
+      "auc_ratio": "95.90667212443718"
+     },
+     "output": null
+    },
+    {
+     "line": 26,
+     "vars": {},
+     "output": "Cmax T/R: 95.8 %"
+    },
+    {
+     "line": 27,
+     "vars": {},
+     "output": "AUC T/R: 95.9 %"
+    },
+    {
+     "line": 28,
+     "vars": {},
+     "output": "Inside 80-125%: True"
+    }
+   ],
+   "varsT": "Variables",
+   "outT": "Output",
+   "plot": {
+    "src": "../charts/bp101t/5-4/walk.png",
+    "ar": 0.8084,
+    "step": 9
+   }
+  },
+  "e1": {
+   "title": "Calling .index() on a NumPy array",
+   "code": "import numpy as np\n\nconc = np.array([0.0, 4.9, 6.8, 7.2, 7.1])\ni = conc.index(conc.max())",
+   "errorLine": 4,
+   "output": "AttributeError: 'numpy.ndarray' object has no attribute 'index'"
+  },
+  "e2": {
+   "title": "Taking the log of 0",
+   "code": "import math\n\ntimes = [0, 4, 12]\nconc = [0.0, 6.0, 1.5]\nk = (math.log(conc[0]) - math.log(conc[2])) / (times[2] - times[0])",
+   "errorLine": 5,
+   "output": "ValueError: expected a positive input, got 0.0"
+  },
+  "lrecap": {
+   "items": [
+    "A concentration–time curve plots plasma concentration against time after a dose: it rises during absorption, peaks, then falls during elimination.",
+    "Cmax is max(conc) and Tmax is times[conc.index(cmax)]; Cmax is the highest measured value, not a guess between samples.",
+    "The therapeutic window, from MEC to MTC, is shaded with plt.axhspan(); the time the curve stays above MEC guides the dosing interval.",
+    "AUC, the total exposure, is worked out with the trapezoidal rule (or np.trapz()) and shaded with plt.fill_between()."
+   ],
+   "title": "Recap"
+  },
+  "output": "Output"
+ }
+}

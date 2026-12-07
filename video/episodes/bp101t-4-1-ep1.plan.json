@@ -1,0 +1,139 @@
+{
+ "order": [
+  "lhook",
+  "sting",
+  "lanim",
+  "c1",
+  "c2",
+  "c3",
+  "lwalk",
+  "e1",
+  "e2",
+  "quiz",
+  "lrecap",
+  "end"
+ ],
+ "hold": {
+  "lhook": 1.2,
+  "sting": 2.8,
+  "lanim": 1.2,
+  "c1": 1.8,
+  "c2": 1.8,
+  "c3": 1.8,
+  "lwalk": 1.4,
+  "e1": 1.4,
+  "e2": 1.4,
+  "quiz": 1.4,
+  "lrecap": 1.4,
+  "end": 6
+ },
+ "chapters": {
+  "en": {
+   "lhook": "Intro",
+   "lanim": "From a list to a table",
+   "c1": "A Series: one column, with a label for every value",
+   "c2": "The index: ask by name, not by position",
+   "c3": "A DataFrame: many columns, one table",
+   "lwalk": "Walkthrough",
+   "e1": "Common errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practise"
+  },
+  "hi": {
+   "lhook": "Intro",
+   "lanim": "मुख्य बात",
+   "c1": "Series: एक column, हर value के लिए एक label",
+   "c2": "Index: position से नहीं, नाम से पूछिए",
+   "c3": "DataFrame: कई columns, एक table",
+   "lwalk": "Walkthrough",
+   "e1": "आम errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  },
+  "kn": {
+   "lhook": "Intro",
+   "lanim": "ಮುಖ್ಯ ವಿಷಯ",
+   "c1": "Series: ಒಂದು column, ಪ್ರತಿ value ಗೆ ಒಂದು label",
+   "c2": "Index: position ಅಲ್ಲ, ಹೆಸರಿನಿಂದ ಕೇಳಿ",
+   "c3": "DataFrame: ಹಲವು columns, ಒಂದು table",
+   "lwalk": "Walkthrough",
+   "e1": "ಸಾಮಾನ್ಯ errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  }
+ },
+ "title": {
+  "en": "Series and DataFrames",
+  "hi": "Series और DataFrames",
+  "kn": "Series ಮತ್ತು DataFrames"
+ },
+ "quiz": {
+  "en": {
+   "q": "What is a DataFrame?",
+   "options": [
+    "A single column of labelled values",
+    "A table: several columns sharing one index",
+    "Another name for a list of lists"
+   ],
+   "answer": 1
+  },
+  "hi": {
+   "q": "DataFrame क्या है?",
+   "options": [
+    "A single column of labelled values",
+    "A table: several columns sharing one index",
+    "Another name for a list of lists"
+   ],
+   "answer": 1
+  },
+  "kn": {
+   "q": "DataFrame ಅಂದರೆ ಏನು?",
+   "options": [
+    "A single column of labelled values",
+    "A table: several columns sharing one index",
+    "Another name for a list of lists"
+   ],
+   "answer": 1
+  }
+ },
+ "recap": {
+  "en": [
+   "A Series is one column of values where every value has a label; the labels together are the index.",
+   "The index lets you ask by name — stock[\"Metformin\"] — and a label must match exactly or you get a KeyError.",
+   "A DataFrame is a table: several columns that share one index, so each row stays together. Every column of it is a Series.",
+   "Look at a table before you use it: shape for (rows, columns), columns for the names, df[\"name\"] for one column."
+  ],
+  "hi": [
+   "Series values का एक column है जिसमें हर value का एक label होता है; सारे labels मिलकर index हैं।",
+   "Index से नाम से पूछ सकते हैं — stock[\"Metformin\"] — और label बिल्कुल match होना चाहिए, वरना KeyError।",
+   "DataFrame एक table है: एक index share करने वाले कई columns, ताकि हर row साथ रहे। उसका हर column एक Series है।",
+   "Table use करने से पहले उसे देखिए: (rows, columns) के लिए shape, नामों के लिए columns, एक column के लिए df[\"name\"]।"
+  ],
+  "kn": [
+   "Series ಅಂದರೆ values ನ ಒಂದು column, ಪ್ರತಿ value ಗೂ ಒಂದು label; ಎಲ್ಲಾ labels ಸೇರಿ index.",
+   "Index ಇಂದ ಹೆಸರಿನಿಂದ ಕೇಳಬಹುದು — stock[\"Metformin\"] — label ನಿಖರವಾಗಿ match ಆಗಬೇಕು, ಇಲ್ಲದಿದ್ದರೆ KeyError.",
+   "DataFrame ಒಂದು table: ಒಂದೇ index ಹಂಚಿಕೊಳ್ಳುವ ಹಲವು columns, ಹಾಗಾಗಿ ಪ್ರತಿ row ಒಟ್ಟಿಗೆ ಇರುತ್ತೆ. ಅದರ ಪ್ರತಿ column ಒಂದು Series.",
+   "Table ಬಳಸುವ ಮುಂಚೆ ನೋಡಿ: (rows, columns) ಗೆ shape, ಹೆಸರುಗಳಿಗೆ columns, ಒಂದು column ಗೆ df[\"name\"]."
+  ]
+ },
+ "next": {
+  "en": {
+   "label": "Next: Lesson 4.2",
+   "title": "Reading CSV and Excel files",
+   "desc": "Practise this lesson with instant feedback, in your language."
+  },
+  "hi": {
+   "label": "आगे: Lesson 4.2",
+   "title": "CSV और Excel files पढ़ना",
+   "desc": "इस lesson की practice कीजिए, तुरंत feedback के साथ, अपनी भाषा में।"
+  },
+  "kn": {
+   "label": "ಮುಂದೆ: Lesson 4.2",
+   "title": "CSV ಮತ್ತು Excel files ಓದುವುದು",
+   "desc": "ಈ lesson ಅನ್ನು ತಕ್ಷಣದ feedback ಜೊತೆ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ practice ಮಾಡಿ."
+  }
+ }
+}

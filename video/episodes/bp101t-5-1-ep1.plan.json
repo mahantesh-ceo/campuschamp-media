@@ -1,0 +1,139 @@
+{
+ "order": [
+  "lhook",
+  "sting",
+  "lanim",
+  "c1",
+  "c2",
+  "c3",
+  "lwalk",
+  "e1",
+  "e2",
+  "quiz",
+  "lrecap",
+  "end"
+ ],
+ "hold": {
+  "lhook": 1.2,
+  "sting": 2.8,
+  "lanim": 1.2,
+  "c1": 1.8,
+  "c2": 1.8,
+  "c3": 1.8,
+  "lwalk": 1.4,
+  "e1": 1.4,
+  "e2": 1.4,
+  "quiz": 1.4,
+  "lrecap": 1.4,
+  "end": 6
+ },
+ "chapters": {
+  "en": {
+   "lhook": "Intro",
+   "lanim": "From two lists to a line",
+   "c1": "Your first line plot: plt.plot(x, y)",
+   "c2": "Two lines on one chart: label= and plt.legend()",
+   "c3": "A limit line: plt.axhline()",
+   "lwalk": "Walkthrough",
+   "e1": "Common errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practise"
+  },
+  "hi": {
+   "lhook": "Intro",
+   "lanim": "मुख्य बात",
+   "c1": "आपका पहला line plot: plt.plot(x, y)",
+   "c2": "एक chart पर दो lines: label= और plt.legend()",
+   "c3": "Limit line: plt.axhline()",
+   "lwalk": "Walkthrough",
+   "e1": "आम errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  },
+  "kn": {
+   "lhook": "Intro",
+   "lanim": "ಮುಖ್ಯ ವಿಷಯ",
+   "c1": "ನಿಮ್ಮ ಮೊದಲ line plot: plt.plot(x, y)",
+   "c2": "ಒಂದು chart ಮೇಲೆ ಎರಡು lines: label= ಮತ್ತು plt.legend()",
+   "c3": "Limit line: plt.axhline()",
+   "lwalk": "Walkthrough",
+   "e1": "ಸಾಮಾನ್ಯ errors",
+   "quiz": "Quick check",
+   "lrecap": "Recap",
+   "end": "Practice"
+  }
+ },
+ "title": {
+  "en": "Line plots",
+  "hi": "Line plots",
+  "kn": "Line plots"
+ },
+ "quiz": {
+  "en": {
+   "q": "What does plt.axhline(95) draw?",
+   "options": [
+    "A vertical line at x = 95",
+    "A horizontal line across the chart at y = 95",
+    "A point at (95, 95)"
+   ],
+   "answer": 1
+  },
+  "hi": {
+   "q": "plt.axhline(95) क्या बनाता है?",
+   "options": [
+    "A vertical line at x = 95",
+    "A horizontal line across the chart at y = 95",
+    "A point at (95, 95)"
+   ],
+   "answer": 1
+  },
+  "kn": {
+   "q": "plt.axhline(95) ಏನು ಬರೆಯುತ್ತೆ?",
+   "options": [
+    "A vertical line at x = 95",
+    "A horizontal line across the chart at y = 95",
+    "A point at (95, 95)"
+   ],
+   "answer": 1
+  }
+ },
+ "recap": {
+  "en": [
+   "import matplotlib.pyplot as plt, then plt.plot(x, y) draws a line plot: a point at each (x, y) pair, joined in order; plt.show() shows it.",
+   "x and y must have the same length; always pass the real x values, or Matplotlib numbers the points 0, 1, 2 ...",
+   "marker=\"o\", color=\"green\" and linestyle=\"--\" change the look; plt.xlabel(), plt.ylabel() and plt.title() name the axes and the chart.",
+   "Several plt.plot() calls draw several lines on one chart; label= and plt.legend() say which is which."
+  ],
+  "hi": [
+   "import matplotlib.pyplot as plt, फिर plt.plot(x, y) line plot बनाता है: हर (x, y) जोड़ी पर एक point, क्रम से जुड़े; plt.show() उसे दिखाता है।",
+   "x और y की length बराबर होनी चाहिए; हमेशा असली x values दीजिए, वरना Matplotlib points को 0, 1, 2 ... number देता है।",
+   "marker=\"o\", color=\"green\" और linestyle=\"--\" look बदलते हैं; plt.xlabel(), plt.ylabel() और plt.title() axes और chart को नाम देते हैं।",
+   "कई plt.plot() calls एक chart पर कई lines बनाते हैं; label= और plt.legend() बताते हैं कौन-सी कौन-सी है।"
+  ],
+  "kn": [
+   "import matplotlib.pyplot as plt, ನಂತರ plt.plot(x, y) line plot ಬರೆಯುತ್ತೆ: ಪ್ರತಿ (x, y) ಜೋಡಿಗೆ ಒಂದು point, ಕ್ರಮವಾಗಿ ಜೋಡಿಸಿದ್ದು; plt.show() ಅದನ್ನು ತೋರಿಸುತ್ತೆ.",
+   "x ಮತ್ತು y ಒಂದೇ length ಇರಬೇಕು; ಯಾವಾಗಲೂ ನಿಜವಾದ x values ಕೊಡಿ, ಇಲ್ಲದಿದ್ದರೆ Matplotlib points ಗೆ 0, 1, 2 ... number ಕೊಡುತ್ತೆ.",
+   "marker=\"o\", color=\"green\" ಮತ್ತು linestyle=\"--\" look ಬದಲಿಸುತ್ತವೆ; plt.xlabel(), plt.ylabel() ಮತ್ತು plt.title() axes ಮತ್ತು chart ಗೆ ಹೆಸರು ಕೊಡುತ್ತವೆ.",
+   "ಹಲವು plt.plot() calls ಒಂದು chart ಮೇಲೆ ಹಲವು lines ಬರೆಯುತ್ತವೆ; label= ಮತ್ತು plt.legend() ಯಾವುದು ಯಾವುದು ಎಂದು ಹೇಳುತ್ತವೆ."
+  ]
+ },
+ "next": {
+  "en": {
+   "label": "Next: Lesson 5.2",
+   "title": "Histograms, scatter and box plots",
+   "desc": "Practise this lesson with instant feedback, in your language."
+  },
+  "hi": {
+   "label": "आगे: Lesson 5.2",
+   "title": "Histogram, scatter और box plots",
+   "desc": "इस lesson की practice कीजिए, तुरंत feedback के साथ, अपनी भाषा में।"
+  },
+  "kn": {
+   "label": "ಮುಂದೆ: Lesson 5.2",
+   "title": "Histogram, scatter ಮತ್ತು box plots",
+   "desc": "ಈ lesson ಅನ್ನು ತಕ್ಷಣದ feedback ಜೊತೆ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ practice ಮಾಡಿ."
+  }
+ }
+}
