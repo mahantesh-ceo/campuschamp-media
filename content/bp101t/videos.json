@@ -504,5 +504,33 @@
         }
       }
     }
+  ],
+  "3-3": [
+    {
+      "episode": 1,
+      "placement": "top",
+      "title": {
+        "en": "Operations on lists and dictionaries",
+        "hi": "Lists और dictionaries पर operations",
+        "kn": "Lists ಮತ್ತು dictionaries ಮೇಲೆ operations"
+      },
+      "sources": {
+        "kn": {
+          "mp4": "media/bp101t/3-3/kn/ep1.mp4",
+          "poster": "media/bp101t/3-3/kn/ep1.jpg",
+          "seconds": 235
+        },
+        "hi": {
+          "mp4": "media/bp101t/3-3/hi/ep1.mp4",
+          "poster": "media/bp101t/3-3/hi/ep1.jpg",
+          "seconds": 235
+        },
+        "en": {
+          "mp4": "media/bp101t/3-3/en/ep1.mp4",
+          "poster": "media/bp101t/3-3/en/ep1.jpg",
+          "seconds": 234
+        }
+      }
+    }
   ]
 }
