@@ -280,5 +280,117 @@
         }
       }
     }
+  ],
+  "2-1": [
+    {
+      "episode": 1,
+      "placement": "top",
+      "title": {
+        "en": "if, if-else and if-elif-else",
+        "hi": "if, if-else और if-elif-else",
+        "kn": "if, if-else ಮತ್ತು if-elif-else"
+      },
+      "sources": {
+        "kn": {
+          "mp4": "media/bp101t/2-1/kn/ep1.mp4",
+          "poster": "media/bp101t/2-1/kn/ep1.jpg",
+          "seconds": 239
+        },
+        "hi": {
+          "mp4": "media/bp101t/2-1/hi/ep1.mp4",
+          "poster": "media/bp101t/2-1/hi/ep1.jpg",
+          "seconds": 236
+        },
+        "en": {
+          "mp4": "media/bp101t/2-1/en/ep1.mp4",
+          "poster": "media/bp101t/2-1/en/ep1.jpg",
+          "seconds": 235
+        }
+      }
+    }
+  ],
+  "2-2": [
+    {
+      "episode": 1,
+      "placement": "top",
+      "title": {
+        "en": "Nested conditions",
+        "hi": "Nested conditions",
+        "kn": "Nested conditions"
+      },
+      "sources": {
+        "kn": {
+          "mp4": "media/bp101t/2-2/kn/ep1.mp4",
+          "poster": "media/bp101t/2-2/kn/ep1.jpg",
+          "seconds": 254
+        },
+        "hi": {
+          "mp4": "media/bp101t/2-2/hi/ep1.mp4",
+          "poster": "media/bp101t/2-2/hi/ep1.jpg",
+          "seconds": 240
+        },
+        "en": {
+          "mp4": "media/bp101t/2-2/en/ep1.mp4",
+          "poster": "media/bp101t/2-2/en/ep1.jpg",
+          "seconds": 251
+        }
+      }
+    }
+  ],
+  "2-3": [
+    {
+      "episode": 1,
+      "placement": "top",
+      "title": {
+        "en": "for loops",
+        "hi": "for loops",
+        "kn": "for loops"
+      },
+      "sources": {
+        "kn": {
+          "mp4": "media/bp101t/2-3/kn/ep1.mp4",
+          "poster": "media/bp101t/2-3/kn/ep1.jpg",
+          "seconds": 227
+        },
+        "hi": {
+          "mp4": "media/bp101t/2-3/hi/ep1.mp4",
+          "poster": "media/bp101t/2-3/hi/ep1.jpg",
+          "seconds": 228
+        },
+        "en": {
+          "mp4": "media/bp101t/2-3/en/ep1.mp4",
+          "poster": "media/bp101t/2-3/en/ep1.jpg",
+          "seconds": 232
+        }
+      }
+    }
+  ],
+  "2-4": [
+    {
+      "episode": 1,
+      "placement": "top",
+      "title": {
+        "en": "while loops, break and continue",
+        "hi": "while loops, break और continue",
+        "kn": "while loops, break ಮತ್ತು continue"
+      },
+      "sources": {
+        "kn": {
+          "mp4": "media/bp101t/2-4/kn/ep1.mp4",
+          "poster": "media/bp101t/2-4/kn/ep1.jpg",
+          "seconds": 236
+        },
+        "hi": {
+          "mp4": "media/bp101t/2-4/hi/ep1.mp4",
+          "poster": "media/bp101t/2-4/hi/ep1.jpg",
+          "seconds": 239
+        },
+        "en": {
+          "mp4": "media/bp101t/2-4/en/ep1.mp4",
+          "poster": "media/bp101t/2-4/en/ep1.jpg",
+          "seconds": 237
+        }
+      }
+    }
   ]
 }
