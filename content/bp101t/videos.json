@@ -728,5 +728,33 @@
         }
       }
     }
+  ],
+  "5-4": [
+    {
+      "episode": 1,
+      "placement": "top",
+      "title": {
+        "en": "Concentration–time curves",
+        "hi": "Concentration–time curves",
+        "kn": "Concentration–time curves"
+      },
+      "sources": {
+        "kn": {
+          "mp4": "media/bp101t/5-4/kn/ep1.mp4",
+          "poster": "media/bp101t/5-4/kn/ep1.jpg",
+          "seconds": 308
+        },
+        "hi": {
+          "mp4": "media/bp101t/5-4/hi/ep1.mp4",
+          "poster": "media/bp101t/5-4/hi/ep1.jpg",
+          "seconds": 309
+        },
+        "en": {
+          "mp4": "media/bp101t/5-4/en/ep1.mp4",
+          "poster": "media/bp101t/5-4/en/ep1.jpg",
+          "seconds": 310
+        }
+      }
+    }
   ]
 }
