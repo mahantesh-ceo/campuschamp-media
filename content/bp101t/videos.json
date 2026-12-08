@@ -4198,5 +4198,159 @@
         }
       }
     }
+  ],
+  "5-7": [
+    {
+      "episode": 1,
+      "placement": "top",
+      "title": {
+        "en": "Interpreting plots scientifically",
+        "hi": "Plots को वैज्ञानिक तरीके से पढ़ना",
+        "kn": "Plots ಅನ್ನು ವೈಜ್ಞಾನಿಕವಾಗಿ ಓದುವುದು"
+      },
+      "sources": {
+        "kn": {
+          "mp4": "media/bp101t/5-7/kn/ep1.mp4",
+          "poster": "media/bp101t/5-7/kn/ep1.jpg",
+          "seconds": 364,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              24,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              63,
+              "ಮೊದಲು axes ಓದಿ"
+            ],
+            [
+              82,
+              "Correlation ಕಾರಣವಲ್ಲ"
+            ],
+            [
+              99,
+              "Relative ಮತ್ತು absolute: \"50% ಕಡಿಮೆ\" ಅರ್ಥವೇನು"
+            ],
+            [
+              116,
+              "Walkthrough"
+            ],
+            [
+              257,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              281,
+              "Quick check"
+            ],
+            [
+              312,
+              "Recap"
+            ],
+            [
+              358,
+              "Practice"
+            ]
+          ]
+        },
+        "hi": {
+          "mp4": "media/bp101t/5-7/hi/ep1.mp4",
+          "poster": "media/bp101t/5-7/hi/ep1.jpg",
+          "seconds": 352,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              24,
+              "मुख्य बात"
+            ],
+            [
+              63,
+              "पहले axes पढ़िए"
+            ],
+            [
+              80,
+              "Correlation कारण नहीं है"
+            ],
+            [
+              98,
+              "Relative और absolute: \"50% कम\" का मतलब"
+            ],
+            [
+              114,
+              "Walkthrough"
+            ],
+            [
+              246,
+              "आम errors"
+            ],
+            [
+              269,
+              "Quick check"
+            ],
+            [
+              298,
+              "Recap"
+            ],
+            [
+              346,
+              "Practice"
+            ]
+          ]
+        },
+        "en": {
+          "mp4": "media/bp101t/5-7/en/ep1.mp4",
+          "poster": "media/bp101t/5-7/en/ep1.jpg",
+          "seconds": 353,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              24,
+              "Same data, two stories"
+            ],
+            [
+              62,
+              "Read the axes first"
+            ],
+            [
+              81,
+              "Correlation is not causation"
+            ],
+            [
+              98,
+              "Relative and absolute: what \"50% fewer\" means"
+            ],
+            [
+              116,
+              "Walkthrough"
+            ],
+            [
+              251,
+              "Common errors"
+            ],
+            [
+              273,
+              "Quick check"
+            ],
+            [
+              303,
+              "Recap"
+            ],
+            [
+              346,
+              "Practise"
+            ]
+          ]
+        }
+      }
+    }
   ]
 }
