@@ -1,0 +1,1655 @@
+[
+ {
+  "bite": "c1",
+  "episode": 1,
+  "title": "What is a program?",
+  "idea": "A program is a list of clear instructions, written in order, that a computer follows exactly: a prescription written for a computer.",
+  "check": "MCQ: \"A program is most like which of these?\" Answer: a prescription, clear instructions written in order and followed exactly.",
+  "covers": "learn 1 (program); explanation \"What is a program?\"; glossary Program; exam short Q1 (program, \"to perform a task\"); groundwork for bug = wrong result (chalk 10 tablets).",
+  "setting": "Campus Pharmacy, at the college gate. Meera's first day, a college holiday. Morning.",
+  "words": 330,
+  "seconds": 196,
+  "beats": [
+   {
+    "id": "c1-01",
+    "speaker": "narrator",
+    "say": "This is Meera. First year of B.Pharm. Today is a college holiday, and her first day at Campus Pharmacy.",
+    "screen": "Early morning, soft gold light. A college gate with an iron arch; beside it, a big old neem tree whose shade falls over a small pharmacy right at the gate. A few ripe yellow neem fruits lie on the pharmacy's two stone steps. The rolling shutter rattles up to reveal the sign: CAMPUS PHARMACY, with a green cross. Goli, the ginger cat, stretches on the step and bats a neem fruit. Meera stands outside in her white apron, mustard dupatta and single plait, lanyard reading MEERA · B.PHARM TRAINEE, holding a green notebook to her chest. She takes one deep breath and pushes the glass door; the brass bell rings.",
+    "part": "Cold open",
+    "start": 0.0,
+    "seconds": 11.0
+   },
+   {
+    "id": "c1-02",
+    "speaker": "narrator",
+    "say": "That's Leela ma'am, the pharmacist who runs this place. And that's Raj, who trusts his paper register more than any machine.",
+    "screen": "Inside: wooden cabinets with glass fronts, neat rows of strips and bottles (generic packs, no brands). Leela at the counter, silver hair in a bun with a pencil through it, reading glasses on a beaded chain, steel tumbler of tea. Slow pan right to Raj at the billing desk beside an old cream-grey computer with a strip of tape on the monitor: DO NOT SWITCH OFF. His thick paper register has a hand-lettered card taped to the cover: NO ERRORS SINCE 1998. He taps it proudly at the camera.",
+    "part": "Cold open",
+    "start": 11.0,
+    "seconds": 11.5
+   },
+   {
+    "id": "c1-03",
+    "speaker": "narrator",
+    "say": "",
+    "screen": "Title card over the shop interior, calm fade: LINE BY LINE · Chapter 1.1 · Episode 1 · What is a program?  Soft single chime. No narration.",
+    "part": "Title",
+    "start": 22.5,
+    "seconds": 3.5
+   },
+   {
+    "id": "c1-04",
+    "speaker": "leela",
+    "say": "Your first job, Meera. Write the label for this patient.",
+    "screen": "Leela slides a prescription across the counter, and a blank white medicine label beside it. A kind elderly woman in a green saree waits at the counter.",
+    "part": "Problem",
+    "start": 26.0,
+    "seconds": 6.0
+   },
+   {
+    "id": "c1-05",
+    "speaker": "narrator",
+    "say": "Meera writes fast. Paracetamol. Take tablet. Done.",
+    "screen": "Close on the label as Meera's pen writes, quick and confident: \"Paracetamol. Take tablet.\" She sticks it on the strip and hands it over with a proud little smile.",
+    "part": "Problem",
+    "start": 32.0,
+    "seconds": 4.5
+   },
+   {
+    "id": "c1-06",
+    "speaker": "narrator",
+    "say": "Then the patient reads it. How many tablets? How often? Before food, or after?",
+    "screen": "The woman holds the strip close, squinting. Three soft thought bubbles pop up over her head, one by one: a tablet with \"?\", a clock with \"?\", a plate with \"?\". Meera's smile fades.",
+    "part": "Problem",
+    "start": 36.5,
+    "seconds": 8.0
+   },
+   {
+    "id": "c1-07",
+    "speaker": "leela",
+    "say": "Never make them guess. Read me the prescription. Slowly.",
+    "screen": "Leela lifts her reading glasses onto her nose (the series cue for 'this matters'). She turns the prescription towards Meera and taps it once.",
+    "part": "Problem",
+    "start": 44.5,
+    "seconds": 5.9
+   },
+   {
+    "id": "c1-08",
+    "speaker": "meera",
+    "say": "Paracetamol, five hundred milligrams. Take one tablet. Three times a day, after food.",
+    "screen": "The prescription fills the screen, illustrated in warm paper tones. Three handwritten lines: 1. Paracetamol 500 mg  2. Take 1 tablet  3. Three times a day, after food. Each line glows amber under Meera's fingertip as she reads it, top to bottom.",
+    "part": "Picture",
+    "start": 50.4,
+    "seconds": 7.5
+   },
+   {
+    "id": "c1-09",
+    "speaker": "narrator",
+    "say": "Look at what a prescription really is. Every line is a clear instruction. The lines come in order. And the patient follows them exactly.",
+    "screen": "Three small tags pin themselves to the prescription as each idea is spoken: \"clear\", then \"in order\", then \"followed exactly\". They stay on screen.",
+    "part": "Picture",
+    "start": 57.9,
+    "seconds": 13.4
+   },
+   {
+    "id": "c1-10",
+    "speaker": "narrator",
+    "say": "Meera writes the label again. Now nobody has to guess.",
+    "screen": "Meera rewrites the label in clear lines: Paracetamol 500 mg / Take 1 tablet / 3 times a day, after food. The woman reads it, nods, smiles; the question-mark bubbles pop like soap bubbles. She leaves; the bell rings. Leela gives Meera a small nod, glasses still on.",
+    "part": "Picture",
+    "start": 71.3,
+    "seconds": 6.0
+   },
+   {
+    "id": "c1-11",
+    "speaker": "leela",
+    "say": "She could ask you. That machine can't.",
+    "screen": "Leela nods towards the old billing computer. Raj pats his register card protectively.",
+    "part": "Problem",
+    "start": 77.3,
+    "seconds": 4.5
+   },
+   {
+    "id": "c1-12",
+    "speaker": "narrator",
+    "say": "A computer is very fast, and it never gets tired. But it cannot ask, and it cannot guess. It does exactly what it is told.",
+    "screen": "Leela picks up her small chalk slate from the counter and sketches a friendly box-shaped computer with two dot eyes. Chalk tags appear around it as each quality is spoken: \"very fast\", \"never tired\", \"can't guess\".",
+    "part": "Picture",
+    "start": 81.8,
+    "seconds": 13.5
+   },
+   {
+    "id": "c1-13",
+    "speaker": "narrator",
+    "say": "Tell it: make a label. And it's stuck. Which drug? What strength? How often?",
+    "screen": "On the slate, a chalk speech bubble says \"Make a label.\" The chalk computer's eyes go wide; a big chalk \"?\" appears above it and wobbles.",
+    "part": "Picture",
+    "start": 95.3,
+    "seconds": 8.0
+   },
+   {
+    "id": "c1-14",
+    "speaker": "narrator",
+    "say": "But give it clear steps, in order, and it follows them perfectly, every single time.",
+    "screen": "Leela chalks four short steps, each one ticking as the chalk computer carries it out, top to bottom: Write the drug name / Write the strength / Work out the daily dose / Print the label. After the last tick, a tiny chalk label slides out of the chalk computer. Meera grins.",
+    "part": "Picture",
+    "start": 103.3,
+    "seconds": 8.9
+   },
+   {
+    "id": "c1-15",
+    "speaker": "narrator",
+    "say": "A list of clear instructions, written in order, that a computer follows exactly to do a task. That has a name. It's called a program.",
+    "screen": "The four chalk steps lift off the slate and gather into one glowing card. Meera writes in her green notebook; her handwriting appears on screen as a notebook card: PROGRAM — a list of clear instructions, in order, that a computer follows exactly.",
+    "part": "Name",
+    "start": 112.2,
+    "seconds": 14.1
+   },
+   {
+    "id": "c1-16",
+    "speaker": "narrator",
+    "say": "So a program is like a prescription. A prescription is written for a patient. A program is written for a computer.",
+    "screen": "Split screen, two matching cards: left, the prescription with an arrow to a patient icon; right, the program card with an arrow to the computer icon. A gentle '=' sign glows between the two cards.",
+    "part": "Name",
+    "start": 126.3,
+    "seconds": 11.5
+   },
+   {
+    "id": "c1-17",
+    "speaker": "narrator",
+    "say": "And exactly means exactly. Write a wrong number by mistake, and the computer won't stop you. It will happily print it.",
+    "screen": "On the slate, step 2 smudges: the chalk '1 tablet' becomes '10 tablets'. The chalk computer cheerfully prints a label reading \"Take 10 tablets\" in plain chalk, no colour, no warning. Remember this beat: it returns in Episode 6 as 'a bug that gives a wrong answer'.",
+    "part": "Picture",
+    "start": 137.8,
+    "seconds": 11.5
+   },
+   {
+    "id": "c1-18",
+    "speaker": "meera",
+    "say": "Ten?!",
+    "screen": "Meera gasps. Leela winces (the only alarm in the shot) and wipes the 10 off with her thumb; it goes back to '1 tablet'. Raj taps his NO ERRORS card, smug.",
+    "part": "Picture",
+    "start": 149.3,
+    "seconds": 1.5
+   },
+   {
+    "id": "c1-19",
+    "speaker": "leela",
+    "say": "Same as at this counter. Small details matter.",
+    "screen": "Leela puts the slate down and lowers her glasses back onto their chain.",
+    "part": "Payoff",
+    "start": 150.8,
+    "seconds": 5.0
+   },
+   {
+    "id": "c1-20",
+    "speaker": "narrator",
+    "say": "Look around. The billing screen. The glucometer on the shelf. The phone in your hand. Each one is running a program that someone wrote.",
+    "screen": "The camera drifts across the shop. A tiny glowing list of steps appears inside each object as it is named: the billing computer, a glucometer on the shelf (keep this glucometer design; it returns in Episode 3), Meera's phone. The lists twinkle in sync.",
+    "part": "Payoff",
+    "start": 155.8,
+    "seconds": 13.4
+   },
+   {
+    "id": "c1-21",
+    "speaker": "narrator",
+    "say": "Meera can't wait. She types her first instruction straight into the computer.",
+    "screen": "Meera pulls the billing keyboard towards her, opens a blank window and types in plain English: Write the drug name. She presses Enter, eager.",
+    "part": "Hook",
+    "start": 169.2,
+    "seconds": 7.0
+   },
+   {
+    "id": "c1-22",
+    "speaker": "meera",
+    "say": "It's... ignoring me.",
+    "screen": "Nothing happens. The cursor just blinks. Close on Meera's face. Behind her, Raj tries not to laugh.",
+    "part": "Hook",
+    "start": 176.2,
+    "seconds": 2.5
+   },
+   {
+    "id": "c1-23",
+    "speaker": "leela",
+    "say": "It isn't ignoring you. It just doesn't read English. I learned that two summers ago, doing our stock sheet.",
+    "screen": "Leela, amused, sips her tea and nods at a dog-eared printout pinned by the computer, titled STOCK SHEET.",
+    "part": "Hook",
+    "start": 178.7,
+    "seconds": 10.5
+   },
+   {
+    "id": "c1-24",
+    "speaker": "narrator",
+    "say": "So how do we talk to it?",
+    "screen": "Slow push-in on the blinking cursor. Soft fade to the end card: Next · What is a programming language?",
+    "part": "Hook",
+    "start": 189.2,
+    "seconds": 6.5
+   }
+  ]
+ },
+ {
+  "bite": "c2",
+  "episode": 2,
+  "title": "What is a programming language?",
+  "idea": "Computers do not understand English; a programming language is a strict language that both humans and computers can understand, and we write our instructions in it.",
+  "check": "MCQ: \"Why do we write programs in a programming language and not in plain English?\" Answer: computers do not understand English.",
+  "covers": "learn 1 (programming language); explanation \"What is a programming language?\" (incl. C, Java, JavaScript, Python); glossary Code, Programming language; exam short Q1 (\"formal language\"); feature 3 groundwork (the ladder); plants Raj for the interpreter in c4.",
+  "setting": "Campus Pharmacy, later the same morning.",
+  "words": 318,
+  "seconds": 185,
+  "beats": [
+   {
+    "id": "c2-01",
+    "speaker": "narrator",
+    "say": "Meera typed plain English into the computer, and it just blinked back at her.",
+    "screen": "Open on the blinking cursor from the end of Episode 1, with \"Write the drug name\" still typed above it. Meera's chin rests on her hand.",
+    "part": "Pickup",
+    "start": 0.0,
+    "seconds": 8.0
+   },
+   {
+    "id": "c2-02",
+    "speaker": "narrator",
+    "say": "Then the bell rings. A customer walks in, smiling. She speaks quickly, kindly, and in a language Meera doesn't know.",
+    "screen": "Brass bell rings. An older woman in a cotton saree, cloth bag on her arm, comes to the counter holding an empty ORS sachet (oral rehydration salts). Her speech bubble fills with flowing script in another Indian language (use real Tamil script; the language is never named). Meera leans in, eager but lost.",
+    "part": "Problem",
+    "start": 8.0,
+    "seconds": 11.0
+   },
+   {
+    "id": "c2-03",
+    "speaker": "meera",
+    "say": "Sorry, ma'am. English? Hindi?",
+    "screen": "Meera tries, with her hands. The woman shakes her head gently and holds up the empty sachet again. Her next bubble is the same unfamiliar script.",
+    "part": "Problem",
+    "start": 19.0,
+    "seconds": 3.0
+   },
+   {
+    "id": "c2-04",
+    "speaker": "narrator",
+    "say": "Raj speaks her language, and Meera's. He stands in the middle, and passes each sentence across, one at a time.",
+    "screen": "Raj steps out from behind his register and greets the woman. Her speech bubbles float to Raj one at a time; each comes out of him on the other side in English for Meera: \"Some more of these, please.\" then \"For my grandson.\" No bridge, no glow: just Raj, a person in the middle, one sentence at a time. Meera fetches a few ORS sachets. The woman beams and leaves.",
+    "part": "Picture",
+    "start": 22.0,
+    "seconds": 11.4
+   },
+   {
+    "id": "c2-05",
+    "speaker": "leela",
+    "say": "Raj knows both languages. Hold on to that picture. Now, what does the computer speak?",
+    "screen": "Leela points her pencil from Raj to the old computer. Raj straightens his collar, pleased. (This scene is only planted here; it becomes the interpreter in Episode 4.)",
+    "part": "Picture",
+    "start": 33.4,
+    "seconds": 8.5
+   },
+   {
+    "id": "c2-06",
+    "speaker": "narrator",
+    "say": "Deep inside, a computer doesn't understand English, or Hindi, or any language we speak. It works with tiny switches, turned off and on.",
+    "screen": "The camera dives through the computer's casing into a calm, glowing grid of tiny switches, each a small light turning off and on in ripples.",
+    "part": "Picture",
+    "start": 41.9,
+    "seconds": 12.5
+   },
+   {
+    "id": "c2-07",
+    "speaker": "narrator",
+    "say": "Off is written as zero. On is written as one.",
+    "screen": "Dark switches get a small \"0\" label; lit switches get a \"1\" label.",
+    "part": "Picture",
+    "start": 54.4,
+    "seconds": 6.0
+   },
+   {
+    "id": "c2-08",
+    "speaker": "narrator",
+    "say": "Even one short line of a label becomes all this. Now imagine giving every instruction this way.",
+    "screen": "Above the grid, the text \"Drug: Paracetamol\" appears, then each letter flips into its eight-digit code, scrolling left to right: 01000100 01110010 01110101 01100111 00111010 00100000 01010000 01100001 01110010 01100001 01100011 01100101 01110100 01100001 01101101 01101111 01101100 (exact ASCII; do not alter). The digits keep multiplying until they fill the screen like a wall.",
+    "part": "Picture",
+    "start": 60.4,
+    "seconds": 9.7
+   },
+   {
+    "id": "c2-09",
+    "speaker": "meera",
+    "say": "No. Absolutely not.",
+    "screen": "Back in the shop. Meera, wide-eyed, slowly closes her notebook. Goli, on the step outside, yawns.",
+    "part": "Picture",
+    "start": 70.1,
+    "seconds": 2.7
+   },
+   {
+    "id": "c2-10",
+    "speaker": "narrator",
+    "say": "But look at this prescription. The doctor didn't write a paragraph. She wrote a strict shorthand, and every pharmacist reads it the same way.",
+    "screen": "Leela slides another prescription over and taps one line: Tab. Cetirizine 10 mg, followed by three empty slots. Icons come FIRST: a sun (morning), a midday sun (afternoon) and a moon (night) fade in over the three slots, one by one. Only then do the doctor's handwritten digits write in quietly under them: 0-0-1. No glow on the digits; keep them small, in ink, on the paper prescription only. (The digits never appear near the code line, the ladder or any binary/switch shot.)",
+    "part": "Picture",
+    "start": 72.8,
+    "seconds": 13.0
+   },
+   {
+    "id": "c2-11",
+    "speaker": "leela",
+    "say": "Morning, afternoon, night. Only at night. No guessing.",
+    "screen": "Leela's pencil touches each icon as she names it: sun, midday sun, moon. The sun and midday icons dim; a small tick appears under the moon.",
+    "part": "Picture",
+    "start": 85.8,
+    "seconds": 5.0
+   },
+   {
+    "id": "c2-12",
+    "speaker": "narrator",
+    "say": "So people made languages like that, for computers. Strict ones, that we can learn to write, and that a computer can be made to follow.",
+    "screen": "Wide illustrated shot: Meera with an English speech bubble on the left; the computer with its 0 and 1 lights on the right. Between them, a bridge builds itself plank by plank, and every plank is a short line of code-like text.",
+    "part": "Picture",
+    "start": 90.8,
+    "seconds": 13.5
+   },
+   {
+    "id": "c2-13",
+    "speaker": "narrator",
+    "say": "That kind of language is called a programming language.",
+    "screen": "A label rises on the bridge. Notebook card in Meera's handwriting: PROGRAMMING LANGUAGE — a language that both humans and computers understand, used to write programs.",
+    "part": "Name",
+    "start": 104.3,
+    "seconds": 6.1
+   },
+   {
+    "id": "c2-14",
+    "speaker": "narrator",
+    "say": "Here's one line, written in a programming language. Don't worry about the symbols.",
+    "screen": "One line of Python types itself onto the middle of the bridge in a clean dark code card (see code). It stays still; it is not run.",
+    "code": "print(\"Drug: Paracetamol\")",
+    "highlight": 1,
+    "part": "Code",
+    "start": 110.4,
+    "seconds": 7.5
+   },
+   {
+    "id": "c2-15",
+    "speaker": "meera",
+    "say": "It says print... Drug: Paracetamol. Wait. I can read that.",
+    "screen": "Meera leans in, squinting, then her face opens up. Her fingertip moves along the code line; the words glow softly under it.",
+    "code": "print(\"Drug: Paracetamol\")",
+    "highlight": 1,
+    "part": "Payoff",
+    "start": 117.9,
+    "seconds": 6.2
+   },
+   {
+    "id": "c2-16",
+    "speaker": "narrator",
+    "say": "Instructions like this are called code. And like the doctor's shorthand, every bracket and every quote has exactly one meaning. A strict language like this is called a formal language.",
+    "screen": "Notebook card: CODE — the instructions we type in a programming language. A faint grid slides under the code line; the brackets and quotes settle into their slots with tiny 'click' sounds, like tablets into a blister pack, beside a small ghost of the doctor's shorthand drawn as icons only: sun, sun, moon, with a tick under the moon (no digits). Small tag under the line: a formal language — strict rules, no guessing.",
+    "code": "print(\"Drug: Paracetamol\")",
+    "highlight": 1,
+    "part": "Name",
+    "start": 124.1,
+    "seconds": 16.0
+   },
+   {
+    "id": "c2-17",
+    "speaker": "narrator",
+    "say": "And there isn't just one. There's C. Java. JavaScript. Many of them, like the many languages spoken across our country.",
+    "screen": "A wooden pharmacy shelf slides in. Neat boxes appear on it as each is named, each in its own colour: C, Java, JavaScript, then several unlabelled boxes behind them.",
+    "part": "Picture",
+    "start": 140.1,
+    "seconds": 11.0
+   },
+   {
+    "id": "c2-18",
+    "speaker": "narrator",
+    "say": "Some sit closer to the machine, and are harder for people to read. Others sit closer to us.",
+    "screen": "The shelf tilts upright into a tall ladder: the top rung is labelled \"Your words\", the bottom rung \"0 and 1\". The boxes float to their rungs: C a little above the middle, Java and JavaScript higher. Keep this ladder design; it returns in Episode 3.",
+    "part": "Picture",
+    "start": 151.1,
+    "seconds": 10.0
+   },
+   {
+    "id": "c2-19",
+    "speaker": "narrator",
+    "say": "The language of that line sits very close to us. It's the one on your syllabus. Python.",
+    "screen": "A new box glows and rises near the top rung: PYTHON. The code line from the bridge slides onto it. A soft two-note chime. Meera writes PYTHON in her notebook and underlines it twice.",
+    "part": "Payoff",
+    "start": 161.1,
+    "seconds": 9.9
+   },
+   {
+    "id": "c2-20",
+    "speaker": "narrator",
+    "say": "But why Python, out of all of them? Meera's friend Kabir has the same question.",
+    "screen": "Meera's phone buzzes on the counter. A message from KABIR, in capitals: \"WHY PYTHON?? MY COUSIN SAYS JAVA IS BETTER\".",
+    "part": "Hook",
+    "start": 171.0,
+    "seconds": 8.5
+   },
+   {
+    "id": "c2-21",
+    "speaker": "meera",
+    "say": "Ma'am... why Python?",
+    "screen": "Meera turns the phone to Leela. Leela smiles and sets down her tea. Fade to end card: Next · Why Python?",
+    "part": "Hook",
+    "start": 179.5,
+    "seconds": 5.5
+   }
+  ]
+ },
+ {
+  "bite": "c3",
+  "episode": 3,
+  "title": "Why Python?",
+  "idea": "Python, created by Guido van Rossum and first released in 1991, is on the syllabus because it reads almost like English, is free, has ready-made libraries, and is widely used in pharmacy and healthcare.",
+  "check": "MCQ: \"Which of these is a reason Python is in your syllabus?\" Answer: it reads almost like English, and it is free to use.",
+  "covers": "learn 2; explanation \"Why Python?\" (Guido van Rossum, 1991, popular, English-like, free, libraries, pharmacy uses); glossary Library; exam long Q features 1, 3, 4, 5, 6, 8 and applications 1-6.",
+  "setting": "Campus Pharmacy, a quiet hour after lunch.",
+  "words": 359,
+  "seconds": 206,
+  "beats": [
+   {
+    "id": "c3-01",
+    "speaker": "narrator",
+    "say": "Kabir's message is still on Meera's phone. Why Python?",
+    "screen": "Close on the phone: \"WHY PYTHON?? MY COUSIN SAYS JAVA IS BETTER\". Pull back: Raj, reading over Meera's shoulder, taps his NO ERRORS SINCE 1998 card with a raised eyebrow, as if to ask: why a computer at all? (Silent; this is the shop's version of the question.)",
+    "part": "Pickup",
+    "start": 0.0,
+    "seconds": 5.5
+   },
+   {
+    "id": "c3-02",
+    "speaker": "leela",
+    "say": "Every medicine has a label. Let's read Python's.",
+    "screen": "Leela, glasses still hanging on their chain, takes a blank white medicine label from the roll by the printer and presses it onto the counter. It grows to fill the screen.",
+    "part": "Picture",
+    "start": 5.5,
+    "seconds": 5.0
+   },
+   {
+    "id": "c3-03",
+    "speaker": "narrator",
+    "say": "Python was created by Guido van Rossum. It was first released in 1991. Today it's one of the most popular languages in the world.",
+    "screen": "The label fills in like a printed drug label, line by line: PYTHON · A programming language / Created by: Guido van Rossum / First released: 1991.",
+    "part": "Name",
+    "start": 10.5,
+    "seconds": 13.0
+   },
+   {
+    "id": "c3-04",
+    "speaker": "narrator",
+    "say": "And no, it isn't named after the snake. He named it after a comedy show he loved. So why is it on your syllabus?",
+    "screen": "A cartoon snake slithers onto the label and curls up. A small theatre comedy mask floats in and nudges it off, politely. Raj laughs despite himself. Then the label flips over: the back reads WHY PYTHON, with an empty checklist beneath.",
+    "part": "Picture",
+    "start": 23.5,
+    "seconds": 13.1
+   },
+   {
+    "id": "c3-05",
+    "speaker": "narrator",
+    "say": "Reason one. It reads almost like English. To show one drug name, C needs all this.",
+    "screen": "Left code card titled \"In C\": the full C program types itself (valid C; show exactly):\n#include <stdio.h>\n\nint main(void) {\n    printf(\"Drug: Paracetamol\\n\");\n    return 0;\n}\nBelow it, its output: Drug: Paracetamol",
+    "part": "Picture",
+    "start": 36.6,
+    "seconds": 9.0
+   },
+   {
+    "id": "c3-06",
+    "speaker": "narrator",
+    "say": "Python needs one line.",
+    "screen": "Right card titled \"In Python\". Staggered, one thing at a time: (1) the single Python line appears (see code); (2) a beat later its output appears below it; (3) a beat later the first tick lands on the checklist: Reads almost like English.",
+    "code": "print(\"Drug: Paracetamol\")",
+    "highlight": 1,
+    "output": "Drug: Paracetamol",
+    "part": "Code",
+    "start": 45.6,
+    "seconds": 6.6
+   },
+   {
+    "id": "c3-07",
+    "speaker": "meera",
+    "say": "Six lines. Or one.",
+    "screen": "Meera looks from the C card to the Python card and back, eyebrows up. Her finger hovers over the one-line card.",
+    "part": "Payoff",
+    "start": 52.2,
+    "seconds": 3.2
+   },
+   {
+    "id": "c3-08",
+    "speaker": "narrator",
+    "say": "Remember the ladder? Python sits close to us. That's called a high-level language. You think about medicines, not machine parts.",
+    "screen": "The ladder from Episode 2 slides back in, with PYTHON near the top rung. A tag pins beside it: HIGH-LEVEL. Notebook card: HIGH-LEVEL — close to human language; you don't manage the computer's memory or hardware.",
+    "part": "Name",
+    "start": 55.4,
+    "seconds": 11.5
+   },
+   {
+    "id": "c3-09",
+    "speaker": "narrator",
+    "say": "Reason two. It's free. Anyone can download it, use it, share it, and even improve it. That's called open source.",
+    "screen": "A price tag swings onto the Python label: ₹0. Then the label opens like a recipe book; many small hands add and fix pages, then close it neatly. Second tick: Free. Notebook card: OPEN SOURCE — free to use, share and change.",
+    "part": "Name",
+    "start": 66.9,
+    "seconds": 11.1
+   },
+   {
+    "id": "c3-10",
+    "speaker": "narrator",
+    "say": "Reason three. This pharmacy stocks ready-made medicines. Python has ready-made toolkits too, called libraries. Some come with Python, the standard library. Others you add, for calculations, tables and graphs.",
+    "screen": "Leela sweeps her hand along the cabinets; boxes from many different (unbranded, fictional) makers glow in turn. Then a shelf labelled PYTHON slides in. First one box, already on the shelf: COMES WITH PYTHON (standard library). Then three boxes are added one by one as each use is spoken: NumPy (calculations), Pandas (tables of data), Matplotlib (graphs). Third tick: Ready-made libraries. Notebook card: LIBRARY — ready-made code that adds extra abilities to Python.",
+    "part": "Name",
+    "start": 78.0,
+    "seconds": 16.6
+   },
+   {
+    "id": "c3-11",
+    "speaker": "narrator",
+    "say": "Reason four. The same program runs on Windows, macOS and Linux. It's portable, or cross-platform. And millions use it, so help is never far.",
+    "screen": "One machine at a time, one tag each: the pharmacy's old desktop (Windows), a classmate's laptop (macOS), a sleek office machine (Linux). The one-line Python card hops from machine to machine; a single shared output, Drug: Paracetamol, stays on screen beneath them. Then a brief wide shot of tiny figures passing help bubbles. Fourth tick: Runs anywhere. Notebook card: PORTABLE (cross-platform) — the same program runs on different computers.",
+    "part": "Name",
+    "start": 94.6,
+    "seconds": 13.6
+   },
+   {
+    "id": "c3-12",
+    "speaker": "narrator",
+    "say": "One more, for your exam. Remember the glucometer? It keeps its readings and its buttons together. Python can do that with a thing's details and actions. That's object-oriented programming.",
+    "screen": "Yellow EXAM NOTE sticky pinned to the notice board. The glucometer from Episode 1 floats up from its shelf. Beside it, two small cards slide out: DETAILS (readings) and ACTIONS (measure, show average); they tuck back into the glucometer. Sticky text: Object-oriented programming — a thing keeps its details and actions together.",
+    "part": "Name",
+    "start": 108.2,
+    "seconds": 16.1
+   },
+   {
+    "id": "c3-13",
+    "speaker": "leela",
+    "say": "And the reason I care about most. Pharmacy uses it, every single day.",
+    "screen": "Leela lifts her glasses firmly onto her nose and looks straight at Meera. The checklist's last row appears: Used in pharmacy and healthcare.",
+    "part": "Picture",
+    "start": 124.3,
+    "seconds": 7.5
+   },
+   {
+    "id": "c3-14",
+    "speaker": "narrator",
+    "say": "Follow one medicine through its life. Before it exists, it's designed on a computer. Python predicts how molecules behave, and machine learning guesses which might work.",
+    "screen": "A single small molecule glyph (three linked rings, teal) appears in the centre of a calm cream frame; this same glyph travels through every scene that follows. The glyph rotates on a computer screen among other molecules; most fade, ours glows green. Tags, one at a time: Computer-aided drug design · cheminformatics, then Machine learning and AI.",
+    "part": "Picture",
+    "start": 131.8,
+    "seconds": 14.0
+   },
+   {
+    "id": "c3-15",
+    "speaker": "narrator",
+    "say": "Then a clinical trial. Python cleans and sums up every patient's data.",
+    "screen": "The glyph drifts onto a hospital ward; a messy pile of patient record cards straightens itself into a tidy table with the glyph at its head. Tag: Clinical trial data.",
+    "part": "Picture",
+    "start": 145.8,
+    "seconds": 7.0
+   },
+   {
+    "id": "c3-16",
+    "speaker": "narrator",
+    "say": "Inside the body, Python plots its level rising, peaking and falling. The peak is C max. The time to reach it is T max.",
+    "screen": "The glyph rides a smooth concentration–time curve as it draws itself (time across, concentration up). A dot pulses at the peak; label: Cmax. A dashed line drops from the peak to the time axis; label: Tmax. Tag: Pharmacokinetics.",
+    "part": "Name",
+    "start": 152.8,
+    "seconds": 13.0
+   },
+   {
+    "id": "c3-17",
+    "speaker": "narrator",
+    "say": "Once it's sold, side-effect reports arrive. Python helps spot a safety signal early.",
+    "screen": "Small report cards, each stamped with the glyph, stack up; a cluster of them lights up with a bright white outline and links into a pattern (not red: red is only for Python errors). Tag: Pharmacovigilance · ADR reports · safety signal.",
+    "part": "Picture",
+    "start": 165.8,
+    "seconds": 8.0
+   },
+   {
+    "id": "c3-18",
+    "speaker": "narrator",
+    "say": "And at the end, right here at the counter, Python prints its label.",
+    "screen": "Back at Campus Pharmacy: the label printer whirrs and a label slides out; the glyph lands on it and becomes the drug name. Tag: Automation · labels, reports, dose calculations. All five ticks on Python's label glow in sequence; hold on the last.",
+    "part": "Payoff",
+    "start": 173.8,
+    "seconds": 7.6
+   },
+   {
+    "id": "c3-19",
+    "speaker": "leela",
+    "say": "Not just a computer subject. A pharmacy skill.",
+    "screen": "Leela lowers her glasses onto their chain (satisfied). Raj, very slowly, leans over Meera's notebook to read the list.",
+    "part": "Payoff",
+    "start": 181.4,
+    "seconds": 5.0
+   },
+   {
+    "id": "c3-20",
+    "speaker": "narrator",
+    "say": "Meera sends Kabir her answer. He takes a long time to reply.",
+    "screen": "Meera's message to KABIR: \"Reads like English. Free. Libraries. Runs anywhere. Pharmacy uses it.\" Typing dots appear, stop, appear again. Kabir, for once in small letters: \"ok fine\".",
+    "part": "Payoff",
+    "start": 186.4,
+    "seconds": 7.0
+   },
+   {
+    "id": "c3-21",
+    "speaker": "narrator",
+    "say": "One question still bothers Meera. Who reads her Python, and in what order?",
+    "screen": "Meera looks from the old computer to Raj, who is chatting with a customer, and back again. A tiny light bulb flickers above her head, but doesn't quite switch on.",
+    "part": "Hook",
+    "start": 193.4,
+    "seconds": 7.5
+   },
+   {
+    "id": "c3-22",
+    "speaker": "leela",
+    "say": "Watch me during the evening rush. You'll see.",
+    "screen": "Leela hands Meera a steel tumbler of tea. Fade to end card: Next · How does Python run a program?",
+    "part": "Hook",
+    "start": 200.9,
+    "seconds": 5.6
+   }
+  ]
+ },
+ {
+  "bite": "c4",
+  "episode": 4,
+  "title": "How does Python run a program?",
+  "idea": "The interpreter reads your code and runs it one line at a time, from top to bottom, like a pharmacist reading a prescription.",
+  "check": "Fill in the blank: \"The ___ reads your code and runs it one line at a time, from top to bottom.\" Answer: interpreter.",
+  "covers": "learn 3; explanation \"How does Python run a program?\" + Interpreter callout; glossary Interpreter, Run, Output; exam short Q2 (source code, statement by statement, interpreted language); feature 2 (interpreted; bytecode and Python Virtual Machine).",
+  "setting": "Campus Pharmacy, the evening rush.",
+  "words": 372,
+  "seconds": 213,
+  "beats": [
+   {
+    "id": "c4-01",
+    "speaker": "narrator",
+    "say": "Who reads a line of Python, and in what order? Meera is about to find out at the counter.",
+    "screen": "Dusk outside; the neem tree is dark against an orange sky. The shop lights are on. Meera stands at the end of the counter with her notebook, watching.",
+    "part": "Pickup",
+    "start": 0.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c4-02",
+    "speaker": "narrator",
+    "say": "The evening rush arrives. And Meera notices something about how Leela ma'am works.",
+    "screen": "The bell rings again and again. Students from the college gate queue with customers. Leela takes a prescription from the first one and lays it flat.",
+    "part": "Problem",
+    "start": 10.5,
+    "seconds": 7.5
+   },
+   {
+    "id": "c4-03",
+    "speaker": "narrator",
+    "say": "She reads the first line, and acts on it. Then the next line. Then the next. Never two at once. Never out of order.",
+    "screen": "Close on the prescription: 1. Paracetamol 500 mg  2. Take 1 tablet  3. Three times a day, after food. Leela's fingertip rests on line 1 and a soft amber glow appears under it; she takes a Paracetamol box. Her finger moves to line 2 (amber glow moves); she cuts the strip. Line 3; she writes the instruction on the label. The amber glow steps down one line at a time.",
+    "part": "Picture",
+    "start": 18.0,
+    "seconds": 13.4
+   },
+   {
+    "id": "c4-04",
+    "speaker": "leela",
+    "say": "Top to bottom. One line at a time. That's how you never miss anything.",
+    "screen": "Leela hands over the medicine and glances up at Meera.",
+    "part": "Picture",
+    "start": 31.4,
+    "seconds": 8.0
+   },
+   {
+    "id": "c4-05",
+    "speaker": "narrator",
+    "say": "Python runs a program in exactly the same way. Here's a small one, on Meera's phone.",
+    "screen": "Meera's phone, held in frame. The simple code screen: a dark code card showing the program (see code), a Run button below, and an empty Output strip (white, like label paper, perforated top edge). Nothing is highlighted yet.",
+    "code": "print(\"Drug: Paracetamol\")\nprint(\"Strength:\", 500, \"mg\")\nprint(\"Daily dose:\", 500 * 3, \"mg\")",
+    "part": "Code",
+    "start": 39.4,
+    "seconds": 9.0
+   },
+   {
+    "id": "c4-06",
+    "speaker": "narrator",
+    "say": "Meera presses Run. Python reads the first line, and carries it out.",
+    "screen": "Meera taps Run. The same soft amber bar we saw under Leela's finger appears on line 1. The output line types itself onto the Output strip.",
+    "code": "print(\"Drug: Paracetamol\")\nprint(\"Strength:\", 500, \"mg\")\nprint(\"Daily dose:\", 500 * 3, \"mg\")",
+    "highlight": 1,
+    "output": "Drug: Paracetamol",
+    "part": "Code",
+    "start": 48.4,
+    "seconds": 7.0
+   },
+   {
+    "id": "c4-07",
+    "speaker": "narrator",
+    "say": "Then it moves down to the next line.",
+    "screen": "The amber bar slides down to line 2 with a soft 'tick'. The next output line appears below the first.",
+    "code": "print(\"Drug: Paracetamol\")\nprint(\"Strength:\", 500, \"mg\")\nprint(\"Daily dose:\", 500 * 3, \"mg\")",
+    "highlight": 2,
+    "output": "Strength: 500 mg",
+    "part": "Code",
+    "start": 55.4,
+    "seconds": 5.0
+   },
+   {
+    "id": "c4-08",
+    "speaker": "narrator",
+    "say": "And then the last one. One line at a time, from top to bottom.",
+    "screen": "The amber bar slides to line 3. The last output line appears. Split screen for two seconds: Leela's finger glow on the prescription and the amber bar on the code, stepping down in sync.",
+    "code": "print(\"Drug: Paracetamol\")\nprint(\"Strength:\", 500, \"mg\")\nprint(\"Daily dose:\", 500 * 3, \"mg\")",
+    "highlight": 3,
+    "output": "Daily dose: 1500 mg",
+    "part": "Code",
+    "start": 60.4,
+    "seconds": 8.4
+   },
+   {
+    "id": "c4-09",
+    "speaker": "narrator",
+    "say": "The part of Python that does this reading has a name. It's called the interpreter.",
+    "screen": "The amber bar pulses gently. Notebook card: INTERPRETER — the part of Python that reads your code and carries it out, one line at a time.",
+    "part": "Name",
+    "start": 68.8,
+    "seconds": 9.1
+   },
+   {
+    "id": "c4-10",
+    "speaker": "narrator",
+    "say": "Remember Raj, standing in the middle, passing each sentence across, one at a time? The interpreter does that for your code. It takes each line, and gets it carried out, one at a time.",
+    "screen": "Two matched pictures (this is the only meaning of the Raj picture in the series): on the left, Raj between the customer and Meera, sentence bubbles passing through him one at a time. On the right, the amber bar between the code card and the computer's switch grid; as each line passes through, a ripple of 0 and 1 lights flickers in the grid.",
+    "part": "Picture",
+    "start": 77.9,
+    "seconds": 18.0
+   },
+   {
+    "id": "c4-11",
+    "speaker": "narrator",
+    "say": "Because Python runs this way, it's called an interpreted language.",
+    "screen": "Meera adds a line under her INTERPRETER card: Python = an interpreted language.",
+    "part": "Name",
+    "start": 95.9,
+    "seconds": 6.0
+   },
+   {
+    "id": "c4-12",
+    "speaker": "narrator",
+    "say": "Running a program is also called executing it. And whatever it shows on the screen is called the output.",
+    "screen": "The Run button glows; a tag appears beside it: RUN = EXECUTE. The Output strip glows; its title reads OUTPUT. Notebook cards: RUN — make the computer carry out your program (also called execute). OUTPUT — whatever your program shows on the screen.",
+    "part": "Name",
+    "start": 101.9,
+    "seconds": 10.5
+   },
+   {
+    "id": "c4-13",
+    "speaker": "narrator",
+    "say": "Now Meera tries something. She cuts the last line, pastes it at the top, and presses Run again.",
+    "screen": "Meera selects line 3, taps Cut, puts the cursor at the very start of line 1 and taps Paste (ordinary phone text editing; no line dragging). The lines now read as in the code. Output strip clears. Run. The amber bar starts at the new line 1; the daily dose prints first.",
+    "code": "print(\"Daily dose:\", 500 * 3, \"mg\")\nprint(\"Drug: Paracetamol\")\nprint(\"Strength:\", 500, \"mg\")",
+    "highlight": 1,
+    "output": "Daily dose: 1500 mg",
+    "part": "Code",
+    "start": 112.4,
+    "seconds": 10.0
+   },
+   {
+    "id": "c4-14",
+    "speaker": "narrator",
+    "say": "This time, the daily dose comes out first.",
+    "screen": "Amber bar to line 2; the drug name prints.",
+    "code": "print(\"Daily dose:\", 500 * 3, \"mg\")\nprint(\"Drug: Paracetamol\")\nprint(\"Strength:\", 500, \"mg\")",
+    "highlight": 2,
+    "output": "Drug: Paracetamol",
+    "part": "Code",
+    "start": 122.4,
+    "seconds": 5.0
+   },
+   {
+    "id": "c4-15",
+    "speaker": "narrator",
+    "say": "Python doesn't rearrange anything. It follows your lines in the order you wrote them.",
+    "screen": "Amber bar to line 3; the strength prints. The Output strip now reads in the new order; a soft amber outline links each output line to the code line that made it.",
+    "code": "print(\"Daily dose:\", 500 * 3, \"mg\")\nprint(\"Drug: Paracetamol\")\nprint(\"Strength:\", 500, \"mg\")",
+    "highlight": 3,
+    "output": "Strength: 500 mg",
+    "part": "Code",
+    "start": 127.4,
+    "seconds": 8.4
+   },
+   {
+    "id": "c4-16",
+    "speaker": "leela",
+    "say": "Same as a label. Write it out of order, and it reads out of order.",
+    "screen": "Leela leans over, cuts and pastes the line back to the bottom on Meera's phone, and hands it back.",
+    "part": "Payoff",
+    "start": 135.8,
+    "seconds": 8.5
+   },
+   {
+    "id": "c4-17",
+    "speaker": "narrator",
+    "say": "One detail for your exam. The code you write is called source code.",
+    "screen": "Yellow EXAM NOTE sticky pinned to the notice board. The code card gets a small tag: SOURCE CODE.",
+    "part": "Name",
+    "start": 144.3,
+    "seconds": 7.5
+   },
+   {
+    "id": "c4-18",
+    "speaker": "meera",
+    "say": "Wait, so does it read the whole thing first?",
+    "screen": "Meera looks up from the sticky, frowning a little.",
+    "part": "Name",
+    "start": 151.8,
+    "seconds": 5.5
+   },
+   {
+    "id": "c4-19",
+    "speaker": "leela",
+    "say": "It checks the whole thing first. Then it runs it, one line at a time.",
+    "screen": "Leela runs her finger down a whole prescription once, quickly, without acting (checking). Then she goes back to the top and acts line by line, the amber glow under her finger.",
+    "part": "Name",
+    "start": 157.3,
+    "seconds": 8.7
+   },
+   {
+    "id": "c4-20",
+    "speaker": "narrator",
+    "say": "Inside, Python packs your program into a compact form called bytecode. A part called the Python Virtual Machine carries it out, one statement at a time. A statement is just one instruction.",
+    "screen": "The code card folds itself into a small, dense card of tiny symbols (labelled BYTECODE), which slides into a small, friendly engine (labelled PYTHON VIRTUAL MACHINE). Inside the engine, the same amber bar steps through it, one statement at a time. Sticky text: Source code → checked → bytecode → Python Virtual Machine. Statement = one instruction.",
+    "part": "Name",
+    "start": 166.0,
+    "seconds": 17.4
+   },
+   {
+    "id": "c4-21",
+    "speaker": "narrator",
+    "say": "For your everyday picture, remember this. The interpreter reads your code, and runs it one line at a time, from top to bottom.",
+    "screen": "Back to the shop. Meera picks up a waiting prescription and reads it, fingertip moving down; the amber glow appears under her finger too. She looks up, delighted.",
+    "part": "Payoff",
+    "start": 183.4,
+    "seconds": 12.5
+   },
+   {
+    "id": "c4-22",
+    "speaker": "narrator",
+    "say": "Meera smiles. She's been reading like an interpreter all along.",
+    "screen": "Meera's notebook page: INTERPRETER, with a tiny doodle of the amber bar and an arrow pointing down.",
+    "part": "Payoff",
+    "start": 195.9,
+    "seconds": 6.4
+   },
+   {
+    "id": "c4-23",
+    "speaker": "leela",
+    "say": "Tomorrow, a longer program. You'll watch every line run. And one line, Python won't even look at.",
+    "screen": "Leela taps a five-line program on her own phone, then pockets it before Meera can see. Shutter coming down; Goli trots off under the neem. End card: Next · Watch it run.",
+    "part": "Hook",
+    "start": 202.3,
+    "seconds": 10.4
+   }
+  ]
+ },
+ {
+  "bite": "w1",
+  "episode": 5,
+  "title": "Watch it run",
+  "idea": "Watching a real program run: Python carries out the lines in order, top to bottom, so the output comes out in the order the lines are written (with #, print, strings, commas and * explained on the way).",
+  "check": "Parsons: put the four print lines in order so the label shows the welcome, then the drug, the strength and the daily dose.",
+  "covers": "walkthrough (all steps, keyTerms Comment, print(), String, *); glossary print(), String, Comment; exam feature 7 (dynamically typed); quiz 4 and 5; daily dose = strength x times a day.",
+  "setting": "Campus Pharmacy, a quiet Saturday morning.",
+  "words": 293,
+  "seconds": 165,
+  "beats": [
+   {
+    "id": "w1-01",
+    "speaker": "narrator",
+    "say": "Leela ma'am promised a longer program. Here it is, on Meera's phone.",
+    "screen": "Saturday morning, quiet shop, sunlight through the neem leaves onto the counter. Meera's phone, held in frame. File name at the top of the code card: first_program.py. The program appears, dimmed (see code). Empty Output strip; Run button.",
+    "code": "# My first Python program\nprint(\"Welcome to Campus Champ!\")\nprint(\"Drug: Paracetamol\")\nprint(\"Strength:\", 500, \"mg\")\nprint(\"Daily dose:\", 500 * 3, \"mg\")",
+    "part": "Pickup",
+    "start": 0.0,
+    "seconds": 7.0
+   },
+   {
+    "id": "w1-02",
+    "speaker": "leela",
+    "say": "Before you print a single label for a patient, you learn to read a program like a prescription. Run it, and watch every line.",
+    "screen": "Leela sets down her tea, lifts her glasses onto her nose and stands beside Meera.",
+    "code": "# My first Python program\nprint(\"Welcome to Campus Champ!\")\nprint(\"Drug: Paracetamol\")\nprint(\"Strength:\", 500, \"mg\")\nprint(\"Daily dose:\", 500 * 3, \"mg\")",
+    "part": "Problem",
+    "start": 7.0,
+    "seconds": 13.0
+   },
+   {
+    "id": "w1-03",
+    "speaker": "narrator",
+    "say": "Meera presses Run. The first line begins with a hash sign. Watch the amber bar. It doesn't even stop.",
+    "screen": "Meera taps Run. The amber bar appears just above line 1 and glides straight past it with NO tick and NO pause (do not let it rest on line 1). The hash sign glows while the bar passes; the line greys slightly. The bar comes to rest just above line 2 and waits there. The Output strip stays empty.",
+    "code": "# My first Python program\nprint(\"Welcome to Campus Champ!\")\nprint(\"Drug: Paracetamol\")\nprint(\"Strength:\", 500, \"mg\")\nprint(\"Daily dose:\", 500 * 3, \"mg\")",
+    "part": "Code",
+    "start": 20.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "w1-04",
+    "speaker": "narrator",
+    "say": "That line is a note for humans, like a pencil note in the margin of a prescription. Python skips it completely. A line like this is called a comment.",
+    "screen": "Inset: a prescription with a small pencil note in its margin, \"check stock\"; Leela's dispensing glow passes straight over it. Notebook card: COMMENT (#) — a note for humans. Python skips it.",
+    "code": "# My first Python program\nprint(\"Welcome to Campus Champ!\")\nprint(\"Drug: Paracetamol\")\nprint(\"Strength:\", 500, \"mg\")\nprint(\"Daily dose:\", 500 * 3, \"mg\")",
+    "part": "Name",
+    "start": 30.5,
+    "seconds": 15.9
+   },
+   {
+    "id": "w1-05",
+    "speaker": "narrator",
+    "say": "Next line. And there it is, on the screen. That's what print does. It shows something on the screen.",
+    "screen": "Amber bar lands on line 2 (the first tick of the run). The output line types itself onto the Output strip. Then the word print on line 2 glows. Notebook card: print() — shows text or numbers on the screen.",
+    "code": "# My first Python program\nprint(\"Welcome to Campus Champ!\")\nprint(\"Drug: Paracetamol\")\nprint(\"Strength:\", 500, \"mg\")\nprint(\"Daily dose:\", 500 * 3, \"mg\")",
+    "highlight": 2,
+    "output": "Welcome to Campus Champ!",
+    "part": "Code",
+    "start": 46.4,
+    "seconds": 10.5
+   },
+   {
+    "id": "w1-06",
+    "speaker": "narrator",
+    "say": "The words inside the quotes come out exactly as written. Every letter, every space, even the exclamation mark. Text inside quotes is called a string.",
+    "screen": "The two quote marks on line 2 glow. The text between them lifts out, letter by letter, and lands on the Output strip, matching it exactly; the exclamation mark lands last with a tiny bounce. Notebook card: STRING — text inside quotes, shown exactly as written.",
+    "code": "# My first Python program\nprint(\"Welcome to Campus Champ!\")\nprint(\"Drug: Paracetamol\")\nprint(\"Strength:\", 500, \"mg\")\nprint(\"Daily dose:\", 500 * 3, \"mg\")",
+    "highlight": 2,
+    "part": "Name",
+    "start": 56.9,
+    "seconds": 13.9
+   },
+   {
+    "id": "w1-07",
+    "speaker": "narrator",
+    "say": "Next, the drug name. Notice: every print starts on a new line.",
+    "screen": "Amber bar to line 3. The drug name prints on the next line of the Output strip. A small arrow points to the line break.",
+    "code": "# My first Python program\nprint(\"Welcome to Campus Champ!\")\nprint(\"Drug: Paracetamol\")\nprint(\"Strength:\", 500, \"mg\")\nprint(\"Daily dose:\", 500 * 3, \"mg\")",
+    "highlight": 3,
+    "output": "Drug: Paracetamol",
+    "part": "Code",
+    "start": 70.8,
+    "seconds": 7.0
+   },
+   {
+    "id": "w1-08",
+    "speaker": "narrator",
+    "say": "This line has three items, separated by commas. Python shows them one after another, with a space between each.",
+    "screen": "Amber bar to line 4. The three items inside the brackets pop apart like three tablets on a tray (the text before, the number, the unit), each with a small outline; the commas glow. They slide to the Output strip and settle in a row with a visible small gap between each, forming the output line.",
+    "code": "# My first Python program\nprint(\"Welcome to Campus Champ!\")\nprint(\"Drug: Paracetamol\")\nprint(\"Strength:\", 500, \"mg\")\nprint(\"Daily dose:\", 500 * 3, \"mg\")",
+    "highlight": 4,
+    "output": "Strength: 500 mg",
+    "part": "Code",
+    "start": 77.8,
+    "seconds": 10.5
+   },
+   {
+    "id": "w1-09",
+    "speaker": "narrator",
+    "say": "Look closely. The five hundred has no quotes. It's a number, not text. And Python works out which is which, all by itself.",
+    "screen": "The number on line 4 glows teal with a small tag: number. The two quoted items glow cream with a small tag: text.",
+    "code": "# My first Python program\nprint(\"Welcome to Campus Champ!\")\nprint(\"Drug: Paracetamol\")\nprint(\"Strength:\", 500, \"mg\")\nprint(\"Daily dose:\", 500 * 3, \"mg\")",
+    "highlight": 4,
+    "part": "Picture",
+    "start": 88.3,
+    "seconds": 12.9
+   },
+   {
+    "id": "w1-10",
+    "speaker": "narrator",
+    "say": "For your exam, that has a name. Python is dynamically typed. You don't have to tell it whether something is a number or text.",
+    "screen": "Yellow EXAM NOTE sticky on the notice board: Dynamically typed — Python works out by itself whether a value is a number or text.",
+    "code": "# My first Python program\nprint(\"Welcome to Campus Champ!\")\nprint(\"Drug: Paracetamol\")\nprint(\"Strength:\", 500, \"mg\")\nprint(\"Daily dose:\", 500 * 3, \"mg\")",
+    "highlight": 4,
+    "part": "Name",
+    "start": 101.2,
+    "seconds": 13.0
+   },
+   {
+    "id": "w1-11",
+    "speaker": "narrator",
+    "say": "The last line has a small sum. The star sign means multiply.",
+    "screen": "Amber bar to line 5. The star between the two numbers glows and briefly turns into a × sign, then back. Notebook card: * — multiply.",
+    "code": "# My first Python program\nprint(\"Welcome to Campus Champ!\")\nprint(\"Drug: Paracetamol\")\nprint(\"Strength:\", 500, \"mg\")\nprint(\"Daily dose:\", 500 * 3, \"mg\")",
+    "highlight": 5,
+    "part": "Code",
+    "start": 114.2,
+    "seconds": 7.0
+   },
+   {
+    "id": "w1-12",
+    "speaker": "narrator",
+    "say": "One tablet's strength. Three times a day. Python works out the total first, and only then prints it.",
+    "screen": "The prescription line \"Three times a day\" from Episode 4 ghosts in beside the 3 on line 5, then fades. The sum lifts out, spins once like a calculator wheel and collapses into 1500; only then does the output line print on the strip. Small tag: daily dose = strength × times a day.",
+    "code": "# My first Python program\nprint(\"Welcome to Campus Champ!\")\nprint(\"Drug: Paracetamol\")\nprint(\"Strength:\", 500, \"mg\")\nprint(\"Daily dose:\", 500 * 3, \"mg\")",
+    "highlight": 5,
+    "output": "Daily dose: 1500 mg",
+    "part": "Code",
+    "start": 121.2,
+    "seconds": 10.4
+   },
+   {
+    "id": "w1-13",
+    "speaker": "narrator",
+    "say": "Four instructions, carried out in order, top to bottom. And a comment, quietly skipped.",
+    "screen": "The amber bar fades. The full program and the full Output strip sit side by side; thin amber lines connect each print line to the output line it made. The comment line has no line to Output.",
+    "code": "# My first Python program\nprint(\"Welcome to Campus Champ!\")\nprint(\"Drug: Paracetamol\")\nprint(\"Strength:\", 500, \"mg\")\nprint(\"Daily dose:\", 500 * 3, \"mg\")",
+    "part": "Payoff",
+    "start": 131.6,
+    "seconds": 8.4
+   },
+   {
+    "id": "w1-14",
+    "speaker": "meera",
+    "say": "It's a label. I can read every line.",
+    "screen": "Leela tears a real printed label for the same Paracetamol prescription off the pharmacy's label printer and holds it next to Meera's Output strip. From the Drug line down, they match line for line. The welcome line has no partner; Leela gives it a small smile. She lowers her glasses onto their chain (satisfied) and nods at Meera, once.",
+    "part": "Payoff",
+    "start": 140.0,
+    "seconds": 5.0
+   },
+   {
+    "id": "w1-15",
+    "speaker": "narrator",
+    "say": "And if the lines were shuffled? The label would come out shuffled too. The order you write is the order you get.",
+    "screen": "The four print lines (not the comment) shuffle on the code card like cards. Meera puts them back into order: the welcome, the drug, the strength, the daily dose. The amber bar runs once more, fast; the Output strip rebuilds in the same order.",
+    "part": "Code",
+    "start": 145.0,
+    "seconds": 12.0
+   },
+   {
+    "id": "w1-16",
+    "speaker": "narrator",
+    "say": "Then Meera's phone buzzes. It's Kabir. His program did not go so well.",
+    "screen": "A message slides down over Meera's code screen: KABIR: \"I BROKE PYTHON. IT'S ALL RED.\" Meera and Leela exchange a look. End card: Next · When Python gets stuck.",
+    "part": "Hook",
+    "start": 157.0,
+    "seconds": 8.4
+   }
+  ]
+ },
+ {
+  "bite": "e1",
+  "episode": 6,
+  "title": "When Python gets stuck",
+  "idea": "When Python gets stuck it shows an error that says where and why: a name error stops at that line, a syntax error stops everything before it starts. Reading it, line by line, is debugging.",
+  "check": "No check of its own (new bite; suggested check in WRITER-REPORT). It prepares p1-p3 and the r2 check option about syntax errors.",
+  "covers": "errors (intro, NameError example, SyntaxError example, Syntax callout); mistakes 4 (missing quotes); glossary Error, Syntax, Syntax error, Bug (stop or wrong result), Debugging; exam feature 2 (interpreted, so easy to test and debug); summary bullet 5.",
+  "setting": "Campus Pharmacy, Saturday, a little later. Kabir visits.",
+  "words": 379,
+  "seconds": 214,
+  "beats": [
+   {
+    "id": "e1-01",
+    "speaker": "narrator",
+    "say": "Meera's first run went perfectly. Kabir's did not.",
+    "screen": "Close on Kabir's message: \"I BROKE PYTHON. IT'S ALL RED.\"",
+    "part": "Pickup",
+    "start": 0.0,
+    "seconds": 5.0
+   },
+   {
+    "id": "e1-02",
+    "speaker": "narrator",
+    "say": "Ten minutes later, Kabir is at the counter, out of breath.",
+    "screen": "The bell rings hard. Kabir (tall, curly hair, college backpack on one strap, headphones round his neck) hurries in from the college gate and holds his phone out at arm's length, like it might bite.",
+    "part": "Problem",
+    "start": 5.0,
+    "seconds": 6.5
+   },
+   {
+    "id": "e1-03",
+    "speaker": "leela",
+    "say": "Nothing is broken. Let's read it. Like a prescription.",
+    "screen": "Leela takes Kabir's phone calmly and puts on her glasses.",
+    "part": "Problem",
+    "start": 11.5,
+    "seconds": 5.9
+   },
+   {
+    "id": "e1-04",
+    "speaker": "narrator",
+    "say": "Think of a pharmacist with a prescription. Line one is clear, so she acts on it. Line two is smudged. She doesn't guess. She stops, right there, and asks.",
+    "screen": "Inset prescription: line 1 sharp, line 2 a coffee smudge over the word, line 3 sharp. The amber glow acts on line 1; at line 2 it stops and blinks, unmoving (no red: red is only for Python output). Leela picks up the shop phone to call the doctor. Line 3 stays untouched, greyed.",
+    "part": "Picture",
+    "start": 17.4,
+    "seconds": 15.5
+   },
+   {
+    "id": "e1-05",
+    "speaker": "narrator",
+    "say": "Python does the same. Here's Kabir's program. The first line runs, and prints the patient's name.",
+    "screen": "Kabir's phone, enlarged. His three-line program (see code). Run. Amber bar on line 1; the output line appears.",
+    "code": "print(\"Patient: Ravi\")\nprint(\"Weight:\", weight)\nprint(\"Dose calculated\")",
+    "highlight": 1,
+    "output": "Patient: Ravi",
+    "part": "Code",
+    "start": 32.9,
+    "seconds": 9.0
+   },
+   {
+    "id": "e1-06",
+    "speaker": "narrator",
+    "say": "On the next line, Python meets the word weight. Nobody ever told Python what weight means. So it stops, and the message turns red. Red means Python stopped.",
+    "screen": "Amber bar to line 2; it turns red on the word weight. The red message prints below the first output line (see output). This is the series' first red output: let it land calmly, with the soft low tone.",
+    "code": "print(\"Patient: Ravi\")\nprint(\"Weight:\", weight)\nprint(\"Dose calculated\")",
+    "highlight": 2,
+    "output": "Traceback (most recent call last):\n  File \"program.py\", line 2, in <module>\n    print(\"Weight:\", weight)\n                     ^^^^^^\nNameError: name 'weight' is not defined",
+    "part": "Code",
+    "start": 41.9,
+    "seconds": 15.0
+   },
+   {
+    "id": "e1-07",
+    "speaker": "narrator",
+    "say": "And the last line? It never runs at all.",
+    "screen": "Line 3 greys out; a small grey tag beside it: never ran. Nothing more is added to the output.",
+    "code": "print(\"Patient: Ravi\")\nprint(\"Weight:\", weight)\nprint(\"Dose calculated\")",
+    "highlight": 3,
+    "part": "Code",
+    "start": 56.9,
+    "seconds": 5.9
+   },
+   {
+    "id": "e1-08",
+    "speaker": "narrator",
+    "say": "This red message is called an error. It isn't Python being angry. It's Python pointing. Where? Look for the line number.",
+    "screen": "On the red message, the words line 2 glow amber with a label WHERE. The other lines dim. Notebook card: ERROR — a message from Python: where it got stuck, and why.",
+    "code": "print(\"Patient: Ravi\")\nprint(\"Weight:\", weight)\nprint(\"Dose calculated\")",
+    "part": "Name",
+    "start": 62.8,
+    "seconds": 11.5
+   },
+   {
+    "id": "e1-09",
+    "speaker": "meera",
+    "say": "And why... weight is not defined. Python doesn't know that word.",
+    "screen": "Meera reads the last line aloud to Kabir, her finger under it. The last line glows amber with a label WHY.",
+    "code": "print(\"Patient: Ravi\")\nprint(\"Weight:\", weight)\nprint(\"Dose calculated\")",
+    "part": "Name",
+    "start": 74.3,
+    "seconds": 6.9
+   },
+   {
+    "id": "e1-10",
+    "speaker": "narrator",
+    "say": "A name error means Python found a word it doesn't know. So look at the word it names, and compare it, letter by letter, with a word you know works.",
+    "screen": "A small chip lifts off the last line: NameError = a word Python doesn't know. The word weight is placed beside a magnifying glass.",
+    "part": "Name",
+    "start": 81.2,
+    "seconds": 16.0
+   },
+   {
+    "id": "e1-11",
+    "speaker": "narrator",
+    "say": "You get the same error if you forget the quotes around text. Without quotes, Python thinks Paracetamol is a name it should already know.",
+    "screen": "Quick inset card: a one-line program with no quotes around the drug name (see code); it runs and shows the output (see output). Two ghost quote marks drift in around the word and glow green, then the inset closes.",
+    "code": "print(Paracetamol)",
+    "highlight": 1,
+    "output": "Traceback (most recent call last):\n  File \"program.py\", line 1, in <module>\n    print(Paracetamol)\n          ^^^^^^^^^^^\nNameError: name 'Paracetamol' is not defined",
+    "part": "Code",
+    "start": 97.2,
+    "seconds": 13.0
+   },
+   {
+    "id": "e1-12",
+    "speaker": "narrator",
+    "say": "Now a different mistake. Kabir's second program is missing a closing bracket.",
+    "screen": "Kabir swipes to his second program (see code). Line 2's empty spot where the closing bracket should be pulses softly.",
+    "code": "print(\"Line 1\")\nprint(\"Line 2\"\nprint(\"Line 3\")",
+    "part": "Code",
+    "start": 110.2,
+    "seconds": 7.0
+   },
+   {
+    "id": "e1-13",
+    "speaker": "narrator",
+    "say": "He presses Run. And this time, nothing prints. Not even the first line.",
+    "screen": "Run. The amber bar never appears. The Output strip shows only the red message (see output). A small grey tag over line 1: never ran.",
+    "code": "print(\"Line 1\")\nprint(\"Line 2\"\nprint(\"Line 3\")",
+    "output": "  File \"program.py\", line 2\n    print(\"Line 2\"\n         ^\nSyntaxError: '(' was never closed",
+    "part": "Code",
+    "start": 117.2,
+    "seconds": 7.9
+   },
+   {
+    "id": "e1-14",
+    "speaker": "narrator",
+    "say": "Remember what Leela ma'am said? Python checks the whole program first, top to bottom. A broken bracket means it can't even begin.",
+    "screen": "Inset: Leela glances down a whole prescription before starting; it is torn through the middle of a word. She sets it aside without dispensing anything. Silent callback: the bytecode fold from Episode 4 starts on Kabir's program, hits the missing bracket, and stops with a soft thud. (No narration about bytecode here.)",
+    "part": "Picture",
+    "start": 125.1,
+    "seconds": 12.0
+   },
+   {
+    "id": "e1-15",
+    "speaker": "narrator",
+    "say": "The grammar rules of a programming language are called its syntax. Breaking them is a syntax error. Python won't start until you fix it.",
+    "screen": "Notebook cards: SYNTAX — the grammar rules of a programming language: where brackets, quotes and commas go. SYNTAX ERROR — a writing mistake that breaks those rules; Python won't start until you fix it.",
+    "part": "Name",
+    "start": 137.1,
+    "seconds": 13.4
+   },
+   {
+    "id": "e1-16",
+    "speaker": "narrator",
+    "say": "Kabir adds the bracket. Every line runs.",
+    "screen": "Kabir types the closing bracket on line 2 (see code). Run. The amber bar steps down all three lines; all three outputs print. Kabir exhales and slumps onto the counter. Goli, at the door, looks unimpressed.",
+    "code": "print(\"Line 1\")\nprint(\"Line 2\")\nprint(\"Line 3\")",
+    "output": "Line 1\nLine 2\nLine 3",
+    "part": "Payoff",
+    "start": 150.5,
+    "seconds": 4.5
+   },
+   {
+    "id": "e1-17",
+    "speaker": "narrator",
+    "say": "A mistake in code is called a bug. Finding and fixing it is called debugging. You read line by line, the way a pharmacist checks a prescription.",
+    "screen": "A tiny cartoon beetle scuttles out of the gap where the bracket was missing and off the edge of the phone. Leela with a magnifying glass, moving down a prescription line by line. Notebook cards: BUG — a mistake in your code that makes it stop or give a wrong result. DEBUGGING — finding and fixing bugs.",
+    "part": "Name",
+    "start": 155.0,
+    "seconds": 14.5
+   },
+   {
+    "id": "e1-18",
+    "speaker": "narrator",
+    "say": "Sometimes a bug doesn't stop the program at all. It just gives a wrong answer, like the chalk computer's ten tablets.",
+    "screen": "Quick callback: Leela's chalk slate from Episode 1, the chalk computer cheerfully printing \"Take 10 tablets\"; the beetle sits on the 10.",
+    "part": "Picture",
+    "start": 169.5,
+    "seconds": 11.5
+   },
+   {
+    "id": "e1-19",
+    "speaker": "narrator",
+    "say": "But when Python does stop, it points at the exact line. That's why an interpreted language is easy to test and debug.",
+    "screen": "Back to Kabir's first red message; the WHERE label glows again on line 2, and the amber bar sits on that line in the code. Meera adds a line under her INTERPRETER card: so: easy to test and debug.",
+    "part": "Name",
+    "start": 181.0,
+    "seconds": 12.4
+   },
+   {
+    "id": "e1-20",
+    "speaker": "leela",
+    "say": "Mistakes are normal. Read the message. It tells you exactly where to look.",
+    "screen": "Leela lowers her glasses onto their chain and hands Kabir's phone back. Raj, behind them, glances at a crossed-out entry on today's page of his register, sighs, and quietly turns his NO ERRORS SINCE 1998 card face down.",
+    "part": "Payoff",
+    "start": 193.4,
+    "seconds": 7.9
+   },
+   {
+    "id": "e1-21",
+    "speaker": "narrator",
+    "say": "Then Leela ma'am tears a pink slip from her old receipt book. Meera's first task. This time, she writes the program herself.",
+    "screen": "Leela tears a pink slip from an old carbon receipt book and holds it out between two fingers. End card: Next · Your turn.",
+    "part": "Hook",
+    "start": 201.3,
+    "seconds": 12.9
+   }
+  ]
+ },
+ {
+  "bite": "p1",
+  "episode": 7,
+  "title": "Say hello",
+  "idea": "Practice setup: Leela hands Meera her first writing task. (No solution shown.)",
+  "check": "Write: a program that prints exactly \"Hello, I am a future pharmacist!\"",
+  "covers": "task t1; mistakes 2 (curly quotes).",
+  "setting": "Campus Pharmacy, right after Episode 6.",
+  "words": 72,
+  "seconds": 42,
+  "beats": [
+   {
+    "id": "p1-01",
+    "speaker": "narrator",
+    "say": "The pink slip says just one thing.",
+    "screen": "Close on the pink slip in Meera's hand, handwritten: TASK 1 · Make the screen show exactly:  Hello, I am a future pharmacist!",
+    "part": "Pickup",
+    "start": 0.0,
+    "seconds": 4.5
+   },
+   {
+    "id": "p1-02",
+    "speaker": "leela",
+    "say": "Make the computer introduce you. Exactly as written. The comma, the capital I, the exclamation mark.",
+    "screen": "As each is named, it glows on the slip: the comma, the capital I, the exclamation mark.",
+    "part": "Task",
+    "start": 4.5,
+    "seconds": 9.0
+   },
+   {
+    "id": "p1-03",
+    "speaker": "narrator",
+    "say": "Kabir has already tried. He copied a line from the class group chat, and got a red message. Python stopped again.",
+    "screen": "At the end of the counter, Kabir wordlessly turns his phone round to Meera: a screenshot of his code screen, with \"AGAIN??\" typed across the top in capitals; his one line (see code) and the red output (see output). Errors in practice setups: show the red strip, dim every line except the last, and enlarge the last line.",
+    "code": "print(“Good morning”)",
+    "output": "  File \"program.py\", line 1\n    print(“Good morning”)\n          ^\nSyntaxError: invalid character '“' (U+201C)",
+    "part": "Warning",
+    "start": 13.5,
+    "seconds": 11.5
+   },
+   {
+    "id": "p1-04",
+    "speaker": "leela",
+    "say": "Curly quotes. Chats and documents make them. Python only accepts straight ones. Type your quotes yourself.",
+    "screen": "Zoom into the screenshot: a curly opening quote and a straight double quote, side by side and large. The curly one gets a soft grey cross; the straight one a green tick.",
+    "part": "Warning",
+    "start": 25.0,
+    "seconds": 9.0
+   },
+   {
+    "id": "p1-05",
+    "speaker": "narrator",
+    "say": "Your turn, alongside Meera. Write it, run it, and check every character.",
+    "screen": "Meera's empty code screen: the starter line \"# Write your code below\" and a blinking cursor. A small PRACTICE badge appears in the corner. Hold.",
+    "part": "Hand-over",
+    "start": 34.0,
+    "seconds": 7.9
+   }
+  ]
+ },
+ {
+  "bite": "p2",
+  "episode": 8,
+  "title": "Make a medicine label",
+  "idea": "Practice setup: Leela hands Meera a real prescription and the label to print, with Python calculating the daily dose. (No solution shown.)",
+  "check": "Write: print the seven-line label exactly, with the daily dose calculated by Python (the code must contain 250 * 3).",
+  "covers": "task t2; mistakes 3 (spaces at the start of a line, \"for now\").",
+  "setting": "Campus Pharmacy, the same morning.",
+  "words": 74,
+  "seconds": 43,
+  "beats": [
+   {
+    "id": "p2-01",
+    "speaker": "narrator",
+    "say": "Meera's hello works. Then a father walks in with his daughter's prescription.",
+    "screen": "Meera's phone on the counter shows her hello in the Output strip with a green tick. The bell rings; a father holds out a prescription for ANANYA. A small girl in a school uniform peeks over the counter.",
+    "part": "Pickup",
+    "start": 0.0,
+    "seconds": 7.0
+   },
+   {
+    "id": "p2-02",
+    "speaker": "narrator",
+    "say": "Amoxicillin, two hundred and fifty milligrams. Three times a day.",
+    "screen": "Close on the prescription: Patient: Ananya / Amoxicillin 250 mg / 3 times a day.",
+    "part": "Task",
+    "start": 7.0,
+    "seconds": 6.0
+   },
+   {
+    "id": "p2-03",
+    "speaker": "leela",
+    "say": "Print this label. And let Python work out the daily dose. No sums in your head.",
+    "screen": "Leela hands over the second pink slip. It shows the target label in a monospaced box, exactly:\n======== CAMPUS PHARMACY ========\nPatient   : Ananya\nDrug      : Amoxicillin\nStrength  : 250 mg\nFrequency : 3 times a day\nDaily dose: 750 mg\n=================================\nThe Daily dose line pulses gently.",
+    "part": "Task",
+    "start": 13.0,
+    "seconds": 9.0
+   },
+   {
+    "id": "p2-04",
+    "speaker": "meera",
+    "say": "No sums in my head. Got it.",
+    "screen": "Meera taps the slip against the counter, determined.",
+    "part": "Task",
+    "start": 22.0,
+    "seconds": 4.5
+   },
+   {
+    "id": "p2-05",
+    "speaker": "narrator",
+    "say": "One warning. Spaces inside quotes are part of the label. Spaces before a line make Python stop.",
+    "screen": "Faint dots show the spaces inside the label's quotes on the slip, with a green tick. Then a separate tiny code card (see code) where line 2 starts with spaces, shown as two orange dots before it; it runs and shows the output (see output). Errors in practice setups: show the red strip, dim every line except the last, and enlarge the last line.",
+    "code": "print(\"Drug: Paracetamol\")\n  print(\"Strength: 500 mg\")",
+    "output": "  File \"program.py\", line 2\n    print(\"Strength: 500 mg\")\nIndentationError: unexpected indent",
+    "part": "Warning",
+    "start": 26.5,
+    "seconds": 9.5
+   },
+   {
+    "id": "p2-06",
+    "speaker": "narrator",
+    "say": "For now, start every line at the left edge. Over to you.",
+    "screen": "The orange dots slide away; the line snaps to the left edge. Cut to Meera's empty code screen with the starter line \"# Prescription label\" and a blinking cursor. PRACTICE badge. Hold.",
+    "part": "Hand-over",
+    "start": 36.0,
+    "seconds": 7.4
+   }
+  ]
+ },
+ {
+  "bite": "p3",
+  "episode": 9,
+  "title": "Find the bug",
+  "idea": "Practice setup: Leela hands over a program with one bug. (No solution shown.)",
+  "check": "Fix the bug: Print(\"Drug: Amoxicillin\") must print Drug: Amoxicillin.",
+  "covers": "task t3 (mistakes 1 is named in r2, after the task).",
+  "setting": "Campus Pharmacy, late morning.",
+  "words": 47,
+  "seconds": 30,
+  "beats": [
+   {
+    "id": "p3-01",
+    "speaker": "narrator",
+    "say": "Meera's label printed perfectly. So Leela ma'am tears off the third slip. A program with one bug.",
+    "screen": "Meera's Output strip shows her finished label with a green tick. Leela tears the third pink slip from the receipt book: TASK 3 · Fix it so it prints: Drug: Amoxicillin. Below the words, the starter program (see code). Do NOT run it on screen.",
+    "code": "Print(\"Drug: Amoxicillin\")",
+    "part": "Pickup",
+    "start": 0.0,
+    "seconds": 9.5
+   },
+   {
+    "id": "p3-02",
+    "speaker": "leela",
+    "say": "It should print the drug name. It doesn't. Run it, read what Python tells you, and fix it.",
+    "screen": "Leela passes the slip to Meera, then, after a beat, a second copy to Kabir, who is still at the counter.",
+    "part": "Task",
+    "start": 9.5,
+    "seconds": 10.0
+   },
+   {
+    "id": "p3-03",
+    "speaker": "meera",
+    "say": "Read the message first. Like a prescription.",
+    "screen": "Meera pulls the pencil from behind her ear. Kabir nods, a little too hard.",
+    "part": "Task",
+    "start": 19.5,
+    "seconds": 4.5
+   },
+   {
+    "id": "p3-04",
+    "speaker": "narrator",
+    "say": "Your turn. Find the bug.",
+    "screen": "Meera's code screen with the starter program loaded (see code), cursor blinking, Output strip empty. PRACTICE badge. Hold.",
+    "code": "Print(\"Drug: Amoxicillin\")",
+    "part": "Hand-over",
+    "start": 24.0,
+    "seconds": 5.5
+   }
+  ]
+ },
+ {
+  "bite": "r2",
+  "episode": 10,
+  "title": "Summary",
+  "idea": "The chapter closes: Meera reads her notebook back over tea, naming case-sensitivity from the bug she found, and the next chapter is teased.",
+  "check": "MCQ: \"Which of these is true about Python?\" Answer: the interpreter runs your code one line at a time, from top to bottom.",
+  "covers": "summary bullets 1-5; mistakes 1 (Print, case-sensitive); glossary Case-sensitive; quiz 3; recap of everything above.",
+  "setting": "Campus Pharmacy, then four o'clock tea on the steps under the neem tree.",
+  "words": 270,
+  "seconds": 158,
+  "beats": [
+   {
+    "id": "r2-01",
+    "speaker": "narrator",
+    "say": "Meera found it. One capital letter. Print, with a capital P.",
+    "screen": "Close on Meera's phone: the starter line from the last slip, with the capital P highlighted in amber.",
+    "part": "Pickup",
+    "start": 0.0,
+    "seconds": 6.5
+   },
+   {
+    "id": "r2-02",
+    "speaker": "narrator",
+    "say": "To Python, a capital letter and a small letter are different letters. So Print, with a capital, is a word it doesn't know. Python even suggests the fix.",
+    "screen": "Run the starter program as it was. The red message prints (see output); the word Print in the last line glows, then the suggestion at the end of the last line glows amber.",
+    "code": "Print(\"Drug: Amoxicillin\")",
+    "highlight": 1,
+    "output": "Traceback (most recent call last):\n  File \"program.py\", line 1, in <module>\n    Print(\"Drug: Amoxicillin\")\n    ^^^^^\nNameError: name 'Print' is not defined. Did you mean: 'print'?",
+    "part": "Code",
+    "start": 6.5,
+    "seconds": 15.0
+   },
+   {
+    "id": "r2-03",
+    "speaker": "narrator",
+    "say": "Python is case-sensitive. Small letters for print. Always.",
+    "screen": "Meera changes the capital P to a small p (see code). Run. The output prints with a green tick. Notebook card: CASE-SENSITIVE — capital and small letters count as different. print works; Print doesn't.",
+    "code": "print(\"Drug: Amoxicillin\")",
+    "highlight": 1,
+    "output": "Drug: Amoxicillin",
+    "part": "Name",
+    "start": 21.5,
+    "seconds": 5.9
+   },
+   {
+    "id": "r2-04",
+    "speaker": "narrator",
+    "say": "At four o'clock, there's tea on the steps under the neem tree. And Meera reads her notebook back, from the very first page.",
+    "screen": "The pharmacy's front steps at the college gate. Late-afternoon light through the neem's small leaves; a few yellow neem fruits on the step. Leela, Meera, Raj and Kabir sit on the steps with steel tumblers of tea. Goli curls up beside the notebook. Meera opens her green notebook at page one.",
+    "part": "Setting",
+    "start": 27.4,
+    "seconds": 12.5
+   },
+   {
+    "id": "r2-05",
+    "speaker": "meera",
+    "say": "A program is a list of clear instructions, in order, that a computer follows exactly. Like a prescription.",
+    "screen": "Notebook page with Meera's doodle of the prescription and the PROGRAM card. The 'clear', 'in order', 'followed exactly' tags reappear, small.",
+    "part": "Recap",
+    "start": 39.9,
+    "seconds": 10.0
+   },
+   {
+    "id": "r2-06",
+    "speaker": "meera",
+    "say": "Computers don't understand English. So we write in a programming language, one that both of us can understand.",
+    "screen": "Page turn: the doodle of the bridge of code planks and the doctor's shorthand drawn as icons only (sun, sun, moon, with a tick under the moon; no digits); the PROGRAMMING LANGUAGE and CODE cards.",
+    "part": "Recap",
+    "start": 49.9,
+    "seconds": 10.0
+   },
+   {
+    "id": "r2-07",
+    "speaker": "meera",
+    "say": "And Python reads almost like English. It's free, it has libraries, and pharmacy uses it more and more.",
+    "screen": "Page turn: the doodle of Python's medicine label, with its five ticks, and the little molecule glyph.",
+    "part": "Recap",
+    "start": 59.9,
+    "seconds": 10.0
+   },
+   {
+    "id": "r2-08",
+    "speaker": "leela",
+    "say": "And how does it run?",
+    "screen": "Leela blows on her tea and raises an eyebrow.",
+    "part": "Recap",
+    "start": 69.9,
+    "seconds": 3.5
+   },
+   {
+    "id": "r2-09",
+    "speaker": "meera",
+    "say": "The interpreter runs my code one line at a time, from top to bottom.",
+    "screen": "Page turn: the amber bar doodle stepping down a column of lines, with a tiny Raj passing a speech bubble in the margin; the INTERPRETER card glows warmly. Hold a beat on it.",
+    "part": "Recap",
+    "start": 73.4,
+    "seconds": 8.4
+   },
+   {
+    "id": "r2-10",
+    "speaker": "leela",
+    "say": "And a line that starts with a hash?",
+    "screen": "Leela draws a hash sign in the air with her tumbler.",
+    "part": "Recap",
+    "start": 81.8,
+    "seconds": 5.0
+   },
+   {
+    "id": "r2-11",
+    "speaker": "meera",
+    "say": "A comment. Python skips it. It never shows on the screen.",
+    "screen": "The COMMENT card, with the Episode 5 code card beside it; the comment line is greyed and has no line to the Output strip.",
+    "part": "Recap",
+    "start": 86.8,
+    "seconds": 6.5
+   },
+   {
+    "id": "r2-12",
+    "speaker": "meera",
+    "say": "And print shows text and numbers on the screen. Text goes inside quotes. The star means multiply.",
+    "screen": "The print(), STRING and * cards fan out in Meera's hand like a hand of playing cards.",
+    "part": "Recap",
+    "start": 93.3,
+    "seconds": 9.5
+   },
+   {
+    "id": "r2-13",
+    "speaker": "leela",
+    "say": "And when Python gets stuck?",
+    "screen": "Kabir, mid-sip, looks up.",
+    "part": "Recap",
+    "start": 102.8,
+    "seconds": 3.5
+   },
+   {
+    "id": "r2-14",
+    "speaker": "meera",
+    "say": "It tells me where, and why. A name error stops at that line. But a syntax error stops everything, before a single line runs.",
+    "screen": "Two small doodles side by side: Kabir's first program with lines 2 and 3 stopped; Kabir's second program with every line greyed. Kabir nods, a little too hard.",
+    "part": "Recap",
+    "start": 106.3,
+    "seconds": 13.4
+   },
+   {
+    "id": "r2-15",
+    "speaker": "narrator",
+    "say": "Only yesterday morning, Meera couldn't read a single line of code. Today she wrote a medicine label, and found her first bug.",
+    "screen": "Montage of three images: Meera's blank English line on the billing computer from Episode 1; her finished label on the Output strip; the corrected print line with its green tick.",
+    "part": "Payoff",
+    "start": 119.7,
+    "seconds": 12.4
+   },
+   {
+    "id": "r2-16",
+    "speaker": "narrator",
+    "say": "Even Raj looks impressed. Almost.",
+    "screen": "Raj looks at the notebook, then back through the glass door at his register, its card still face down. He sighs, and gives Meera one slow, approving nod.",
+    "part": "Payoff",
+    "start": 132.1,
+    "seconds": 3.5
+   },
+   {
+    "id": "r2-17",
+    "speaker": "narrator",
+    "say": "Then Leela ma'am brings something out from the storeroom. A dusty old laptop. Phones are fine for practice. But Meera is about to set up a real workbench of her own.",
+    "screen": "Leela returns with an old laptop and blows dust off its lid; Goli sneezes. The chapter card fades in over the steps: Next chapter · 1.2 · Installing Python and IDEs.",
+    "part": "Teaser",
+    "start": 135.6,
+    "seconds": 16.5
+   },
+   {
+    "id": "r2-18",
+    "speaker": "leela",
+    "say": "Bring your notebook.",
+    "screen": "Leela hands Meera the laptop. Meera tucks her green notebook on top of it. A single neem leaf drifts down onto the cover. Fade out.",
+    "part": "Teaser",
+    "start": 152.1,
+    "seconds": 6.0
+   }
+  ]
+ }
+]
