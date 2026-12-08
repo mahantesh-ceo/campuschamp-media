@@ -54,6 +54,16 @@ window.addScenes(({ $, $$, clamp, ease, ap, lerp, esc, show, pop, S, E, bg, T })
   const consoleBox = (id, x, y, w, h, title) => `<div id="${id}" class="abs" style="left:${x}px;top:${y}px;width:${w}px;opacity:0;border-radius:28px;background:#020617;border:1.5px solid #1e293b;overflow:hidden">
       <div style="padding:16px 24px;background:#0f172a;color:#94a3b8;font-family:var(--head);font-weight:700;font-size:24px">${esc(title || D('output') || 'Output')}</div>
       <div class="out" style="padding:20px 24px;font-family:var(--mono);font-variant-ligatures:none;font-size:30px;line-height:1.6;color:#e2e8f0;height:${h}px;white-space:pre-wrap;overflow:hidden"></div></div>`;
+  // an output's longest line steps the text down so it does not wrap (24px padding each side; 0.6em per monospace character),
+  // but never below 22px: past that a long line wraps, which reads better than tiny text
+  // and, given the box's height, so every line shows (20px padding top and bottom; 1.6 line height)
+  const fitOut = (o, base, w, h) => {
+    const ls = o.textContent.split('\n'), longest = Math.max(1, ...ls.map((l) => l.length));
+    const byH = h ? Math.floor((h - 40) / (ls.length * 1.6)) : 99;
+    o.style.fontSize = `${Math.max(Math.min(22, base), Math.min(base, Math.floor((w - 50) / (longest * 0.6)), byH))}px`;
+    // still too many lines at the smallest size: keep the newest in view, as a terminal does
+    o.scrollTop = o.scrollHeight;
+  };
   const glowRow = (n, p, rgb) => { if (!n) return; n.style.background = `rgba(${rgb},${0.22 * p})`; n.style.boxShadow = p > 0 ? `inset 6px 0 0 rgba(${rgb},${p})` : 'none'; };
   const voiceName = () => { const v = document.querySelector('#voice'); if (v && T().voiceName && v.lastChild.nodeType === 3) v.lastChild.textContent = T().voiceName; };
 
@@ -222,7 +232,9 @@ window.addScenes(({ $, $$, clamp, ease, ap, lerp, esc, show, pop, S, E, bg, T })
           show($('#con', el), ap(t, s.start + 0.6, 0.6), 24, 0.98);
           const outs = (d.output || '').split('\n');
           const n = Math.floor(clamp((t - a0 - dd * 0.25) / (dd * 0.55)) * outs.length + (t > a0 + dd * 0.25 ? 1 : 0));
-          $('#con .out', el).textContent = outs.slice(0, Math.min(outs.length, n)).join('\n');
+          const co = $('#con .out', el);
+          co.textContent = outs.slice(0, Math.min(outs.length, n)).join('\n');
+          fitOut(co, 30, 570, parseFloat(co.style.height));
         }
       }
       if ($('#co', el)) show($('#co', el), ap(t, a0 + dd * 0.6, 0.6), 16, 1);
@@ -288,7 +300,7 @@ window.addScenes(({ $, $$, clamp, ease, ap, lerp, esc, show, pop, S, E, bg, T })
       }
       const o = $('#con .out', el);
       o.textContent = outs.join('\n');
-      o.style.fontSize = outs.join('\n').split('\n').length > (d.plot ? 3 : 7) ? '22px' : '28px';
+      fitOut(o, outs.join('\n').split('\n').length > (d.plot ? 3 : 7) ? 22 : 28, 550, parseFloat(o.style.height));
     },
   };
 
