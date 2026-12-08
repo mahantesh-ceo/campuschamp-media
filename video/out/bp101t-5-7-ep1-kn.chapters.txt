@@ -1,0 +1,10 @@
+0:00 Intro
+0:24 ಮುಖ್ಯ ವಿಷಯ
+1:03 ಮೊದಲು axes ಓದಿ
+1:22 Correlation ಕಾರಣವಲ್ಲ
+1:39 Relative ಮತ್ತು absolute: "50% ಕಡಿಮೆ" ಅರ್ಥವೇನು
+1:56 Walkthrough
+4:17 ಸಾಮಾನ್ಯ errors
+4:41 Quick check
+5:12 Recap
+5:58 Practice
