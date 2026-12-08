@@ -88,10 +88,10 @@ window.addScenes(({ $, $$, clamp, ease, ap, lerp, esc, show, pop, S, E, bg, T })
       const actor = (a) => {
         const p = a.desktop, c = COL[a.color] || '#818cf8';
         const base = `position:absolute;left:${p.x}px;top:${p.y}px;width:${p.w}px;height:${p.h}px;opacity:0`;
-        if (a.type === 'box') return `<div class="act" data-id="${a.id}" style="${base};border-radius:16px;background:rgba(255,255,255,.06);border:2px solid ${c};display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px">
+        if (a.type === 'box') return `<div class="act" data-id="${a.id}" style="${base};border-radius:16px;background:linear-gradient(rgba(255,255,255,.06),rgba(255,255,255,.06)),#0a1a33;border:2px solid ${c};display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px">
             <span style="font-family:var(--head);font-weight:700;font-size:15px;color:${c}">${esc(a.label || '')}</span>
             <span class="val" style="font-family:var(--mono);font-variant-ligatures:none;font-weight:700;font-size:${Math.min(30, p.h * 0.3)}px;color:#fff;white-space:nowrap">${esc(a.value || '')}</span></div>`;
-        if (a.type === 'pill') return `<div class="act" data-id="${a.id}" style="${base};border-radius:999px;background:${c}2e;border:1.5px solid ${c};display:grid;place-items:center;font-family:var(--head);font-weight:700;font-size:${Math.min(16, p.h * 0.55)}px;color:#fff;white-space:nowrap">${esc(a.text || '')}</div>`;
+        if (a.type === 'pill') return `<div class="act" data-id="${a.id}" style="${base};border-radius:999px;background:linear-gradient(${c}2e,${c}2e),#0a1a33;border:1.5px solid ${c};display:grid;place-items:center;font-family:var(--head);font-weight:700;font-size:${Math.min(16, p.h * 0.55)}px;color:#fff;white-space:nowrap">${esc(a.text || '')}</div>`;
         if (a.type === 'text') return `<div class="act" data-id="${a.id}" style="${base};display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--mono);font-variant-ligatures:none;font-size:${(a.size || 18) * 0.95}px;color:#e2e8f0">${esc(a.text || '')}</div>`;
         if (a.type === 'terminal') return `<div class="act" data-id="${a.id}" style="${base};border-radius:14px;background:#020617;border:1.5px solid #1e293b;overflow:hidden">
             <div style="padding:6px 12px;background:#0f172a;color:#94a3b8;font-family:var(--head);font-weight:700;font-size:13px">${esc(a.title || 'Output')}</div>
@@ -141,15 +141,22 @@ window.addScenes(({ $, $$, clamp, ease, ap, lerp, esc, show, pop, S, E, bg, T })
         const v = $('.val', n);
         if (v) v.textContent = x.value;
         const o = $('.tout', n);
-        if (o) o.textContent = x.out.join('\n');
+        if (o) {
+          o.textContent = x.out.join('\n');
+          // header ~30px and 16px padding; 1.5 line height; never below 11px
+          const rows = Math.max(1, x.out.length), h = d.actors.find((q) => q.id === n.dataset.id).desktop.h;
+          o.style.fontSize = `${Math.max(11, Math.min(16, (h - 46) / (rows * 1.5)))}px`;
+        }
         $$('.cl', n).forEach((r, i) => glowRow(r, i === x.hl ? 1 : 0, '253,230,138'));
       });
       const pos = (id) => { const a = d.actors.find((q) => q.id === id); return a ? a.desktop : null; };
       $('#wires', el).innerHTML = wires.map((w) => {
         const a = pos(w.from), b = pos(w.to);
         if (!a || !b) return '';
-        const x1 = a.x + a.w, y1 = a.y + a.h / 2, x2 = b.x, y2 = b.y + b.h / 2;
-        const ax = b.x > a.x + a.w ? [x1, y1, x2, y2] : [a.x + a.w / 2, a.y + a.h, b.x + b.w / 2, b.y];
+        const ax = b.x >= a.x + a.w ? [a.x + a.w, a.y + a.h / 2, b.x, b.y + b.h / 2]
+          : b.x + b.w <= a.x ? [a.x, a.y + a.h / 2, b.x + b.w, b.y + b.h / 2]
+          : b.y + b.h <= a.y ? [a.x + a.w / 2, a.y, b.x + b.w / 2, b.y + b.h]
+          : [a.x + a.w / 2, a.y + a.h, b.x + b.w / 2, b.y];
         const L = Math.hypot(ax[2] - ax[0], ax[3] - ax[1]);
         const c = COL[w.color] || '#a5b4fc';
         return `<line x1="${ax[0]}" y1="${ax[1]}" x2="${ax[2]}" y2="${ax[3]}" stroke="${c}" stroke-width="3" stroke-dasharray="${L}" stroke-dashoffset="${L * (1 - w.p)}"/>` +
