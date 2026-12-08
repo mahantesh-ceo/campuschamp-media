@@ -83,7 +83,7 @@
     }
   ],
   "hook": {
-    "title": "ನಿಮ್ಮ ಮೊದಲ program, ಕೇವಲ 10 ನಿಮಿಷದಲ್ಲಿ",
+    "title": "ನಿಮ್ಮ ಮೊದಲ program, ಇಂದೇ",
     "md": "ಈ lesson ಮುಗಿಯುವಷ್ಟರಲ್ಲಿ ನೀವು ನಿಮ್ಮ **ಮೊದಲ Python program** ಬರೆದು run ಮಾಡ್ತೀರಿ: ಔಷಧಿಯ ಹೆಸರು, ಅದರ strength ಮತ್ತು ದಿನದ ಒಟ್ಟು dose ಅನ್ನು print ಮಾಡುವ ಒಂದು ಚಿಕ್ಕ medicine label.\n\nಯಾವುದೇ installation ಬೇಡ. Coding background ಬೇಡ. ನಿಮ್ಮ phone ಸಾಕು."
   },
   "learn": [

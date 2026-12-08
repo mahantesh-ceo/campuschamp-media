@@ -7,7 +7,7 @@
   "minutes": 10,
   "free": true,
   "hook": {
-    "title": "Your first program, in 10 minutes",
+    "title": "Your first program, today",
     "md": "By the end of this lesson, you will write and run your **first Python program**: a small medicine label that prints the drug name, its strength, and the total daily dose.\n\nNo installation. No coding background. Just your phone."
   },
   "learn": [

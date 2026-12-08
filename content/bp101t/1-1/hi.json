@@ -83,7 +83,7 @@
     }
   ],
   "hook": {
-    "title": "आपका पहला program, सिर्फ 10 मिनट में",
+    "title": "आपका पहला program, आज ही",
     "md": "इस lesson के अंत तक आप अपना **पहला Python program** लिखेंगे और चलाएँगे: एक छोटा सा medicine label, जो दवा का नाम, उसकी strength और पूरे दिन की dose print करता है।\n\nकोई installation नहीं। Coding का कोई background नहीं चाहिए। बस आपका phone।"
   },
   "learn": [
