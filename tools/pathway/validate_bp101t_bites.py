@@ -103,7 +103,7 @@ def lesson_errors(lesson_dir):
         for k in ("id", "title"):
             if not isinstance(b.get(k), str) or not b[k].strip():
                 e.append(f"{lid}: bite {i + 1} needs a non-empty string {k}")
-    ids = [b.get("id") for b in bites]
+    ids = [b["id"] for b in bites if isinstance(b.get("id"), str)]
     if len(set(ids)) != len(ids):
         e.append(f"{lid}: duplicate bite ids")
     learning = [b for b in bites if b.get("check") and b.get("practice") is not True]
@@ -130,7 +130,7 @@ def lesson_errors(lesson_dir):
                 if c.get(k) != t.get(k):
                     e.append(f"{lid}: practice mismatch: bite {p.get('id')} {k} differs from task {i + 1}")
 
-    videos = [b for b in bites if (b.get("media") or {}).get("kind") == "video"]
+    videos = [b for b in bites if isinstance(b.get("media"), dict) and b["media"].get("kind") == "video"]
     if len(videos) > 1:
         e.append(f"{lid}: at most one video bite, found {len(videos)}")
     for b in videos:

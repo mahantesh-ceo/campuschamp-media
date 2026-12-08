@@ -216,6 +216,16 @@ class T(unittest.TestCase):
     def test_spot_lines_must_be_strings(self):
         self.has(check_errors({"type": "spot", "lines": ["a", 3], "wrong": [0], "why": "x"}), "lines must all be strings")
 
+    def test_string_media_is_an_error(self):
+        def m(en):
+            en["bites"][1]["media"] = "oops"
+        self.has(lesson_errors(self.build(m)), "media is not an object")
+
+    def test_unhashable_id_is_an_error(self):
+        def m(en):
+            en["bites"][0]["id"] = ["x"]
+        self.has(lesson_errors(self.build(m)), "bite 1 needs a non-empty string id")
+
 
 if __name__ == "__main__":
     unittest.main()
