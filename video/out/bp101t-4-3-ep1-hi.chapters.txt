@@ -1,0 +1,10 @@
+0:00 Intro
+0:19 मुख्य बात
+1:15 Size, नाम और types: shape, columns, dtypes
+1:29 Numbers एक नज़र में: describe()
+1:45 Text columns और gaps: value_counts() और isna()
+1:55 Walkthrough
+3:10 आम errors
+3:34 Quick check
+4:01 Recap
+4:45 Practice

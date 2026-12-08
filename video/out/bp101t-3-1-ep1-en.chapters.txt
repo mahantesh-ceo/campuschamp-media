@@ -1,0 +1,10 @@
+0:00 Intro
+0:19 Every item has a numbered place
+0:49 Indexing: picking one item
+1:05 Slicing: taking a part of a list
+1:19 Going through a list
+1:30 Walkthrough
+2:22 Common errors
+2:43 Quick check
+3:01 Recap
+3:38 Practise

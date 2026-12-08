@@ -1,0 +1,10 @@
+0:00 Intro
+0:19 मुख्य बात
+0:48 फ़ैसले के अंदर फ़ैसला
+1:01 Nested if, या and?
+1:16 पहले value जाँचिए
+1:30 Walkthrough
+2:33 आम errors
+2:58 Quick check
+3:17 Recap
+3:53 Practice

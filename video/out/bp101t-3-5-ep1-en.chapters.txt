@@ -1,0 +1,10 @@
+0:00 Intro
+0:20 From a line of text to a dictionary
+0:58 Reading rows with csv.reader
+1:12 Reading rows as dictionaries
+1:27 Writing rows with csv.writer
+1:41 Walkthrough
+2:51 Common errors
+3:14 Quick check
+3:34 Recap
+4:15 Practise

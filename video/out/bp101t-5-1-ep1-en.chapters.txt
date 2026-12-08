@@ -1,0 +1,10 @@
+0:00 Intro
+0:24 From two lists to a line
+1:02 Your first line plot: plt.plot(x, y)
+1:20 Two lines on one chart: label= and plt.legend()
+1:37 A limit line: plt.axhline()
+1:52 Walkthrough
+3:04 Common errors
+3:22 Quick check
+3:47 Recap
+4:30 Practise

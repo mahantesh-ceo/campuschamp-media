@@ -1,0 +1,10 @@
+0:00 Intro
+0:20 मुख्य बात
+0:50 Indexing: एक item चुनना
+1:08 Slicing: list का एक हिस्सा लेना
+1:23 List के हर item से गुज़रना
+1:34 Walkthrough
+2:26 आम errors
+2:46 Quick check
+3:04 Recap
+3:40 Practice

@@ -1,0 +1,10 @@
+0:00 Intro
+0:20 ಮುಖ್ಯ ವಿಷಯ
+0:51 if: ಬೇಕಾದಾಗ ಮಾತ್ರ ಕೆಲವು lines run ಮಾಡಿ
+1:09 if-else: ಎರಡರಲ್ಲಿ ಒಂದು ದಾರಿ
+1:24 if-elif-else: ಹಲವರಲ್ಲಿ ಒಂದು ದಾರಿ
+1:40 Walkthrough
+2:35 ಸಾಮಾನ್ಯ errors
+2:55 Quick check
+3:17 Recap
+3:53 Practice

@@ -1,0 +1,10 @@
+0:00 Intro
+0:22 मुख्य बात
+1:01 आपका पहला line plot: plt.plot(x, y)
+1:18 एक chart पर दो lines: label= और plt.legend()
+1:35 Limit line: plt.axhline()
+1:50 Walkthrough
+3:09 आम errors
+3:29 Quick check
+3:54 Recap
+4:40 Practice

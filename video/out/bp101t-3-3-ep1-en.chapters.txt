@@ -1,0 +1,10 @@
+0:00 Intro
+0:21 A list growing and shrinking
+0:51 Adding items to a list
+1:01 Sorting and summarising numbers
+1:14 Counting with a dictionary
+1:29 Walkthrough
+2:28 Common errors
+2:50 Quick check
+3:11 Recap
+3:48 Practise

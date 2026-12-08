@@ -1,0 +1,10 @@
+0:00 Intro
+0:20 ಮುಖ್ಯ ವಿಷಯ
+1:04 Step 1: dataset load ಮಾಡಿ
+1:18 Step 2: ಪ್ರತಿ batch check ಮಾಡಿ
+1:32 Step 3: NumPy ಇಂದ ಸಾರಾಂಶ
+1:46 Walkthrough
+3:09 ಸಾಮಾನ್ಯ errors
+3:33 Quick check
+3:55 Recap
+4:34 Practice

@@ -1,0 +1,10 @@
+0:00 Intro
+0:20 Five questions to ask a new table
+1:15 Size, names and types: shape, columns, dtypes
+1:30 Numbers at a glance: describe()
+1:47 Text columns and gaps: value_counts() and isna()
+1:57 Walkthrough
+3:12 Common errors
+3:35 Quick check
+4:03 Recap
+4:46 Practise

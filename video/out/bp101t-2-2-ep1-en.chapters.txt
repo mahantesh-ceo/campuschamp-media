@@ -1,0 +1,10 @@
+0:00 Intro
+0:17 Two questions, one inside the other
+0:53 A decision inside a decision
+1:06 Nested if, or and?
+1:21 Check the value first
+1:34 Walkthrough
+2:41 Common errors
+3:06 Quick check
+3:27 Recap
+4:04 Practise

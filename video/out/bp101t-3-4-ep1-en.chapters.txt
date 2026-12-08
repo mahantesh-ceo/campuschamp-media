@@ -1,0 +1,10 @@
+0:00 Intro
+0:21 One operation, every item
+0:47 Maths on the whole array
+1:01 Statistics in one word
+1:15 Filtering with a condition
+1:28 Walkthrough
+2:23 Common errors
+2:46 Quick check
+3:08 Recap
+3:47 Practise

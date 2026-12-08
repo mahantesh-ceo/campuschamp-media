@@ -1,0 +1,10 @@
+0:00 Intro
+0:21 मुख्य बात
+0:57 Records चुनना
+1:14 Group के हिसाब से सार
+1:27 Missing और असंभव values
+1:39 Walkthrough
+2:59 आम errors
+3:21 Quick check
+3:42 Recap
+4:16 Practice

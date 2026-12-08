@@ -1,0 +1,10 @@
+0:00 Intro
+0:17 ಮುಖ್ಯ ವಿಷಯ
+0:48 range(): numbers ನ ಸರಣಿ
+1:00 Loop ಇಂದ ಕೂಡಿಸುವುದು
+1:16 Loop ಒಳಗೆ if
+1:29 Walkthrough
+2:22 ಸಾಮಾನ್ಯ errors
+2:43 Quick check
+3:02 Recap
+3:41 Practice

@@ -1,0 +1,10 @@
+0:00 Intro
+0:17 ಮುಖ್ಯ ವಿಷಯ
+0:50 Calculator 1: BMI
+1:03 Calculator 2: ಮಕ್ಕಳ doses
+1:17 Safety checks ಸೇರಿಸುವುದು
+1:30 Walkthrough
+2:49 ಸಾಮಾನ್ಯ errors
+3:09 Quick check
+3:30 Recap
+4:08 Practice

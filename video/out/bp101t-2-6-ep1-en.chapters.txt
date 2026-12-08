@@ -1,0 +1,10 @@
+0:00 Intro
+0:16 From inputs to an answer
+0:50 Calculator 1: BMI
+1:02 Calculator 2: children's doses
+1:16 Adding safety checks
+1:29 Walkthrough
+2:44 Common errors
+3:07 Quick check
+3:28 Recap
+4:04 Practise

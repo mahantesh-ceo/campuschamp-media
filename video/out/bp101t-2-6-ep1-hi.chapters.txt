@@ -1,0 +1,10 @@
+0:00 Intro
+0:16 मुख्य बात
+0:50 Calculator 1: BMI
+1:02 Calculator 2: बच्चों के doses
+1:15 Safety checks जोड़ना
+1:30 Walkthrough
+2:51 आम errors
+3:13 Quick check
+3:34 Recap
+4:13 Practice

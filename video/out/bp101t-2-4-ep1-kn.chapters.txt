@@ -1,0 +1,10 @@
+0:00 Intro
+0:20 ಮುಖ್ಯ ವಿಷಯ
+0:52 Condition True ಆಗಿರುವವರೆಗೆ ಪುನರಾವರ್ತಿಸಿ
+1:08 break: loop ಈಗಲೇ ನಿಲ್ಲಿಸಿ
+1:19 continue: ಮುಂದಿನ ಸುತ್ತಿಗೆ ಹೋಗಿ
+1:31 Walkthrough
+2:36 ಸಾಮಾನ್ಯ errors
+2:57 Quick check
+3:16 Recap
+3:49 Practice

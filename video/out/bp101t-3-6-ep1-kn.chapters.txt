@@ -1,0 +1,10 @@
+0:00 Intro
+0:22 ಮುಖ್ಯ ವಿಷಯ
+0:55 Records ಆರಿಸುವುದು
+1:11 Group ಪ್ರಕಾರ ಸಾರಾಂಶ
+1:25 Missing ಮತ್ತು ಅಸಾಧ್ಯ values
+1:37 Walkthrough
+2:53 ಸಾಮಾನ್ಯ errors
+3:15 Quick check
+3:34 Recap
+4:09 Practice

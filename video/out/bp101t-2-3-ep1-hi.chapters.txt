@@ -1,0 +1,10 @@
+0:00 Intro
+0:17 मुख्य बात
+0:48 range(): numbers की लड़ी
+1:02 Loop से जोड़ना
+1:19 Loop के अंदर if
+1:29 Walkthrough
+2:22 आम errors
+2:42 Quick check
+3:01 Recap
+3:41 Practice

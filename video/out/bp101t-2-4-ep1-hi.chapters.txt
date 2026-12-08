@@ -1,0 +1,10 @@
+0:00 Intro
+0:21 मुख्य बात
+0:56 जब तक condition True है, दोहराओ
+1:11 break: loop अभी रोको
+1:24 continue: अगले round पर जाओ
+1:36 Walkthrough
+2:40 आम errors
+3:03 Quick check
+3:21 Recap
+3:53 Practice

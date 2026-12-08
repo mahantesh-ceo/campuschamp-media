@@ -1,0 +1,10 @@
+0:00 Intro
+0:24 ಮುಖ್ಯ ವಿಷಯ
+1:06 Cmax ಮತ್ತು Tmax
+1:22 Therapeutic window
+1:36 AUC: curve ಕೆಳಗಿನ ವಿಸ್ತೀರ್ಣ
+1:51 Walkthrough
+3:30 ಸಾಮಾನ್ಯ errors
+3:52 Quick check
+4:15 Recap
+5:01 Practice

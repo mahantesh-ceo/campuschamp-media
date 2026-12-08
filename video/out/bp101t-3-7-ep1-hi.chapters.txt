@@ -1,0 +1,10 @@
+0:00 Intro
+0:19 मुख्य बात
+1:05 Step 1: dataset load कीजिए
+1:19 Step 2: हर batch check कीजिए
+1:33 Step 3: NumPy से सार
+1:47 Walkthrough
+3:13 आम errors
+3:36 Quick check
+4:00 Recap
+4:38 Practice

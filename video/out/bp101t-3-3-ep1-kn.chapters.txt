@@ -1,0 +1,10 @@
+0:00 Intro
+0:22 ಮುಖ್ಯ ವಿಷಯ
+0:51 List ಗೆ items ಸೇರಿಸುವುದು
+1:01 Numbers sort ಮತ್ತು ಸಾರಾಂಶ
+1:14 Dictionary ಇಂದ ಎಣಿಕೆ
+1:28 Walkthrough
+2:30 ಸಾಮಾನ್ಯ errors
+2:52 Quick check
+3:11 Recap
+3:49 Practice

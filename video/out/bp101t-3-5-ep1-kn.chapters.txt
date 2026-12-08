@@ -1,0 +1,10 @@
+0:00 Intro
+0:21 ಮುಖ್ಯ ವಿಷಯ
+0:58 csv.reader ಇಂದ rows ಓದುವುದು
+1:11 Rows ಅನ್ನು dictionaries ಆಗಿ ಓದುವುದು
+1:26 csv.writer ಇಂದ rows ಬರೆಯುವುದು
+1:41 Walkthrough
+2:53 ಸಾಮಾನ್ಯ errors
+3:14 Quick check
+3:31 Recap
+4:12 Practice

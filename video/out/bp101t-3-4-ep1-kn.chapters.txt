@@ -1,0 +1,10 @@
+0:00 Intro
+0:21 ಮುಖ್ಯ ವಿಷಯ
+0:46 ಇಡೀ array ಮೇಲೆ maths
+0:58 ಒಂದೇ ಪದದಲ್ಲಿ statistics
+1:11 Condition ಇಂದ filter
+1:26 Walkthrough
+2:28 ಸಾಮಾನ್ಯ errors
+2:52 Quick check
+3:15 Recap
+3:57 Practice

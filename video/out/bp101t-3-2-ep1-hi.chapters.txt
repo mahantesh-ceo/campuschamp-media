@@ -1,0 +1,10 @@
+0:00 Intro
+0:21 मुख्य बात
+0:50 Tuple को unpack करना
+1:04 Dictionaries: key और value
+1:16 सुरक्षित lookup और loop
+1:31 Walkthrough
+2:27 आम errors
+2:46 Quick check
+3:08 Recap
+3:42 Practice

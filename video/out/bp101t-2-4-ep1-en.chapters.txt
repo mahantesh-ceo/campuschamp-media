@@ -1,0 +1,10 @@
+0:00 Intro
+0:21 Halving until the condition is False
+0:58 Repeat while a condition is True
+1:13 break: stop the loop now
+1:24 continue: skip to the next round
+1:35 Walkthrough
+2:37 Common errors
+2:59 Quick check
+3:18 Recap
+3:51 Practise

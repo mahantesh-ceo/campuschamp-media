@@ -1,0 +1,10 @@
+0:00 Intro
+0:20 मुख्य बात
+0:58 csv.reader से rows पढ़ना
+1:12 Rows को dictionaries की तरह पढ़ना
+1:27 csv.writer से rows लिखना
+1:40 Walkthrough
+2:57 आम errors
+3:19 Quick check
+3:37 Recap
+4:22 Practice

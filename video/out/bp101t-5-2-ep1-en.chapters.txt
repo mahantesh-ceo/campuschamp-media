@@ -1,0 +1,10 @@
+0:00 Intro
+0:23 From weights to bars
+1:03 How values are spread: plt.hist()
+1:21 Do two measurements move together? plt.scatter()
+1:37 Comparing groups: plt.boxplot()
+1:53 Walkthrough
+3:13 Common errors
+3:33 Quick check
+3:57 Recap
+4:40 Practise

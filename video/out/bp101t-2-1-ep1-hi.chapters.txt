@@ -1,0 +1,10 @@
+0:00 Intro
+0:20 मुख्य बात
+0:52 if: कुछ lines तभी चलाओ जब ज़रूरत हो
+1:08 if-else: दो में से एक रास्ता
+1:23 if-elif-else: कई में से एक रास्ता
+1:37 Walkthrough
+2:36 आम errors
+2:55 Quick check
+3:16 Recap
+3:49 Practice

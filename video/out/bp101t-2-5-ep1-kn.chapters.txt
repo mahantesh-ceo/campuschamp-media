@@ -1,0 +1,10 @@
+0:00 Intro
+0:18 ಮುಖ್ಯ ವಿಷಯ
+0:50 ನಿಮ್ಮ ಮೊದಲ function
+1:05 return: ಫಲಿತಾಂಶ ಹಿಂದೆ ಕಳಿಸುವುದು
+1:19 Default values ಮತ್ತು ಹೆಸರಿನ arguments
+1:31 Walkthrough
+2:25 ಸಾಮಾನ್ಯ errors
+2:49 Quick check
+3:07 Recap
+3:44 Practice

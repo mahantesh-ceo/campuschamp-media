@@ -1,0 +1,10 @@
+0:00 Intro
+0:21 How Python picks one branch
+0:52 if: run some lines only when needed
+1:08 if-else: one of two paths
+1:21 if-elif-else: one of many paths
+1:37 Walkthrough
+2:32 Common errors
+2:53 Quick check
+3:15 Recap
+3:48 Practise

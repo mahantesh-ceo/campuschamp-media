@@ -1,0 +1,10 @@
+0:00 Intro
+0:18 How a for loop goes round
+0:51 range(): a run of numbers
+1:03 Adding up with a loop
+1:18 An if inside a loop
+1:31 Walkthrough
+2:24 Common errors
+2:46 Quick check
+3:07 Recap
+3:45 Practise

@@ -1,0 +1,10 @@
+0:00 Intro
+0:23 मुख्य बात
+1:03 Values कैसे फैली हैं: plt.hist()
+1:20 क्या दो measurements साथ बदलती हैं? plt.scatter()
+1:37 Groups की तुलना: plt.boxplot()
+1:55 Walkthrough
+3:14 आम errors
+3:34 Quick check
+4:00 Recap
+4:48 Practice

@@ -1,0 +1,10 @@
+0:00 Intro
+0:19 Looking a value up by its key
+0:49 Unpacking a tuple
+1:03 Dictionaries: key and value
+1:17 Safe lookups and looping
+1:30 Walkthrough
+2:24 Common errors
+2:43 Quick check
+3:03 Recap
+3:35 Practise

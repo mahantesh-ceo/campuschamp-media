@@ -1,0 +1,10 @@
+0:00 Intro
+0:19 From the lab's file to a release decision
+1:06 Step 1: load the dataset
+1:21 Step 2: check each batch
+1:36 Step 3: summarise with NumPy
+1:50 Walkthrough
+3:13 Common errors
+3:35 Quick check
+3:59 Recap
+4:35 Practise

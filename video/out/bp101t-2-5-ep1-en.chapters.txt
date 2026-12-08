@@ -1,0 +1,10 @@
+0:00 Intro
+0:18 What happens when you call a function
+0:51 Your first function
+1:04 return: sending a result back
+1:17 Default values and named arguments
+1:31 Walkthrough
+2:30 Common errors
+2:53 Quick check
+3:12 Recap
+3:47 Practise

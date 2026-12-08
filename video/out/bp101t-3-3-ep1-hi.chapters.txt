@@ -1,0 +1,10 @@
+0:00 Intro
+0:21 मुख्य बात
+0:49 List में items जोड़ना
+0:59 Numbers को sort करना और सार निकालना
+1:11 Dictionary से गिनती
+1:25 Walkthrough
+2:26 आम errors
+2:49 Quick check
+3:08 Recap
+3:48 Practice

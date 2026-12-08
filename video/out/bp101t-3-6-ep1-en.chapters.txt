@@ -1,0 +1,10 @@
+0:00 Intro
+0:21 Counting through a dataset
+0:56 Selecting records
+1:11 Summaries by group
+1:24 Missing and impossible values
+1:35 Walkthrough
+2:55 Common errors
+3:17 Quick check
+3:36 Recap
+4:08 Practise

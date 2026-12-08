@@ -1,0 +1,10 @@
+0:00 Intro
+0:18 ಮುಖ್ಯ ವಿಷಯ
+0:51 ತೀರ್ಮಾನದ ಒಳಗೆ ತೀರ್ಮಾನ
+1:06 Nested if, ಅಥವಾ and?
+1:23 ಮೊದಲು value check ಮಾಡಿ
+1:35 Walkthrough
+2:43 ಸಾಮಾನ್ಯ errors
+3:09 Quick check
+3:29 Recap
+4:07 Practice
