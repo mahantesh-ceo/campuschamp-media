@@ -453,7 +453,7 @@ Other checks:
 
 | Rule | Result |
 |---|---|
-| No real town names; never "Bagalkot" | ✔ Searched all scripts, beats, bible and report: no hits. "Our country" (c2-14) and real Tamil script (c2-02, language unnamed) are not place names. |
+| No real town names; never the founder's home town | ✔ Searched all scripts, beats, bible and report: no hits. "Our country" (c2-14) and real Tamil script (c2-02, language unnamed) are not place names. |
 | No real pharmacy, hospital or brand names | ✔ Generic drugs only (Paracetamol, Amoxicillin, ORS). Unbranded makers (c3-12). Syllabus facts (NumPy, Pandas, Matplotlib, Windows, macOS, Linux, C, Java, JavaScript, Guido van Rossum) are allowed by the bible. Chat apps and word processors are never named ("the class group chat", "documents"). |
 | Never "donation" | ✔ No hits. |
 | No PCI or university approval claims | ✔ None. |
