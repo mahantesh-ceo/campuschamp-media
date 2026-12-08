@@ -1,5 +1,5 @@
 import json, os, tempfile, unittest
-from tools.pathway.bp101t_bites import propose_bites, propose_clips, write_bites
+from tools.pathway.bp101t_bites import propose_bites, propose_clips, clip_warnings, write_bites
 
 CODE = "# comment\nx = 1\n\nif x:\n    print(x)\n    print(x)\nx = 1\ny = 2\nz = 3\nw = 4\n"
 
@@ -125,6 +125,20 @@ class T(unittest.TestCase):
         b = by_id(bites)
         self.assertEqual([(b[i]["clip"]["from"], b[i]["clip"]["to"]) for i in ("c1", "c2", "c3")],
                          [(1, 3), (4, 5), (6, 7)])
+
+    def test_fewer_chapters_than_concepts_by_title(self):
+        heads = ["A concentration\u2013time curve", "Cmax and Tmax", "The therapeutic window",
+                 "AUC: the area under the curve", "Half-life on a log scale"]
+        l = lesson(explanation=[{"heading": h, "md": "m"} for h in heads], quiz=[], animations=[], tasks=[],
+                   exam={"short": [1], "long": []}, summary=["s"])
+        bites = propose_bites(l, {})
+        propose_clips(l, bites, [ep(1, "top", "Curves", [
+            "Intro", "The life of a dose", "Cmax and Tmax", "The therapeutic window",
+            "AUC: the area under the curve", "Walkthrough", "Common errors", "Quick check", "Recap"])])
+        b = by_id(bites)
+        self.assertEqual([b[i].get("clip", {}).get("from") for i in ("c1", "c2", "c3", "c4", "c5")],
+                         [1, 2, 3, 4, None])
+        self.assertEqual(clip_warnings(bites), ["concepts with no clip: c5"])
 
     def test_walkthrough_and_recap_homes(self):
         l = lesson(exam={"short": [1], "long": []}, summary=["s"])

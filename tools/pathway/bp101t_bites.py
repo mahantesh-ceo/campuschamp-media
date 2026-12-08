@@ -97,7 +97,55 @@ SKIP = re.compile(r"^(intro|quick check|what's next\??|practise.*|try it yoursel
 
 
 def _words(text):
-    return {w for w in re.findall(r"[^\W\d_]+", (text or "").lower()) if len(w) >= 4}
+    return {w.lower() for w in re.findall(r"[^\W\d_]+", text or "")
+            if len(w) >= 4 or (len(w) == 3 and w.isupper())}
+
+
+def _match_by_title(concept_titles, chapter_titles):
+    """For fewer chapters than concepts: chapter k -> concept index (or None), monotone."""
+    cw = [_words(t) for t in concept_titles]
+    nc, nk = len(cw), len(chapter_titles)
+    sc = [[len(_words(t) & c) for c in cw] for t in chapter_titles]
+    # best[k][q]: best total score using chapters k.. with concepts q.. (strictly increasing)
+    best = [[0] * (nc + 1) for _ in range(nk + 1)]
+    for k in range(nk - 1, -1, -1):
+        for q in range(nc - 1, -1, -1):
+            take = sc[k][q] + best[k + 1][q + 1] if sc[k][q] else -1
+            best[k][q] = max(take, best[k + 1][q], best[k][q + 1])
+    out, k, q = [None] * nk, 0, 0
+    while k < nk and q < nc:
+        if sc[k][q] and best[k][q] == sc[k][q] + best[k + 1][q + 1]:
+            out[k] = q
+            k, q = k + 1, q + 1
+        elif best[k][q] == best[k + 1][q]:
+            k += 1
+        else:
+            q += 1
+    used = {q for q in out if q is not None}
+    for k, q in enumerate(out):
+        if q is not None:
+            continue
+        lo = max([x for x in out[:k] if x is not None], default=-1)
+        hi = min([x for x in out[k + 1:] if x is not None], default=len(cw))
+        free = next((x for x in range(lo + 1, hi) if x not in used), None)
+        out[k] = free
+        if free is not None:
+            used.add(free)
+    return out
+
+
+def clip_warnings(bites):
+    w = []
+    miss = [b["id"] for b in bites if re.fullmatch(r"c\d+", b["id"]) and "clip" not in b]
+    if miss:
+        w.append("concepts with no clip: " + ", ".join(miss))
+    clipped = [b for b in bites if "clip" in b]
+    for i, a in enumerate(clipped):
+        for b in clipped[i + 1:]:
+            x, y = a["clip"], b["clip"]
+            if x["episode"] == y["episode"] and x["from"] <= y["to"] and y["from"] <= x["to"]:
+                w.append(f"chapters shared by {a['id']} and {b['id']}")
+    return w
 
 
 def _spread(n, chapters):
@@ -122,6 +170,7 @@ def propose_clips(lesson, bites, episodes):
     homes = {}      # bite id -> (episode, [chapter indexes])
     pool = []       # (episode number, [chapter indexes]) for concept bites, per episode
     recap_done = False
+    ch_titles = {}
     for ep in episodes or []:
         chs = (((ep.get("sources") or {}).get("en") or {}).get("chapters")) or []
         n = ep.get("episode")
@@ -129,6 +178,7 @@ def propose_clips(lesson, bites, episodes):
         rest = []
         for i, ch in enumerate(chs):
             title = str(ch[1]).strip() if len(ch) > 1 else ""
+            ch_titles[(n, i)] = title
             if SKIP.match(title):
                 continue
             if re.fullmatch(r"recap", title, re.I):
@@ -171,6 +221,14 @@ def propose_clips(lesson, bites, episodes):
         hi = starts[j + 1] if j + 1 < m else k
         if lo >= hi:
             continue
+        if len(rest) < hi - lo:
+            ids = concepts[lo:hi]
+            titles = [str((ch_titles.get((n, i)) or "")) for i in rest]
+            hits = _match_by_title([by_id[c].get("title") for c in ids], titles)
+            for i, q in zip(rest, hits):
+                if q is not None:
+                    by_id[ids[q]]["clip"] = {"episode": n, "from": i, "to": i}
+            continue
         for cid, (a, b) in zip(concepts[lo:hi], _spread(hi - lo, rest)):
             by_id[cid]["clip"] = {"episode": n, "from": a, "to": b}
 
@@ -198,6 +256,9 @@ def main(argv=None, bp_dir=BP_DIR):
     for lid in a.ids:
         missing = write_bites(os.path.join(bp_dir, lid), videos, a.force)
         print(f"{lid}: wrote bites")
+        with open(os.path.join(bp_dir, lid, "en.json"), encoding="utf-8") as f:
+            for w in clip_warnings(json.load(f)["bites"]):
+                print(f"{lid}: warning: {w}")
         if missing:
             print("needs a check: " + ", ".join(missing))
     return 0
