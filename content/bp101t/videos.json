@@ -4044,5 +4044,159 @@
         }
       }
     }
+  ],
+  "5-6": [
+    {
+      "episode": 1,
+      "placement": "top",
+      "title": {
+        "en": "Dissolution profiles",
+        "hi": "Dissolution profiles",
+        "kn": "Dissolution profiles"
+      },
+      "sources": {
+        "kn": {
+          "mp4": "media/bp101t/5-6/kn/ep1.mp4",
+          "poster": "media/bp101t/5-6/kn/ep1.jpg",
+          "seconds": 343,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              24,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              66,
+              "Dissolution profile"
+            ],
+            [
+              84,
+              "Batch pass ಆಗುತ್ತಾ? Q ಮತ್ತು stage S1"
+            ],
+            [
+              103,
+              "ಎರಡು products ಹೋಲಿಕೆ: similarity factor f2"
+            ],
+            [
+              120,
+              "Walkthrough"
+            ],
+            [
+              227,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              249,
+              "Quick check"
+            ],
+            [
+              278,
+              "Recap"
+            ],
+            [
+              336,
+              "Practice"
+            ]
+          ]
+        },
+        "hi": {
+          "mp4": "media/bp101t/5-6/hi/ep1.mp4",
+          "poster": "media/bp101t/5-6/hi/ep1.jpg",
+          "seconds": 335,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              23,
+              "मुख्य बात"
+            ],
+            [
+              62,
+              "Dissolution profile"
+            ],
+            [
+              78,
+              "क्या batch pass है? Q और stage S1"
+            ],
+            [
+              95,
+              "दो products की तुलना: similarity factor f2"
+            ],
+            [
+              111,
+              "Walkthrough"
+            ],
+            [
+              219,
+              "आम errors"
+            ],
+            [
+              241,
+              "Quick check"
+            ],
+            [
+              270,
+              "Recap"
+            ],
+            [
+              329,
+              "Practice"
+            ]
+          ]
+        },
+        "en": {
+          "mp4": "media/bp101t/5-6/en/ep1.mp4",
+          "poster": "media/bp101t/5-6/en/ep1.jpg",
+          "seconds": 337,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              23,
+              "Six vessels, one profile"
+            ],
+            [
+              61,
+              "A dissolution profile"
+            ],
+            [
+              79,
+              "Does the batch pass? Q and stage S1"
+            ],
+            [
+              97,
+              "Comparing two products: the similarity factor f2"
+            ],
+            [
+              114,
+              "Walkthrough"
+            ],
+            [
+              227,
+              "Common errors"
+            ],
+            [
+              248,
+              "Quick check"
+            ],
+            [
+              278,
+              "Recap"
+            ],
+            [
+              331,
+              "Practise"
+            ]
+          ]
+        }
+      }
+    }
   ]
 }
