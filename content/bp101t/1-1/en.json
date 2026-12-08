@@ -4,7 +4,7 @@
   "unitTitle": "Introduction to Python programming",
   "number": "1.1",
   "title": "What Python is and how a program runs",
-  "minutes": 10,
+  "minutes": 40,
   "free": true,
   "hook": {
     "title": "Your first program, today",
