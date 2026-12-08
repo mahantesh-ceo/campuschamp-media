@@ -39,6 +39,11 @@ class T(unittest.TestCase):
         l["explanation"][1]["callout"] = {"type": "tip", "title": "T", "md": "body"}
         self.assertEqual(by_id(propose_bites(l, {}))["c2"]["md"], "m2\n\n> **T.** body")
 
+    def test_quote_and_mdAfter_kept(self):
+        l = lesson()
+        l["explanation"][1].update(quote="q text", mdAfter="after text", callout="tip")
+        self.assertEqual(by_id(propose_bites(l, {}))["c2"]["md"], "m2\n\n> q text\n\nafter text\n\n> tip")
+
     def test_animation_placed_by_afterExplanation(self):
         b = by_id(propose_bites(lesson(), {}))
         self.assertEqual(b["c2"]["media"], {"kind": "animation", "ref": "an"})

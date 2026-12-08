@@ -48,6 +48,10 @@ def propose_bites(lesson, videos):
     bites = []
     for i, ex in enumerate(explanation):
         md = ex.get("md", "")
+        if ex.get("quote"):
+            md += "\n\n> " + ex["quote"]
+        if ex.get("mdAfter"):
+            md += "\n\n" + ex["mdAfter"]
         if ex.get("callout"):
             md += "\n\n> " + _callout(ex["callout"])
         b = {"id": f"c{i + 1}", "title": ex.get("heading", ""), "md": md}
