@@ -506,7 +506,7 @@
      "line": 4,
      "vars": {
       "data": "the file's text, 10 lines",
-      "qc": "a DataFrame, 9 rows x 5 columns"
+      "qc": "a DataFrame, 9 rows × 5 cols"
      },
      "output": null
     },
@@ -523,7 +523,7 @@
     {
      "line": 21,
      "vars": {
-      "qc": "a DataFrame, 8 rows x 5 columns"
+      "qc": "a DataFrame, 8 rows × 5 cols"
      },
      "output": null
     },
@@ -545,7 +545,7 @@
     {
      "line": 25,
      "vars": {
-      "tested": "a DataFrame, 6 rows x 5 columns"
+      "tested": "a DataFrame, 6 rows × 5 cols"
      },
      "output": null
     },

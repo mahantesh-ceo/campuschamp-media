@@ -530,7 +530,7 @@
     {
      "line": 17,
      "vars": {
-      "qc": "a DataFrame, 8 rows x 5 columns"
+      "qc": "a DataFrame, 8 rows × 5 cols"
      },
      "output": null
     },

@@ -114,7 +114,7 @@
         "output": null,
         "audio": "step-06.mp3",
         "vars": {
-          "register": "a DataFrame, 4 rows x 3 columns"
+          "register": "a DataFrame, 4 rows × 3 cols"
         }
       },
       {

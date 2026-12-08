@@ -486,7 +486,7 @@
      "line": 4,
      "vars": {
       "data": "the file's text, 11 lines",
-      "qc": "a DataFrame, 10 rows x 5 columns"
+      "qc": "a DataFrame, 10 rows × 5 cols"
      },
      "output": null
     },
@@ -520,7 +520,7 @@
     {
      "line": 25,
      "vars": {
-      "para": "a DataFrame, 3 rows x 6 columns"
+      "para": "a DataFrame, 3 rows × 6 cols"
      },
      "output": null
     },

@@ -97,7 +97,7 @@
         "audio": "step-02.mp3",
         "vars": {
           "data": "the file's text, 11 lines",
-          "qc": "a DataFrame, 10 rows x 5 columns"
+          "qc": "a DataFrame, 10 rows × 5 cols"
         }
       },
       {
@@ -139,7 +139,7 @@
         "output": null,
         "audio": "step-08.mp3",
         "vars": {
-          "para": "a DataFrame, 3 rows x 6 columns"
+          "para": "a DataFrame, 3 rows × 6 cols"
         }
       },
       {

@@ -98,7 +98,7 @@
         "output": null,
         "audio": "step-03.mp3",
         "vars": {
-          "log": "a DataFrame, 12 rows x 2 columns"
+          "log": "a DataFrame, 12 rows × 2 cols"
         }
       },
       {
@@ -131,7 +131,7 @@
         "output": null,
         "audio": "step-08.mp3",
         "vars": {
-          "high": "a DataFrame, 1 row x 2 columns"
+          "high": "a DataFrame, 1 row × 2 cols"
         }
       },
       {

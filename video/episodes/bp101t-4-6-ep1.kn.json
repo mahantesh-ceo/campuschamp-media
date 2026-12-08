@@ -461,21 +461,21 @@
      "line": 4,
      "vars": {
       "data": "the file's text, 13 lines",
-      "qc": "a DataFrame, 12 rows x 5 columns"
+      "qc": "a DataFrame, 12 rows × 5 cols"
      },
      "output": null
     },
     {
      "line": 22,
      "vars": {
-      "qc": "a DataFrame, 12 rows x 6 columns"
+      "qc": "a DataFrame, 12 rows × 6 cols"
      },
      "output": null
     },
     {
      "line": 23,
      "vars": {
-      "summary": "a DataFrame, 3 rows x 3 columns"
+      "summary": "a DataFrame, 3 rows × 3 cols"
      },
      "output": null
     },
