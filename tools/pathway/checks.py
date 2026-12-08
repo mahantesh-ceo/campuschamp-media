@@ -33,6 +33,8 @@ def check_errors(c):
         if not _s(c.get("why")):
             e.append("mcq needs a non-empty why")
     elif t == "parsons":
+        if c.get("mode") not in ("code", "steps"):
+            e.append("parsons mode must be 'code' or 'steps'")
         lines = c.get("lines")
         if not isinstance(lines, list) or len(lines) < 3:
             e.append("parsons needs at least 3 lines")
@@ -72,6 +74,8 @@ def check_errors(c):
     elif t in ("fixbug", "write"):
         if not _s(c.get("prompt")):
             e.append(f"{t} needs a prompt")
+        if not isinstance(c.get("starterCode"), str):
+            e.append(f"{t} needs a string starterCode")
         if not _s(c.get("expectedOutput")):
             e.append(f"{t} needs expectedOutput")
         if not isinstance(c.get("hints"), list):

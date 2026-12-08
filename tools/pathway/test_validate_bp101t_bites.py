@@ -142,6 +142,21 @@ class T(unittest.TestCase):
         self.assertEqual(banned_errors("A pharmacist checks batches"), [])
         self.assertTrue(banned_errors("Certified Pharmacist"))
 
+    def test_parsons_mode_required(self):
+        L = [{"text": "a", "indent": 0}, {"text": "b", "indent": 0}, {"text": "c", "indent": 0}]
+        self.has(check_errors({"type": "parsons", "lines": L}), "mode must be")
+        self.assertEqual(check_errors({"type": "parsons", "mode": "steps", "lines": L}), [])
+
+    def test_write_needs_starter_code_string(self):
+        c = {"type": "write", "prompt": "p", "expectedOutput": "1", "hints": []}
+        self.has(check_errors(c), "starterCode")
+        self.assertEqual(check_errors(dict(c, starterCode="")), [])
+
+    def test_bp101t_parsons_must_be_code(self):
+        def m(en):
+            en["bites"][5]["check"]["mode"] = "steps"
+        self.has(lesson_errors(self.build(m)), "parsons must be mode code in BP101T")
+
     def test_check_errors_basics(self):
         self.assertTrue(check_errors({"type": "spot", "lines": ["a", "b"], "wrong": [0, 0], "why": "x"}))
         self.assertTrue(check_errors({"type": "parsons", "lines": [{"text": "a", "indent": 0}] * 3}))

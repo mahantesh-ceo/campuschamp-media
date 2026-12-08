@@ -95,6 +95,10 @@ def lesson_errors(lesson_dir):
     for b in bites:
         if b.get("check") is not None:
             e += [f"{lid}: bite {b.get('id')}: {m}" for m in check_errors(b["check"])]
+    for b in bites:
+        c = b.get("check") or {}
+        if c.get("type") == "parsons" and c.get("mode") != "code":
+            e.append(f"{lid}: bite {b.get('id')}: parsons must be mode code in BP101T")
     if not any((b["check"] or {}).get("type") == "parsons" for b in learning):
         e.append(f"{lid}: no parsons bite among learning bites")
 
