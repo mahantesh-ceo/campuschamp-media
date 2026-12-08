@@ -1,0 +1,151 @@
+import copy, json, os, tempfile, unittest
+from tools.pathway.validate_bp101t_bites import lesson_errors
+from tools.pathway.checks import banned_errors, check_errors
+
+TASKS = [{"id": "t1", "starterCode": "print(1)", "expectedOutput": "1"},
+         {"id": "t2", "starterCode": "print(2)", "expectedOutput": "2"}]
+
+
+def mcq(i):
+    return {"id": f"b{i}", "title": f"Bite {i}", "md": "A pharmacist checks batches.",
+            "check": {"type": "mcq", "q": "Q?", "options": ["a", "b"], "answer": 1, "why": "because"}}
+
+
+def en_bites():
+    b = [mcq(i) for i in range(1, 6)]
+    b.append({"id": "b6", "title": "Order", "check": {"type": "parsons", "mode": "code", "prompt": "Order it",
+              "lines": [{"text": "a = 1", "indent": 0}, {"text": "b = 2", "indent": 0}, {"text": "print(a)", "indent": 0}]}})
+    b.append({"id": "b7", "title": "Fill", "check": {"type": "fill", "prompt": "p", "template": "x = ___",
+              "blanks": [["1"]]}})
+    for i, t in enumerate(TASKS):
+        b.append({"id": f"p{i}", "title": "Practice", "practice": True,
+                  "check": {"type": "write", "prompt": "do it", "starterCode": t["starterCode"],
+                            "expectedOutput": t["expectedOutput"], "hints": []}})
+    return b
+
+
+def tr_bites(bites):
+    out = []
+    for b in bites:
+        o = {"title": "T", "md": "m"}
+        c = b.get("check")
+        if c and c["type"] == "mcq":
+            o["check"] = {"q": "Q", "options": ["a", "b"], "why": "w"}
+        elif c and c["type"] == "fill":
+            o["check"] = {"prompt": "p", "template": "x = ___"}
+        elif c:
+            o["check"] = {"prompt": "p"}
+        out.append(o)
+    return out
+
+
+class T(unittest.TestCase):
+    def build(self, en_mut=None, tr_mut=None):
+        d = tempfile.mkdtemp()
+        lid = os.path.join(d, "1-1")
+        os.mkdir(lid)
+        en = {"id": "1-1", "tasks": copy.deepcopy(TASKS), "walkthrough": {"code": "x"},
+              "animations": [{"id": "anim1", "afterExplanation": 0}], "bites": en_bites()}
+        if en_mut:
+            en_mut(en)
+        json.dump(en, open(os.path.join(lid, "en.json"), "w"))
+        json.dump({"1-1": [{"episode": 1, "placement": "top", "title": {}, "sources": {}}]},
+                  open(os.path.join(d, "videos.json"), "w"))
+        for lang in ("hi", "kn"):
+            tr = {"translatedSections": ["bites"], "bites": tr_bites(en["bites"])}
+            if tr_mut:
+                tr_mut(lang, tr)
+            json.dump(tr, open(os.path.join(lid, f"{lang}.json"), "w"))
+        return lid
+
+    def has(self, errs, sub):
+        self.assertTrue(any(sub in e for e in errs), errs)
+
+    def test_valid_lesson_passes(self):
+        self.assertEqual(lesson_errors(self.build()), [])
+
+    def test_four_learning_bites_fails(self):
+        def m(en):
+            del en["bites"][:3]
+        self.has(lesson_errors(self.build(m, lambda l, t: t.update(bites=t["bites"][3:]))), "5-8 learning")
+
+    def test_no_parsons_fails(self):
+        def m(en):
+            en["bites"][5] = mcq(9)
+        self.has(lesson_errors(self.build(m)), "no parsons")
+
+    def test_mcq_answer_out_of_range_fails(self):
+        def m(en):
+            en["bites"][0]["check"]["answer"] = 5
+        self.has(lesson_errors(self.build(m)), "answer out of range")
+
+    def test_fill_blank_count_mismatch_fails(self):
+        def m(en):
+            en["bites"][6]["check"]["blanks"] = [["1"], ["2"]]
+        self.has(lesson_errors(self.build(m)), "blank count mismatch")
+
+    def test_empty_accepted_answer_fails(self):
+        def m(en):
+            en["bites"][6]["check"]["blanks"] = [[""]]
+        self.has(lesson_errors(self.build(m)), "none empty")
+
+    def test_practice_mismatch_with_tasks_fails(self):
+        def m(en):
+            en["bites"][-1]["check"]["expectedOutput"] = "wrong"
+        self.has(lesson_errors(self.build(m)), "practice mismatch")
+
+    def test_hi_bite_count_differs_fails(self):
+        self.has(lesson_errors(self.build(None, lambda l, t: l == "hi" and t["bites"].pop())), "hi: bite count")
+
+    def test_hi_bite_carries_answer_fails(self):
+        def m(l, t):
+            if l == "hi":
+                t["bites"][0]["check"]["answer"] = 1
+        self.has(lesson_errors(self.build(None, m)), "forbidden key 'answer'")
+
+    def test_hi_missing_bites_in_translatedSections_fails(self):
+        def m(l, t):
+            if l == "hi":
+                t["translatedSections"] = []
+        self.has(lesson_errors(self.build(None, m)), "translatedSections")
+
+    def test_translated_template_blank_count_fails(self):
+        def m(l, t):
+            if l == "kn":
+                t["bites"][6]["check"]["template"] = "x"
+        self.has(lesson_errors(self.build(None, m)), "template ___ count")
+
+    def test_unknown_animation_ref_fails(self):
+        def m(en):
+            en["bites"][1]["media"] = {"kind": "animation", "ref": "nope"}
+        self.has(lesson_errors(self.build(m)), "unknown animation ref")
+
+    def test_known_refs_pass(self):
+        def m(en):
+            en["bites"][1]["media"] = {"kind": "animation", "ref": "anim1"}
+            en["bites"][2]["media"] = {"kind": "walkthrough", "ref": "walkthrough"}
+            en["bites"].insert(3, {"id": "v", "title": "Watch", "media": {"kind": "video", "ref": "1"}})
+        self.assertEqual(lesson_errors(self.build(m)), [])
+
+    def test_banned_text_fails(self):
+        def m(en):
+            en["bites"][0]["md"] = "This is a PCI-approved course"
+        self.has(lesson_errors(self.build(m)), "banned text")
+
+    def test_banned_scan_skips_code(self):
+        def m(en):
+            en["bites"][-1]["check"]["starterCode"] = "# coming soon"
+            en["tasks"][-1]["starterCode"] = "# coming soon"
+        self.assertEqual(lesson_errors(self.build(m)), [])
+
+    def test_pharmacist_wording(self):
+        self.assertEqual(banned_errors("A pharmacist checks batches"), [])
+        self.assertTrue(banned_errors("Certified Pharmacist"))
+
+    def test_check_errors_basics(self):
+        self.assertTrue(check_errors({"type": "spot", "lines": ["a", "b"], "wrong": [0, 0], "why": "x"}))
+        self.assertTrue(check_errors({"type": "parsons", "lines": [{"text": "a", "indent": 0}] * 3}))
+
+
+if __name__ == "__main__":
+    unittest.main()
