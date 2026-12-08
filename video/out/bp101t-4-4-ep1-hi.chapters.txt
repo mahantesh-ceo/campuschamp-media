@@ -1,0 +1,10 @@
+0:00 Intro
+0:22 मुख्य बात
+1:24 Duplicates: duplicated() और drop_duplicates()
+1:40 Text साफ़ कीजिए: .str.strip() और .str.title()
+1:56 Number column में शब्द: pd.to_numeric()
+2:10 Walkthrough
+3:52 आम errors
+4:13 Quick check
+4:41 Recap
+5:23 Practice
