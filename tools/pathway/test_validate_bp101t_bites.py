@@ -45,6 +45,11 @@ def tr_bites(bites):
     return out
 
 
+def summary():
+    return {"id": "r2", "title": "Summary", "media": {"kind": "summary", "ref": "summary"},
+            "check": {"type": "mcq", "q": "Q?", "options": ["a", "b"], "answer": 0, "why": "because"}}
+
+
 class T(unittest.TestCase):
     def build(self, en_mut=None, tr_mut=None):
         d = tempfile.mkdtemp()
@@ -55,7 +60,9 @@ class T(unittest.TestCase):
         if en_mut:
             en_mut(en)
         json.dump(en, open(os.path.join(lid, "en.json"), "w"))
-        json.dump({"1-1": [{"episode": 1, "placement": "top", "title": {}, "sources": {}}]},
+        json.dump({"1-1": [{"episode": 1, "placement": "top", "title": {}, "sources": {
+            "en": {"chapters": [[0, "a"], [5, "b"], [9, "c"], [12, "d"]]},
+            "hi": {"chapters": [[0, "a"], [5, "b"], [9, "c"]]}}}]},
                   open(os.path.join(d, "videos.json"), "w"))
         for lang in ("hi", "kn"):
             tr = {"translatedSections": ["bites"], "bites": tr_bites(en["bites"])}
@@ -130,8 +137,43 @@ class T(unittest.TestCase):
         def m(en):
             en["bites"][1]["media"] = {"kind": "animation", "ref": "anim1"}
             en["bites"][2]["media"] = {"kind": "walkthrough", "ref": "walkthrough"}
-            en["bites"].insert(3, {"id": "v", "title": "Watch", "media": {"kind": "video", "ref": "1"}})
+            en["bites"][3]["clip"] = {"episode": 1, "from": 0, "to": 2}
+            en["bites"].append({"id": "r1", "title": "Exam Corner", "media": {"kind": "exam", "ref": "exam"}})
+            en["bites"].append(summary())
         self.assertEqual(lesson_errors(self.build(m)), [])
+
+    def test_clip_out_of_range(self):
+        for clip in ({"episode": 1, "from": 0, "to": 3},   # hi has only 3 chapters
+                     {"episode": 1, "from": 2, "to": 1}, {"episode": 1, "from": -1, "to": 1},
+                     {"episode": 7, "from": 0, "to": 1}):
+            self.has(lesson_errors(self.build(lambda en, c=clip: en["bites"][0].update(clip=c))), "clip")
+
+    def test_clip_not_on_practice(self):
+        self.has(lesson_errors(self.build(lambda en: en["bites"][-1].update(clip={"episode": 1, "from": 0, "to": 1}))), "clip")
+
+    def test_video_bite_rejected(self):
+        def m(en):
+            en["bites"].insert(3, {"id": "v", "title": "Watch", "media": {"kind": "video", "ref": "1"}})
+        self.has(lesson_errors(self.build(m)), "video")
+
+    def test_summary_needs_check(self):
+        def m(en):
+            en["bites"].append({"id": "r2", "title": "Summary", "media": {"kind": "summary", "ref": "summary"}})
+        self.has(lesson_errors(self.build(m)), "r2")
+
+    def test_revise_bites_must_be_last_in_order(self):
+        def m(en):
+            en["bites"].insert(2, {"id": "r1", "title": "Exam Corner", "media": {"kind": "exam", "ref": "exam"}})
+        self.has(lesson_errors(self.build(m)), "last")
+        def m2(en):
+            en["bites"].append(summary())
+            en["bites"].append({"id": "r1", "title": "Exam Corner", "media": {"kind": "exam", "ref": "exam"}})
+        self.has(lesson_errors(self.build(m2)), "r1 must come before r2")
+
+    def test_clip_forbidden_in_translation(self):
+        def tm(lang, tr):
+            tr["bites"][0]["clip"] = {"episode": 1, "from": 0, "to": 1}
+        self.has(lesson_errors(self.build(None, tm)), "forbidden key 'clip'")
 
     def test_banned_text_fails(self):
         def m(en):

@@ -74,10 +74,6 @@ def propose_bites(lesson, videos):
                            "media": {"kind": "walkthrough", "ref": "walkthrough"},
                            "check": _parsons(wt.get("code"))})
 
-    if (videos or {}).get(lesson.get("id")):
-        bites.append({"id": "v1", "title": "Watch the lesson video",
-                      "media": {"kind": "video", "ref": "1"}})
-
     for j, t in enumerate(lesson.get("tasks") or []):
         title = t.get("title", "")
         kind = "fixbug" if re.search(r"fix|bug", title, re.I) else "write"
@@ -87,7 +83,96 @@ def propose_bites(lesson, videos):
                                 "expectedOutput": t.get("expectedOutput", ""),
                                 "hints": t.get("hints", []),
                                 "mustContain": (t.get("check") or {}).get("mustContain", [])}})
+
+    exam = lesson.get("exam") or {}
+    if (exam.get("short") or []) + (exam.get("long") or []):
+        bites.append({"id": "r1", "title": "Exam Corner", "media": {"kind": "exam", "ref": "exam"}})
+    if lesson.get("summary"):
+        bites.append({"id": "r2", "title": "Summary", "media": {"kind": "summary", "ref": "summary"}})
+    propose_clips(lesson, bites, (videos or {}).get(lesson.get("id")) or [])
     return bites
+
+
+SKIP = re.compile(r"^(intro|quick check|what's next\??|practise.*|try it yourself)$", re.I)
+
+
+def _words(text):
+    return {w for w in re.findall(r"[^\W\d_]+", (text or "").lower()) if len(w) >= 4}
+
+
+def _spread(n, chapters):
+    """Assign n concepts to the ordered chapter indexes: one each, ranges, or shared when short."""
+    c = len(chapters)
+    if c == 0:
+        return []
+    if c >= n:
+        out, pos = [], 0
+        for i in range(n):
+            size = c // n + (1 if i < c % n else 0)
+            out.append((chapters[pos], chapters[pos + size - 1]))
+            pos += size
+        return out
+    return [(chapters[i * c // n],) * 2 for i in range(n)]
+
+
+def propose_clips(lesson, bites, episodes):
+    """Set a proposed `clip` {episode, from, to} (chapter indexes) on bites, in place."""
+    by_id = {b["id"]: b for b in bites}
+    concepts = [b["id"] for b in bites if re.fullmatch(r"c\d+", b["id"])]
+    homes = {}      # bite id -> (episode, [chapter indexes])
+    pool = []       # (episode number, [chapter indexes]) for concept bites, per episode
+    recap_done = False
+    for ep in episodes or []:
+        chs = (((ep.get("sources") or {}).get("en") or {}).get("chapters")) or []
+        n = ep.get("episode")
+        walk = ep.get("placement") == "walkthrough"
+        rest = []
+        for i, ch in enumerate(chs):
+            title = str(ch[1]).strip() if len(ch) > 1 else ""
+            if SKIP.match(title):
+                continue
+            if re.fullmatch(r"recap", title, re.I):
+                if not recap_done:
+                    recap_done = True
+                    homes["r2"] = (n, [i])
+            elif re.search(r"errors|mistakes", title, re.I):
+                homes.setdefault("r1", (n, [i]))
+            elif re.fullmatch(r"walkthrough", title, re.I):
+                homes.setdefault("w1", (n, [i]))
+            else:
+                rest.append(i)
+        if walk:
+            if rest:
+                homes.setdefault("w1", (n, rest))
+        elif rest:
+            pool.append((ep, n, rest))
+    for bid, (n, idx) in homes.items():
+        if bid in by_id and idx:
+            by_id[bid]["clip"] = {"episode": n, "from": min(idx), "to": max(idx)}
+
+    if not concepts or not pool:
+        return
+    k, m = len(concepts), len(pool)
+    starts = [i * k // m for i in range(m)]
+    for j, (ep, _n, _r) in enumerate(pool):
+        if ep.get("placement") != "explanation":
+            continue
+        ew = _words(((ep.get("title") or {}).get("en")))
+        hit = next((q for q, cid in enumerate(concepts)
+                    if ew & _words(by_id[cid].get("title"))), None)
+        if hit is not None:
+            starts[j] = hit
+            for i in range(j):
+                starts[i] = min(starts[i], hit)
+            for i in range(j + 1, m):
+                starts[i] = max(starts[i], min(hit + 1, k))
+    for j, (_ep, n, rest) in enumerate(pool):
+        lo = starts[j]
+        hi = starts[j + 1] if j + 1 < m else k
+        if lo >= hi:
+            continue
+        for cid, (a, b) in zip(concepts[lo:hi], _spread(hi - lo, rest)):
+            by_id[cid]["clip"] = {"episode": n, "from": a, "to": b}
 
 
 def write_bites(lesson_dir, videos, force=False):
@@ -100,7 +185,7 @@ def write_bites(lesson_dir, videos, force=False):
     with open(path, "w", encoding="utf-8") as f:
         json.dump(lesson, f, ensure_ascii=False, indent=2)
         f.write("\n")
-    return [b["id"] for b in lesson["bites"] if not b.get("check") and (b.get("media") or {}).get("kind") != "video"]
+    return [b["id"] for b in lesson["bites"] if not b.get("check") and (b.get("media") or {}).get("kind") != "exam"]
 
 
 def main(argv=None, bp_dir=BP_DIR):

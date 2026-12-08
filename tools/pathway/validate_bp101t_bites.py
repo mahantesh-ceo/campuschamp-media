@@ -2,8 +2,8 @@
 """Validate BP101T lesson bites.
 
 media.ref mapping: walkthrough -> ref is free text, the lesson needs a walkthrough object;
-animation -> ref is an animation id in en.json; video -> ref is an episode number
-(string or int) in content/bp101t/videos.json[lesson-id].
+animation -> ref is an animation id in en.json; exam/summary -> ref is exam/summary.
+clip {episode, from, to} (chapter indexes) is checked against content/bp101t/videos.json[lesson-id].
 """
 import argparse
 import json
@@ -19,7 +19,7 @@ else:
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 BP_DIR = os.path.join(ROOT, "content", "bp101t")
-FORBIDDEN = ["id", "media", "practice", "type", "mode", "answer", "blanks", "wrong", "lines",
+FORBIDDEN = ["id", "media", "clip", "practice", "type", "mode", "answer", "blanks", "wrong", "lines",
              "distractors", "starterCode", "expectedOutput", "mustContain"]
 
 
@@ -130,18 +130,51 @@ def lesson_errors(lesson_dir):
                 if c.get(k) != t.get(k):
                     e.append(f"{lid}: practice mismatch: bite {p.get('id')} {k} differs from task {i + 1}")
 
-    videos = [b for b in bites if isinstance(b.get("media"), dict) and b["media"].get("kind") == "video"]
-    if len(videos) > 1:
-        e.append(f"{lid}: at most one video bite, found {len(videos)}")
-    for b in videos:
-        if b.get("check"):
-            e.append(f"{lid}: video bite {b.get('id')} must have no check")
     for b in bites:
-        if not b.get("check") and b not in videos:
-            e.append(f"{lid}: bite {b.get('id')} has no check and is not a video bite")
+        if isinstance(b.get("media"), dict) and b["media"].get("kind") == "video":
+            e.append(f"{lid}: bite {b.get('id')}: video bites are gone, use clip")
+    revise = [b.get("id") for b in bites if b.get("id") in ("r1", "r2")]
+    if revise != [x for x in ("r1", "r2") if x in revise]:
+        e.append(f"{lid}: r1 must come before r2")
+    tail = [b.get("id") for b in bites[len(bites) - len(revise):]] if revise else []
+    if tail != revise:
+        e.append(f"{lid}: r1/r2 must be the last bites")
+    for b in bites:
+        if not b.get("check") and b.get("id") != "r1":
+            e.append(f"{lid}: bite {b.get('id')} has no check")
+        if b.get("id") == "r1" and b.get("check"):
+            e.append(f"{lid}: bite r1 must have no check")
+
+    try:
+        v = _load(os.path.join(os.path.dirname(os.path.normpath(lesson_dir)), "videos.json"))
+    except (OSError, ValueError):
+        v = {}
+    eps = {str(x.get("episode")): x for x in v.get(lid) or [] if isinstance(x, dict)}
+    for b in bites:
+        if "clip" not in b:
+            continue
+        cl, bid = b["clip"], b.get("id")
+        if b.get("practice") is True:
+            e.append(f"{lid}: bite {bid}: clip is not allowed on practice bites")
+        ok = (isinstance(cl, dict) and all(isinstance(cl.get(k), int) and not isinstance(cl.get(k), bool)
+                                           for k in ("episode", "from", "to")))
+        if not ok:
+            e.append(f"{lid}: bite {bid}: clip needs integer episode, from, to")
+            continue
+        ep = eps.get(str(cl["episode"]))
+        if ep is None:
+            e.append(f"{lid}: bite {bid}: clip episode {cl['episode']} not in videos.json")
+            continue
+        for lang, src in sorted((ep.get("sources") or {}).items()):
+            chs = src.get("chapters") if isinstance(src, dict) else None
+            if chs and not 0 <= cl["from"] <= cl["to"] < len(chs):
+                e.append(f"{lid}: bite {bid}: clip {cl['from']}-{cl['to']} out of range for {lang} "
+                         f"({len(chs)} chapters)")
+        if not any(isinstance(s_, dict) and s_.get("chapters") for s_ in (ep.get("sources") or {}).values()):
+            if not 0 <= cl["from"] <= cl["to"]:
+                e.append(f"{lid}: bite {bid}: clip from/to out of range")
 
     anim_ids = {a.get("id") for a in en.get("animations") or []}
-    eps = None
     for b in bites:
         m = b.get("media")
         if not m:
@@ -156,15 +189,9 @@ def lesson_errors(lesson_dir):
         elif kind == "animation":
             if ref not in anim_ids:
                 e.append(f"{lid}: bite {b.get('id')}: unknown animation ref {ref!r}")
-        elif kind == "video":
-            if eps is None:
-                try:
-                    v = _load(os.path.join(os.path.dirname(os.path.normpath(lesson_dir)), "videos.json"))
-                except (OSError, ValueError):
-                    v = {}
-                eps = {str(x.get("episode")) for x in v.get(lid) or [] if isinstance(x, dict)}
-            if str(ref) not in eps:
-                e.append(f"{lid}: bite {b.get('id')}: unknown video episode ref {ref!r}")
+        elif kind in ("exam", "summary"):
+            if ref != kind:
+                e.append(f"{lid}: bite {b.get('id')}: media {kind} ref must be {kind!r}")
         else:
             e.append(f"{lid}: bite {b.get('id')}: unknown media kind {kind!r}")
 

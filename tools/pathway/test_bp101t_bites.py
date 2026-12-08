@@ -1,5 +1,5 @@
 import json, os, tempfile, unittest
-from tools.pathway.bp101t_bites import propose_bites, write_bites
+from tools.pathway.bp101t_bites import propose_bites, propose_clips, write_bites
 
 CODE = "# comment\nx = 1\n\nif x:\n    print(x)\n    print(x)\nx = 1\ny = 2\nz = 3\nw = 4\n"
 
@@ -18,6 +18,12 @@ def lesson(**kw):
                     "hints": [], "check": {"type": "contains", "mustContain": []}}]}
     d.update(kw)
     return d
+
+
+def ep(n, placement, title, chapters):
+    return {"episode": n, "placement": placement, "title": {"en": title},
+            "sources": {"en": {"mp4": "x", "poster": "y", "seconds": 60,
+                               "chapters": [[i * 10, t] for i, t in enumerate(chapters)]}}}
 
 
 def by_id(bites):
@@ -67,12 +73,89 @@ class T(unittest.TestCase):
                                       {"text": "print(x)", "indent": 1}, {"text": "y = 2", "indent": 0},
                                       {"text": "z = 3", "indent": 0}])
 
-    def test_video_bite_only_when_published(self):
-        self.assertNotIn("v1", by_id(propose_bites(lesson(), {})))
-        v = by_id(propose_bites(lesson(), {"9-9": [{"episode": 1}]}))["v1"]
-        self.assertEqual(v["media"], {"kind": "video", "ref": "1"})
-        self.assertEqual(v["title"], "Watch the lesson video")
-        self.assertNotIn("check", v)
+    def test_no_video_bite(self):
+        ids = [b["id"] for b in propose_bites(lesson(), {"9-9": [ep(1, "top", "Intro talk", ["A", "B", "C"])]})]
+        self.assertNotIn("v1", ids)
+        self.assertFalse([b for b in propose_bites(lesson(), {}) if (b.get("media") or {}).get("kind") == "video"])
+
+    def test_revise_bites_last(self):
+        bites = propose_bites(lesson(exam={"short": [1], "long": []}, summary=["s"]), {})
+        self.assertEqual([b["id"] for b in bites][-4:], ["p1", "p2", "r1", "r2"])
+        b = by_id(bites)
+        self.assertEqual(b["r1"], {"id": "r1", "title": "Exam Corner", "media": {"kind": "exam", "ref": "exam"}})
+        self.assertEqual(b["r2"], {"id": "r2", "title": "Summary", "media": {"kind": "summary", "ref": "summary"}})
+
+    def test_no_exam_bite_without_questions(self):
+        ids = [b["id"] for b in propose_bites(lesson(exam={"note": "n", "short": [], "long": []}, summary=["s"]), {})]
+        self.assertNotIn("r1", ids)
+        self.assertEqual(ids[-1], "r2")
+        ids = [b["id"] for b in propose_bites(lesson(exam={"short": [1], "long": []}), {})]
+        self.assertEqual(ids[-1], "r1")
+        self.assertNotIn("r2", ids)
+
+    def test_summary_reported_as_needing_check(self):
+        d = tempfile.mkdtemp()
+        with open(os.path.join(d, "en.json"), "w") as f:
+            json.dump(lesson(exam={"short": [1], "long": []}, summary=["s"]), f)
+        self.assertEqual(write_bites(d, {}), ["c3", "r2"])
+
+    def test_clips_match_counts_one_each(self):
+        l = lesson()
+        bites = propose_bites(l, {})
+        propose_clips(l, bites, [ep(1, "top", "Topic", ["Intro", "One", "Two", "Three", "Quick check"])])
+        b = by_id(bites)
+        self.assertEqual([b[i]["clip"] for i in ("c1", "c2", "c3")],
+                         [{"episode": 1, "from": 1, "to": 1}, {"episode": 1, "from": 2, "to": 2},
+                          {"episode": 1, "from": 3, "to": 3}])
+        self.assertNotIn("clip", b["p1"])
+
+    def test_clips_skip_intro_quick_check_practise(self):
+        l = lesson()
+        bites = propose_bites(l, {})
+        titles = ["Intro", "A", "Practise free", "B", "Quick check", "What's next?", "C", "Try it yourself"]
+        propose_clips(l, bites, [ep(1, "top", "Topic", titles)])
+        b = by_id(bites)
+        self.assertEqual([(b[i]["clip"]["from"], b[i]["clip"]["to"]) for i in ("c1", "c2", "c3")],
+                         [(1, 1), (3, 3), (6, 6)])
+
+    def test_clips_ranges_when_more_chapters(self):
+        l = lesson()
+        bites = propose_bites(l, {})
+        propose_clips(l, bites, [ep(1, "top", "Topic", ["Intro"] + list("ABCDEFG"))])
+        b = by_id(bites)
+        self.assertEqual([(b[i]["clip"]["from"], b[i]["clip"]["to"]) for i in ("c1", "c2", "c3")],
+                         [(1, 3), (4, 5), (6, 7)])
+
+    def test_walkthrough_and_recap_homes(self):
+        l = lesson(exam={"short": [1], "long": []}, summary=["s"])
+        bites = propose_bites(l, {})
+        propose_clips(l, bites, [ep(1, "top", "Topic", ["Intro", "A", "B", "C", "Walkthrough", "Common errors",
+                                                         "Quick check", "Recap", "Recap"])])
+        b = by_id(bites)
+        self.assertEqual(b["w1"]["clip"], {"episode": 1, "from": 4, "to": 4})
+        self.assertEqual(b["r1"]["clip"], {"episode": 1, "from": 5, "to": 5})
+        self.assertEqual(b["r2"]["clip"], {"episode": 1, "from": 7, "to": 7})
+        self.assertEqual(b["c3"]["clip"], {"episode": 1, "from": 3, "to": 3})
+
+    def test_three_episode_lesson_by_title(self):
+        l = lesson(id="1-1", exam={"short": [1], "long": []}, summary=["s"],
+                   explanation=[{"heading": "What is a program?", "md": "a"},
+                                {"heading": "What is a programming language?", "md": "b"},
+                                {"heading": "Why Python?", "md": "c"},
+                                {"heading": "How does Python run a program?", "md": "d"}],
+                   quiz=[], animations=[], tasks=[])
+        eps = [ep(1, "top", "What is a program?", ["Intro", "P1", "P2", "P3", "P4", "Quick check", "Recap"]),
+               ep(2, "explanation", "Why Python?", ["Intro", "Y1", "Y2", "Y3", "Y4", "Quick check", "Recap"]),
+               ep(3, "walkthrough", "Your first program", ["Intro", "Your first program", "3 beginner mistakes",
+                                                           "Quick check", "Recap", "Try it yourself"])]
+        bites = propose_bites(l, {"1-1": eps})
+        self.assertEqual([b["id"] for b in bites], ["c1", "c2", "c3", "c4", "w1", "r1", "r2"])
+        b = by_id(bites)
+        c = lambda i: (b[i]["clip"]["episode"], b[i]["clip"]["from"], b[i]["clip"]["to"])
+        self.assertEqual([c("c1"), c("c2"), c("c3"), c("c4")], [(1, 1, 2), (1, 3, 4), (2, 1, 2), (2, 3, 4)])
+        self.assertEqual(c("w1"), (3, 1, 1))
+        self.assertEqual(c("r1"), (3, 2, 2))
+        self.assertEqual(c("r2"), (1, 6, 6))
 
     def test_find_the_bug_task_is_fixbug(self):
         p = by_id(propose_bites(lesson(), {}))["p1"]
