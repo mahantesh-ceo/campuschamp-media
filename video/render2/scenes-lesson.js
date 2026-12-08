@@ -99,9 +99,12 @@ window.addScenes(({ $, $$, clamp, ease, ap, lerp, esc, show, pop, S, E, bg, T })
         // card
         const lines = a.lines || [];
         const lh = Math.max(16, Math.min(34, (p.h - 46) / Math.max(1, lines.length)));
+        // a long line steps the card's text down so it fits the width (12px padding each side; 0.6em per monospace character)
+        const longest = Math.max(1, ...lines.map((l) => l.length));
+        const fsz = Math.max(11, Math.min(16, lh * 0.62, a.mono ? (p.w - 26) / (longest * 0.6) : 99));
         return `<div class="act" data-id="${a.id}" style="${base};border-radius:16px;background:#0b1023;border:1.5px solid ${c};overflow:hidden">
             <div style="display:flex;align-items:center;gap:8px;padding:8px 12px;background:${c}26;color:#fff;font-family:var(--head);font-weight:700;font-size:15px"><span>${a.icon || ''}</span>${esc(a.title || '')}</div>
-            <div style="padding:6px 0">${lines.map((l, i) => `<div class="cl" data-i="${i}" style="height:${lh}px;display:flex;align-items:center;padding:0 12px;font-family:${a.mono ? 'var(--mono)' : 'var(--body)'};font-variant-ligatures:none;font-size:${Math.min(16, lh * 0.62)}px;color:#e2e8f0;white-space:pre"><span>${a.mono ? hl(l) : esc(l)}</span></div>`).join('')}</div></div>`;
+            <div style="padding:6px 0">${lines.map((l, i) => `<div class="cl" data-i="${i}" style="height:${lh}px;display:flex;align-items:center;padding:0 12px;font-family:${a.mono ? 'var(--mono)' : 'var(--body)'};font-variant-ligatures:none;font-size:${fsz}px;color:#e2e8f0;white-space:pre"><span>${a.mono ? hl(l) : esc(l)}</span></div>`).join('')}</div></div>`;
       };
       return `${bg(['#0f2a4a', '#0a1a33', '#040b18'])}
         <svg id="wires" class="abs" style="left:320px;top:120px;width:1280px;height:736px;overflow:visible" viewBox="0 0 800 460"></svg>
@@ -143,9 +146,13 @@ window.addScenes(({ $, $$, clamp, ease, ap, lerp, esc, show, pop, S, E, bg, T })
         const o = $('.tout', n);
         if (o) {
           o.textContent = x.out.join('\n');
-          // header ~30px and 16px padding; 1.5 line height; never below 11px
-          const rows = Math.max(1, x.out.length), h = d.actors.find((q) => q.id === n.dataset.id).desktop.h;
-          o.style.fontSize = `${Math.max(11, Math.min(16, (h - 46) / (rows * 1.5)))}px`;
+          // the panel grows down into free canvas (to the 460px edge) to hold every line at 16px;
+          // only then does the text step down (header ~29px, 16px padding, 1.5 line height; never below 11px)
+          const box = d.actors.find((q) => q.id === n.dataset.id).desktop;
+          const rows = Math.max(1, o.textContent.split('\n').length);
+          const H = Math.max(box.h, Math.min(45 + rows * 24, 460 - box.y));
+          n.style.height = `${H}px`;
+          o.style.fontSize = `${Math.max(11, Math.min(16, (H - 45) / (rows * 1.5)))}px`;
         }
         $$('.cl', n).forEach((r, i) => glowRow(r, i === x.hl ? 1 : 0, '253,230,138'));
       });
