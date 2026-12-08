@@ -56,12 +56,14 @@ def check_errors(c):
             if tpl.count("___") != len(blanks):
                 e.append(f"fill blank count mismatch: template has {tpl.count('___')}, blanks has {len(blanks)}")
             for i, b in enumerate(blanks):
-                if not isinstance(b, list) or not b or any(not isinstance(x, str) or x == "" for x in b):
+                if not isinstance(b, list) or not b or any(not isinstance(x, str) or x.strip() == "" for x in b):
                     e.append(f"fill blank {i} needs accepted answers, none empty")
     elif t == "spot":
         lines, wrong = c.get("lines"), c.get("wrong")
         if not isinstance(lines, list) or len(lines) < 2:
             e.append("spot needs at least 2 lines")
+        elif any(not isinstance(l, str) for l in lines):
+            e.append("spot lines must all be strings")
         elif not isinstance(wrong, list) or not wrong:
             e.append("spot wrong must be non-empty")
         else:

@@ -75,6 +75,17 @@ def _banned(bites, label):
     return e
 
 
+def _chk(b):
+    c = b.get("check")
+    return c if isinstance(c, dict) else {}
+
+
+def _same_len(lid, lang, i, ec, tc, key, e):
+    if key in tc and isinstance(ec.get(key), list):
+        if not isinstance(tc[key], list) or len(tc[key]) != len(ec[key]):
+            e.append(f"{lid}/{lang}: bite {i + 1} {key} length differs from en")
+
+
 def lesson_errors(lesson_dir):
     lid = os.path.basename(os.path.normpath(lesson_dir))
     try:
@@ -85,6 +96,13 @@ def lesson_errors(lesson_dir):
     if not isinstance(bites, list) or not bites:
         return [f"{lid}: no bites"]
     e = []
+    bad = [i + 1 for i, b in enumerate(bites) if not isinstance(b, dict)]
+    if bad:
+        return [f"{lid}: bite {i} is not an object" for i in bad]
+    for i, b in enumerate(bites):
+        for k in ("id", "title"):
+            if not isinstance(b.get(k), str) or not b[k].strip():
+                e.append(f"{lid}: bite {i + 1} needs a non-empty string {k}")
     ids = [b.get("id") for b in bites]
     if len(set(ids)) != len(ids):
         e.append(f"{lid}: duplicate bite ids")
@@ -96,10 +114,10 @@ def lesson_errors(lesson_dir):
         if b.get("check") is not None:
             e += [f"{lid}: bite {b.get('id')}: {m}" for m in check_errors(b["check"])]
     for b in bites:
-        c = b.get("check") or {}
+        c = _chk(b)
         if c.get("type") == "parsons" and c.get("mode") != "code":
             e.append(f"{lid}: bite {b.get('id')}: parsons must be mode code in BP101T")
-    if not any((b["check"] or {}).get("type") == "parsons" for b in learning):
+    if not any(_chk(b).get("type") == "parsons" for b in learning):
         e.append(f"{lid}: no parsons bite among learning bites")
 
     tasks = en.get("tasks") or []
@@ -107,7 +125,7 @@ def lesson_errors(lesson_dir):
         e.append(f"{lid}: practice mismatch: {len(practice)} practice bites vs {len(tasks)} tasks")
     else:
         for i, (p, t) in enumerate(zip(practice, tasks)):
-            c = p.get("check") or {}
+            c = _chk(p)
             for k in ("starterCode", "expectedOutput"):
                 if c.get(k) != t.get(k):
                     e.append(f"{lid}: practice mismatch: bite {p.get('id')} {k} differs from task {i + 1}")
@@ -127,6 +145,9 @@ def lesson_errors(lesson_dir):
     for b in bites:
         m = b.get("media")
         if not m:
+            continue
+        if not isinstance(m, dict):
+            e.append(f"{lid}: bite {b.get('id')}: media is not an object")
             continue
         kind, ref = m.get("kind"), m.get("ref")
         if kind == "walkthrough":
@@ -163,12 +184,23 @@ def lesson_errors(lesson_dir):
         if len(tb) != len(bites):
             e.append(f"{lid}/{lang}: bite count {len(tb)} differs from en {len(bites)}")
         for i, b in enumerate(tb):
+            if not isinstance(b, dict):
+                e.append(f"{lid}/{lang}: bite {i + 1} is not an object")
+                continue
             for k in sorted(set(_keys(b)) & set(FORBIDDEN)):
                 e.append(f"{lid}/{lang}: bite {i + 1} carries forbidden key {k!r}")
             if i < len(bites):
-                ec, tc = (bites[i].get("check") or {}), (b.get("check") or {})
-                if "template" in tc and "template" in ec and tc["template"].count("___") != ec["template"].count("___"):
-                    e.append(f"{lid}/{lang}: bite {i + 1} template ___ count differs from en")
+                ec, tc = _chk(bites[i]), _chk(b)
+                if "template" in tc and "template" in ec:
+                    if not isinstance(tc["template"], str):
+                        e.append(f"{lid}/{lang}: bite {i + 1} template must be a string")
+                    elif tc["template"].count("___") != ec["template"].count("___"):
+                        e.append(f"{lid}/{lang}: bite {i + 1} template ___ count differs from en")
+                for key in ("options", "hints"):
+                    _same_len(lid, lang, i, ec, tc, key, e)
+                if "hints" in b and isinstance(bites[i].get("hints"), list):
+                    if not isinstance(b["hints"], list) or len(b["hints"]) != len(bites[i]["hints"]):
+                        e.append(f"{lid}/{lang}: bite {i + 1} hints length differs from en")
         e += _banned(tb, f"{lid}/{lang}")
     return e
 

@@ -28,7 +28,13 @@ def tr_bites(bites):
     out = []
     for b in bites:
         o = {"title": "T", "md": "m"}
+        if not isinstance(b, dict):
+            out.append(o)
+            continue
         c = b.get("check")
+        if c is not None and not isinstance(c, dict):
+            out.append(o)
+            continue
         if c and c["type"] == "mcq":
             o["check"] = {"q": "Q", "options": ["a", "b"], "why": "w"}
         elif c and c["type"] == "fill":
@@ -160,6 +166,55 @@ class T(unittest.TestCase):
     def test_check_errors_basics(self):
         self.assertTrue(check_errors({"type": "spot", "lines": ["a", "b"], "wrong": [0, 0], "why": "x"}))
         self.assertTrue(check_errors({"type": "parsons", "lines": [{"text": "a", "indent": 0}] * 3}))
+
+    def test_non_dict_bite_is_an_error(self):
+        def m(en):
+            en["bites"][2] = "oops"
+        self.has(lesson_errors(self.build(m)), "bite 3 is not an object")
+
+    def test_non_dict_check_is_an_error(self):
+        def m(en):
+            en["bites"][0]["check"] = "oops"
+        self.has(lesson_errors(self.build(m)), "check is not an object")
+
+    def test_non_string_translated_template_is_an_error(self):
+        def m(l, t):
+            if l == "hi":
+                t["bites"][6]["check"]["template"] = 5
+        self.has(lesson_errors(self.build(None, m)), "template must be a string")
+
+    def test_bite_needs_id_and_title(self):
+        def m(en):
+            en["bites"][0]["id"] = ""
+            del en["bites"][1]["title"]
+        errs = lesson_errors(self.build(m))
+        self.has(errs, "bite 1 needs a non-empty string id")
+        self.has(errs, "bite 2 needs a non-empty string title")
+
+    def test_translated_options_length_must_match(self):
+        def m(l, t):
+            if l == "kn":
+                t["bites"][0]["check"]["options"] = ["a"]
+        self.has(lesson_errors(self.build(None, m)), "options length differs")
+
+    def test_translated_hints_length_must_match(self):
+        def m(en):
+            en["bites"][-1]["check"]["hints"] = ["h1", "h2"]
+            en["bites"][0]["hints"] = ["x", "y"]
+
+        def t(l, tr):
+            if l == "hi":
+                tr["bites"][-1]["check"]["hints"] = ["h1"]
+                tr["bites"][0]["hints"] = ["x"]
+        errs = lesson_errors(self.build(m, t))
+        self.has(errs, "bite 9 hints length differs")
+        self.has(errs, "bite 1 hints length differs")
+
+    def test_whitespace_only_fill_answer_fails(self):
+        self.assertTrue(check_errors({"type": "fill", "template": "x = ___", "blanks": [["  "]]}))
+
+    def test_spot_lines_must_be_strings(self):
+        self.has(check_errors({"type": "spot", "lines": ["a", 3], "wrong": [0], "why": "x"}), "lines must all be strings")
 
 
 if __name__ == "__main__":
