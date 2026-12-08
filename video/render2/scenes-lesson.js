@@ -39,7 +39,13 @@ window.addScenes(({ $, $$, clamp, ease, ap, lerp, esc, show, pop, S, E, bg, T })
     // opts.maxH: height the code rows may take, so long programs shrink instead of running under the subtitles
     // opts.view: at most this many rows show at once; a longer program scrolls (see lwalk) instead of shrinking
     const view = opts.view ? Math.min(opts.view, rows.length) : rows.length;
-    const fs = Math.min(fontFor(rows, w, opts.max || 34), opts.maxH ? Math.floor(opts.maxH / view / 1.9) : 99);
+    let fs = Math.min(fontFor(rows, w, opts.max || 34), opts.maxH ? Math.floor(opts.maxH / view / 1.9) : 99);
+    // A line that would still run past the panel's right edge at that size: step down to the size that fits
+    // (26px padding each side, the line-number gutter, 0.6em per monospace character), but not below 16px.
+    const longest = Math.max(...rows.map((r) => r.length), 10);
+    const gutter = opts.prompt ? 1.2 : String(rows.length).length * 0.62 + 0.9;
+    const fits = Math.floor((w - 52) / (longest * 0.6 + gutter));
+    if (fits < fs) fs = Math.max(16, fits);
     const rh = Math.round(fs * 1.9);
     return { rh, top: y, html: `<div id="${id}" class="abs" style="left:${x}px;top:${y}px;width:${w}px;opacity:0;border-radius:28px;background:#0b1023;border:1.5px solid #2b3466;box-shadow:0 30px 70px rgba(0,0,0,.5);overflow:hidden">
       <div style="display:flex;align-items:center;gap:10px;padding:16px 24px;background:#111633;border-bottom:1.5px solid #1e293b"><i style="width:14px;height:14px;border-radius:50%;background:#fb7185"></i><i style="width:14px;height:14px;border-radius:50%;background:#fbbf24"></i><i style="width:14px;height:14px;border-radius:50%;background:#34d399"></i><span style="margin-left:12px;color:#94a3b8;font-family:var(--mono);font-variant-ligatures:none;font-size:22px">${esc(file)}</span></div>
