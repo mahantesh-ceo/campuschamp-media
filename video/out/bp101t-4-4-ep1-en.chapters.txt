@@ -1,0 +1,10 @@
+0:00 Intro
+0:21 Four problems, four lines
+1:22 Duplicates: duplicated() and drop_duplicates()
+1:36 Tidy the text: .str.strip() and .str.title()
+1:50 Words in a number column: pd.to_numeric()
+2:06 Walkthrough
+3:45 Common errors
+4:06 Quick check
+4:36 Recap
+5:15 Practise
