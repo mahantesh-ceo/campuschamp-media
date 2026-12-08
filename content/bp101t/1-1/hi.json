@@ -160,7 +160,7 @@
     },
     {
       "title": "एक medicine label बनाइए",
-      "md": "एक program लिखिए जो यह label print करे। Daily dose (250 × 4) Python से **calculate** करवाइए; 1000 खुद type मत कीजिए।",
+      "md": "एक program लिखिए जो यह label print करे। Daily dose (250 × 3) Python से **calculate** करवाइए; 750 खुद type मत कीजिए।",
       "hints": [
         "हर line के लिए एक print() use करें।",
         "Strength वाली line के लिए try करें: print(\"Strength  :\", 250, \"mg\")।"

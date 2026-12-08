@@ -140,7 +140,7 @@
     },
     {
       "mistake": "Copying code from WhatsApp or Word with curly quotes “ ”",
-      "see": "SyntaxError: invalid character '“'",
+      "see": "SyntaxError: invalid character '“' (U+201C)",
       "fix": "Use straight quotes \" \". Type the quotes yourself in the editor."
     },
     {
@@ -173,18 +173,18 @@
     {
       "id": "t2",
       "title": "Make a medicine label",
-      "md": "Write a program that prints this label. Let Python **calculate** the daily dose (250 × 4); don't type 1000 yourself.",
-      "expectedOutput": "===== CAMPUS CHAMP PHARMACY =====\nPatient   : Ananya\nDrug      : Amoxicillin\nStrength  : 250 mg\nFrequency : 4 times a day\nDaily dose: 1000 mg\n=================================",
+      "md": "Write a program that prints this label. Let Python **calculate** the daily dose (250 × 3); don't type 750 yourself.",
+      "expectedOutput": "======== CAMPUS PHARMACY ========\nPatient   : Ananya\nDrug      : Amoxicillin\nStrength  : 250 mg\nFrequency : 3 times a day\nDaily dose: 750 mg\n=================================",
       "starterCode": "# Prescription label\n",
       "hints": [
         "Use one print() for each line.",
         "For the strength line, try print(\"Strength  :\", 250, \"mg\")."
       ],
-      "solution": "# Prescription label\nprint(\"===== CAMPUS CHAMP PHARMACY =====\")\nprint(\"Patient   : Ananya\")\nprint(\"Drug      : Amoxicillin\")\nprint(\"Strength  :\", 250, \"mg\")\nprint(\"Frequency : 4 times a day\")\nprint(\"Daily dose:\", 250 * 4, \"mg\")\nprint(\"=================================\")",
+      "solution": "# Prescription label\nprint(\"======== CAMPUS PHARMACY ========\")\nprint(\"Patient   : Ananya\")\nprint(\"Drug      : Amoxicillin\")\nprint(\"Strength  :\", 250, \"mg\")\nprint(\"Frequency : 3 times a day\")\nprint(\"Daily dose:\", 250 * 3, \"mg\")\nprint(\"=================================\")",
       "check": {
         "type": "exactOutput",
         "mustContain": [
-          "250 * 4"
+          "250 * 3"
         ]
       }
     },
