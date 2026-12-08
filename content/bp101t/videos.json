@@ -14,19 +14,157 @@
           "mp4": "media/bp101t/1-1/kn/ep1.mp4",
           "poster": "media/bp101t/1-1/kn/ep1.jpg",
           "seconds": 247,
-          "youtube": "SpjgrEaNvJ4"
+          "youtube": "SpjgrEaNvJ4",
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              20,
+              "ಒಂದು prescription"
+            ],
+            [
+              56,
+              "Clear ಆಗಿರದಿದ್ರೆ?"
+            ],
+            [
+              80,
+              "Computer ಅನ್ನು ಭೇಟಿ ಮಾಡಿ"
+            ],
+            [
+              120,
+              "Program"
+            ],
+            [
+              141,
+              "Exactly ಅಂದ್ರೆ exactly"
+            ],
+            [
+              168,
+              "ನಿಮ್ಮ ಸುತ್ತಾ programs"
+            ],
+            [
+              189,
+              "Quick check"
+            ],
+            [
+              210,
+              "Recap"
+            ],
+            [
+              226,
+              "ಮುಂದೆ ಏನು?"
+            ],
+            [
+              241,
+              "Practise free"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/1-1/hi/ep1.mp4",
           "poster": "media/bp101t/1-1/hi/ep1.jpg",
           "seconds": 266,
-          "youtube": "Evo4PKgHAxQ"
+          "youtube": "Evo4PKgHAxQ",
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              21,
+              "एक prescription"
+            ],
+            [
+              61,
+              "Clear न हो तो?"
+            ],
+            [
+              88,
+              "मिलिए computer से"
+            ],
+            [
+              129,
+              "Program"
+            ],
+            [
+              150,
+              "Exactly मतलब exactly"
+            ],
+            [
+              178,
+              "आपके आस-पास programs"
+            ],
+            [
+              202,
+              "Quick check"
+            ],
+            [
+              226,
+              "Recap"
+            ],
+            [
+              244,
+              "आगे क्या?"
+            ],
+            [
+              259,
+              "Practise free"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/1-1/en/ep1.mp4",
           "poster": "media/bp101t/1-1/en/ep1.jpg",
           "seconds": 264,
-          "youtube": "4iSguiTigoI"
+          "youtube": "4iSguiTigoI",
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              21,
+              "One prescription"
+            ],
+            [
+              59,
+              "When it isn't clear"
+            ],
+            [
+              85,
+              "Meet the computer"
+            ],
+            [
+              129,
+              "Program"
+            ],
+            [
+              151,
+              "Exactly means exactly"
+            ],
+            [
+              180,
+              "Programs all around you"
+            ],
+            [
+              206,
+              "Quick check"
+            ],
+            [
+              227,
+              "Recap"
+            ],
+            [
+              242,
+              "What's next?"
+            ],
+            [
+              257,
+              "Practise free"
+            ]
+          ]
         }
       }
     },
@@ -43,19 +181,157 @@
           "mp4": "media/bp101t/1-1/kn/ep2.mp4",
           "poster": "media/bp101t/1-1/kn/ep2.jpg",
           "seconds": 274,
-          "youtube": "dZlxXYNsH7k"
+          "youtube": "dZlxXYNsH7k",
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              31,
+              "ಒಂದು common ಭಾಷೆ"
+            ],
+            [
+              56,
+              "Python ಪರಿಚಯ"
+            ],
+            [
+              80,
+              "English ತರಹ ಓದಬಹುದು"
+            ],
+            [
+              109,
+              "Free, libraries ಜೊತೆ"
+            ],
+            [
+              141,
+              "Pharmacy ಯಲ್ಲಿ Python"
+            ],
+            [
+              172,
+              "ಒಂದೊಂದೇ line"
+            ],
+            [
+              207,
+              "Quick check"
+            ],
+            [
+              224,
+              "Recap"
+            ],
+            [
+              249,
+              "ಮುಂದೆ ಏನು?"
+            ],
+            [
+              267,
+              "Practise free"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/1-1/hi/ep2.mp4",
           "poster": "media/bp101t/1-1/hi/ep2.jpg",
           "seconds": 289,
-          "youtube": "hNDkav-zjYc"
+          "youtube": "hNDkav-zjYc",
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              32,
+              "एक common भाषा"
+            ],
+            [
+              60,
+              "मिलिए Python से"
+            ],
+            [
+              84,
+              "English जैसी आसान"
+            ],
+            [
+              115,
+              "Free, libraries के साथ"
+            ],
+            [
+              151,
+              "Pharmacy में Python"
+            ],
+            [
+              183,
+              "एक-एक line"
+            ],
+            [
+              217,
+              "Quick check"
+            ],
+            [
+              236,
+              "Recap"
+            ],
+            [
+              262,
+              "आगे क्या?"
+            ],
+            [
+              282,
+              "Practise free"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/1-1/en/ep2.mp4",
           "poster": "media/bp101t/1-1/en/ep2.jpg",
           "seconds": 281,
-          "youtube": "ceqSRXohqyA"
+          "youtube": "ceqSRXohqyA",
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              29,
+              "A common language"
+            ],
+            [
+              54,
+              "Meet Python"
+            ],
+            [
+              77,
+              "Reads like English"
+            ],
+            [
+              105,
+              "Free, with libraries"
+            ],
+            [
+              141,
+              "Python in pharmacy"
+            ],
+            [
+              171,
+              "Line by line"
+            ],
+            [
+              208,
+              "Quick check"
+            ],
+            [
+              229,
+              "Recap"
+            ],
+            [
+              253,
+              "What's next?"
+            ],
+            [
+              274,
+              "Practise free"
+            ]
+          ]
         }
       }
     },
@@ -72,19 +348,133 @@
           "mp4": "media/bp101t/1-1/kn/ep3.mp4",
           "poster": "media/bp101t/1-1/kn/ep3.jpg",
           "seconds": 237,
-          "youtube": "HfC9c1ZQNWo"
+          "youtube": "HfC9c1ZQNWo",
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              21,
+              "ನಿಮ್ಮ ಮೊದಲ program"
+            ],
+            [
+              83,
+              "ಒಂದು NameError"
+            ],
+            [
+              112,
+              "ಒಂದು SyntaxError"
+            ],
+            [
+              138,
+              "Beginners ಮಾಡೋ 3 ತಪ್ಪು"
+            ],
+            [
+              167,
+              "Quick check"
+            ],
+            [
+              187,
+              "Recap"
+            ],
+            [
+              208,
+              "ನೀವೇ try ಮಾಡಿ"
+            ],
+            [
+              231,
+              "Practise free"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/1-1/hi/ep3.mp4",
           "poster": "media/bp101t/1-1/hi/ep3.jpg",
           "seconds": 254,
-          "youtube": "k-5dfLo5mgA"
+          "youtube": "k-5dfLo5mgA",
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              23,
+              "आपका पहला program"
+            ],
+            [
+              89,
+              "एक NameError"
+            ],
+            [
+              122,
+              "एक SyntaxError"
+            ],
+            [
+              148,
+              "Beginners की 3 गलतियाँ"
+            ],
+            [
+              179,
+              "Quick check"
+            ],
+            [
+              201,
+              "Recap"
+            ],
+            [
+              224,
+              "खुद try कीजिए"
+            ],
+            [
+              248,
+              "Practise free"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/1-1/en/ep3.mp4",
           "poster": "media/bp101t/1-1/en/ep3.jpg",
           "seconds": 246,
-          "youtube": "DtcYU3sC9JY"
+          "youtube": "DtcYU3sC9JY",
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              20,
+              "Your first program"
+            ],
+            [
+              87,
+              "A NameError"
+            ],
+            [
+              117,
+              "A SyntaxError"
+            ],
+            [
+              144,
+              "3 beginner mistakes"
+            ],
+            [
+              175,
+              "Quick check"
+            ],
+            [
+              197,
+              "Recap"
+            ],
+            [
+              216,
+              "Try it yourself"
+            ],
+            [
+              240,
+              "Practise free"
+            ]
+          ]
         }
       }
     }
@@ -104,19 +494,145 @@
           "poster": "media/bp101t/1-2/kn/ep1.jpg",
           "seconds": 256,
           "youtube": "IhpQqYgcn6g",
-          "thumbnail": true
+          "thumbnail": true,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              22,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              65,
+              "\"Python install ಮಾಡೋದು\" ಅಂದ್ರೆ ಏನು?"
+            ],
+            [
+              82,
+              "ಮೂರು popular IDEs"
+            ],
+            [
+              101,
+              "Laptop ಇಲ್ವಾ? Browser use ಮಾಡಿ"
+            ],
+            [
+              114,
+              "Walkthrough"
+            ],
+            [
+              165,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              192,
+              "Quick check"
+            ],
+            [
+              215,
+              "Recap"
+            ],
+            [
+              249,
+              "Practice"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/1-2/hi/ep1.mp4",
           "poster": "media/bp101t/1-2/hi/ep1.jpg",
           "seconds": 259,
-          "youtube": "mpp4BqF-W2s"
+          "youtube": "mpp4BqF-W2s",
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              19,
+              "मुख्य बात"
+            ],
+            [
+              61,
+              "\"Python install करना\" मतलब क्या?"
+            ],
+            [
+              78,
+              "तीन popular IDEs"
+            ],
+            [
+              100,
+              "Laptop नहीं है? Browser use कीजिए"
+            ],
+            [
+              114,
+              "Walkthrough"
+            ],
+            [
+              167,
+              "आम errors"
+            ],
+            [
+              194,
+              "Quick check"
+            ],
+            [
+              215,
+              "Recap"
+            ],
+            [
+              253,
+              "Practice"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/1-2/en/ep1.mp4",
           "poster": "media/bp101t/1-2/en/ep1.jpg",
           "seconds": 254,
-          "youtube": "-Zz-M6-fwfw"
+          "youtube": "-Zz-M6-fwfw",
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              21,
+              "Text editor vs IDE"
+            ],
+            [
+              58,
+              "What does \"installing Python\" mean?"
+            ],
+            [
+              74,
+              "Three popular IDEs"
+            ],
+            [
+              93,
+              "No laptop? Use the browser"
+            ],
+            [
+              108,
+              "Walkthrough"
+            ],
+            [
+              159,
+              "Common errors"
+            ],
+            [
+              185,
+              "Quick check"
+            ],
+            [
+              210,
+              "Recap"
+            ],
+            [
+              247,
+              "Practise"
+            ]
+          ]
         }
       }
     }
@@ -136,19 +652,145 @@
           "poster": "media/bp101t/1-3/kn/ep1.jpg",
           "seconds": 265,
           "youtube": "FOnhNxF9XWM",
-          "thumbnail": true
+          "thumbnail": true,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              16,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              57,
+              "Variable ಅಂದ್ರೆ ಏನು?"
+            ],
+            [
+              72,
+              "type() ಇಂದ type check ಮಾಡೋದು"
+            ],
+            [
+              86,
+              "Data types ಯಾಕೆ ಮುಖ್ಯ"
+            ],
+            [
+              101,
+              "Walkthrough"
+            ],
+            [
+              180,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              200,
+              "Quick check"
+            ],
+            [
+              220,
+              "Recap"
+            ],
+            [
+              258,
+              "Practice"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/1-3/hi/ep1.mp4",
           "poster": "media/bp101t/1-3/hi/ep1.jpg",
           "seconds": 270,
-          "youtube": "1PCJqqbHKW8"
+          "youtube": "1PCJqqbHKW8",
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              18,
+              "मुख्य बात"
+            ],
+            [
+              61,
+              "Variable क्या है?"
+            ],
+            [
+              76,
+              "type() से type check करना"
+            ],
+            [
+              90,
+              "Data types क्यों ज़रूरी हैं"
+            ],
+            [
+              101,
+              "Walkthrough"
+            ],
+            [
+              179,
+              "आम errors"
+            ],
+            [
+              201,
+              "Quick check"
+            ],
+            [
+              221,
+              "Recap"
+            ],
+            [
+              264,
+              "Practice"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/1-3/en/ep1.mp4",
           "poster": "media/bp101t/1-3/en/ep1.jpg",
           "seconds": 276,
-          "youtube": "cCQjmXQYvGU"
+          "youtube": "cCQjmXQYvGU",
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              18,
+              "Variables are labelled boxes"
+            ],
+            [
+              62,
+              "What is a variable?"
+            ],
+            [
+              76,
+              "Checking the type with type()"
+            ],
+            [
+              92,
+              "Why data types matter"
+            ],
+            [
+              106,
+              "Walkthrough"
+            ],
+            [
+              187,
+              "Common errors"
+            ],
+            [
+              210,
+              "Quick check"
+            ],
+            [
+              230,
+              "Recap"
+            ],
+            [
+              269,
+              "Practise"
+            ]
+          ]
         }
       }
     }
@@ -168,19 +810,145 @@
           "poster": "media/bp101t/1-4/kn/ep1.jpg",
           "seconds": 247,
           "youtube": "fEnVAUjDdD0",
-          "thumbnail": true
+          "thumbnail": true,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              18,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              48,
+              "Data types ನಡುವೆ ಬದಲಾಯಿಸೋದು"
+            ],
+            [
+              60,
+              "Arithmetic operators"
+            ],
+            [
+              74,
+              "Logical operators: and, or, not"
+            ],
+            [
+              85,
+              "Walkthrough"
+            ],
+            [
+              155,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              172,
+              "Quick check"
+            ],
+            [
+              193,
+              "Recap"
+            ],
+            [
+              240,
+              "Practice"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/1-4/hi/ep1.mp4",
           "poster": "media/bp101t/1-4/hi/ep1.jpg",
           "seconds": 248,
-          "youtube": "XnyQmwCROro"
+          "youtube": "XnyQmwCROro",
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              16,
+              "मुख्य बात"
+            ],
+            [
+              46,
+              "Data types के बीच बदलना"
+            ],
+            [
+              59,
+              "Arithmetic operators"
+            ],
+            [
+              74,
+              "Logical operators: and, or, not"
+            ],
+            [
+              86,
+              "Walkthrough"
+            ],
+            [
+              156,
+              "आम errors"
+            ],
+            [
+              174,
+              "Quick check"
+            ],
+            [
+              196,
+              "Recap"
+            ],
+            [
+              241,
+              "Practice"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/1-4/en/ep1.mp4",
           "poster": "media/bp101t/1-4/en/ep1.jpg",
           "seconds": 250,
-          "youtube": "zzVS9NX7qog"
+          "youtube": "zzVS9NX7qog",
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              17,
+              "Splitting tablets into strips"
+            ],
+            [
+              46,
+              "Converting between data types"
+            ],
+            [
+              59,
+              "Arithmetic operators"
+            ],
+            [
+              73,
+              "Logical operators: and, or, not"
+            ],
+            [
+              84,
+              "Walkthrough"
+            ],
+            [
+              153,
+              "Common errors"
+            ],
+            [
+              170,
+              "Quick check"
+            ],
+            [
+              191,
+              "Recap"
+            ],
+            [
+              243,
+              "Practise"
+            ]
+          ]
         }
       }
     }
@@ -200,19 +968,145 @@
           "poster": "media/bp101t/1-5/kn/ep1.jpg",
           "seconds": 234,
           "youtube": "_ffdH_p3bG0",
-          "thumbnail": true
+          "thumbnail": true,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              19,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              59,
+              "input() ಇಂದ ಪ್ರಶ್ನೆ ಕೇಳೋದು"
+            ],
+            [
+              68,
+              "f-strings: text ಒಳಗೆ values"
+            ],
+            [
+              81,
+              "Decimal places ನಿಗದಿ ಮಾಡೋದು"
+            ],
+            [
+              92,
+              "Walkthrough"
+            ],
+            [
+              151,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              176,
+              "Quick check"
+            ],
+            [
+              195,
+              "Recap"
+            ],
+            [
+              227,
+              "Practice"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/1-5/hi/ep1.mp4",
           "poster": "media/bp101t/1-5/hi/ep1.jpg",
           "seconds": 237,
-          "youtube": "rBYPGoIRYYM"
+          "youtube": "rBYPGoIRYYM",
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              19,
+              "मुख्य बात"
+            ],
+            [
+              57,
+              "input() से सवाल पूछना"
+            ],
+            [
+              68,
+              "f-strings: text के अंदर values"
+            ],
+            [
+              80,
+              "Decimal places तय करना"
+            ],
+            [
+              93,
+              "Walkthrough"
+            ],
+            [
+              152,
+              "आम errors"
+            ],
+            [
+              177,
+              "Quick check"
+            ],
+            [
+              196,
+              "Recap"
+            ],
+            [
+              230,
+              "Practice"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/1-5/en/ep1.mp4",
           "poster": "media/bp101t/1-5/en/ep1.jpg",
           "seconds": 241,
-          "youtube": "of60rwsE79c"
+          "youtube": "of60rwsE79c",
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              19,
+              "From the keyboard to a number"
+            ],
+            [
+              58,
+              "Asking a question with input()"
+            ],
+            [
+              68,
+              "f-strings: values inside text"
+            ],
+            [
+              80,
+              "Fixing the number of decimal places"
+            ],
+            [
+              92,
+              "Walkthrough"
+            ],
+            [
+              155,
+              "Common errors"
+            ],
+            [
+              181,
+              "Quick check"
+            ],
+            [
+              202,
+              "Recap"
+            ],
+            [
+              235,
+              "Practise"
+            ]
+          ]
         }
       }
     }
@@ -232,19 +1126,145 @@
           "poster": "media/bp101t/1-6/kn/ep1.jpg",
           "seconds": 227,
           "youtube": "c_617Bj40Nc",
-          "thumbnail": true
+          "thumbnail": true,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              22,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              51,
+              "Strings: ಸೇರಿಸೋದು, ಪುನರಾವರ್ತಿಸೋದು, ಅಳೆಯೋದು"
+            ],
+            [
+              62,
+              "Slicing: string ನ ಒಂದು ಭಾಗ"
+            ],
+            [
+              76,
+              "String methods: text ಸರಿ ಮಾಡೋದು"
+            ],
+            [
+              89,
+              "Walkthrough"
+            ],
+            [
+              151,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              170,
+              "Quick check"
+            ],
+            [
+              188,
+              "Recap"
+            ],
+            [
+              221,
+              "Practice"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/1-6/hi/ep1.mp4",
           "poster": "media/bp101t/1-6/hi/ep1.jpg",
           "seconds": 236,
-          "youtube": "ootkg7hy5Ks"
+          "youtube": "ootkg7hy5Ks",
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              21,
+              "मुख्य बात"
+            ],
+            [
+              52,
+              "Strings: जोड़ना, दोहराना, नापना"
+            ],
+            [
+              63,
+              "Slicing: string का एक हिस्सा"
+            ],
+            [
+              76,
+              "String methods: text साफ़ करना"
+            ],
+            [
+              90,
+              "Walkthrough"
+            ],
+            [
+              155,
+              "आम errors"
+            ],
+            [
+              174,
+              "Quick check"
+            ],
+            [
+              193,
+              "Recap"
+            ],
+            [
+              229,
+              "Practice"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/1-6/en/ep1.mp4",
           "poster": "media/bp101t/1-6/en/ep1.jpg",
           "seconds": 232,
-          "youtube": "CXZn8ho4R1U"
+          "youtube": "CXZn8ho4R1U",
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              21,
+              "Slicing a batch code"
+            ],
+            [
+              48,
+              "Strings: joining, repeating, measuring"
+            ],
+            [
+              59,
+              "Slicing: a piece of a string"
+            ],
+            [
+              71,
+              "String methods: cleaning text"
+            ],
+            [
+              86,
+              "Walkthrough"
+            ],
+            [
+              150,
+              "Common errors"
+            ],
+            [
+              170,
+              "Quick check"
+            ],
+            [
+              190,
+              "Recap"
+            ],
+            [
+              226,
+              "Practise"
+            ]
+          ]
         }
       }
     }
@@ -264,19 +1284,145 @@
           "poster": "media/bp101t/1-7/kn/ep1.jpg",
           "seconds": 240,
           "youtube": "YT8b6JpDOoU",
-          "thumbnail": true
+          "thumbnail": true,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              18,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              48,
+              "Modules ಮತ್ತು libraries"
+            ],
+            [
+              60,
+              "Import ಮಾಡುವ ಮೂರು ವಿಧಾನಗಳು"
+            ],
+            [
+              71,
+              "pip ಇಂದ install ಮತ್ತು uninstall"
+            ],
+            [
+              88,
+              "Walkthrough"
+            ],
+            [
+              142,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              167,
+              "Quick check"
+            ],
+            [
+              190,
+              "Recap"
+            ],
+            [
+              233,
+              "Practice"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/1-7/hi/ep1.mp4",
           "poster": "media/bp101t/1-7/hi/ep1.jpg",
           "seconds": 238,
-          "youtube": "GJuYx6lRKJw"
+          "youtube": "GJuYx6lRKJw",
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              19,
+              "मुख्य बात"
+            ],
+            [
+              53,
+              "Modules और libraries"
+            ],
+            [
+              65,
+              "Import करने के तीन तरीके"
+            ],
+            [
+              77,
+              "pip से install और uninstall करना"
+            ],
+            [
+              93,
+              "Walkthrough"
+            ],
+            [
+              144,
+              "आम errors"
+            ],
+            [
+              167,
+              "Quick check"
+            ],
+            [
+              189,
+              "Recap"
+            ],
+            [
+              231,
+              "Practice"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/1-7/en/ep1.mp4",
           "poster": "media/bp101t/1-7/en/ep1.jpg",
           "seconds": 236,
-          "youtube": "8krSlcysC-A"
+          "youtube": "8krSlcysC-A",
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              20,
+              "From PyPI to your program"
+            ],
+            [
+              47,
+              "Modules and libraries"
+            ],
+            [
+              59,
+              "Three ways to import"
+            ],
+            [
+              71,
+              "Installing and uninstalling with pip"
+            ],
+            [
+              87,
+              "Walkthrough"
+            ],
+            [
+              138,
+              "Common errors"
+            ],
+            [
+              166,
+              "Quick check"
+            ],
+            [
+              188,
+              "Recap"
+            ],
+            [
+              230,
+              "Practise"
+            ]
+          ]
         }
       }
     }
@@ -294,17 +1440,143 @@
         "kn": {
           "mp4": "media/bp101t/2-1/kn/ep1.mp4",
           "poster": "media/bp101t/2-1/kn/ep1.jpg",
-          "seconds": 239
+          "seconds": 239,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              20,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              51,
+              "if: ಬೇಕಾದಾಗ ಮಾತ್ರ ಕೆಲವು lines run ಮಾಡಿ"
+            ],
+            [
+              69,
+              "if-else: ಎರಡರಲ್ಲಿ ಒಂದು ದಾರಿ"
+            ],
+            [
+              84,
+              "if-elif-else: ಹಲವರಲ್ಲಿ ಒಂದು ದಾರಿ"
+            ],
+            [
+              100,
+              "Walkthrough"
+            ],
+            [
+              155,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              175,
+              "Quick check"
+            ],
+            [
+              197,
+              "Recap"
+            ],
+            [
+              233,
+              "Practice"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/2-1/hi/ep1.mp4",
           "poster": "media/bp101t/2-1/hi/ep1.jpg",
-          "seconds": 236
+          "seconds": 236,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              20,
+              "मुख्य बात"
+            ],
+            [
+              52,
+              "if: कुछ lines तभी चलाओ जब ज़रूरत हो"
+            ],
+            [
+              68,
+              "if-else: दो में से एक रास्ता"
+            ],
+            [
+              83,
+              "if-elif-else: कई में से एक रास्ता"
+            ],
+            [
+              97,
+              "Walkthrough"
+            ],
+            [
+              156,
+              "आम errors"
+            ],
+            [
+              175,
+              "Quick check"
+            ],
+            [
+              196,
+              "Recap"
+            ],
+            [
+              229,
+              "Practice"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/2-1/en/ep1.mp4",
           "poster": "media/bp101t/2-1/en/ep1.jpg",
-          "seconds": 235
+          "seconds": 235,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              21,
+              "How Python picks one branch"
+            ],
+            [
+              52,
+              "if: run some lines only when needed"
+            ],
+            [
+              68,
+              "if-else: one of two paths"
+            ],
+            [
+              81,
+              "if-elif-else: one of many paths"
+            ],
+            [
+              97,
+              "Walkthrough"
+            ],
+            [
+              152,
+              "Common errors"
+            ],
+            [
+              173,
+              "Quick check"
+            ],
+            [
+              195,
+              "Recap"
+            ],
+            [
+              228,
+              "Practise"
+            ]
+          ]
         }
       }
     }
@@ -322,17 +1594,143 @@
         "kn": {
           "mp4": "media/bp101t/2-2/kn/ep1.mp4",
           "poster": "media/bp101t/2-2/kn/ep1.jpg",
-          "seconds": 254
+          "seconds": 254,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              18,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              51,
+              "ತೀರ್ಮಾನದ ಒಳಗೆ ತೀರ್ಮಾನ"
+            ],
+            [
+              66,
+              "Nested if, ಅಥವಾ and?"
+            ],
+            [
+              83,
+              "ಮೊದಲು value check ಮಾಡಿ"
+            ],
+            [
+              95,
+              "Walkthrough"
+            ],
+            [
+              163,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              189,
+              "Quick check"
+            ],
+            [
+              209,
+              "Recap"
+            ],
+            [
+              247,
+              "Practice"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/2-2/hi/ep1.mp4",
           "poster": "media/bp101t/2-2/hi/ep1.jpg",
-          "seconds": 240
+          "seconds": 240,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              19,
+              "मुख्य बात"
+            ],
+            [
+              48,
+              "फ़ैसले के अंदर फ़ैसला"
+            ],
+            [
+              61,
+              "Nested if, या and?"
+            ],
+            [
+              76,
+              "पहले value जाँचिए"
+            ],
+            [
+              90,
+              "Walkthrough"
+            ],
+            [
+              153,
+              "आम errors"
+            ],
+            [
+              178,
+              "Quick check"
+            ],
+            [
+              197,
+              "Recap"
+            ],
+            [
+              233,
+              "Practice"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/2-2/en/ep1.mp4",
           "poster": "media/bp101t/2-2/en/ep1.jpg",
-          "seconds": 251
+          "seconds": 251,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              17,
+              "Two questions, one inside the other"
+            ],
+            [
+              53,
+              "A decision inside a decision"
+            ],
+            [
+              66,
+              "Nested if, or and?"
+            ],
+            [
+              81,
+              "Check the value first"
+            ],
+            [
+              94,
+              "Walkthrough"
+            ],
+            [
+              161,
+              "Common errors"
+            ],
+            [
+              186,
+              "Quick check"
+            ],
+            [
+              207,
+              "Recap"
+            ],
+            [
+              244,
+              "Practise"
+            ]
+          ]
         }
       }
     }
@@ -350,17 +1748,143 @@
         "kn": {
           "mp4": "media/bp101t/2-3/kn/ep1.mp4",
           "poster": "media/bp101t/2-3/kn/ep1.jpg",
-          "seconds": 227
+          "seconds": 227,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              17,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              48,
+              "range(): numbers ನ ಸರಣಿ"
+            ],
+            [
+              60,
+              "Loop ಇಂದ ಕೂಡಿಸುವುದು"
+            ],
+            [
+              76,
+              "Loop ಒಳಗೆ if"
+            ],
+            [
+              89,
+              "Walkthrough"
+            ],
+            [
+              142,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              163,
+              "Quick check"
+            ],
+            [
+              182,
+              "Recap"
+            ],
+            [
+              221,
+              "Practice"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/2-3/hi/ep1.mp4",
           "poster": "media/bp101t/2-3/hi/ep1.jpg",
-          "seconds": 228
+          "seconds": 228,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              17,
+              "मुख्य बात"
+            ],
+            [
+              48,
+              "range(): numbers की लड़ी"
+            ],
+            [
+              62,
+              "Loop से जोड़ना"
+            ],
+            [
+              79,
+              "Loop के अंदर if"
+            ],
+            [
+              89,
+              "Walkthrough"
+            ],
+            [
+              142,
+              "आम errors"
+            ],
+            [
+              162,
+              "Quick check"
+            ],
+            [
+              181,
+              "Recap"
+            ],
+            [
+              221,
+              "Practice"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/2-3/en/ep1.mp4",
           "poster": "media/bp101t/2-3/en/ep1.jpg",
-          "seconds": 232
+          "seconds": 232,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              18,
+              "How a for loop goes round"
+            ],
+            [
+              51,
+              "range(): a run of numbers"
+            ],
+            [
+              63,
+              "Adding up with a loop"
+            ],
+            [
+              78,
+              "An if inside a loop"
+            ],
+            [
+              91,
+              "Walkthrough"
+            ],
+            [
+              144,
+              "Common errors"
+            ],
+            [
+              166,
+              "Quick check"
+            ],
+            [
+              187,
+              "Recap"
+            ],
+            [
+              225,
+              "Practise"
+            ]
+          ]
         }
       }
     }
@@ -378,17 +1902,143 @@
         "kn": {
           "mp4": "media/bp101t/2-4/kn/ep1.mp4",
           "poster": "media/bp101t/2-4/kn/ep1.jpg",
-          "seconds": 236
+          "seconds": 236,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              20,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              52,
+              "Condition True ಆಗಿರುವವರೆಗೆ ಪುನರಾವರ್ತಿಸಿ"
+            ],
+            [
+              68,
+              "break: loop ಈಗಲೇ ನಿಲ್ಲಿಸಿ"
+            ],
+            [
+              79,
+              "continue: ಮುಂದಿನ ಸುತ್ತಿಗೆ ಹೋಗಿ"
+            ],
+            [
+              91,
+              "Walkthrough"
+            ],
+            [
+              156,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              177,
+              "Quick check"
+            ],
+            [
+              196,
+              "Recap"
+            ],
+            [
+              229,
+              "Practice"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/2-4/hi/ep1.mp4",
           "poster": "media/bp101t/2-4/hi/ep1.jpg",
-          "seconds": 239
+          "seconds": 239,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              21,
+              "मुख्य बात"
+            ],
+            [
+              56,
+              "जब तक condition True है, दोहराओ"
+            ],
+            [
+              71,
+              "break: loop अभी रोको"
+            ],
+            [
+              84,
+              "continue: अगले round पर जाओ"
+            ],
+            [
+              96,
+              "Walkthrough"
+            ],
+            [
+              160,
+              "आम errors"
+            ],
+            [
+              183,
+              "Quick check"
+            ],
+            [
+              201,
+              "Recap"
+            ],
+            [
+              233,
+              "Practice"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/2-4/en/ep1.mp4",
           "poster": "media/bp101t/2-4/en/ep1.jpg",
-          "seconds": 237
+          "seconds": 237,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              21,
+              "Halving until the condition is False"
+            ],
+            [
+              58,
+              "Repeat while a condition is True"
+            ],
+            [
+              73,
+              "break: stop the loop now"
+            ],
+            [
+              84,
+              "continue: skip to the next round"
+            ],
+            [
+              95,
+              "Walkthrough"
+            ],
+            [
+              157,
+              "Common errors"
+            ],
+            [
+              179,
+              "Quick check"
+            ],
+            [
+              198,
+              "Recap"
+            ],
+            [
+              231,
+              "Practise"
+            ]
+          ]
         }
       }
     }
@@ -406,17 +2056,143 @@
         "kn": {
           "mp4": "media/bp101t/2-6/kn/ep1.mp4",
           "poster": "media/bp101t/2-6/kn/ep1.jpg",
-          "seconds": 255
+          "seconds": 255,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              17,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              50,
+              "Calculator 1: BMI"
+            ],
+            [
+              63,
+              "Calculator 2: ಮಕ್ಕಳ doses"
+            ],
+            [
+              77,
+              "Safety checks ಸೇರಿಸುವುದು"
+            ],
+            [
+              90,
+              "Walkthrough"
+            ],
+            [
+              169,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              189,
+              "Quick check"
+            ],
+            [
+              210,
+              "Recap"
+            ],
+            [
+              248,
+              "Practice"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/2-6/hi/ep1.mp4",
           "poster": "media/bp101t/2-6/hi/ep1.jpg",
-          "seconds": 260
+          "seconds": 260,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              16,
+              "मुख्य बात"
+            ],
+            [
+              50,
+              "Calculator 1: BMI"
+            ],
+            [
+              62,
+              "Calculator 2: बच्चों के doses"
+            ],
+            [
+              75,
+              "Safety checks जोड़ना"
+            ],
+            [
+              90,
+              "Walkthrough"
+            ],
+            [
+              171,
+              "आम errors"
+            ],
+            [
+              193,
+              "Quick check"
+            ],
+            [
+              214,
+              "Recap"
+            ],
+            [
+              253,
+              "Practice"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/2-6/en/ep1.mp4",
           "poster": "media/bp101t/2-6/en/ep1.jpg",
-          "seconds": 250
+          "seconds": 250,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              16,
+              "From inputs to an answer"
+            ],
+            [
+              50,
+              "Calculator 1: BMI"
+            ],
+            [
+              62,
+              "Calculator 2: children's doses"
+            ],
+            [
+              76,
+              "Adding safety checks"
+            ],
+            [
+              89,
+              "Walkthrough"
+            ],
+            [
+              164,
+              "Common errors"
+            ],
+            [
+              187,
+              "Quick check"
+            ],
+            [
+              208,
+              "Recap"
+            ],
+            [
+              244,
+              "Practise"
+            ]
+          ]
         }
       }
     }
@@ -434,17 +2210,143 @@
         "kn": {
           "mp4": "media/bp101t/3-1/kn/ep1.mp4",
           "poster": "media/bp101t/3-1/kn/ep1.jpg",
-          "seconds": 222
+          "seconds": 222,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              20,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              48,
+              "Indexing: ಒಂದು item ಆರಿಸುವುದು"
+            ],
+            [
+              66,
+              "Slicing: list ನ ಒಂದು ಭಾಗ ತೆಗೆಯುವುದು"
+            ],
+            [
+              82,
+              "List ನ ಪ್ರತಿ item ಮೂಲಕ ಹೋಗುವುದು"
+            ],
+            [
+              93,
+              "Walkthrough"
+            ],
+            [
+              143,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              162,
+              "Quick check"
+            ],
+            [
+              181,
+              "Recap"
+            ],
+            [
+              216,
+              "Practice"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/3-1/hi/ep1.mp4",
           "poster": "media/bp101t/3-1/hi/ep1.jpg",
-          "seconds": 227
+          "seconds": 227,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              20,
+              "मुख्य बात"
+            ],
+            [
+              50,
+              "Indexing: एक item चुनना"
+            ],
+            [
+              68,
+              "Slicing: list का एक हिस्सा लेना"
+            ],
+            [
+              83,
+              "List के हर item से गुज़रना"
+            ],
+            [
+              94,
+              "Walkthrough"
+            ],
+            [
+              146,
+              "आम errors"
+            ],
+            [
+              166,
+              "Quick check"
+            ],
+            [
+              184,
+              "Recap"
+            ],
+            [
+              220,
+              "Practice"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/3-1/en/ep1.mp4",
           "poster": "media/bp101t/3-1/en/ep1.jpg",
-          "seconds": 224
+          "seconds": 224,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              19,
+              "Every item has a numbered place"
+            ],
+            [
+              49,
+              "Indexing: picking one item"
+            ],
+            [
+              65,
+              "Slicing: taking a part of a list"
+            ],
+            [
+              79,
+              "Going through a list"
+            ],
+            [
+              90,
+              "Walkthrough"
+            ],
+            [
+              142,
+              "Common errors"
+            ],
+            [
+              163,
+              "Quick check"
+            ],
+            [
+              181,
+              "Recap"
+            ],
+            [
+              218,
+              "Practise"
+            ]
+          ]
         }
       }
     }
@@ -462,17 +2364,143 @@
         "kn": {
           "mp4": "media/bp101t/2-5/kn/ep1.mp4",
           "poster": "media/bp101t/2-5/kn/ep1.jpg",
-          "seconds": 230
+          "seconds": 230,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              18,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              50,
+              "ನಿಮ್ಮ ಮೊದಲ function"
+            ],
+            [
+              65,
+              "return: ಫಲಿತಾಂಶ ಹಿಂದೆ ಕಳಿಸುವುದು"
+            ],
+            [
+              79,
+              "Default values ಮತ್ತು ಹೆಸರಿನ arguments"
+            ],
+            [
+              91,
+              "Walkthrough"
+            ],
+            [
+              145,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              169,
+              "Quick check"
+            ],
+            [
+              187,
+              "Recap"
+            ],
+            [
+              224,
+              "Practice"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/2-5/hi/ep1.mp4",
           "poster": "media/bp101t/2-5/hi/ep1.jpg",
-          "seconds": 238
+          "seconds": 238,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              18,
+              "मुख्य बात"
+            ],
+            [
+              49,
+              "आपका पहला function"
+            ],
+            [
+              64,
+              "return: नतीजा वापस भेजना"
+            ],
+            [
+              79,
+              "Default values और नाम वाले arguments"
+            ],
+            [
+              92,
+              "Walkthrough"
+            ],
+            [
+              153,
+              "आम errors"
+            ],
+            [
+              177,
+              "Quick check"
+            ],
+            [
+              195,
+              "Recap"
+            ],
+            [
+              232,
+              "Practice"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/2-5/en/ep1.mp4",
           "poster": "media/bp101t/2-5/en/ep1.jpg",
-          "seconds": 233
+          "seconds": 233,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              18,
+              "What happens when you call a function"
+            ],
+            [
+              51,
+              "Your first function"
+            ],
+            [
+              64,
+              "return: sending a result back"
+            ],
+            [
+              77,
+              "Default values and named arguments"
+            ],
+            [
+              91,
+              "Walkthrough"
+            ],
+            [
+              150,
+              "Common errors"
+            ],
+            [
+              173,
+              "Quick check"
+            ],
+            [
+              192,
+              "Recap"
+            ],
+            [
+              227,
+              "Practise"
+            ]
+          ]
         }
       }
     }
@@ -490,17 +2518,143 @@
         "kn": {
           "mp4": "media/bp101t/3-2/kn/ep1.mp4",
           "poster": "media/bp101t/3-2/kn/ep1.jpg",
-          "seconds": 217
+          "seconds": 217,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              20,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              47,
+              "Tuple ಅನ್ನು unpack ಮಾಡುವುದು"
+            ],
+            [
+              63,
+              "Dictionaries: key ಮತ್ತು value"
+            ],
+            [
+              75,
+              "ಸುರಕ್ಷಿತ lookup ಮತ್ತು loop"
+            ],
+            [
+              88,
+              "Walkthrough"
+            ],
+            [
+              142,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              159,
+              "Quick check"
+            ],
+            [
+              179,
+              "Recap"
+            ],
+            [
+              210,
+              "Practice"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/3-2/hi/ep1.mp4",
           "poster": "media/bp101t/3-2/hi/ep1.jpg",
-          "seconds": 229
+          "seconds": 229,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              21,
+              "मुख्य बात"
+            ],
+            [
+              50,
+              "Tuple को unpack करना"
+            ],
+            [
+              64,
+              "Dictionaries: key और value"
+            ],
+            [
+              76,
+              "सुरक्षित lookup और loop"
+            ],
+            [
+              91,
+              "Walkthrough"
+            ],
+            [
+              147,
+              "आम errors"
+            ],
+            [
+              166,
+              "Quick check"
+            ],
+            [
+              188,
+              "Recap"
+            ],
+            [
+              222,
+              "Practice"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/3-2/en/ep1.mp4",
           "poster": "media/bp101t/3-2/en/ep1.jpg",
-          "seconds": 221
+          "seconds": 221,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              19,
+              "Looking a value up by its key"
+            ],
+            [
+              49,
+              "Unpacking a tuple"
+            ],
+            [
+              63,
+              "Dictionaries: key and value"
+            ],
+            [
+              77,
+              "Safe lookups and looping"
+            ],
+            [
+              90,
+              "Walkthrough"
+            ],
+            [
+              144,
+              "Common errors"
+            ],
+            [
+              163,
+              "Quick check"
+            ],
+            [
+              183,
+              "Recap"
+            ],
+            [
+              215,
+              "Practise"
+            ]
+          ]
         }
       }
     }
@@ -518,17 +2672,143 @@
         "kn": {
           "mp4": "media/bp101t/3-3/kn/ep1.mp4",
           "poster": "media/bp101t/3-3/kn/ep1.jpg",
-          "seconds": 235
+          "seconds": 235,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              22,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              51,
+              "List ಗೆ items ಸೇರಿಸುವುದು"
+            ],
+            [
+              61,
+              "Numbers sort ಮತ್ತು ಸಾರಾಂಶ"
+            ],
+            [
+              74,
+              "Dictionary ಇಂದ ಎಣಿಕೆ"
+            ],
+            [
+              88,
+              "Walkthrough"
+            ],
+            [
+              150,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              172,
+              "Quick check"
+            ],
+            [
+              191,
+              "Recap"
+            ],
+            [
+              229,
+              "Practice"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/3-3/hi/ep1.mp4",
           "poster": "media/bp101t/3-3/hi/ep1.jpg",
-          "seconds": 235
+          "seconds": 235,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              21,
+              "मुख्य बात"
+            ],
+            [
+              49,
+              "List में items जोड़ना"
+            ],
+            [
+              59,
+              "Numbers को sort करना और सार निकालना"
+            ],
+            [
+              71,
+              "Dictionary से गिनती"
+            ],
+            [
+              85,
+              "Walkthrough"
+            ],
+            [
+              146,
+              "आम errors"
+            ],
+            [
+              169,
+              "Quick check"
+            ],
+            [
+              188,
+              "Recap"
+            ],
+            [
+              228,
+              "Practice"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/3-3/en/ep1.mp4",
           "poster": "media/bp101t/3-3/en/ep1.jpg",
-          "seconds": 234
+          "seconds": 234,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              21,
+              "A list growing and shrinking"
+            ],
+            [
+              51,
+              "Adding items to a list"
+            ],
+            [
+              61,
+              "Sorting and summarising numbers"
+            ],
+            [
+              74,
+              "Counting with a dictionary"
+            ],
+            [
+              89,
+              "Walkthrough"
+            ],
+            [
+              148,
+              "Common errors"
+            ],
+            [
+              170,
+              "Quick check"
+            ],
+            [
+              191,
+              "Recap"
+            ],
+            [
+              228,
+              "Practise"
+            ]
+          ]
         }
       }
     }
@@ -546,17 +2826,143 @@
         "kn": {
           "mp4": "media/bp101t/3-4/kn/ep1.mp4",
           "poster": "media/bp101t/3-4/kn/ep1.jpg",
-          "seconds": 243
+          "seconds": 243,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              21,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              46,
+              "ಇಡೀ array ಮೇಲೆ maths"
+            ],
+            [
+              58,
+              "ಒಂದೇ ಪದದಲ್ಲಿ statistics"
+            ],
+            [
+              71,
+              "Condition ಇಂದ filter"
+            ],
+            [
+              86,
+              "Walkthrough"
+            ],
+            [
+              148,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              172,
+              "Quick check"
+            ],
+            [
+              195,
+              "Recap"
+            ],
+            [
+              237,
+              "Practice"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/3-4/hi/ep1.mp4",
           "poster": "media/bp101t/3-4/hi/ep1.jpg",
-          "seconds": 234
+          "seconds": 234,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              19,
+              "मुख्य बात"
+            ],
+            [
+              45,
+              "पूरे array पर maths"
+            ],
+            [
+              58,
+              "एक शब्द में statistics"
+            ],
+            [
+              71,
+              "Condition से filter करना"
+            ],
+            [
+              85,
+              "Walkthrough"
+            ],
+            [
+              142,
+              "आम errors"
+            ],
+            [
+              167,
+              "Quick check"
+            ],
+            [
+              189,
+              "Recap"
+            ],
+            [
+              228,
+              "Practice"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/3-4/en/ep1.mp4",
           "poster": "media/bp101t/3-4/en/ep1.jpg",
-          "seconds": 233
+          "seconds": 233,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              21,
+              "One operation, every item"
+            ],
+            [
+              47,
+              "Maths on the whole array"
+            ],
+            [
+              61,
+              "Statistics in one word"
+            ],
+            [
+              75,
+              "Filtering with a condition"
+            ],
+            [
+              88,
+              "Walkthrough"
+            ],
+            [
+              143,
+              "Common errors"
+            ],
+            [
+              166,
+              "Quick check"
+            ],
+            [
+              188,
+              "Recap"
+            ],
+            [
+              227,
+              "Practise"
+            ]
+          ]
         }
       }
     }
@@ -574,17 +2980,143 @@
         "kn": {
           "mp4": "media/bp101t/3-5/kn/ep1.mp4",
           "poster": "media/bp101t/3-5/kn/ep1.jpg",
-          "seconds": 259
+          "seconds": 259,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              21,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              58,
+              "csv.reader ಇಂದ rows ಓದುವುದು"
+            ],
+            [
+              71,
+              "Rows ಅನ್ನು dictionaries ಆಗಿ ಓದುವುದು"
+            ],
+            [
+              86,
+              "csv.writer ಇಂದ rows ಬರೆಯುವುದು"
+            ],
+            [
+              101,
+              "Walkthrough"
+            ],
+            [
+              173,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              194,
+              "Quick check"
+            ],
+            [
+              211,
+              "Recap"
+            ],
+            [
+              252,
+              "Practice"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/3-5/hi/ep1.mp4",
           "poster": "media/bp101t/3-5/hi/ep1.jpg",
-          "seconds": 268
+          "seconds": 268,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              20,
+              "मुख्य बात"
+            ],
+            [
+              58,
+              "csv.reader से rows पढ़ना"
+            ],
+            [
+              72,
+              "Rows को dictionaries की तरह पढ़ना"
+            ],
+            [
+              87,
+              "csv.writer से rows लिखना"
+            ],
+            [
+              100,
+              "Walkthrough"
+            ],
+            [
+              177,
+              "आम errors"
+            ],
+            [
+              199,
+              "Quick check"
+            ],
+            [
+              217,
+              "Recap"
+            ],
+            [
+              262,
+              "Practice"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/3-5/en/ep1.mp4",
           "poster": "media/bp101t/3-5/en/ep1.jpg",
-          "seconds": 262
+          "seconds": 262,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              20,
+              "From a line of text to a dictionary"
+            ],
+            [
+              58,
+              "Reading rows with csv.reader"
+            ],
+            [
+              72,
+              "Reading rows as dictionaries"
+            ],
+            [
+              87,
+              "Writing rows with csv.writer"
+            ],
+            [
+              101,
+              "Walkthrough"
+            ],
+            [
+              171,
+              "Common errors"
+            ],
+            [
+              194,
+              "Quick check"
+            ],
+            [
+              214,
+              "Recap"
+            ],
+            [
+              255,
+              "Practise"
+            ]
+          ]
         }
       }
     }
@@ -602,17 +3134,143 @@
         "kn": {
           "mp4": "media/bp101t/3-6/kn/ep1.mp4",
           "poster": "media/bp101t/3-6/kn/ep1.jpg",
-          "seconds": 255
+          "seconds": 255,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              22,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              55,
+              "Records ಆರಿಸುವುದು"
+            ],
+            [
+              71,
+              "Group ಪ್ರಕಾರ ಸಾರಾಂಶ"
+            ],
+            [
+              85,
+              "Missing ಮತ್ತು ಅಸಾಧ್ಯ values"
+            ],
+            [
+              97,
+              "Walkthrough"
+            ],
+            [
+              173,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              195,
+              "Quick check"
+            ],
+            [
+              214,
+              "Recap"
+            ],
+            [
+              249,
+              "Practice"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/3-6/hi/ep1.mp4",
           "poster": "media/bp101t/3-6/hi/ep1.jpg",
-          "seconds": 262
+          "seconds": 262,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              21,
+              "मुख्य बात"
+            ],
+            [
+              57,
+              "Records चुनना"
+            ],
+            [
+              74,
+              "Group के हिसाब से सार"
+            ],
+            [
+              87,
+              "Missing और असंभव values"
+            ],
+            [
+              99,
+              "Walkthrough"
+            ],
+            [
+              179,
+              "आम errors"
+            ],
+            [
+              201,
+              "Quick check"
+            ],
+            [
+              222,
+              "Recap"
+            ],
+            [
+              256,
+              "Practice"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/3-6/en/ep1.mp4",
           "poster": "media/bp101t/3-6/en/ep1.jpg",
-          "seconds": 254
+          "seconds": 254,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              21,
+              "Counting through a dataset"
+            ],
+            [
+              56,
+              "Selecting records"
+            ],
+            [
+              71,
+              "Summaries by group"
+            ],
+            [
+              84,
+              "Missing and impossible values"
+            ],
+            [
+              95,
+              "Walkthrough"
+            ],
+            [
+              175,
+              "Common errors"
+            ],
+            [
+              197,
+              "Quick check"
+            ],
+            [
+              216,
+              "Recap"
+            ],
+            [
+              248,
+              "Practise"
+            ]
+          ]
         }
       }
     }
@@ -630,17 +3288,143 @@
         "kn": {
           "mp4": "media/bp101t/3-7/kn/ep1.mp4",
           "poster": "media/bp101t/3-7/kn/ep1.jpg",
-          "seconds": 281
+          "seconds": 281,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              20,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              64,
+              "Step 1: dataset load ಮಾಡಿ"
+            ],
+            [
+              78,
+              "Step 2: ಪ್ರತಿ batch check ಮಾಡಿ"
+            ],
+            [
+              92,
+              "Step 3: NumPy ಇಂದ ಸಾರಾಂಶ"
+            ],
+            [
+              106,
+              "Walkthrough"
+            ],
+            [
+              189,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              213,
+              "Quick check"
+            ],
+            [
+              235,
+              "Recap"
+            ],
+            [
+              274,
+              "Practice"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/3-7/hi/ep1.mp4",
           "poster": "media/bp101t/3-7/hi/ep1.jpg",
-          "seconds": 284
+          "seconds": 284,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              19,
+              "मुख्य बात"
+            ],
+            [
+              65,
+              "Step 1: dataset load कीजिए"
+            ],
+            [
+              79,
+              "Step 2: हर batch check कीजिए"
+            ],
+            [
+              93,
+              "Step 3: NumPy से सार"
+            ],
+            [
+              107,
+              "Walkthrough"
+            ],
+            [
+              193,
+              "आम errors"
+            ],
+            [
+              216,
+              "Quick check"
+            ],
+            [
+              240,
+              "Recap"
+            ],
+            [
+              278,
+              "Practice"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/3-7/en/ep1.mp4",
           "poster": "media/bp101t/3-7/en/ep1.jpg",
-          "seconds": 282
+          "seconds": 282,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              19,
+              "From the lab's file to a release decision"
+            ],
+            [
+              66,
+              "Step 1: load the dataset"
+            ],
+            [
+              81,
+              "Step 2: check each batch"
+            ],
+            [
+              96,
+              "Step 3: summarise with NumPy"
+            ],
+            [
+              110,
+              "Walkthrough"
+            ],
+            [
+              193,
+              "Common errors"
+            ],
+            [
+              215,
+              "Quick check"
+            ],
+            [
+              239,
+              "Recap"
+            ],
+            [
+              275,
+              "Practise"
+            ]
+          ]
         }
       }
     }
@@ -658,17 +3442,143 @@
         "kn": {
           "mp4": "media/bp101t/4-3/kn/ep1.mp4",
           "poster": "media/bp101t/4-3/kn/ep1.jpg",
-          "seconds": 297
+          "seconds": 297,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              20,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              76,
+              "Size, ಹೆಸರುಗಳು ಮತ್ತು types: shape, columns, dtypes"
+            ],
+            [
+              89,
+              "Numbers ಒಂದೇ ನೋಟದಲ್ಲಿ: describe()"
+            ],
+            [
+              107,
+              "Text columns ಮತ್ತು gaps: value_counts() ಮತ್ತು isna()"
+            ],
+            [
+              117,
+              "Walkthrough"
+            ],
+            [
+              195,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              217,
+              "Quick check"
+            ],
+            [
+              243,
+              "Recap"
+            ],
+            [
+              291,
+              "Practice"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/4-3/hi/ep1.mp4",
           "poster": "media/bp101t/4-3/hi/ep1.jpg",
-          "seconds": 292
+          "seconds": 292,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              19,
+              "मुख्य बात"
+            ],
+            [
+              75,
+              "Size, नाम और types: shape, columns, dtypes"
+            ],
+            [
+              89,
+              "Numbers एक नज़र में: describe()"
+            ],
+            [
+              105,
+              "Text columns और gaps: value_counts() और isna()"
+            ],
+            [
+              115,
+              "Walkthrough"
+            ],
+            [
+              190,
+              "आम errors"
+            ],
+            [
+              214,
+              "Quick check"
+            ],
+            [
+              241,
+              "Recap"
+            ],
+            [
+              285,
+              "Practice"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/4-3/en/ep1.mp4",
           "poster": "media/bp101t/4-3/en/ep1.jpg",
-          "seconds": 293
+          "seconds": 293,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              20,
+              "Five questions to ask a new table"
+            ],
+            [
+              75,
+              "Size, names and types: shape, columns, dtypes"
+            ],
+            [
+              90,
+              "Numbers at a glance: describe()"
+            ],
+            [
+              107,
+              "Text columns and gaps: value_counts() and isna()"
+            ],
+            [
+              117,
+              "Walkthrough"
+            ],
+            [
+              192,
+              "Common errors"
+            ],
+            [
+              215,
+              "Quick check"
+            ],
+            [
+              243,
+              "Recap"
+            ],
+            [
+              286,
+              "Practise"
+            ]
+          ]
         }
       }
     }
@@ -686,17 +3596,143 @@
         "kn": {
           "mp4": "media/bp101t/5-1/kn/ep1.mp4",
           "poster": "media/bp101t/5-1/kn/ep1.jpg",
-          "seconds": 292
+          "seconds": 292,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              25,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              65,
+              "ನಿಮ್ಮ ಮೊದಲ line plot: plt.plot(x, y)"
+            ],
+            [
+              81,
+              "ಒಂದು chart ಮೇಲೆ ಎರಡು lines: label= ಮತ್ತು plt.legend()"
+            ],
+            [
+              98,
+              "Limit line: plt.axhline()"
+            ],
+            [
+              113,
+              "Walkthrough"
+            ],
+            [
+              193,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              214,
+              "Quick check"
+            ],
+            [
+              240,
+              "Recap"
+            ],
+            [
+              286,
+              "Practice"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/5-1/hi/ep1.mp4",
           "poster": "media/bp101t/5-1/hi/ep1.jpg",
-          "seconds": 286
+          "seconds": 286,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              22,
+              "मुख्य बात"
+            ],
+            [
+              61,
+              "आपका पहला line plot: plt.plot(x, y)"
+            ],
+            [
+              78,
+              "एक chart पर दो lines: label= और plt.legend()"
+            ],
+            [
+              95,
+              "Limit line: plt.axhline()"
+            ],
+            [
+              110,
+              "Walkthrough"
+            ],
+            [
+              189,
+              "आम errors"
+            ],
+            [
+              209,
+              "Quick check"
+            ],
+            [
+              234,
+              "Recap"
+            ],
+            [
+              280,
+              "Practice"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/5-1/en/ep1.mp4",
           "poster": "media/bp101t/5-1/en/ep1.jpg",
-          "seconds": 277
+          "seconds": 277,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              24,
+              "From two lists to a line"
+            ],
+            [
+              62,
+              "Your first line plot: plt.plot(x, y)"
+            ],
+            [
+              80,
+              "Two lines on one chart: label= and plt.legend()"
+            ],
+            [
+              97,
+              "A limit line: plt.axhline()"
+            ],
+            [
+              112,
+              "Walkthrough"
+            ],
+            [
+              184,
+              "Common errors"
+            ],
+            [
+              202,
+              "Quick check"
+            ],
+            [
+              227,
+              "Recap"
+            ],
+            [
+              270,
+              "Practise"
+            ]
+          ]
         }
       }
     }
@@ -714,17 +3750,143 @@
         "kn": {
           "mp4": "media/bp101t/5-2/kn/ep1.mp4",
           "poster": "media/bp101t/5-2/kn/ep1.jpg",
-          "seconds": 299
+          "seconds": 299,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              25,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              67,
+              "Values ಹೇಗೆ ಹರಡಿವೆ: plt.hist()"
+            ],
+            [
+              84,
+              "ಎರಡು measurements ಜೊತೆಯಾಗಿ ಬದಲಾಗುತ್ತವೆಯೇ? plt.scatter()"
+            ],
+            [
+              101,
+              "Groups ಹೋಲಿಸುವುದು: plt.boxplot()"
+            ],
+            [
+              117,
+              "Walkthrough"
+            ],
+            [
+              202,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              223,
+              "Quick check"
+            ],
+            [
+              247,
+              "Recap"
+            ],
+            [
+              293,
+              "Practice"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/5-2/hi/ep1.mp4",
           "poster": "media/bp101t/5-2/hi/ep1.jpg",
-          "seconds": 294
+          "seconds": 294,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              23,
+              "मुख्य बात"
+            ],
+            [
+              63,
+              "Values कैसे फैली हैं: plt.hist()"
+            ],
+            [
+              80,
+              "क्या दो measurements साथ बदलती हैं? plt.scatter()"
+            ],
+            [
+              97,
+              "Groups की तुलना: plt.boxplot()"
+            ],
+            [
+              115,
+              "Walkthrough"
+            ],
+            [
+              194,
+              "आम errors"
+            ],
+            [
+              214,
+              "Quick check"
+            ],
+            [
+              240,
+              "Recap"
+            ],
+            [
+              288,
+              "Practice"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/5-2/en/ep1.mp4",
           "poster": "media/bp101t/5-2/en/ep1.jpg",
-          "seconds": 287
+          "seconds": 287,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              23,
+              "From weights to bars"
+            ],
+            [
+              63,
+              "How values are spread: plt.hist()"
+            ],
+            [
+              81,
+              "Do two measurements move together? plt.scatter()"
+            ],
+            [
+              97,
+              "Comparing groups: plt.boxplot()"
+            ],
+            [
+              113,
+              "Walkthrough"
+            ],
+            [
+              193,
+              "Common errors"
+            ],
+            [
+              213,
+              "Quick check"
+            ],
+            [
+              237,
+              "Recap"
+            ],
+            [
+              280,
+              "Practise"
+            ]
+          ]
         }
       }
     }
@@ -742,17 +3904,143 @@
         "kn": {
           "mp4": "media/bp101t/5-4/kn/ep1.mp4",
           "poster": "media/bp101t/5-4/kn/ep1.jpg",
-          "seconds": 308
+          "seconds": 308,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              24,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              66,
+              "Cmax ಮತ್ತು Tmax"
+            ],
+            [
+              82,
+              "Therapeutic window"
+            ],
+            [
+              96,
+              "AUC: curve ಕೆಳಗಿನ ವಿಸ್ತೀರ್ಣ"
+            ],
+            [
+              111,
+              "Walkthrough"
+            ],
+            [
+              210,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              232,
+              "Quick check"
+            ],
+            [
+              255,
+              "Recap"
+            ],
+            [
+              301,
+              "Practice"
+            ]
+          ]
         },
         "hi": {
           "mp4": "media/bp101t/5-4/hi/ep1.mp4",
           "poster": "media/bp101t/5-4/hi/ep1.jpg",
-          "seconds": 309
+          "seconds": 309,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              24,
+              "मुख्य बात"
+            ],
+            [
+              68,
+              "Cmax और Tmax"
+            ],
+            [
+              83,
+              "Therapeutic window"
+            ],
+            [
+              97,
+              "AUC: curve के नीचे का क्षेत्रफल"
+            ],
+            [
+              113,
+              "Walkthrough"
+            ],
+            [
+              208,
+              "आम errors"
+            ],
+            [
+              231,
+              "Quick check"
+            ],
+            [
+              254,
+              "Recap"
+            ],
+            [
+              302,
+              "Practice"
+            ]
+          ]
         },
         "en": {
           "mp4": "media/bp101t/5-4/en/ep1.mp4",
           "poster": "media/bp101t/5-4/en/ep1.jpg",
-          "seconds": 310
+          "seconds": 310,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              25,
+              "The life of a dose"
+            ],
+            [
+              65,
+              "Cmax and Tmax"
+            ],
+            [
+              81,
+              "The therapeutic window"
+            ],
+            [
+              97,
+              "AUC: the area under the curve"
+            ],
+            [
+              112,
+              "Walkthrough"
+            ],
+            [
+              210,
+              "Common errors"
+            ],
+            [
+              233,
+              "Quick check"
+            ],
+            [
+              256,
+              "Recap"
+            ],
+            [
+              304,
+              "Practise"
+            ]
+          ]
         }
       }
     }
