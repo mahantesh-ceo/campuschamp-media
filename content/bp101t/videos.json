@@ -4352,5 +4352,159 @@
         }
       }
     }
+  ],
+  "4-4": [
+    {
+      "episode": 1,
+      "placement": "top",
+      "title": {
+        "en": "Cleaning data and missing values",
+        "hi": "Data की सफ़ाई और missing values",
+        "kn": "Data ಸ್ವಚ್ಛಗೊಳಿಸುವುದು ಮತ್ತು missing values"
+      },
+      "sources": {
+        "kn": {
+          "mp4": "media/bp101t/4-4/kn/ep1.mp4",
+          "poster": "media/bp101t/4-4/kn/ep1.jpg",
+          "seconds": 329,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              22,
+              "ಮುಖ್ಯ ವಿಷಯ"
+            ],
+            [
+              83,
+              "Duplicates: duplicated() ಮತ್ತು drop_duplicates()"
+            ],
+            [
+              98,
+              "Text ಸ್ವಚ್ಛ ಮಾಡಿ: .str.strip() ಮತ್ತು .str.title()"
+            ],
+            [
+              114,
+              "Number column ನಲ್ಲಿ ಪದಗಳು: pd.to_numeric()"
+            ],
+            [
+              128,
+              "Walkthrough"
+            ],
+            [
+              231,
+              "ಸಾಮಾನ್ಯ errors"
+            ],
+            [
+              252,
+              "Quick check"
+            ],
+            [
+              277,
+              "Recap"
+            ],
+            [
+              323,
+              "Practice"
+            ]
+          ]
+        },
+        "hi": {
+          "mp4": "media/bp101t/4-4/hi/ep1.mp4",
+          "poster": "media/bp101t/4-4/hi/ep1.jpg",
+          "seconds": 329,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              22,
+              "मुख्य बात"
+            ],
+            [
+              84,
+              "Duplicates: duplicated() और drop_duplicates()"
+            ],
+            [
+              100,
+              "Text साफ़ कीजिए: .str.strip() और .str.title()"
+            ],
+            [
+              116,
+              "Number column में शब्द: pd.to_numeric()"
+            ],
+            [
+              130,
+              "Walkthrough"
+            ],
+            [
+              232,
+              "आम errors"
+            ],
+            [
+              253,
+              "Quick check"
+            ],
+            [
+              281,
+              "Recap"
+            ],
+            [
+              323,
+              "Practice"
+            ]
+          ]
+        },
+        "en": {
+          "mp4": "media/bp101t/4-4/en/ep1.mp4",
+          "poster": "media/bp101t/4-4/en/ep1.jpg",
+          "seconds": 322,
+          "chapters": [
+            [
+              0,
+              "Intro"
+            ],
+            [
+              21,
+              "Four problems, four lines"
+            ],
+            [
+              82,
+              "Duplicates: duplicated() and drop_duplicates()"
+            ],
+            [
+              96,
+              "Tidy the text: .str.strip() and .str.title()"
+            ],
+            [
+              110,
+              "Words in a number column: pd.to_numeric()"
+            ],
+            [
+              126,
+              "Walkthrough"
+            ],
+            [
+              225,
+              "Common errors"
+            ],
+            [
+              246,
+              "Quick check"
+            ],
+            [
+              276,
+              "Recap"
+            ],
+            [
+              315,
+              "Practise"
+            ]
+          ]
+        }
+      }
+    }
   ]
 }
