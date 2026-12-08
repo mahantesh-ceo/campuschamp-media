@@ -672,5 +672,33 @@
         }
       }
     }
+  ],
+  "5-1": [
+    {
+      "episode": 1,
+      "placement": "top",
+      "title": {
+        "en": "Line plots",
+        "hi": "Line plots",
+        "kn": "Line plots"
+      },
+      "sources": {
+        "kn": {
+          "mp4": "media/bp101t/5-1/kn/ep1.mp4",
+          "poster": "media/bp101t/5-1/kn/ep1.jpg",
+          "seconds": 292
+        },
+        "hi": {
+          "mp4": "media/bp101t/5-1/hi/ep1.mp4",
+          "poster": "media/bp101t/5-1/hi/ep1.jpg",
+          "seconds": 286
+        },
+        "en": {
+          "mp4": "media/bp101t/5-1/en/ep1.mp4",
+          "poster": "media/bp101t/5-1/en/ep1.jpg",
+          "seconds": 277
+        }
+      }
+    }
   ]
 }
