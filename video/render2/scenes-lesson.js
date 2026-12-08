@@ -254,7 +254,8 @@ window.addScenes(({ $, $$, clamp, ease, ap, lerp, esc, show, pop, S, E, bg, T })
       const rin = $('.rowsin', el);
       if (rin) rin.style.transform = `translateY(${-off * rh}px)`;
       ptr.style.top = `${140 + 64 + 16 + (cur - off) * rh + (rh - 40) / 2}px`;
-      $('#vars .vl', el).innerHTML = Object.entries(vars).map(([k, v]) => `<div style="display:flex;gap:14px;align-items:baseline;font-family:var(--mono);font-variant-ligatures:none;font-size:${String(v).length > 22 ? 22 : 28}px;color:#e2e8f0"><span style="color:#a5b4fc">${esc(k)}</span><span style="color:#64748b">=</span><span style="color:#fef3c7;white-space:pre">${esc(v)}</span></div>`).join('');
+      // Fit each line to the 500px panel: shrink to 20px at most, then wrap the value.
+      $('#vars .vl', el).innerHTML = Object.entries(vars).map(([k, v]) => { const fs = Math.max(20, Math.min(28, Math.floor(466 / (0.6 * (k.length + String(v).length + 1))))); return `<div style="display:flex;gap:14px;align-items:baseline;font-family:var(--mono);font-variant-ligatures:none;font-size:${fs}px;color:#e2e8f0"><span style="color:#a5b4fc;flex:none">${esc(k)}</span><span style="color:#64748b;flex:none">=</span><span style="color:#fef3c7;white-space:pre-wrap;overflow-wrap:anywhere;min-width:0">${esc(v)}</span></div>`; }).join('');
       if (d.plot) {
         const pc = ap(t, S(s, d.plot.step), 0.6);
         const ch = Math.min(420, 514 * (d.plot.ar || 0.72)) + 36;
