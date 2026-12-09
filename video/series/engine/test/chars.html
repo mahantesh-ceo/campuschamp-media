@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../style/_shared/fonts/fonts.css">
+<script src="../lib/core.js"></script><script src="../lib/style.js"></script><script src="../lib/characters.js"></script>
+<style>html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#2F2575}</style></head><body>
+<svg id="s" width="1920" height="1080"></svg><script>
+// character sheet: every model in several poses and expressions (engine check page)
+const q = new URLSearchParams(location.search), sheet = q.get('sheet') || 'cast';
+let o = '';
+if (sheet === 'cast') {
+  o = `<g transform="translate(200 1000)">${E.meera({ t: 1 })}</g><g transform="translate(520 1000)">${E.leela({ t: 1, glasses: 1 })}</g>
+  <g transform="translate(860 1000)">${E.raj({ t: 1, arms: 'tap', tapAt: [150, -150] })}</g><g transform="translate(1200 1000)">${E.kabir({ t: 1 })}</g>
+  <g transform="translate(1500 1000)">${E.patient({ t: 1 })}</g><g transform="translate(1780 1000)">${E.goli({ t: 1 })}</g>`;
+} else if (sheet === 'meera') {
+  const ex = ['smile', 'fade', 'grin', 'gasp', 'focus', 'proud'];
+  const ar = ['hold', 'write', 'point', 'type', 'gasp', 'phone'];
+  o = ex.map((e, i) => `<g transform="translate(${170 + i * 315} 1040) scale(0.95)">${E.meera({ t: 1, expr: e, arms: ar[i], notebook: ar[i] === 'write' ? 'write' : undefined, pencil: 0.5, mouth: i === 0 ? 0.7 : 0 })}</g>`).join('');
+} else if (sheet === 'leela') {
+  const st = [{ glasses: 0 }, { glasses: 0.5, lifting: true }, { glasses: 1, arms: 'tap', tapK: 0.5 }, { glasses: 1, arms: 'tumbler', sip: 1 }, { glasses: 0, arms: 'open', expr: 'amused' }, { glasses: 1, arms: 'counter', mouth: 0.8, expr: 'wince' }];
+  o = st.map((s, i) => `<g transform="translate(${170 + i * 315} 1040) scale(0.95)">${E.leela({ t: 1, ...s })}</g>`).join('');
+} else if (sheet === 'others') {
+  o = `<g transform="translate(200 1040)">${E.raj({ t: 1, expr: 'smug', arms: 'tap', tapK: 0.5 })}</g><g transform="translate(520 1040)">${E.raj({ t: 1, expr: 'suppress', arms: 'pat', tapAt: [130, -170] })}</g>
+  <g transform="translate(860 1040)">${E.patient({ t: 1, arms: 'read', expr: 'squint' })}</g><g transform="translate(1160 1040)">${E.patient({ t: 1, expr: 'smile', nod: 8 })}</g>
+  <g transform="translate(1400 1040) scale(0.8)">${E.kabir({ t: 1, walk: 0.5 })}</g><g transform="translate(1600 1040) scale(0.8)">${E.kabir({ t: 1, arms: 'phoneOut' })}</g>
+  <g transform="translate(1800 700)">${E.goli({ t: 1, stretch: 1 })}</g><g transform="translate(1800 900)">${E.goli({ t: 1, bat: 0.5, sleep: false })}</g><g transform="translate(1800 1040)">${E.goli({ t: 1, sleep: true, yawn: 1 })}</g>`;
+}
+s.innerHTML = E.defs() + o;
+</script></body></html>

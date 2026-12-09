@@ -4,227 +4,164 @@
   "episode": 1,
   "title": "What is a program?",
   "idea": "A program is a list of clear instructions, written in order, that a computer follows exactly: a prescription written for a computer.",
-  "check": "MCQ: \"A program is most like which of these?\" Answer: a prescription, clear instructions written in order and followed exactly.",
-  "covers": "learn 1 (program); explanation \"What is a program?\"; glossary Program; exam short Q1 (program, \"to perform a task\"); groundwork for bug = wrong result (chalk 10 tablets).",
-  "setting": "Campus Pharmacy, at the college gate. Meera's first day, a college holiday. Morning.",
-  "words": 330,
-  "seconds": 196,
+  "check": "MCQ: \"A program is most like which of these?\"",
+  "covers": "learn 1 (program); glossary Program; exam short Q1; groundwork for bug = wrong result (10 tablets) and for video 2 (computers cannot read English).",
+  "setting": "A small planet in a deep indigo sky; a friendly computer. Narrator only.",
+  "words": 257,
+  "seconds": 146,
   "beats": [
    {
     "id": "c1-01",
-    "speaker": "narrator",
-    "say": "This is Meera. First year of B.Pharm. Today is a college holiday, and her first day at Campus Pharmacy.",
-    "screen": "Early morning, soft gold light. A college gate with an iron arch; beside it, a big old neem tree whose shade falls over a small pharmacy right at the gate. A few ripe yellow neem fruits lie on the pharmacy's two stone steps. The rolling shutter rattles up to reveal the sign: CAMPUS PHARMACY, with a green cross. Goli, the ginger cat, stretches on the step and bats a neem fruit. Meera stands outside in her white apron, mustard dupatta and single plait, lanyard reading MEERA · B.PHARM TRAINEE, holding a green notebook to her chest. She takes one deep breath and pushes the glass door; the brass bell rings.",
-    "part": "Cold open",
+    "speaker": "host",
+    "say": "Right now, all around you, machines are following instructions.",
+    "screen": "Deep indigo sky over a small purple planet. Rows of coloured instruction bars stream across the sky.",
+    "part": "Episode 1",
     "start": 0.0,
-    "seconds": 11.0
+    "seconds": 5.5
    },
    {
     "id": "c1-02",
-    "speaker": "narrator",
-    "say": "That's Leela ma'am, the pharmacist who runs this place. And that's Raj, who trusts his paper register more than any machine.",
-    "screen": "Inside: wooden cabinets with glass fronts, neat rows of strips and bottles (generic packs, no brands). Leela at the counter, silver hair in a bun with a pencil through it, reading glasses on a beaded chain, steel tumbler of tea. Slow pan right to Raj at the billing desk beside an old cream-grey computer with a strip of tape on the monitor: DO NOT SWITCH OFF. His thick paper register has a hand-lettered card taped to the cover: NO ERRORS SINCE 1998. He taps it proudly at the camera.",
-    "part": "Cold open",
-    "start": 11.0,
-    "seconds": 11.5
-   },
-   {
-    "id": "c1-03",
-    "speaker": "narrator",
-    "say": "",
-    "screen": "Title card over the shop interior, calm fade: LINE BY LINE · Chapter 1.1 · Episode 1 · What is a program?  Soft single chime. No narration.",
-    "part": "Title",
-    "start": 22.5,
-    "seconds": 3.5
-   },
-   {
-    "id": "c1-04",
-    "speaker": "leela",
-    "say": "Your first job, Meera. Write the label for this patient.",
-    "screen": "Leela slides a prescription across the counter, and a blank white medicine label beside it. A kind elderly woman in a green saree waits at the counter.",
-    "part": "Problem",
-    "start": 26.0,
-    "seconds": 6.0
-   },
-   {
-    "id": "c1-05",
-    "speaker": "narrator",
-    "say": "Meera writes fast. Paracetamol. Take tablet. Done.",
-    "screen": "Close on the label as Meera's pen writes, quick and confident: \"Paracetamol. Take tablet.\" She sticks it on the strip and hands it over with a proud little smile.",
-    "part": "Problem",
-    "start": 32.0,
-    "seconds": 4.5
-   },
-   {
-    "id": "c1-06",
-    "speaker": "narrator",
-    "say": "Then the patient reads it. How many tablets? How often? Before food, or after?",
-    "screen": "The woman holds the strip close, squinting. Three soft thought bubbles pop up over her head, one by one: a tablet with \"?\", a clock with \"?\", a plate with \"?\". Meera's smile fades.",
-    "part": "Problem",
-    "start": 36.5,
-    "seconds": 8.0
-   },
-   {
-    "id": "c1-07",
-    "speaker": "leela",
-    "say": "Never make them guess. Read me the prescription. Slowly.",
-    "screen": "Leela lifts her reading glasses onto her nose (the series cue for 'this matters'). She turns the prescription towards Meera and taps it once.",
-    "part": "Problem",
-    "start": 44.5,
-    "seconds": 5.9
-   },
-   {
-    "id": "c1-08",
-    "speaker": "meera",
-    "say": "Paracetamol, five hundred milligrams. Take one tablet. Three times a day, after food.",
-    "screen": "The prescription fills the screen, illustrated in warm paper tones. Three handwritten lines: 1. Paracetamol 500 mg  2. Take 1 tablet  3. Three times a day, after food. Each line glows amber under Meera's fingertip as she reads it, top to bottom.",
-    "part": "Picture",
-    "start": 50.4,
-    "seconds": 7.5
-   },
-   {
-    "id": "c1-09",
-    "speaker": "narrator",
-    "say": "Look at what a prescription really is. Every line is a clear instruction. The lines come in order. And the patient follows them exactly.",
-    "screen": "Three small tags pin themselves to the prescription as each idea is spoken: \"clear\", then \"in order\", then \"followed exactly\". They stay on screen.",
-    "part": "Picture",
-    "start": 57.9,
-    "seconds": 13.4
-   },
-   {
-    "id": "c1-10",
-    "speaker": "narrator",
-    "say": "Meera writes the label again. Now nobody has to guess.",
-    "screen": "Meera rewrites the label in clear lines: Paracetamol 500 mg / Take 1 tablet / 3 times a day, after food. The woman reads it, nods, smiles; the question-mark bubbles pop like soap bubbles. She leaves; the bell rings. Leela gives Meera a small nod, glasses still on.",
-    "part": "Picture",
-    "start": 71.3,
-    "seconds": 6.0
-   },
-   {
-    "id": "c1-11",
-    "speaker": "leela",
-    "say": "She could ask you. That machine can't.",
-    "screen": "Leela nods towards the old billing computer. Raj pats his register card protectively.",
-    "part": "Problem",
-    "start": 77.3,
-    "seconds": 4.5
-   },
-   {
-    "id": "c1-12",
-    "speaker": "narrator",
-    "say": "A computer is very fast, and it never gets tired. But it cannot ask, and it cannot guess. It does exactly what it is told.",
-    "screen": "Leela picks up her small chalk slate from the counter and sketches a friendly box-shaped computer with two dot eyes. Chalk tags appear around it as each quality is spoken: \"very fast\", \"never tired\", \"can't guess\".",
-    "part": "Picture",
-    "start": 81.8,
-    "seconds": 13.5
-   },
-   {
-    "id": "c1-13",
-    "speaker": "narrator",
-    "say": "Tell it: make a label. And it's stuck. Which drug? What strength? How often?",
-    "screen": "On the slate, a chalk speech bubble says \"Make a label.\" The chalk computer's eyes go wide; a big chalk \"?\" appears above it and wobbles.",
-    "part": "Picture",
-    "start": 95.3,
-    "seconds": 8.0
-   },
-   {
-    "id": "c1-14",
-    "speaker": "narrator",
-    "say": "But give it clear steps, in order, and it follows them perfectly, every single time.",
-    "screen": "Leela chalks four short steps, each one ticking as the chalk computer carries it out, top to bottom: Write the drug name / Write the strength / Work out the daily dose / Print the label. After the last tick, a tiny chalk label slides out of the chalk computer. Meera grins.",
-    "part": "Picture",
-    "start": 103.3,
-    "seconds": 8.9
-   },
-   {
-    "id": "c1-15",
-    "speaker": "narrator",
-    "say": "A list of clear instructions, written in order, that a computer follows exactly to do a task. That has a name. It's called a program.",
-    "screen": "The four chalk steps lift off the slate and gather into one glowing card. Meera writes in her green notebook; her handwriting appears on screen as a notebook card: PROGRAM — a list of clear instructions, in order, that a computer follows exactly.",
-    "part": "Name",
-    "start": 112.2,
-    "seconds": 14.1
-   },
-   {
-    "id": "c1-16",
-    "speaker": "narrator",
-    "say": "So a program is like a prescription. A prescription is written for a patient. A program is written for a computer.",
-    "screen": "Split screen, two matching cards: left, the prescription with an arrow to a patient icon; right, the program card with an arrow to the computer icon. A gentle '=' sign glows between the two cards.",
-    "part": "Name",
-    "start": 126.3,
-    "seconds": 11.5
-   },
-   {
-    "id": "c1-17",
-    "speaker": "narrator",
-    "say": "And exactly means exactly. Write a wrong number by mistake, and the computer won't stop you. It will happily print it.",
-    "screen": "On the slate, step 2 smudges: the chalk '1 tablet' becomes '10 tablets'. The chalk computer cheerfully prints a label reading \"Take 10 tablets\" in plain chalk, no colour, no warning. Remember this beat: it returns in Episode 6 as 'a bug that gives a wrong answer'.",
-    "part": "Picture",
-    "start": 137.8,
-    "seconds": 11.5
-   },
-   {
-    "id": "c1-18",
-    "speaker": "meera",
-    "say": "Ten?!",
-    "screen": "Meera gasps. Leela winces (the only alarm in the shot) and wipes the 10 off with her thumb; it goes back to '1 tablet'. Raj taps his NO ERRORS card, smug.",
-    "part": "Picture",
-    "start": 149.3,
-    "seconds": 1.5
-   },
-   {
-    "id": "c1-19",
-    "speaker": "leela",
-    "say": "Same as at this counter. Small details matter.",
-    "screen": "Leela puts the slate down and lowers her glasses back onto their chain.",
-    "part": "Payoff",
-    "start": 150.8,
-    "seconds": 5.0
-   },
-   {
-    "id": "c1-20",
-    "speaker": "narrator",
-    "say": "Look around. The billing screen. The glucometer on the shelf. The phone in your hand. Each one is running a program that someone wrote.",
-    "screen": "The camera drifts across the shop. A tiny glowing list of steps appears inside each object as it is named: the billing computer, a glucometer on the shelf (keep this glucometer design; it returns in Episode 3), Meera's phone. The lists twinkle in sync.",
-    "part": "Payoff",
-    "start": 155.8,
-    "seconds": 13.4
-   },
-   {
-    "id": "c1-21",
-    "speaker": "narrator",
-    "say": "Meera can't wait. She types her first instruction straight into the computer.",
-    "screen": "Meera pulls the billing keyboard towards her, opens a blank window and types in plain English: Write the drug name. She presses Enter, eager.",
-    "part": "Hook",
-    "start": 169.2,
-    "seconds": 7.0
-   },
-   {
-    "id": "c1-22",
-    "speaker": "meera",
-    "say": "It's... ignoring me.",
-    "screen": "Nothing happens. The cursor just blinks. Close on Meera's face. Behind her, Raj tries not to laugh.",
-    "part": "Hook",
-    "start": 176.2,
-    "seconds": 2.5
-   },
-   {
-    "id": "c1-23",
-    "speaker": "leela",
-    "say": "It isn't ignoring you. It just doesn't read English. I learned that two summers ago, doing our stock sheet.",
-    "screen": "Leela, amused, sips her tea and nods at a dog-eared printout pinned by the computer, titled STOCK SHEET.",
-    "part": "Hook",
-    "start": 178.7,
+    "speaker": "host",
+    "say": "The billing screen at the pharmacy counter. The glucometer that reads your blood sugar. The phone in your hand.",
+    "screen": "On each phrase a machine pops onto the planet: a Campus Pharmacy billing screen (bill total Rs 105), a pink glucometer reading 112 mg/dL, a phone with a reminder.",
+    "part": "Episode 1",
+    "start": 5.5,
     "seconds": 10.5
    },
    {
-    "id": "c1-24",
-    "speaker": "narrator",
-    "say": "So how do we talk to it?",
-    "screen": "Slow push-in on the blinking cursor. Soft fade to the end card: Next · What is a programming language?",
-    "part": "Hook",
-    "start": 189.2,
-    "seconds": 6.5
+    "id": "c1-03",
+    "speaker": "host",
+    "say": "Every one of them has a computer inside. And every computer works the same way.",
+    "screen": "A glowing mint computer chip appears inside each machine; on the second sentence the three chips pulse together and the camera dives into the glucometer's chip.",
+    "part": "Episode 1",
+    "start": 16.0,
+    "seconds": 8.5
+   },
+   {
+    "id": "c1-04",
+    "speaker": "host",
+    "say": "This is a computer.",
+    "screen": "The friendly computer (purple monitor with a face) pops up on the planet.",
+    "part": "Episode 1",
+    "start": 24.5,
+    "seconds": 3.0
+   },
+   {
+    "id": "c1-05",
+    "speaker": "host",
+    "say": "It can do a million sums before you blink. It never gets tired. It never gets bored.",
+    "screen": "Numbers burst out of its screen; a counter runs to 1,000,000 sums. A tired person walks in, yawns and walks off; the computer stays bright.",
+    "part": "Episode 1",
+    "start": 27.5,
+    "seconds": 9.5
+   },
+   {
+    "id": "c1-06",
+    "speaker": "host",
+    "say": "But it has one big weakness. It cannot guess.",
+    "screen": "The computer looks worried; a big amber question mark pops above it.",
+    "part": "Episode 1",
+    "start": 37.0,
+    "seconds": 5.5
+   },
+   {
+    "id": "c1-07",
+    "speaker": "host",
+    "say": "Tell it, make a label, and it just freezes. Which drug? How much? How often? It has no idea.",
+    "screen": "A 'Make a label.' bubble flies in and hits the screen; the computer freezes with frost on its corners. Amber bubbles pop on each question: Which drug? How much? How often?",
+    "part": "Episode 1",
+    "start": 42.5,
+    "seconds": 10.5
+   },
+   {
+    "id": "c1-08",
+    "speaker": "host",
+    "say": "Now give it clear steps. Write the drug name. Write the dose. Work out how often. Print the label.",
+    "screen": "Four coloured step blocks pop in, one per step, each sending a pulse into the computer.",
+    "part": "Episode 1",
+    "start": 53.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c1-09",
+    "speaker": "host",
+    "say": "And it does it perfectly. Every single time.",
+    "screen": "A Campus Pharmacy label slides out; three more pile up on it. Sparkles.",
+    "part": "Episode 1",
+    "start": 63.5,
+    "seconds": 5.0
+   },
+   {
+    "id": "c1-10",
+    "speaker": "host",
+    "say": "But here is the catch. It does exactly what you write. Nothing more. Nothing less.",
+    "screen": "The four steps again, step 2 reading 'Write the dose: 1 tablet'. Pulses run into the happy computer. 'Nothing more.' and 'Nothing less.' appear at the top.",
+    "part": "Episode 1",
+    "start": 68.5,
+    "seconds": 8.5
+   },
+   {
+    "id": "c1-11",
+    "speaker": "host",
+    "say": "Smudge one step, so the dose says ten tablets instead of one. The computer does not stop. It does not ask. It just prints it.",
+    "screen": "An ink drop splats on step 2, which now reads 10 tablets (in red). The computer keeps smiling; a question mark is crossed out; the label prints 'Take 10 tablets'.",
+    "part": "Episode 1",
+    "start": 77.0,
+    "seconds": 13.5
+   },
+   {
+    "id": "c1-12",
+    "speaker": "host",
+    "say": "A pharmacist would catch that mistake. A computer never will. So every step must be clear, and every step must be right.",
+    "screen": "A pharmacist in a white coat walks in, frowns, a red '!' pops; the wrong dose is boxed in red. A music note bobs over the oblivious computer. On 'every step must be right' the dose returns to 1 and every step gets a mint tick.",
+    "part": "Episode 1",
+    "start": 90.5,
+    "seconds": 12.0
+   },
+   {
+    "id": "c1-13",
+    "speaker": "host",
+    "say": "That list has a name. A program. A list of clear instructions, written in order, that a computer follows exactly.",
+    "screen": "The four steps with a bracket; PROGRAM pops in letter by letter with a 'New word' tag; the definition lights up keyword by keyword (clear instructions, in order, exactly).",
+    "part": "Episode 1",
+    "start": 102.5,
+    "seconds": 11.0
+   },
+   {
+    "id": "c1-14",
+    "speaker": "host",
+    "say": "Sound familiar? You have seen one at every pharmacy counter. A prescription.",
+    "screen": "Pharmacy shelves; a Campus Pharmacy prescription card rises, its three lines lighting up; an amber 'A prescription' pill.",
+    "part": "Episode 1",
+    "start": 113.5,
+    "seconds": 7.0
+   },
+   {
+    "id": "c1-15",
+    "speaker": "host",
+    "say": "Clear steps. In order. Followed exactly.",
+    "screen": "Three ticked pills pop beside the card: Clear steps, In order, Followed exactly.",
+    "part": "Episode 1",
+    "start": 120.5,
+    "seconds": 4.0
+   },
+   {
+    "id": "c1-16",
+    "speaker": "host",
+    "say": "A prescription is written for a patient. A program is written for a computer.",
+    "screen": "Split screen: prescription to patient ('written for a patient'), steps to computer ('written for a computer').",
+    "part": "Episode 1",
+    "start": 124.5,
+    "seconds": 8.0
+   },
+   {
+    "id": "c1-17",
+    "speaker": "host",
+    "say": "But there is one problem. We wrote our steps in English, and a computer cannot read English. So how do we talk to it?",
+    "screen": "The English steps (tagged English) turn into symbol noise as they reach the worried computer; an amber pill at the top: How do we talk to it? Fade out.",
+    "part": "Episode 1",
+    "start": 132.5,
+    "seconds": 13.0
    }
   ]
  },

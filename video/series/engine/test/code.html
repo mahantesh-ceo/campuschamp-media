@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Code run check</title>
+<link rel="stylesheet" href="../../style/_shared/fonts/fonts.css">
+<script src="../lib/core.js"></script><script src="../lib/style.js"></script><script src="../lib/diagram.js"></script>
+<style>html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:radial-gradient(ellipse at 30% 20%,#3b2f9a,#17124a 70%)}</style></head><body>
+<div id="ui"></div><script>
+// engine check page: the code-run components (tiles, reader orb, output panel, caption) in the m-code-run layout.
+// ?t=0..1 is the run progress. The output lines are exactly what python3 prints for these three lines:
+//   Paracetamol 500 mg / Take 1 tablet / Daily dose: 1500 mg
+const st = document.createElement('style'); st.textContent = E.ui.css; document.head.appendChild(st);
+const p = +(new URLSearchParams(location.search).get('t') ?? 0.7);
+const lines = ['print("Paracetamol 500 mg")', 'print("Take 1 tablet")', 'print("Daily dose:", 500 * 3, "mg")'];
+const out = ['Paracetamol 500 mg', 'Take 1 tablet', 'Daily dose: 1500 mg'];
+const Y = [300, 440, 580], at = Math.min(2, Math.floor(p * 3)), within = p * 3 - at;
+document.getElementById('ui').innerHTML = E.ui.compose([
+  E.ui.codeTiles({ x: 120, y: 300, lines, active: at, ran: at }),
+  E.ui.reader({ x: 120, y: Y[at], t: p * 5 }),
+  E.ui.output({ x: 1220, y: 300, w: 600, lines: out, typed: out.map((_, i) => i < at ? 1 : i === at ? within : 0) }),
+  E.ui.caption({ n: at + 1, text: 'Python reads line ' + (at + 1) }),
+]);
+</script></body></html>

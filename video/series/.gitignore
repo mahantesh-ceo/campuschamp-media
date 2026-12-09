@@ -1,0 +1,8 @@
+# Renders and scratch: rebuilt by engine/render.mjs. Approved masters are copied to media/bp101t/<lesson>/<lang>/.
+out/
+# Rejected style explorations (kept locally only)
+style/
+# Voice clips: only the clips an approved episode uses are added (git add -f)
+audio/
+*.bak
+1-1/episodes.v1.json

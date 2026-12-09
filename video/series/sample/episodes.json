@@ -1,0 +1,82 @@
+[
+ {
+  "bite": "k1",
+  "episode": 1,
+  "title": "What is a program? (style sample)",
+  "seconds": 60,
+  "beats": [
+   {
+    "id": "k-01",
+    "speaker": "host",
+    "say": "This is a computer.",
+    "screen": "",
+    "part": "Sample",
+    "seconds": 5
+   },
+   {
+    "id": "k-02",
+    "speaker": "host",
+    "say": "It can do a million sums before you blink. It never gets tired. It never gets bored.",
+    "screen": "",
+    "part": "Sample",
+    "seconds": 5
+   },
+   {
+    "id": "k-03",
+    "speaker": "host",
+    "say": "But it has one big weakness. It cannot guess.",
+    "screen": "",
+    "part": "Sample",
+    "seconds": 5
+   },
+   {
+    "id": "k-04",
+    "speaker": "host",
+    "say": "Tell it, make a label, and it just freezes. Which drug? How much? How often? It has no idea.",
+    "screen": "",
+    "part": "Sample",
+    "seconds": 5
+   },
+   {
+    "id": "k-05",
+    "speaker": "host",
+    "say": "Now give it clear steps. Write the drug name. Write the dose. Work out how often. Print the label.",
+    "screen": "",
+    "part": "Sample",
+    "seconds": 5
+   },
+   {
+    "id": "k-06",
+    "speaker": "host",
+    "say": "And it does it perfectly. Every single time.",
+    "screen": "",
+    "part": "Sample",
+    "seconds": 5
+   },
+   {
+    "id": "k-07",
+    "speaker": "host",
+    "say": "That list has a name. A program. A list of clear instructions, written in order, that a computer follows exactly.",
+    "screen": "",
+    "part": "Sample",
+    "seconds": 5
+   },
+   {
+    "id": "k-08",
+    "speaker": "host",
+    "say": "Sound familiar? You have seen one at every pharmacy counter. A prescription.",
+    "screen": "",
+    "part": "Sample",
+    "seconds": 5
+   },
+   {
+    "id": "k-09",
+    "speaker": "host",
+    "say": "A prescription is written for a patient. A program is written for a computer.",
+    "screen": "",
+    "part": "Sample",
+    "seconds": 5
+   }
+  ]
+ }
+]

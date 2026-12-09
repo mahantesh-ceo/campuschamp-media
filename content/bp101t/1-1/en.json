@@ -699,7 +699,7 @@
     {
       "id": "c1",
       "title": "What is a program?",
-      "md": "Think about a **prescription**. It is a list of clear instructions, written in order:\n\n> Take 1 tablet of Paracetamol 500 mg, three times a day, after food.\n\nThe patient follows these instructions step by step.\n\nA **program** is the same idea, but for a computer. It is a list of instructions, written in order, that the computer follows exactly.",
+      "md": "A computer can do a million sums before you blink, but it **cannot guess**. Tell it \"make a label\" and it has no idea which drug, how much, or how often. Give it clear steps, in order, and it prints the label perfectly, every time.\n\nYou already know a list like this. A **prescription** is clear instructions, written in order:\n\n> Take 1 tablet of Paracetamol 500 mg, three times a day, after food.\n\nA **program** is the same idea, written for a computer. And the computer follows it **exactly**: if a step wrongly says 10 tablets, it prints 10 tablets without asking. So every step must be clear, and every step must be right.\n\n> **Program.** A set of instructions the computer follows in order, like a prescription written for a computer.\n>\n> **In the exam, write:** A program is a set of instructions, written in a programming language, that a computer follows in order to perform a task.",
       "check": {
         "type": "mcq",
         "q": "A program is most like which of these?",

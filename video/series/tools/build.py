@@ -25,9 +25,10 @@ src = importlib.util.module_from_spec(spec); spec.loader.exec_module(src)
 
 WPM = 120
 ORDER = ['c1', 'c2', 'c3', 'c4', 'w1', 'e1', 'p1', 'p2', 'p3', 'r2']
-SPEAKER_NAME = {'narrator': 'Narrator', 'meera': 'Meera', 'leela': "Leela ma'am"}
+SPEAKER_NAME = {'host': 'Narrator', 'narrator': 'Narrator', 'meera': 'Meera', 'leela': "Leela ma'am"}
 NUMWORDS = r"\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|thirty|forty|fifty|hundred|thousand|lakh|half|twice)\b|\d+"
-SINGLE_QUANTITIES = {('five', 'hundred'), ('two', 'hundred', 'fifty')}  # one number said in words
+SINGLE_QUANTITIES = {('five', 'hundred'), ('two', 'hundred', 'fifty'),  # one number said in words
+                     ('one', 'ten', 'one')}  # c1: 'one step ... ten tablets instead of one', the wrong dose against the right one
 # retired names are stored reversed so they never appear in the repo as written
 BANNED = [w[::-1] for w in ('rahomlug', 'milas', 'noos gnimoc', 'totlagab', 'ppastahw', 'noitanod')]
 

@@ -1,0 +1,207 @@
+WEBVTT
+
+1
+00:00:01.600 --> 00:00:06.214
+<v Narrator>Right now, all around you, machines
+are following instructions.
+
+2
+00:00:06.364 --> 00:00:08.545
+<v Narrator>The billing screen at
+the pharmacy counter.
+
+3
+00:00:08.645 --> 00:00:11.614
+<v Narrator>The glucometer that
+reads your blood sugar.
+
+4
+00:00:11.714 --> 00:00:13.407
+<v Narrator>The phone in your hand.
+
+5
+00:00:13.558 --> 00:00:16.899
+<v Narrator>Every one of them has a computer inside.
+
+6
+00:00:16.949 --> 00:00:19.749
+<v Narrator>And every computer works the same way.
+
+7
+00:00:20.499 --> 00:00:21.855
+<v Narrator>This is a computer.
+
+8
+00:00:22.205 --> 00:00:25.035
+<v Narrator>It can do a million sums before you blink.
+
+9
+00:00:25.085 --> 00:00:26.678
+<v Narrator>It never gets tired.
+
+10
+00:00:26.728 --> 00:00:28.352
+<v Narrator>It never gets bored.
+
+11
+00:00:28.603 --> 00:00:31.071
+<v Narrator>But it has one big weakness.
+
+12
+00:00:31.121 --> 00:00:32.738
+<v Narrator>It cannot guess.
+
+13
+00:00:32.889 --> 00:00:36.459
+<v Narrator>Tell it, make a label,
+and it just freezes.
+
+14
+00:00:36.509 --> 00:00:37.330
+<v Narrator>Which drug?
+
+15
+00:00:37.380 --> 00:00:38.276
+<v Narrator>How much?
+
+16
+00:00:38.326 --> 00:00:39.602
+<v Narrator>How often?
+
+17
+00:00:39.652 --> 00:00:41.376
+<v Narrator>It has no idea.
+
+18
+00:00:41.826 --> 00:00:43.938
+<v Narrator>Now give it clear steps.
+
+19
+00:00:43.988 --> 00:00:45.455
+<v Narrator>Write the drug name.
+
+20
+00:00:45.505 --> 00:00:46.798
+<v Narrator>Write the dose.
+
+21
+00:00:46.848 --> 00:00:48.315
+<v Narrator>Work out how often.
+
+22
+00:00:48.365 --> 00:00:49.574
+<v Narrator>Print the label.
+
+23
+00:00:49.723 --> 00:00:51.506
+<v Narrator>And it does it perfectly.
+
+24
+00:00:51.556 --> 00:00:53.223
+<v Narrator>Every single time.
+
+25
+00:00:53.773 --> 00:00:56.143
+<v Narrator>But here is the catch.
+
+26
+00:00:56.193 --> 00:00:58.360
+<v Narrator>It does exactly what you write.
+
+27
+00:00:58.410 --> 00:00:59.530
+<v Narrator>Nothing more.
+
+28
+00:00:59.580 --> 00:01:01.110
+<v Narrator>Nothing less.
+
+29
+00:01:01.260 --> 00:01:05.822
+<v Narrator>Smudge one step, so the dose
+says ten tablets instead of one.
+
+30
+00:01:05.922 --> 00:01:07.580
+<v Narrator>The computer does not stop.
+
+31
+00:01:07.630 --> 00:01:09.152
+<v Narrator>It does not ask.
+
+32
+00:01:09.202 --> 00:01:10.607
+<v Narrator>It just prints it.
+
+33
+00:01:10.957 --> 00:01:13.740
+<v Narrator>A pharmacist would catch that mistake.
+
+34
+00:01:13.790 --> 00:01:16.126
+<v Narrator>A computer never will.
+
+35
+00:01:16.176 --> 00:01:19.914
+<v Narrator>So every step must be clear,
+and every step must be right.
+
+36
+00:01:20.463 --> 00:01:23.288
+<v Narrator>That list has a name.
+
+37
+00:01:23.338 --> 00:01:24.540
+<v Narrator>A program.
+
+38
+00:01:24.640 --> 00:01:30.171
+<v Narrator>A list of clear instructions, written in
+order, that a computer follows exactly.
+
+39
+00:01:30.721 --> 00:01:31.781
+<v Narrator>Sound familiar?
+
+40
+00:01:31.831 --> 00:01:35.136
+<v Narrator>You have seen one at
+every pharmacy counter.
+
+41
+00:01:35.186 --> 00:01:36.337
+<v Narrator>A prescription.
+
+42
+00:01:36.487 --> 00:01:37.761
+<v Narrator>Clear steps.
+
+43
+00:01:37.811 --> 00:01:38.594
+<v Narrator>In order.
+
+44
+00:01:38.644 --> 00:01:40.324
+<v Narrator>Followed exactly.
+
+45
+00:01:40.675 --> 00:01:43.866
+<v Narrator>A prescription is written for a patient.
+
+46
+00:01:43.916 --> 00:01:46.082
+<v Narrator>A program is written for a computer.
+
+47
+00:01:46.632 --> 00:01:48.290
+<v Narrator>But there is one problem.
+
+48
+00:01:48.340 --> 00:01:52.520
+<v Narrator>We wrote our steps in English, and
+a computer cannot read English.
+
+49
+00:01:52.670 --> 00:01:54.297
+<v Narrator>So how do we talk to it?
+
