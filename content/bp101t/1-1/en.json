@@ -694,5 +694,201 @@
       "term": "Case-sensitive",
       "meaning": "Capital and small letters count as different. In Python, print works but Print doesn't."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "What is a program?",
+      "md": "Think about a **prescription**. It is a list of clear instructions, written in order:\n\n> Take 1 tablet of Paracetamol 500 mg, three times a day, after food.\n\nThe patient follows these instructions step by step.\n\nA **program** is the same idea, but for a computer. It is a list of instructions, written in order, that the computer follows exactly.",
+      "check": {
+        "type": "mcq",
+        "q": "A program is most like which of these?",
+        "options": [
+          "A prescription: clear instructions, written in order and followed exactly",
+          "A medicine shelf: things stored in rows",
+          "A bill: a record of what was sold",
+          "A signboard: a name shown outside the shop"
+        ],
+        "answer": 0,
+        "why": "A program is a list of clear instructions, written in order, that a computer follows exactly, just like a prescription."
+      }
+    },
+    {
+      "id": "c2",
+      "title": "What is a programming language?",
+      "md": "Computers do not understand English. A **programming language** is a special language that both humans and computers can understand. We write instructions in it, and the computer carries them out.\n\nThere are many programming languages: C, Java, JavaScript, and **Python**.",
+      "check": {
+        "type": "mcq",
+        "q": "Why do we write programs in a programming language and not in plain English?",
+        "options": [
+          "Computers do not understand English",
+          "English is too short to write instructions",
+          "Programming languages are older than English",
+          "Plain English cannot be typed on a computer"
+        ],
+        "answer": 0,
+        "why": "Computers do not understand English, so we write our instructions in a programming language that both humans and computers can understand."
+      }
+    },
+    {
+      "id": "c3",
+      "title": "Why Python?",
+      "md": "Python was created by **Guido van Rossum** and first released in **1991**. Today it is one of the most popular languages in the world, and the one chosen for your syllabus, because:\n\n- **It reads almost like English**, so it is easy for beginners.\n- **It is free** for everyone to use.\n- **It has ready-made toolkits (libraries)** for data, graphs and science.\n- **It is widely used in pharmacy and healthcare**: analysing clinical trial data, plotting drug concentration curves, studying adverse drug reaction (ADR) reports, and designing new drugs on the computer.",
+      "check": {
+        "type": "mcq",
+        "q": "Which of these is a reason Python is in your syllabus?",
+        "options": [
+          "It reads almost like English, and it is free to use",
+          "It is the only programming language there is",
+          "It can only be used for games",
+          "It must be paid for every year"
+        ],
+        "answer": 0,
+        "why": "Python reads almost like English and is free, which makes it easy for beginners. It is also widely used in pharmacy and healthcare."
+      }
+    },
+    {
+      "id": "c4",
+      "title": "How does Python run a program?",
+      "md": "Imagine a pharmacist reading a prescription. They read **the first line, then the next, then the next**, in order, and act on each one.\n\nPython works the same way. A special program called the **interpreter** reads your code and runs it **one line at a time, from top to bottom**.\n\n> **Interpreter.** The part of Python that reads your code and carries out each instruction.",
+      "media": {
+        "kind": "animation",
+        "ref": "interpreter"
+      },
+      "check": {
+        "type": "fill",
+        "prompt": "Fill in the blank",
+        "template": "The ___ reads your code and runs it one line at a time, from top to bottom.",
+        "blanks": [
+          [
+            "interpreter"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "Put the four print lines in order, so the label shows the welcome line, then the drug, the strength and the daily dose",
+        "lines": [
+          {
+            "text": "print(\"Welcome to Campus Champ!\")",
+            "indent": 0
+          },
+          {
+            "text": "print(\"Drug: Paracetamol\")",
+            "indent": 0
+          },
+          {
+            "text": "print(\"Strength:\", 500, \"mg\")",
+            "indent": 0
+          },
+          {
+            "text": "print(\"Daily dose:\", 500 * 3, \"mg\")",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "Mistakes are normal. Python tells you exactly where it got stuck.\n\n**Python stops at a line it cannot understand**\n\nPython ran line 1 successfully. On line 2, it found the word `weight`, but nobody had told Python what `weight` means. So it stopped, like a pharmacist who stops at an unclear line on a prescription. Line 3 never ran.\n\n```python\nprint(\"Patient: Ravi\")\nprint(\"Weight:\", weight)\nprint(\"Dose calculated\")\n```\n\n```text\nPatient: Ravi\nTraceback (most recent call last):\n  File \"program.py\", line 2, in <module>\n    print(\"Weight:\", weight)\n                     ^^^^^^\nNameError: name 'weight' is not defined\n```\n\nThe error message is Python pointing, not Python being angry. The line number tells you **where** Python got stuck, and the last line tells you **why**.\n\n**A missing bracket stops everything**\n\nHere, **nothing** is printed, not even Line 1. Before running anything, Python quickly checks that the whole program is written correctly. A missing bracket is a writing mistake (a **syntax error**), so Python refuses to start.\n\n```python\nprint(\"Line 1\")\nprint(\"Line 2\"\nprint(\"Line 3\")\n```\n\n```text\n  File \"program.py\", line 2\n    print(\"Line 2\"\n         ^\nSyntaxError: '(' was never closed\n```\n\n> **Syntax.** The grammar rules of a programming language.\n\nA mistake in your code is a **bug**, and finding and fixing it is **debugging**. Read the message line by line, the way you would check a prescription.",
+      "check": {
+        "type": "mcq",
+        "q": "Python finds a syntax error on line 2 of a 3-line program. What happens to line 1?",
+        "options": [
+          "It never runs: Python checks the whole program before running any line",
+          "It runs, then Python stops at line 2",
+          "It runs, and Python skips line 2",
+          "Python fixes line 2 and runs all three"
+        ],
+        "answer": 0,
+        "why": "Python checks the whole program for syntax errors before it runs anything, so one syntax error means no line runs, not even line 1."
+      }
+    },
+    {
+      "id": "p1",
+      "title": "Say hello",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Write a program that prints exactly:",
+        "starterCode": "# Write your code below\n",
+        "expectedOutput": "Hello, I am a future pharmacist!",
+        "hints": [
+          "Use print() with the sentence inside quotes."
+        ],
+        "mustContain": []
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Make a medicine label",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Write a program that prints this label. Let Python **calculate** the daily dose (250 × 3); don't type 750 yourself.",
+        "starterCode": "# Prescription label\n",
+        "expectedOutput": "======== CAMPUS PHARMACY ========\nPatient   : Ananya\nDrug      : Amoxicillin\nStrength  : 250 mg\nFrequency : 3 times a day\nDaily dose: 750 mg\n=================================",
+        "hints": [
+          "Use one print() for each line.",
+          "For the strength line, try print(\"Strength  :\", 250, \"mg\")."
+        ],
+        "mustContain": [
+          "250 * 3"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Find the bug",
+      "practice": true,
+      "check": {
+        "type": "fixbug",
+        "prompt": "This program has one mistake. Fix it so it prints `Drug: Amoxicillin`.",
+        "starterCode": "Print(\"Drug: Amoxicillin\")",
+        "expectedOutput": "Drug: Amoxicillin",
+        "hints": [
+          "Python is case-sensitive."
+        ],
+        "mustContain": []
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "Which of these is true about Python?",
+        "options": [
+          "The interpreter runs your code one line at a time, from top to bottom",
+          "The interpreter runs the last line first and works upward",
+          "The interpreter runs every line at the same moment",
+          "The interpreter picks a random line to run first"
+        ],
+        "answer": 0,
+        "why": "The interpreter reads your code and runs it one line at a time, from top to bottom."
+      }
+    }
   ]
 }

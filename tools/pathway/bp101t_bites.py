@@ -41,11 +41,37 @@ def _callout(c):
     return str(c)
 
 
+STOP = {"which", "what", "these", "python", "following", "about", "there", "their"}
+
+
+def _topic_words(text):
+    return {w.lower() for w in re.findall(r"[^\W\d_]{4,}", text or "")} - STOP
+
+
+def _errors_md(errors):
+    parts = [errors.get("intro") or ""]
+    for ex in errors.get("examples") or []:
+        if ex.get("title"):
+            parts.append(f"**{ex['title']}**")
+        if ex.get("md"):
+            parts.append(ex["md"])
+        if ex.get("code"):
+            parts.append(f"```python\n{ex['code']}\n```")
+        if ex.get("output"):
+            parts.append(f"```text\n{ex['output']}\n```")
+    return "\n\n".join(p for p in parts if p)
+
+
+def _has_errors(errors):
+    return isinstance(errors, dict) and bool(errors.get("intro") or errors.get("examples"))
+
+
 def propose_bites(lesson, videos):
     explanation = lesson.get("explanation") or []
     quiz = lesson.get("quiz") or []
     anims = lesson.get("animations") or []
     bites = []
+    used = set()
     for i, ex in enumerate(explanation):
         md = ex.get("md", "")
         if ex.get("quote"):
@@ -58,8 +84,11 @@ def propose_bites(lesson, videos):
         anim = next((a for a in anims if a.get("afterExplanation") == i), None)
         if anim:
             b["media"] = {"kind": "animation", "ref": anim["id"]}
-        if i < len(quiz):
-            q = quiz[i]
+        mine = _topic_words(b["title"]) | _topic_words(md)
+        qi = next((k for k, q in enumerate(quiz) if k not in used and _topic_words(q.get("q")) & mine), None)
+        if qi is not None:
+            used.add(qi)
+            q = quiz[qi]
             b["check"] = {"type": "mcq", "q": q.get("q"), "options": q.get("options"),
                           "answer": q.get("answer"), "why": q.get("why")}
         bites.append(b)
@@ -73,6 +102,12 @@ def propose_bites(lesson, videos):
         bites.insert(pos, {"id": "w1", "title": "Watch it run",
                            "media": {"kind": "walkthrough", "ref": "walkthrough"},
                            "check": _parsons(wt.get("code"))})
+
+    errors = lesson.get("errors")
+    if _has_errors(errors):
+        at = max((k + 1 for k, b in enumerate(bites) if re.fullmatch(r"w\d+", b["id"])), default=len(bites))
+        bites.insert(at, {"id": "e1", "title": errors.get("heading") or "When Python gets stuck",
+                          "md": _errors_md(errors)})
 
     for j, t in enumerate(lesson.get("tasks") or []):
         title = t.get("title", "")

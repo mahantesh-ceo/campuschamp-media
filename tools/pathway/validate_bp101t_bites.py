@@ -86,7 +86,7 @@ def _same_len(lid, lang, i, ec, tc, key, e):
             e.append(f"{lid}/{lang}: bite {i + 1} {key} length differs from en")
 
 
-def lesson_errors(lesson_dir):
+def lesson_errors(lesson_dir, langs=("hi", "kn")):
     lid = os.path.basename(os.path.normpath(lesson_dir))
     try:
         en = _load(os.path.join(lesson_dir, "en.json"))
@@ -196,7 +196,7 @@ def lesson_errors(lesson_dir):
             e.append(f"{lid}: bite {b.get('id')}: unknown media kind {kind!r}")
 
     e += _banned(bites, f"{lid}/en")
-    for lang in ("hi", "kn"):
+    for lang in langs:
         try:
             tr = _load(os.path.join(lesson_dir, f"{lang}.json"))
         except (OSError, ValueError) as ex:
@@ -244,9 +244,11 @@ def resolve(args):
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("targets", nargs="+", help="unit number or lesson id, e.g. 1 or 1-1")
+    ap.add_argument("--en-only", action="store_true", help="skip the hi and kn translation checks")
+    a = ap.parse_args(argv)
     errs = []
-    for lid in resolve(ap.parse_args(argv).targets):
-        errs += lesson_errors(os.path.join(BP_DIR, lid))
+    for lid in resolve(a.targets):
+        errs += lesson_errors(os.path.join(BP_DIR, lid), () if a.en_only else ("hi", "kn"))
     for x in errs:
         print(x)
     return 1 if errs else 0

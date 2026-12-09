@@ -77,6 +77,27 @@ class T(unittest.TestCase):
     def test_valid_lesson_passes(self):
         self.assertEqual(lesson_errors(self.build()), [])
 
+    def test_english_only_skips_translations(self):
+        lid = self.build()
+        os.remove(os.path.join(lid, "hi.json"))
+        self.has(lesson_errors(lid), "cannot read hi.json")
+        self.assertEqual(lesson_errors(lid, langs=("kn",)), [])
+        os.remove(os.path.join(lid, "kn.json"))
+        self.assertEqual(lesson_errors(lid, langs=()), [])
+
+    def test_english_only_cli_flag(self):
+        from tools.pathway import validate_bp101t_bites as v
+        lid = self.build()
+        os.remove(os.path.join(lid, "hi.json"))
+        os.remove(os.path.join(lid, "kn.json"))
+        old = v.BP_DIR
+        v.BP_DIR = os.path.dirname(lid)
+        try:
+            self.assertEqual(v.main(["1-1"]), 1)
+            self.assertEqual(v.main(["--en-only", "1-1"]), 0)
+        finally:
+            v.BP_DIR = old
+
     def test_four_learning_bites_fails(self):
         def m(en):
             del en["bites"][:3]

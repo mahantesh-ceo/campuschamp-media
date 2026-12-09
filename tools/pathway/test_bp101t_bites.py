@@ -31,14 +31,75 @@ def by_id(bites):
 
 
 class T(unittest.TestCase):
-    def test_concepts_take_quiz_in_order(self):
-        b = by_id(propose_bites(lesson(), {}))
-        self.assertEqual(b["c1"]["check"], {"type": "mcq", "q": "q1", "options": ["a", "b"], "answer": 1, "why": "w1"})
-        self.assertEqual(b["c2"]["check"]["q"], "q2")
+    def test_concept_takes_quiz_question_that_shares_a_word(self):
+        l = lesson(explanation=[{"heading": "What is a prescription?", "md": "A prescription lists doses."},
+                                {"heading": "Interpreter", "md": "It runs code line by line."},
+                                {"heading": "Libraries", "md": "Ready-made toolkits."}],
+                   quiz=[{"q": "Which tool runs code?", "options": ["a", "b"], "answer": 1, "why": "w1"},
+                         {"q": "A prescription is written for whom?", "options": ["c", "d"], "answer": 0,
+                          "why": "w2"}])
+        b = by_id(propose_bites(l, {}))
+        self.assertEqual(b["c1"]["check"], {"type": "mcq", "q": "A prescription is written for whom?",
+                                            "options": ["c", "d"], "answer": 0, "why": "w2"})
+        self.assertEqual(b["c2"]["check"]["q"], "Which tool runs code?")
         self.assertNotIn("check", b["c3"])
-        self.assertEqual(b["c1"]["md"], "m1\n\n> tip")
-        self.assertEqual(b["c2"]["md"], "m2")
-        self.assertEqual(b["c1"]["title"], "H1")
+
+    def test_concept_gets_no_quiz_question_by_position(self):
+        b = by_id(propose_bites(lesson(), {}))
+        for cid in ("c1", "c2", "c3"):
+            self.assertNotIn("check", b[cid])
+
+    def test_stoplist_words_do_not_match(self):
+        l = lesson(explanation=[{"heading": "About Python", "md": "These are the following things."}],
+                   quiz=[{"q": "Which of these is about Python, there and their?", "options": ["a", "b"],
+                          "answer": 0, "why": "w"}])
+        self.assertNotIn("check", by_id(propose_bites(l, {}))["c1"])
+
+    def test_quiz_question_used_at_most_once(self):
+        l = lesson(explanation=[{"heading": "Dose", "md": "m"}, {"heading": "Dose again", "md": "m"}],
+                   quiz=[{"q": "What is a dose?", "options": ["a", "b"], "answer": 0, "why": "w"}])
+        b = by_id(propose_bites(l, {}))
+        self.assertEqual(b["c1"]["check"]["q"], "What is a dose?")
+        self.assertNotIn("check", b["c2"])
+
+    def test_match_is_case_insensitive_and_needs_four_letters(self):
+        l = lesson(explanation=[{"heading": "DOSES", "md": "m"}, {"heading": "Use", "md": "the cat"}],
+                   quiz=[{"q": "Why doses?", "options": ["a", "b"], "answer": 0, "why": "w"},
+                         {"q": "Why use the cat?", "options": ["a", "b"], "answer": 0, "why": "w"}])
+        b = by_id(propose_bites(l, {}))
+        self.assertEqual(b["c1"]["check"]["q"], "Why doses?")
+        self.assertNotIn("check", b["c2"])
+
+    ERR = {"intro": "Mistakes are normal.",
+           "examples": [{"title": "Stops at a line", "code": "print(a)", "output": "NameError: x", "md": "It stopped."},
+                        {"title": "Missing bracket", "code": "print(", "output": "SyntaxError: y", "md": "Nothing ran."}]}
+
+    def test_errors_bite_between_walkthrough_and_practice(self):
+        ids = [b["id"] for b in propose_bites(lesson(errors=self.ERR, exam={"short": [1], "long": []},
+                                                      summary=["s"]), {})]
+        self.assertEqual(ids, ["c1", "c2", "c3", "w1", "e1", "p1", "p2", "r1", "r2"])
+
+    def test_errors_bite_content(self):
+        e = by_id(propose_bites(lesson(errors=self.ERR), {}))["e1"]
+        self.assertEqual(e["title"], "When Python gets stuck")
+        self.assertNotIn("practice", e)
+        self.assertEqual(e["md"], "Mistakes are normal.\n\n**Stops at a line**\n\nIt stopped.\n\n"
+                         "```python\nprint(a)\n```\n\n```text\nNameError: x\n```\n\n"
+                         "**Missing bracket**\n\nNothing ran.\n\n```python\nprint(\n```\n\n```text\nSyntaxError: y\n```")
+
+    def test_errors_bite_uses_lesson_heading(self):
+        e = by_id(propose_bites(lesson(errors=dict(self.ERR, heading="Reading errors")), {}))["e1"]
+        self.assertEqual(e["title"], "Reading errors")
+
+    def test_errors_bite_without_walkthrough_follows_concepts(self):
+        ids = [b["id"] for b in propose_bites(lesson(errors=self.ERR, walkthrough=None), {})]
+        self.assertEqual(ids[:5], ["c1", "c2", "c3", "e1", "p1"])
+
+    def test_no_errors_bite_when_errors_empty_or_missing(self):
+        for errs in ({}, {"intro": "", "examples": []}, None):
+            ids = [b["id"] for b in propose_bites(lesson(errors=errs), {})]
+            self.assertNotIn("e1", ids)
+        self.assertNotIn("e1", [b["id"] for b in propose_bites(lesson(), {})])
 
     def test_object_callout_is_flattened(self):
         l = lesson()
@@ -97,7 +158,7 @@ class T(unittest.TestCase):
         d = tempfile.mkdtemp()
         with open(os.path.join(d, "en.json"), "w") as f:
             json.dump(lesson(exam={"short": [1], "long": []}, summary=["s"]), f)
-        self.assertEqual(write_bites(d, {}), ["c3", "r2"])
+        self.assertEqual(write_bites(d, {}), ["c1", "c2", "c3", "r2"])
 
     def test_clips_match_counts_one_each(self):
         l = lesson()
@@ -187,7 +248,7 @@ class T(unittest.TestCase):
             json.dump(lesson(bites=[{"id": "x"}]), f)
         with self.assertRaises(SystemExit):
             write_bites(d, {})
-        self.assertEqual(write_bites(d, {}, force=True), ["c3"])
+        self.assertEqual(write_bites(d, {}, force=True), ["c1", "c2", "c3"])
         with open(os.path.join(d, "en.json")) as f:
             self.assertEqual(json.load(f)["bites"][0]["id"], "c1")
 
