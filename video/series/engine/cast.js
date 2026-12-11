@@ -12,6 +12,10 @@
     say: [
       [/B\.Pharm/g, 'B Pharm'],
       [/\?!/g, '?'],
+      [/\bNumPy\b/g, 'Num Pie'],
+      [/\bPandas\b/g, 'Pan-das'],
+      [/\bMatplotlib\b/g, 'Mat plot lib'],
+      [/\b1991\b/g, 'nineteen ninety-one'],
     ],
     // default pacing (seconds): lead-in before the first word, hold after the last, pause between sentences
     pre: 0.3, post: 0.5, gap: 0.34,
