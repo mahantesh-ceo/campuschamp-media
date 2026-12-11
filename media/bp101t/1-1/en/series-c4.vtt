@@ -1,0 +1,181 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:02.873
+<v Narrator>We write a line of Python.
+
+2
+00:00:02.923 --> 00:00:05.668
+<v Narrator>But who reads it, and in what order?
+
+3
+00:00:05.819 --> 00:00:08.580
+<v Narrator>Start with something you
+already read every day.
+
+4
+00:00:08.630 --> 00:00:10.055
+<v Narrator>A prescription.
+
+5
+00:00:10.505 --> 00:00:14.254
+<v Narrator>A pharmacist reads the
+first line, and acts on it.
+
+6
+00:00:14.454 --> 00:00:15.607
+<v Narrator>Then the next.
+
+7
+00:00:15.808 --> 00:00:16.922
+<v Narrator>Then the next.
+
+8
+00:00:17.372 --> 00:00:19.230
+<v Narrator>Never two lines at once.
+
+9
+00:00:19.280 --> 00:00:21.102
+<v Narrator>Never out of order.
+
+10
+00:00:21.753 --> 00:00:24.471
+<v Narrator>Python runs a program the same way.
+
+11
+00:00:24.521 --> 00:00:26.132
+<v Narrator>Here is a small one.
+
+12
+00:00:26.382 --> 00:00:27.665
+<v Narrator>Press Run.
+
+13
+00:00:27.715 --> 00:00:31.356
+<v Narrator>Python reads the first
+line, and carries it out.
+
+14
+00:00:31.706 --> 00:00:34.071
+<v Narrator>Then it moves down to the next line.
+
+15
+00:00:34.421 --> 00:00:35.711
+<v Narrator>Then the last.
+
+16
+00:00:35.761 --> 00:00:38.713
+<v Narrator>One line at a time, from top to bottom.
+
+17
+00:00:39.463 --> 00:00:43.115
+<v Narrator>The part of Python that does
+this reading has a name.
+
+18
+00:00:43.165 --> 00:00:44.382
+<v Narrator>The interpreter.
+
+19
+00:00:44.832 --> 00:00:48.039
+<v Narrator>Remember the bridge to the zeros and ones?
+
+20
+00:00:48.089 --> 00:00:52.480
+<v Narrator>The interpreter walks each
+line across it, one at a time.
+
+21
+00:00:53.130 --> 00:00:57.523
+<v Narrator>Because Python works this way, it's
+called an interpreted language.
+
+22
+00:00:58.372 --> 00:01:01.810
+<v Narrator>Running a program is
+also called executing it.
+
+23
+00:01:02.060 --> 00:01:05.673
+<v Narrator>And whatever it shows on the
+screen is called the output.
+
+24
+00:01:06.124 --> 00:01:08.587
+<v Narrator>Now, a small experiment.
+
+25
+00:01:08.787 --> 00:01:12.656
+<v Narrator>Move the last line to the
+top, and run it again.
+
+26
+00:01:13.106 --> 00:01:16.629
+<v Narrator>This time, the daily dose comes out first.
+
+27
+00:01:16.979 --> 00:01:19.463
+<v Narrator>Python never rearranges your lines.
+
+28
+00:01:19.514 --> 00:01:22.424
+<v Narrator>It follows them in the
+order you wrote them.
+
+29
+00:01:22.973 --> 00:01:24.735
+<v Narrator>Just like a label.
+
+30
+00:01:24.785 --> 00:01:28.522
+<v Narrator>Write it out of order,
+and it reads out of order.
+
+31
+00:01:29.273 --> 00:01:31.926
+<v Narrator>For your exam, a few more words.
+
+32
+00:01:31.976 --> 00:01:35.149
+<v Narrator>The code you write is called source code.
+
+33
+00:01:35.399 --> 00:01:38.422
+<v Narrator>Python checks the whole program first.
+
+34
+00:01:38.522 --> 00:01:41.971
+<v Narrator>Then it runs it, statement by statement.
+
+35
+00:01:42.021 --> 00:01:44.813
+<v Narrator>A statement is just one instruction.
+
+36
+00:01:45.263 --> 00:01:50.191
+<v Narrator>Inside, Python turns your code into
+a compact form called bytecode.
+
+37
+00:01:50.241 --> 00:01:53.302
+<v Narrator>The Python Virtual Machine
+then carries it out.
+
+38
+00:01:54.152 --> 00:01:55.417
+<v Narrator>So remember this.
+
+39
+00:01:55.467 --> 00:02:00.992
+<v Narrator>The interpreter reads your code, and runs
+it one line at a time, from top to bottom.
+
+40
+00:02:01.541 --> 00:02:03.628
+<v Narrator>Next, a longer program.
+
+41
+00:02:03.729 --> 00:02:09.985
+<v Narrator>You'll watch every line run, and meet
+a line that Python skips completely.
+
