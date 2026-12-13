@@ -1,0 +1,233 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:04.022
+<v Narrator>So far, every program has run perfectly.
+
+2
+00:00:04.072 --> 00:00:06.713
+<v Narrator>Sooner or later, yours won't.
+
+3
+00:00:06.763 --> 00:00:08.699
+<v Narrator>And that's completely normal.
+
+4
+00:00:09.149 --> 00:00:11.739
+<v Narrator>Think of a pharmacist with a prescription.
+
+5
+00:00:11.789 --> 00:00:14.795
+<v Narrator>Line one is clear, so she acts on it.
+
+6
+00:00:14.845 --> 00:00:16.820
+<v Narrator>Line two is smudged.
+
+7
+00:00:16.870 --> 00:00:18.543
+<v Narrator>She doesn't guess.
+
+8
+00:00:18.593 --> 00:00:21.754
+<v Narrator>She stops, right there, and asks.
+
+9
+00:00:22.304 --> 00:00:23.957
+<v Narrator>Python does the same.
+
+10
+00:00:24.007 --> 00:00:27.168
+<v Narrator>Here's a program for a patient record.
+
+11
+00:00:27.218 --> 00:00:28.904
+<v Narrator>Press Run.
+
+12
+00:00:28.955 --> 00:00:32.498
+<v Narrator>The first line runs, and
+prints the patient's name.
+
+13
+00:00:33.047 --> 00:00:36.536
+<v Narrator>On the next line, Python
+meets the word weight.
+
+14
+00:00:36.586 --> 00:00:39.777
+<v Narrator>Nobody ever told Python what weight means.
+
+15
+00:00:39.827 --> 00:00:43.005
+<v Narrator>So it stops, and the message turns red.
+
+16
+00:00:43.655 --> 00:00:45.067
+<v Narrator>And the last line?
+
+17
+00:00:45.117 --> 00:00:46.866
+<v Narrator>It never runs at all.
+
+18
+00:00:47.416 --> 00:00:50.297
+<v Narrator>This red message is called an error.
+
+19
+00:00:50.347 --> 00:00:52.499
+<v Narrator>It isn't Python being angry.
+
+20
+00:00:52.549 --> 00:00:54.272
+<v Narrator>It's Python pointing.
+
+21
+00:00:54.322 --> 00:00:55.076
+<v Narrator>Where?
+
+22
+00:00:55.126 --> 00:00:56.746
+<v Narrator>Look for the line number.
+
+23
+00:00:57.196 --> 00:00:58.263
+<v Narrator>And why?
+
+24
+00:00:58.313 --> 00:00:59.958
+<v Narrator>Read the last line.
+
+25
+00:01:00.008 --> 00:01:01.510
+<v Narrator>Weight is not defined.
+
+26
+00:01:01.560 --> 00:01:04.043
+<v Narrator>Python doesn't know that word.
+
+27
+00:01:04.593 --> 00:01:08.881
+<v Narrator>A name error means Python
+found a word it doesn't know.
+
+28
+00:01:08.931 --> 00:01:11.449
+<v Narrator>So check that word, letter by letter.
+
+29
+00:01:11.899 --> 00:01:15.737
+<v Narrator>You get the same error if you
+forget the quotes around text.
+
+30
+00:01:15.787 --> 00:01:20.742
+<v Narrator>Without quotes, Python thinks Paracetamol
+is a name it should already know.
+
+31
+00:01:21.492 --> 00:01:23.058
+<v Narrator>Now a different mistake.
+
+32
+00:01:23.108 --> 00:01:25.874
+<v Narrator>This program is missing a closing bracket.
+
+33
+00:01:26.224 --> 00:01:27.912
+<v Narrator>Press Run.
+
+34
+00:01:27.962 --> 00:01:30.161
+<v Narrator>This time, nothing prints.
+
+35
+00:01:30.211 --> 00:01:32.060
+<v Narrator>Not even the first line.
+
+36
+00:01:32.810 --> 00:01:33.738
+<v Narrator>Remember?
+
+37
+00:01:33.789 --> 00:01:38.106
+<v Narrator>Python checks the whole program
+first, before it runs anything.
+
+38
+00:01:38.156 --> 00:01:41.610
+<v Narrator>A broken bracket means
+it can't even begin.
+
+39
+00:01:42.261 --> 00:01:46.871
+<v Narrator>The grammar rules of a programming
+language are called its syntax.
+
+40
+00:01:46.921 --> 00:01:49.280
+<v Narrator>Breaking them is a syntax error.
+
+41
+00:01:49.330 --> 00:01:52.102
+<v Narrator>Python won't start until you fix it.
+
+42
+00:01:52.751 --> 00:01:57.180
+<v Narrator>Put the bracket back, press
+Run, and every line runs.
+
+43
+00:01:57.931 --> 00:02:00.690
+<v Narrator>A mistake in code is called a bug.
+
+44
+00:02:00.740 --> 00:02:03.694
+<v Narrator>Finding and fixing it is called debugging.
+
+45
+00:02:03.744 --> 00:02:07.906
+<v Narrator>You read line by line, the way a
+pharmacist checks a prescription.
+
+46
+00:02:08.456 --> 00:02:11.719
+<v Narrator>Sometimes a bug doesn't
+stop the program at all.
+
+47
+00:02:11.769 --> 00:02:16.172
+<v Narrator>It just gives a wrong answer, like
+the label that said ten tablets.
+
+48
+00:02:16.722 --> 00:02:20.342
+<v Narrator>But when Python does stop,
+it points at the exact line.
+
+49
+00:02:20.392 --> 00:02:24.675
+<v Narrator>That's why an interpreted language
+is easy to test and debug.
+
+50
+00:02:25.325 --> 00:02:27.038
+<v Narrator>So mistakes are normal.
+
+51
+00:02:27.088 --> 00:02:28.477
+<v Narrator>Read the message.
+
+52
+00:02:28.527 --> 00:02:31.079
+<v Narrator>It tells you exactly where to look.
+
+53
+00:02:31.529 --> 00:02:33.283
+<v Narrator>Next, it's your turn.
+
+54
+00:02:33.333 --> 00:02:37.347
+<v Narrator>You'll write a program yourself,
+from the very first line.
+

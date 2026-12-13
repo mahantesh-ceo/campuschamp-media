@@ -26,6 +26,12 @@ src = importlib.util.module_from_spec(spec); spec.loader.exec_module(src)
 WPM = 120
 ORDER = ['c1', 'c2', 'c3', 'c4', 'w1', 'e1', 'p1', 'p2', 'p3', 'r2']
 SPEAKER_NAME = {'host': 'Narrator', 'narrator': 'Narrator', 'meera': 'Meera', 'leela': "Leela ma'am"}
+
+
+def voices(ep):
+    """Who speaks in this episode, in order of first line, from the beats themselves."""
+    names = list(dict.fromkeys(SPEAKER_NAME.get(b['who'], b['who']) for b in ep['beats'] if b.get('say')))
+    return 'Narrator only.' if names == ['Narrator'] else ', '.join(names) + '.'
 NUMWORDS = r"\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|thirty|forty|fifty|hundred|thousand|lakh|half|twice)\b|\d+"
 SINGLE_QUANTITIES = {('five', 'hundred'), ('two', 'hundred', 'fifty'),  # one number said in words
                      ('one', 'ten', 'one')}  # c1: 'one step ... ten tablets instead of one', the wrong dose against the right one
@@ -123,7 +129,7 @@ for num, bite in enumerate(ORDER, 1):
           f"- **Covers:** {ep['covers']} (full map: `beats.md`)",
           f"- **Setting:** {ep['setting']}",
           f"- **Length:** {total_words} spoken words, about {fmt(t)} with pauses and holds (timed at {WPM} wpm).",
-          "- **Voices:** Narrator, Meera, Leela ma'am. Kabir, Raj and Goli appear but do not speak in this chapter.",
+          f"- **Voices:** {voices(ep)}",
           "- **Conventions:** see `../story-bible.md` (amber bar = the interpreter; Output strip; notebook cards; EXAM NOTE sticky; pink slips). Code output is exactly what the Campus Champ runner prints (Python 3.14, file `program.py`).\n",
           "---\n"]
     for bid, a, z, b in rows:

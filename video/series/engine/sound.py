@@ -134,6 +134,10 @@ def tap():
     return (np.sin(2 * np.pi * 210 * t) * np.exp(-t * 50) + 0.3 * bandpass(noise(n), 500, 3000) * np.exp(-t * 80)) * 0.3
 
 
+def low():  # soft low tone under a red message: two gentle falling notes, calm, never alarming
+    return chime((64, 59), 0.16, 1.1) * 0.9
+
+
 def blink():  # the cursor's tiny electrical hum (very quiet)
     n = int(SR * 0.05)
     t = np.arange(n) / SR
@@ -141,7 +145,7 @@ def blink():  # the cursor's tiny electrical hum (very quiet)
 
 
 SFX = {"bell": bell, "chime": chime, "title": title_chime, "tick": tick, "pop": pop, "shutter": shutter, "chalk": chalk,
-       "key": key, "enter": lambda **k: key(True), "paper": paper, "whoosh": whoosh, "tap": tap, "blink": blink}
+       "key": key, "enter": lambda **k: key(True), "paper": paper, "whoosh": whoosh, "tap": tap, "blink": blink, "low": low}
 
 
 # ---------- music bed ----------

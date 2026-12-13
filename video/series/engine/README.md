@@ -36,7 +36,8 @@ it defaults to the OS temp dir. Nothing intermediate is written into the repo.
    the title beat (or `POSTER_T`).
 5. **sound.py** synthesises everything with numpy: a quiet pad bed (64 bpm, Dmaj9 - Bm7 - Gmaj7 - A6sus,
    with glass notes and air) that ducks under the voices, and small UI sounds (bell, chime, title,
-   tick, pop, shutter, chalk, key, enter, paper, whoosh, tap, blink). No downloaded audio.
+   tick, pop, shutter, chalk, key, enter, paper, whoosh, tap, blink, and low: a calm falling pair of notes
+   under a red error message). No downloaded audio.
 
 Checking tools (all write wherever you point them; keep them out of the repo):
 
