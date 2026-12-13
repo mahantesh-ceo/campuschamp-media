@@ -146,5 +146,157 @@
     "seconds": 12.9
    }
   ]
+ },
+ {
+  "bite": "c2",
+  "episode": 2,
+  "title": "Text editor vs IDE",
+  "idea": "A text editor like Notepad only stores plain text; an IDE (Integrated Development Environment) lets you write, run and fix code in one place, like pharmacy software beside plain paper.",
+  "check": "MCQ: \"What does IDE stand for?\"",
+  "covers": "learn 2 (what an IDE is); explanation 2; animation ide; glossary Text editor, IDE; exam short Q \"Define IDE\".",
+  "setting": "The same small planet in a deep indigo sky; the laptop from Episode 1. Narrator only.",
+  "words": 229,
+  "seconds": 131,
+  "beats": [
+   {
+    "id": "c2-01",
+    "speaker": "host",
+    "say": "In Episode 1, you put the interpreter on your computer. Now, where do you write your code?",
+    "screen": "The laptop from Episode 1 with the interpreter glowing inside. An amber 'Where do you write your code?' pill.",
+    "part": "Episode 2",
+    "start": 0.0,
+    "seconds": 9.5
+   },
+   {
+    "id": "c2-02",
+    "speaker": "host",
+    "say": "You could use a text editor, like Notepad. Here are three lines from the last lesson.",
+    "screen": "A Notepad window pops up: plain white, black text. The three label lines type themselves in.",
+    "part": "Episode 2",
+    "start": 9.5,
+    "seconds": 9.0
+   },
+   {
+    "id": "c2-03",
+    "speaker": "host",
+    "say": "Notepad stores your code as plain text. Every word looks the same, in one plain colour.",
+    "screen": "The words print, the drug name and the numbers flash briefly, all the same black. Tag: 'plain text'.",
+    "part": "Episode 2",
+    "start": 18.5,
+    "seconds": 9.0
+   },
+   {
+    "id": "c2-04",
+    "speaker": "host",
+    "say": "But Notepad cannot run it. You save the file, open Command Prompt, and run it from there.",
+    "screen": "No Run button in Notepad (a grey ghost button is crossed out). Save as program.py; a Command Prompt window: python program.py, then the three output lines.",
+    "code": "print(\"Drug: Paracetamol\")\nprint(\"Strength:\", 500, \"mg\")\nprint(\"Daily dose:\", 500 * 3, \"mg\")",
+    "output": "Drug: Paracetamol\nStrength: 500 mg\nDaily dose: 1500 mg",
+    "part": "Episode 2",
+    "start": 27.5,
+    "seconds": 9.5
+   },
+   {
+    "id": "c2-05",
+    "speaker": "host",
+    "say": "And if you make a mistake, Notepad says nothing. It just waits.",
+    "screen": "In Notepad, the closing bracket of line 1 disappears. Nothing happens; a tiny clock ticks.",
+    "part": "Episode 2",
+    "start": 37.0,
+    "seconds": 7.0
+   },
+   {
+    "id": "c2-06",
+    "speaker": "host",
+    "say": "Now meet an IDE. It stands for Integrated Development Environment.",
+    "screen": "An IDE window slides in beside Notepad. 'New word: IDE', then the three words letter by letter.",
+    "part": "Episode 2",
+    "start": 44.0,
+    "seconds": 6.0
+   },
+   {
+    "id": "c2-07",
+    "speaker": "host",
+    "say": "Integrated means everything in one place. Development means building programs. Environment is the place where you work.",
+    "screen": "Each word gets a pill: Integrated = everything in one place, Development = building programs, Environment = where you work.",
+    "part": "Episode 2",
+    "start": 50.0,
+    "seconds": 9.5
+   },
+   {
+    "id": "c2-08",
+    "speaker": "host",
+    "say": "Here are the same three lines, now in an IDE window. Press Run, and the output appears right below.",
+    "screen": "The IDE code panel with the three lines; the Run button is pressed; the output panel below fills line by line.",
+    "code": "print(\"Drug: Paracetamol\")\nprint(\"Strength:\", 500, \"mg\")\nprint(\"Daily dose:\", 500 * 3, \"mg\")",
+    "output": "Drug: Paracetamol\nStrength: 500 mg\nDaily dose: 1500 mg",
+    "part": "Episode 2",
+    "start": 59.5,
+    "seconds": 10.5
+   },
+   {
+    "id": "c2-09",
+    "speaker": "host",
+    "say": "Python words light up in colours, so the code is easy to read.",
+    "screen": "print glows cyan, the text in quotes orange, the numbers pink.",
+    "part": "Episode 2",
+    "start": 70.0,
+    "seconds": 7.5
+   },
+   {
+    "id": "c2-10",
+    "speaker": "host",
+    "say": "Leave out a bracket, and a red wavy line appears, before you even run it.",
+    "screen": "The closing bracket of line 1 disappears; a red wavy line appears under the line and a hint: '\"(\" was not closed'.",
+    "part": "Episode 2",
+    "start": 77.5,
+    "seconds": 8.5
+   },
+   {
+    "id": "c2-11",
+    "speaker": "host",
+    "say": "Think of a prescription. You can write one on plain paper. Or you can use pharmacy software.",
+    "screen": "Split: a plain paper slip on the left; a Campus Pharmacy billing screen on the right.",
+    "part": "Episode 2",
+    "start": 86.0,
+    "seconds": 9.5
+   },
+   {
+    "id": "c2-12",
+    "speaker": "host",
+    "say": "The software checks the spelling, warns you about problems, and prints the label for you.",
+    "screen": "On the software side: a spell-check tick, an amber warning triangle, a label sliding out.",
+    "part": "Episode 2",
+    "start": 95.5,
+    "seconds": 8.5
+   },
+   {
+    "id": "c2-13",
+    "speaker": "host",
+    "say": "A text editor is the paper. An IDE is the software.",
+    "screen": "Notepad slides under the paper; the IDE slides under the software. Equals signs pop in.",
+    "part": "Episode 2",
+    "start": 104.0,
+    "seconds": 6.5
+   },
+   {
+    "id": "c2-14",
+    "speaker": "host",
+    "say": "For the exam, remember this. IDE stands for Integrated Development Environment: one place to write, run and fix your code.",
+    "screen": "EXAM NOTE sticky: 'IDE = Integrated Development Environment' and 'Write, run and fix code in one place'.",
+    "part": "Episode 2",
+    "start": 110.5,
+    "seconds": 11.0
+   },
+   {
+    "id": "c2-15",
+    "speaker": "host",
+    "say": "But which IDE should you use? There are three popular ones. That is next.",
+    "screen": "Three blank cards with question marks rise beside the IDE window. Fade out.",
+    "part": "Episode 2",
+    "start": 121.5,
+    "seconds": 9.4
+   }
+  ]
  }
 ]

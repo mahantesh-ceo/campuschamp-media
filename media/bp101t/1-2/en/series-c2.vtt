@@ -1,0 +1,133 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:04.940
+<v Narrator>In Episode 1, you put the
+interpreter on your computer.
+
+2
+00:00:04.990 --> 00:00:07.415
+<v Narrator>Now, where do you write your code?
+
+3
+00:00:08.064 --> 00:00:11.241
+<v Narrator>You could use a text editor, like Notepad.
+
+4
+00:00:11.291 --> 00:00:13.927
+<v Narrator>Here are three lines from the last lesson.
+
+5
+00:00:14.577 --> 00:00:17.531
+<v Narrator>Notepad stores your code as plain text.
+
+6
+00:00:17.581 --> 00:00:20.879
+<v Narrator>Every word looks the
+same, in one plain colour.
+
+7
+00:00:21.529 --> 00:00:24.234
+<v Narrator>But Notepad cannot run it.
+
+8
+00:00:24.284 --> 00:00:28.363
+<v Narrator>You save the file, open Command
+Prompt, and run it from there.
+
+9
+00:00:29.313 --> 00:00:32.851
+<v Narrator>And if you make a mistake,
+Notepad says nothing.
+
+10
+00:00:32.901 --> 00:00:34.104
+<v Narrator>It just waits.
+
+11
+00:00:34.754 --> 00:00:36.416
+<v Narrator>Now meet an IDE.
+
+12
+00:00:36.466 --> 00:00:39.843
+<v Narrator>It stands for Integrated
+Development Environment.
+
+13
+00:00:40.493 --> 00:00:43.569
+<v Narrator>Integrated means everything in one place.
+
+14
+00:00:43.620 --> 00:00:46.356
+<v Narrator>Development means building programs.
+
+15
+00:00:46.406 --> 00:00:48.934
+<v Narrator>Environment is the place where you work.
+
+16
+00:00:49.584 --> 00:00:53.598
+<v Narrator>Here are the same three
+lines, now in an IDE window.
+
+17
+00:00:53.648 --> 00:00:57.017
+<v Narrator>Press Run, and the output
+appears right below.
+
+18
+00:00:57.968 --> 00:01:02.278
+<v Narrator>Python words light up in colours,
+so the code is easy to read.
+
+19
+00:01:02.927 --> 00:01:08.424
+<v Narrator>Leave out a bracket, and a red wavy
+line appears, before you even run it.
+
+20
+00:01:09.075 --> 00:01:10.667
+<v Narrator>Think of a prescription.
+
+21
+00:01:10.717 --> 00:01:12.949
+<v Narrator>You can write one on plain paper.
+
+22
+00:01:12.999 --> 00:01:16.004
+<v Narrator>Or you can use pharmacy software.
+
+23
+00:01:16.654 --> 00:01:22.147
+<v Narrator>The software checks the spelling, warns you
+about problems, and prints the label for you.
+
+24
+00:01:22.797 --> 00:01:25.012
+<v Narrator>A text editor is the paper.
+
+25
+00:01:25.063 --> 00:01:27.339
+<v Narrator>An IDE is the software.
+
+26
+00:01:28.288 --> 00:01:30.925
+<v Narrator>For the exam, remember this.
+
+27
+00:01:30.975 --> 00:01:38.170
+<v Narrator>IDE stands for Integrated Development Environment:
+one place to write, run and fix your code.
+
+28
+00:01:38.820 --> 00:01:41.304
+<v Narrator>But which IDE should you use?
+
+29
+00:01:41.354 --> 00:01:43.240
+<v Narrator>There are three popular ones.
+
+30
+00:01:43.290 --> 00:01:44.546
+<v Narrator>That is next.
+

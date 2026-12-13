@@ -670,6 +670,13 @@
         "kind": "animation",
         "ref": "ide"
       },
+      "film": {
+        "mp4": "media/bp101t/1-2/en/series-c2.mp4",
+        "poster": "media/bp101t/1-2/en/series-c2.jpg",
+        "captions": "media/bp101t/1-2/en/series-c2.vtt",
+        "seconds": 107,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "What does IDE stand for?",
