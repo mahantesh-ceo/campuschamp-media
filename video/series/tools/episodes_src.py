@@ -46,6 +46,10 @@ CODE_INDENT = (
     'print("Drug: Paracetamol")\n'
     '  print("Strength: 500 mg")'
 )
+CODE_INDENT_FIXED = (
+    'print("Drug: Paracetamol")\n'
+    'print("Strength: 500 mg")'
+)
 CODE_ONELINE = 'print("Drug: Paracetamol")'
 CODE_P3_STARTER = 'Print("Drug: Amoxicillin")'      # must equal tasks[t3].starterCode
 CODE_P3_FIXED = 'print("Drug: Amoxicillin")'
@@ -520,30 +524,39 @@ EPISODES.append(dict(
 # ---------------------------------------------------------------- p2
 EPISODES.append(dict(
     bite='p2', title='Make a medicine label',
-    idea='Practice setup: Leela hands Meera a real prescription and the label to print, with Python calculating the daily dose. (No solution shown.)',
+    idea='Practice setup: a real prescription and the seven-line label to print, with Python calculating the daily dose; spaces inside quotes count, spaces before a line stop Python. (No solution shown.)',
     check='Write: print the seven-line label exactly, with the daily dose calculated by Python (the code must contain 250 * 3).',
-    covers='task t2; mistakes 3 (spaces at the start of a line, "for now").',
-    setting='Campus Pharmacy, the same morning.',
+    covers='task t2; mistakes 3 (spaces at the start of a line, "for now"); reading an error (where and why) from Episode 6; multiply from Episode 5.',
+    setting='The same small planet in a deep indigo sky. Narrator only.',
     beats=[
-        dict(part='Pickup', who='narrator',
-             say="Meera's hello works. Then a father walks in with his daughter's prescription.",
-             screen="Meera's phone on the counter shows her hello in the Output strip with a green tick. The bell rings; a father holds out a prescription for ANANYA. A small girl in a school uniform peeks over the counter."),
-        dict(part='Task', who='narrator',
+        dict(part='Episode 8', who='host',
+             say="Your hello works. Now a real prescription comes in, for a little girl called Ananya.",
+             screen="The Episode 7 tile: the hello in the Output panel with a green tick. It slides aside as a Campus Pharmacy prescription arrives: Patient: Ananya."),
+        dict(part='Episode 8', who='host',
              say="Amoxicillin, two hundred and fifty milligrams. Three times a day.",
-             screen="Close on the prescription: Patient: Ananya / Amoxicillin 250 mg / 3 times a day."),
-        dict(part='Task', who='leela',
-             say="Print this label. And let Python work out the daily dose. No sums in your head.",
-             screen="Leela hands over the second pink slip. It shows the target label in a monospaced box, exactly:\n" + LABEL_TARGET + "\nThe Daily dose line pulses gently."),
-        dict(part='Task', who='meera',
-             say="No sums in my head. Got it.",
-             screen="Meera taps the slip against the counter, determined."),
-        dict(part='Warning', who='narrator', code=CODE_INDENT,
+             screen="Close on the prescription: Patient: Ananya / Amoxicillin 250 mg / 3 times a day. Each line glows as it is read."),
+        dict(part='Episode 8', who='host',
+             say="Your task is to print her label, exactly as written. All seven lines.",
+             screen="A task card: TASK 2 · Print this label exactly, with the label in a monospaced box:\n" + LABEL_TARGET + "\nThe seven lines tick in, one by one."),
+        dict(part='Episode 8', who='host',
+             say="Look at the daily dose. Don't work it out in your head. Let Python multiply, the way it did in Episode 5.",
+             screen="The Daily dose line pulses; its number is hidden under a small amber box with a question mark. Beside it, a callback chip from Episode 5: 500 * 3 becomes 1500. The new sum itself is not shown."),
+        dict(part='Episode 8', who='host',
+             say="Now notice the spaces that line up the colons. Inside the quotes, spaces are part of the label, so copy them exactly.",
+             screen="Faint dots appear in the spaces before each colon on the label; the colons line up in an amber column. A green tick."),
+        dict(part='Episode 8', who='host', code=CODE_INDENT,
              out=['  File "program.py", line 2', '    print("Strength: 500 mg")', 'IndentationError: unexpected indent'],
-             say="One warning. Spaces inside quotes are part of the label. Spaces before a line make Python stop.",
-             screen="Faint dots show the spaces inside the label's quotes on the slip, with a green tick. Then a separate tiny code card (see code) where line 2 starts with spaces, shown as two orange dots before it; it runs and shows the output (see output). " + DIM_LAST),
-        dict(part='Hand-over', who='narrator', hold=3, pause=1.0,
-             say="For now, start every line at the left edge. Over to you.",
-             screen="The orange dots slide away; the line snaps to the left edge. Cut to Meera's empty code screen with the starter line \"# Prescription label\" and a blinking cursor. PRACTICE badge. Hold."),
+             say="But spaces before a line are different. Press Run, and Python stops.",
+             screen="A small code tile (see code): line 2 starts with two spaces, shown as two orange dots. Run. The red message prints (see output), with the soft low tone. The computer looks worried."),
+        dict(part='Episode 8', who='host',
+             say="Read the message. Line two starts with spaces, and the last line says why: unexpected indent.",
+             screen="WHERE glows on line 2 in the message; WHY glows on the last line. The other lines dim."),
+        dict(part='Episode 8', who='host', code=CODE_INDENT_FIXED, out=['Drug: Paracetamol', 'Strength: 500 mg'],
+             say="So for now, start every line at the left edge. Then it runs.",
+             screen="The orange dots slide away; line 2 snaps to the left edge (see code). Run. Both lines print (see output). The computer smiles."),
+        dict(part='Episode 8', who='host', hold=4, pause=1.5,
+             say="Your turn. Print the label, let Python do the sum, and check every character.",
+             screen="The empty code tile with the starter line \"# Prescription label\" and a blinking cursor; the task card beside it; a PRACTICE badge. Hold."),
     ]))
 
 # ---------------------------------------------------------------- p3

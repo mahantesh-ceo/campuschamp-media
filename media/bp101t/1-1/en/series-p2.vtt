@@ -1,0 +1,87 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:02.364
+<v Narrator>Your hello works.
+
+2
+00:00:02.414 --> 00:00:07.123
+<v Narrator>Now a real prescription comes in,
+for a little girl called Ananya.
+
+3
+00:00:07.573 --> 00:00:10.763
+<v Narrator>Amoxicillin, two hundred
+and fifty milligrams.
+
+4
+00:00:10.813 --> 00:00:12.086
+<v Narrator>Three times a day.
+
+5
+00:00:12.636 --> 00:00:16.526
+<v Narrator>Your task is to print her
+label, exactly as written.
+
+6
+00:00:16.577 --> 00:00:18.135
+<v Narrator>All seven lines.
+
+7
+00:00:18.685 --> 00:00:20.467
+<v Narrator>Look at the daily dose.
+
+8
+00:00:20.517 --> 00:00:22.735
+<v Narrator>Don't work it out in your head.
+
+9
+00:00:22.785 --> 00:00:26.544
+<v Narrator>Let Python multiply, the
+way it did in Episode 5.
+
+10
+00:00:27.294 --> 00:00:30.643
+<v Narrator>Now notice the spaces
+that line up the colons.
+
+11
+00:00:30.693 --> 00:00:35.668
+<v Narrator>Inside the quotes, spaces are part
+of the label, so copy them exactly.
+
+12
+00:00:36.318 --> 00:00:39.074
+<v Narrator>But spaces before a line are different.
+
+13
+00:00:39.124 --> 00:00:41.627
+<v Narrator>Press Run, and Python stops.
+
+14
+00:00:42.177 --> 00:00:43.577
+<v Narrator>Read the message.
+
+15
+00:00:43.628 --> 00:00:49.452
+<v Narrator>Line two starts with spaces, and the
+last line says why: unexpected indent.
+
+16
+00:00:50.202 --> 00:00:53.766
+<v Narrator>So for now, start every
+line at the left edge.
+
+17
+00:00:53.816 --> 00:00:55.317
+<v Narrator>Then it runs.
+
+18
+00:00:55.867 --> 00:00:56.839
+<v Narrator>Your turn.
+
+19
+00:00:56.889 --> 00:01:01.509
+<v Narrator>Print the label, let Python do the
+sum, and check every character.
+

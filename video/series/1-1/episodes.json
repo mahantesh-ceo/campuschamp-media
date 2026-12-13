@@ -1249,68 +1249,97 @@
   "bite": "p2",
   "episode": 8,
   "title": "Make a medicine label",
-  "idea": "Practice setup: Leela hands Meera a real prescription and the label to print, with Python calculating the daily dose. (No solution shown.)",
+  "idea": "Practice setup: a real prescription and the seven-line label to print, with Python calculating the daily dose; spaces inside quotes count, spaces before a line stop Python. (No solution shown.)",
   "check": "Write: print the seven-line label exactly, with the daily dose calculated by Python (the code must contain 250 * 3).",
-  "covers": "task t2; mistakes 3 (spaces at the start of a line, \"for now\").",
-  "setting": "Campus Pharmacy, the same morning.",
-  "words": 74,
-  "seconds": 43,
+  "covers": "task t2; mistakes 3 (spaces at the start of a line, \"for now\"); reading an error (where and why) from Episode 6; multiply from Episode 5.",
+  "setting": "The same small planet in a deep indigo sky. Narrator only.",
+  "words": 137,
+  "seconds": 78,
   "beats": [
    {
     "id": "p2-01",
-    "speaker": "narrator",
-    "say": "Meera's hello works. Then a father walks in with his daughter's prescription.",
-    "screen": "Meera's phone on the counter shows her hello in the Output strip with a green tick. The bell rings; a father holds out a prescription for ANANYA. A small girl in a school uniform peeks over the counter.",
-    "part": "Pickup",
+    "speaker": "host",
+    "say": "Your hello works. Now a real prescription comes in, for a little girl called Ananya.",
+    "screen": "The Episode 7 tile: the hello in the Output panel with a green tick. It slides aside as a Campus Pharmacy prescription arrives: Patient: Ananya.",
+    "part": "Episode 8",
     "start": 0.0,
-    "seconds": 7.0
+    "seconds": 8.5
    },
    {
     "id": "p2-02",
-    "speaker": "narrator",
+    "speaker": "host",
     "say": "Amoxicillin, two hundred and fifty milligrams. Three times a day.",
-    "screen": "Close on the prescription: Patient: Ananya / Amoxicillin 250 mg / 3 times a day.",
-    "part": "Task",
-    "start": 7.0,
+    "screen": "Close on the prescription: Patient: Ananya / Amoxicillin 250 mg / 3 times a day. Each line glows as it is read.",
+    "part": "Episode 8",
+    "start": 8.5,
     "seconds": 6.0
    },
    {
     "id": "p2-03",
-    "speaker": "leela",
-    "say": "Print this label. And let Python work out the daily dose. No sums in your head.",
-    "screen": "Leela hands over the second pink slip. It shows the target label in a monospaced box, exactly:\n======== CAMPUS PHARMACY ========\nPatient   : Ananya\nDrug      : Amoxicillin\nStrength  : 250 mg\nFrequency : 3 times a day\nDaily dose: 750 mg\n=================================\nThe Daily dose line pulses gently.",
-    "part": "Task",
-    "start": 13.0,
-    "seconds": 9.0
+    "speaker": "host",
+    "say": "Your task is to print her label, exactly as written. All seven lines.",
+    "screen": "A task card: TASK 2 · Print this label exactly, with the label in a monospaced box:\n======== CAMPUS PHARMACY ========\nPatient   : Ananya\nDrug      : Amoxicillin\nStrength  : 250 mg\nFrequency : 3 times a day\nDaily dose: 750 mg\n=================================\nThe seven lines tick in, one by one.",
+    "part": "Episode 8",
+    "start": 14.5,
+    "seconds": 7.5
    },
    {
     "id": "p2-04",
-    "speaker": "meera",
-    "say": "No sums in my head. Got it.",
-    "screen": "Meera taps the slip against the counter, determined.",
-    "part": "Task",
+    "speaker": "host",
+    "say": "Look at the daily dose. Don't work it out in your head. Let Python multiply, the way it did in Episode 5.",
+    "screen": "The Daily dose line pulses; its number is hidden under a small amber box with a question mark. Beside it, a callback chip from Episode 5: 500 * 3 becomes 1500. The new sum itself is not shown.",
+    "part": "Episode 8",
     "start": 22.0,
-    "seconds": 4.5
+    "seconds": 12.0
    },
    {
     "id": "p2-05",
-    "speaker": "narrator",
-    "say": "One warning. Spaces inside quotes are part of the label. Spaces before a line make Python stop.",
-    "screen": "Faint dots show the spaces inside the label's quotes on the slip, with a green tick. Then a separate tiny code card (see code) where line 2 starts with spaces, shown as two orange dots before it; it runs and shows the output (see output). Errors in practice setups: show the red strip, dim every line except the last, and enlarge the last line.",
-    "code": "print(\"Drug: Paracetamol\")\n  print(\"Strength: 500 mg\")",
-    "output": "  File \"program.py\", line 2\n    print(\"Strength: 500 mg\")\nIndentationError: unexpected indent",
-    "part": "Warning",
-    "start": 26.5,
-    "seconds": 9.5
+    "speaker": "host",
+    "say": "Now notice the spaces that line up the colons. Inside the quotes, spaces are part of the label, so copy them exactly.",
+    "screen": "Faint dots appear in the spaces before each colon on the label; the colons line up in an amber column. A green tick.",
+    "part": "Episode 8",
+    "start": 34.0,
+    "seconds": 12.0
    },
    {
     "id": "p2-06",
-    "speaker": "narrator",
-    "say": "For now, start every line at the left edge. Over to you.",
-    "screen": "The orange dots slide away; the line snaps to the left edge. Cut to Meera's empty code screen with the starter line \"# Prescription label\" and a blinking cursor. PRACTICE badge. Hold.",
-    "part": "Hand-over",
-    "start": 36.0,
-    "seconds": 7.4
+    "speaker": "host",
+    "say": "But spaces before a line are different. Press Run, and Python stops.",
+    "screen": "A small code tile (see code): line 2 starts with two spaces, shown as two orange dots. Run. The red message prints (see output), with the soft low tone. The computer looks worried.",
+    "code": "print(\"Drug: Paracetamol\")\n  print(\"Strength: 500 mg\")",
+    "output": "  File \"program.py\", line 2\n    print(\"Strength: 500 mg\")\nIndentationError: unexpected indent",
+    "part": "Episode 8",
+    "start": 46.0,
+    "seconds": 7.0
+   },
+   {
+    "id": "p2-07",
+    "speaker": "host",
+    "say": "Read the message. Line two starts with spaces, and the last line says why: unexpected indent.",
+    "screen": "WHERE glows on line 2 in the message; WHY glows on the last line. The other lines dim.",
+    "part": "Episode 8",
+    "start": 53.0,
+    "seconds": 9.0
+   },
+   {
+    "id": "p2-08",
+    "speaker": "host",
+    "say": "So for now, start every line at the left edge. Then it runs.",
+    "screen": "The orange dots slide away; line 2 snaps to the left edge (see code). Run. Both lines print (see output). The computer smiles.",
+    "code": "print(\"Drug: Paracetamol\")\nprint(\"Strength: 500 mg\")",
+    "output": "Drug: Paracetamol\nStrength: 500 mg",
+    "part": "Episode 8",
+    "start": 62.0,
+    "seconds": 7.5
+   },
+   {
+    "id": "p2-09",
+    "speaker": "host",
+    "say": "Your turn. Print the label, let Python do the sum, and check every character.",
+    "screen": "The empty code tile with the starter line \"# Prescription label\" and a blinking cursor; the task card beside it; a PRACTICE badge. Hold.",
+    "part": "Episode 8",
+    "start": 69.5,
+    "seconds": 8.9
    }
   ]
  },
