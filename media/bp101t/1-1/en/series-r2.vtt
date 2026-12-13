@@ -1,0 +1,158 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:04.165
+<v Narrator>In Episode 9, you went looking for a bug.
+
+2
+00:00:04.215 --> 00:00:05.747
+<v Narrator>Here's how to find it.
+
+3
+00:00:06.397 --> 00:00:07.927
+<v Narrator>Press Run.
+
+4
+00:00:07.977 --> 00:00:11.855
+<v Narrator>It's a name error, like
+the ones in Episode 6.
+
+5
+00:00:11.905 --> 00:00:15.495
+<v Narrator>Python doesn't know the word
+Print, with a capital P.
+
+6
+00:00:16.145 --> 00:00:19.087
+<v Narrator>Now read to the very end of the message.
+
+7
+00:00:19.137 --> 00:00:23.181
+<v Narrator>Python even suggests the
+fix: print, with a small p.
+
+8
+00:00:23.831 --> 00:00:26.478
+<v Narrator>Change that letter, and press Run.
+
+9
+00:00:26.528 --> 00:00:28.928
+<v Narrator>Now Python shows the drug name.
+
+10
+00:00:28.978 --> 00:00:34.645
+<v Narrator>Python is case-sensitive: capital and
+small letters are different letters.
+
+11
+00:00:35.595 --> 00:00:38.694
+<v Narrator>That bug was the last
+piece of this chapter.
+
+12
+00:00:38.745 --> 00:00:42.131
+<v Narrator>So let's put every piece
+back together, in order.
+
+13
+00:00:42.781 --> 00:00:50.014
+<v Narrator>Episode 1: a program is a list of clear instructions,
+in order, that a computer follows exactly.
+
+14
+00:00:50.064 --> 00:00:51.507
+<v Narrator>Like a prescription.
+
+15
+00:00:52.157 --> 00:00:56.159
+<v Narrator>Episode 2: computers
+don't understand English.
+
+16
+00:00:56.209 --> 00:00:59.455
+<v Narrator>So we write code, in a
+programming language.
+
+17
+00:01:00.105 --> 00:01:04.133
+<v Narrator>Episode 3: Python reads
+almost like English.
+
+18
+00:01:04.183 --> 00:01:07.604
+<v Narrator>It's free, and pharmacy
+uses it more and more.
+
+19
+00:01:08.254 --> 00:01:12.130
+<v Narrator>And Episode 4 gave us
+the most important idea.
+
+20
+00:01:12.180 --> 00:01:16.902
+<v Narrator>The interpreter runs your code one
+line at a time, from top to bottom.
+
+21
+00:01:17.851 --> 00:01:21.872
+<v Narrator>In Episode 5, print showed
+text and numbers on the screen.
+
+22
+00:01:21.922 --> 00:01:25.836
+<v Narrator>Text goes inside quotes,
+and the star means multiply.
+
+23
+00:01:26.486 --> 00:01:30.190
+<v Narrator>And a line that starts
+with a hash is a comment.
+
+24
+00:01:30.241 --> 00:01:31.608
+<v Narrator>Python skips it.
+
+25
+00:01:32.258 --> 00:01:36.394
+<v Narrator>Episode 6 taught you to read
+an error: where, and why.
+
+26
+00:01:36.444 --> 00:01:39.080
+<v Narrator>A name error stops at that line.
+
+27
+00:01:39.130 --> 00:01:43.543
+<v Narrator>A syntax error stops everything,
+before any line runs.
+
+28
+00:01:44.192 --> 00:01:46.436
+<v Narrator>Then you wrote code of your own.
+
+29
+00:01:46.487 --> 00:01:48.787
+<v Narrator>A greeting in Episode 7.
+
+30
+00:01:48.837 --> 00:01:51.305
+<v Narrator>A medicine label in Episode 8.
+
+31
+00:01:51.355 --> 00:01:54.118
+<v Narrator>And a bug, found and fixed.
+
+32
+00:01:54.768 --> 00:01:58.569
+<v Narrator>If you remember just one
+thing, remember the amber bar.
+
+33
+00:01:58.619 --> 00:02:01.452
+<v Narrator>Line by line, from top to bottom.
+
+34
+00:02:02.101 --> 00:02:07.556
+<v Narrator>Next lesson: installing Python on a computer,
+and choosing where to write your code.
+
