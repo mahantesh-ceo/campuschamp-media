@@ -45,5 +45,6 @@ English only for now. Never start the next episode before the founder approves t
 ## Content rules that always apply
 
 - The pharmacy is "Campus Pharmacy"; the clerk is "Raj".
+- Never say "today" in narration: learners watch several episodes in one sitting (build.py enforces it).
 - No PCI or university-approval claims. No video for unpublished units. No "coming soon" without a plan.
 - Never print, log or commit keys or tokens.

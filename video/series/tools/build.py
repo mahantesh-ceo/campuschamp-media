@@ -45,6 +45,9 @@ SINGLE_QUANTITIES = {('five', 'hundred'), ('two', 'hundred', 'fifty'),  # one nu
 SINGLE_QUANTITIES |= set(getattr(src, 'SINGLE_QUANTITIES', ()))
 # retired names are stored reversed so they never appear in the repo as written
 BANNED = [w[::-1] for w in ('rahomlug', 'milas', 'noos gnimoc', 'totlagab', 'ppastahw', 'noitanod')]
+# Learners binge several episodes in one sitting, so narration never says 'today' (founder, 2026-12-13).
+# Beats already published with it are listed until they are re-voiced; the list may only shrink.
+TODAY_PENDING = {('1-1', 'c3-06'), ('1-2', 'c3-01'), ('1-2', 'c4-01'), ('1-2', 'w1-01'), ('1-2', 'e1-02')}
 
 problems, notes = [], []
 
@@ -119,6 +122,8 @@ for num, bite in enumerate(ORDER, 1):
         for w in BANNED:
             if w in blob:
                 problems.append(f"{bid}: banned word {w!r}")
+        if re.search(r"\btoday\b", say, re.I) and (CHAPTER, bid) not in TODAY_PENDING:
+            problems.append(f"{bid}: narration says 'today'; learners watch several episodes at once")
         d = beat_seconds(b)
         rows.append((bid, t, t + d, b))
         jb = {'id': bid, 'speaker': b['who'], 'say': say, 'screen': b['screen']}
