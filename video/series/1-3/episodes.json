@@ -471,5 +471,145 @@
     "seconds": 12.4
    }
   ]
+ },
+ {
+  "bite": "c4",
+  "episode": 4,
+  "title": "Checking the type with type()",
+  "idea": "type() tells you the data type of a value or a variable; wrap it in print() to see the answer. \"500\" in quotes is a str, not a number.",
+  "check": "MCQ: \"What does print(type(\"500\")) show?\"",
+  "covers": "learn 3 (data types); explanation 4 (type()); glossary type(); quiz 4.",
+  "setting": "The same small planet; the untagged \"500\" box from the end of Episode 3, a code panel and its output panel. Narrator only.",
+  "words": 204,
+  "seconds": 115,
+  "beats": [
+   {
+    "id": "c4-01",
+    "speaker": "host",
+    "say": "Episode 3 ended with a box that had no type tag. How can you find out what kind of value is inside?",
+    "screen": "An 'Episode 3' pill. The four tagged boxes; the dose box holding \"500\" has a question-mark tag and a magnifying glass over it.",
+    "part": "Episode 4",
+    "start": 0.0,
+    "seconds": 12.0
+   },
+   {
+    "id": "c4-02",
+    "speaker": "host",
+    "say": "Ask Python. It has a tool called type. Put a value inside its brackets, and type finds its data type.",
+    "screen": "A chip 'type( )' with an empty slot between the brackets; a value chip slides into the slot.",
+    "part": "Episode 4",
+    "start": 12.0,
+    "seconds": 11.0
+   },
+   {
+    "id": "c4-03",
+    "speaker": "host",
+    "say": "To see the answer, wrap it in print.",
+    "screen": "Code panel types 'print(type(500))'; the outer print( ) glows, then the inner type( ).",
+    "code": "print(type(500))",
+    "highlight": 1,
+    "part": "Episode 4",
+    "start": 23.0,
+    "seconds": 5.0
+   },
+   {
+    "id": "c4-04",
+    "speaker": "host",
+    "say": "Python answers class int. For now, read class as type: five hundred is an int.",
+    "screen": "Run. Output: <class 'int'>. The word int glows pink and a pink 'int' tag drops under a 500 box.",
+    "code": "print(type(500))",
+    "highlight": 1,
+    "output": "<class 'int'>",
+    "part": "Episode 4",
+    "start": 28.0,
+    "seconds": 8.5
+   },
+   {
+    "id": "c4-05",
+    "speaker": "host",
+    "say": "Ask about fifty two point five, and the answer is float.",
+    "screen": "The code changes to 'print(type(52.5))'. Output: <class 'float'>; an orange float tag.",
+    "code": "print(type(52.5))",
+    "highlight": 1,
+    "output": "<class 'float'>",
+    "part": "Episode 4",
+    "start": 36.5,
+    "seconds": 6.5
+   },
+   {
+    "id": "c4-06",
+    "speaker": "host",
+    "say": "And True gives bool, short for boolean.",
+    "screen": "The code changes to 'print(type(True))'. Output: <class 'bool'>; a mint bool tag.",
+    "code": "print(type(True))",
+    "highlight": 1,
+    "output": "<class 'bool'>",
+    "part": "Episode 4",
+    "start": 43.0,
+    "seconds": 4.5
+   },
+   {
+    "id": "c4-07",
+    "speaker": "host",
+    "say": "Now look closely. Put quotes around five hundred, and ask again.",
+    "screen": "The code changes to 'print(type(\"500\"))'; both quotes glow amber.",
+    "code": "print(type(\"500\"))",
+    "highlight": 1,
+    "part": "Episode 4",
+    "start": 47.5,
+    "seconds": 6.5
+   },
+   {
+    "id": "c4-08",
+    "speaker": "host",
+    "say": "Python says str. In quotes, five hundred is text, not a number.",
+    "screen": "Output: <class 'str'>; a cyan str tag. Side by side: a box holding 500 tagged int, and a box holding \"500\" tagged str.",
+    "code": "print(type(\"500\"))",
+    "highlight": 1,
+    "output": "<class 'str'>",
+    "part": "Episode 4",
+    "start": 54.0,
+    "seconds": 7.0
+   },
+   {
+    "id": "c4-09",
+    "speaker": "host",
+    "say": "The quote marks change the type, even when the text looks like a number.",
+    "screen": "The two boxes again; the quotes on \"500\" pulse, and a not-equal sign sits between the boxes.",
+    "part": "Episode 4",
+    "start": 61.0,
+    "seconds": 8.0
+   },
+   {
+    "id": "c4-10",
+    "speaker": "host",
+    "say": "Type works on a box too. Ask about weight k g, and Python checks the value inside it. The box holds fifty two point five, so the answer is float.",
+    "screen": "Code panel: weight_kg = 52.5, then print(type(weight_kg)). The amber bar steps down; the 52.5 lifts out of its box. Output: <class 'float'>.",
+    "code": "weight_kg = 52.5\nprint(type(weight_kg))",
+    "highlight": 2,
+    "output": "<class 'float'>",
+    "part": "Episode 4",
+    "start": 69.0,
+    "seconds": 16.0
+   },
+   {
+    "id": "c4-11",
+    "speaker": "host",
+    "say": "For the exam, remember this. type, with a value in its brackets, gives that value's data type. Wrap it in print to show the answer.",
+    "screen": "EXAM NOTE sticky: type(value) gives the data type; print(type(...)) shows it; the answers int, float, str and bool.",
+    "part": "Episode 4",
+    "start": 85.0,
+    "seconds": 13.5
+   },
+   {
+    "id": "c4-12",
+    "speaker": "host",
+    "say": "So why does it matter if a dose is stored as text? Next, you will do sums with a dose stored as text, and the answer will surprise you.",
+    "screen": "The int box with 500 and the str box with \"500\"; a multiply sign and a question mark hover between them. Fade out.",
+    "part": "Episode 4",
+    "start": 98.5,
+    "seconds": 16.9
+   }
+  ]
  }
 ]

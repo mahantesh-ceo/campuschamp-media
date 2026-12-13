@@ -1,0 +1,103 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:04.734
+<v Narrator>Episode 3 ended with a
+box that had no type tag.
+
+2
+00:00:04.784 --> 00:00:07.788
+<v Narrator>How can you find out what
+kind of value is inside?
+
+3
+00:00:08.438 --> 00:00:09.711
+<v Narrator>Ask Python.
+
+4
+00:00:09.761 --> 00:00:11.799
+<v Narrator>It has a tool called type.
+
+5
+00:00:11.849 --> 00:00:16.327
+<v Narrator>Put a value inside its brackets,
+and type finds its data type.
+
+6
+00:00:16.977 --> 00:00:19.725
+<v Narrator>To see the answer, wrap it in print.
+
+7
+00:00:20.375 --> 00:00:22.992
+<v Narrator>Python answers class int.
+
+8
+00:00:23.042 --> 00:00:27.394
+<v Narrator>For now, read class as type:
+five hundred is an int.
+
+9
+00:00:28.344 --> 00:00:32.153
+<v Narrator>Ask about fifty two point
+five, and the answer is float.
+
+10
+00:00:32.803 --> 00:00:36.123
+<v Narrator>And True gives bool, short for boolean.
+
+11
+00:00:36.772 --> 00:00:38.189
+<v Narrator>Now look closely.
+
+12
+00:00:38.239 --> 00:00:41.673
+<v Narrator>Put quotes around five
+hundred, and ask again.
+
+13
+00:00:42.323 --> 00:00:45.218
+<v Narrator>Python says str.
+
+14
+00:00:45.268 --> 00:00:49.051
+<v Narrator>In quotes, five hundred
+is text, not a number.
+
+15
+00:00:50.002 --> 00:00:54.399
+<v Narrator>The quote marks change the type, even
+when the text looks like a number.
+
+16
+00:00:55.049 --> 00:00:56.908
+<v Narrator>Type works on a box too.
+
+17
+00:00:56.958 --> 00:01:01.727
+<v Narrator>Ask about weight k g, and Python
+checks the value inside it.
+
+18
+00:01:01.777 --> 00:01:06.079
+<v Narrator>The box holds fifty two point
+five, so the answer is float.
+
+19
+00:01:07.028 --> 00:01:14.654
+<v Narrator>For the exam, remember this. type, with a value
+in its brackets, gives that value's data type.
+
+20
+00:01:14.704 --> 00:01:17.306
+<v Narrator>Wrap it in print to show the answer.
+
+21
+00:01:18.256 --> 00:01:21.926
+<v Narrator>So why does it matter if
+a dose is stored as text?
+
+22
+00:01:21.976 --> 00:01:27.762
+<v Narrator>Next, you will do sums with a dose stored
+as text, and the answer will surprise you.
+

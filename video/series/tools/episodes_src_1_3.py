@@ -267,3 +267,66 @@ EPISODES.append(dict(
              screen="The four boxes with their tags; a magnifying glass hovers over a box with no tag. Fade out.",
              hold=4, pause=2.0),
     ]))
+
+# ---------------------------------------------------------------- c4
+# Ask Python with type(); "500" in quotes is the twist. Each answer is the real <class ...> line.
+CODE_C4_INT = 'print(type(500))'
+CODE_C4_FLOAT = 'print(type(52.5))'
+CODE_C4_BOOL = 'print(type(True))'
+CODE_C4_STR = 'print(type("500"))'
+CODE_C4_VAR = (
+    'weight_kg = 52.5\n'
+    'print(type(weight_kg))'
+)
+EPISODES.append(dict(
+    bite='c4', title='Checking the type with type()',
+    idea='type() tells you the data type of a value or a variable; wrap it in print() to see the answer. "500" in quotes is a str, not a number.',
+    check='MCQ: "What does print(type("500")) show?"',
+    covers='learn 3 (data types); explanation 4 (type()); glossary type(); quiz 4.',
+    setting='The same small planet; the untagged "500" box from the end of Episode 3, a code panel and its output panel. Narrator only.',
+    beats=[
+        dict(part='Episode 4', who='host',
+             say='Episode 3 ended with a box that had no type tag. How can you find out what kind of value is inside?',
+             screen="An 'Episode 3' pill. The four tagged boxes; the dose box holding \"500\" has a question-mark tag and a magnifying glass over it."),
+        dict(part='Episode 4', who='host',
+             say='Ask Python. It has a tool called type. Put a value inside its brackets, and type finds its data type.',
+             screen="A chip 'type( )' with an empty slot between the brackets; a value chip slides into the slot."),
+        dict(part='Episode 4', who='host',
+             say='To see the answer, wrap it in print.',
+             screen="Code panel types 'print(type(500))'; the outer print( ) glows, then the inner type( ).",
+             code=CODE_C4_INT, hl=1),
+        dict(part='Episode 4', who='host',
+             say='Python answers class int. For now, read class as type: five hundred is an int.',
+             screen="Run. Output: <class 'int'>. The word int glows pink and a pink 'int' tag drops under a 500 box.",
+             code=CODE_C4_INT, hl=1, out=["<class 'int'>"]),
+        dict(part='Episode 4', who='host',
+             say='Ask about fifty two point five, and the answer is float.',
+             screen="The code changes to 'print(type(52.5))'. Output: <class 'float'>; an orange float tag.",
+             code=CODE_C4_FLOAT, hl=1, out=["<class 'float'>"]),
+        dict(part='Episode 4', who='host',
+             say='And True gives bool, short for boolean.',
+             screen="The code changes to 'print(type(True))'. Output: <class 'bool'>; a mint bool tag.",
+             code=CODE_C4_BOOL, hl=1, out=["<class 'bool'>"]),
+        dict(part='Episode 4', who='host',
+             say='Now look closely. Put quotes around five hundred, and ask again.',
+             screen="The code changes to 'print(type(\"500\"))'; both quotes glow amber.",
+             code=CODE_C4_STR, hl=1),
+        dict(part='Episode 4', who='host',
+             say='Python says str. In quotes, five hundred is text, not a number.',
+             screen="Output: <class 'str'>; a cyan str tag. Side by side: a box holding 500 tagged int, and a box holding \"500\" tagged str.",
+             code=CODE_C4_STR, hl=1, out=["<class 'str'>"]),
+        dict(part='Episode 4', who='host',
+             say='The quote marks change the type, even when the text looks like a number.',
+             screen="The two boxes again; the quotes on \"500\" pulse, and a not-equal sign sits between the boxes."),
+        dict(part='Episode 4', who='host',
+             say='Type works on a box too. Ask about weight k g, and Python checks the value inside it. The box holds fifty two point five, so the answer is float.',
+             screen="Code panel: weight_kg = 52.5, then print(type(weight_kg)). The amber bar steps down; the 52.5 lifts out of its box. Output: <class 'float'>.",
+             code=CODE_C4_VAR, hl=2, out=["<class 'float'>"]),
+        dict(part='Episode 4', who='host',
+             say='For the exam, remember this. type, with a value in its brackets, gives that value\'s data type. Wrap it in print to show the answer.',
+             screen="EXAM NOTE sticky: type(value) gives the data type; print(type(...)) shows it; the answers int, float, str and bool."),
+        dict(part='Episode 4', who='host',
+             say='So why does it matter if a dose is stored as text? Next, you will do sums with a dose stored as text, and the answer will surprise you.',
+             screen="The int box with 500 and the str box with \"500\"; a multiply sign and a question mark hover between them. Fade out.",
+             hold=4, pause=2.0),
+    ]))
