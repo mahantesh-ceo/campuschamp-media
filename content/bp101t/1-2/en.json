@@ -694,6 +694,13 @@
       "id": "c3",
       "title": "Three popular IDEs",
       "md": "| IDE | Best for | Good to know |\n|---|---|---|\n| **Jupyter Notebook** | Data analysis, graphs, step-by-step experiments | Code runs in small **cells**, and each cell's output or graph appears right below it. Comes with **Anaconda**, and runs free online in **Google Colab**. |\n| **PyCharm** | Larger projects | A full-featured Python IDE by **JetBrains**. The **Community** edition is free. |\n| **VS Code** | All-round coding | A free, lightweight editor by **Microsoft**. Add the **Python extension** and it becomes a powerful Python IDE. |\n\nFor this course, **Jupyter Notebook** (or Google Colab) is the most useful, because pharmacy work is mostly about data and graphs.\n\n> **Anaconda.** A free bundle that installs Python together with Jupyter Notebook and popular science libraries in one go.",
+      "film": {
+        "mp4": "media/bp101t/1-2/en/series-c3.mp4",
+        "poster": "media/bp101t/1-2/en/series-c3.jpg",
+        "captions": "media/bp101t/1-2/en/series-c3.vtt",
+        "seconds": 119,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "Which tool runs code in small cells and shows the output or graph right below each cell?",
