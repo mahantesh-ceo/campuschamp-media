@@ -1,0 +1,157 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:07.175
+<v Narrator>In the last lesson, Episode 6 showed a name
+error: a word that Python does not know.
+
+2
+00:00:07.825 --> 00:00:11.369
+<v Narrator>Today, the same kind of
+message turns up during setup.
+
+3
+00:00:11.419 --> 00:00:16.582
+<v Narrator>Most setup problems are small, and easy
+to fix once you can read the message.
+
+4
+00:00:17.232 --> 00:00:18.810
+<v Narrator>Here is a common slip.
+
+5
+00:00:18.860 --> 00:00:24.276
+<v Narrator>You open Python, and its prompt
+appears, three arrows waiting for you.
+
+6
+00:00:24.926 --> 00:00:30.468
+<v Narrator>Then you type python, space, dash
+dash version, to check the version.
+
+7
+00:00:31.118 --> 00:00:35.458
+<v Narrator>Python replies with a name error:
+name python is not defined.
+
+8
+00:00:36.408 --> 00:00:37.073
+<v Narrator>Why?
+
+9
+00:00:37.123 --> 00:00:39.003
+<v Narrator>This is a terminal command.
+
+10
+00:00:39.053 --> 00:00:43.628
+<v Narrator>It belongs in Command Prompt
+or Terminal, not inside Python.
+
+11
+00:00:44.279 --> 00:00:49.725
+<v Narrator>Inside Python, the word python is
+just a name that it does not know.
+
+12
+00:00:49.775 --> 00:00:51.954
+<v Narrator>The same error as last time.
+
+13
+00:00:52.604 --> 00:00:54.175
+<v Narrator>The fix is simple.
+
+14
+00:00:54.225 --> 00:00:59.218
+<v Narrator>Type exit, with empty brackets,
+and press Enter to leave Python.
+
+15
+00:00:59.867 --> 00:01:05.722
+<v Narrator>Now run the command in the terminal, and
+the version appears, just as in Episode 1.
+
+16
+00:01:06.673 --> 00:01:11.006
+<v Narrator>Next, a message you will meet
+when you bring in a library.
+
+17
+00:01:11.056 --> 00:01:15.572
+<v Narrator>This line imports numpy, but
+with an extra y at the end.
+
+18
+00:01:16.222 --> 00:01:19.267
+<v Narrator>Python says module not found.
+
+19
+00:01:19.317 --> 00:01:23.323
+<v Narrator>It looked for that library,
+and could not find it anywhere.
+
+20
+00:01:24.274 --> 00:01:26.080
+<v Narrator>Check the spelling first.
+
+21
+00:01:26.130 --> 00:01:30.069
+<v Narrator>Here, the name should be
+numpy, with just one y.
+
+22
+00:01:30.719 --> 00:01:34.633
+<v Narrator>If the spelling is right, the
+library is not installed yet.
+
+23
+00:01:34.683 --> 00:01:39.225
+<v Narrator>You will learn to install libraries
+with pip, later in this course.
+
+24
+00:01:39.875 --> 00:01:42.778
+<v Narrator>It is like an order at Campus Pharmacy.
+
+25
+00:01:42.828 --> 00:01:47.583
+<v Narrator>If an item is missing, check the name
+on the order, then check the shelf.
+
+26
+00:01:48.233 --> 00:01:50.815
+<v Narrator>A quick reminder from Episode 1.
+
+27
+00:01:50.865 --> 00:01:56.021
+<v Narrator>If Windows says python is not
+recognized, the PATH box was not ticked.
+
+28
+00:01:56.071 --> 00:02:00.177
+<v Narrator>Uninstall Python, then install
+it again with the box ticked.
+
+29
+00:02:01.127 --> 00:02:07.119
+<v Narrator>And from Episode 2: Notepad can
+quietly add dot txt to the file name.
+
+30
+00:02:07.169 --> 00:02:11.478
+<v Narrator>Choose All files when you
+save, so it stays dot py.
+
+31
+00:02:12.129 --> 00:02:14.892
+<v Narrator>Read the last line of the message first.
+
+32
+00:02:14.942 --> 00:02:18.072
+<v Narrator>It usually tells you
+exactly what went wrong.
+
+33
+00:02:19.022 --> 00:02:23.602
+<v Narrator>Next, it is your turn:
+your first task in an IDE.
+

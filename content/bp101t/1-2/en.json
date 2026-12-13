@@ -815,6 +815,13 @@
       "id": "e1",
       "title": "When Python gets stuck",
       "md": "Most setup problems are small and easy to fix once you recognise the message.\n\n**Typing a terminal command inside Python**\n\n`python --version` is a **terminal command**. It works in Command Prompt or Terminal, but here it was typed inside Python itself (the `>>>` prompt or a code cell). Python reads `python` as an unknown name. Type `exit()` to leave the Python prompt, then run the command in the terminal.\n\n```python\npython --version\n```\n\n```text\nNameError: name 'python' is not defined\n```\n\n**A library that isn't installed (or is misspelt)**\n\nPython looked for a library called `numpyy` and couldn't find it. Here the name is simply misspelt (it should be `numpy`). If the spelling is right, the library isn't installed yet. You'll learn to install libraries with **pip** in Lesson 1.7.\n\n```python\nimport numpyy\n```\n\n```text\nModuleNotFoundError: No module named 'numpyy'\n```",
+      "film": {
+        "mp4": "media/bp101t/1-2/en/series-e1.mp4",
+        "poster": "media/bp101t/1-2/en/series-e1.jpg",
+        "captions": "media/bp101t/1-2/en/series-e1.vtt",
+        "seconds": 146,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "You typed python --version at the >>> prompt and saw NameError: name 'python' is not defined. What should you do?",
