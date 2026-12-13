@@ -86,13 +86,15 @@ intelligibility.
 
 | role | voice | pace | temp | why |
 | --- | --- | --- | --- | --- |
-| Narrator | `shubh_en_audiobook` | 0.93 | 0.55 | warm, calm Indian English; male (F0 about 105 Hz) so he never blurs with the two women |
+| Narrator (host) | `ritu_en_reels` | 1.00 | 0.70 | female, lecture-like but cheerful, energetic and conversational; picked by the founder on 13 Dec 2026 from eight female voices (replaces `shubh_en_narration` / `shubh_en_audiobook`) |
 | Meera | `ishita_en_stories` | 0.98 | 0.60 | young, bright and expressive (F0 about 220 Hz); sells "Ten?!" |
 | Leela ma'am | `chandrika_en_stories` | 0.92 | 0.50 | lowest, steadiest female voice (F0 about 170 Hz), unhurried and kind |
 
 Also tried: narrator (aditi, chandrika, girish, kalpit, ritu, sarang, shubh narration/gentle, simran);
 Meera (aparna, ishita social, neha, nupur, roopa, sanchita, simran, sophia); Leela (aditi, amelia,
 payal, ritu, roopa, sanchita, shabana, shalini, zarina).
+
+With a female narrator, scenes with Meera and Leela ma'am need a check that the three voices stay distinct.
 
 Spoken-form fixes in `cast.js`: "B.Pharm" is sent as "B Pharm" (read literally it came out as
 "B formed"), and "?!" as "?". Captions keep the written form.

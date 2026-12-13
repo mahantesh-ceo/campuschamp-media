@@ -1,10 +1,11 @@
 // Line by Line: who speaks and how. Shared by every episode (node and browser).
 // Voices are Sarvam Bulbul v4-flash English personas, chosen by audition (see README.md).
+// Narrator: Ritu (reels style), picked by the founder on 13 Dec 2026 from eight female voices.
 (function (root) {
   const CAST = {
     voices: {
-      host: { voice: 'shubh_en_narration', pace: 1.12, temperature: 0.6, label: 'Narrator' },
-      narrator: { voice: 'shubh_en_audiobook', pace: 0.93, temperature: 0.55, label: 'Narrator' },
+      host: { voice: 'ritu_en_reels', pace: 1.0, temperature: 0.7, label: 'Narrator' },
+      narrator: { voice: 'ritu_en_reels', pace: 1.0, temperature: 0.7, label: 'Narrator' },
       meera: { voice: 'ishita_en_stories', pace: 0.98, temperature: 0.6, label: 'Meera' },
       leela: { voice: 'chandrika_en_stories', pace: 0.92, temperature: 0.5, label: "Leela ma'am" },
     },

@@ -1,203 +1,203 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:02.946
+00:00:00.800 --> 00:00:03.054
 <v Narrator>Hundreds of programming languages.
 
 2
-00:00:02.996 --> 00:00:04.662
+00:00:03.104 --> 00:00:04.744
 <v Narrator>Your syllabus picked one.
 
 3
-00:00:04.713 --> 00:00:06.334
+00:00:04.795 --> 00:00:06.301
 <v Narrator>Let's find out why.
 
 4
-00:00:06.483 --> 00:00:08.399
+00:00:06.451 --> 00:00:08.346
 <v Narrator>First, a quick test.
 
 5
-00:00:08.449 --> 00:00:10.980
+00:00:08.396 --> 00:00:10.964
 <v Narrator>Show one drug name on the screen.
 
 6
-00:00:11.130 --> 00:00:12.750
+00:00:11.114 --> 00:00:13.165
 <v Narrator>Here is how C does it.
 
 7
-00:00:12.800 --> 00:00:15.731
+00:00:13.216 --> 00:00:15.621
 <v Narrator>All this, for one line of output.
 
 8
-00:00:16.581 --> 00:00:18.650
+00:00:16.470 --> 00:00:18.233
 <v Narrator>And here is Python.
 
 9
-00:00:18.700 --> 00:00:22.004
+00:00:18.283 --> 00:00:21.788
 <v Narrator>One line, that reads almost like English.
 
 10
-00:00:22.553 --> 00:00:24.090
+00:00:22.338 --> 00:00:23.834
 <v Narrator>That is reason one.
 
 11
-00:00:24.140 --> 00:00:26.814
+00:00:23.884 --> 00:00:25.723
 <v Narrator>Python is simple and readable.
 
 12
-00:00:26.864 --> 00:00:29.593
+00:00:25.773 --> 00:00:28.224
 <v Narrator>Easy to learn, and easy to fix.
 
 13
-00:00:29.843 --> 00:00:35.542
+00:00:28.474 --> 00:00:34.025
 <v Narrator>Python was created by Guido van
 Rossum, and first released in 1991.
 
 14
-00:00:35.592 --> 00:00:39.597
+00:00:34.076 --> 00:00:37.560
 <v Narrator>Today, it's one of the most
 popular languages in the world.
 
 15
-00:00:39.747 --> 00:00:40.815
+00:00:37.710 --> 00:00:38.719
 <v Narrator>Fun fact.
 
 16
-00:00:40.865 --> 00:00:44.004
+00:00:38.769 --> 00:00:42.063
 <v Narrator>It's named after a comedy
 show, not the snake.
 
 17
-00:00:44.354 --> 00:00:45.263
+00:00:42.413 --> 00:00:43.453
 <v Narrator>Reason two.
 
 18
-00:00:45.313 --> 00:00:46.445
+00:00:43.503 --> 00:00:44.741
 <v Narrator>It's high-level.
 
 19
-00:00:46.495 --> 00:00:50.814
+00:00:44.791 --> 00:00:49.131
 <v Narrator>You think about medicines and doses,
 not about the machine's memory.
 
 20
-00:00:51.064 --> 00:00:52.323
+00:00:49.381 --> 00:00:50.362
 <v Narrator>Reason three.
 
 21
-00:00:52.373 --> 00:00:54.764
+00:00:50.412 --> 00:00:52.500
 <v Narrator>It's free, and open source.
 
 22
-00:00:54.814 --> 00:00:58.438
+00:00:52.550 --> 00:00:56.400
 <v Narrator>Anyone can use it, share
 it, and even improve it.
 
 23
-00:00:58.688 --> 00:00:59.561
+00:00:56.649 --> 00:00:57.742
 <v Narrator>Reason four.
 
 24
-00:00:59.611 --> 00:01:00.881
+00:00:57.792 --> 00:00:59.016
 <v Narrator>Libraries.
 
 25
-00:01:00.931 --> 00:01:05.056
+00:00:59.066 --> 00:01:03.274
 <v Narrator>Ready-made toolkits, so you
 don't build everything yourself.
 
 26
-00:01:05.206 --> 00:01:07.706
+00:01:03.423 --> 00:01:05.574
 <v Narrator>NumPy for calculations.
 
 27
-00:01:07.756 --> 00:01:10.192
+00:01:05.624 --> 00:01:07.817
 <v Narrator>Pandas for tables of data.
 
 28
-00:01:10.242 --> 00:01:13.220
+00:01:07.867 --> 00:01:10.126
 <v Narrator>Matplotlib for graphs.
 
 29
-00:01:13.570 --> 00:01:15.244
+00:01:10.476 --> 00:01:11.570
 <v Narrator>Reason five.
 
 30
-00:01:15.294 --> 00:01:16.223
+00:01:11.620 --> 00:01:12.773
 <v Narrator>It's portable.
 
 31
-00:01:16.273 --> 00:01:20.529
+00:01:12.823 --> 00:01:16.511
 <v Narrator>The same program runs on
 Windows, Mac, and Linux.
 
 32
-00:01:21.079 --> 00:01:23.747
+00:01:17.060 --> 00:01:19.259
 <v Narrator>For your exam, add two more.
 
 33
-00:01:23.797 --> 00:01:26.110
+00:01:19.309 --> 00:01:22.057
 <v Narrator>It supports object-oriented programming.
 
 34
-00:01:26.160 --> 00:01:30.382
+00:01:22.107 --> 00:01:26.624
 <v Narrator>And it has a huge community,
 so help is always close.
 
 35
-00:01:30.932 --> 00:01:32.107
+00:01:27.174 --> 00:01:28.667
 <v Narrator>But the biggest reason?
 
 36
-00:01:32.157 --> 00:01:34.266
+00:01:28.717 --> 00:01:30.603
 <v Narrator>Pharmacy uses Python.
 
 37
-00:01:34.316 --> 00:01:36.016
+00:01:30.653 --> 00:01:32.288
 <v Narrator>Every single day.
 
 38
-00:01:36.166 --> 00:01:38.028
+00:01:32.439 --> 00:01:34.379
 <v Narrator>Follow one new medicine.
 
 39
-00:01:38.078 --> 00:01:41.806
+00:01:34.429 --> 00:01:38.278
 <v Narrator>Python and machine learning
 help design it on the computer.
 
 40
-00:01:42.155 --> 00:01:47.262
+00:01:38.627 --> 00:01:43.429
 <v Narrator>In the clinical trial, Python cleans
 and sums up every patient's data.
 
 41
-00:01:47.613 --> 00:01:54.717
+00:01:43.779 --> 00:01:49.815
 <v Narrator>In the body, it plots the drug level rising
 and falling, to find C max and T max.
 
 42
-00:01:55.967 --> 00:02:00.214
+00:01:51.065 --> 00:01:55.468
 <v Narrator>After launch, it spots safety
 signals in side-effect reports.
 
 43
-00:02:00.564 --> 00:02:03.593
+00:01:55.818 --> 00:01:58.561
 <v Narrator>And at the counter, it prints the label.
 
 44
-00:02:04.143 --> 00:02:06.239
+00:01:59.111 --> 00:02:01.545
 <v Narrator>Not just a computer subject.
 
 45
-00:02:06.289 --> 00:02:07.642
+00:02:01.596 --> 00:02:03.081
 <v Narrator>A pharmacy skill.
 
 46
-00:02:08.193 --> 00:02:10.273
+00:02:03.631 --> 00:02:06.034
 <v Narrator>So we write one line of Python.
 
 47
-00:02:10.372 --> 00:02:13.966
+00:02:06.134 --> 00:02:09.081
 <v Narrator>But who actually reads
 it, and in what order?
 
