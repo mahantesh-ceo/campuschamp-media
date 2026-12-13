@@ -861,6 +861,13 @@
       "id": "p2",
       "title": "Setup check report",
       "practice": true,
+      "film": {
+        "mp4": "media/bp101t/1-2/en/series-p2.mp4",
+        "poster": "media/bp101t/1-2/en/series-p2.jpg",
+        "captions": "media/bp101t/1-2/en/series-p2.vtt",
+        "seconds": 93,
+        "lang": "en"
+      },
       "check": {
         "type": "write",
         "prompt": "Write a program that prints this report. Let Python **calculate** the test sum (250 + 250); don't type 500 yourself.",

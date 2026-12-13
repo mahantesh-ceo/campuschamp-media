@@ -1,0 +1,99 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:07.444
+<v Narrator>In Episode 6, a setup check proved that
+Python could add numbers and print text.
+
+2
+00:00:07.494 --> 00:00:10.909
+<v Narrator>Now, write a report about your own setup.
+
+3
+00:00:11.559 --> 00:00:13.636
+<v Narrator>Here is the report to print.
+
+4
+00:00:13.686 --> 00:00:15.189
+<v Narrator>It has four lines.
+
+5
+00:00:16.139 --> 00:00:21.951
+<v Narrator>A title line with equals signs on each side,
+then three short lines about your setup.
+
+6
+00:00:22.601 --> 00:00:24.030
+<v Narrator>Look at the colons.
+
+7
+00:00:24.080 --> 00:00:28.371
+<v Narrator>They sit in a single column,
+because of the spaces before them.
+
+8
+00:00:29.021 --> 00:00:34.692
+<v Narrator>Spaces inside quotes are part of the text,
+so count them, and copy them exactly.
+
+9
+00:00:35.643 --> 00:00:41.179
+<v Narrator>Keep the IDE line as it is, VS
+Code, even if you use another tool.
+
+10
+00:00:41.829 --> 00:00:43.616
+<v Narrator>Now the important rule.
+
+11
+00:00:43.666 --> 00:00:48.175
+<v Narrator>The last line shows the test
+sum, and Python must work it out.
+
+12
+00:00:48.824 --> 00:00:51.084
+<v Narrator>Do not type the answer yourself.
+
+13
+00:00:51.135 --> 00:00:56.610
+<v Narrator>Your code must contain the sum itself,
+two hundred and fifty plus the same again.
+
+14
+00:00:57.560 --> 00:01:02.691
+<v Narrator>Episode 6 showed how a single line
+can print text and work out a sum.
+
+15
+00:01:03.341 --> 00:01:07.492
+<v Narrator>At Campus Pharmacy, Raj never
+adds up the stock in his head.
+
+16
+00:01:07.542 --> 00:01:10.254
+<v Narrator>The software works out every total.
+
+17
+00:01:11.205 --> 00:01:15.615
+<v Narrator>Write it in your IDE, or open
+Champ Lab in your browser.
+
+18
+00:01:15.665 --> 00:01:19.258
+<v Narrator>Press Run, and compare
+every line with the task.
+
+19
+00:01:19.908 --> 00:01:23.869
+<v Narrator>If a colon is out of place,
+count the spaces again.
+
+20
+00:01:24.820 --> 00:01:25.799
+<v Narrator>Your turn.
+
+21
+00:01:25.849 --> 00:01:30.664
+<v Narrator>Write the report, let Python do
+the sum, and check every character.
+
