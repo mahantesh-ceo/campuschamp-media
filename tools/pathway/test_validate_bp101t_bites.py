@@ -191,6 +191,28 @@ class T(unittest.TestCase):
             en["bites"].append({"id": "r1", "title": "Exam Corner", "media": {"kind": "exam", "ref": "exam"}})
         self.has(lesson_errors(self.build(m2)), "r1 must come before r2")
 
+    FILM = {"mp4": "media/bp101t/1-1/en/series-c1.mp4", "poster": "media/bp101t/1-1/en/series-c1.jpg",
+            "captions": "media/bp101t/1-1/en/series-c1.vtt", "seconds": 120, "lang": "en"}
+
+    def test_film_ok_on_concept_and_practice(self):
+        def m(en):
+            en["bites"][0]["film"] = dict(self.FILM)
+            en["bites"][-1]["film"] = dict(self.FILM)
+        self.assertEqual(lesson_errors(self.build(m)), [])
+
+    def test_film_file_missing(self):
+        for key in ("mp4", "poster", "captions"):
+            self.has(lesson_errors(self.build(lambda en, k=key: en["bites"][0].update(film=dict(self.FILM, **{k: "media/none.x"})))), "film")
+
+    def test_film_needs_mp4_and_whole_seconds(self):
+        self.has(lesson_errors(self.build(lambda en: en["bites"][0].update(film={"poster": self.FILM["poster"]}))), "film")
+        self.has(lesson_errors(self.build(lambda en: en["bites"][0].update(film=dict(self.FILM, seconds="2:00")))), "film")
+
+    def test_film_forbidden_in_translation(self):
+        def tm(lang, tr):
+            tr["bites"][0]["film"] = dict(self.FILM)
+        self.has(lesson_errors(self.build(None, tm)), "forbidden key 'film'")
+
     def test_clip_forbidden_in_translation(self):
         def tm(lang, tr):
             tr["bites"][0]["clip"] = {"episode": 1, "from": 0, "to": 1}

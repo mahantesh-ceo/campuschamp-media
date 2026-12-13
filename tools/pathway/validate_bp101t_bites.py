@@ -19,7 +19,7 @@ else:
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 BP_DIR = os.path.join(ROOT, "content", "bp101t")
-FORBIDDEN = ["id", "media", "clip", "practice", "type", "mode", "answer", "blanks", "wrong", "lines",
+FORBIDDEN = ["id", "media", "clip", "film", "practice", "type", "mode", "answer", "blanks", "wrong", "lines",
              "distractors", "starterCode", "expectedOutput", "mustContain"]
 
 
@@ -173,6 +173,22 @@ def lesson_errors(lesson_dir, langs=("hi", "kn")):
         if not any(isinstance(s_, dict) and s_.get("chapters") for s_ in (ep.get("sources") or {}).values()):
             if not 0 <= cl["from"] <= cl["to"]:
                 e.append(f"{lid}: bite {bid}: clip from/to out of range")
+
+    # the episode made for a bite: its files must be in this repo
+    for b in bites:
+        if "film" not in b:
+            continue
+        fm, bid = b["film"], b.get("id")
+        if not isinstance(fm, dict) or not isinstance(fm.get("mp4"), str):
+            e.append(f"{lid}: bite {bid}: film needs an mp4 path")
+            continue
+        sec = fm.get("seconds")
+        if sec is not None and (not isinstance(sec, int) or isinstance(sec, bool) or sec <= 0):
+            e.append(f"{lid}: bite {bid}: film seconds must be a whole number")
+        for key in ("mp4", "poster", "captions"):
+            path = fm.get(key)
+            if path is not None and not (isinstance(path, str) and os.path.isfile(os.path.join(ROOT, path))):
+                e.append(f"{lid}: bite {bid}: film {key} {path!r} not found")
 
     anim_ids = {a.get("id") for a in en.get("animations") or []}
     for b in bites:
