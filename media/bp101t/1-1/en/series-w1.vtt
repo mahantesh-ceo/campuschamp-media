@@ -1,0 +1,173 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:03.237
+<v Narrator>Here's the longer program we promised.
+
+2
+00:00:03.287 --> 00:00:06.098
+<v Narrator>Let's run it, and watch every line.
+
+3
+00:00:06.448 --> 00:00:07.489
+<v Narrator>Press Run.
+
+4
+00:00:07.539 --> 00:00:10.351
+<v Narrator>The first line starts with a hash sign.
+
+5
+00:00:10.401 --> 00:00:11.944
+<v Narrator>Watch the amber bar.
+
+6
+00:00:11.994 --> 00:00:13.674
+<v Narrator>It doesn't even stop.
+
+7
+00:00:14.124 --> 00:00:19.866
+<v Narrator>That line is a note for people, like a
+pencil note in the margin of a prescription.
+
+8
+00:00:19.916 --> 00:00:22.003
+<v Narrator>Python skips it completely.
+
+9
+00:00:22.053 --> 00:00:24.674
+<v Narrator>A line like this is called a comment.
+
+10
+00:00:25.224 --> 00:00:26.181
+<v Narrator>Next line.
+
+11
+00:00:26.231 --> 00:00:28.544
+<v Narrator>And there it is, on the screen.
+
+12
+00:00:28.594 --> 00:00:30.352
+<v Narrator>That's what print does.
+
+13
+00:00:30.403 --> 00:00:32.292
+<v Narrator>It shows something on the screen.
+
+14
+00:00:32.642 --> 00:00:36.200
+<v Narrator>The words inside the quotes
+come out exactly as written.
+
+15
+00:00:36.250 --> 00:00:40.534
+<v Narrator>Every letter, every space,
+even the exclamation mark.
+
+16
+00:00:40.584 --> 00:00:43.323
+<v Narrator>Text inside quotes is called a string.
+
+17
+00:00:43.873 --> 00:00:45.661
+<v Narrator>Next, the drug name.
+
+18
+00:00:45.711 --> 00:00:48.671
+<v Narrator>Notice, every print starts on a new line.
+
+19
+00:00:49.121 --> 00:00:53.051
+<v Narrator>This line has three items,
+separated by commas.
+
+20
+00:00:53.101 --> 00:00:58.036
+<v Narrator>Python shows them one after
+another, with a space between each.
+
+21
+00:00:58.587 --> 00:00:59.657
+<v Narrator>Look closely.
+
+22
+00:00:59.707 --> 00:01:02.020
+<v Narrator>The five hundred has no quotes.
+
+23
+00:01:02.070 --> 00:01:04.417
+<v Narrator>It's a number, not text.
+
+24
+00:01:04.467 --> 00:01:08.282
+<v Narrator>And Python works out which
+is which, all by itself.
+
+25
+00:01:08.732 --> 00:01:11.063
+<v Narrator>For your exam, that has a name.
+
+26
+00:01:11.113 --> 00:01:13.338
+<v Narrator>Python is dynamically typed.
+
+27
+00:01:13.388 --> 00:01:17.161
+<v Narrator>You don't have to tell it what
+kind of value something is.
+
+28
+00:01:17.711 --> 00:01:19.850
+<v Narrator>The last line has a small sum.
+
+29
+00:01:19.900 --> 00:01:22.448
+<v Narrator>The star sign means multiply.
+
+30
+00:01:22.697 --> 00:01:25.921
+<v Narrator>The strength of a tablet,
+times three a day.
+
+31
+00:01:26.021 --> 00:01:30.377
+<v Narrator>Python works out the total
+first, and only then prints it.
+
+32
+00:01:31.128 --> 00:01:35.565
+<v Narrator>Four instructions, carried
+out in order, top to bottom.
+
+33
+00:01:35.615 --> 00:01:38.175
+<v Narrator>And a comment, quietly skipped.
+
+34
+00:01:38.725 --> 00:01:41.719
+<v Narrator>Now hold the output next to a real label.
+
+35
+00:01:41.769 --> 00:01:43.607
+<v Narrator>Line for line, they match.
+
+36
+00:01:44.557 --> 00:01:46.594
+<v Narrator>And if the lines were shuffled?
+
+37
+00:01:46.644 --> 00:01:49.065
+<v Narrator>The label would come out shuffled too.
+
+38
+00:01:49.115 --> 00:01:52.004
+<v Narrator>The order you write is the order you get.
+
+39
+00:01:52.754 --> 00:01:55.332
+<v Narrator>But what if one line has a mistake?
+
+40
+00:01:55.432 --> 00:02:00.500
+<v Narrator>Next time, Python gets stuck, and
+we learn to read what it tells us.
+
