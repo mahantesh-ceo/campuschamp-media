@@ -313,3 +313,66 @@ EPISODES.append(dict(
              screen="Phone and laptop side by side, both glowing. Fade out.",
              hold=4, pause=2.0),
     ]))
+
+# ---------------------------------------------------------------- w1
+CODE_W1 = (
+    '# Setup check\n'
+    'print("Python is installed!")\n'
+    'print("Test sum:", 250 + 250)\n'
+    'print("All set for BP101T")'
+)
+EPISODES.append(dict(
+    bite='w1', title='Watch the setup check run',
+    idea='A setup check is a tiny program run after installing Python and an IDE: the comment is skipped, then each print runs in order, top to bottom, and the same code gives the same output in Jupyter, PyCharm, VS Code or Champ Lab.',
+    check='Parsons: "Put the lines in the order the program runs them"',
+    covers='walkthrough (setup_check.py, every step); the same code in Jupyter, PyCharm, VS Code and Champ Lab.',
+    setting='The same small planet in a deep indigo sky; the IDE window and the amber bar from Episode 4. Narrator only.',
+    beats=[
+        dict(part='Episode 6', who='host',
+             say='In Episode 4, the debugger moved the amber bar, step by step. Today, let us watch a real program run.',
+             screen="The IDE from Episode 4 with the amber bar stepping down, then the window clears."),
+        dict(part='Episode 6', who='host',
+             say='After installing Python and an IDE, programmers run a tiny program to check that everything works.',
+             screen="A checklist pill: 'Python installed', 'IDE open', then a question: 'Does it all work?'"),
+        dict(part='Episode 6', who='host',
+             say='Here is ours. It is called setup check, and it has four lines.',
+             screen="The code panel titled setup_check.py; the four lines type themselves in."),
+        dict(part='Episode 6', who='host',
+             say='Press Run. The amber bar starts at the top, on line 1.',
+             screen="Run is pressed; the amber bar lands on line 1."),
+        dict(part='Episode 6', who='host',
+             say='Line 1 starts with a hash sign. It is a comment, a note for us, so Python skips it.',
+             screen="The hash sign glows; a pencil-note tag 'comment: a note for us'; the bar glides past without stopping."),
+        dict(part='Episode 6', who='host',
+             say='In an IDE, comments appear in their own colour, so they are easy to spot.',
+             screen="The comment line turns lilac and italic; a soft ring around it."),
+        dict(part='Episode 6', who='host',
+             say='Line 2 prints a message. If you see that Python is installed, Python is working.',
+             screen="The bar on line 2; 'Python is installed!' appears in the output panel. A mint tick."),
+        dict(part='Episode 6', who='host',
+             say='Line 3 is a quick sum. Python works out two hundred and fifty plus the same again.',
+             screen="The bar on line 3; 250 + 250 glows pink."),
+        dict(part='Episode 6', who='host',
+             say='If the output says five hundred, calculations are working too.',
+             screen="'Test sum: 500' appears in the output panel; 500 glows. A mint tick."),
+        dict(part='Episode 6', who='host',
+             say='Line 4 prints the last message. We are all set for the course.',
+             screen="The bar on line 4; 'All set for BP101T' appears. A third tick."),
+        dict(part='Episode 6', who='host',
+             say='Look at the output panel. The lines come out in the same order as the code, from top to bottom.',
+             screen="Arrows link each print line to its output line, top to bottom.",
+             code=CODE_W1, out=['Python is installed!', 'Test sum: 500', 'All set for BP101T']),
+        dict(part='Episode 6', who='host',
+             say='This same code runs the same way in Jupyter Notebook, PyCharm, VS Code, or Champ Lab.',
+             screen="Four small windows, one for each tool from Episodes 3 and 5, each showing the same output."),
+        dict(part='Episode 6', who='host',
+             say='Only the buttons look different. The output is exactly the same.',
+             screen="The Run buttons pulse, each a different shape; the outputs match, with equals signs between."),
+        dict(part='Episode 6', who='host',
+             say='It is like checking a new balance with a known weight. If the reading is right, you can trust it for real work.',
+             screen="A pharmacy weighing balance with a calibration weight; the display reads exactly right; a mint tick."),
+        dict(part='Episode 6', who='host',
+             say='But what if Python gets stuck instead? That is next.',
+             screen="The IDE output panel flashes red for a moment. Fade out.",
+             hold=4, pause=2.0),
+    ]))

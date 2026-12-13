@@ -739,5 +739,155 @@
     "seconds": 12.9
    }
   ]
+ },
+ {
+  "bite": "w1",
+  "episode": 6,
+  "title": "Watch the setup check run",
+  "idea": "A setup check is a tiny program run after installing Python and an IDE: the comment is skipped, then each print runs in order, top to bottom, and the same code gives the same output in Jupyter, PyCharm, VS Code or Champ Lab.",
+  "check": "Parsons: \"Put the lines in the order the program runs them\"",
+  "covers": "walkthrough (setup_check.py, every step); the same code in Jupyter, PyCharm, VS Code and Champ Lab.",
+  "setting": "The same small planet in a deep indigo sky; the IDE window and the amber bar from Episode 4. Narrator only.",
+  "words": 230,
+  "seconds": 131,
+  "beats": [
+   {
+    "id": "w1-01",
+    "speaker": "host",
+    "say": "In Episode 4, the debugger moved the amber bar, step by step. Today, let us watch a real program run.",
+    "screen": "The IDE from Episode 4 with the amber bar stepping down, then the window clears.",
+    "part": "Episode 6",
+    "start": 0.0,
+    "seconds": 11.0
+   },
+   {
+    "id": "w1-02",
+    "speaker": "host",
+    "say": "After installing Python and an IDE, programmers run a tiny program to check that everything works.",
+    "screen": "A checklist pill: 'Python installed', 'IDE open', then a question: 'Does it all work?'",
+    "part": "Episode 6",
+    "start": 11.0,
+    "seconds": 9.0
+   },
+   {
+    "id": "w1-03",
+    "speaker": "host",
+    "say": "Here is ours. It is called setup check, and it has four lines.",
+    "screen": "The code panel titled setup_check.py; the four lines type themselves in.",
+    "part": "Episode 6",
+    "start": 20.0,
+    "seconds": 7.5
+   },
+   {
+    "id": "w1-04",
+    "speaker": "host",
+    "say": "Press Run. The amber bar starts at the top, on line 1.",
+    "screen": "Run is pressed; the amber bar lands on line 1.",
+    "part": "Episode 6",
+    "start": 27.5,
+    "seconds": 7.0
+   },
+   {
+    "id": "w1-05",
+    "speaker": "host",
+    "say": "Line 1 starts with a hash sign. It is a comment, a note for us, so Python skips it.",
+    "screen": "The hash sign glows; a pencil-note tag 'comment: a note for us'; the bar glides past without stopping.",
+    "part": "Episode 6",
+    "start": 34.5,
+    "seconds": 10.5
+   },
+   {
+    "id": "w1-06",
+    "speaker": "host",
+    "say": "In an IDE, comments appear in their own colour, so they are easy to spot.",
+    "screen": "The comment line turns lilac and italic; a soft ring around it.",
+    "part": "Episode 6",
+    "start": 45.0,
+    "seconds": 8.5
+   },
+   {
+    "id": "w1-07",
+    "speaker": "host",
+    "say": "Line 2 prints a message. If you see that Python is installed, Python is working.",
+    "screen": "The bar on line 2; 'Python is installed!' appears in the output panel. A mint tick.",
+    "part": "Episode 6",
+    "start": 53.5,
+    "seconds": 8.5
+   },
+   {
+    "id": "w1-08",
+    "speaker": "host",
+    "say": "Line 3 is a quick sum. Python works out two hundred and fifty plus the same again.",
+    "screen": "The bar on line 3; 250 + 250 glows pink.",
+    "part": "Episode 6",
+    "start": 62.0,
+    "seconds": 9.5
+   },
+   {
+    "id": "w1-09",
+    "speaker": "host",
+    "say": "If the output says five hundred, calculations are working too.",
+    "screen": "'Test sum: 500' appears in the output panel; 500 glows. A mint tick.",
+    "part": "Episode 6",
+    "start": 71.5,
+    "seconds": 6.0
+   },
+   {
+    "id": "w1-10",
+    "speaker": "host",
+    "say": "Line 4 prints the last message. We are all set for the course.",
+    "screen": "The bar on line 4; 'All set for BP101T' appears. A third tick.",
+    "part": "Episode 6",
+    "start": 77.5,
+    "seconds": 7.5
+   },
+   {
+    "id": "w1-11",
+    "speaker": "host",
+    "say": "Look at the output panel. The lines come out in the same order as the code, from top to bottom.",
+    "screen": "Arrows link each print line to its output line, top to bottom.",
+    "code": "# Setup check\nprint(\"Python is installed!\")\nprint(\"Test sum:\", 250 + 250)\nprint(\"All set for BP101T\")",
+    "output": "Python is installed!\nTest sum: 500\nAll set for BP101T",
+    "part": "Episode 6",
+    "start": 85.0,
+    "seconds": 11.0
+   },
+   {
+    "id": "w1-12",
+    "speaker": "host",
+    "say": "This same code runs the same way in Jupyter Notebook, PyCharm, VS Code, or Champ Lab.",
+    "screen": "Four small windows, one for each tool from Episodes 3 and 5, each showing the same output.",
+    "part": "Episode 6",
+    "start": 96.0,
+    "seconds": 9.0
+   },
+   {
+    "id": "w1-13",
+    "speaker": "host",
+    "say": "Only the buttons look different. The output is exactly the same.",
+    "screen": "The Run buttons pulse, each a different shape; the outputs match, with equals signs between.",
+    "part": "Episode 6",
+    "start": 105.0,
+    "seconds": 6.5
+   },
+   {
+    "id": "w1-14",
+    "speaker": "host",
+    "say": "It is like checking a new balance with a known weight. If the reading is right, you can trust it for real work.",
+    "screen": "A pharmacy weighing balance with a calibration weight; the display reads exactly right; a mint tick.",
+    "part": "Episode 6",
+    "start": 111.5,
+    "seconds": 12.5
+   },
+   {
+    "id": "w1-15",
+    "speaker": "host",
+    "say": "But what if Python gets stuck instead? That is next.",
+    "screen": "The IDE output panel flashes red for a moment. Fade out.",
+    "part": "Episode 6",
+    "start": 124.0,
+    "seconds": 7.4
+   }
+  ]
  }
 ]

@@ -779,6 +779,13 @@
         "kind": "walkthrough",
         "ref": "walkthrough"
       },
+      "film": {
+        "mp4": "media/bp101t/1-2/en/series-w1.mp4",
+        "poster": "media/bp101t/1-2/en/series-w1.jpg",
+        "captions": "media/bp101t/1-2/en/series-w1.vtt",
+        "seconds": 100,
+        "lang": "en"
+      },
       "check": {
         "type": "parsons",
         "mode": "code",
