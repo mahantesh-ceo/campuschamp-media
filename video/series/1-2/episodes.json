@@ -1318,5 +1318,149 @@
     "seconds": 9.4
    }
   ]
+ },
+ {
+  "bite": "p3",
+  "episode": 10,
+  "title": "Fix the old tutorial code",
+  "idea": "Practice setup: a line copied from an old Python 2 tutorial stops with a SyntaxError in Python 3; read the last line of the message and fix the line so it prints Python is ready. (No solution shown.)",
+  "check": "Fix: this line was copied from an old Python 2 tutorial. Fix it so it prints Python is ready.",
+  "covers": "SyntaxError (Python cannot read the line); Python 2 vs Python 3; reading the last line of an error first; exact output.",
+  "setting": "The same small planet in a deep indigo sky; an old tutorial page and the IDE panel with its red error strip. Narrator only.",
+  "words": 217,
+  "seconds": 124,
+  "beats": [
+   {
+    "id": "p3-01",
+    "speaker": "host",
+    "say": "In Episode 8, you printed your first message in the IDE. Now, a line from an old tutorial refuses to run.",
+    "screen": "Episode 8's output, My IDE is ready!, then an old, yellowed tutorial page slides in.",
+    "part": "Episode 10",
+    "start": 0.0,
+    "seconds": 11.5
+   },
+   {
+    "id": "p3-02",
+    "speaker": "host",
+    "say": "You found this line in an old Python tutorial online. It should print the words, Python is ready.",
+    "screen": "The tutorial page shows one line of code, print \"Python is ready\", and the words it should print.",
+    "code": "print \"Python is ready\"",
+    "part": "Episode 10",
+    "start": 11.5,
+    "seconds": 10.0
+   },
+   {
+    "id": "p3-03",
+    "speaker": "host",
+    "say": "Type it into your IDE exactly as it is, and press Run.",
+    "screen": "The IDE panel with the same line; Run is pressed.",
+    "code": "print \"Python is ready\"",
+    "part": "Episode 10",
+    "start": 21.5,
+    "seconds": 7.0
+   },
+   {
+    "id": "p3-04",
+    "speaker": "host",
+    "say": "Python stops with a syntax error, before it runs anything at all.",
+    "screen": "The red strip shows Python's message; nothing is printed.",
+    "code": "print \"Python is ready\"",
+    "output": "  File \"program.py\", line 1\n    print \"Python is ready\"\n    ^^^^^^^^^^^^^^^^^^^^^^^\nSyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?",
+    "part": "Episode 10",
+    "start": 28.5,
+    "seconds": 7.0
+   },
+   {
+    "id": "p3-05",
+    "speaker": "host",
+    "say": "As Episode 7 taught you, read the last line first.",
+    "screen": "The last line of the message is boxed in red; the lines above it dim.",
+    "code": "print \"Python is ready\"",
+    "part": "Episode 10",
+    "start": 35.5,
+    "seconds": 6.0
+   },
+   {
+    "id": "p3-06",
+    "speaker": "host",
+    "say": "A syntax error means Python could not even read the line. The grammar of the code is wrong.",
+    "screen": "A chip: SyntaxError = Python could not read the line.",
+    "part": "Episode 10",
+    "start": 41.5,
+    "seconds": 10.0
+   },
+   {
+    "id": "p3-07",
+    "speaker": "host",
+    "say": "Why would a tutorial print something the wrong way? It was written for Python 2, an older version.",
+    "screen": "Two version cards: Python 2, old tutorial, greyed; Python 3, your IDE, mint.",
+    "part": "Episode 10",
+    "start": 51.5,
+    "seconds": 10.0
+   },
+   {
+    "id": "p3-08",
+    "speaker": "host",
+    "say": "Python 2 had its own rules for print. Your IDE runs Python 3. You saw that version in Episode 1.",
+    "screen": "The Python 3 card glows; under it, python --version and the reply 'Python 3.15.3'.",
+    "part": "Episode 10",
+    "start": 61.5,
+    "seconds": 11.0
+   },
+   {
+    "id": "p3-09",
+    "speaker": "host",
+    "say": "At Campus Pharmacy, Raj never trusts an old price list. He checks it against the current one first.",
+    "screen": "An old price list with a red cross beside the current list with a mint tick.",
+    "part": "Episode 10",
+    "start": 72.5,
+    "seconds": 10.0
+   },
+   {
+    "id": "p3-10",
+    "speaker": "host",
+    "say": "Your task: fix this one line, so that Python prints the words, Python is ready.",
+    "screen": "A task card: TASK · Fix this line so it prints, with the target Python is ready.",
+    "part": "Episode 10",
+    "start": 82.5,
+    "seconds": 8.5
+   },
+   {
+    "id": "p3-11",
+    "speaker": "host",
+    "say": "Keep the words exactly the same, with a capital P, and no full stop.",
+    "screen": "The capital P glows on the target; a small note: no full stop.",
+    "part": "Episode 10",
+    "start": 91.0,
+    "seconds": 8.0
+   },
+   {
+    "id": "p3-12",
+    "speaker": "host",
+    "say": "Read the message closely. Python itself tells you what is missing.",
+    "screen": "The last line of the message glows under a magnifying glass. The fixed line is never shown.",
+    "part": "Episode 10",
+    "start": 99.0,
+    "seconds": 6.5
+   },
+   {
+    "id": "p3-13",
+    "speaker": "host",
+    "say": "Change only what the message points to. Press Run again, and compare the output with the task.",
+    "screen": "The IDE panel: the old line, Run; the output panel with a question mark beside the task card.",
+    "part": "Episode 10",
+    "start": 105.5,
+    "seconds": 9.5
+   },
+   {
+    "id": "p3-14",
+    "speaker": "host",
+    "say": "Your turn. Fix the old line, and make Python 3 print the message.",
+    "screen": "The IDE tile with the old line, the task card and a PRACTICE badge. Hold.",
+    "part": "Episode 10",
+    "start": 115.0,
+    "seconds": 8.9
+   }
+  ]
  }
 ]

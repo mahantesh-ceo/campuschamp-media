@@ -18,12 +18,15 @@ def check_lesson(lesson, run):
         if q and q not in ep['check']:
             problems.append(f"{ep['bite']}: episode check does not quote the bite's question {q!r}")
     built = {ep['bite'] for ep in EPISODES}
-    for bite, target in (('p1', 'P1_TARGET'), ('p2', 'P2_TARGET')):
+    for bite, target in (('p1', 'P1_TARGET'), ('p2', 'P2_TARGET'), ('p3', 'P3_TARGET')):
         chk = bites.get(bite, {}).get('check') or {}
         if bite in built and chk.get('expectedOutput') != globals()[target]:
             problems.append(f"{bite}: episode target {globals()[target]!r} differs from the bite's expectedOutput {chk.get('expectedOutput')!r}")
     if 'p2' in built and (bites.get('p2', {}).get('check') or {}).get('mustContain') != [P2_MUST]:
         problems.append('p2: the must-contain rule in the episode differs from the bite')
+    p3 = bites.get('p3', {}).get('check') or {}
+    if 'p3' in built and (p3.get('starterCode'), p3.get('expectedOutput')) != (CODE_P3, P3_TARGET):
+        problems.append('p3: the broken line or the target differs from the bite')
     return problems
 
 
@@ -553,5 +556,65 @@ EPISODES.append(dict(
         dict(part='Episode 9', who='host',
              say='Your turn. Write the report, let Python do the sum, and check every character.',
              screen="The code tile with the starter comment and a blinking cursor, the task card and a PRACTICE badge. Hold.",
+             hold=4, pause=2.0),
+    ]))
+
+# ---------------------------------------------------------------- p3
+# Practice setup: a Python 2 style print line that Python 3 cannot read. Show the broken line and Python's own message; never the fixed line.
+CODE_P3 = 'print "Python is ready"'
+P3_TARGET = 'Python is ready'
+EPISODES.append(dict(
+    bite='p3', title='Fix the old tutorial code',
+    idea='Practice setup: a line copied from an old Python 2 tutorial stops with a SyntaxError in Python 3; read the last line of the message and fix the line so it prints Python is ready. (No solution shown.)',
+    check='Fix: this line was copied from an old Python 2 tutorial. Fix it so it prints Python is ready.',
+    covers='SyntaxError (Python cannot read the line); Python 2 vs Python 3; reading the last line of an error first; exact output.',
+    setting='The same small planet in a deep indigo sky; an old tutorial page and the IDE panel with its red error strip. Narrator only.',
+    beats=[
+        dict(part='Episode 10', who='host',
+             say='In Episode 8, you printed your first message in the IDE. Now, a line from an old tutorial refuses to run.',
+             screen="Episode 8's output, My IDE is ready!, then an old, yellowed tutorial page slides in."),
+        dict(part='Episode 10', who='host',
+             say='You found this line in an old Python tutorial online. It should print the words, Python is ready.',
+             screen="The tutorial page shows one line of code, print \"Python is ready\", and the words it should print.",
+             code=CODE_P3),
+        dict(part='Episode 10', who='host',
+             say='Type it into your IDE exactly as it is, and press Run.',
+             screen="The IDE panel with the same line; Run is pressed.",
+             code=CODE_P3),
+        dict(part='Episode 10', who='host',
+             say='Python stops with a syntax error, before it runs anything at all.',
+             screen="The red strip shows Python's message; nothing is printed.",
+             code=CODE_P3, out=['  File "program.py", line 1', '    print "Python is ready"', '    ^^^^^^^^^^^^^^^^^^^^^^^', "SyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?"]),
+        dict(part='Episode 10', who='host',
+             say='As Episode 7 taught you, read the last line first.',
+             screen="The last line of the message is boxed in red; the lines above it dim.",
+             code=CODE_P3),
+        dict(part='Episode 10', who='host',
+             say='A syntax error means Python could not even read the line. The grammar of the code is wrong.',
+             screen="A chip: SyntaxError = Python could not read the line."),
+        dict(part='Episode 10', who='host',
+             say='Why would a tutorial print something the wrong way? It was written for Python 2, an older version.',
+             screen="Two version cards: Python 2, old tutorial, greyed; Python 3, your IDE, mint."),
+        dict(part='Episode 10', who='host',
+             say='Python 2 had its own rules for print. Your IDE runs Python 3. You saw that version in Episode 1.',
+             screen=f"The Python 3 card glows; under it, python --version and the reply '{PY_VERSION}'."),
+        dict(part='Episode 10', who='host',
+             say='At Campus Pharmacy, Raj never trusts an old price list. He checks it against the current one first.',
+             screen="An old price list with a red cross beside the current list with a mint tick."),
+        dict(part='Episode 10', who='host',
+             say='Your task: fix this one line, so that Python prints the words, Python is ready.',
+             screen="A task card: TASK · Fix this line so it prints, with the target Python is ready."),
+        dict(part='Episode 10', who='host',
+             say='Keep the words exactly the same, with a capital P, and no full stop.',
+             screen="The capital P glows on the target; a small note: no full stop."),
+        dict(part='Episode 10', who='host',
+             say='Read the message closely. Python itself tells you what is missing.',
+             screen="The last line of the message glows under a magnifying glass. The fixed line is never shown."),
+        dict(part='Episode 10', who='host',
+             say='Change only what the message points to. Press Run again, and compare the output with the task.',
+             screen="The IDE panel: the old line, Run; the output panel with a question mark beside the task card."),
+        dict(part='Episode 10', who='host',
+             say='Your turn. Fix the old line, and make Python 3 print the message.',
+             screen="The IDE tile with the old line, the task card and a PRACTICE badge. Hold.",
              hold=4, pause=2.0),
     ]))

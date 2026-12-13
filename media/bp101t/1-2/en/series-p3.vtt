@@ -1,0 +1,114 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:05.127
+<v Narrator>In Episode 8, you printed
+your first message in the IDE.
+
+2
+00:00:05.177 --> 00:00:09.208
+<v Narrator>Now, a line from an old
+tutorial refuses to run.
+
+3
+00:00:09.858 --> 00:00:13.381
+<v Narrator>You found this line in an
+old Python tutorial online.
+
+4
+00:00:13.431 --> 00:00:16.584
+<v Narrator>It should print the
+words, Python is ready.
+
+5
+00:00:17.235 --> 00:00:21.569
+<v Narrator>Type it into your IDE exactly
+as it is, and press Run.
+
+6
+00:00:22.219 --> 00:00:27.174
+<v Narrator>Python stops with a syntax error,
+before it runs anything at all.
+
+7
+00:00:28.124 --> 00:00:32.157
+<v Narrator>As Episode 7 taught you,
+read the last line first.
+
+8
+00:00:33.108 --> 00:00:36.867
+<v Narrator>A syntax error means Python
+could not even read the line.
+
+9
+00:00:36.917 --> 00:00:39.379
+<v Narrator>The grammar of the code is wrong.
+
+10
+00:00:40.029 --> 00:00:42.993
+<v Narrator>Why would a tutorial print
+something the wrong way?
+
+11
+00:00:43.043 --> 00:00:46.557
+<v Narrator>It was written for Python
+2, an older version.
+
+12
+00:00:47.207 --> 00:00:50.513
+<v Narrator>Python 2 had its own rules for print.
+
+13
+00:00:50.563 --> 00:00:52.983
+<v Narrator>Your IDE runs Python 3.
+
+14
+00:00:53.034 --> 00:00:55.628
+<v Narrator>You saw that version in Episode 1.
+
+15
+00:00:56.278 --> 00:01:00.464
+<v Narrator>At Campus Pharmacy, Raj never
+trusts an old price list.
+
+16
+00:01:00.514 --> 00:01:03.415
+<v Narrator>He checks it against
+the current one first.
+
+17
+00:01:04.365 --> 00:01:10.278
+<v Narrator>Your task: fix this one line, so that
+Python prints the words, Python is ready.
+
+18
+00:01:10.928 --> 00:01:15.710
+<v Narrator>Keep the words exactly the same,
+with a capital P, and no full stop.
+
+19
+00:01:16.659 --> 00:01:18.472
+<v Narrator>Read the message closely.
+
+20
+00:01:18.522 --> 00:01:21.089
+<v Narrator>Python itself tells you what is missing.
+
+21
+00:01:22.039 --> 00:01:24.625
+<v Narrator>Change only what the message points to.
+
+22
+00:01:24.675 --> 00:01:28.390
+<v Narrator>Press Run again, and compare
+the output with the task.
+
+23
+00:01:29.040 --> 00:01:30.010
+<v Narrator>Your turn.
+
+24
+00:01:30.060 --> 00:01:33.903
+<v Narrator>Fix the old line, and make
+Python 3 print the message.
+

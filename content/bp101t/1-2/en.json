@@ -886,6 +886,13 @@
       "id": "p3",
       "title": "Fix the old tutorial code",
       "practice": true,
+      "film": {
+        "mp4": "media/bp101t/1-2/en/series-p3.mp4",
+        "poster": "media/bp101t/1-2/en/series-p3.jpg",
+        "captions": "media/bp101t/1-2/en/series-p3.vtt",
+        "seconds": 96,
+        "lang": "en"
+      },
       "check": {
         "type": "fixbug",
         "prompt": "This line was copied from an old Python 2 tutorial. Fix it so it prints `Python is ready`.",
