@@ -10,121 +10,121 @@ WEBVTT
 write, run and fix your code.
 
 3
-00:00:07.780 --> 00:00:10.525
-<v Narrator>Today, meet three popular ones.
+00:00:07.780 --> 00:00:09.973
+<v Narrator>Now, meet three popular ones.
 
 4
-00:00:11.175 --> 00:00:13.559
+00:00:10.624 --> 00:00:13.008
 <v Narrator>The first is Jupyter Notebook.
 
 5
-00:00:13.610 --> 00:00:18.210
+00:00:13.058 --> 00:00:17.658
 <v Narrator>It is great for data, graphs
 and step-by-step experiments.
 
 6
-00:00:18.859 --> 00:00:23.022
+00:00:18.307 --> 00:00:22.470
 <v Narrator>In Jupyter, you write your code
 in small boxes called cells.
 
 7
-00:00:23.072 --> 00:00:25.366
+00:00:22.521 --> 00:00:24.815
 <v Narrator>You run one cell at a time.
 
 8
-00:00:26.016 --> 00:00:29.897
+00:00:25.465 --> 00:00:29.346
 <v Narrator>Run a cell, and its output
 appears right below it.
 
 9
-00:00:29.947 --> 00:00:31.609
+00:00:29.396 --> 00:00:31.058
 <v Narrator>Then run the next cell.
 
 10
-00:00:32.560 --> 00:00:36.302
+00:00:32.008 --> 00:00:35.750
 <v Narrator>A cell can even show a
 graph, right under the code.
 
 11
-00:00:36.352 --> 00:00:39.675
+00:00:35.800 --> 00:00:39.123
 <v Narrator>That is why Jupyter is
 loved for data work.
 
 12
-00:00:40.625 --> 00:00:47.218
+00:00:40.073 --> 00:00:46.666
 <v Narrator>At Campus Pharmacy, Raj could keep a week of sales
 in a notebook, and see the graph right below.
 
 13
-00:00:47.868 --> 00:00:50.143
+00:00:47.316 --> 00:00:49.591
 <v Narrator>Jupyter comes with Anaconda.
 
 14
-00:00:50.193 --> 00:00:54.297
+00:00:49.641 --> 00:00:53.745
 <v Narrator>You can also use it free
 and online, in Google Colab.
 
 15
-00:00:54.947 --> 00:01:00.988
+00:00:54.396 --> 00:01:00.437
 <v Narrator>The second is PyCharm, a full-featured
 Python IDE made by JetBrains.
 
 16
-00:01:01.638 --> 00:01:05.328
+00:01:01.086 --> 00:01:04.776
 <v Narrator>PyCharm suits larger
 projects, with many files.
 
 17
-00:01:05.378 --> 00:01:07.737
+00:01:04.826 --> 00:01:07.185
 <v Narrator>Its Community edition is free.
 
 18
-00:01:08.387 --> 00:01:14.201
+00:01:07.835 --> 00:01:13.649
 <v Narrator>The third is VS Code, a free and
 lightweight editor made by Microsoft.
 
 19
-00:01:14.851 --> 00:01:20.774
+00:01:14.299 --> 00:01:20.222
 <v Narrator>Add the Python extension, and VS
 Code becomes a powerful Python IDE.
 
 20
-00:01:21.424 --> 00:01:24.550
+00:01:20.872 --> 00:01:23.998
 <v Narrator>So, Jupyter for data and graphs.
 
 21
-00:01:24.600 --> 00:01:26.887
+00:01:24.048 --> 00:01:26.335
 <v Narrator>PyCharm for larger projects.
 
 22
-00:01:26.937 --> 00:01:29.490
+00:01:26.385 --> 00:01:28.938
 <v Narrator>VS Code for all-round coding.
 
 23
-00:01:30.439 --> 00:01:35.910
+00:01:29.888 --> 00:01:35.359
 <v Narrator>For this course, Jupyter Notebook,
 or Google Colab, is the most useful.
 
 24
-00:01:35.961 --> 00:01:39.319
+00:01:35.409 --> 00:01:38.767
 <v Narrator>Pharmacy work is mostly
 about data and graphs.
 
 25
-00:01:39.969 --> 00:01:42.520
+00:01:39.417 --> 00:01:41.969
 <v Narrator>For the exam, remember this.
 
 26
-00:01:42.570 --> 00:01:48.921
+00:01:42.019 --> 00:01:48.370
 <v Narrator>Jupyter runs code in cells, and shows the
 output or graph right below each cell.
 
 27
-00:01:49.572 --> 00:01:53.805
+00:01:49.020 --> 00:01:53.253
 <v Narrator>But why use an IDE at
 all, and not Notepad?
 
 28
-00:01:53.855 --> 00:01:56.727
+00:01:53.303 --> 00:01:56.175
 <v Narrator>Next, the advantages of an IDE.
 

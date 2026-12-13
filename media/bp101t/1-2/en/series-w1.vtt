@@ -6,114 +6,114 @@ WEBVTT
 the amber bar, step by step.
 
 2
-00:00:05.821 --> 00:00:08.962
-<v Narrator>Today, let us watch a real program run.
+00:00:05.821 --> 00:00:08.670
+<v Narrator>Now, let us watch a real program run.
 
 3
-00:00:09.612 --> 00:00:16.438
+00:00:09.320 --> 00:00:16.146
 <v Narrator>After installing Python and an IDE, programmers
 run a tiny program to check that everything works.
 
 4
-00:00:17.089 --> 00:00:18.412
+00:00:16.796 --> 00:00:18.119
 <v Narrator>Here is ours.
 
 5
-00:00:18.462 --> 00:00:21.825
+00:00:18.169 --> 00:00:21.532
 <v Narrator>It is called setup check,
 and it has four lines.
 
 6
-00:00:22.475 --> 00:00:23.827
+00:00:22.182 --> 00:00:23.534
 <v Narrator>Press Run.
 
 7
-00:00:23.877 --> 00:00:27.120
+00:00:23.584 --> 00:00:26.827
 <v Narrator>The amber bar starts
 at the top, on line 1.
 
 8
-00:00:27.770 --> 00:00:30.293
+00:00:27.478 --> 00:00:30.001
 <v Narrator>Line 1 starts with a hash sign.
 
 9
-00:00:30.343 --> 00:00:34.499
+00:00:30.051 --> 00:00:34.207
 <v Narrator>It is a comment, a note
 for us, so Python skips it.
 
 10
-00:00:35.149 --> 00:00:40.873
+00:00:34.857 --> 00:00:40.581
 <v Narrator>In an IDE, comments appear in their
 own colour, so they are easy to spot.
 
 11
-00:00:41.523 --> 00:00:43.512
+00:00:41.231 --> 00:00:43.219
 <v Narrator>Line 2 prints a message.
 
 12
-00:00:43.562 --> 00:00:47.341
+00:00:43.269 --> 00:00:47.048
 <v Narrator>If you see that Python is
 installed, Python is working.
 
 13
-00:00:48.290 --> 00:00:50.233
+00:00:47.998 --> 00:00:49.941
 <v Narrator>Line 3 is a quick sum.
 
 14
-00:00:50.283 --> 00:00:54.349
+00:00:49.991 --> 00:00:54.057
 <v Narrator>Python works out two hundred
 and fifty plus the same again.
 
 15
-00:00:54.999 --> 00:00:59.204
+00:00:54.707 --> 00:00:58.912
 <v Narrator>If the output says five hundred,
 calculations are working too.
 
 16
-00:01:00.155 --> 00:01:03.013
+00:00:59.862 --> 00:01:02.720
 <v Narrator>Line 4 prints the last message.
 
 17
-00:01:03.063 --> 00:01:05.074
+00:01:02.770 --> 00:01:04.781
 <v Narrator>We are all set for the course.
 
 18
-00:01:06.024 --> 00:01:07.800
+00:01:05.731 --> 00:01:07.508
 <v Narrator>Look at the output panel.
 
 19
-00:01:07.850 --> 00:01:12.664
+00:01:07.558 --> 00:01:12.372
 <v Narrator>The lines come out in the same order
 as the code, from top to bottom.
 
 20
-00:01:13.614 --> 00:01:20.030
+00:01:13.321 --> 00:01:19.737
 <v Narrator>This same code runs the same way in Jupyter
 Notebook, PyCharm, VS Code, or Champ Lab.
 
 21
-00:01:20.680 --> 00:01:22.866
+00:01:20.387 --> 00:01:22.573
 <v Narrator>Only the buttons look different.
 
 22
-00:01:22.916 --> 00:01:25.264
+00:01:22.623 --> 00:01:24.971
 <v Narrator>The output is exactly the same.
 
 23
-00:01:25.914 --> 00:01:29.104
+00:01:25.621 --> 00:01:28.811
 <v Narrator>It is like checking a new
 balance with a known weight.
 
 24
-00:01:29.154 --> 00:01:32.841
+00:01:28.862 --> 00:01:32.549
 <v Narrator>If the reading is right, you
 can trust it for real work.
 
 25
-00:01:33.791 --> 00:01:36.851
+00:01:33.499 --> 00:01:36.559
 <v Narrator>But what if Python gets stuck instead?
 
 26
-00:01:36.901 --> 00:01:38.123
+00:01:36.609 --> 00:01:37.831
 <v Narrator>That is next.
 

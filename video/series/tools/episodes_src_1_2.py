@@ -17,9 +17,13 @@ def check_lesson(lesson, run):
         q = (bites.get(ep['bite'], {}).get('check') or {}).get('q')
         if q and q not in ep['check']:
             problems.append(f"{ep['bite']}: episode check does not quote the bite's question {q!r}")
-    p1 = (bites.get('p1', {}).get('check') or {})
-    if any(ep['bite'] == 'p1' for ep in EPISODES) and p1.get('expectedOutput') != P1_TARGET:
-        problems.append(f"p1: episode target {P1_TARGET!r} differs from the bite's expectedOutput {p1.get('expectedOutput')!r}")
+    built = {ep['bite'] for ep in EPISODES}
+    for bite, target in (('p1', 'P1_TARGET'), ('p2', 'P2_TARGET')):
+        chk = bites.get(bite, {}).get('check') or {}
+        if bite in built and chk.get('expectedOutput') != globals()[target]:
+            problems.append(f"{bite}: episode target {globals()[target]!r} differs from the bite's expectedOutput {chk.get('expectedOutput')!r}")
+    if 'p2' in built and (bites.get('p2', {}).get('check') or {}).get('mustContain') != [P2_MUST]:
+        problems.append('p2: the must-contain rule in the episode differs from the bite')
     return problems
 
 
@@ -158,7 +162,7 @@ EPISODES.append(dict(
     setting='The same small planet in a deep indigo sky; the IDE window from Episode 2 and its three question-mark cards. Narrator only.',
     beats=[
         dict(part='Episode 3', who='host',
-             say='In Episode 2, you met the IDE. It is the place where you write, run and fix your code. Today, meet three popular ones.',
+             say='In Episode 2, you met the IDE. It is the place where you write, run and fix your code. Now, meet three popular ones.',
              screen="The IDE window from Episode 2 with the three question-mark cards beside it. The cards flip face down, ready."),
         dict(part='Episode 3', who='host',
              say='The first is Jupyter Notebook. It is great for data, graphs and step-by-step experiments.',
@@ -215,7 +219,7 @@ EPISODES.append(dict(
     setting='The same small planet in a deep indigo sky; the IDE window from Episode 2 with the three label lines. Narrator only.',
     beats=[
         dict(part='Episode 4', who='host',
-             say='In Episode 2, you saw an IDE run code and catch a missing bracket. Today, let us list everything an IDE does for you.',
+             say='In Episode 2, you saw an IDE run code and catch a missing bracket. Now, let us list everything an IDE does for you.',
              screen="The IDE window from Episode 2 with its red wavy line, then an empty checklist card slides in beside it."),
         dict(part='Episode 4', who='host',
              say='Here is our program, the label lines you already know. Watch each feature light up in turn.',
@@ -332,7 +336,7 @@ EPISODES.append(dict(
     setting='The same small planet in a deep indigo sky; the IDE window and the amber bar from Episode 4. Narrator only.',
     beats=[
         dict(part='Episode 6', who='host',
-             say='In Episode 4, the debugger moved the amber bar, step by step. Today, let us watch a real program run.',
+             say='In Episode 4, the debugger moved the amber bar, step by step. Now, let us watch a real program run.',
              screen="The IDE from Episode 4 with the amber bar stepping down, then the window clears."),
         dict(part='Episode 6', who='host',
              say='After installing Python and an IDE, programmers run a tiny program to check that everything works.',
@@ -394,7 +398,7 @@ EPISODES.append(dict(
              say='In the last lesson, Episode 6 showed a name error: a word that Python does not know.',
              screen="The red error strip from lesson 1.1 with the chip 'NameError = a word Python doesn't know'."),
         dict(part='Episode 7', who='host',
-             say='Today, the same kind of message turns up during setup. Most setup problems are small, and easy to fix once you can read the message.',
+             say='Here, the same kind of message turns up during setup. Most setup problems are small, and easy to fix once you can read the message.',
              screen="Three small red message cards fan out, then shrink to a stack."),
         dict(part='Episode 7', who='host',
              say='Here is a common slip. You open Python, and its prompt appears, three arrows waiting for you.',
@@ -496,5 +500,58 @@ EPISODES.append(dict(
         dict(part='Episode 8', who='host',
              say='Your turn. Write it, run it, and check every character.',
              screen="The code tile: the starter comment, a blinking cursor on line 2, the task card and a PRACTICE badge. Hold.",
+             hold=4, pause=2.0),
+    ]))
+
+# ---------------------------------------------------------------- p2
+# Practice setup: the four-line report and the rule that Python calculates the sum. Never show the solution lines.
+P2_TARGET = '=== SETUP CHECK ===\nPython  : installed\nIDE     : VS Code\nTest sum: 500'
+P2_MUST = '250 + 250'
+EPISODES.append(dict(
+    bite='p2', title='Setup check report',
+    idea='Practice setup: print a four-line setup report exactly, spaces included, with Python calculating the test sum (the code must contain 250 + 250). (No solution shown.)',
+    check='Write: print the four-line setup check report exactly, with the test sum calculated by Python (the code must contain 250 + 250).',
+    covers='exact multi-line output; spaces inside quotes; a calculation inside output; never typing a result by hand.',
+    setting='The same small planet in a deep indigo sky; a report card and the IDE panel. Narrator only.',
+    beats=[
+        dict(part='Episode 9', who='host',
+             say='In Episode 6, a setup check proved that Python could add numbers and print text. Now, write a report about your own setup.',
+             screen="The setup check from Episode 6 with its output; an amber pill: Your report."),
+        dict(part='Episode 9', who='host',
+             say='Here is the report to print. It has four lines.',
+             screen="A task card: TASK · Print this report exactly, with the four lines of the report (see the bite).",),
+        dict(part='Episode 9', who='host',
+             say='A title line with equals signs on each side, then three short lines about your setup.',
+             screen="The title line glows, then the three lines below it, one by one."),
+        dict(part='Episode 9', who='host',
+             say='Look at the colons. They sit in a single column, because of the spaces before them.',
+             screen="An amber line runs down through the colons; small dots mark each space before a colon."),
+        dict(part='Episode 9', who='host',
+             say='Spaces inside quotes are part of the text, so count them, and copy them exactly.',
+             screen="The dots count up: Python has two, IDE has five, Test sum has none."),
+        dict(part='Episode 9', who='host',
+             say='Keep the IDE line as it is, VS Code, even if you use another tool.',
+             screen="VS Code glows on the card; a small note: print it as shown."),
+        dict(part='Episode 9', who='host',
+             say='Now the important rule. The last line shows the test sum, and Python must work it out.',
+             screen="The last line, Test sum: 500, glows; the 500 is boxed."),
+        dict(part='Episode 9', who='host',
+             say='Do not type the answer yourself. Your code must contain the sum itself, two hundred and fifty plus the same again.',
+             screen="A chip 500 typed by hand gets a red cross; a chip 250 + 250, worked out by Python, gets a tick."),
+        dict(part='Episode 9', who='host',
+             say='Episode 6 showed how a single line can print text and work out a sum.',
+             screen="A small Episode 6 pill: text and a sum, on the same line. No code is shown."),
+        dict(part='Episode 9', who='host',
+             say='At Campus Pharmacy, Raj never adds up the stock in his head. The software works out every total.',
+             screen="A Campus Pharmacy stock card: morning and afternoon deliveries, and a total that is calculated, with a tick."),
+        dict(part='Episode 9', who='host',
+             say='Write it in your IDE, or open Champ Lab in your browser. Press Run, and compare every line with the task.',
+             screen="The IDE panel: the starter comment, a blinking cursor, Run; the output panel with a question mark."),
+        dict(part='Episode 9', who='host',
+             say='If a colon is out of place, count the spaces again.',
+             screen="A sample output line with a colon out of column turns red, beside the card's line; the spaces are counted."),
+        dict(part='Episode 9', who='host',
+             say='Your turn. Write the report, let Python do the sum, and check every character.',
+             screen="The code tile with the starter comment and a blinking cursor, the task card and a PRACTICE badge. Hold.",
              hold=4, pause=2.0),
     ]))

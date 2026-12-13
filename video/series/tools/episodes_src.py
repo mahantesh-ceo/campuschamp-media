@@ -230,7 +230,7 @@ EPISODES.append(dict(
              say='That is reason one. Python is simple and readable. Easy to learn, and easy to fix.',
              screen='A tall checklist panel slides in on the right, headed WHY PYTHON. First tick: Simple and readable.'),
         dict(part='Episode 3', who='host',
-             say="Python was created by Guido van Rossum, and first released in 1991. Today, it's one of the most popular languages in the world.",
+             say="Python was created by Guido van Rossum, and first released in 1991. It has grown into one of the most popular languages in the world.",
              screen='A white name card fills in like a drug label: PYTHON / Created by: Guido van Rossum / First released: 1991. A bar of language popularity rises; Python reaches the top.'),
         dict(part='Episode 3', who='host',
              say="Fun fact. It's named after a comedy show, not the snake.",
