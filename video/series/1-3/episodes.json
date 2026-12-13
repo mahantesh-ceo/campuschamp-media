@@ -168,5 +168,173 @@
     "seconds": 12.4
    }
   ]
+ },
+ {
+  "bite": "c2",
+  "episode": 2,
+  "title": "Naming your variables",
+  "idea": "Variable names use letters, numbers and underscores only; they cannot start with a number, contain spaces or hyphens, or be a keyword; and they are case-sensitive. Good names say what is inside.",
+  "check": "MCQ: \"Which of these is a valid variable name?\"",
+  "covers": "learn 2 (naming rules); explanation 2; mistakes 1-3 (space, number first, hyphen); glossary Keyword; exam long Q (rules for naming variables).",
+  "setting": "The same small planet in a deep indigo sky; the dose_mg box from Episode 1 and a board of naming rules. Narrator only.",
+  "words": 266,
+  "seconds": 149,
+  "beats": [
+   {
+    "id": "c2-01",
+    "speaker": "host",
+    "say": "In Episode 1, you made a labelled box called dose underscore m g. Now, what are you allowed to write on a label?",
+    "screen": "An 'Episode 1' pill. The dose_mg box with 500 inside. A blank label slides out beside it with a blinking cursor.",
+    "part": "Episode 2",
+    "start": 0.0,
+    "seconds": 12.5
+   },
+   {
+    "id": "c2-02",
+    "speaker": "host",
+    "say": "Python has a few rules for names. Break one, and the program stops before a single line runs.",
+    "screen": "A 'Naming rules' board rises on the right with five empty rows. A red stop sign flashes over a code line.",
+    "part": "Episode 2",
+    "start": 12.5,
+    "seconds": 10.0
+   },
+   {
+    "id": "c2-03",
+    "speaker": "host",
+    "say": "First, use only letters, numbers and underscores. The underscore joins words, as in dose underscore m g.",
+    "screen": "Rule row 1 fills: 'letters, numbers, _'. Mint chips: dose_mg, patient2, weight_kg, each with a tick; the underscores glow.",
+    "part": "Episode 2",
+    "start": 22.5,
+    "seconds": 9.5
+   },
+   {
+    "id": "c2-04",
+    "speaker": "host",
+    "say": "Next, a name cannot start with a number. Python stops with a syntax error.",
+    "screen": "Code panel: '2nd_dose = 250' in red. The red output panel types the real message. Rule row 2 fills: 'no number first'.",
+    "code": "2nd_dose = 250",
+    "highlight": 1,
+    "output": "  File \"program.py\", line 1\n    2nd_dose = 250\n    ^\nSyntaxError: invalid decimal literal",
+    "part": "Episode 2",
+    "start": 32.0,
+    "seconds": 8.0
+   },
+   {
+    "id": "c2-05",
+    "speaker": "host",
+    "say": "Put the number later instead, as in dose underscore two.",
+    "screen": "A mint chip 'dose_2 = 250' slides over the red line with a tick.",
+    "code": "2nd_dose = 250",
+    "highlight": 1,
+    "part": "Episode 2",
+    "start": 40.0,
+    "seconds": 6.0
+   },
+   {
+    "id": "c2-06",
+    "speaker": "host",
+    "say": "No spaces. To Python, patient weight looks like two separate words, so it cannot tell what you mean.",
+    "screen": "Code panel: 'patient weight = 52'. The real message types below; the arrows point at weight. Rule row 3 fills: 'no spaces'.",
+    "code": "patient weight = 52",
+    "highlight": 1,
+    "output": "  File \"program.py\", line 1\n    patient weight = 52\n            ^^^^^^\nSyntaxError: invalid syntax",
+    "part": "Episode 2",
+    "start": 46.0,
+    "seconds": 10.0
+   },
+   {
+    "id": "c2-07",
+    "speaker": "host",
+    "say": "A hyphen fails too, because Python reads it as minus. Join the words with an underscore instead.",
+    "screen": "Code panel: 'dose-mg = 500'. The real message types below; the - glows red with a 'minus' tag. A mint chip 'dose_mg = 500' with a tick.",
+    "code": "dose-mg = 500",
+    "highlight": 1,
+    "output": "  File \"program.py\", line 1\n    dose-mg = 500\n    ^^^^^^^\nSyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?",
+    "part": "Episode 2",
+    "start": 56.0,
+    "seconds": 9.5
+   },
+   {
+    "id": "c2-08",
+    "speaker": "host",
+    "say": "Names are case sensitive. weight in small letters and Weight with a capital W are two different boxes.",
+    "screen": "Code panel with three lines; output '52 60'. Two boxes appear: weight holding 52 and Weight holding 60. Rule row 4 fills: 'case-sensitive'.",
+    "code": "weight = 52\nWeight = 60\nprint(weight, Weight)",
+    "highlight": 3,
+    "output": "52 60",
+    "part": "Episode 2",
+    "start": 65.5,
+    "seconds": 10.0
+   },
+   {
+    "id": "c2-09",
+    "speaker": "host",
+    "say": "So if you only made weight, and then ask for Weight, Python says that name is not defined.",
+    "screen": "Code panel: weight = 52, print(Weight). The real NameError types below, ending: Did you mean: 'weight'? The capital W glows.",
+    "code": "weight = 52\nprint(Weight)",
+    "highlight": 2,
+    "output": "Traceback (most recent call last):\n  File \"program.py\", line 2, in <module>\n    print(Weight)\n          ^^^^^^\nNameError: name 'Weight' is not defined. Did you mean: 'weight'?",
+    "part": "Episode 2",
+    "start": 75.5,
+    "seconds": 10.0
+   },
+   {
+    "id": "c2-10",
+    "speaker": "host",
+    "say": "Last, do not use Python's own words, like True, if and for. These are keywords, and Python keeps them for itself.",
+    "screen": "Chips True, if, for, each with a small lock. 'New word: keyword'. Code panel: 'True = 5' and its real message. Rule row 5 fills: 'no keywords'.",
+    "code": "True = 5",
+    "highlight": 1,
+    "output": "  File \"program.py\", line 1\n    True = 5\n    ^^^^\nSyntaxError: cannot assign to True",
+    "part": "Episode 2",
+    "start": 85.5,
+    "seconds": 11.5
+   },
+   {
+    "id": "c2-11",
+    "speaker": "host",
+    "say": "Those are the rules. Now a good habit: choose names that say what is inside.",
+    "screen": "The rules board slides aside with all five rows ticked. Two boxes come forward, both holding 52.5.",
+    "part": "Episode 2",
+    "start": 97.0,
+    "seconds": 8.5
+   },
+   {
+    "id": "c2-12",
+    "speaker": "host",
+    "say": "Compare x with patient weight k g. Weeks later, you will still know what that box holds.",
+    "screen": "One box is labelled x, with a grey question mark; the other is labelled patient_weight_kg, with a mint tick.",
+    "part": "Episode 2",
+    "start": 105.5,
+    "seconds": 9.5
+   },
+   {
+    "id": "c2-13",
+    "speaker": "host",
+    "say": "Write names in small letters, and join the words with underscores.",
+    "screen": "A style pill: 'small letters + underscores'. Mint examples: dose_mg, patient_weight_kg, in_stock.",
+    "part": "Episode 2",
+    "start": 115.0,
+    "seconds": 6.5
+   },
+   {
+    "id": "c2-14",
+    "speaker": "host",
+    "say": "For the exam, list the rules. Letters, numbers and underscores only. No number first, no spaces, no keywords. And names are case sensitive.",
+    "screen": "EXAM NOTE sticky with the five rules, each with its example: dose_2, patient_weight, dose_mg, weight vs Weight, not True.",
+    "part": "Episode 2",
+    "start": 121.5,
+    "seconds": 12.5
+   },
+   {
+    "id": "c2-15",
+    "speaker": "host",
+    "say": "So far, our boxes held whole numbers. But a box can also hold text, a decimal, or True. Those are data types, and they are next.",
+    "screen": "Four boxes on the shelf: 30, 52.5, \"Amoxicillin\" and True, each with a question-mark tag under it. Fade out.",
+    "part": "Episode 2",
+    "start": 134.0,
+    "seconds": 15.4
+   }
+  ]
  }
 ]

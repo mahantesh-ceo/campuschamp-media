@@ -806,6 +806,13 @@
       "id": "c2",
       "title": "Naming your variables",
       "md": "Variable names follow a few rules:\n\n- Use **letters, numbers and underscores** (`_`) only, e.g. `dose_mg`, `patient2`.\n- **Don't start with a number**: `2nd_dose` is not allowed; `dose_2` is fine.\n- **No spaces**: write `patient_weight`, not `patient weight`.\n- Names are **case-sensitive**: `weight` and `Weight` are two different variables.\n- **Don't use Python's own words**, like `True`, `if` or `for`. These are **keywords** with special meanings.\n\n**Good habit:** choose names that say what's inside, in small letters with underscores, like `patient_weight_kg`. Names like `x` or `a1` make code hard to understand later.",
+      "film": {
+        "mp4": "media/bp101t/1-3/en/series-c2.mp4",
+        "poster": "media/bp101t/1-3/en/series-c2.jpg",
+        "captions": "media/bp101t/1-3/en/series-c2.vtt",
+        "seconds": 126,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "Which of these is a valid variable name?",

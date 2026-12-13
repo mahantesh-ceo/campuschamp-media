@@ -118,3 +118,85 @@ EPISODES.append(dict(
              screen="The shelf returns; a label maker prints a blank label; two name cards hover beside it: patient_weight (mint tick) and patient weight (red question mark). Fade out.",
              hold=4, pause=2.0),
     ]))
+
+# ---------------------------------------------------------------- c2
+# Every broken name is shown with Python's real message; the fix follows each one.
+CODE_C2_NUM = '2nd_dose = 250'
+CODE_C2_SPACE = 'patient weight = 52'
+CODE_C2_HYPHEN = 'dose-mg = 500'
+CODE_C2_CASE = (
+    'weight = 52\n'
+    'Weight = 60\n'
+    'print(weight, Weight)'
+)
+CODE_C2_CASE_ERR = (
+    'weight = 52\n'
+    'print(Weight)'
+)
+CODE_C2_KEYWORD = 'True = 5'
+EPISODES.append(dict(
+    bite='c2', title='Naming your variables',
+    idea='Variable names use letters, numbers and underscores only; they cannot start with a number, contain spaces or hyphens, or be a keyword; and they are case-sensitive. Good names say what is inside.',
+    check='MCQ: "Which of these is a valid variable name?"',
+    covers='learn 2 (naming rules); explanation 2; mistakes 1-3 (space, number first, hyphen); glossary Keyword; exam long Q (rules for naming variables).',
+    setting='The same small planet in a deep indigo sky; the dose_mg box from Episode 1 and a board of naming rules. Narrator only.',
+    beats=[
+        dict(part='Episode 2', who='host',
+             say='In Episode 1, you made a labelled box called dose underscore m g. Now, what are you allowed to write on a label?',
+             screen="An 'Episode 1' pill. The dose_mg box with 500 inside. A blank label slides out beside it with a blinking cursor."),
+        dict(part='Episode 2', who='host',
+             say='Python has a few rules for names. Break one, and the program stops before a single line runs.',
+             screen="A 'Naming rules' board rises on the right with five empty rows. A red stop sign flashes over a code line."),
+        dict(part='Episode 2', who='host',
+             say='First, use only letters, numbers and underscores. The underscore joins words, as in dose underscore m g.',
+             screen="Rule row 1 fills: 'letters, numbers, _'. Mint chips: dose_mg, patient2, weight_kg, each with a tick; the underscores glow."),
+        dict(part='Episode 2', who='host',
+             say='Next, a name cannot start with a number. Python stops with a syntax error.',
+             screen="Code panel: '2nd_dose = 250' in red. The red output panel types the real message. Rule row 2 fills: 'no number first'.",
+             code=CODE_C2_NUM, hl=1,
+             out=['  File "program.py", line 1', '    2nd_dose = 250', '    ^', 'SyntaxError: invalid decimal literal']),
+        dict(part='Episode 2', who='host',
+             say='Put the number later instead, as in dose underscore two.',
+             screen="A mint chip 'dose_2 = 250' slides over the red line with a tick.",
+             code=CODE_C2_NUM, hl=1),
+        dict(part='Episode 2', who='host',
+             say='No spaces. To Python, patient weight looks like two separate words, so it cannot tell what you mean.',
+             screen="Code panel: 'patient weight = 52'. The real message types below; the arrows point at weight. Rule row 3 fills: 'no spaces'.",
+             code=CODE_C2_SPACE, hl=1,
+             out=['  File "program.py", line 1', '    patient weight = 52', '            ^^^^^^', 'SyntaxError: invalid syntax']),
+        dict(part='Episode 2', who='host',
+             say='A hyphen fails too, because Python reads it as minus. Join the words with an underscore instead.',
+             screen="Code panel: 'dose-mg = 500'. The real message types below; the - glows red with a 'minus' tag. A mint chip 'dose_mg = 500' with a tick.",
+             code=CODE_C2_HYPHEN, hl=1,
+             out=['  File "program.py", line 1', '    dose-mg = 500', '    ^^^^^^^', "SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?"]),
+        dict(part='Episode 2', who='host',
+             say='Names are case sensitive. weight in small letters and Weight with a capital W are two different boxes.',
+             screen="Code panel with three lines; output '52 60'. Two boxes appear: weight holding 52 and Weight holding 60. Rule row 4 fills: 'case-sensitive'.",
+             code=CODE_C2_CASE, hl=3, out=['52 60']),
+        dict(part='Episode 2', who='host',
+             say='So if you only made weight, and then ask for Weight, Python says that name is not defined.',
+             screen="Code panel: weight = 52, print(Weight). The real NameError types below, ending: Did you mean: 'weight'? The capital W glows.",
+             code=CODE_C2_CASE_ERR, hl=2,
+             out=['Traceback (most recent call last):', '  File "program.py", line 2, in <module>', '    print(Weight)', '          ^^^^^^', "NameError: name 'Weight' is not defined. Did you mean: 'weight'?"]),
+        dict(part='Episode 2', who='host',
+             say='Last, do not use Python\'s own words, like True, if and for. These are keywords, and Python keeps them for itself.',
+             screen="Chips True, if, for, each with a small lock. 'New word: keyword'. Code panel: 'True = 5' and its real message. Rule row 5 fills: 'no keywords'.",
+             code=CODE_C2_KEYWORD, hl=1,
+             out=['  File "program.py", line 1', '    True = 5', '    ^^^^', 'SyntaxError: cannot assign to True']),
+        dict(part='Episode 2', who='host',
+             say='Those are the rules. Now a good habit: choose names that say what is inside.',
+             screen="The rules board slides aside with all five rows ticked. Two boxes come forward, both holding 52.5."),
+        dict(part='Episode 2', who='host',
+             say='Compare x with patient weight k g. Weeks later, you will still know what that box holds.',
+             screen="One box is labelled x, with a grey question mark; the other is labelled patient_weight_kg, with a mint tick."),
+        dict(part='Episode 2', who='host',
+             say='Write names in small letters, and join the words with underscores.',
+             screen="A style pill: 'small letters + underscores'. Mint examples: dose_mg, patient_weight_kg, in_stock."),
+        dict(part='Episode 2', who='host',
+             say='For the exam, list the rules. Letters, numbers and underscores only. No number first, no spaces, no keywords. And names are case sensitive.',
+             screen="EXAM NOTE sticky with the five rules, each with its example: dose_2, patient_weight, dose_mg, weight vs Weight, not True."),
+        dict(part='Episode 2', who='host',
+             say='So far, our boxes held whole numbers. But a box can also hold text, a decimal, or True. Those are data types, and they are next.',
+             screen="Four boxes on the shelf: 30, 52.5, \"Amoxicillin\" and True, each with a question-mark tag under it. Fade out.",
+             hold=4, pause=2.0),
+    ]))
