@@ -1,13 +1,14 @@
-"""Build the Line by Line chapter 1.1 scripts from episodes_src.py (the canonical source).
+"""Build the Line by Line scripts for one chapter from its canonical source.
 
 Run from anywhere, with Python 3.14 (the app's runtime; error text differs in other versions):
-    python3.14 -I video/series/tools/build.py
+    python3.14 -I video/series/tools/build.py          # chapter 1-1, from episodes_src.py
+    python3.14 -I video/series/tools/build.py 1-2      # chapter 1-2, from episodes_src_1_2.py
 It
 - runs every code block through runner_copy.py and fails on any output that differs from Python,
-- checks the practice tasks against content/bp101t/1-1/en.json,
+- checks the practice tasks against content/bp101t/<chapter>/en.json,
 - flags spoken sentences with more than one number and banned words,
 - times each beat at 120 words per minute plus pauses,
-- writes video/series/1-1/<bite>.md and video/series/1-1/episodes.json.
+- writes video/series/<chapter>/<bite>.md and video/series/<chapter>/episodes.json.
 Exit code 1 if any check fails (files are still written so you can inspect them).
 """
 import json, re, sys, os, importlib.util
@@ -15,16 +16,22 @@ sys.dont_write_bytecode = True  # keep video/series/tools free of __pycache__
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SERIES = os.path.dirname(HERE)
-OUT = os.path.join(SERIES, '1-1')
-LESSON = os.path.join(os.path.dirname(os.path.dirname(SERIES)), 'content', 'bp101t', '1-1', 'en.json')
+CHAPTER = sys.argv[1] if len(sys.argv) > 1 else '1-1'
+if not re.fullmatch(r'\d+-\d+', CHAPTER):
+    sys.exit(f"chapter must look like 1-2, got {CHAPTER!r}")
+LABEL = CHAPTER.replace('-', '.')
+SRC_NAME = 'episodes_src.py' if CHAPTER == '1-1' else f"episodes_src_{CHAPTER.replace('-', '_')}.py"
+OUT = os.path.join(SERIES, CHAPTER)
+LESSON = os.path.join(os.path.dirname(os.path.dirname(SERIES)), 'content', 'bp101t', CHAPTER, 'en.json')
 sys.path.insert(0, HERE)
 from runner_copy import run  # noqa: E402
 
-spec = importlib.util.spec_from_file_location('episodes_src', os.path.join(HERE, 'episodes_src.py'))
+spec = importlib.util.spec_from_file_location('episodes_src', os.path.join(HERE, SRC_NAME))
 src = importlib.util.module_from_spec(spec); spec.loader.exec_module(src)
 
 WPM = 120
-ORDER = ['c1', 'c2', 'c3', 'c4', 'w1', 'e1', 'p1', 'p2', 'p3', 'r2']
+# The full planned order; a chapter in progress builds a prefix of it, one approved episode at a time.
+ORDER = getattr(src, 'ORDER', ['c1', 'c2', 'c3', 'c4', 'w1', 'e1', 'p1', 'p2', 'p3', 'r2'])
 SPEAKER_NAME = {'host': 'Narrator', 'narrator': 'Narrator', 'meera': 'Meera', 'leela': "Leela ma'am"}
 
 
@@ -35,6 +42,7 @@ def voices(ep):
 NUMWORDS = r"\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|thirty|forty|fifty|hundred|thousand|lakh|half|twice)\b|\d+"
 SINGLE_QUANTITIES = {('five', 'hundred'), ('two', 'hundred', 'fifty'),  # one number said in words
                      ('one', 'ten', 'one')}  # c1: 'one step ... ten tablets instead of one', the wrong dose against the right one
+SINGLE_QUANTITIES |= set(getattr(src, 'SINGLE_QUANTITIES', ()))
 # retired names are stored reversed so they never appear in the repo as written
 BANNED = [w[::-1] for w in ('rahomlug', 'milas', 'noos gnimoc', 'totlagab', 'ppastahw', 'noitanod')]
 
@@ -83,14 +91,18 @@ def verify_outputs(ep):
 # practice tasks must match the lesson exactly
 lesson = json.load(open(LESSON))
 tasks = {t['id']: t for t in lesson['tasks']}
-if tasks['t1']['expectedOutput'] != src.HELLO_TARGET: problems.append('p1 target differs from en.json t1')
-if tasks['t2']['expectedOutput'] != src.LABEL_TARGET: problems.append('p2 label differs from en.json t2')
-if tasks['t3']['starterCode'] != src.CODE_P3_STARTER: problems.append('p3 starter differs from en.json t3')
-if run(tasks['t2']['solution']).rstrip('\n') != src.LABEL_TARGET: problems.append('t2 solution does not print the label')
+if hasattr(src, 'check_lesson'):
+    problems += src.check_lesson(lesson, run)
+else:
+    if tasks['t1']['expectedOutput'] != src.HELLO_TARGET: problems.append('p1 target differs from en.json t1')
+    if tasks['t2']['expectedOutput'] != src.LABEL_TARGET: problems.append('p2 label differs from en.json t2')
+    if tasks['t3']['starterCode'] != src.CODE_P3_STARTER: problems.append('p3 starter differs from en.json t3')
+    if run(tasks['t2']['solution']).rstrip('\n') != src.LABEL_TARGET: problems.append('t2 solution does not print the label')
 
 eps = {e['bite']: e for e in src.EPISODES}
-if list(eps) != ORDER:
-    problems.append(f"episode order {list(eps)} != {ORDER}")
+if list(eps) != ORDER[:len(eps)]:
+    problems.append(f"episode order {list(eps)} is not the start of {ORDER}")
+ORDER = list(eps)
 
 episodes_json, stats = [], []
 for num, bite in enumerate(ORDER, 1):
@@ -122,8 +134,8 @@ for num, bite in enumerate(ORDER, 1):
                           'check': ep['check'], 'covers': ep['covers'], 'setting': ep['setting'],
                           'words': total_words, 'seconds': round(t), 'beats': jbeats})
 
-    md = [f"# Line by Line · Chapter 1.1 · Episode {num} ({bite}): {ep['title']}\n",
-          "> Generated from `../tools/episodes_src.py` by `../tools/build.py`. Edit the source, not this file.\n",
+    md = [f"# Line by Line · Chapter {LABEL} · Episode {num} ({bite}): {ep['title']}\n",
+          f"> Generated from `../tools/{SRC_NAME}` by `../tools/build.py`. Edit the source, not this file.\n",
           f"- **One idea:** {ep['idea']}",
           f"- **Prepares for the check:** {ep['check']}",
           f"- **Covers:** {ep['covers']} (full map: `beats.md`)",

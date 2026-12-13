@@ -631,5 +631,246 @@
       "term": "pip",
       "meaning": "Python's tool for installing libraries, used from the terminal. You'll use it in Lesson 1.7."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "What does \"installing Python\" mean?",
+      "md": "In Lesson 1.1 you learned that the **interpreter** reads and runs your code. Installing Python simply means putting this interpreter on your computer.\n\n**Steps (Windows):**\n1. Go to **python.org → Downloads** and download the latest Python 3 installer.\n2. Open the installer and **tick \"Add python.exe to PATH\"** at the bottom of the first screen. This one checkbox saves a lot of trouble.\n3. Click **Install Now** and wait for it to finish.\n4. Open **Command Prompt** and type `python --version`. If you see something like `Python 3.12.4`, Python is ready.\n\nOn a Mac, use the installer from python.org and check with `python3 --version` in Terminal.\n\n> **Tip.** Always install **Python 3**. Old tutorials use Python 2, which is no longer supported.",
+      "check": {
+        "type": "mcq",
+        "q": "While installing Python on Windows, which option prevents the error \"'python' is not recognized\"?",
+        "options": [
+          "Install for all users",
+          "Add python.exe to PATH",
+          "Disable path length limit",
+          "Download debug binaries"
+        ],
+        "answer": 1,
+        "why": "Adding python.exe to PATH lets Windows find the python command from any folder."
+      },
+      "clip": {
+        "episode": 1,
+        "from": 2,
+        "to": 2
+      }
+    },
+    {
+      "id": "c2",
+      "title": "Text editor vs IDE",
+      "md": "You can write Python in any **text editor**, like Notepad. But a text editor only stores plain text. It cannot run your code, colour it or point out mistakes.\n\nAn **IDE** gives you everything in one place: an editor, a way to run code, error hints and tools to find bugs.\n\nThink of it this way: writing a prescription on **plain paper** works, but **pharmacy software** checks spellings, warns about interactions and prints the label for you. A text editor is the paper; an IDE is the software.\n\n> **IDE.** **Integrated Development Environment**: one application that combines a code editor, a way to run programs, error checking and debugging tools.",
+      "media": {
+        "kind": "animation",
+        "ref": "ide"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "What does IDE stand for?",
+        "options": [
+          "Integrated Development Environment",
+          "Internal Data Editor",
+          "Integrated Drug Encyclopedia",
+          "Interactive Design Engine"
+        ],
+        "answer": 0,
+        "why": "IDE stands for Integrated Development Environment: one place to write, run and fix code."
+      }
+    },
+    {
+      "id": "c3",
+      "title": "Three popular IDEs",
+      "md": "| IDE | Best for | Good to know |\n|---|---|---|\n| **Jupyter Notebook** | Data analysis, graphs, step-by-step experiments | Code runs in small **cells**, and each cell's output or graph appears right below it. Comes with **Anaconda**, and runs free online in **Google Colab**. |\n| **PyCharm** | Larger projects | A full-featured Python IDE by **JetBrains**. The **Community** edition is free. |\n| **VS Code** | All-round coding | A free, lightweight editor by **Microsoft**. Add the **Python extension** and it becomes a powerful Python IDE. |\n\nFor this course, **Jupyter Notebook** (or Google Colab) is the most useful, because pharmacy work is mostly about data and graphs.\n\n> **Anaconda.** A free bundle that installs Python together with Jupyter Notebook and popular science libraries in one go.",
+      "check": {
+        "type": "mcq",
+        "q": "Which tool runs code in small cells and shows the output or graph right below each cell?",
+        "options": [
+          "Notepad",
+          "Jupyter Notebook",
+          "Command Prompt",
+          "Microsoft Word"
+        ],
+        "answer": 1,
+        "why": "Jupyter Notebook runs code cell by cell and shows results directly below, which is great for data and graphs."
+      },
+      "clip": {
+        "episode": 1,
+        "from": 3,
+        "to": 3
+      }
+    },
+    {
+      "id": "c4",
+      "title": "Advantages of IDEs over text editors",
+      "md": "| Feature | Text editor | IDE |\n|---|---|---|\n| **Syntax highlighting** (code in colours) | ❌ | ✅ |\n| **Auto-completion** (suggests words as you type) | ❌ | ✅ |\n| **Error hints** while you type | ❌ | ✅ |\n| **Run with one click** and see output | ❌ | ✅ |\n| **Debugger** (run line by line to find bugs) | ❌ | ✅ |\n| **Project and file management** | ❌ | ✅ |\n| **Install libraries** and extensions easily | ❌ | ✅ |\n\nIn short, an IDE helps you **write faster, make fewer mistakes and find bugs sooner**.",
+      "check": {
+        "type": "mcq",
+        "q": "Which of these is NOT an advantage of an IDE over a text editor?",
+        "options": [
+          "Syntax highlighting",
+          "Auto-completion",
+          "Debugging tools",
+          "Running programs without Python installed"
+        ],
+        "answer": 3,
+        "why": "An IDE still needs Python installed. It makes writing, running and fixing code easier, but it doesn't replace the interpreter."
+      }
+    },
+    {
+      "id": "c5",
+      "title": "No laptop? Use the browser",
+      "md": "You don't need to install anything to learn this course:\n\n- **Champ Lab** runs Python inside your browser, even on a phone.\n- **Google Colab** gives you a free Jupyter Notebook online, using your Google account.\n\nInstall Python on a laptop when you can, because your practical exams may use one.",
+      "check": {
+        "type": "mcq",
+        "q": "You only have a phone. Where can you run this course's Python code?",
+        "options": [
+          "In Champ Lab, in your phone's browser",
+          "Nowhere: Python needs a laptop",
+          "Only after installing PyCharm on the phone",
+          "In the phone's calculator app"
+        ],
+        "answer": 0,
+        "why": "Champ Lab runs Python inside your browser, even on a phone. Google Colab also works online with a Google account."
+      },
+      "clip": {
+        "episode": 1,
+        "from": 4,
+        "to": 4
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "Put the lines in the order the program runs them",
+        "lines": [
+          {
+            "text": "print(\"Python is installed!\")",
+            "indent": 0
+          },
+          {
+            "text": "print(\"Test sum:\", 250 + 250)",
+            "indent": 0
+          },
+          {
+            "text": "print(\"All set for BP101T\")",
+            "indent": 0
+          }
+        ]
+      },
+      "clip": {
+        "episode": 1,
+        "from": 5,
+        "to": 5
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "Most setup problems are small and easy to fix once you recognise the message.\n\n**Typing a terminal command inside Python**\n\n`python --version` is a **terminal command**. It works in Command Prompt or Terminal, but here it was typed inside Python itself (the `>>>` prompt or a code cell). Python reads `python` as an unknown name. Type `exit()` to leave the Python prompt, then run the command in the terminal.\n\n```python\npython --version\n```\n\n```text\nNameError: name 'python' is not defined\n```\n\n**A library that isn't installed (or is misspelt)**\n\nPython looked for a library called `numpyy` and couldn't find it. Here the name is simply misspelt (it should be `numpy`). If the spelling is right, the library isn't installed yet. You'll learn to install libraries with **pip** in Lesson 1.7.\n\n```python\nimport numpyy\n```\n\n```text\nModuleNotFoundError: No module named 'numpyy'\n```",
+      "check": {
+        "type": "mcq",
+        "q": "You typed python --version at the >>> prompt and saw NameError: name 'python' is not defined. What should you do?",
+        "options": [
+          "Type exit() to leave Python, then run the command in Command Prompt or Terminal",
+          "Reinstall Python",
+          "Put quotes around python and try again",
+          "Restart the computer"
+        ],
+        "answer": 0,
+        "why": "python --version is a terminal command. Inside Python, python is just an unknown name, so Python raises a NameError."
+      }
+    },
+    {
+      "id": "p1",
+      "title": "Your first IDE message",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Write a program that prints exactly:",
+        "starterCode": "# Write your code below\n",
+        "expectedOutput": "My IDE is ready!",
+        "hints": [
+          "Use print() with the message inside quotes."
+        ],
+        "mustContain": []
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Setup check report",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Write a program that prints this report. Let Python **calculate** the test sum (250 + 250); don't type 500 yourself.",
+        "starterCode": "# Setup check report\n",
+        "expectedOutput": "=== SETUP CHECK ===\nPython  : installed\nIDE     : VS Code\nTest sum: 500",
+        "hints": [
+          "Use one print() for each line.",
+          "For the last line, try print(\"Test sum:\", 250 + 250)."
+        ],
+        "mustContain": [
+          "250 + 250"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Fix the old tutorial code",
+      "practice": true,
+      "check": {
+        "type": "fixbug",
+        "prompt": "This line was copied from an old Python 2 tutorial. Fix it so it prints `Python is ready`.",
+        "starterCode": "print \"Python is ready\"",
+        "expectedOutput": "Python is ready",
+        "hints": [
+          "In Python 3, print needs brackets."
+        ],
+        "mustContain": []
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      },
+      "clip": {
+        "episode": 1,
+        "from": 6,
+        "to": 6
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "clip": {
+        "episode": 1,
+        "from": 8,
+        "to": 8
+      },
+      "check": {
+        "type": "mcq",
+        "q": "Which IDE is a free editor made by Microsoft?",
+        "options": [
+          "PyCharm",
+          "Jupyter Notebook",
+          "VS Code",
+          "Anaconda"
+        ],
+        "answer": 2,
+        "why": "VS Code (Visual Studio Code) is a free editor by Microsoft. With the Python extension it works as a full Python IDE."
+      }
+    }
   ]
 }
