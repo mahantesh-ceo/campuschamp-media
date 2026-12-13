@@ -1,0 +1,146 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:03.438
+<v Narrator>Remember the medicine label
+from the first lesson?
+
+2
+00:00:03.488 --> 00:00:07.305
+<v Narrator>You wrote the strength, two hundred
+and fifty, straight into the code.
+
+3
+00:00:07.955 --> 00:00:09.982
+<v Narrator>Now the doctor changes the strength.
+
+4
+00:00:10.033 --> 00:00:14.412
+<v Narrator>You must find every two hundred
+and fifty and change each of them.
+
+5
+00:00:14.462 --> 00:00:16.867
+<v Narrator>Miss any, and the label is wrong.
+
+6
+00:00:17.518 --> 00:00:20.221
+<v Narrator>A pharmacy shelf has a better idea.
+
+7
+00:00:20.271 --> 00:00:22.187
+<v Narrator>Every box has a label.
+
+8
+00:00:22.238 --> 00:00:26.143
+<v Narrator>The label says what is
+inside, and the box holds it.
+
+9
+00:00:26.792 --> 00:00:29.258
+<v Narrator>Python has labelled boxes too.
+
+10
+00:00:29.308 --> 00:00:31.046
+<v Narrator>They are called variables.
+
+11
+00:00:31.997 --> 00:00:37.494
+<v Narrator>Here is how you make one. dose
+underscore m g, equals, five hundred.
+
+12
+00:00:38.144 --> 00:00:45.452
+<v Narrator>Python makes a box, writes dose underscore m
+g on the label, and puts five hundred inside.
+
+13
+00:00:46.402 --> 00:00:49.159
+<v Narrator>Read this equals sign as store.
+
+14
+00:00:49.209 --> 00:00:53.769
+<v Narrator>Store five hundred in a box
+called dose underscore m g.
+
+15
+00:00:54.419 --> 00:00:58.162
+<v Narrator>In maths, equals means
+both sides are the same.
+
+16
+00:00:58.212 --> 00:01:03.121
+<v Narrator>In Python, it means store the value
+on the right in the name on the left.
+
+17
+00:01:03.171 --> 00:01:05.175
+<v Narrator>This is called assignment.
+
+18
+00:01:06.125 --> 00:01:08.199
+<v Narrator>Now use the box by its name.
+
+19
+00:01:08.250 --> 00:01:12.046
+<v Narrator>Python looks inside the box,
+and print shows the value.
+
+20
+00:01:12.695 --> 00:01:15.912
+<v Narrator>You can change what is inside at any time.
+
+21
+00:01:15.963 --> 00:01:20.203
+<v Narrator>A new line stores six hundred
+and fifty in the same box.
+
+22
+00:01:20.852 --> 00:01:22.732
+<v Narrator>The old value is gone.
+
+23
+00:01:22.783 --> 00:01:25.780
+<v Narrator>A box holds only its newest value.
+
+24
+00:01:26.429 --> 00:01:30.231
+<v Narrator>So when print looks inside, it
+finds six hundred and fifty.
+
+25
+00:01:30.881 --> 00:01:32.136
+<v Narrator>Back to the label.
+
+26
+00:01:32.186 --> 00:01:36.457
+<v Narrator>Keep the strength in a variable,
+and use its name everywhere.
+
+27
+00:01:36.507 --> 00:01:39.982
+<v Narrator>When the strength changes,
+you change a single line.
+
+28
+00:01:40.932 --> 00:01:46.101
+<v Narrator>For the exam, a variable is a named
+place in memory that stores a value.
+
+29
+00:01:46.151 --> 00:01:48.747
+<v Narrator>And the equals sign means store.
+
+30
+00:01:49.397 --> 00:01:51.857
+<v Narrator>Every box needs a good label.
+
+31
+00:01:51.907 --> 00:01:55.745
+<v Narrator>Which names does Python allow,
+and which ones break your code?
+
+32
+00:01:55.795 --> 00:01:57.322
+<v Narrator>That is next.
+
