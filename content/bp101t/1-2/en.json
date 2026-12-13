@@ -747,6 +747,13 @@
       "id": "c5",
       "title": "No laptop? Use the browser",
       "md": "You don't need to install anything to learn this course:\n\n- **Champ Lab** runs Python inside your browser, even on a phone.\n- **Google Colab** gives you a free Jupyter Notebook online, using your Google account.\n\nInstall Python on a laptop when you can, because your practical exams may use one.",
+      "film": {
+        "mp4": "media/bp101t/1-2/en/series-c5.mp4",
+        "poster": "media/bp101t/1-2/en/series-c5.jpg",
+        "captions": "media/bp101t/1-2/en/series-c5.vtt",
+        "seconds": 101,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "You only have a phone. Where can you run this course's Python code?",

@@ -1,0 +1,114 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:04.216
+<v Narrator>In Episode 4, we ended on a question.
+
+2
+00:00:04.266 --> 00:00:07.212
+<v Narrator>What if you have no laptop
+at all, only a phone?
+
+3
+00:00:07.862 --> 00:00:08.988
+<v Narrator>Good news.
+
+4
+00:00:09.038 --> 00:00:12.655
+<v Narrator>You do not need to install
+anything to learn this course.
+
+5
+00:00:13.305 --> 00:00:16.779
+<v Narrator>Open Champ Lab on the
+Campus Champ website.
+
+6
+00:00:16.829 --> 00:00:20.926
+<v Narrator>It runs Python right inside
+your browser, even on a phone.
+
+7
+00:00:21.576 --> 00:00:26.979
+<v Narrator>Type a line from the last lesson, tap
+Run, and the output appears below.
+
+8
+00:00:27.929 --> 00:00:31.024
+<v Narrator>It is the same Python,
+with the same output.
+
+9
+00:00:31.074 --> 00:00:34.405
+<v Narrator>There is no installer, and no PATH box.
+
+10
+00:00:35.055 --> 00:00:38.027
+<v Narrator>Remember Google Colab from Episode 3?
+
+11
+00:00:38.077 --> 00:00:41.563
+<v Narrator>It is a free Jupyter
+Notebook that runs online.
+
+12
+00:00:42.213 --> 00:00:48.393
+<v Narrator>Sign in with your Google account, and you get
+cells, output and graphs, all in the browser.
+
+13
+00:00:49.343 --> 00:00:55.031
+<v Narrator>So, use Champ Lab for this course, and
+Google Colab for notebooks and graphs.
+
+14
+00:00:55.681 --> 00:00:58.038
+<v Narrator>Think of medicine delivered to your door.
+
+15
+00:00:58.088 --> 00:01:01.707
+<v Narrator>It is the same medicine, and
+you never went to the shop.
+
+16
+00:01:02.357 --> 00:01:04.609
+<v Narrator>Champ Lab does that for Python.
+
+17
+00:01:04.659 --> 00:01:08.714
+<v Narrator>It brings the same Python to your
+phone, with nothing to install.
+
+18
+00:01:09.664 --> 00:01:13.000
+<v Narrator>But install Python on
+a laptop when you can.
+
+19
+00:01:13.050 --> 00:01:15.942
+<v Narrator>Your practical exams may use a computer.
+
+20
+00:01:16.592 --> 00:01:21.194
+<v Narrator>A college lab computer works too,
+with the same steps from Episode 1.
+
+21
+00:01:21.844 --> 00:01:24.248
+<v Narrator>For the quiz, remember this.
+
+22
+00:01:24.298 --> 00:01:30.091
+<v Narrator>With only a phone, open Champ Lab in your
+browser, and run this course's Python there.
+
+23
+00:01:31.041 --> 00:01:34.411
+<v Narrator>Now you have a place to
+write and run Python.
+
+24
+00:01:34.461 --> 00:01:38.239
+<v Narrator>Next, let us watch a setup
+check run, line by line.
+

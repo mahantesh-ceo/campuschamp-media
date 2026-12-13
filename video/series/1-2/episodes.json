@@ -598,5 +598,146 @@
     "seconds": 9.9
    }
   ]
+ },
+ {
+  "bite": "c5",
+  "episode": 5,
+  "title": "No laptop? Use the browser",
+  "idea": "You do not need to install anything to learn this course: Champ Lab runs Python in your browser, even on a phone, and Google Colab is a free online Jupyter Notebook with a Google account. Install Python on a laptop when you can, because practical exams may use one.",
+  "check": "MCQ: \"You only have a phone. Where can you run this course's Python code?\"",
+  "covers": "explanation 5 (no laptop? use the browser); Champ Lab; Google Colab.",
+  "setting": "The same small planet in a deep indigo sky; the phone from the end of Episode 4. Narrator only.",
+  "words": 236,
+  "seconds": 133,
+  "beats": [
+   {
+    "id": "c5-01",
+    "speaker": "host",
+    "say": "In Episode 4, we ended on a question. What if you have no laptop at all, only a phone?",
+    "screen": "The phone from Episode 4 with a question mark on its screen.",
+    "part": "Episode 5",
+    "start": 0.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c5-02",
+    "speaker": "host",
+    "say": "Good news. You do not need to install anything to learn this course.",
+    "screen": "The question mark turns into a mint tick. Pill: 'Nothing to install'.",
+    "part": "Episode 5",
+    "start": 10.5,
+    "seconds": 7.5
+   },
+   {
+    "id": "c5-03",
+    "speaker": "host",
+    "say": "Open Champ Lab on the Campus Champ website. It runs Python right inside your browser, even on a phone.",
+    "screen": "The phone screen becomes a browser: campuschamp.in/lab, a Champ Lab code box and a Run button.",
+    "part": "Episode 5",
+    "start": 18.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c5-04",
+    "speaker": "host",
+    "say": "Type a line from the last lesson, tap Run, and the output appears below.",
+    "screen": "print(\"Drug: Paracetamol\") types itself in; a finger taps Run; the output appears under the code.",
+    "code": "print(\"Drug: Paracetamol\")",
+    "output": "Drug: Paracetamol",
+    "part": "Episode 5",
+    "start": 28.5,
+    "seconds": 8.0
+   },
+   {
+    "id": "c5-05",
+    "speaker": "host",
+    "say": "It is the same Python, with the same output. There is no installer, and no PATH box.",
+    "screen": "Beside the phone, the laptop output from Episode 1 shows the same line. The installer and the PATH box appear faded, crossed out.",
+    "part": "Episode 5",
+    "start": 36.5,
+    "seconds": 9.5
+   },
+   {
+    "id": "c5-06",
+    "speaker": "host",
+    "say": "Remember Google Colab from Episode 3? It is a free Jupyter Notebook that runs online.",
+    "screen": "The Jupyter Notebook card from Episode 3 flips to 'Google Colab: free, online'.",
+    "part": "Episode 5",
+    "start": 46.0,
+    "seconds": 8.5
+   },
+   {
+    "id": "c5-07",
+    "speaker": "host",
+    "say": "Sign in with your Google account, and you get cells, output and graphs, all in the browser.",
+    "screen": "A browser window: a Colab-style notebook with a cell, its output and a small bar graph.",
+    "part": "Episode 5",
+    "start": 54.5,
+    "seconds": 9.5
+   },
+   {
+    "id": "c5-08",
+    "speaker": "host",
+    "say": "So, use Champ Lab for this course, and Google Colab for notebooks and graphs.",
+    "screen": "Two chips side by side: 'Champ Lab: this course' and 'Google Colab: notebooks and graphs'.",
+    "part": "Episode 5",
+    "start": 64.0,
+    "seconds": 8.0
+   },
+   {
+    "id": "c5-09",
+    "speaker": "host",
+    "say": "Think of medicine delivered to your door. It is the same medicine, and you never went to the shop.",
+    "screen": "A Campus Pharmacy delivery bag rides to a house door.",
+    "part": "Episode 5",
+    "start": 72.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c5-10",
+    "speaker": "host",
+    "say": "Champ Lab does that for Python. It brings the same Python to your phone, with nothing to install.",
+    "screen": "The delivery bag becomes the Python interpreter box, landing in the phone.",
+    "part": "Episode 5",
+    "start": 82.5,
+    "seconds": 10.0
+   },
+   {
+    "id": "c5-11",
+    "speaker": "host",
+    "say": "But install Python on a laptop when you can. Your practical exams may use a computer.",
+    "screen": "The laptop from Episode 1 returns beside the phone. Amber pill: 'Practical exams may use a computer'.",
+    "part": "Episode 5",
+    "start": 92.5,
+    "seconds": 9.0
+   },
+   {
+    "id": "c5-12",
+    "speaker": "host",
+    "say": "A college lab computer works too, with the same steps from Episode 1.",
+    "screen": "A row of lab computers; one shows the classic installer with the PATH box ticked.",
+    "part": "Episode 5",
+    "start": 101.5,
+    "seconds": 7.5
+   },
+   {
+    "id": "c5-13",
+    "speaker": "host",
+    "say": "For the quiz, remember this. With only a phone, open Champ Lab in your browser, and run this course's Python there.",
+    "screen": "EXAM NOTE sticky: 'Only a phone? Champ Lab, in your browser' and 'Notebooks online: Google Colab'.",
+    "part": "Episode 5",
+    "start": 109.0,
+    "seconds": 11.5
+   },
+   {
+    "id": "c5-14",
+    "speaker": "host",
+    "say": "Now you have a place to write and run Python. Next, let us watch a setup check run, line by line.",
+    "screen": "Phone and laptop side by side, both glowing. Fade out.",
+    "part": "Episode 5",
+    "start": 120.5,
+    "seconds": 12.9
+   }
+  ]
  }
 ]
