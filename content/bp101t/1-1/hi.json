@@ -379,6 +379,9 @@
       "meaning": "इन नियमों को तोड़ने वाली लिखने की गलती, जैसे missing bracket। इसे ठीक किए बिना Python शुरू नहीं होता।"
     },
     {
+      "meaning": "Python का error जब उसे कोई ऐसा नाम मिले जो वह नहीं जानता, अक्सर spelling की गलती, जैसे print की जगह Print। Program उसी line पर रुक जाता है।"
+    },
+    {
       "meaning": "Code की वह गलती जिससे program रुक जाए या गलत result दे।"
     },
     {

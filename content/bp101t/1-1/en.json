@@ -683,6 +683,10 @@
       "meaning": "A writing mistake that breaks those rules, like a missing bracket. Python won't start until you fix it."
     },
     {
+      "term": "NameError",
+      "meaning": "An error that means Python met a name it doesn't know, often a spelling slip like Print instead of print. The program stops at that line."
+    },
+    {
       "term": "Bug",
       "meaning": "A mistake in your code that makes it stop or give the wrong result."
     },

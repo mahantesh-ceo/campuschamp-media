@@ -379,6 +379,9 @@
       "meaning": "ಈ ನಿಯಮ ಮುರಿಯುವ ಬರವಣಿಗೆಯ ತಪ್ಪು, ಉದಾ: missing bracket. ಅದನ್ನು ಸರಿ ಮಾಡುವವರೆಗೆ Python ಶುರುವೇ ಆಗಲ್ಲ."
     },
     {
+      "meaning": "Python ಗೆ ಗೊತ್ತಿಲ್ಲದ ಹೆಸರು ಸಿಕ್ಕಾಗ ಬರುವ error, ಹೆಚ್ಚಾಗಿ spelling ತಪ್ಪು, ಉದಾ: print ಬದಲು Print. Program ಅದೇ line ನಲ್ಲಿ ನಿಲ್ಲುತ್ತೆ."
+    },
+    {
       "meaning": "Program ನಿಲ್ಲುವ ಅಥವಾ ತಪ್ಪು result ಕೊಡುವ ಹಾಗೆ ಮಾಡುವ code ನ ತಪ್ಪು."
     },
     {
