@@ -1,0 +1,48 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:03.055
+<v Narrator>Your label printed perfectly.
+
+2
+00:00:03.105 --> 00:00:05.649
+<v Narrator>Now, a program with a bug in it.
+
+3
+00:00:06.199 --> 00:00:08.043
+<v Narrator>It should print the drug name.
+
+4
+00:00:08.094 --> 00:00:09.100
+<v Narrator>It doesn't.
+
+5
+00:00:09.150 --> 00:00:12.388
+<v Narrator>Your job is to find out why, and fix it.
+
+6
+00:00:13.038 --> 00:00:14.798
+<v Narrator>You already know how.
+
+7
+00:00:14.849 --> 00:00:19.525
+<v Narrator>Run it, read where and why, and
+check the line letter by letter.
+
+8
+00:00:20.275 --> 00:00:22.149
+<v Narrator>It's one small mistake.
+
+9
+00:00:22.199 --> 00:00:26.063
+<v Narrator>Fix it, press Run, and
+the drug name prints.
+
+10
+00:00:26.713 --> 00:00:27.822
+<v Narrator>Your turn.
+
+11
+00:00:27.872 --> 00:00:28.960
+<v Narrator>Find the bug.
+
