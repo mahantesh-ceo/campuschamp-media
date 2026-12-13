@@ -1,0 +1,143 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:03.422
+<v Narrator>Remember the interpreter
+from the last lesson?
+
+2
+00:00:03.472 --> 00:00:06.596
+<v Narrator>It reads your code and
+runs it, line by line.
+
+3
+00:00:07.246 --> 00:00:09.950
+<v Narrator>But a brand new laptop has no interpreter.
+
+4
+00:00:10.000 --> 00:00:13.295
+<v Narrator>Type a line of Python, and
+nothing understands it.
+
+5
+00:00:13.945 --> 00:00:17.900
+<v Narrator>Installing Python means putting
+the interpreter on your computer.
+
+6
+00:00:17.950 --> 00:00:20.769
+<v Narrator>It is free, and it takes a few minutes.
+
+7
+00:00:21.419 --> 00:00:24.703
+<v Narrator>Open your browser and
+go to python dot org.
+
+8
+00:00:24.753 --> 00:00:27.821
+<v Narrator>Under Downloads, choose
+the Windows installer.
+
+9
+00:00:28.471 --> 00:00:30.328
+<v Narrator>Open the file you downloaded.
+
+10
+00:00:30.378 --> 00:00:34.472
+<v Narrator>Before you click anything, look
+at the bottom of the first screen.
+
+11
+00:00:35.122 --> 00:00:40.515
+<v Narrator>There is a small box that says,
+Add python dot exe to PATH.
+
+12
+00:00:40.565 --> 00:00:42.280
+<v Narrator>Put a tick in that box.
+
+13
+00:00:43.231 --> 00:00:47.570
+<v Narrator>PATH is the list of places Windows
+looks in when you type a command.
+
+14
+00:00:47.620 --> 00:00:50.989
+<v Narrator>Ticking the box puts Python on that list.
+
+15
+00:00:51.639 --> 00:00:56.053
+<v Narrator>Skip it, and Windows will say
+that python is not recognized.
+
+16
+00:00:56.103 --> 00:00:58.846
+<v Narrator>That little box saves a lot of trouble.
+
+17
+00:00:59.496 --> 00:01:02.907
+<v Narrator>Now click Install Now, and
+wait for the bar to fill.
+
+18
+00:01:03.558 --> 00:01:05.322
+<v Narrator>Let us check that it worked.
+
+19
+00:01:05.372 --> 00:01:11.446
+<v Narrator>Open Command Prompt, type python, space,
+dash dash version, and press Enter.
+
+20
+00:01:12.096 --> 00:01:14.650
+<v Narrator>Python answers with its version number.
+
+21
+00:01:14.700 --> 00:01:17.333
+<v Narrator>If you see it, Python is ready.
+
+22
+00:01:18.283 --> 00:01:22.661
+<v Narrator>On a Mac, use the macOS
+installer from the same page.
+
+23
+00:01:22.711 --> 00:01:27.436
+<v Narrator>Then, in Terminal, type python
+three, dash dash version.
+
+24
+00:01:28.086 --> 00:01:34.097
+<v Narrator>python dot org may also offer a newer
+tool, the Python install manager.
+
+25
+00:01:34.147 --> 00:01:38.611
+<v Narrator>It sets up the python command for
+you, so there is no box to tick.
+
+26
+00:01:39.261 --> 00:01:42.021
+<v Narrator>For the exam, remember two things.
+
+27
+00:01:42.071 --> 00:01:47.886
+<v Narrator>Tick Add python dot exe to PATH, and
+check with python dash dash version.
+
+28
+00:01:48.536 --> 00:01:50.661
+<v Narrator>The interpreter is in place.
+
+29
+00:01:50.711 --> 00:01:53.216
+<v Narrator>But where do you actually write your code?
+
+30
+00:01:53.266 --> 00:01:55.931
+<v Narrator>In Notepad, or somewhere smarter?
+
+31
+00:01:55.981 --> 00:01:57.185
+<v Narrator>That is next.
+

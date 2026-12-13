@@ -1,0 +1,150 @@
+[
+ {
+  "bite": "c1",
+  "episode": 1,
+  "title": "Installing Python",
+  "idea": "Installing Python means putting the interpreter on your computer: download it from python.org, tick Add python.exe to PATH, install, and check with python --version.",
+  "check": "MCQ: \"While installing Python on Windows, which option prevents the error \"'python' is not recognized\"?\"",
+  "covers": "learn 1 (install and check); explanation 1; mistakes 1 (PATH) and the Mac command; glossary PATH, Installer; exam short Q on installing Python.",
+  "setting": "The same small planet in a deep indigo sky; a laptop on the ground. Narrator only.",
+  "words": 275,
+  "seconds": 154,
+  "beats": [
+   {
+    "id": "c1-01",
+    "speaker": "host",
+    "say": "Remember the interpreter from the last lesson? It reads your code and runs it, line by line.",
+    "screen": "Indigo sky, small planet. A 'Lesson 1.1 · Episode 4' pill. A short code panel; the amber bar steps down its lines and output appears. INTERPRETER card.",
+    "part": "Episode 1",
+    "start": 0.0,
+    "seconds": 9.5
+   },
+   {
+    "id": "c1-02",
+    "speaker": "host",
+    "say": "But a brand new laptop has no interpreter. Type a line of Python, and nothing understands it.",
+    "screen": "A fresh laptop lands on the planet. A print line flies in and bounces off the screen; a grey 'no interpreter' slot inside the laptop stays empty.",
+    "part": "Episode 1",
+    "start": 9.5,
+    "seconds": 9.5
+   },
+   {
+    "id": "c1-03",
+    "speaker": "host",
+    "say": "Installing Python means putting the interpreter on your computer. It is free, and it takes a few minutes.",
+    "screen": "The interpreter box (amber bar on it) drops into the laptop's empty slot and clicks in. Pills: Free · A few minutes.",
+    "part": "Episode 1",
+    "start": 19.0,
+    "seconds": 10.0
+   },
+   {
+    "id": "c1-04",
+    "speaker": "host",
+    "say": "Open your browser and go to python dot org. Under Downloads, choose the Windows installer.",
+    "screen": "A browser window: python.org, the Downloads menu, a highlighted 'Windows installer (64-bit)' button; a file drops into the downloads tray.",
+    "part": "Episode 1",
+    "start": 29.0,
+    "seconds": 8.5
+   },
+   {
+    "id": "c1-05",
+    "speaker": "host",
+    "say": "Open the file you downloaded. Before you click anything, look at the bottom of the first screen.",
+    "screen": "The installer window opens: 'Install Python', Install Now, Customize installation; the camera eases down to the two checkboxes at the bottom.",
+    "part": "Episode 1",
+    "start": 37.5,
+    "seconds": 9.5
+   },
+   {
+    "id": "c1-06",
+    "speaker": "host",
+    "say": "There is a small box that says, Add python dot exe to PATH. Put a tick in that box.",
+    "screen": "The 'Add python.exe to PATH' box glows amber, then gets a tick.",
+    "part": "Episode 1",
+    "start": 47.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c1-07",
+    "speaker": "host",
+    "say": "PATH is the list of places Windows looks in when you type a command. Ticking the box puts Python on that list.",
+    "screen": "A PATH card: a list of folders. A Python folder slides into the list and gets a mint tick. 'New word: PATH'.",
+    "part": "Episode 1",
+    "start": 57.5,
+    "seconds": 12.0
+   },
+   {
+    "id": "c1-08",
+    "speaker": "host",
+    "say": "Skip it, and Windows will say that python is not recognized. That little box saves a lot of trouble.",
+    "screen": "Red terminal line: 'python' is not recognized as an internal or external command, operable program or batch file. Then back to the ticked box with a mint glow.",
+    "part": "Episode 1",
+    "start": 69.5,
+    "seconds": 10.5
+   },
+   {
+    "id": "c1-09",
+    "speaker": "host",
+    "say": "Now click Install Now, and wait for the bar to fill.",
+    "screen": "Install Now is pressed; a progress bar fills; Setup was successful with a mint tick.",
+    "part": "Episode 1",
+    "start": 80.0,
+    "seconds": 6.5
+   },
+   {
+    "id": "c1-10",
+    "speaker": "host",
+    "say": "Let us check that it worked. Open Command Prompt, type python, space, dash dash version, and press Enter.",
+    "screen": "A Command Prompt window. 'python --version' types itself, key by key; Enter pulses.",
+    "part": "Episode 1",
+    "start": 86.5,
+    "seconds": 10.0
+   },
+   {
+    "id": "c1-11",
+    "speaker": "host",
+    "say": "Python answers with its version number. If you see it, Python is ready.",
+    "screen": "The reply 'Python 3.15.3' appears under the command; the version is boxed in mint; a big tick.",
+    "part": "Episode 1",
+    "start": 96.5,
+    "seconds": 7.5
+   },
+   {
+    "id": "c1-12",
+    "speaker": "host",
+    "say": "On a Mac, use the macOS installer from the same page. Then, in Terminal, type python three, dash dash version.",
+    "screen": "A Mac Terminal window: 'python3 --version' and the reply. A small 'On a Mac' pill.",
+    "part": "Episode 1",
+    "start": 104.0,
+    "seconds": 11.0
+   },
+   {
+    "id": "c1-13",
+    "speaker": "host",
+    "say": "python dot org may also offer a newer tool, the Python install manager. It sets up the python command for you, so there is no box to tick.",
+    "screen": "A small side card: 'Python install manager' with 'python', 'py' command chips; no checkbox, a mint tick.",
+    "part": "Episode 1",
+    "start": 115.0,
+    "seconds": 15.0
+   },
+   {
+    "id": "c1-14",
+    "speaker": "host",
+    "say": "For the exam, remember two things. Tick Add python dot exe to PATH, and check with python dash dash version.",
+    "screen": "EXAM NOTE sticky: '1. Tick Add python.exe to PATH  2. Check: python --version'.",
+    "part": "Episode 1",
+    "start": 130.0,
+    "seconds": 11.0
+   },
+   {
+    "id": "c1-15",
+    "speaker": "host",
+    "say": "The interpreter is in place. But where do you actually write your code? In Notepad, or somewhere smarter? That is next.",
+    "screen": "The laptop with the interpreter glowing inside. Two cards rise: Notepad (plain) and IDE (colourful), with an amber question mark between them. Fade out.",
+    "part": "Episode 1",
+    "start": 141.0,
+    "seconds": 12.9
+   }
+  ]
+ }
+]

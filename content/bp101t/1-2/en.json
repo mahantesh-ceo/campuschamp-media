@@ -637,6 +637,13 @@
       "id": "c1",
       "title": "What does \"installing Python\" mean?",
       "md": "In Lesson 1.1 you learned that the **interpreter** reads and runs your code. Installing Python simply means putting this interpreter on your computer.\n\n**Steps (Windows):**\n1. Go to **python.org → Downloads** and download the latest Python 3 installer.\n2. Open the installer and **tick \"Add python.exe to PATH\"** at the bottom of the first screen. This one checkbox saves a lot of trouble.\n3. Click **Install Now** and wait for it to finish.\n4. Open **Command Prompt** and type `python --version`. If you see something like `Python 3.12.4`, Python is ready.\n\nOn a Mac, use the installer from python.org and check with `python3 --version` in Terminal.\n\n> **Tip.** Always install **Python 3**. Old tutorials use Python 2, which is no longer supported.",
+      "film": {
+        "mp4": "media/bp101t/1-2/en/series-c1.mp4",
+        "poster": "media/bp101t/1-2/en/series-c1.jpg",
+        "captions": "media/bp101t/1-2/en/series-c1.vtt",
+        "seconds": 120,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "While installing Python on Windows, which option prevents the error \"'python' is not recognized\"?",
