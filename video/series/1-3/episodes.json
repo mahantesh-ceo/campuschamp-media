@@ -336,5 +336,140 @@
     "seconds": 15.4
    }
   ]
+ },
+ {
+  "bite": "c3",
+  "episode": 3,
+  "title": "The four basic data types",
+  "idea": "Every value has a data type: int for whole numbers, float for numbers with a decimal point, str for text in quotes, and bool for True or False (capital letter, no quotes).",
+  "check": "MCQ: \"What is the data type of 52.5?\"",
+  "covers": "learn 3 (the four basic data types); explanation 3; mistake 4 (true in small letters); glossary Data type, Integer, Float, Boolean; exam short Q (four data types with an example of each).",
+  "setting": "The same small planet; the four boxes from the end of Episode 2 on the Campus Pharmacy shelf, each with a question-mark tag. Narrator only.",
+  "words": 243,
+  "seconds": 135,
+  "beats": [
+   {
+    "id": "c3-01",
+    "speaker": "host",
+    "say": "Episode 2 ended on a shelf of boxes, each with a question mark. Each one holds a different kind of value.",
+    "screen": "An 'Episode 2' pill. Four boxes: 30, 52.5, \"Amoxicillin\" and True, each with a question-mark tag.",
+    "part": "Episode 3",
+    "start": 0.0,
+    "seconds": 11.5
+   },
+   {
+    "id": "c3-02",
+    "speaker": "host",
+    "say": "The kind of value is called its data type. Python has four basic ones.",
+    "screen": "'New word: data type'. A type board with four empty slots rises on the right.",
+    "part": "Episode 3",
+    "start": 11.5,
+    "seconds": 8.0
+   },
+   {
+    "id": "c3-03",
+    "speaker": "host",
+    "say": "First, whole numbers, like tablets equals thirty. A whole number is an integer, and Python calls it int.",
+    "screen": "Code panel: 'tablets = 30'. The 30 drops into a box labelled tablets. The box gets a pink tag 'int'. Slot 1 fills: int, whole numbers.",
+    "code": "tablets = 30",
+    "highlight": 1,
+    "part": "Episode 3",
+    "start": 19.5,
+    "seconds": 10.0
+   },
+   {
+    "id": "c3-04",
+    "speaker": "host",
+    "say": "Integers have no decimal point. Tablets, strips and patients are counted with integers.",
+    "screen": "Strips and tablet counts tick past: 10, 30, 120, each with an int tag.",
+    "part": "Episode 3",
+    "start": 29.5,
+    "seconds": 7.5
+   },
+   {
+    "id": "c3-05",
+    "speaker": "host",
+    "say": "Next, numbers with a decimal point, like weight k g equals fifty two point five. Python calls these floats.",
+    "screen": "Code panel: 'weight_kg = 52.5'; the decimal point glows. The 52.5 drops into its box with an orange tag 'float'. Slot 2 fills.",
+    "code": "weight_kg = 52.5",
+    "highlight": 1,
+    "part": "Episode 3",
+    "start": 37.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c3-06",
+    "speaker": "host",
+    "say": "Third, text, like drug equals Amoxicillin. Text inside quotes is a string, and Python calls it s t r.",
+    "screen": "Code panel: 'drug = \"Amoxicillin\"'; both quotes glow. The text drops into its box with a cyan tag 'str'. Slot 3 fills.",
+    "code": "drug = \"Amoxicillin\"",
+    "highlight": 1,
+    "part": "Episode 3",
+    "start": 47.5,
+    "seconds": 10.5
+   },
+   {
+    "id": "c3-07",
+    "speaker": "host",
+    "say": "The quotes show Python where the text starts and where it ends.",
+    "screen": "Two amber brackets mark the opening and closing quotes around Amoxicillin.",
+    "part": "Episode 3",
+    "start": 58.0,
+    "seconds": 7.0
+   },
+   {
+    "id": "c3-08",
+    "speaker": "host",
+    "say": "Last, a value that is only True or False, like in stock equals True. This is a boolean, and Python calls it bool.",
+    "screen": "Code panel: 'in_stock = True'. True drops into its box with a mint tag 'bool'. A True / False switch flips. Slot 4 fills.",
+    "code": "in_stock = True",
+    "highlight": 1,
+    "part": "Episode 3",
+    "start": 65.0,
+    "seconds": 12.5
+   },
+   {
+    "id": "c3-09",
+    "speaker": "host",
+    "say": "True has a capital T and no quotes. Write true in small letters, and Python says the name is not defined, just like Weight in Episode 2.",
+    "screen": "Code panel: 'in_stock = true' in red. The real NameError types below, ending: Did you mean: 'True'? The small t glows.",
+    "code": "in_stock = true",
+    "highlight": 1,
+    "output": "Traceback (most recent call last):\n  File \"program.py\", line 1, in <module>\n    in_stock = true\n               ^^^^\nNameError: name 'true' is not defined. Did you mean: 'True'?",
+    "part": "Episode 3",
+    "start": 77.5,
+    "seconds": 14.5
+   },
+   {
+    "id": "c3-10",
+    "speaker": "host",
+    "say": "Now put all four in a single program, and print them. Notice that print shows the text without its quotes.",
+    "screen": "Code panel with five lines; the amber bar runs down them. Output: '30 52.5 Amoxicillin True'; Amoxicillin glows.",
+    "code": "tablets = 30\nweight_kg = 52.5\ndrug = \"Amoxicillin\"\nin_stock = True\nprint(tablets, weight_kg, drug, in_stock)",
+    "highlight": 5,
+    "output": "30 52.5 Amoxicillin True",
+    "part": "Episode 3",
+    "start": 92.0,
+    "seconds": 11.0
+   },
+   {
+    "id": "c3-11",
+    "speaker": "host",
+    "say": "For the exam, list the four basic data types, each with an example. Integer, like thirty tablets. Float, like a weight of fifty two point five. String, like a drug name in quotes. Boolean, True or False.",
+    "screen": "EXAM NOTE sticky: int, float, str, bool, each with its pharmacy example.",
+    "part": "Episode 3",
+    "start": 103.0,
+    "seconds": 19.5
+   },
+   {
+    "id": "c3-12",
+    "speaker": "host",
+    "say": "But how can you check a type for yourself? Python has a tool that tells you, and it is next.",
+    "screen": "The four boxes with their tags; a magnifying glass hovers over a box with no tag. Fade out.",
+    "part": "Episode 3",
+    "start": 122.5,
+    "seconds": 12.4
+   }
+  ]
  }
 ]

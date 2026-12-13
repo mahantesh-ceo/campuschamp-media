@@ -7,7 +7,7 @@
 ORDER = ['c1', 'c2', 'c3', 'c4', 'c5', 'w1', 'e1', 'p1', 'p2', 'p3', 'p4', 'r2']
 
 # One quantity said in words counts as one number.
-SINGLE_QUANTITIES = {('six', 'hundred', 'fifty')}
+SINGLE_QUANTITIES = {('six', 'hundred', 'fifty'), ('fifty', 'two', 'five')}  # 'fifty two point five' is one weight
 
 # The practice targets, filled in as their episodes are written; each must equal its bite in en.json.
 PRACTICE = {}
@@ -198,5 +198,72 @@ EPISODES.append(dict(
         dict(part='Episode 2', who='host',
              say='So far, our boxes held whole numbers. But a box can also hold text, a decimal, or True. Those are data types, and they are next.',
              screen="Four boxes on the shelf: 30, 52.5, \"Amoxicillin\" and True, each with a question-mark tag under it. Fade out.",
+             hold=4, pause=2.0),
+    ]))
+
+# ---------------------------------------------------------------- c3
+# One box per type; the shape of the value decides the type. The real NameError for true in small letters.
+CODE_C3_INT = 'tablets = 30'
+CODE_C3_FLOAT = 'weight_kg = 52.5'
+CODE_C3_STR = 'drug = "Amoxicillin"'
+CODE_C3_BOOL = 'in_stock = True'
+CODE_C3_BOOL_ERR = 'in_stock = true'
+CODE_C3_ALL = (
+    'tablets = 30\n'
+    'weight_kg = 52.5\n'
+    'drug = "Amoxicillin"\n'
+    'in_stock = True\n'
+    'print(tablets, weight_kg, drug, in_stock)'
+)
+EPISODES.append(dict(
+    bite='c3', title='The four basic data types',
+    idea='Every value has a data type: int for whole numbers, float for numbers with a decimal point, str for text in quotes, and bool for True or False (capital letter, no quotes).',
+    check='MCQ: "What is the data type of 52.5?"',
+    covers='learn 3 (the four basic data types); explanation 3; mistake 4 (true in small letters); glossary Data type, Integer, Float, Boolean; exam short Q (four data types with an example of each).',
+    setting='The same small planet; the four boxes from the end of Episode 2 on the Campus Pharmacy shelf, each with a question-mark tag. Narrator only.',
+    beats=[
+        dict(part='Episode 3', who='host',
+             say='Episode 2 ended on a shelf of boxes, each with a question mark. Each one holds a different kind of value.',
+             screen="An 'Episode 2' pill. Four boxes: 30, 52.5, \"Amoxicillin\" and True, each with a question-mark tag."),
+        dict(part='Episode 3', who='host',
+             say='The kind of value is called its data type. Python has four basic ones.',
+             screen="'New word: data type'. A type board with four empty slots rises on the right."),
+        dict(part='Episode 3', who='host',
+             say='First, whole numbers, like tablets equals thirty. A whole number is an integer, and Python calls it int.',
+             screen="Code panel: 'tablets = 30'. The 30 drops into a box labelled tablets. The box gets a pink tag 'int'. Slot 1 fills: int, whole numbers.",
+             code=CODE_C3_INT, hl=1),
+        dict(part='Episode 3', who='host',
+             say='Integers have no decimal point. Tablets, strips and patients are counted with integers.',
+             screen="Strips and tablet counts tick past: 10, 30, 120, each with an int tag."),
+        dict(part='Episode 3', who='host',
+             say='Next, numbers with a decimal point, like weight k g equals fifty two point five. Python calls these floats.',
+             screen="Code panel: 'weight_kg = 52.5'; the decimal point glows. The 52.5 drops into its box with an orange tag 'float'. Slot 2 fills.",
+             code=CODE_C3_FLOAT, hl=1),
+        dict(part='Episode 3', who='host',
+             say='Third, text, like drug equals Amoxicillin. Text inside quotes is a string, and Python calls it s t r.',
+             screen="Code panel: 'drug = \"Amoxicillin\"'; both quotes glow. The text drops into its box with a cyan tag 'str'. Slot 3 fills.",
+             code=CODE_C3_STR, hl=1),
+        dict(part='Episode 3', who='host',
+             say='The quotes show Python where the text starts and where it ends.',
+             screen="Two amber brackets mark the opening and closing quotes around Amoxicillin."),
+        dict(part='Episode 3', who='host',
+             say='Last, a value that is only True or False, like in stock equals True. This is a boolean, and Python calls it bool.',
+             screen="Code panel: 'in_stock = True'. True drops into its box with a mint tag 'bool'. A True / False switch flips. Slot 4 fills.",
+             code=CODE_C3_BOOL, hl=1),
+        dict(part='Episode 3', who='host',
+             say='True has a capital T and no quotes. Write true in small letters, and Python says the name is not defined, just like Weight in Episode 2.',
+             screen="Code panel: 'in_stock = true' in red. The real NameError types below, ending: Did you mean: 'True'? The small t glows.",
+             code=CODE_C3_BOOL_ERR, hl=1,
+             out=['Traceback (most recent call last):', '  File "program.py", line 1, in <module>', '    in_stock = true', '               ^^^^', "NameError: name 'true' is not defined. Did you mean: 'True'?"]),
+        dict(part='Episode 3', who='host',
+             say='Now put all four in a single program, and print them. Notice that print shows the text without its quotes.',
+             screen="Code panel with five lines; the amber bar runs down them. Output: '30 52.5 Amoxicillin True'; Amoxicillin glows.",
+             code=CODE_C3_ALL, hl=5, out=['30 52.5 Amoxicillin True']),
+        dict(part='Episode 3', who='host',
+             say='For the exam, list the four basic data types, each with an example. Integer, like thirty tablets. Float, like a weight of fifty two point five. String, like a drug name in quotes. Boolean, True or False.',
+             screen="EXAM NOTE sticky: int, float, str, bool, each with its pharmacy example."),
+        dict(part='Episode 3', who='host',
+             say='But how can you check a type for yourself? Python has a tool that tells you, and it is next.',
+             screen="The four boxes with their tags; a magnifying glass hovers over a box with no tag. Fade out.",
              hold=4, pause=2.0),
     ]))

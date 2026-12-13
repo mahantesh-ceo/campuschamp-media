@@ -834,6 +834,13 @@
       "id": "c3",
       "title": "The four basic data types",
       "md": "Every value has a **data type**, which tells Python what kind of value it is.\n\n| Data type | Python name | What it holds | Pharmacy example |\n|---|---|---|---|\n| **Integer** | `int` | Whole numbers | `tablets = 30` |\n| **Float** | `float` | Numbers with a decimal point | `weight_kg = 52.5` |\n| **String** | `str` | Text, inside quotes | `drug = \"Amoxicillin\"` |\n| **Boolean** | `bool` | Only `True` or `False` | `in_stock = True` |\n\nNotice: `True` and `False` start with a **capital letter**, and have **no quotes**.\n\n> **Data type.** The kind of value something is: a whole number (int), a decimal number (float), text (str) or True/False (bool).",
+      "film": {
+        "mp4": "media/bp101t/1-3/en/series-c3.mp4",
+        "poster": "media/bp101t/1-3/en/series-c3.jpg",
+        "captions": "media/bp101t/1-3/en/series-c3.vtt",
+        "seconds": 113,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "What is the data type of 52.5?",
