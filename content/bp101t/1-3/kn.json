@@ -351,6 +351,9 @@
       "meaning": "ದಶಮಾಂಶ ಇರುವ ಸಂಖ್ಯೆ, ಉದಾ: 52.5 kg ತೂಕ."
     },
     {
+      "meaning": "Quotes ಒಳಗೆ ಇರುವ text, ಉದಾ: \"Amoxicillin\". Python ಇದನ್ನು str ಅಂತ ಕರೆಯುತ್ತೆ."
+    },
+    {
       "meaning": "True ಅಥವಾ False ಮಾತ್ರ ಆಗಿರುವ value, ಉದಾ: ಔಷಧಿ stock ನಲ್ಲಿ ಇದೆಯಾ ಇಲ್ವಾ."
     },
     {

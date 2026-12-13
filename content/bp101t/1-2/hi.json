@@ -330,6 +330,18 @@
       "meaning": "Integrated Development Environment: एक app जिसमें code लिखना, चलाना और ठीक करना सब होता है।"
     },
     {
+      "meaning": "एक IDE जिसमें code छोटे cells में चलता है और हर result या graph ठीक नीचे दिखता है। Data analysis के लिए अच्छा; Anaconda के साथ आता है।"
+    },
+    {
+      "meaning": "JetBrains का पूरा Python IDE, बड़े projects के लिए। Community edition free है।"
+    },
+    {
+      "meaning": "Microsoft का free, हल्का editor। Python extension जोड़ने पर यह Python IDE की तरह काम करता है।"
+    },
+    {
+      "meaning": "Google का free online notebook, जो browser में Python चलाता है, कुछ भी install किए बिना।"
+    },
+    {
       "meaning": "एक window जिसमें click करने के बजाय computer को निर्देश type करते हैं। Windows में Command Prompt, Mac में Terminal।"
     },
     {
@@ -364,6 +376,9 @@
     },
     {
       "meaning": "Libraries install करने का Python का tool, जो terminal से चलता है। इसे Lesson 1.7 में use करेंगे।"
+    },
+    {
+      "meaning": "Python का error जब import की गई library नहीं मिलती: नाम की spelling गलत है, या library अभी install नहीं है।"
     }
   ]
 }

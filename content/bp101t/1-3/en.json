@@ -756,6 +756,10 @@
       "meaning": "A number with a decimal point, like a weight of 52.5 kg."
     },
     {
+      "term": "String (str)",
+      "meaning": "Text inside quotes, like \"Amoxicillin\". Python calls it str."
+    },
+    {
       "term": "Boolean (bool)",
       "meaning": "A value that is only True or False, like whether a medicine is in stock."
     },

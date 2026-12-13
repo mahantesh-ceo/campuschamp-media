@@ -351,6 +351,9 @@
       "meaning": "दशमलव वाली संख्या, जैसे 52.5 kg वज़न।"
     },
     {
+      "meaning": "Quotes के अंदर लिखा text, जैसे \"Amoxicillin\"। Python इसे str कहता है।"
+    },
+    {
       "meaning": "ऐसी value जो सिर्फ True या False हो, जैसे दवा stock में है या नहीं।"
     },
     {

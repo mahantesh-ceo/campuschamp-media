@@ -330,6 +330,18 @@
       "meaning": "Integrated Development Environment: code ಬರೆಯೋದು, run ಮಾಡೋದು, ಸರಿ ಮಾಡೋದು ಎಲ್ಲಾ ಒಂದೇ app ನಲ್ಲಿ."
     },
     {
+      "meaning": "Code ಸಣ್ಣ cells ನಲ್ಲಿ run ಆಗುವ IDE, ಪ್ರತಿ result ಅಥವಾ graph ಅದರ ಕೆಳಗೇ ಕಾಣಿಸುತ್ತೆ. Data analysis ಗೆ ಒಳ್ಳೆಯದು; Anaconda ಜೊತೆ ಬರುತ್ತೆ."
+    },
+    {
+      "meaning": "JetBrains ನ ಪೂರ್ಣ Python IDE, ದೊಡ್ಡ projects ಗಾಗಿ. Community edition free."
+    },
+    {
+      "meaning": "Microsoft ನ free, ಹಗುರ editor. Python extension ಸೇರಿಸಿದರೆ ಇದು Python IDE ತರಹ ಕೆಲಸ ಮಾಡುತ್ತೆ."
+    },
+    {
+      "meaning": "Google ನ free online notebook, ಏನನ್ನೂ install ಮಾಡದೆ browser ನಲ್ಲೇ Python run ಮಾಡುತ್ತೆ."
+    },
+    {
       "meaning": "Click ಮಾಡುವ ಬದಲು computer ಗೆ ಸೂಚನೆಗಳನ್ನು type ಮಾಡುವ window. Windows ನಲ್ಲಿ Command Prompt, Mac ನಲ್ಲಿ Terminal."
     },
     {
@@ -364,6 +376,9 @@
     },
     {
       "meaning": "Libraries install ಮಾಡುವ Python ನ tool, terminal ಇಂದ use ಮಾಡ್ತಾರೆ. ಇದನ್ನು Lesson 1.7 ನಲ್ಲಿ use ಮಾಡ್ತೀರಿ."
+    },
+    {
+      "meaning": "Import ಮಾಡಲು ಕೇಳಿದ library Python ಗೆ ಸಿಗದಿದ್ದಾಗ ಬರುವ error: ಹೆಸರಿನ spelling ತಪ್ಪು, ಅಥವಾ library ಇನ್ನೂ install ಆಗಿಲ್ಲ."
     }
   ]
 }

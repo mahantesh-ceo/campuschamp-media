@@ -584,6 +584,22 @@
       "meaning": "Integrated Development Environment: one app where you write, run and fix code."
     },
     {
+      "term": "Jupyter Notebook",
+      "meaning": "An IDE where code runs in small cells, and each result or graph shows just below. Good for data analysis; it comes with Anaconda."
+    },
+    {
+      "term": "PyCharm",
+      "meaning": "A full-featured Python IDE by JetBrains, made for larger projects. The Community edition is free."
+    },
+    {
+      "term": "VS Code",
+      "meaning": "A free, lightweight editor by Microsoft. Add the Python extension and it works as a Python IDE."
+    },
+    {
+      "term": "Google Colab",
+      "meaning": "A free online notebook from Google that runs Python in your browser, with nothing to install."
+    },
+    {
       "term": "Command Prompt / Terminal",
       "meaning": "A window where you type instructions to the computer instead of clicking. Windows calls it Command Prompt; Mac calls it Terminal."
     },
@@ -630,6 +646,10 @@
     {
       "term": "pip",
       "meaning": "Python's tool for installing libraries, used from the terminal. You'll use it in Lesson 1.7."
+    },
+    {
+      "term": "ModuleNotFoundError",
+      "meaning": "An error that means Python couldn't find the library you asked to import: the name is misspelt, or the library isn't installed yet."
     }
   ],
   "bites": [
