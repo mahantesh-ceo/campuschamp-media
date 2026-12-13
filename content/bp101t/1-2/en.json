@@ -723,6 +723,13 @@
       "id": "c4",
       "title": "Advantages of IDEs over text editors",
       "md": "| Feature | Text editor | IDE |\n|---|---|---|\n| **Syntax highlighting** (code in colours) | ❌ | ✅ |\n| **Auto-completion** (suggests words as you type) | ❌ | ✅ |\n| **Error hints** while you type | ❌ | ✅ |\n| **Run with one click** and see output | ❌ | ✅ |\n| **Debugger** (run line by line to find bugs) | ❌ | ✅ |\n| **Project and file management** | ❌ | ✅ |\n| **Install libraries** and extensions easily | ❌ | ✅ |\n\nIn short, an IDE helps you **write faster, make fewer mistakes and find bugs sooner**.",
+      "film": {
+        "mp4": "media/bp101t/1-2/en/series-c4.mp4",
+        "poster": "media/bp101t/1-2/en/series-c4.jpg",
+        "captions": "media/bp101t/1-2/en/series-c4.vtt",
+        "seconds": 124,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "Which of these is NOT an advantage of an IDE over a text editor?",

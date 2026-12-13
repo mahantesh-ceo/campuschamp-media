@@ -448,5 +448,155 @@
     "seconds": 10.4
    }
   ]
+ },
+ {
+  "bite": "c4",
+  "episode": 4,
+  "title": "Advantages of IDEs",
+  "idea": "An IDE helps you write faster, make fewer mistakes and find bugs sooner: syntax highlighting, auto-completion, error hints, one-click run, a debugger, project files and easy installs. It still needs Python installed.",
+  "check": "MCQ: \"Which of these is NOT an advantage of an IDE over a text editor?\"",
+  "covers": "learn 2 (why use an IDE); explanation 4 (advantages table); exam short Q \"List the advantages of an IDE over a text editor\".",
+  "setting": "The same small planet in a deep indigo sky; the IDE window from Episode 2 with the three label lines. Narrator only.",
+  "words": 273,
+  "seconds": 153,
+  "beats": [
+   {
+    "id": "c4-01",
+    "speaker": "host",
+    "say": "In Episode 2, you saw an IDE run code and catch a missing bracket. Today, let us list everything an IDE does for you.",
+    "screen": "The IDE window from Episode 2 with its red wavy line, then an empty checklist card slides in beside it.",
+    "part": "Episode 4",
+    "start": 0.0,
+    "seconds": 13.0
+   },
+   {
+    "id": "c4-02",
+    "speaker": "host",
+    "say": "Here is our program, the label lines you already know. Watch each feature light up in turn.",
+    "screen": "The IDE code panel with the three label lines, all plain and grey. Five empty slots on the checklist.",
+    "part": "Episode 4",
+    "start": 13.0,
+    "seconds": 9.5
+   },
+   {
+    "id": "c4-03",
+    "speaker": "host",
+    "say": "First, syntax highlighting. Python words appear in colours, so your code is easy to read.",
+    "screen": "Colours wash over the code: print cyan, text in quotes orange, numbers pink. Checklist slot 1: Syntax highlighting.",
+    "part": "Episode 4",
+    "start": 22.5,
+    "seconds": 8.5
+   },
+   {
+    "id": "c4-04",
+    "speaker": "host",
+    "say": "Second, auto-completion. Type the first letters of print, and the IDE suggests the whole word. Press Enter to accept it.",
+    "screen": "A new line: 'pri' typed, a small suggestion box drops down with 'print' highlighted; Enter fills it in. Slot 2: Auto-completion.",
+    "part": "Episode 4",
+    "start": 31.0,
+    "seconds": 11.5
+   },
+   {
+    "id": "c4-05",
+    "speaker": "host",
+    "say": "Third, error hints while you type. Leave out a quote mark, and a red wavy line appears right away.",
+    "screen": "A closing quote mark vanishes from line 1; a red wavy line and a hint appear at once. Slot 3: Error hints.",
+    "part": "Episode 4",
+    "start": 42.5,
+    "seconds": 10.5
+   },
+   {
+    "id": "c4-06",
+    "speaker": "host",
+    "say": "Fourth, run with one click. Press Run, and the output appears right below.",
+    "screen": "The quote mark comes back; Run is pressed; the output panel fills line by line. Slot 4: One-click run.",
+    "code": "print(\"Drug: Paracetamol\")\nprint(\"Strength:\", 500, \"mg\")\nprint(\"Daily dose:\", 500 * 3, \"mg\")",
+    "output": "Drug: Paracetamol\nStrength: 500 mg\nDaily dose: 1500 mg",
+    "part": "Episode 4",
+    "start": 53.0,
+    "seconds": 7.5
+   },
+   {
+    "id": "c4-07",
+    "speaker": "host",
+    "say": "Fifth, the debugger. It runs your program line by line, so you can find bugs.",
+    "screen": "A small bug icon on the toolbar glows. Slot 5: Debugger.",
+    "part": "Episode 4",
+    "start": 60.5,
+    "seconds": 8.5
+   },
+   {
+    "id": "c4-08",
+    "speaker": "host",
+    "say": "Remember the amber bar from the last lesson? It marks the line Python is running right now.",
+    "screen": "The amber reading bar from lesson 1.1 appears on line 1.",
+    "part": "Episode 4",
+    "start": 69.0,
+    "seconds": 9.5
+   },
+   {
+    "id": "c4-09",
+    "speaker": "host",
+    "say": "With a debugger, you move that bar yourself, one step at a time, and stop wherever you like.",
+    "screen": "A Step button is pressed; the bar steps to line 2, then line 3; each step prints its output line. A red stop dot sits beside line 3.",
+    "part": "Episode 4",
+    "start": 78.5,
+    "seconds": 10.0
+   },
+   {
+    "id": "c4-10",
+    "speaker": "host",
+    "say": "There is more. An IDE keeps your project files together, and installs libraries and extensions easily.",
+    "screen": "A small file tree slides out on the left; a puzzle-piece extension drops in. Two more checklist rows.",
+    "part": "Episode 4",
+    "start": 88.5,
+    "seconds": 9.0
+   },
+   {
+    "id": "c4-11",
+    "speaker": "host",
+    "say": "In short, an IDE helps you write faster, make fewer mistakes, and find bugs sooner.",
+    "screen": "Three pills: Write faster, Fewer mistakes, Find bugs sooner.",
+    "part": "Episode 4",
+    "start": 97.5,
+    "seconds": 8.5
+   },
+   {
+    "id": "c4-12",
+    "speaker": "host",
+    "say": "But there is one thing an IDE cannot do. It cannot run code without Python installed. It uses the interpreter you installed in Episode 1.",
+    "screen": "The interpreter box from Episode 1 is pulled out of the laptop; the IDE's Run button goes grey with a red cross. The box goes back; Run turns green again.",
+    "part": "Episode 4",
+    "start": 106.0,
+    "seconds": 13.5
+   },
+   {
+    "id": "c4-13",
+    "speaker": "host",
+    "say": "For the exam, this table is a favourite. A text editor has none of these features. The IDE has them all.",
+    "screen": "EXAM table: Feature, Text editor, IDE. Seven rows; red crosses down the text editor column, green ticks down the IDE column.",
+    "part": "Episode 4",
+    "start": 119.5,
+    "seconds": 11.5
+   },
+   {
+    "id": "c4-14",
+    "speaker": "host",
+    "say": "If a question asks which is NOT an advantage, look for the thing an IDE cannot do, like running code without Python.",
+    "screen": "An amber sticky: 'NOT an advantage: running code without Python installed'.",
+    "part": "Episode 4",
+    "start": 131.0,
+    "seconds": 12.0
+   },
+   {
+    "id": "c4-15",
+    "speaker": "host",
+    "say": "But what if you have no laptop at all, only a phone? That is next.",
+    "screen": "The laptop fades; a phone rises on the planet with a question mark on its screen. Fade out.",
+    "part": "Episode 4",
+    "start": 143.0,
+    "seconds": 9.9
+   }
+  ]
  }
 ]
