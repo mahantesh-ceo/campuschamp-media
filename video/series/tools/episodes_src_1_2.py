@@ -17,6 +17,9 @@ def check_lesson(lesson, run):
         q = (bites.get(ep['bite'], {}).get('check') or {}).get('q')
         if q and q not in ep['check']:
             problems.append(f"{ep['bite']}: episode check does not quote the bite's question {q!r}")
+    p1 = (bites.get('p1', {}).get('check') or {})
+    if any(ep['bite'] == 'p1' for ep in EPISODES) and p1.get('expectedOutput') != P1_TARGET:
+        problems.append(f"p1: episode target {P1_TARGET!r} differs from the bite's expectedOutput {p1.get('expectedOutput')!r}")
     return problems
 
 
@@ -443,5 +446,55 @@ EPISODES.append(dict(
         dict(part='Episode 7', who='host',
              say='Next, it is your turn: your first task in an IDE.',
              screen="An IDE window with an empty line and a blinking cursor; the amber bar waits. Fade out.",
+             hold=4, pause=2.0),
+    ]))
+
+# ---------------------------------------------------------------- p1
+# Practice setup: the task and the expected output only. Never show the solution line.
+P1_TARGET = 'My IDE is ready!'
+P1_STARTER = '# Write your code below'
+EPISODES.append(dict(
+    bite='p1', title='Your first IDE message',
+    idea='Practice setup: in an IDE (or Champ Lab), make the screen show exactly My IDE is ready! Checked character by character. (No solution shown.)',
+    check='Write: a program that prints exactly "' + P1_TARGET + '"',
+    covers='first program in an IDE: new .py file, starter comment, Run, output panel; exact output; straight quotes; reading an error from its last line.',
+    setting='The same small planet in a deep indigo sky; the IDE panel and a task card. Narrator only.',
+    beats=[
+        dict(part='Episode 8', who='host',
+             say='In Episode 2, an IDE let you write, run, and check code in a single place. Now it is your turn to use one.',
+             screen="The IDE panel from Episode 2 with its Run button and output panel; an amber pill: Your turn."),
+        dict(part='Episode 8', who='host',
+             say='Here is your task. Make the screen show exactly this message: My IDE is ready, with an exclamation mark at the end.',
+             screen="A task card slides in: TASK · Make the screen show exactly: My IDE is ready!"),
+        dict(part='Episode 8', who='host',
+             say='Exactly as written. The capital M, the capital letters in IDE, and the exclamation mark all count.',
+             screen="As each is named, it glows amber on the task card: M, then I D E, then the exclamation mark."),
+        dict(part='Episode 8', who='host',
+             say='Your output gets checked character by character, just like a label at Campus Pharmacy.',
+             screen="A small tick appears under each character of the target, in turn; a Campus Pharmacy label beside it."),
+        dict(part='Episode 8', who='host',
+             say='First, open your IDE. With only a phone, open Champ Lab instead, as in Episode 5.',
+             screen="Two chips: IDE on a laptop, Champ Lab on a phone. The IDE panel opens."),
+        dict(part='Episode 8', who='host',
+             say='Make a new file whose name ends in dot py, so the IDE knows it is Python.',
+             screen="The file tab reads my_task.py; .py glows mint."),
+        dict(part='Episode 8', who='host',
+             say='You will see a starter comment that says, write your code below. Python skips it, just as in Episode 6.',
+             screen="Line 1 types itself: # Write your code below. A tag: Python skips comments."),
+        dict(part='Episode 8', who='host',
+             say='Write your code on the next line. Type the quotes yourself, so they stay straight.',
+             screen="The amber cursor blinks on line 2 (empty). A chip: straight quotes, ticked; curly quotes, crossed."),
+        dict(part='Episode 8', who='host',
+             say='Then press Run, and look at the output panel.',
+             screen="Run pulses; the output panel opens below with a question mark."),
+        dict(part='Episode 8', who='host',
+             say='If your output matches the task, letter for letter, you are done.',
+             screen="The task card beside the output panel; sixteen empty character boxes wait for a match. A pill: Match every character."),
+        dict(part='Episode 8', who='host',
+             say='If it turns red, read the last line of the message first, as in Episode 7.',
+             screen="The output panel border flashes red; grey placeholder rows; the last row glows. A chip: Last line first."),
+        dict(part='Episode 8', who='host',
+             say='Your turn. Write it, run it, and check every character.',
+             screen="The code tile: the starter comment, a blinking cursor on line 2, the task card and a PRACTICE badge. Hold.",
              hold=4, pause=2.0),
     ]))

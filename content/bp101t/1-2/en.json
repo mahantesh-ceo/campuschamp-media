@@ -839,6 +839,13 @@
       "id": "p1",
       "title": "Your first IDE message",
       "practice": true,
+      "film": {
+        "mp4": "media/bp101t/1-2/en/series-p1.mp4",
+        "poster": "media/bp101t/1-2/en/series-p1.jpg",
+        "captions": "media/bp101t/1-2/en/series-p1.vtt",
+        "seconds": 88,
+        "lang": "en"
+      },
       "check": {
         "type": "write",
         "prompt": "Write a program that prints exactly:",
