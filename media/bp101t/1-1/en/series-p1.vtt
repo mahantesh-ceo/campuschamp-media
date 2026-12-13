@@ -1,0 +1,85 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:05.101
+<v Narrator>Now it's your turn to write a
+program, from the very first line.
+
+2
+00:00:05.151 --> 00:00:07.978
+<v Narrator>Your task is to make the screen say this.
+
+3
+00:00:08.428 --> 00:00:10.031
+<v Narrator>Exactly as written.
+
+4
+00:00:10.082 --> 00:00:15.686
+<v Narrator>The comma, the capital I, and the
+exclamation mark at the end all count.
+
+5
+00:00:16.235 --> 00:00:17.424
+<v Narrator>Why so strict?
+
+6
+00:00:17.474 --> 00:00:20.645
+<v Narrator>A label with one wrong
+letter is a wrong label.
+
+7
+00:00:20.695 --> 00:00:24.551
+<v Narrator>Your output gets checked the
+same way, character by character.
+
+8
+00:00:25.102 --> 00:00:26.988
+<v Narrator>One warning before you start.
+
+9
+00:00:27.038 --> 00:00:29.552
+<v Narrator>Here's a line copied from a chat message.
+
+10
+00:00:29.602 --> 00:00:32.049
+<v Narrator>Press Run, and it turns red.
+
+11
+00:00:32.799 --> 00:00:34.194
+<v Narrator>Read the message.
+
+12
+00:00:34.245 --> 00:00:40.735
+<v Narrator>The little arrow points at the opening quote,
+and the last line says why: an invalid character.
+
+13
+00:00:41.385 --> 00:00:44.282
+<v Narrator>Chats and documents make curly quotes.
+
+14
+00:00:44.332 --> 00:00:48.928
+<v Narrator>Python only accepts straight ones,
+so type your quotes yourself.
+
+15
+00:00:49.478 --> 00:00:53.025
+<v Narrator>Straight quotes, press Run, and it works.
+
+16
+00:00:53.775 --> 00:00:56.303
+<v Narrator>You already know everything you need.
+
+17
+00:00:56.353 --> 00:00:59.726
+<v Narrator>And if it turns red, read where, and why.
+
+18
+00:01:00.277 --> 00:01:01.135
+<v Narrator>Your turn.
+
+19
+00:01:01.185 --> 00:01:04.406
+<v Narrator>Write it, run it, and
+check every character.
+

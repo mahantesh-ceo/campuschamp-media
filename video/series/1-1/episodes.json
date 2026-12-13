@@ -1151,59 +1151,97 @@
   "bite": "p1",
   "episode": 7,
   "title": "Say hello",
-  "idea": "Practice setup: Leela hands Meera her first writing task. (No solution shown.)",
+  "idea": "Practice setup: the first program the learner writes alone, a one-line hello, checked character by character; one warning first (curly quotes). (No solution shown.)",
   "check": "Write: a program that prints exactly \"Hello, I am a future pharmacist!\"",
-  "covers": "task t1; mistakes 2 (curly quotes).",
-  "setting": "Campus Pharmacy, right after Episode 6.",
-  "words": 72,
-  "seconds": 42,
+  "covers": "task t1; mistakes 2 (curly quotes); reading an error (where and why) from Episode 6.",
+  "setting": "The same small planet in a deep indigo sky. Narrator only.",
+  "words": 149,
+  "seconds": 85,
   "beats": [
    {
     "id": "p1-01",
-    "speaker": "narrator",
-    "say": "The pink slip says just one thing.",
-    "screen": "Close on the pink slip in Meera's hand, handwritten: TASK 1 · Make the screen show exactly:  Hello, I am a future pharmacist!",
-    "part": "Pickup",
+    "speaker": "host",
+    "say": "Now it's your turn to write a program, from the very first line. Your task is to make the screen say this.",
+    "screen": "Picks up from the end of Episode 6: the empty code tile and the amber pill Your turn. A task card slides in beside it: TASK 1 · Make the screen show exactly: Hello, I am a future pharmacist!",
+    "part": "Episode 7",
     "start": 0.0,
-    "seconds": 4.5
+    "seconds": 12.0
    },
    {
     "id": "p1-02",
-    "speaker": "leela",
-    "say": "Make the computer introduce you. Exactly as written. The comma, the capital I, the exclamation mark.",
-    "screen": "As each is named, it glows on the slip: the comma, the capital I, the exclamation mark.",
-    "part": "Task",
-    "start": 4.5,
-    "seconds": 9.0
+    "speaker": "host",
+    "say": "Exactly as written. The comma, the capital I, and the exclamation mark at the end all count.",
+    "screen": "As each is named, it glows amber on the task card: the comma, the capital I, the exclamation mark.",
+    "part": "Episode 7",
+    "start": 12.0,
+    "seconds": 9.5
    },
    {
     "id": "p1-03",
-    "speaker": "narrator",
-    "say": "Kabir has already tried. He copied a line from the class group chat, and got a red message. Python stopped again.",
-    "screen": "At the end of the counter, Kabir wordlessly turns his phone round to Meera: a screenshot of his code screen, with \"AGAIN??\" typed across the top in capitals; his one line (see code) and the red output (see output). Errors in practice setups: show the red strip, dim every line except the last, and enlarge the last line.",
-    "code": "print(“Good morning”)",
-    "output": "  File \"program.py\", line 1\n    print(“Good morning”)\n          ^\nSyntaxError: invalid character '“' (U+201C)",
-    "part": "Warning",
-    "start": 13.5,
-    "seconds": 11.5
+    "speaker": "host",
+    "say": "Why so strict? A label with one wrong letter is a wrong label. Your output gets checked the same way, character by character.",
+    "screen": "A Campus Pharmacy label reading Paracetmol 500 mg: the missing letter is circled. Then the target sentence, with a small tick appearing under each character in turn.",
+    "part": "Episode 7",
+    "start": 21.5,
+    "seconds": 12.5
    },
    {
     "id": "p1-04",
-    "speaker": "leela",
-    "say": "Curly quotes. Chats and documents make them. Python only accepts straight ones. Type your quotes yourself.",
-    "screen": "Zoom into the screenshot: a curly opening quote and a straight double quote, side by side and large. The curly one gets a soft grey cross; the straight one a green tick.",
-    "part": "Warning",
-    "start": 25.0,
-    "seconds": 9.0
+    "speaker": "host",
+    "say": "One warning before you start. Here's a line copied from a chat message. Press Run, and it turns red.",
+    "screen": "A chat bubble holding the line; it drops into the code tile (see code). Run. The red message prints (see output), with the soft low tone. The computer looks worried.",
+    "code": "print(“Good morning”)",
+    "output": "  File \"program.py\", line 1\n    print(“Good morning”)\n          ^\nSyntaxError: invalid character '“' (U+201C)",
+    "part": "Episode 7",
+    "start": 34.0,
+    "seconds": 10.5
    },
    {
     "id": "p1-05",
-    "speaker": "narrator",
-    "say": "Your turn, alongside Meera. Write it, run it, and check every character.",
-    "screen": "Meera's empty code screen: the starter line \"# Write your code below\" and a blinking cursor. A small PRACTICE badge appears in the corner. Hold.",
-    "part": "Hand-over",
-    "start": 34.0,
-    "seconds": 7.9
+    "speaker": "host",
+    "say": "Read the message. The little arrow points at the opening quote, and the last line says why: an invalid character.",
+    "screen": "WHERE glows on the caret under the opening quote; WHY glows on the last line. The other lines dim.",
+    "part": "Episode 7",
+    "start": 44.5,
+    "seconds": 11.0
+   },
+   {
+    "id": "p1-06",
+    "speaker": "host",
+    "say": "Chats and documents make curly quotes. Python only accepts straight ones, so type your quotes yourself.",
+    "screen": "Zoom: a curly opening quote and a straight double quote, side by side and large. The curly one gets a soft grey cross; the straight one a green tick.",
+    "part": "Episode 7",
+    "start": 55.5,
+    "seconds": 9.0
+   },
+   {
+    "id": "p1-07",
+    "speaker": "host",
+    "say": "Straight quotes, press Run, and it works.",
+    "screen": "The curly quotes in the tile swap for straight ones (see code). Run. The output prints (see output). The computer smiles.",
+    "code": "print(\"Good morning\")",
+    "output": "Good morning",
+    "part": "Episode 7",
+    "start": 64.5,
+    "seconds": 4.5
+   },
+   {
+    "id": "p1-08",
+    "speaker": "host",
+    "say": "You already know everything you need. And if it turns red, read where, and why.",
+    "screen": "Three chips line up: print(), brackets, quotes around text. Then two small amber labels: WHERE, WHY.",
+    "part": "Episode 7",
+    "start": 69.0,
+    "seconds": 8.9
+   },
+   {
+    "id": "p1-09",
+    "speaker": "host",
+    "say": "Your turn. Write it, run it, and check every character.",
+    "screen": "The empty code tile: the starter line \"# Write your code below\" and a blinking cursor. A small PRACTICE badge appears in the corner, beside the task card. Hold.",
+    "part": "Episode 7",
+    "start": 77.9,
+    "seconds": 6.9
    }
   ]
  },
