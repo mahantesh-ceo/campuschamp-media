@@ -1462,5 +1462,149 @@
     "seconds": 8.9
    }
   ]
+ },
+ {
+  "bite": "r2",
+  "episode": 11,
+  "title": "Summary",
+  "idea": "The lesson closes: the Episode 10 line is fixed on screen (print needs brackets in Python 3), then every earlier episode is recalled in order, ending on the IDE as the place to write, run and fix code, and the next lesson is named.",
+  "check": "MCQ: \"Which IDE is a free editor made by Microsoft?\" Answer: VS Code.",
+  "covers": "summary bullets 1-5; the Episode 10 fix; recap of every episode in lesson 1.2.",
+  "setting": "The same small planet in a deep indigo sky. Narrator only.",
+  "words": 287,
+  "seconds": 159,
+  "beats": [
+   {
+    "id": "r2-01",
+    "speaker": "host",
+    "say": "In Episode 10, a line from an old tutorial refused to run. Here is how to fix it.",
+    "screen": "Amber pill: Summary. The Episode 10 task card and the old line in the IDE slide back in.",
+    "code": "print \"Python is ready\"",
+    "part": "Episode 11",
+    "start": 0.0,
+    "seconds": 10.0
+   },
+   {
+    "id": "r2-02",
+    "speaker": "host",
+    "say": "The message said the brackets were missing. In Python 3, print needs round brackets around what it shows.",
+    "screen": "Run; the red message; the words Missing parentheses glow amber.",
+    "code": "print \"Python is ready\"",
+    "output": "  File \"program.py\", line 1\n    print \"Python is ready\"\n    ^^^^^^^^^^^^^^^^^^^^^^^\nSyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?",
+    "part": "Episode 11",
+    "start": 10.0,
+    "seconds": 10.0
+   },
+   {
+    "id": "r2-03",
+    "speaker": "host",
+    "say": "Add the brackets, and keep the quotes inside them. Press Run, and the message appears, exactly as the task asked.",
+    "screen": "Two brackets drop into place around the quoted text. Run; the output prints with a mint tick.",
+    "code": "print(\"Python is ready\")",
+    "output": "Python is ready",
+    "part": "Episode 11",
+    "start": 20.0,
+    "seconds": 11.4
+   },
+   {
+    "id": "r2-04",
+    "speaker": "host",
+    "say": "That was the last piece of this lesson. So let us put every piece back together, in order.",
+    "screen": "Ten small episode tiles line up in a row, numbered 1 to 10. The amber bar rests on tile 1.",
+    "part": "Episode 11",
+    "start": 31.4,
+    "seconds": 10.0
+   },
+   {
+    "id": "r2-05",
+    "speaker": "host",
+    "say": "Episode 1 put the interpreter on your computer. On Windows, you tick the box, Add python dot exe to PATH.",
+    "screen": "Tile 1 opens: the installer window with the PATH box ticked.",
+    "part": "Episode 11",
+    "start": 41.4,
+    "seconds": 11.0
+   },
+   {
+    "id": "r2-06",
+    "speaker": "host",
+    "say": "Then you check it with python, dash dash version, in Command Prompt or Terminal.",
+    "screen": "A terminal: python --version and the reply 'Python 3.15.3'; a mint tick.",
+    "part": "Episode 11",
+    "start": 52.4,
+    "seconds": 8.0
+   },
+   {
+    "id": "r2-07",
+    "speaker": "host",
+    "say": "Episode 2 showed the IDE. It is the place where you write, run and fix your code, all together.",
+    "screen": "Tile 2 opens: the IDE panel with Write, Run and Fix chips.",
+    "part": "Episode 11",
+    "start": 60.4,
+    "seconds": 10.5
+   },
+   {
+    "id": "r2-08",
+    "speaker": "host",
+    "say": "Episode 3 met the popular IDEs. Jupyter Notebook, with its cells and graphs. PyCharm, full of features. And VS Code, a free editor made by Microsoft.",
+    "screen": "Tile 3 opens: the three IDE cards; VS Code is ringed, with the note Free, by Microsoft.",
+    "part": "Episode 11",
+    "start": 70.9,
+    "seconds": 14.0
+   },
+   {
+    "id": "r2-09",
+    "speaker": "host",
+    "say": "Episode 4 listed why an IDE beats a plain text editor. Colours for your code, suggestions as you type, error hints, a Run button, and the debugger.",
+    "screen": "Tile 4 opens: the five advantages tick in, one by one.",
+    "part": "Episode 11",
+    "start": 84.9,
+    "seconds": 14.5
+   },
+   {
+    "id": "r2-10",
+    "speaker": "host",
+    "say": "Episode 5 had good news for phones. Champ Lab runs Python right inside your browser.",
+    "screen": "Tile 5 opens: a phone with Champ Lab and its Run button.",
+    "part": "Episode 11",
+    "start": 99.4,
+    "seconds": 8.5
+   },
+   {
+    "id": "r2-11",
+    "speaker": "host",
+    "say": "In Episode 6, you watched a setup check run, line by line. And Episode 7 showed that setup problems are usually small, once you read the last line of the message.",
+    "screen": "Tiles 6 and 7 open side by side: the setup check output, and a red message with its last line boxed.",
+    "part": "Episode 11",
+    "start": 107.9,
+    "seconds": 16.5
+   },
+   {
+    "id": "r2-12",
+    "speaker": "host",
+    "say": "Then you practised. Your first message in the IDE, in Episode 8. A setup report in Episode 9. And an old line, fixed in Episode 10.",
+    "screen": "Tiles 8, 9 and 10 open as three small Output panels, each with a mint tick.",
+    "part": "Episode 11",
+    "start": 124.4,
+    "seconds": 14.0
+   },
+   {
+    "id": "r2-13",
+    "speaker": "host",
+    "say": "If you remember just one thing, remember this. Your IDE is where you write, run and fix your code.",
+    "screen": "All tiles close back into the row; the amber bar sweeps along them. The IDE panel glows.",
+    "part": "Episode 11",
+    "start": 138.4,
+    "seconds": 10.5
+   },
+   {
+    "id": "r2-14",
+    "speaker": "host",
+    "say": "Next lesson: variables and data types, and how Python remembers a drug name and its dose.",
+    "screen": "A chapter card: Next lesson · 1.3 · Variables and data types. Fade out.",
+    "part": "Episode 11",
+    "start": 148.9,
+    "seconds": 10.4
+   }
+  ]
  }
 ]
