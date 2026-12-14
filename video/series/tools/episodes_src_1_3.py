@@ -7,7 +7,7 @@
 ORDER = ['c1', 'c2', 'c3', 'c4', 'c5', 'w1', 'e1', 'p1', 'p2', 'p3', 'p4', 'r2']
 
 # One quantity said in words counts as one number.
-SINGLE_QUANTITIES = {('six', 'hundred', 'fifty'), ('fifty', 'two', 'five')}  # 'fifty two point five' is one weight
+SINGLE_QUANTITIES = {('six', 'hundred', 'fifty'), ('fifty', 'two', 'five'), ('five', 'hundred', 'five', 'hundred', 'five', 'hundred')}  # the repeated text read aloud  # 'fifty two point five' is one weight
 
 # The practice targets, filled in as their episodes are written; each must equal its bite in en.json.
 PRACTICE = {}
@@ -328,5 +328,70 @@ EPISODES.append(dict(
         dict(part='Episode 4', who='host',
              say='So why does it matter if a dose is stored as text? Next, you will do sums with a dose stored as text, and the answer will surprise you.',
              screen="The int box with 500 and the str box with \"500\"; a multiply sign and a question mark hover between them. Fade out.",
+             hold=4, pause=2.0),
+    ]))
+
+# ---------------------------------------------------------------- c5
+# The same sum with a number and with text; the real outputs 1500 and 500500500. No error appears, which is the danger.
+CODE_C5_NUM = (
+    'dose = 500\n'
+    'print(dose * 3)'
+)
+CODE_C5_TEXT = (
+    'dose = "500"\n'
+    'print(dose * 3)'
+)
+CODE_C5_CHECK = (
+    'dose = "500"\n'
+    'print(type(dose))'
+)
+EPISODES.append(dict(
+    bite='c5', title='Why data types matter',
+    idea='Python treats numbers and text differently: * multiplies a number but repeats text, so a dose stored as "500" gives 500500500 instead of 1500, with no error. Store doses as numbers and check with type().',
+    check='MCQ: "dose = "500". What does print(dose * 3) show?"',
+    covers='explanation 5 (why data types matter); mistake 5 (a number in quotes); the pharmacy warning.',
+    setting='The same small planet; the two dose boxes from Episode 4, a code panel and its output panel. Narrator only.',
+    beats=[
+        dict(part='Episode 5', who='host',
+             say='Episode 4 ended with a pair of dose boxes. One holds a number, and the other holds text that looks like a number.',
+             screen="An 'Episode 4' pill. The dose box holding 500 with an int tag, and the dose box holding \"500\" with a str tag."),
+        dict(part='Episode 5', who='host',
+             say='Do the same sum with each, and watch what Python does.',
+             screen="A multiply sign and a question mark hover between the two boxes."),
+        dict(part='Episode 5', who='host',
+             say='First, the number. Store five hundred in dose. Then print the dose times three.',
+             screen="Code panel types 'dose = 500' and 'print(dose * 3)'; the * glows.",
+             code=CODE_C5_NUM, hl=2),
+        dict(part='Episode 5', who='host',
+             say='Python multiplies, and shows fifteen hundred. That is the right total.',
+             screen="Run. Output: 1500 in mint, with a tick. The int box shows 500 times 3 equals 1500.",
+             code=CODE_C5_NUM, hl=2, out=['1500']),
+        dict(part='Episode 5', who='host',
+             say='Now the same lines, with quote marks around five hundred.',
+             screen="The first line changes to 'dose = \"500\"'; the quotes glow amber.",
+             code=CODE_C5_TEXT, hl=1),
+        dict(part='Episode 5', who='host',
+             say='Python shows five hundred five hundred five hundred.',
+             screen="Run. Output: 500500500, typed slowly, the three 500s lit one after another.",
+             code=CODE_C5_TEXT, hl=2, out=['500500500']),
+        dict(part='Episode 5', who='host',
+             say='With text, the star does not multiply. It repeats the text, and joins the copies together.',
+             screen="The \"500\" chip copies itself three times and the copies snap together into 500500500."),
+        dict(part='Episode 5', who='host',
+             say='And there is no error. The program runs, and the wrong answer looks like a real number.',
+             screen="The output 500500500 sits calmly in a normal output panel, with no red; a small 'no error' tag beside it."),
+        dict(part='Episode 5', who='host',
+             say='In a pharmacy, that is dangerous. A dose stored as text gives a nonsense total instead of the daily dose.',
+             screen="A Campus Pharmacy label card: 'Daily dose: 500500500 mg' with a red warning sign, next to the right card 'Daily dose: 1500 mg' with a tick."),
+        dict(part='Episode 5', who='host',
+             say='So store doses and weights as numbers, without quotes. If you are not sure, check with type, as in Episode 4.',
+             screen="Code panel: dose = \"500\", print(type(dose)). Output: <class 'str'>, lit cyan, with a 'not a number' tag.",
+             code=CODE_C5_CHECK, hl=2, out=["<class 'str'>"]),
+        dict(part='Episode 5', who='host',
+             say='For the exam, remember this. The star multiplies numbers, but it repeats text. The data type decides what an operation does.',
+             screen="EXAM NOTE sticky: 500 * 3 gives 1500; \"500\" * 3 gives 500500500; the data type decides what * does."),
+        dict(part='Episode 5', who='host',
+             say='Next, watch a whole patient record run, line by line, as each box fills.',
+             screen="A patient_record.py panel with its lines still hidden and four empty labelled boxes; the amber bar waits on line 1. Fade out.",
              hold=4, pause=2.0),
     ]))

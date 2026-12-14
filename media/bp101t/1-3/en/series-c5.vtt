@@ -1,0 +1,103 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:04.415
+<v Narrator>Episode 4 ended with a pair of dose boxes.
+
+2
+00:00:04.465 --> 00:00:08.581
+<v Narrator>One holds a number, and the other
+holds text that looks like a number.
+
+3
+00:00:09.232 --> 00:00:13.357
+<v Narrator>Do the same sum with each,
+and watch what Python does.
+
+4
+00:00:14.007 --> 00:00:15.800
+<v Narrator>First, the number.
+
+5
+00:00:15.850 --> 00:00:18.104
+<v Narrator>Store five hundred in dose.
+
+6
+00:00:18.154 --> 00:00:20.328
+<v Narrator>Then print the dose times three.
+
+7
+00:00:20.978 --> 00:00:24.376
+<v Narrator>Python multiplies, and
+shows fifteen hundred.
+
+8
+00:00:24.426 --> 00:00:26.384
+<v Narrator>That is the right total.
+
+9
+00:00:27.334 --> 00:00:31.489
+<v Narrator>Now the same lines, with quote
+marks around five hundred.
+
+10
+00:00:32.139 --> 00:00:35.827
+<v Narrator>Python shows five hundred
+five hundred five hundred.
+
+11
+00:00:36.777 --> 00:00:39.619
+<v Narrator>With text, the star does not multiply.
+
+12
+00:00:39.669 --> 00:00:43.144
+<v Narrator>It repeats the text, and
+joins the copies together.
+
+13
+00:00:43.795 --> 00:00:45.467
+<v Narrator>And there is no error.
+
+14
+00:00:45.517 --> 00:00:49.407
+<v Narrator>The program runs, and the wrong
+answer looks like a real number.
+
+15
+00:00:50.057 --> 00:00:52.499
+<v Narrator>In a pharmacy, that is dangerous.
+
+16
+00:00:52.549 --> 00:00:57.555
+<v Narrator>A dose stored as text gives a nonsense
+total instead of the daily dose.
+
+17
+00:00:58.505 --> 00:01:02.749
+<v Narrator>So store doses and weights
+as numbers, without quotes.
+
+18
+00:01:02.799 --> 00:01:07.304
+<v Narrator>If you are not sure, check
+with type, as in Episode 4.
+
+19
+00:01:08.254 --> 00:01:10.330
+<v Narrator>For the exam, remember this.
+
+20
+00:01:10.381 --> 00:01:14.103
+<v Narrator>The star multiplies numbers,
+but it repeats text.
+
+21
+00:01:14.153 --> 00:01:17.375
+<v Narrator>The data type decides
+what an operation does.
+
+22
+00:01:18.325 --> 00:01:24.463
+<v Narrator>Next, watch a whole patient record
+run, line by line, as each box fills.
+
