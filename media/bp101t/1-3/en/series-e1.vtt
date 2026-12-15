@@ -1,0 +1,125 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:05.999
+<v Narrator>Episode 6 ended with a name error,
+when print came before the boxes.
+
+2
+00:00:06.049 --> 00:00:10.268
+<v Narrator>Now, meet the two mistakes
+that stop Python most often.
+
+3
+00:00:10.918 --> 00:00:13.570
+<v Narrator>The first is a name that does not exist.
+
+4
+00:00:13.620 --> 00:00:19.002
+<v Narrator>Store five hundred in dose
+underscore m g, then print dose.
+
+5
+00:00:19.652 --> 00:00:22.344
+<v Narrator>Python stops with a name error.
+
+6
+00:00:22.394 --> 00:00:24.544
+<v Narrator>Name dose is not defined.
+
+7
+00:00:25.494 --> 00:00:28.685
+<v Narrator>The box is called dose underscore m g.
+
+8
+00:00:28.735 --> 00:00:32.451
+<v Narrator>No box has the label
+dose, so Python is stuck.
+
+9
+00:00:33.101 --> 00:00:36.419
+<v Narrator>Python only knows the
+exact names you created.
+
+10
+00:00:36.469 --> 00:00:39.426
+<v Narrator>Check the spelling, and
+the capital letters too.
+
+11
+00:00:40.376 --> 00:00:43.620
+<v Narrator>Use the exact name, and the program runs.
+
+12
+00:00:44.270 --> 00:00:48.446
+<v Narrator>The second mistake is joining text
+and a number with a plus sign.
+
+13
+00:00:49.097 --> 00:00:52.179
+<v Narrator>This time, the message says type error.
+
+14
+00:00:52.229 --> 00:00:55.944
+<v Narrator>It can only join text to text, not an int.
+
+15
+00:00:56.894 --> 00:01:01.481
+<v Narrator>A type error means a value has the
+wrong data type for that action.
+
+16
+00:01:01.531 --> 00:01:06.006
+<v Narrator>The plus sign joins strings,
+but not a string and a number.
+
+17
+00:01:06.956 --> 00:01:09.176
+<v Narrator>The easiest fix is a comma.
+
+18
+00:01:09.226 --> 00:01:12.814
+<v Narrator>Print shows both values,
+with a space between them.
+
+19
+00:01:13.764 --> 00:01:16.526
+<v Narrator>You will learn another
+fix in the next lesson.
+
+20
+00:01:17.177 --> 00:01:20.726
+<v Narrator>Episode 2 showed more slips in names.
+
+21
+00:01:20.776 --> 00:01:25.971
+<v Narrator>A space, a digit at the start,
+or a hyphen gives a syntax error.
+
+22
+00:01:26.621 --> 00:01:31.018
+<v Narrator>And true in small letters gives
+a name error, as in Episode 3.
+
+23
+00:01:31.668 --> 00:01:34.093
+<v Narrator>For the exam, remember this.
+
+24
+00:01:34.143 --> 00:01:37.677
+<v Narrator>A name error means Python
+does not know that name.
+
+25
+00:01:37.727 --> 00:01:41.340
+<v Narrator>A type error means a value
+has the wrong data type.
+
+26
+00:01:42.290 --> 00:01:44.132
+<v Narrator>Next, your turn.
+
+27
+00:01:44.182 --> 00:01:46.899
+<v Narrator>Print a pharmacy label from variables.
+

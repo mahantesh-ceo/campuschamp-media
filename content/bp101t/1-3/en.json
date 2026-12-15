@@ -963,6 +963,13 @@
       "id": "e1",
       "title": "When Python gets stuck",
       "md": "These two errors are the most common when you start using variables.\n\n**Using a name that doesn't exist**\n\nThe variable is called `dose_mg`, but line 2 asks for `dose`. Python only knows the exact names you created. Check the spelling, including capital letters.\n\n```python\ndose_mg = 500\nprint(dose)\n```\n\n```text\nNameError: name 'dose' is not defined\n```\n\n**Joining text and a number with +**\n\n`+` can join two strings, but it can't join a **string** and an **integer**. The easiest fix is to separate them with a comma instead: `print(\"Dose:\", 500)`. You'll learn another fix in Lesson 1.4.\n\n```python\nprint(\"Dose: \" + 500)\n```\n\n```text\nTypeError: can only concatenate str (not \"int\") to str\n```",
+      "film": {
+        "mp4": "media/bp101t/1-3/en/series-e1.mp4",
+        "poster": "media/bp101t/1-3/en/series-e1.jpg",
+        "captions": "media/bp101t/1-3/en/series-e1.vtt",
+        "seconds": 109,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "print(\"Dose: \" + 500) gives a TypeError. Which line prints Dose: 500 without an error?",
