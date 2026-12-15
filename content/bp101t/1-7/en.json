@@ -649,5 +649,250 @@
       "term": "Alias (as)",
       "meaning": "A short name for a library, given with as, like import numpy as np."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "Modules and libraries",
+      "md": "A **module** is a Python file full of ready-made code, such as functions and values. A **library** is a collection of modules for one kind of job.\n\nTo use one, you **import** it at the top of your program:\n\n```python\nimport math\nprint(math.sqrt(49))\nprint(math.pi)\n```\n\nThis prints:\n\n```\n7.0\n3.141592653589793\n```\n\n`import math` brings in the **math** module. Then you use its tools with a dot: `math.sqrt()` finds a square root, and `math.pi` is the value of pi.\n\n> **Library.** Ready-made, tested code you can import into your program instead of writing it yourself.",
+      "check": {
+        "type": "mcq",
+        "q": "import math. What does print(math.sqrt(49)) show?",
+        "options": [
+          "7",
+          "7.0",
+          "49",
+          "Error"
+        ],
+        "answer": 1,
+        "why": "math.sqrt() always gives a float, so the square root of 49 is 7.0.",
+        "run": "import math\nprint(math.sqrt(49))"
+      }
+    },
+    {
+      "id": "c2",
+      "title": "The standard library: already inside Python",
+      "md": "Python comes with a large **standard library**. You don't install anything; you just import it. A few you'll meet in pharmacy work:\n\n- **math**: square roots, pi, rounding up and down\n- **statistics**: averages and spread of data\n- **random**: random numbers, for example to pick a sample\n- **datetime**: dates and times, such as expiry dates\n\nRounding up is common when dispensing. 45 tablets, 10 per strip:\n\n```python\nimport math\nprint(45 / 10)\nprint(math.ceil(45 / 10))\n```\n\nThis prints `4.5` and then `5`. You can't give half a strip, so `math.ceil()` rounds **up** to the next whole number. `math.floor()` rounds **down**.",
+      "check": {
+        "type": "mcq",
+        "q": "import math. What does print(math.ceil(4.1)) show?",
+        "options": [
+          "4",
+          "5",
+          "4.1",
+          "Error"
+        ],
+        "answer": 1,
+        "why": "ceil rounds up to the next whole number.",
+        "run": "import math\nprint(math.ceil(4.1))"
+      }
+    },
+    {
+      "id": "c3",
+      "title": "Three ways to import",
+      "md": "**1. Import the whole module**, then use the module name with a dot:\n\n```python\nimport math\nprint(math.ceil(4.5))\n```\n\n**2. Import only what you need**, then use it without the dot:\n\n```python\nfrom math import sqrt\nprint(sqrt(81))\n```\n\n**3. Import with a short name** (an **alias**), using `as`:\n\n```python\nimport statistics as st\nprint(st.mean([250, 500, 375]))\n```\n\nThe three programs print `5`, `9.0` and `375`. Big libraries have standard aliases that everyone uses, like `import numpy as np` and `import pandas as pd`.\n\n> **Imports go at the top.** Put your import lines at the start of the program, so every line below can use them.",
+      "check": {
+        "type": "mcq",
+        "q": "After import numpy as np, how do you use NumPy?",
+        "options": [
+          "numpy.mean()",
+          "np.mean()",
+          "as.mean()",
+          "import.mean()"
+        ],
+        "answer": 1,
+        "why": "The alias np replaces the name numpy."
+      }
+    },
+    {
+      "id": "c4",
+      "title": "Third-party libraries",
+      "md": "**Third-party** libraries are written by people outside the Python team and shared for free on **PyPI**, the Python Package Index. Three of them are in your syllabus:\n\n- **NumPy**: fast calculations on lots of numbers (Unit IV)\n- **Pandas**: tables of data, like a spreadsheet of patient results (Unit IV)\n- **Matplotlib**: graphs, such as a drug concentration curve (Unit V)\n\nThese don't come with Python. You **install** them once on your computer, and then import them like any other library.\n\n**In Champ Lab:** NumPy, Pandas and Matplotlib are already installed, so you can import them straight away.",
+      "check": {
+        "type": "mcq",
+        "q": "Which of these comes with Python, with nothing to install?",
+        "options": [
+          "math",
+          "numpy",
+          "pandas",
+          "matplotlib"
+        ],
+        "answer": 0,
+        "why": "math is part of the standard library. The others are third-party libraries."
+      }
+    },
+    {
+      "id": "c5",
+      "title": "Installing and uninstalling with pip",
+      "md": "**pip** is Python's installer. It downloads a library from PyPI and sets it up. You type pip **commands** in the **terminal** (Command Prompt on Windows), not inside a Python program:\n\n```\npip install numpy\npip uninstall numpy\npip list\npip show numpy\npip install --upgrade numpy\n```\n\n- **`pip install`** downloads and installs a library.\n- **`pip uninstall`** removes it (type `y` to confirm).\n- **`pip list`** shows every library installed.\n- **`pip show`** shows details of one library, such as its version.\n- **`pip install --upgrade`** updates a library to its newest version.\n\nIn **Jupyter Notebook**, run it inside a cell with a percent sign: `%pip install numpy`.\n\n> **pip is not Python code.** Typing pip install numpy inside a .py file or at the >>> prompt gives a SyntaxError. Type it in the terminal.",
+      "media": {
+        "kind": "animation",
+        "ref": "pip"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "Where do you type pip install numpy?",
+        "options": [
+          "In a terminal or command prompt",
+          "Inside print()",
+          "At the top of a .py file",
+          "At the >>> prompt"
+        ],
+        "answer": 0,
+        "why": "pip is a command for the terminal, not Python code."
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "Put the lines in the order the program runs them",
+        "lines": [
+          {
+            "text": "import math",
+            "indent": 0
+          },
+          {
+            "text": "tablets_needed = 45",
+            "indent": 0
+          },
+          {
+            "text": "per_strip = 10",
+            "indent": 0
+          },
+          {
+            "text": "print(\"Exact:\", tablets_needed / per_strip)",
+            "indent": 0
+          },
+          {
+            "text": "print(\"Strips:\", math.ceil(tablets_needed / per_strip))",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "These two errors happen when Python can't find a library, or can't find a tool inside it.\n\n**The library isn't installed, or its name is misspelt**\n\nPython looked for a library called `numpi` and couldn't find one. Check the spelling (`numpy`). If the spelling is right, the library isn't installed yet: run `pip install numpy` in the terminal.\n\n```python\nimport numpi\n```\n\n```text\nModuleNotFoundError: No module named 'numpi'\n```\n\n**Using a tool without its module name**\n\n`import math` brings in the module, so its tools need the module name: `math.sqrt(16)`. Or import the tool itself first: `from math import sqrt`.\n\n```python\nimport math\nprint(sqrt(16))\n```\n\n```text\nNameError: name 'sqrt' is not defined\n```",
+      "check": {
+        "type": "mcq",
+        "q": "import math, then print(sqrt(16)) stops with a NameError. Which line prints 4.0?",
+        "options": [
+          "print(math.sqrt(16))",
+          "print(sqrt.math(16))",
+          "print(math(sqrt(16)))",
+          "print(import sqrt(16))"
+        ],
+        "answer": 0,
+        "why": "import math brings in the module, so its tools need the module name and a dot: math.sqrt(16)."
+      }
+    },
+    {
+      "id": "p1",
+      "title": "Round up the strips",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "A patient needs **23 tablets**, and each strip has **10**. Use **math.ceil()** to print the number of strips, exactly:",
+        "starterCode": "import math\n# 23 tablets, 10 per strip\n",
+        "expectedOutput": "Strips: 3",
+        "hints": [
+          "23 / 10 is 2.3. Round it up.",
+          "print(\"Strips:\", math.ceil(23 / 10))"
+        ],
+        "mustContain": [
+          "math.ceil("
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Import just one tool",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Import only **sqrt** from the math module, and print the square root of 144, exactly:",
+        "starterCode": "# Import sqrt from math, then print the square root of 144\n",
+        "expectedOutput": "12.0",
+        "hints": [
+          "The import line starts with from math import ...",
+          "from math import sqrt, then print(sqrt(144))"
+        ],
+        "mustContain": [
+          "from math import sqrt"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Use pi",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "A round tablet has a radius of **4 mm**. Its face area is pi × radius × radius. Use **math.pi** and an f-string with two decimal places to print exactly:",
+        "starterCode": "import math\nradius_mm = 4\n# Print the area with two decimal places\n",
+        "expectedOutput": "Area: 50.27 sq mm",
+        "hints": [
+          "The area is math.pi * radius_mm * radius_mm.",
+          "print(f\"Area: {math.pi * radius_mm * radius_mm:.2f} sq mm\")"
+        ],
+        "mustContain": [
+          "math.pi"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "title": "Find the bug",
+      "practice": true,
+      "check": {
+        "type": "fixbug",
+        "prompt": "This program should print the number of strips for 45 tablets, but it stops with a NameError. Fix it so the output is exactly:",
+        "starterCode": "import math\nprint(\"Strips:\", ceil(45 / 10))",
+        "expectedOutput": "Strips: 5",
+        "hints": [
+          "The program imported math, not ceil.",
+          "Write math.ceil instead of ceil."
+        ],
+        "mustContain": [
+          "math.ceil("
+        ]
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "Which command installs NumPy?",
+        "options": [
+          "import numpy",
+          "pip install numpy",
+          "install numpy",
+          "python numpy"
+        ],
+        "answer": 1,
+        "why": "pip install downloads and installs a library. import only uses one that is already installed."
+      }
+    }
   ]
 }
