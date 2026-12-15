@@ -1058,11 +1058,6 @@
       "media": {
         "kind": "exam",
         "ref": "exam"
-      },
-      "clip": {
-        "episode": 1,
-        "from": 6,
-        "to": 6
       }
     },
     {
@@ -1071,11 +1066,6 @@
       "media": {
         "kind": "summary",
         "ref": "summary"
-      },
-      "clip": {
-        "episode": 1,
-        "from": 8,
-        "to": 8
       },
       "check": {
         "type": "mcq",

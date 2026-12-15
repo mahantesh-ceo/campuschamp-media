@@ -50,17 +50,36 @@ def summary():
             "check": {"type": "mcq", "q": "Q?", "options": ["a", "b"], "answer": 0, "why": "because"}}
 
 
+FILM = {"mp4": "media/bp101t/1-3/en/series-c1.mp4", "seconds": 120}
+LIB = {"mp4": "media/bp101t/errors/en/name-error.mp4", "seconds": 60, "lang": "en"}
+
+
+CHECK = {"type": "mcq", "q": "Q?", "options": ["a", "b"], "answer": 1, "why": "because"}
+
+
+def add_bite(en, bite):
+    """Recap bites go last, as real lessons have them; the rest go first. Every bite but Exam Corner gets a check."""
+    bite = dict(bite)
+    if (bite.get("media") or {}).get("kind") != "exam":
+        bite.setdefault("check", dict(CHECK))
+    if bite["id"].startswith("r"):
+        en["bites"].append(bite)
+    else:  # takes the place of a plain fixture bite, so the lesson keeps 5-8 learning bites
+        en["bites"].pop(next(i for i, b in enumerate(en["bites"]) if b["id"].startswith("b")))
+        en["bites"].insert(0, bite)
+
+
 class T(unittest.TestCase):
-    def build(self, en_mut=None, tr_mut=None):
+    def build(self, en_mut=None, tr_mut=None, lid_name="1-1"):
         d = tempfile.mkdtemp()
-        lid = os.path.join(d, "1-1")
+        lid = os.path.join(d, lid_name)
         os.mkdir(lid)
-        en = {"id": "1-1", "tasks": copy.deepcopy(TASKS), "walkthrough": {"code": "x"},
+        en = {"id": lid_name, "tasks": copy.deepcopy(TASKS), "walkthrough": {"code": "x"},
               "animations": [{"id": "anim1", "afterExplanation": 0}], "bites": en_bites()}
         if en_mut:
             en_mut(en)
         json.dump(en, open(os.path.join(lid, "en.json"), "w"))
-        json.dump({"1-1": [{"episode": 1, "placement": "top", "title": {}, "sources": {
+        json.dump({lid_name: [{"episode": 1, "placement": "top", "title": {}, "sources": {
             "en": {"chapters": [[0, "a"], [5, "b"], [9, "c"], [12, "d"]]},
             "hi": {"chapters": [[0, "a"], [5, "b"], [9, "c"]]}}}]},
                   open(os.path.join(d, "videos.json"), "w"))
@@ -310,6 +329,45 @@ class T(unittest.TestCase):
         def m(en):
             en["bites"][0]["id"] = ["x"]
         self.has(lesson_errors(self.build(m)), "bite 1 needs a non-empty string id")
+
+
+    # video budget (founder, 2026-12-15): one concept film per lesson, no practice or recap video
+    def test_recap_film_rejected_outside_legacy(self):
+        lid = self.build(lambda en: add_bite(en, {"id": "r2", "title": "Summary", "film": FILM,
+                                                 "media": {"kind": "summary", "ref": "summary"}}), lid_name="1-3")
+        self.has(lesson_errors(lid, langs=()), "practice and recap bites have no video")
+
+    def test_recap_clip_rejected_outside_legacy(self):
+        lid = self.build(lambda en: add_bite(en, {"id": "r1", "title": "Exam", "clip": {"episode": 1, "from": 0, "to": 0},
+                                                 "media": {"kind": "exam", "ref": "exam"}}), lid_name="1-4")
+        self.has(lesson_errors(lid, langs=()), "practice and recap bites have no video")
+
+    def test_recap_film_allowed_in_legacy(self):
+        lid = self.build(lambda en: add_bite(en, {"id": "r2", "title": "Summary", "film": FILM,
+                                                 "media": {"kind": "summary", "ref": "summary"}}), lid_name="1-2")
+        self.assertEqual(lesson_errors(lid, langs=()), [])
+
+    def test_one_concept_film_allowed(self):
+        lid = self.build(lambda en: add_bite(en, {"id": "c1", "title": "C", "md": "m", "film": FILM}), lid_name="1-4")
+        self.assertEqual(lesson_errors(lid, langs=()), [])
+
+    def test_two_concept_films_rejected(self):
+        def mut(en):
+            add_bite(en, {"id": "c2", "title": "C", "md": "m", "film": FILM})
+            add_bite(en, {"id": "c1", "title": "C", "md": "m", "film": FILM})
+        self.has(lesson_errors(self.build(mut, lid_name="1-4"), langs=()), "one concept film per lesson, found 2 (c1, c2)")
+
+    def test_film_on_walkthrough_rejected(self):
+        lid = self.build(lambda en: add_bite(en, {"id": "w1", "title": "W", "film": FILM,
+                                                 "media": {"kind": "walkthrough", "ref": "walkthrough"}}), lid_name="1-4")
+        self.has(lesson_errors(lid, langs=()), "bite w1: only one concept bite and error bites may carry a film")
+
+    def test_per_bite_films_allowed_in_1_3(self):
+        def mut(en):
+            add_bite(en, {"id": "w1", "title": "W", "film": FILM, "media": {"kind": "walkthrough", "ref": "walkthrough"}})
+            add_bite(en, {"id": "c2", "title": "C", "md": "m", "film": FILM})
+            add_bite(en, {"id": "c1", "title": "C", "md": "m", "film": FILM})
+        self.assertEqual(lesson_errors(self.build(mut, lid_name="1-3"), langs=()), [])
 
 
 if __name__ == "__main__":

@@ -22,6 +22,44 @@ BP_DIR = os.path.join(ROOT, "content", "bp101t")
 FORBIDDEN = ["id", "media", "clip", "film", "practice", "type", "mode", "answer", "blanks", "wrong", "lines",
              "distractors", "starterCode", "expectedOutput", "mustContain"]
 
+# Video budget (founder, 2026-12-15): one concept film per lesson; walkthrough, practice and recap bites
+# have no video; error bites use shared clips from error-films.json.
+PR_FILM_LEGACY = {"1-1", "1-2"}  # practice/recap films approved before the budget
+BITE_FILM_LEGACY = {"1-1", "1-2", "1-3"}  # lessons made with one film per bite
+
+
+def bite_role(b):
+    """What a bite is for: practice, recap, walkthrough, concept, error or other."""
+    if b.get("practice") is True:
+        return "practice"
+    kind = (b.get("media") or {}).get("kind") if isinstance(b.get("media"), dict) else None
+    if kind in ("exam", "summary"):
+        return "recap"
+    if kind == "walkthrough":
+        return "walkthrough"
+    bid = b.get("id") if isinstance(b.get("id"), str) else ""
+    if bid.startswith("c"):
+        return "concept"
+    if bid.startswith("e"):
+        return "error"
+    return "other"
+
+
+def video_budget_errors(lid, bites):
+    e = []
+    if lid not in PR_FILM_LEGACY:
+        for b in bites:
+            if bite_role(b) in ("practice", "recap") and ("film" in b or "clip" in b):
+                e.append(f"{lid}: bite {b.get('id')}: practice and recap bites have no video (film or clip)")
+    if lid not in BITE_FILM_LEGACY:
+        for b in bites:
+            if "film" in b and bite_role(b) not in ("concept", "error", "practice", "recap"):
+                e.append(f"{lid}: bite {b.get('id')}: only one concept bite and error bites may carry a film")
+        ids = [str(b.get("id")) for b in bites if "film" in b and bite_role(b) == "concept"]
+        if len(ids) > 1:
+            e.append(f"{lid}: one concept film per lesson, found {len(ids)} ({', '.join(ids)})")
+    return e
+
 
 def _load(path):
     with open(path, encoding="utf-8") as f:
@@ -189,6 +227,8 @@ def lesson_errors(lesson_dir, langs=("hi", "kn")):
             path = fm.get(key)
             if path is not None and not (isinstance(path, str) and os.path.isfile(os.path.join(ROOT, path))):
                 e.append(f"{lid}: bite {bid}: film {key} {path!r} not found")
+
+    e += video_budget_errors(lid, bites)
 
     anim_ids = {a.get("id") for a in en.get("animations") or []}
     for b in bites:
