@@ -395,3 +395,88 @@ EPISODES.append(dict(
              screen="A patient_record.py panel with its lines still hidden and four empty labelled boxes; the amber bar waits on line 1. Fade out.",
              hold=4, pause=2.0),
     ]))
+
+# ---------------------------------------------------------------- w1
+# The lesson's own walkthrough program (en.json walkthrough.code), run line by line; boxes fill as each line runs.
+CODE_W1 = (
+    '# Patient record\n'
+    'patient_name = "Ananya"\n'
+    'weight_kg = 52.5\n'
+    'dose_mg_per_kg = 10\n'
+    'in_stock = True\n'
+    'print(patient_name, "weighs", weight_kg, "kg")\n'
+    'print("Dose:", weight_kg * dose_mg_per_kg, "mg")\n'
+    'print("In stock:", in_stock)'
+)
+# The same print moved above the boxes: the real NameError.
+CODE_W1_EARLY = (
+    'print(patient_name, "weighs", weight_kg, "kg")\n'
+    'patient_name = "Ananya"\n'
+    'weight_kg = 52.5'
+)
+EPISODES.append(dict(
+    bite='w1', title='Watch it run',
+    idea='A whole program runs top to bottom: the comment is skipped, each = fills a box (str, float, int, bool), then the prints open the boxes, and the output comes out in the order of the code. A box must be filled before it is used.',
+    check='Parsons: "Put the lines in the order the program runs them"',
+    covers='walkthrough (patient_record.py, every step); boxes and types from Episodes 1 and 3; why the order matters (NameError if print comes first).',
+    setting='The same small planet; the patient_record.py code panel, the amber bar, a shelf of four boxes and the output panel. Narrator only.',
+    beats=[
+        dict(part='Episode 6', who='host',
+             say='Episode 1 showed a variable as a labelled box. Episode 3 gave every value a data type.',
+             screen="An 'Episode 1' pill over a labelled box; an 'Episode 3' pill over the four type tags."),
+        dict(part='Episode 6', who='host',
+             say='Now, watch a whole program use them, line by line, as each box fills.',
+             screen="The patient_record.py panel types in; an empty shelf of four boxes and an empty output panel."),
+        dict(part='Episode 6', who='host',
+             say='Press Run. The amber bar starts on line 1. It is a comment, so Python skips it.',
+             screen="Run is pressed; the bar lands on the comment line, the hash glows, the bar glides on.",
+             code=CODE_W1, hl=1),
+        dict(part='Episode 6', who='host',
+             say='The next line stores the text Ananya in a box called patient name. It has quote marks, so it is a string.',
+             screen="Bar on line 2; the patient_name box fills with \"Ananya\" and gets a str tag.",
+             code=CODE_W1, hl=2),
+        dict(part='Episode 6', who='host',
+             say='Then weight kg stores fifty two point five. It has a decimal point, so it is a float.',
+             screen="Bar on line 3; the weight_kg box fills with 52.5 and gets a float tag.",
+             code=CODE_W1, hl=3),
+        dict(part='Episode 6', who='host',
+             say='The dose box stores ten milligrams per kilogram, a whole number. Its type is int.',
+             screen="Bar on line 4; the dose_mg_per_kg box fills with 10 and gets an int tag.",
+             code=CODE_W1, hl=4),
+        dict(part='Episode 6', who='host',
+             say='And in stock stores True, with a capital T. That is a bool, short for boolean.',
+             screen="Bar on line 5; the in_stock box fills with True and gets a bool tag.",
+             code=CODE_W1, hl=5),
+        dict(part='Episode 6', who='host',
+             say='Every box is full now, and each has its own data type. Nothing has been printed yet.',
+             screen="The four full boxes glow in their type colours; the output panel is still empty.",
+             code=CODE_W1, hl=5),
+        dict(part='Episode 6', who='host',
+             say='Now print opens the boxes. Python looks inside patient name and weight kg, and shows their values.',
+             screen="Bar on line 6; values fly out of the two boxes into the output: Ananya weighs 52.5 kg.",
+             code=CODE_W1, hl=6, out=['Ananya weighs 52.5 kg']),
+        dict(part='Episode 6', who='host',
+             say='The next line multiplies the weight by the dose per kilogram. A float times an int gives a float, so the answer ends in point zero.',
+             screen="Bar on line 7; 52.5 * 10 glows; output: Dose: 525.0 mg, with .0 lit.",
+             code=CODE_W1, hl=7, out=['Dose: 525.0 mg']),
+        dict(part='Episode 6', who='host',
+             say='The last line shows the bool from the in stock box.',
+             screen="Bar on line 8; output: In stock: True.",
+             code=CODE_W1, hl=8, out=['In stock: True']),
+        dict(part='Episode 6', who='host',
+             say='Look at the output. It comes out in the same order as the code, from top to bottom.',
+             screen="Arrows link each print line to its output line, top to bottom.",
+             code=CODE_W1, hl=8),
+        dict(part='Episode 6', who='host',
+             say='That order matters. Move the print above the boxes, and Python stops with a name error, because the box is not filled yet.',
+             screen="A small program with print first; the real NameError types below; the empty patient_name box glows red.",
+             code=CODE_W1_EARLY, hl=1,
+             out=['Traceback (most recent call last):', '  File "program.py", line 1, in <module>', '    print(patient_name, "weighs", weight_kg, "kg")', '          ^^^^^^^^^^^^', "NameError: name 'patient_name' is not defined"]),
+        dict(part='Episode 6', who='host',
+             say='For the exam, remember this. Python runs the lines from top to bottom, and a value must be stored before it is used.',
+             screen="EXAM NOTE sticky: runs top to bottom; store first, then use."),
+        dict(part='Episode 6', who='host',
+             say='Next, the two mistakes that stop Python most often, and how to fix them.',
+             screen="Two red message cards, NameError and TypeError, face down. Fade out.",
+             hold=4, pause=2.0),
+    ]))

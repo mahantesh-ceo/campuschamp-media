@@ -745,5 +745,179 @@
     "seconds": 9.4
    }
   ]
+ },
+ {
+  "bite": "w1",
+  "episode": 6,
+  "title": "Watch it run",
+  "idea": "A whole program runs top to bottom: the comment is skipped, each = fills a box (str, float, int, bool), then the prints open the boxes, and the output comes out in the order of the code. A box must be filled before it is used.",
+  "check": "Parsons: \"Put the lines in the order the program runs them\"",
+  "covers": "walkthrough (patient_record.py, every step); boxes and types from Episodes 1 and 3; why the order matters (NameError if print comes first).",
+  "setting": "The same small planet; the patient_record.py code panel, the amber bar, a shelf of four boxes and the output panel. Narrator only.",
+  "words": 268,
+  "seconds": 150,
+  "beats": [
+   {
+    "id": "w1-01",
+    "speaker": "host",
+    "say": "Episode 1 showed a variable as a labelled box. Episode 3 gave every value a data type.",
+    "screen": "An 'Episode 1' pill over a labelled box; an 'Episode 3' pill over the four type tags.",
+    "part": "Episode 6",
+    "start": 0.0,
+    "seconds": 9.5
+   },
+   {
+    "id": "w1-02",
+    "speaker": "host",
+    "say": "Now, watch a whole program use them, line by line, as each box fills.",
+    "screen": "The patient_record.py panel types in; an empty shelf of four boxes and an empty output panel.",
+    "part": "Episode 6",
+    "start": 9.5,
+    "seconds": 8.0
+   },
+   {
+    "id": "w1-03",
+    "speaker": "host",
+    "say": "Press Run. The amber bar starts on line 1. It is a comment, so Python skips it.",
+    "screen": "Run is pressed; the bar lands on the comment line, the hash glows, the bar glides on.",
+    "code": "# Patient record\npatient_name = \"Ananya\"\nweight_kg = 52.5\ndose_mg_per_kg = 10\nin_stock = True\nprint(patient_name, \"weighs\", weight_kg, \"kg\")\nprint(\"Dose:\", weight_kg * dose_mg_per_kg, \"mg\")\nprint(\"In stock:\", in_stock)",
+    "highlight": 1,
+    "part": "Episode 6",
+    "start": 17.5,
+    "seconds": 9.5
+   },
+   {
+    "id": "w1-04",
+    "speaker": "host",
+    "say": "The next line stores the text Ananya in a box called patient name. It has quote marks, so it is a string.",
+    "screen": "Bar on line 2; the patient_name box fills with \"Ananya\" and gets a str tag.",
+    "code": "# Patient record\npatient_name = \"Ananya\"\nweight_kg = 52.5\ndose_mg_per_kg = 10\nin_stock = True\nprint(patient_name, \"weighs\", weight_kg, \"kg\")\nprint(\"Dose:\", weight_kg * dose_mg_per_kg, \"mg\")\nprint(\"In stock:\", in_stock)",
+    "highlight": 2,
+    "part": "Episode 6",
+    "start": 27.0,
+    "seconds": 12.0
+   },
+   {
+    "id": "w1-05",
+    "speaker": "host",
+    "say": "Then weight kg stores fifty two point five. It has a decimal point, so it is a float.",
+    "screen": "Bar on line 3; the weight_kg box fills with 52.5 and gets a float tag.",
+    "code": "# Patient record\npatient_name = \"Ananya\"\nweight_kg = 52.5\ndose_mg_per_kg = 10\nin_stock = True\nprint(patient_name, \"weighs\", weight_kg, \"kg\")\nprint(\"Dose:\", weight_kg * dose_mg_per_kg, \"mg\")\nprint(\"In stock:\", in_stock)",
+    "highlight": 3,
+    "part": "Episode 6",
+    "start": 39.0,
+    "seconds": 10.0
+   },
+   {
+    "id": "w1-06",
+    "speaker": "host",
+    "say": "The dose box stores ten milligrams per kilogram, a whole number. Its type is int.",
+    "screen": "Bar on line 4; the dose_mg_per_kg box fills with 10 and gets an int tag.",
+    "code": "# Patient record\npatient_name = \"Ananya\"\nweight_kg = 52.5\ndose_mg_per_kg = 10\nin_stock = True\nprint(patient_name, \"weighs\", weight_kg, \"kg\")\nprint(\"Dose:\", weight_kg * dose_mg_per_kg, \"mg\")\nprint(\"In stock:\", in_stock)",
+    "highlight": 4,
+    "part": "Episode 6",
+    "start": 49.0,
+    "seconds": 8.5
+   },
+   {
+    "id": "w1-07",
+    "speaker": "host",
+    "say": "And in stock stores True, with a capital T. That is a bool, short for boolean.",
+    "screen": "Bar on line 5; the in_stock box fills with True and gets a bool tag.",
+    "code": "# Patient record\npatient_name = \"Ananya\"\nweight_kg = 52.5\ndose_mg_per_kg = 10\nin_stock = True\nprint(patient_name, \"weighs\", weight_kg, \"kg\")\nprint(\"Dose:\", weight_kg * dose_mg_per_kg, \"mg\")\nprint(\"In stock:\", in_stock)",
+    "highlight": 5,
+    "part": "Episode 6",
+    "start": 57.5,
+    "seconds": 9.0
+   },
+   {
+    "id": "w1-08",
+    "speaker": "host",
+    "say": "Every box is full now, and each has its own data type. Nothing has been printed yet.",
+    "screen": "The four full boxes glow in their type colours; the output panel is still empty.",
+    "code": "# Patient record\npatient_name = \"Ananya\"\nweight_kg = 52.5\ndose_mg_per_kg = 10\nin_stock = True\nprint(patient_name, \"weighs\", weight_kg, \"kg\")\nprint(\"Dose:\", weight_kg * dose_mg_per_kg, \"mg\")\nprint(\"In stock:\", in_stock)",
+    "highlight": 5,
+    "part": "Episode 6",
+    "start": 66.5,
+    "seconds": 9.5
+   },
+   {
+    "id": "w1-09",
+    "speaker": "host",
+    "say": "Now print opens the boxes. Python looks inside patient name and weight kg, and shows their values.",
+    "screen": "Bar on line 6; values fly out of the two boxes into the output: Ananya weighs 52.5 kg.",
+    "code": "# Patient record\npatient_name = \"Ananya\"\nweight_kg = 52.5\ndose_mg_per_kg = 10\nin_stock = True\nprint(patient_name, \"weighs\", weight_kg, \"kg\")\nprint(\"Dose:\", weight_kg * dose_mg_per_kg, \"mg\")\nprint(\"In stock:\", in_stock)",
+    "highlight": 6,
+    "output": "Ananya weighs 52.5 kg",
+    "part": "Episode 6",
+    "start": 76.0,
+    "seconds": 9.5
+   },
+   {
+    "id": "w1-10",
+    "speaker": "host",
+    "say": "The next line multiplies the weight by the dose per kilogram. A float times an int gives a float, so the answer ends in point zero.",
+    "screen": "Bar on line 7; 52.5 * 10 glows; output: Dose: 525.0 mg, with .0 lit.",
+    "code": "# Patient record\npatient_name = \"Ananya\"\nweight_kg = 52.5\ndose_mg_per_kg = 10\nin_stock = True\nprint(patient_name, \"weighs\", weight_kg, \"kg\")\nprint(\"Dose:\", weight_kg * dose_mg_per_kg, \"mg\")\nprint(\"In stock:\", in_stock)",
+    "highlight": 7,
+    "output": "Dose: 525.0 mg",
+    "part": "Episode 6",
+    "start": 85.5,
+    "seconds": 14.0
+   },
+   {
+    "id": "w1-11",
+    "speaker": "host",
+    "say": "The last line shows the bool from the in stock box.",
+    "screen": "Bar on line 8; output: In stock: True.",
+    "code": "# Patient record\npatient_name = \"Ananya\"\nweight_kg = 52.5\ndose_mg_per_kg = 10\nin_stock = True\nprint(patient_name, \"weighs\", weight_kg, \"kg\")\nprint(\"Dose:\", weight_kg * dose_mg_per_kg, \"mg\")\nprint(\"In stock:\", in_stock)",
+    "highlight": 8,
+    "output": "In stock: True",
+    "part": "Episode 6",
+    "start": 99.5,
+    "seconds": 6.5
+   },
+   {
+    "id": "w1-12",
+    "speaker": "host",
+    "say": "Look at the output. It comes out in the same order as the code, from top to bottom.",
+    "screen": "Arrows link each print line to its output line, top to bottom.",
+    "code": "# Patient record\npatient_name = \"Ananya\"\nweight_kg = 52.5\ndose_mg_per_kg = 10\nin_stock = True\nprint(patient_name, \"weighs\", weight_kg, \"kg\")\nprint(\"Dose:\", weight_kg * dose_mg_per_kg, \"mg\")\nprint(\"In stock:\", in_stock)",
+    "highlight": 8,
+    "part": "Episode 6",
+    "start": 106.0,
+    "seconds": 10.0
+   },
+   {
+    "id": "w1-13",
+    "speaker": "host",
+    "say": "That order matters. Move the print above the boxes, and Python stops with a name error, because the box is not filled yet.",
+    "screen": "A small program with print first; the real NameError types below; the empty patient_name box glows red.",
+    "code": "print(patient_name, \"weighs\", weight_kg, \"kg\")\npatient_name = \"Ananya\"\nweight_kg = 52.5",
+    "highlight": 1,
+    "output": "Traceback (most recent call last):\n  File \"program.py\", line 1, in <module>\n    print(patient_name, \"weighs\", weight_kg, \"kg\")\n          ^^^^^^^^^^^^\nNameError: name 'patient_name' is not defined",
+    "part": "Episode 6",
+    "start": 116.0,
+    "seconds": 12.5
+   },
+   {
+    "id": "w1-14",
+    "speaker": "host",
+    "say": "For the exam, remember this. Python runs the lines from top to bottom, and a value must be stored before it is used.",
+    "screen": "EXAM NOTE sticky: runs top to bottom; store first, then use.",
+    "part": "Episode 6",
+    "start": 128.5,
+    "seconds": 12.5
+   },
+   {
+    "id": "w1-15",
+    "speaker": "host",
+    "say": "Next, the two mistakes that stop Python most often, and how to fix them.",
+    "screen": "Two red message cards, NameError and TypeError, face down. Fade out.",
+    "part": "Episode 6",
+    "start": 141.0,
+    "seconds": 9.4
+   }
+  ]
  }
 ]

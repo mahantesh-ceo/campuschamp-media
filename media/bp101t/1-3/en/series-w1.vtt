@@ -1,0 +1,129 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:04.564
+<v Narrator>Episode 1 showed a
+variable as a labelled box.
+
+2
+00:00:04.614 --> 00:00:07.815
+<v Narrator>Episode 3 gave every value a data type.
+
+3
+00:00:08.465 --> 00:00:14.428
+<v Narrator>Now, watch a whole program use them,
+line by line, as each box fills.
+
+4
+00:00:15.078 --> 00:00:16.189
+<v Narrator>Press Run.
+
+5
+00:00:16.239 --> 00:00:19.010
+<v Narrator>The amber bar starts on line 1.
+
+6
+00:00:19.060 --> 00:00:22.154
+<v Narrator>It is a comment, so Python skips it.
+
+7
+00:00:22.804 --> 00:00:27.753
+<v Narrator>The next line stores the text
+Ananya in a box called patient name.
+
+8
+00:00:27.803 --> 00:00:30.721
+<v Narrator>It has quote marks, so it is a string.
+
+9
+00:00:31.370 --> 00:00:34.906
+<v Narrator>Then weight kg stores
+fifty two point five.
+
+10
+00:00:34.956 --> 00:00:38.140
+<v Narrator>It has a decimal point, so it is a float.
+
+11
+00:00:38.790 --> 00:00:43.434
+<v Narrator>The dose box stores ten milligrams
+per kilogram, a whole number.
+
+12
+00:00:43.485 --> 00:00:45.234
+<v Narrator>Its type is int.
+
+13
+00:00:45.883 --> 00:00:49.436
+<v Narrator>And in stock stores
+True, with a capital T.
+
+14
+00:00:49.486 --> 00:00:52.559
+<v Narrator>That is a bool, short for boolean.
+
+15
+00:00:53.209 --> 00:00:57.173
+<v Narrator>Every box is full now, and
+each has its own data type.
+
+16
+00:00:57.223 --> 00:00:59.050
+<v Narrator>Nothing has been printed yet.
+
+17
+00:01:00.000 --> 00:01:02.360
+<v Narrator>Now print opens the boxes.
+
+18
+00:01:02.410 --> 00:01:07.648
+<v Narrator>Python looks inside patient name and
+weight kg, and shows their values.
+
+19
+00:01:08.298 --> 00:01:12.028
+<v Narrator>The next line multiplies the
+weight by the dose per kilogram.
+
+20
+00:01:12.078 --> 00:01:17.461
+<v Narrator>A float times an int gives a float,
+so the answer ends in point zero.
+
+21
+00:01:18.411 --> 00:01:22.100
+<v Narrator>The last line shows the
+bool from the in stock box.
+
+22
+00:01:22.751 --> 00:01:24.124
+<v Narrator>Look at the output.
+
+23
+00:01:24.174 --> 00:01:28.431
+<v Narrator>It comes out in the same order
+as the code, from top to bottom.
+
+24
+00:01:29.380 --> 00:01:31.371
+<v Narrator>That order matters.
+
+25
+00:01:31.421 --> 00:01:37.948
+<v Narrator>Move the print above the boxes, and Python stops
+with a name error, because the box is not filled yet.
+
+26
+00:01:38.898 --> 00:01:41.376
+<v Narrator>For the exam, remember this.
+
+27
+00:01:41.426 --> 00:01:47.465
+<v Narrator>Python runs the lines from top to bottom,
+and a value must be stored before it is used.
+
+28
+00:01:48.416 --> 00:01:54.314
+<v Narrator>Next, the two mistakes that stop
+Python most often, and how to fix them.
+
