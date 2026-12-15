@@ -32,6 +32,8 @@ def check_errors(c):
                 e.append("mcq answer out of range")
         if not _s(c.get("why")):
             e.append("mcq needs a non-empty why")
+        if "run" in c and not _s(c.get("run")):
+            e.append("mcq run must be non-empty code")
     elif t == "parsons":
         if c.get("mode") not in ("code", "steps"):
             e.append("parsons mode must be 'code' or 'steps'")

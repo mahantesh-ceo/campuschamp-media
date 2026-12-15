@@ -132,6 +132,30 @@ class T(unittest.TestCase):
             en["bites"][0]["check"]["answer"] = 5
         self.has(lesson_errors(self.build(m)), "answer out of range")
 
+    def test_mcq_empty_run_fails(self):
+        def m(en):
+            en["bites"][0]["check"]["run"] = "  "
+        self.has(lesson_errors(self.build(m)), "mcq run must be non-empty code")
+
+    def test_run_code_must_be_shown_in_question(self):
+        def m(en):
+            en["bites"][0]["md"] = "Read this."
+            en["bites"][0]["check"]["q"] = "What does this show?"
+            en["bites"][0]["check"]["run"] = "print(1)"
+        self.has(lesson_errors(self.build(m)), "run line 'print(1)' is not shown in the question")
+
+    def test_run_code_shown_in_md_passes(self):
+        def m(en):
+            en["bites"][0]["md"] = "```python\nx = 2\nprint(x)\n```"
+            en["bites"][0]["check"]["run"] = "x = 2\n\nprint(x)"
+        self.assertEqual(lesson_errors(self.build(m)), [])
+
+    def test_hi_bite_carries_run_fails(self):
+        def m(l, t):
+            if l == "hi":
+                t["bites"][0]["check"]["run"] = "print(1)"
+        self.has(lesson_errors(self.build(None, m)), "forbidden key 'run'")
+
     def test_fill_blank_count_mismatch_fails(self):
         def m(en):
             en["bites"][6]["check"]["blanks"] = [["1"], ["2"]]

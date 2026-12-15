@@ -875,7 +875,8 @@
           "<class 'bool'>"
         ],
         "answer": 2,
-        "why": "\"500\" is in quotes, so it is text (a string), not a number."
+        "why": "\"500\" is in quotes, so it is text (a string), not a number.",
+        "run": "print(type(\"500\"))"
       },
       "clip": {
         "episode": 1,
@@ -904,7 +905,8 @@
           "500 3"
         ],
         "answer": 1,
-        "why": "\"500\" is in quotes, so it is text. With text, * repeats it: 500500500. Without quotes, 500 * 3 gives 1500."
+        "why": "\"500\" is in quotes, so it is text. With text, * repeats it: 500500500. Without quotes, 500 * 3 gives 1500.",
+        "run": "dose = \"500\"\nprint(dose * 3)"
       },
       "clip": {
         "episode": 1,

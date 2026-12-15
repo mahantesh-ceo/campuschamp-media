@@ -20,7 +20,7 @@ else:
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 BP_DIR = os.path.join(ROOT, "content", "bp101t")
 FORBIDDEN = ["id", "media", "clip", "film", "practice", "type", "mode", "answer", "blanks", "wrong", "lines",
-             "distractors", "starterCode", "expectedOutput", "mustContain"]
+             "distractors", "starterCode", "expectedOutput", "mustContain", "run"]
 
 # Video budget (founder, 2026-12-15): one concept film per lesson; walkthrough, practice and recap bites
 # have no video; error bites use shared clips from error-films.json.
@@ -182,6 +182,16 @@ def lesson_errors(lesson_dir, langs=("hi", "kn")):
     for b in bites:
         if b.get("check") is not None:
             e += [f"{lid}: bite {b.get('id')}: {m}" for m in check_errors(b["check"])]
+    # Predict, then run: the code must be readable in the question, since an app without Run shows only q and md
+    for b in bites:
+        c = _chk(b)
+        run = c.get("run")
+        if not isinstance(run, str):
+            continue
+        shown = f"{c.get('q') or ''}\n{b.get('md') or ''}"
+        for line in (x.strip() for x in run.splitlines()):
+            if line and line not in shown:
+                e.append(f"{lid}: bite {b.get('id')}: run line {line!r} is not shown in the question")
     for b in bites:
         c = _chk(b)
         if c.get("type") == "parsons" and c.get("mode") != "code":
