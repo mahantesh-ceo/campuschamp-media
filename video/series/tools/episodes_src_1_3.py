@@ -4,7 +4,7 @@
 # Narrator only, same planet, art kit and conventions as chapters 1.1 and 1.2.
 
 # Full planned order; build.py accepts any approved prefix of it.
-ORDER = ['c1', 'c2', 'c3', 'c4', 'c5', 'w1', 'e1', 'p1', 'p2', 'p3', 'p4', 'r2']
+ORDER = ['c1', 'c2', 'c3', 'c4', 'c5', 'w1', 'e1']  # video budget, 2026-12-15: no practice or recap films
 
 # One quantity said in words counts as one number.
 SINGLE_QUANTITIES = {('six', 'hundred', 'fifty'), ('fifty', 'two', 'five'), ('five', 'hundred', 'five', 'hundred', 'five', 'hundred')}  # the repeated text read aloud  # 'fifty two point five' is one weight

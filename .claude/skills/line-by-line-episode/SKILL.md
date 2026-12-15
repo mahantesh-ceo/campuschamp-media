@@ -8,6 +8,18 @@ description: Build, check and ship one episode of the Campus Champ "Line by Line
 Work on **one episode at a time**: script → voice → render → frame check → founder approval → commit → next.
 English only for now. Never start the next episode before the founder approves the current one.
 
+## Video budget (founder, 2026-12-15)
+
+- Each lesson gets **one** concept film, 3–4 minutes, on the concept bite that carries the lesson's
+  central idea. Choose that bite when the lesson's bites are written.
+- Walkthrough, practice and recap bites get no film. The in-app step-through, the task card and the
+  quiz from memory do that job.
+- Error bites use clips from `content/bp101t/error-films.json`. Each clip covers one error, names no
+  lesson number and has no "next" hook, so any lesson can reuse it. Make a new clip only when no
+  existing clip covers that error.
+- `tools/pathway/validate_bp101t_bites.py` enforces this. Lessons 1.1–1.3 keep the films already
+  approved; lesson 1.3's episodes end at e1.
+
 ## Where things are (run from the repo root unless stated)
 
 - Script source: `video/series/tools/episodes_src.py`. Build with
