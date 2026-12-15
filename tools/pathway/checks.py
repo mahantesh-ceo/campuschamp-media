@@ -84,6 +84,8 @@ def check_errors(c):
             e.append(f"{t} needs expectedOutput")
         if not isinstance(c.get("hints"), list):
             e.append(f"{t} hints must be a list")
+        if "stdin" in c and not isinstance(c["stdin"], str):
+            e.append(f"{t} stdin must be text, one value per input() line")
     else:
         e.append(f"unknown check type {t!r}")
     return [f"{t}: {x}" if not x.startswith(str(t)) else x for x in e]

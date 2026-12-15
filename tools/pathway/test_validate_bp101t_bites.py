@@ -171,6 +171,25 @@ class T(unittest.TestCase):
             en["bites"][-1]["check"]["expectedOutput"] = "wrong"
         self.has(lesson_errors(self.build(m)), "practice mismatch")
 
+    def test_practice_stdin_must_match_task(self):
+        def m(en):
+            en["tasks"][-1]["stdin"] = "Ananya"
+        self.has(lesson_errors(self.build(m)), "stdin differs from task")
+        def ok(en):
+            en["tasks"][-1]["stdin"] = "Ananya"
+            en["bites"][-1]["check"]["stdin"] = "Ananya"
+        self.assertEqual(lesson_errors(self.build(ok)), [])
+
+    def test_write_stdin_must_be_text(self):
+        c = {"type": "write", "prompt": "p", "starterCode": "", "expectedOutput": "1", "hints": [], "stdin": 4}
+        self.has(check_errors(c), "stdin must be text")
+
+    def test_hi_bite_carries_stdin_fails(self):
+        def m(l, t):
+            if l == "hi":
+                t["bites"][-1]["check"]["stdin"] = "x"
+        self.has(lesson_errors(self.build(None, m)), "forbidden key 'stdin'")
+
     def test_hi_bite_count_differs_fails(self):
         self.has(lesson_errors(self.build(None, lambda l, t: l == "hi" and t["bites"].pop())), "hi: bite count")
 

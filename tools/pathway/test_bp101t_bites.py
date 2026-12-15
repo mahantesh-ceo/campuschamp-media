@@ -134,6 +134,13 @@ class T(unittest.TestCase):
                                       {"text": "print(x)", "indent": 1}, {"text": "y = 2", "indent": 0},
                                       {"text": "z = 3", "indent": 0}])
 
+    def test_practice_check_carries_task_stdin(self):
+        L = lesson()
+        L["tasks"][1]["stdin"] = "Ananya\n52"
+        p = by_id(propose_bites(L, {}))
+        self.assertEqual(p["p2"]["check"]["stdin"], "Ananya\n52")
+        self.assertNotIn("stdin", p["p1"]["check"])
+
     def test_no_video_bite(self):
         ids = [b["id"] for b in propose_bites(lesson(), {"9-9": [ep(1, "top", "Intro talk", ["A", "B", "C"])]})]
         self.assertNotIn("v1", ids)

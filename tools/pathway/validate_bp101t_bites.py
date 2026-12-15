@@ -20,7 +20,7 @@ else:
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 BP_DIR = os.path.join(ROOT, "content", "bp101t")
 FORBIDDEN = ["id", "media", "clip", "film", "practice", "type", "mode", "answer", "blanks", "wrong", "lines",
-             "distractors", "starterCode", "expectedOutput", "mustContain", "run"]
+             "distractors", "starterCode", "expectedOutput", "mustContain", "run", "stdin"]
 
 # Video budget (founder, 2026-12-15): one concept film per lesson; walkthrough, practice and recap bites
 # have no video; error bites use shared clips from error-films.json.
@@ -205,7 +205,7 @@ def lesson_errors(lesson_dir, langs=("hi", "kn")):
     else:
         for i, (p, t) in enumerate(zip(practice, tasks)):
             c = _chk(p)
-            for k in ("starterCode", "expectedOutput"):
+            for k in ("starterCode", "expectedOutput", "stdin"):
                 if c.get(k) != t.get(k):
                     e.append(f"{lid}: practice mismatch: bite {p.get('id')} {k} differs from task {i + 1}")
 
