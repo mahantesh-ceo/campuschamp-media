@@ -370,5 +370,48 @@ class T(unittest.TestCase):
         self.assertEqual(lesson_errors(self.build(mut, lid_name="1-3"), langs=()), [])
 
 
+    # error-film library: shared clips error bites reuse across lessons
+    def write_reg(self, lid, obj_or_text):
+        with open(os.path.join(os.path.dirname(lid), "error-films.json"), "w") as f:
+            f.write(obj_or_text if isinstance(obj_or_text, str) else json.dumps(obj_or_text))
+
+    def test_error_film_from_library_passes_policy(self):
+        lid = self.build(lambda en: add_bite(en, {"id": "e1", "title": "E", "md": "m", "film": LIB}), lid_name="1-4")
+        self.write_reg(lid, {"films": [{"id": "name-error", "errors": ["NameError"], "title": "NameError", "film": LIB}]})
+        errs = lesson_errors(lid, langs=())
+        self.assertFalse(any("error film must come from" in e for e in errs), errs)
+
+    def test_error_film_not_in_library_rejected(self):
+        lid = self.build(lambda en: add_bite(en, {"id": "e1", "title": "E", "md": "m", "film": FILM}), lid_name="1-4")
+        self.write_reg(lid, {"films": []})
+        self.has(lesson_errors(lid, langs=()), "bite e1: an error film must come from error-films.json")
+
+    def test_library_entry_outside_errors_folder_rejected(self):
+        lid = self.build(lid_name="1-4")
+        self.write_reg(lid, {"films": [{"id": "x", "errors": ["NameError"], "title": "x", "film": FILM}]})
+        self.has(lesson_errors(lid, langs=()), "error-films.json: x: mp4 must be under media/bp101t/errors/")
+
+    def test_missing_registry_is_empty(self):
+        lid = self.build(lambda en: add_bite(en, {"id": "e1", "title": "E", "md": "m", "film": FILM}), lid_name="1-4")
+        self.has(lesson_errors(lid, langs=()), "an error film must come from error-films.json")
+
+    def test_bad_registry_reported(self):
+        lid = self.build(lid_name="1-4")
+        self.write_reg(lid, "{not json")
+        self.has(lesson_errors(lid, langs=()), "error-films.json: cannot read")
+        self.write_reg(lid, {"nope": 1})
+        self.has(lesson_errors(lid, langs=()), "error-films.json: needs a films list")
+
+    def test_error_film_not_object(self):
+        lid = self.build(lambda en: add_bite(en, {"id": "e1", "title": "E", "md": "m", "film": "x.mp4"}), lid_name="1-4")
+        errs = lesson_errors(lid, langs=())
+        self.has(errs, "film needs an mp4 path")
+        self.assertFalse(any("error film must come from" in e for e in errs), errs)
+
+    def test_legacy_error_film_not_checked(self):
+        lid = self.build(lambda en: add_bite(en, {"id": "e1", "title": "E", "md": "m", "film": FILM}), lid_name="1-3")
+        self.assertEqual(lesson_errors(lid, langs=()), [])
+
+
 if __name__ == "__main__":
     unittest.main()

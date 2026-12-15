@@ -45,7 +45,32 @@ def bite_role(b):
     return "other"
 
 
-def video_budget_errors(lid, bites):
+ERROR_FILM_DIR = "media/bp101t/errors/"
+
+
+def load_error_films(bp_dir):
+    """The shared error clips in <bp_dir>/error-films.json, and any problems with that file. No file is an empty library."""
+    path = os.path.join(bp_dir, "error-films.json")
+    if not os.path.exists(path):
+        return [], []
+    try:
+        reg = _load(path)
+    except (OSError, ValueError) as ex:
+        return [], [f"error-films.json: cannot read: {ex}"]
+    films = reg.get("films") if isinstance(reg, dict) else None
+    if not isinstance(films, list):
+        return [], ["error-films.json: needs a films list"]
+    e = []
+    for f in films:
+        fm = f.get("film") if isinstance(f, dict) else None
+        mp4 = fm.get("mp4") if isinstance(fm, dict) else None
+        if not (isinstance(mp4, str) and mp4.startswith(ERROR_FILM_DIR)):
+            fid = f.get("id") if isinstance(f, dict) else f
+            e.append(f"error-films.json: {fid}: mp4 must be under {ERROR_FILM_DIR}")
+    return [f for f in films if isinstance(f, dict)], e
+
+
+def video_budget_errors(lid, bites, bp_dir):
     e = []
     if lid not in PR_FILM_LEGACY:
         for b in bites:
@@ -58,6 +83,12 @@ def video_budget_errors(lid, bites):
         ids = [str(b.get("id")) for b in bites if "film" in b and bite_role(b) == "concept"]
         if len(ids) > 1:
             e.append(f"{lid}: one concept film per lesson, found {len(ids)} ({', '.join(ids)})")
+        library, reg_errors = load_error_films(bp_dir)
+        e += reg_errors
+        for b in bites:
+            if bite_role(b) == "error" and isinstance(b.get("film"), dict) \
+                    and not any(b["film"] == f.get("film") for f in library):
+                e.append(f"{lid}: bite {b.get('id')}: an error film must come from error-films.json")
     return e
 
 
@@ -228,7 +259,7 @@ def lesson_errors(lesson_dir, langs=("hi", "kn")):
             if path is not None and not (isinstance(path, str) and os.path.isfile(os.path.join(ROOT, path))):
                 e.append(f"{lid}: bite {bid}: film {key} {path!r} not found")
 
-    e += video_budget_errors(lid, bites)
+    e += video_budget_errors(lid, bites, os.path.dirname(os.path.normpath(lesson_dir)))
 
     anim_ids = {a.get("id") for a in en.get("animations") or []}
     for b in bites:
