@@ -733,5 +733,260 @@
       "term": "Menu-driven program",
       "meaning": "A program that shows a list of choices in a loop, runs the one the user picks, and repeats until the user chooses to exit."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "Plan before you code",
+      "md": "Professional programmers split a problem into small jobs, and write **one function per job**. For a BMI tool:\n\n1. **Calculate** the BMI from weight and height: `bmi(weight_kg, height_m)`.\n2. **Classify** the number into a category: `bmi_category(value)`.\n3. **Show** the result to the user with `print()`.\n\nEach function is short, has a clear name, and can be tested on its own. If the category limits change, you edit **one** function, and every part of the program that uses it is updated.\n\n> **One function, one job.** If you can't describe what a function does in one short sentence, split it into two.",
+      "check": {
+        "type": "mcq",
+        "q": "Why does this lesson put each calculation in its own function?",
+        "options": [
+          "Python requires it",
+          "It runs faster",
+          "It can be reused, tested and fixed in one place",
+          "To avoid using if"
+        ],
+        "answer": 2,
+        "why": "Small named functions are reusable, easy to test, and fixed once for every caller."
+      }
+    },
+    {
+      "id": "c2",
+      "title": "Calculator 1: BMI",
+      "md": "**Body Mass Index** is weight in kilograms divided by the square of height in metres: BMI = weight ÷ height². In Python, `**` means \"to the power of\" (Lesson 1.4), so height² is `height_m ** 2`.\n\n```python\ndef bmi(weight_kg, height_m):\n    return weight_kg / height_m ** 2\n\ndef bmi_category(value):\n    if value < 18.5:\n        return \"Underweight\"\n    elif value < 25:\n        return \"Normal\"\n    elif value < 30:\n        return \"Overweight\"\n    else:\n        return \"Obese\"\n\nb = bmi(68, 1.70)\nprint(f\"BMI: {b:.1f} ({bmi_category(b)})\")\n```\n\nThis prints `BMI: 23.5 (Normal)`, because 68 ÷ 1.70² = 68 ÷ 2.89 ≈ 23.5.\n\nNotice that `bmi_category` **returns** text instead of printing it. That makes it reusable: the same function could fill a label, a report or a screen.\n\n> **Indian cut-offs.** These are the WHO categories. Indian guidelines use lower limits for adults: overweight from 23, obese from 25. Changing one function is all it would take.",
+      "media": {
+        "kind": "animation",
+        "ref": "pipeline"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "A patient weighs 72 kg and is 1.80 m tall. What does this print?",
+        "options": [
+          "40.0",
+          "22.2",
+          "20.0",
+          "25.9"
+        ],
+        "answer": 1,
+        "why": "72 ÷ 1.80² = 72 ÷ 3.24 ≈ 22.2.",
+        "snippet": "def bmi(weight_kg, height_m):\n    return weight_kg / height_m ** 2\n\nprint(f\"{bmi(72, 1.80):.1f}\")",
+        "run": "def bmi(weight_kg, height_m):\n    return weight_kg / height_m ** 2\n\nprint(f\"{bmi(72, 1.80):.1f}\")"
+      }
+    },
+    {
+      "id": "c3",
+      "title": "Calculator 2: children's doses",
+      "md": "Two classic rules from pharmacology estimate a child's dose from the adult dose:\n\n- **Young's rule** (by age, for children 1 to 12 years): child dose = age ÷ (age + 12) × adult dose.\n- **Clark's rule** (by weight): child dose = weight in kg ÷ 70 × adult dose. (The original rule uses pounds and 150; 70 kg is the usual metric version.)\n\nEach rule becomes a one-line function:\n\n```python\ndef youngs_rule(age, adult_dose):\n    return age / (age + 12) * adult_dose\n\ndef clarks_rule(weight_kg, adult_dose):\n    return weight_kg / 70 * adult_dose\n\nprint(\"Young's rule:\", round(youngs_rule(6, 500)), \"mg\")\nprint(\"Clark's rule:\", round(clarks_rule(20, 500)), \"mg\")\n```\n\nThis prints:\n\n```\nYoung's rule: 167 mg\nClark's rule: 143 mg\n```\n\n6 ÷ 18 × 500 = 166.67, and 20 ÷ 70 × 500 = 142.86. **round()** rounds to the nearest whole number, which is easier to read on a label.\n\n> **round().** round(x) gives the nearest whole number; round(x, 1) keeps one decimal place. round(166.67) is 167.",
+      "check": {
+        "type": "mcq",
+        "q": "A 12-year-old, adult dose 500 mg. What does this print?",
+        "options": [
+          "250",
+          "500",
+          "42",
+          "300"
+        ],
+        "answer": 0,
+        "why": "12 ÷ (12 + 12) × 500 = 0.5 × 500 = 250.",
+        "snippet": "def youngs_rule(age, adult_dose):\n    return age / (age + 12) * adult_dose\n\nprint(round(youngs_rule(12, 500)))",
+        "run": "def youngs_rule(age, adult_dose):\n    return age / (age + 12) * adult_dose\n\nprint(round(youngs_rule(12, 500)))"
+      }
+    },
+    {
+      "id": "c4",
+      "title": "Adding safety checks",
+      "md": "A calculator used for doses must refuse nonsense and respect limits. Put the checks **inside** the function, so every caller gets them for free:\n\n```python\ndef safe_dose(weight_kg, mg_per_kg, max_mg):\n    if weight_kg <= 0:\n        return 0\n    dose = weight_kg * mg_per_kg\n    if dose > max_mg:\n        dose = max_mg\n    return dose\n```\n\nThe function returns 0 for a weight that makes no sense, works out the mg-per-kg dose, and caps it at the maximum. A `return` inside an `if` ends the function early, so the lines below it don't run.",
+      "check": {
+        "type": "mcq",
+        "q": "Someone typed a weight of -5 kg. What does this print?",
+        "options": [
+          "0",
+          "-75",
+          "500",
+          "Error"
+        ],
+        "answer": 0,
+        "why": "-5 <= 0 is True, so the first return ends the function with 0. The lines below it never run.",
+        "snippet": "def safe_dose(weight_kg, mg_per_kg, max_mg):\n    if weight_kg <= 0:\n        return 0\n    dose = weight_kg * mg_per_kg\n    if dose > max_mg:\n        dose = max_mg\n    return dose\n\nprint(safe_dose(-5, 15, 500))",
+        "run": "def safe_dose(weight_kg, mg_per_kg, max_mg):\n    if weight_kg <= 0:\n        return 0\n    dose = weight_kg * mg_per_kg\n    if dose > max_mg:\n        dose = max_mg\n    return dose\n\nprint(safe_dose(-5, 15, 500))"
+      }
+    },
+    {
+      "id": "c5",
+      "title": "Many patients with one loop",
+      "md": "Because the calculation lives in a function, a **loop** can use it for a whole ward of patients:\n\n```python\nfor w in [10, 20, 40]:\n    print(f\"{w} kg: {safe_dose(w, 15, 500)} mg\")\n```\n\nThis prints:\n\n```\n10 kg: 150 mg\n20 kg: 300 mg\n40 kg: 500 mg\n```\n\nThe 40 kg child would get 15 × 40 = 600 mg, but the function capped it at 500. Functions, `if` and loops together: that is the whole of Unit II in four lines.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "900",
+          "950",
+          "1050",
+          "500"
+        ],
+        "answer": 1,
+        "why": "150 + 300 + 500 = 950. The 40 kg dose of 600 mg was capped at 500.",
+        "snippet": "def safe_dose(weight_kg, mg_per_kg, max_mg):\n    if weight_kg <= 0:\n        return 0\n    dose = weight_kg * mg_per_kg\n    if dose > max_mg:\n        dose = max_mg\n    return dose\n\ntotal = 0\nfor w in [10, 20, 40]:\n    total += safe_dose(w, 15, 500)\nprint(total)",
+        "run": "def safe_dose(weight_kg, mg_per_kg, max_mg):\n    if weight_kg <= 0:\n        return 0\n    dose = weight_kg * mg_per_kg\n    if dose > max_mg:\n        dose = max_mg\n    return dose\n\ntotal = 0\nfor w in [10, 20, 40]:\n    total += safe_dose(w, 15, 500)\nprint(total)"
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "Put the lines in the order the program runs them",
+        "lines": [
+          {
+            "text": "def bmi(weight_kg, height_m):",
+            "indent": 0
+          },
+          {
+            "text": "return weight_kg / height_m ** 2",
+            "indent": 1
+          },
+          {
+            "text": "def category(value):",
+            "indent": 0
+          },
+          {
+            "text": "if value < 18.5:",
+            "indent": 1
+          },
+          {
+            "text": "return \"Underweight\"",
+            "indent": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "Calculators fail when the inputs are wrong. These are the two most common errors.\n\n**A height of zero**\n\nDividing by zero is impossible. Check the input first, for example `if height_m <= 0: return 0`, or ask the user again.\n\n```python\ndef bmi(weight_kg, height_m):\n    return weight_kg / height_m ** 2\n\nprint(bmi(68, 0))\n```\n\n```text\nZeroDivisionError: division by zero\n```\n\n**A number that is still text**\n\n`input()` always gives text. Convert it before calculating: `weight = float(input(\"Weight (kg): \"))`.\n\n```python\ndef bmi(weight_kg, height_m):\n    return weight_kg / height_m ** 2\n\nweight = \"68\"  # typed by the user\nprint(bmi(weight, 1.70))\n```\n\n```text\nTypeError: unsupported operand type(s) for /: 'str' and 'float'\n```",
+      "check": {
+        "type": "mcq",
+        "q": "This stops with a ZeroDivisionError. Which line, at the start of bmi(), prevents it?",
+        "options": [
+          "if height_m <= 0: return 0",
+          "if weight_kg > 0: return 0",
+          "weight_kg = 0",
+          "height_m = height_m ** 2"
+        ],
+        "answer": 0,
+        "why": "Checking the height first means Python never divides by zero.",
+        "snippet": "def bmi(weight_kg, height_m):\n    return weight_kg / height_m ** 2\n\nprint(bmi(68, 0))"
+      }
+    },
+    {
+      "id": "p1",
+      "title": "Complete the BMI function",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Make **bmi()** return weight divided by height squared. The print is already written; the output must be exactly:",
+        "starterCode": "def bmi(weight_kg, height_m):\n    pass  # replace with a return\n\nprint(f\"BMI: {bmi(80, 1.75):.1f}\")",
+        "expectedOutput": "BMI: 26.1",
+        "hints": [
+          "Height squared is height_m ** 2.",
+          "    return weight_kg / height_m ** 2"
+        ],
+        "mustContain": [
+          "return",
+          "** 2"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Return the category",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Complete **bmi_category()** with **if-elif-else**: under 18.5 \"Underweight\", under 25 \"Normal\", under 30 \"Overweight\", otherwise \"Obese\". For 26.1, the output must be exactly:",
+        "starterCode": "def bmi_category(value):\n    pass  # replace with if-elif-else and returns\n\nprint(bmi_category(26.1))",
+        "expectedOutput": "Overweight",
+        "hints": [
+          "Each branch returns a word: return \"Normal\"",
+          "    if value < 18.5:\n        return \"Underweight\"\n    elif value < 25:\n        return \"Normal\"\n    elif value < 30:\n        return \"Overweight\"\n    else:\n        return \"Obese\""
+        ],
+        "mustContain": [
+          "elif",
+          "return"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Young's rule",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Write **youngs_rule(age, adult_dose)** that returns age ÷ (age + 12) × adult dose. For a 4-year-old and an adult dose of 500 mg, the output must be exactly:",
+        "starterCode": "# Define youngs_rule(age, adult_dose) here\n\n\ndose = youngs_rule(4, 500)\nprint(f\"Child dose: {round(dose)} mg\")",
+        "expectedOutput": "Child dose: 125 mg",
+        "hints": [
+          "Brackets matter: age / (age + 12) * adult_dose",
+          "def youngs_rule(age, adult_dose):\n    return age / (age + 12) * adult_dose"
+        ],
+        "mustContain": [
+          "def youngs_rule",
+          "return"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "title": "Find the bug",
+      "practice": true,
+      "check": {
+        "type": "fixbug",
+        "prompt": "By Clark's rule, a 35 kg child with an adult dose of 400 mg should get 35 ÷ 70 × 400 = 200 mg. This program says 0 mg, and there is no error. Fix it so the output is exactly:",
+        "starterCode": "def clarks_rule(weight_kg, adult_dose):\n    return weight_kg / (70 * adult_dose)\n\nprint(\"Dose:\", round(clarks_rule(35, 400)), \"mg\")",
+        "expectedOutput": "Dose: 200 mg",
+        "hints": [
+          "Work out what the brackets make Python divide by.",
+          "The brackets make it divide by 28000. Write weight_kg / 70 * adult_dose."
+        ],
+        "mustContain": [
+          "def clarks_rule"
+        ]
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "Using the bmi_category function from this lesson, what does bmi_category(30) return?",
+        "options": [
+          "Normal",
+          "Overweight",
+          "Obese",
+          "Error"
+        ],
+        "answer": 2,
+        "why": "30 < 30 is False, so none of the conditions is True and the else branch returns Obese."
+      }
+    }
   ]
 }
