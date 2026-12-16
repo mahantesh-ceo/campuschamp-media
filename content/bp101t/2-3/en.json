@@ -722,5 +722,257 @@
       "term": "Accumulator",
       "meaning": "A variable that collects a result across a loop, such as a total that starts at 0 and grows with +=."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "Repeating without copying",
+      "md": "A **for loop** runs the same block again and again, once for each value it is given:\n\n```python\nfor day in range(1, 4):\n    print(f\"Day {day}: 1 tablet\")\nprint(\"Course complete\")\n```\n\nThis prints:\n\n```\nDay 1: 1 tablet\nDay 2: 1 tablet\nDay 3: 1 tablet\nCourse complete\n```\n\nEach time round, the **loop variable** `day` takes the next value: first 1, then 2, then 3. One run of the block is called an **iteration**.\n\nThe rules you know from `if` apply here too: the `for` line ends with a **colon**, and the block is **indented with 4 spaces**. `print(\"Course complete\")` is not indented, so it runs **once**, after the loop has finished.\n\n> **Loop.** A block of code that runs again and again. A for loop runs it once for each value; each run is one iteration.",
+      "media": {
+        "kind": "animation",
+        "ref": "loop"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "How many times is \"Done\" printed?",
+        "options": [
+          "Once",
+          "3 times",
+          "4 times",
+          "Never"
+        ],
+        "answer": 0,
+        "why": "print(\"Done\") is not indented, so it is outside the loop. It runs once, after the loop finishes.",
+        "snippet": "for day in range(1, 4):\n    print(\"Tablet\")\nprint(\"Done\")"
+      }
+    },
+    {
+      "id": "c2",
+      "title": "range(): a run of numbers",
+      "md": "**range()** makes the numbers a loop goes through. It has three forms:\n\n| You write | You get |\n|---|---|\n| `range(5)` | 0, 1, 2, 3, 4 |\n| `range(1, 6)` | 1, 2, 3, 4, 5 |\n| `range(0, 24, 8)` | 0, 8, 16 |\n\nThe third number is the **step**: how much to add each time. A medicine taken every 8 hours:\n\n```python\nfor hour in range(0, 24, 8):\n    print(f\"Dose at {hour}:00\")\n```\n\nThis prints:\n\n```\nDose at 0:00\nDose at 8:00\nDose at 16:00\n```\n\n> **The stop number is never included.** range(1, 6) stops just before 6, like a slice. For days 1 to 30, write range(1, 31).",
+      "check": {
+        "type": "mcq",
+        "q": "What does range(0, 10, 5) give?",
+        "options": [
+          "0, 5",
+          "0, 5, 10",
+          "5, 10",
+          "0 to 10"
+        ],
+        "answer": 0,
+        "why": "Start at 0, add 5 each time, and stop before 10."
+      }
+    },
+    {
+      "id": "c3",
+      "title": "Looping over text and lists",
+      "md": "A `for` loop can go through more than numbers. It can visit each character of a **string**, or each item of a **list**: a set of values inside square brackets, separated by commas.\n\n```python\nfor letter in \"DOSE\":\n    print(letter)\n\ndrugs = [\"Paracetamol\", \"Amoxicillin\", \"Cetirizine\"]\nfor drug in drugs:\n    print(drug.upper())\n```\n\nThis prints:\n\n```\nD\nO\nS\nE\nPARACETAMOL\nAMOXICILLIN\nCETIRIZINE\n```\n\nThe loop variable takes each item in turn, from the first to the last. You'll learn much more about lists in Unit III.",
+      "check": {
+        "type": "mcq",
+        "q": "What is printed?",
+        "options": [
+          "ABC on one line",
+          "A, B and C on separate lines",
+          "3",
+          "Error"
+        ],
+        "answer": 1,
+        "why": "The loop visits each character, and each print starts a new line.",
+        "snippet": "for ch in \"ABC\":\n    print(ch)"
+      }
+    },
+    {
+      "id": "c4",
+      "title": "Adding up with a loop",
+      "md": "To add up values, start a **total** at 0 **before** the loop, and add to it **inside** the loop. This is called an **accumulator**.\n\nAn adult's paracetamol doses for one day:\n\n```python\ndoses = [500, 500, 650, 500]\ntotal = 0\nfor dose in doses:\n    total += dose\nprint(\"Total today:\", total, \"mg\")\nif total > 4000:\n    print(\"Above the daily limit!\")\n```\n\nThis prints `Total today: 2150 mg`. Nothing else prints, because 2150 is not above 4000 mg, the usual daily limit for adults.\n\n`total += dose` is the shortcut from Lesson 1.4: it means `total = total + dose`.\n\n> **Start the total outside the loop.** If total = 0 is inside the loop, it goes back to 0 every time round, and you only get the last value.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "3",
+          "4",
+          "6",
+          "10"
+        ],
+        "answer": 2,
+        "why": "1 + 2 + 3 = 6.",
+        "snippet": "total = 0\nfor n in range(1, 4):\n    total += n\nprint(total)",
+        "run": "total = 0\nfor n in range(1, 4):\n    total += n\nprint(total)"
+      }
+    },
+    {
+      "id": "c5",
+      "title": "An if inside a loop",
+      "md": "A loop and an `if` work well together: the loop visits every value, and the `if` picks out the ones that matter. Here, a nurse's temperature readings are checked for fever, and counted:\n\n```python\ntemps = [36.8, 38.4, 37.1, 39.6]\nfevers = 0\nfor temp in temps:\n    if temp >= 38.0:\n        print(temp, \"is a fever\")\n        fevers += 1\nprint(\"Readings with fever:\", fevers)\n```\n\nThis prints:\n\n```\n38.4 is a fever\n39.6 is a fever\nReadings with fever: 2\n```\n\nThe `if` block has 8 spaces, because it is inside the loop. The last `print` has none, so it runs once, after all the readings are checked.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 1,
+        "why": "38.5 and 39.1 are 38.0 or more, so fevers goes up twice.",
+        "snippet": "temps = [37.0, 38.5, 39.1, 36.9]\nfevers = 0\nfor t in temps:\n    if t >= 38.0:\n        fevers += 1\nprint(fevers)",
+        "run": "temps = [37.0, 38.5, 39.1, 36.9]\nfevers = 0\nfor t in temps:\n    if t >= 38.0:\n        fevers += 1\nprint(fevers)"
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "Put the lines in the order the program runs them",
+        "lines": [
+          {
+            "text": "total = 0",
+            "indent": 0
+          },
+          {
+            "text": "for day in range(1, 4):",
+            "indent": 0
+          },
+          {
+            "text": "total += 2",
+            "indent": 1
+          },
+          {
+            "text": "print(f\"Day {day}: 2 tablets\")",
+            "indent": 1
+          },
+          {
+            "text": "print(\"Tablets needed:\", total)",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "These two errors come from the for line itself.\n\n**Forgetting the colon**\n\nLike `if`, the `for` line must end with a colon: `for day in range(1, 4):`.\n\n```python\nfor day in range(1, 4)\n    print(day)\n```\n\n```text\nSyntaxError: expected ':'\n```\n\n**Giving range() text instead of a number**\n\n`\"5\"` is a string, for example from `input()`. `range()` needs an integer. Convert it first: `range(int(days))`.\n\n```python\ndays = \"5\"\nfor day in range(days):\n    print(day)\n```\n\n```text\nTypeError: 'str' object cannot be interpreted as an integer\n```",
+      "check": {
+        "type": "mcq",
+        "q": "This stops with a SyntaxError. What is missing?",
+        "options": [
+          "A colon at the end of the for line",
+          "Brackets around day",
+          "Quotes around range",
+          "4 more spaces before print"
+        ],
+        "answer": 0,
+        "why": "Like if, a for line must end with a colon: for day in range(1, 4):",
+        "snippet": "for day in range(1, 4)\n    print(day)"
+      }
+    },
+    {
+      "id": "p1",
+      "title": "Number the doses",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Use a **for loop** with **range()** to print the three doses of the day, exactly:",
+        "starterCode": "# Print Dose 1, Dose 2 and Dose 3 with a for loop\n",
+        "expectedOutput": "Dose 1\nDose 2\nDose 3",
+        "hints": [
+          "range(1, 4) gives 1, 2 and 3.",
+          "for n in range(1, 4):\n    print(f\"Dose {n}\")"
+        ],
+        "mustContain": [
+          "for",
+          "range("
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Every 6 hours",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "An antibiotic is given every 6 hours, starting at midnight. Use **range() with a step** so the output is exactly:",
+        "starterCode": "# Print the dose times for one day, every 6 hours\n",
+        "expectedOutput": "Dose at 0:00\nDose at 6:00\nDose at 12:00\nDose at 18:00",
+        "hints": [
+          "The third number in range() is the step: range(0, 24, 6).",
+          "for hour in range(0, 24, 6):\n    print(f\"Dose at {hour}:00\")"
+        ],
+        "mustContain": [
+          "range(",
+          "6)"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Add up the doses",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Add up the doses in the list with a loop, and print the total exactly:",
+        "starterCode": "doses = [250, 500, 250]\ntotal = 0\n# Add each dose to total, then print the total\n",
+        "expectedOutput": "Total: 1000 mg",
+        "hints": [
+          "Inside the loop: total += dose",
+          "for dose in doses:\n    total += dose\nprint(\"Total:\", total, \"mg\")"
+        ],
+        "mustContain": [
+          "for"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "title": "Find the bug",
+      "practice": true,
+      "check": {
+        "type": "fixbug",
+        "prompt": "A patient takes 3 tablets a day for 7 days, so they need 21 tablets. This program says 3, and there is no error. Fix it so the output is exactly:",
+        "starterCode": "total = 0\nfor day in range(1, 8):\n    total = 0\n    total += 3\nprint(\"Tablets for 7 days:\", total)",
+        "expectedOutput": "Tablets for 7 days: 21",
+        "hints": [
+          "What happens to total at the start of every iteration?",
+          "Remove the total = 0 inside the loop. The one before the loop is enough."
+        ],
+        "mustContain": [
+          "for"
+        ]
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "Which numbers does range(1, 4) give?",
+        "options": [
+          "1, 2, 3, 4",
+          "1, 2, 3",
+          "0, 1, 2, 3",
+          "1 and 4"
+        ],
+        "answer": 1,
+        "why": "range stops just before the stop number, 4."
+      }
+    }
   ]
 }
