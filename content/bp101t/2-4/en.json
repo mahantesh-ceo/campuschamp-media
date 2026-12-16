@@ -727,5 +727,256 @@
       "term": "Half-life",
       "meaning": "The time it takes for the amount of a drug in the body to fall to half."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "Repeat while a condition is True",
+      "md": "A **while loop** checks its condition, runs the block if it is `True`, then goes back and checks again. It stops the first time the condition is `False`.\n\n```python\namount = 100\nhours = 0\nwhile amount > 10:\n    amount = amount / 2\n    hours += 4\nprint(\"Below 10 mg after\", hours, \"hours\")\n```\n\nThis prints `Below 10 mg after 16 hours`. The amount goes 100 → 50 → 25 → 12.5 → 6.25. After the fourth halving, `6.25 > 10` is `False`, so the loop ends.\n\nThe syntax is the same as `if`: a condition, a colon, and an indented block. The difference is that `if` runs its block **at most once**, and `while` runs it **again and again**.\n\n> **while loop.** A loop that repeats its block as long as its condition is True. The condition is checked before every round.",
+      "media": {
+        "kind": "animation",
+        "ref": "halflife"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "6",
+          "12",
+          "18",
+          "24"
+        ],
+        "answer": 1,
+        "why": "The amount goes 40, 20, 10. Then 10 > 10 is False, so the loop stops after two rounds of 6 hours.",
+        "snippet": "amount = 40\nhours = 0\nwhile amount > 10:\n    amount = amount / 2\n    hours += 6\nprint(hours)",
+        "run": "amount = 40\nhours = 0\nwhile amount > 10:\n    amount = amount / 2\n    hours += 6\nprint(hours)"
+      }
+    },
+    {
+      "id": "c2",
+      "title": "for or while?",
+      "md": "| Use | When | Example |\n|---|---|---|\n| `for` | You know the values, or how many times | Days 1 to 30, each drug in a list |\n| `while` | You repeat **until something happens** | Until the amount is below 10 mg, until a valid number is typed |\n\nMany problems can be written either way, but the right choice makes the program shorter and clearer.",
+      "check": {
+        "type": "mcq",
+        "q": "You want to keep asking for a dose until a valid one is typed. Which loop fits best?",
+        "options": [
+          "for with range(10)",
+          "while",
+          "if-else",
+          "No loop"
+        ],
+        "answer": 1,
+        "why": "You don't know how many tries it will take, so while (often while True with break) fits."
+      }
+    },
+    {
+      "id": "c3",
+      "title": "Make sure the loop ends",
+      "md": "Something inside a `while` block must change the condition, or the loop never stops:\n\n```python\nstock = 3\nwhile stock > 0:\n    print(\"Dispense one strip\")\n    stock -= 1\nprint(\"Out of stock: reorder\")\n```\n\nThis prints:\n\n```\nDispense one strip\nDispense one strip\nDispense one strip\nOut of stock: reorder\n```\n\n`stock -= 1` brings the stock down by one each round. Without it, `stock > 0` would stay `True` forever, and the program would print `Dispense one strip` without end. This is called an **infinite loop**.\n\n> **Stuck in an infinite loop?.** Press the Stop button in your IDE, or Ctrl + C in a terminal. Then check that the loop changes the variable in its condition.",
+      "check": {
+        "type": "mcq",
+        "q": "What happens if nothing in a while loop ever changes its condition?",
+        "options": [
+          "Python gives an error",
+          "It runs once",
+          "It runs forever (an infinite loop)",
+          "It never runs"
+        ],
+        "answer": 2,
+        "why": "If the condition stays True, the loop keeps going round."
+      }
+    },
+    {
+      "id": "c4",
+      "title": "break: stop the loop now",
+      "md": "**break** ends a loop immediately, even if there are values left. It works in both `for` and `while` loops. Here, a pharmacist checks batches until the first expired one:\n\n```python\nexpiry_years = [2027, 2026, 2024, 2028]\nfor year in expiry_years:\n    if year < 2025:\n        print(\"Expired batch found:\", year)\n        break\n    print(year, \"OK\")\n```\n\nThis prints:\n\n```\n2027 OK\n2026 OK\nExpired batch found: 2024\n```\n\n2028 is never checked: `break` jumped straight out of the loop.\n\nA common pattern is `while True` with a `break`: keep asking until the answer is valid.\n\n```python\nwhile True:\n    dose = int(input(\"Dose in mg: \"))\n    if dose > 0:\n        break\n    print(\"The dose must be more than 0\")\nprint(\"Dose saved:\", dose)\n```\n\n`while True` would run forever on its own; the `break` is the only way out.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 1,
+        "why": "2027 and 2026 are counted. At 2024, break ends the loop, so 2028 is never reached.",
+        "snippet": "count = 0\nfor year in [2027, 2026, 2024, 2028]:\n    if year < 2025:\n        break\n    count += 1\nprint(count)",
+        "run": "count = 0\nfor year in [2027, 2026, 2024, 2028]:\n    if year < 2025:\n        break\n    count += 1\nprint(count)"
+      }
+    },
+    {
+      "id": "c5",
+      "title": "continue: skip to the next round",
+      "md": "**continue** skips the rest of the block **for this round only**, and goes straight to the next value. A thermometer sometimes saves 0 when a reading fails:\n\n```python\ntemps = [37.2, 0, 38.5, 36.9]\nfor temp in temps:\n    if temp == 0:\n        print(\"Missing reading, skipped\")\n        continue\n    print(\"Reading:\", temp)\n```\n\nThis prints:\n\n```\nReading: 37.2\nMissing reading, skipped\nReading: 38.5\nReading: 36.9\n```\n\n`break` leaves the loop for good; `continue` just moves on to the next round.\n\n> **continue in a while loop.** In a while loop, update the variable before continue. Otherwise the update is skipped too, and the loop never ends.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 2,
+        "why": "continue skips the 0, so only the three real readings are counted.",
+        "snippet": "valid = 0\nfor temp in [37.2, 0, 38.5, 36.9]:\n    if temp == 0:\n        continue\n    valid += 1\nprint(valid)",
+        "run": "valid = 0\nfor temp in [37.2, 0, 38.5, 36.9]:\n    if temp == 0:\n        continue\n    valid += 1\nprint(valid)"
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "Put the lines in the order the program runs them",
+        "lines": [
+          {
+            "text": "amount = 100",
+            "indent": 0
+          },
+          {
+            "text": "hours = 0",
+            "indent": 0
+          },
+          {
+            "text": "while amount > 10:",
+            "indent": 0
+          },
+          {
+            "text": "amount = amount / 2",
+            "indent": 1
+          },
+          {
+            "text": "hours += 4",
+            "indent": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "These two errors are common with while, break and continue.\n\n**Using a variable before giving it a value**\n\nThe `while` line checks `doses_given` before anything has stored it. Give it a starting value first: `doses_given = 0`.\n\n```python\nwhile doses_given < 3:\n    print(\"Dose\")\n    doses_given += 1\n```\n\n```text\nNameError: name 'doses_given' is not defined\n```\n\n**break outside a loop**\n\n`break` and `continue` only work inside a `for` or `while` loop. To stop outside a loop, use an `if-else` instead.\n\n```python\ndose = 1200\nif dose > 1000:\n    break\n```\n\n```text\nSyntaxError: 'break' outside loop\n```",
+      "check": {
+        "type": "mcq",
+        "q": "This stops with SyntaxError: 'break' outside loop. Why?",
+        "options": [
+          "break only works inside a for or while loop",
+          "1200 is too big for Python",
+          "The if needs an else",
+          "break must be written BREAK"
+        ],
+        "answer": 0,
+        "why": "There is no loop here, so there is nothing for break to leave. Use if-else instead.",
+        "snippet": "dose = 1200\nif dose > 1000:\n    break"
+      }
+    },
+    {
+      "id": "p1",
+      "title": "Count down the stock",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Use a **while loop** to count the strips down from 3, printing exactly:",
+        "starterCode": "stock = 3\n# While stock is more than 0: print it, then take one away\n",
+        "expectedOutput": "Strips left: 3\nStrips left: 2\nStrips left: 1",
+        "hints": [
+          "Inside the loop, remember stock -= 1, or it never ends.",
+          "while stock > 0:\n    print(f\"Strips left: {stock}\")\n    stock -= 1"
+        ],
+        "mustContain": [
+          "while"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "title": "A 6-hour half-life",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "A drug starts at 80 mg and halves every 6 hours. Keep halving **while the amount is 10 mg or more**, and print exactly:",
+        "starterCode": "amount = 80\nhours = 0\n# Halve the amount every 6 hours while it is 10 or more\n",
+        "expectedOutput": "Below 10 mg after 24 hours",
+        "hints": [
+          "The condition is amount >= 10. Inside: amount = amount / 2 and hours += 6.",
+          "while amount >= 10:\n    amount = amount / 2\n    hours += 6\nprint(\"Below 10 mg after\", hours, \"hours\")"
+        ],
+        "mustContain": [
+          "while"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Stop at the first expired batch",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Go through the expiry years. When you find one before 2025, print it and **stop** with `break`. The output must be exactly:",
+        "starterCode": "years = [2027, 2023, 2026, 2021]\n# Print the first expired year, then stop\n",
+        "expectedOutput": "Expired: 2023",
+        "hints": [
+          "Inside a for loop: if year < 2025: print it, then break.",
+          "for year in years:\n    if year < 2025:\n        print(\"Expired:\", year)\n        break"
+        ],
+        "mustContain": [
+          "break"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "title": "Find the bug",
+      "practice": true,
+      "check": {
+        "type": "fixbug",
+        "prompt": "Only 3 of these readings are real; the zeros are failed readings. The program says 5, and there is no error. Fix it so the output is exactly:",
+        "starterCode": "readings = [37.0, 0, 38.2, 0, 36.8]\nvalid = 0\nfor r in readings:\n    valid += 1\n    if r == 0:\n        continue\nprint(\"Valid readings:\", valid)",
+        "expectedOutput": "Valid readings: 3",
+        "hints": [
+          "Is a zero reading counted before continue gets a chance to skip it?",
+          "Move valid += 1 below the if block, so zeros skip it."
+        ],
+        "mustContain": [
+          "continue"
+        ]
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "How many times is A printed?",
+        "options": [
+          "0",
+          "1",
+          "10",
+          "Forever"
+        ],
+        "answer": 0,
+        "why": "10 > 10 is False at the very first check, so the block never runs.",
+        "snippet": "count = 10\nwhile count > 10:\n    print(\"A\")"
+      }
+    }
   ]
 }
