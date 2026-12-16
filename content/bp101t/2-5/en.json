@@ -783,7 +783,7 @@
     {
       "id": "c5",
       "title": "Variables inside a function stay inside",
-      "md": "A variable created inside a function is **local**: it exists only while the function runs.\n\n```python\ndef total_tablets(per_day, days):\n    total = per_day * days\n    return total\n\nprint(total_tablets(2, 5))\n```\n\nThis prints `10`. But a `print(total)` after the function would give `NameError: name 'total' is not defined`, because `total` disappeared when the function finished. To use a value outside, **return** it.\n\nThis is a good thing: each function keeps its own variables, so functions can't accidentally change each other's values.\n\n> **Why write functions?.** Write once, use many times. Fix a mistake in one place. Give a clear name to a step, like mg_to_g. And test each piece on its own.",
+      "md": "A variable created inside a function is **local**: it exists only while the function runs.\n\n```python\ndef total_tablets(per_day, days):\n    total = per_day * days\n    return total\n\nprint(total_tablets(2, 5))\n```\n\nThis prints `10`. But a `print(total)` after the function would give `NameError: name 'total' is not defined`, because `total` disappeared when the function finished. To use a value outside, **return** it.\n\nThis is a good thing: each function keeps its own variables, so functions can't accidentally change each other's values.\n\n> **Why write functions?** Write once, use many times. Fix a mistake in one place. Give a clear name to a step, like mg_to_g. And test each piece on its own.",
       "check": {
         "type": "mcq",
         "q": "What does this print?",

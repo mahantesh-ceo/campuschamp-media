@@ -772,7 +772,7 @@
     {
       "id": "c3",
       "title": "Make sure the loop ends",
-      "md": "Something inside a `while` block must change the condition, or the loop never stops:\n\n```python\nstock = 3\nwhile stock > 0:\n    print(\"Dispense one strip\")\n    stock -= 1\nprint(\"Out of stock: reorder\")\n```\n\nThis prints:\n\n```\nDispense one strip\nDispense one strip\nDispense one strip\nOut of stock: reorder\n```\n\n`stock -= 1` brings the stock down by one each round. Without it, `stock > 0` would stay `True` forever, and the program would print `Dispense one strip` without end. This is called an **infinite loop**.\n\n> **Stuck in an infinite loop?.** Press the Stop button in your IDE, or Ctrl + C in a terminal. Then check that the loop changes the variable in its condition.",
+      "md": "Something inside a `while` block must change the condition, or the loop never stops:\n\n```python\nstock = 3\nwhile stock > 0:\n    print(\"Dispense one strip\")\n    stock -= 1\nprint(\"Out of stock: reorder\")\n```\n\nThis prints:\n\n```\nDispense one strip\nDispense one strip\nDispense one strip\nOut of stock: reorder\n```\n\n`stock -= 1` brings the stock down by one each round. Without it, `stock > 0` would stay `True` forever, and the program would print `Dispense one strip` without end. This is called an **infinite loop**.\n\n> **Stuck in an infinite loop?** Press the Stop button in your IDE, or Ctrl + C in a terminal. Then check that the loop changes the variable in its condition.",
       "check": {
         "type": "mcq",
         "q": "What happens if nothing in a while loop ever changes its condition?",

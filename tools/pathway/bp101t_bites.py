@@ -37,7 +37,10 @@ def _parsons(code):
 def _callout(c):
     """Callouts are {type, title, md} objects in real lessons; plain strings are also accepted."""
     if isinstance(c, dict):
-        return (f"**{c['title']}.** " if c.get("title") else "") + c.get("md", "")
+        t = c.get("title") or ""
+        if t and t[-1] not in ".?!":
+            t += "."  # a title that already ends a sentence gets no extra full stop
+        return (f"**{t}** " if t else "") + c.get("md", "")
     return str(c)
 
 
