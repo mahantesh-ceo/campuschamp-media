@@ -698,5 +698,260 @@
       "term": "Local variable",
       "meaning": "A variable created inside a function. It exists only while the function runs."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "Your first function",
+      "md": "You **define** a function with the keyword **def**, a name, brackets and a colon. The indented lines below are its **body**:\n\n```python\ndef label():\n    print(\"Keep out of reach of children\")\n    print(\"Store below 25 C\")\n\nlabel()\nlabel()\n```\n\nThis prints:\n\n```\nKeep out of reach of children\nStore below 25 C\nKeep out of reach of children\nStore below 25 C\n```\n\nDefining a function does **not** run it. Python just remembers it. The body runs each time you **call** the function by writing its name with brackets: `label()`.\n\n> **Function.** A named block of code that does one job. You define it once with def, and run it whenever you need by calling its name with brackets.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "Shake well",
+          "Start",
+          "Shake well, then Start",
+          "Nothing"
+        ],
+        "answer": 1,
+        "why": "Defining label() does not run it, and label() is never called. Only print(\"Start\") runs.",
+        "snippet": "def label():\n    print(\"Shake well\")\n\nprint(\"Start\")",
+        "run": "def label():\n    print(\"Shake well\")\n\nprint(\"Start\")"
+      }
+    },
+    {
+      "id": "c2",
+      "title": "Parameters: giving a function information",
+      "md": "A function becomes much more useful when you can hand it values. The names inside the brackets of `def` are **parameters**:\n\n```python\ndef dose_label(drug, mg):\n    print(f\"{drug}: {mg} mg\")\n\ndose_label(\"Paracetamol\", 500)\ndose_label(\"Amoxicillin\", 250)\n```\n\nThis prints:\n\n```\nParacetamol: 500 mg\nAmoxicillin: 250 mg\n```\n\nThe values you pass in the call, like `\"Paracetamol\"` and `500`, are **arguments**. They are matched to the parameters **in order**: the first argument goes into `drug`, the second into `mg`.",
+      "check": {
+        "type": "mcq",
+        "q": "The arguments are in the wrong order. What does this print?",
+        "options": [
+          "Cetirizine: 10 mg",
+          "10: Cetirizine mg",
+          "Error",
+          "drug: mg mg"
+        ],
+        "answer": 1,
+        "why": "Arguments are matched to parameters in order, so drug gets 10 and mg gets \"Cetirizine\".",
+        "snippet": "def dose_label(drug, mg):\n    print(f\"{drug}: {mg} mg\")\n\ndose_label(10, \"Cetirizine\")",
+        "run": "def dose_label(drug, mg):\n    print(f\"{drug}: {mg} mg\")\n\ndose_label(10, \"Cetirizine\")"
+      }
+    },
+    {
+      "id": "c3",
+      "title": "return: sending a result back",
+      "md": "`print()` only shows a value on the screen. To **use** a function's result in the rest of your program, the function must **return** it:\n\n```python\ndef child_dose(weight, mg_per_kg):\n    return weight * mg_per_kg\n\ndose = child_dose(20, 15)\nprint(\"Dose:\", dose, \"mg\")\nprint(\"Two doses:\", child_dose(20, 15) * 2, \"mg\")\n```\n\nThis prints:\n\n```\nDose: 300 mg\nTwo doses: 600 mg\n```\n\n`return` hands the value back to the place where the function was called, so you can store it, print it, or calculate with it. It also ends the function: lines after `return` never run.\n\n> **No return means None.** A function without return gives back None, Python's word for \"nothing\". If you print inside a function instead of returning, dose = child_dose(20, 15) stores None.",
+      "media": {
+        "kind": "animation",
+        "ref": "call"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "4",
+          "8",
+          "x * 2",
+          "None"
+        ],
+        "answer": 1,
+        "why": "double(4) returns 4 * 2, which is 8.",
+        "snippet": "def double(x):\n    return x * 2\n\nprint(double(4))",
+        "run": "def double(x):\n    return x * 2\n\nprint(double(4))"
+      }
+    },
+    {
+      "id": "c4",
+      "title": "Default values and named arguments",
+      "md": "A parameter can have a **default value**, used when the call leaves it out. You can also name arguments in the call, and then their order doesn't matter:\n\n```python\ndef dose_label(drug, amount, unit=\"mg\"):\n    print(f\"{drug}: {amount} {unit}\")\n\ndose_label(\"Paracetamol\", 500)\ndose_label(\"Insulin\", 10, \"units\")\ndose_label(unit=\"ml\", drug=\"Cough syrup\", amount=5)\n```\n\nThis prints:\n\n```\nParacetamol: 500 mg\nInsulin: 10 units\nCough syrup: 5 ml\n```\n\nParameters with defaults must come **after** the ones without.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "Hello",
+          "Hello name",
+          "Hello Patient",
+          "Error"
+        ],
+        "answer": 2,
+        "why": "No argument was passed, so the default value \"Patient\" is used.",
+        "snippet": "def greet(name=\"Patient\"):\n    print(\"Hello\", name)\n\ngreet()",
+        "run": "def greet(name=\"Patient\"):\n    print(\"Hello\", name)\n\ngreet()"
+      }
+    },
+    {
+      "id": "c5",
+      "title": "Variables inside a function stay inside",
+      "md": "A variable created inside a function is **local**: it exists only while the function runs.\n\n```python\ndef total_tablets(per_day, days):\n    total = per_day * days\n    return total\n\nprint(total_tablets(2, 5))\n```\n\nThis prints `10`. But a `print(total)` after the function would give `NameError: name 'total' is not defined`, because `total` disappeared when the function finished. To use a value outside, **return** it.\n\nThis is a good thing: each function keeps its own variables, so functions can't accidentally change each other's values.\n\n> **Why write functions?.** Write once, use many times. Fix a mistake in one place. Give a clear name to a step, like mg_to_g. And test each piece on its own.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "0",
+          "10",
+          "None",
+          "Error"
+        ],
+        "answer": 0,
+        "why": "The total inside the function is local, so the total outside stays 0. The returned 10 was never stored.",
+        "snippet": "def total_tablets(per_day, days):\n    total = per_day * days\n    return total\n\ntotal = 0\ntotal_tablets(2, 5)\nprint(total)",
+        "run": "def total_tablets(per_day, days):\n    total = per_day * days\n    return total\n\ntotal = 0\ntotal_tablets(2, 5)\nprint(total)"
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "Put the lines in the order the program runs them",
+        "lines": [
+          {
+            "text": "def mg_to_g(mg):",
+            "indent": 0
+          },
+          {
+            "text": "grams = mg / 1000",
+            "indent": 1
+          },
+          {
+            "text": "return grams",
+            "indent": 1
+          },
+          {
+            "text": "print(mg_to_g(500), \"g\")",
+            "indent": 0
+          },
+          {
+            "text": "print(mg_to_g(2500), \"g\")",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "These two errors come from how a function is called.\n\n**Calling a function before defining it**\n\nPython runs from top to bottom, so on line 1 it hasn't seen the `def` yet. Put function definitions at the top, before you call them.\n\n```python\nprint(mg_to_g(500))\n\ndef mg_to_g(mg):\n    return mg / 1000\n```\n\n```text\nNameError: name 'mg_to_g' is not defined\n```\n\n**Leaving out an argument**\n\nThe function has two parameters, but the call passes only one value. Pass both: `child_dose(20, 15)`, or give the parameter a default value.\n\n```python\ndef child_dose(weight, mg_per_kg):\n    return weight * mg_per_kg\n\nprint(child_dose(20))\n```\n\n```text\nTypeError: child_dose() missing 1 required positional argument: 'mg_per_kg'\n```",
+      "check": {
+        "type": "mcq",
+        "q": "This stops with a NameError. How do you fix it?",
+        "options": [
+          "Move the def above the print",
+          "Put quotes around mg_to_g",
+          "Change return to print",
+          "Rename mg to grams"
+        ],
+        "answer": 0,
+        "why": "Python runs from top to bottom, so a function must be defined before it is called.",
+        "snippet": "print(mg_to_g(500))\n\ndef mg_to_g(mg):\n    return mg / 1000"
+      }
+    },
+    {
+      "id": "p1",
+      "title": "A label function",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Define a function named **warning** that prints `Shake well before use`. Then **call it twice**, so the output is exactly:",
+        "starterCode": "# Define the function warning() here\n\n\n# Call it twice\n",
+        "expectedOutput": "Shake well before use\nShake well before use",
+        "hints": [
+          "def warning():\n    print(\"Shake well before use\")",
+          "Call it with warning() on two separate lines, with no indentation."
+        ],
+        "mustContain": [
+          "def warning",
+          "warning()"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "title": "A function with parameters",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Complete **dose_label(drug, mg)** so that it prints the drug and the dose. The call is already written; the output must be exactly:",
+        "starterCode": "def dose_label(drug, mg):\n    pass  # replace with a print\n\ndose_label(\"Cetirizine\", 10)",
+        "expectedOutput": "Cetirizine 10 mg",
+        "hints": [
+          "Inside the function, use both parameters in one print.",
+          "    print(f\"{drug} {mg} mg\")"
+        ],
+        "mustContain": [
+          "def dose_label"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Return the daily dose",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Make **daily_dose(dose, times)** **return** the dose multiplied by the number of times a day. Right now it prints `None`. The output must be exactly:",
+        "starterCode": "def daily_dose(dose, times):\n    pass  # replace with a return\n\nprint(\"Daily dose:\", daily_dose(500, 3), \"mg\")",
+        "expectedOutput": "Daily dose: 1500 mg",
+        "hints": [
+          "return sends a value back to the call.",
+          "    return dose * times"
+        ],
+        "mustContain": [
+          "return"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "title": "Find the bug",
+      "practice": true,
+      "check": {
+        "type": "fixbug",
+        "prompt": "A syrup has 50 mg in each ml. For a 250 mg dose the patient needs 5 ml, but this program prints the number on its own line and then says `Give None ml`. Fix it so the output is exactly:",
+        "starterCode": "def ml_needed(dose_mg, mg_per_ml):\n    print(dose_mg / mg_per_ml)\n\nvolume = ml_needed(250, 50)\nprint(\"Give\", volume, \"ml\")",
+        "expectedOutput": "Give 5.0 ml",
+        "hints": [
+          "What does a function give back when it has no return?",
+          "Change print(...) inside the function to return ..."
+        ],
+        "mustContain": [
+          "return"
+        ]
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "What does a function give back if it has no return statement?",
+        "options": [
+          "0",
+          "An empty string",
+          "None",
+          "An error"
+        ],
+        "answer": 2,
+        "why": "Without return, Python gives back None."
+      }
+    }
   ]
 }
