@@ -150,6 +150,25 @@ class T(unittest.TestCase):
             en["bites"][0]["check"]["run"] = "x = 2\n\nprint(x)"
         self.assertEqual(lesson_errors(self.build(m)), [])
 
+    def test_run_code_shown_in_snippet_passes(self):
+        def m(en):
+            en["bites"][0]["md"] = "Read this."
+            en["bites"][0]["check"]["q"] = "What does this print?"
+            en["bites"][0]["check"]["snippet"] = "x = 5\nif x > 3:\n    print(x)"
+            en["bites"][0]["check"]["run"] = en["bites"][0]["check"]["snippet"]
+        self.assertEqual(lesson_errors(self.build(m)), [])
+
+    def test_mcq_empty_snippet_fails(self):
+        def m(en):
+            en["bites"][0]["check"]["snippet"] = " "
+        self.has(lesson_errors(self.build(m)), "mcq snippet must be non-empty code")
+
+    def test_hi_bite_carries_snippet_fails(self):
+        def m(l, t):
+            if l == "hi":
+                t["bites"][0]["check"]["snippet"] = "print(1)"
+        self.has(lesson_errors(self.build(None, m)), "forbidden key 'snippet'")
+
     def test_hi_bite_carries_run_fails(self):
         def m(l, t):
             if l == "hi":

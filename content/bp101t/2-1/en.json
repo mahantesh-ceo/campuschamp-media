@@ -676,5 +676,257 @@
       "term": "IndentationError",
       "meaning": "The error Python gives when the indentation is missing or uneven, for example no indented line after a colon."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "if: run some lines only when needed",
+      "md": "An **if statement** asks a yes-or-no question. If the answer is `True`, Python runs the lines under it. If it is `False`, Python skips them.\n\n```python\ntemp = 38.6\nif temp >= 38.0:\n    print(\"Fever\")\nprint(\"Check done\")\n```\n\nThis prints:\n\n```\nFever\nCheck done\n```\n\nThe question `temp >= 38.0` is called a **condition**. You met these comparison operators in Lesson 1.4: `==`, `!=`, `<`, `>`, `<=` and `>=`. Each one gives `True` or `False`.\n\nTry it with `temp = 37.0`. The condition is `False`, so `Fever` is skipped, and only `Check done` prints.\n\n> **Condition.** An expression that is either True or False, like temp >= 38.0. It decides whether the lines under if run.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "Fever",
+          "Check done",
+          "Fever, then Check done",
+          "Nothing"
+        ],
+        "answer": 1,
+        "why": "37.2 >= 38.0 is False, so the indented print(\"Fever\") is skipped. print(\"Check done\") is not indented, so it always runs.",
+        "snippet": "temp = 37.2\nif temp >= 38.0:\n    print(\"Fever\")\nprint(\"Check done\")",
+        "run": "temp = 37.2\nif temp >= 38.0:\n    print(\"Fever\")\nprint(\"Check done\")"
+      }
+    },
+    {
+      "id": "c2",
+      "title": "The colon and the indentation",
+      "md": "Two small things tell Python what belongs to the `if`:\n\n1. A **colon** `:` at the end of the `if` line.\n2. **Indentation**: the lines that belong to the `if` start with **4 spaces**.\n\nThe indented lines are called a **block**. The block ends where the indentation ends. In the example above, `print(\"Fever\")` is inside the block, and `print(\"Check done\")` is outside it, so it always runs.\n\nMost IDEs add the 4 spaces for you when you press Enter after the colon.\n\n> **Indentation is not decoration.** In Python, spaces at the start of a line change what the program does. Use 4 spaces, and keep every line of a block lined up.",
+      "check": {
+        "type": "mcq",
+        "q": "What must come at the end of an if line?",
+        "options": [
+          "A semicolon ;",
+          "A colon :",
+          "A full stop .",
+          "Nothing"
+        ],
+        "answer": 1,
+        "why": "if, elif and else lines all end with a colon."
+      }
+    },
+    {
+      "id": "c3",
+      "title": "if-else: one of two paths",
+      "md": "Often you want something to happen in both cases. **else** gives the second path: it runs when the condition is `False`.\n\nA pharmacy reorders a medicine when its stock falls below the reorder level:\n\n```python\nstock = 12\nreorder_level = 20\nif stock < reorder_level:\n    print(\"Reorder now\")\nelse:\n    print(\"Stock OK\")\n```\n\nThis prints `Reorder now`, because 12 is less than 20. With `stock = 35`, it would print `Stock OK`.\n\nExactly one of the two blocks runs, never both and never neither. `else` has no condition of its own; it ends with a colon too.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "Reorder now",
+          "Stock OK",
+          "Reorder now, then Stock OK",
+          "Nothing"
+        ],
+        "answer": 1,
+        "why": "35 < 20 is False, so the else block runs. Exactly one of the two blocks runs.",
+        "snippet": "stock = 35\nif stock < 20:\n    print(\"Reorder now\")\nelse:\n    print(\"Stock OK\")",
+        "run": "stock = 35\nif stock < 20:\n    print(\"Reorder now\")\nelse:\n    print(\"Stock OK\")"
+      }
+    },
+    {
+      "id": "c4",
+      "title": "if-elif-else: one of many paths",
+      "md": "When there are more than two cases, use **elif**, short for \"else if\". Here is a simplified blood pressure check using the top number (systolic, in mmHg):\n\n```python\nsystolic = 134\nif systolic < 120:\n    print(\"Normal\")\nelif systolic < 130:\n    print(\"Elevated\")\nelif systolic < 140:\n    print(\"High BP, stage 1\")\nelse:\n    print(\"High BP, stage 2\")\n```\n\nThis prints `High BP, stage 1`.\n\nPython checks the conditions **from top to bottom** and runs the **first** block whose condition is `True`. Then it skips everything else in the chain. 134 is not below 120, not below 130, but it is below 140, so the third block runs.\n\nYou can have as many `elif` parts as you need. The `else` at the end is optional; it catches everything the conditions above did not.\n\n> **The order matters.** Because Python stops at the first True condition, check the narrowest case first. If systolic < 140 came first, 110 would also print stage 1.",
+      "media": {
+        "kind": "animation",
+        "ref": "branch"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "The conditions are in the wrong order. What does this print?",
+        "options": [
+          "Stage 1",
+          "Normal",
+          "Stage 1, then Normal",
+          "Stage 2"
+        ],
+        "answer": 0,
+        "why": "Python stops at the first True condition. 118 < 140 is True, so \"Normal\" is never reached. That is why the narrowest case goes first.",
+        "snippet": "systolic = 118\nif systolic < 140:\n    print(\"Stage 1\")\nelif systolic < 120:\n    print(\"Normal\")\nelse:\n    print(\"Stage 2\")",
+        "run": "systolic = 118\nif systolic < 140:\n    print(\"Stage 1\")\nelif systolic < 120:\n    print(\"Normal\")\nelse:\n    print(\"Stage 2\")"
+      }
+    },
+    {
+      "id": "c5",
+      "title": "Combining conditions with and, or, not",
+      "md": "The logical operators from Lesson 1.4 join conditions into one:\n\n- **`and`** is `True` only when **both** sides are `True`.\n- **`or`** is `True` when **at least one** side is `True`.\n- **`not`** flips `True` to `False` and back.\n\nChildren and older patients often need extra care with doses:\n\n```python\nage = 70\nif age < 12 or age >= 65:\n    print(\"Extra care: check the dose\")\nelse:\n    print(\"Standard adult dose\")\n```\n\nThis prints `Extra care: check the dose`, because `age >= 65` is `True`, and `or` needs only one side to be `True`.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "Child dose",
+          "Check the weight",
+          "Child dose, then Check the weight",
+          "Error"
+        ],
+        "answer": 1,
+        "why": "and needs both sides to be True. 8 < 12 is True, but 30 < 25 is False, so the else block runs.",
+        "snippet": "age = 8\nweight_kg = 30\nif age < 12 and weight_kg < 25:\n    print(\"Child dose\")\nelse:\n    print(\"Check the weight\")",
+        "run": "age = 8\nweight_kg = 30\nif age < 12 and weight_kg < 25:\n    print(\"Child dose\")\nelse:\n    print(\"Check the weight\")"
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "Put the lines in the order the program runs them",
+        "lines": [
+          {
+            "text": "temp = 38.6",
+            "indent": 0
+          },
+          {
+            "text": "if temp >= 39.5:",
+            "indent": 0
+          },
+          {
+            "text": "print(\"High fever: refer to a doctor\")",
+            "indent": 1
+          },
+          {
+            "text": "elif temp >= 38.0:",
+            "indent": 0
+          },
+          {
+            "text": "print(\"Fever\")",
+            "indent": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "Most if errors come from a missing colon or missing indentation.\n\n**Forgetting the colon**\n\nEvery `if`, `elif` and `else` line must end with a colon. Write `if temp >= 38.0:`.\n\n```python\ntemp = 38.6\nif temp >= 38.0\n    print(\"Fever\")\n```\n\n```text\nSyntaxError: expected ':'\n```\n\n**Forgetting to indent the block**\n\nPython needs at least one indented line after the colon. Add 4 spaces before `print(\"Fever\")`.\n\n```python\ntemp = 38.6\nif temp >= 38.0:\nprint(\"Fever\")\n```\n\n```text\nIndentationError: expected an indented block after 'if' statement on line 2\n```",
+      "check": {
+        "type": "mcq",
+        "q": "Which error do you get when the line after if: is not indented?",
+        "options": [
+          "SyntaxError: expected ':'",
+          "IndentationError",
+          "TypeError",
+          "NameError"
+        ],
+        "answer": 1,
+        "why": "Python expects an indented block after the colon."
+      }
+    },
+    {
+      "id": "p1",
+      "title": "Reorder or not?",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Stock below 10 strips means the pharmacy must reorder. Use **if-else** so the output is exactly:",
+        "starterCode": "stock = 8\n# Print \"Reorder\" if stock is below 10, otherwise print \"In stock\"\n",
+        "expectedOutput": "Reorder",
+        "hints": [
+          "Start with: if stock < 10:",
+          "if stock < 10:\n    print(\"Reorder\")\nelse:\n    print(\"In stock\")"
+        ],
+        "mustContain": [
+          "if",
+          "else"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Check the dose limit",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "The prescribed single dose is higher than the limit. Print a warning with the dose, exactly:",
+        "starterCode": "dose = 1200\nmax_dose = 1000\n# If dose is more than max_dose, print \"Too high: <dose> mg\". Otherwise print \"Dose OK\".\n",
+        "expectedOutput": "Too high: 1200 mg",
+        "hints": [
+          "Compare with >: if dose > max_dose:",
+          "Use an f-string: print(f\"Too high: {dose} mg\")"
+        ],
+        "mustContain": [
+          "if"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Class of the result",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Use **if-elif-else**: 75 or more is \"Distinction\", 60 or more is \"First class\", 50 or more is \"Second class\", and anything lower is \"Fail\". For 72 marks, the output must be exactly:",
+        "starterCode": "marks = 72\n# Print the class of the result\n",
+        "expectedOutput": "First class",
+        "hints": [
+          "Check the highest limit first: if marks >= 75:",
+          "if marks >= 75:\n    print(\"Distinction\")\nelif marks >= 60:\n    print(\"First class\")\nelif marks >= 50:\n    print(\"Second class\")\nelse:\n    print(\"Fail\")"
+        ],
+        "mustContain": [
+          "elif"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "title": "Find the bug",
+      "practice": true,
+      "check": {
+        "type": "fixbug",
+        "prompt": "A temperature of 40.1 should print \"High fever\", but this program prints \"Fever\". There is no error message. Fix it so the output is exactly:",
+        "starterCode": "temp = 40.1\nif temp >= 38.0:\n    print(\"Fever\")\nelif temp >= 39.5:\n    print(\"High fever\")\nelse:\n    print(\"No fever\")",
+        "expectedOutput": "High fever",
+        "hints": [
+          "Python runs the first block whose condition is True. Is 40.1 >= 38.0?",
+          "Check temp >= 39.5 first, then temp >= 38.0."
+        ],
+        "mustContain": [
+          "elif"
+        ]
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "In an if-elif-else chain, how many blocks run?",
+        "options": [
+          "All the True ones",
+          "Exactly one",
+          "At least two",
+          "None"
+        ],
+        "answer": 1,
+        "why": "Python runs the first block whose condition is True (or else), then skips the rest."
+      }
+    }
   ]
 }
