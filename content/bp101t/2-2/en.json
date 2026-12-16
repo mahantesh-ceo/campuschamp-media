@@ -691,5 +691,259 @@
       "term": "NameError",
       "meaning": "The error Python gives when you use a name that has no value yet, for example a variable created only in a branch that didn't run."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "A decision inside a decision",
+      "md": "A **nested if** is an `if` statement inside the block of another `if` (or `else`). The inner question is asked only when the outer answer leads there.\n\nInsulin and many vaccines must be stored between 2 and 8 °C. A storage check first asks whether the medicine needs a fridge, and only then checks the temperature:\n\n```python\nneeds_fridge = True\ntemp = 12\nif needs_fridge:\n    if temp <= 8:\n        print(\"Stored correctly\")\n    else:\n        print(\"Too warm: move to the fridge\")\nelse:\n    print(\"Store at room temperature\")\n```\n\nThis prints `Too warm: move to the fridge`. The outer `if` is `True`, so Python enters its block. There, `temp <= 8` is `False`, so the inner `else` runs.\n\nIf `needs_fridge` were `False`, Python would never look at the temperature: it would go straight to the outer `else`.\n\n> **Nested if.** An if statement written inside the block of another if or else. The inner condition is checked only when Python reaches that block.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "X",
+          "Y",
+          "Z",
+          "Nothing"
+        ],
+        "answer": 1,
+        "why": "a > 3 is True, so Python enters the outer block; b > 3 is False, so the inner else prints Y.",
+        "snippet": "a = 5\nb = 2\nif a > 3:\n    if b > 3:\n        print(\"X\")\n    else:\n        print(\"Y\")\nelse:\n    print(\"Z\")",
+        "run": "a = 5\nb = 2\nif a > 3:\n    if b > 3:\n        print(\"X\")\n    else:\n        print(\"Y\")\nelse:\n    print(\"Z\")"
+      }
+    },
+    {
+      "id": "c2",
+      "title": "Indentation shows the levels",
+      "md": "Each level of nesting adds **4 more spaces**:\n\n- The outer `if` and its `else` start at the left edge.\n- The inner `if` and its `else` start after **4 spaces**.\n- The lines inside the inner blocks start after **8 spaces**.\n\nAn `else` belongs to the `if` that is at **the same indentation**. In the storage example, the `else` with 4 spaces pairs with `if temp <= 8`, and the `else` at the left edge pairs with `if needs_fridge`.\n\n> **Line up each else with its if.** Move an else by 4 spaces and it pairs with a different if. Python may not show an error, but the program will make the wrong decision.",
+      "media": {
+        "kind": "animation",
+        "ref": "nest"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "In nested code, how does Python know which if an else belongs to?",
+        "options": [
+          "The nearest if above it",
+          "The indentation",
+          "The first if in the program",
+          "It guesses"
+        ],
+        "answer": 1,
+        "why": "An else pairs with the if at the same indentation."
+      }
+    },
+    {
+      "id": "c3",
+      "title": "Nested if, or and?",
+      "md": "When the inner `if` has no `else`, a nested `if` means the same as one `if` with **and**:\n\n```python\n# Nested\nif age >= 18:\n    if weight >= 50:\n        print(\"Standard adult dose\")\n\n# Same thing with and\nif age >= 18 and weight >= 50:\n    print(\"Standard adult dose\")\n```\n\nThe version with `and` is shorter and easier to read. Use nesting when the inner decision has its **own** `else`, or when the outer block does other work first, as in the next example.\n\n> **Keep it shallow.** Two levels of nesting is usually enough. If you go deeper, try and, or, or an elif chain instead.",
+      "check": {
+        "type": "mcq",
+        "q": "Which single line means the same as this nested code (with no else)?",
+        "options": [
+          "if a or b:",
+          "if a and b:",
+          "if not a:",
+          "if a == b:"
+        ],
+        "answer": 1,
+        "why": "Both conditions must be True to reach print, which is exactly what and means.",
+        "snippet": "if a:\n    if b:\n        print(\"OK\")"
+      }
+    },
+    {
+      "id": "c4",
+      "title": "Doing work between the two questions",
+      "md": "Children's doses are often worked out from body weight, for example 15 mg for each kg, with an upper limit. The limit only matters **after** the dose is calculated, so the check sits inside the child block:\n\n```python\nage = 8\nweight = 24\nif age < 12:\n    dose = 15 * weight\n    if dose > 500:\n        dose = 500\n    print(\"Child dose:\", dose, \"mg\")\nelse:\n    print(\"Adult dose: 500 mg\")\n```\n\nThis prints `Child dose: 360 mg`, because 15 × 24 = 360 and 360 is not above 500. For a 40 kg child, 15 × 40 = 600, so the inner `if` would cap it at 500.\n\nNotice that `print(\"Child dose:\", ...)` has 4 spaces, not 8: it runs for every child, whether or not the dose was capped.",
+      "check": {
+        "type": "mcq",
+        "q": "This child weighs 40 kg. What does this print?",
+        "options": [
+          "Child dose: 600 mg",
+          "Child dose: 500 mg",
+          "Child dose: 40 mg",
+          "Nothing"
+        ],
+        "answer": 1,
+        "why": "15 × 40 = 600, which is more than 500, so the inner if caps the dose at 500. The print has 4 spaces, so it runs either way.",
+        "snippet": "age = 8\nweight = 40\nif age < 12:\n    dose = 15 * weight\n    if dose > 500:\n        dose = 500\n    print(\"Child dose:\", dose, \"mg\")",
+        "run": "age = 8\nweight = 40\nif age < 12:\n    dose = 15 * weight\n    if dose > 500:\n        dose = 500\n    print(\"Child dose:\", dose, \"mg\")"
+      }
+    },
+    {
+      "id": "c5",
+      "title": "Check the value first",
+      "md": "A program should not calculate with a value that makes no sense, such as a weight of 0 or a negative number. Put the check in the **outer** `if`, and do the real work inside it:\n\n```python\nweight = 0\nif weight > 0:\n    print(\"Dose:\", 15 * weight, \"mg\")\nelse:\n    print(\"Check the weight\")\n```\n\nThis prints `Check the weight`. Checks like this protect the patient from a wrong number typed by mistake. Real programs check every value a user types.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "Senior",
+          "Adult",
+          "Minor",
+          "Nothing"
+        ],
+        "answer": 2,
+        "why": "15 >= 18 is False, so Python skips the whole outer block and runs the outer else.",
+        "snippet": "age = 15\nif age >= 18:\n    if age >= 65:\n        print(\"Senior\")\n    else:\n        print(\"Adult\")\nelse:\n    print(\"Minor\")",
+        "run": "age = 15\nif age >= 18:\n    if age >= 65:\n        print(\"Senior\")\n    else:\n        print(\"Adult\")\nelse:\n    print(\"Minor\")"
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "Put the lines in the order the program runs them",
+        "lines": [
+          {
+            "text": "age = 8",
+            "indent": 0
+          },
+          {
+            "text": "weight = 24",
+            "indent": 0
+          },
+          {
+            "text": "if weight > 0:",
+            "indent": 0
+          },
+          {
+            "text": "if age < 12:",
+            "indent": 1
+          },
+          {
+            "text": "dose = 15 * weight",
+            "indent": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "Nested blocks need careful indentation. These two errors come from spaces in the wrong place.\n\n**An else that lines up with nothing**\n\nThe `else` has 6 spaces, but no `if` above it has 6. Line it up with the `if` it belongs to: 4 spaces, to pair with `if age < 2:`.\n\n```python\nage = 8\nif age < 12:\n    if age < 2:\n        print(\"Infant\")\n      else:\n        print(\"Child\")\n```\n\n```text\nIndentationError: unindent does not match any outer indentation level\n```\n\n**The inner block is not indented**\n\nThe inner `if` also needs its own indented block. Give `print(\"Infant\")` 8 spaces: 4 for the outer level and 4 more for the inner one.\n\n```python\nage = 8\nif age < 12:\n    if age < 2:\n    print(\"Infant\")\n```\n\n```text\nIndentationError: expected an indented block after 'if' statement on line 3\n```",
+      "check": {
+        "type": "mcq",
+        "q": "This stops with an IndentationError. How many spaces should the else have?",
+        "options": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "answer": 1,
+        "why": "The else must line up with the if it belongs to. if age < 2: has 4 spaces, so its else needs 4 too.",
+        "snippet": "age = 8\nif age < 12:\n    if age < 2:\n        print(\"Infant\")\n      else:\n        print(\"Child\")"
+      }
+    },
+    {
+      "id": "p1",
+      "title": "Is the vaccine stored correctly?",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "The vaccine needs a fridge, and the fridge reads 5 °C. Use a **nested if** so the output is exactly:",
+        "starterCode": "needs_fridge = True\ntemp = 5\n# If it needs a fridge: print \"Stored correctly\" when temp <= 8, else \"Too warm\"\n# If it doesn't need a fridge: print \"Room temperature\"\n",
+        "expectedOutput": "Stored correctly",
+        "hints": [
+          "Start with if needs_fridge: and put if temp <= 8: inside it, 4 spaces in.",
+          "if needs_fridge:\n    if temp <= 8:\n        print(\"Stored correctly\")\n    else:\n        print(\"Too warm\")\nelse:\n    print(\"Room temperature\")"
+        ],
+        "mustContain": [
+          "if needs_fridge",
+          "if temp"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Child dose from weight",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "For a child (under 12), the dose is 15 mg for each kg. For anyone else, print \"Adult dose: 500 mg\". For this 6-year-old weighing 20 kg, the output must be exactly:",
+        "starterCode": "age = 6\nweight = 20\n# Print the dose\n",
+        "expectedOutput": "Child dose: 300 mg",
+        "hints": [
+          "Inside if age < 12:, work out dose = 15 * weight.",
+          "if age < 12:\n    dose = 15 * weight\n    print(\"Child dose:\", dose, \"mg\")\nelse:\n    print(\"Adult dose: 500 mg\")"
+        ],
+        "mustContain": [
+          "if",
+          "else"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Add a safety check",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Someone typed a negative weight, and the program happily prints a negative dose. Wrap the dose code in an outer `if weight > 0:`, and print \"Check the weight\" otherwise. The output must be exactly:",
+        "starterCode": "age = 5\nweight = -5\nif age < 12:\n    print(\"Child dose:\", 15 * weight, \"mg\")\nelse:\n    print(\"Adult dose: 500 mg\")",
+        "expectedOutput": "Check the weight",
+        "hints": [
+          "Put if weight > 0: on top, and indent the whole age check 4 more spaces.",
+          "if weight > 0:\n    if age < 12:\n        print(\"Child dose:\", 15 * weight, \"mg\")\n    else:\n        print(\"Adult dose: 500 mg\")\nelse:\n    print(\"Check the weight\")"
+        ],
+        "mustContain": [
+          "weight > 0",
+          "else"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "title": "Find the bug",
+      "practice": true,
+      "check": {
+        "type": "fixbug",
+        "prompt": "This 30-year-old patient is not pregnant, so the program should print \"Standard adult dose\". Instead it prints nothing at all, and there is no error. Fix it so the output is exactly:",
+        "starterCode": "age = 30\npregnant = False\nif age >= 18:\n    if pregnant:\n        print(\"Ask the doctor first\")\nelse:\n    print(\"Standard adult dose\")",
+        "expectedOutput": "Standard adult dose",
+        "hints": [
+          "Which if does the else belong to? Look at its indentation.",
+          "The else should pair with if pregnant:, so give it 4 spaces, and its print 8."
+        ],
+        "mustContain": [
+          "else"
+        ]
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "How many spaces start a line inside an inner if (two levels deep)?",
+        "options": [
+          "2",
+          "4",
+          "8",
+          "16"
+        ],
+        "answer": 2,
+        "why": "Each level adds 4 spaces: 4 + 4 = 8."
+      }
+    }
   ]
 }
