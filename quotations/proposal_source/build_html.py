@@ -214,12 +214,12 @@ agri_n, agri_p = count("agri"); elec_n, elec_p = count("elec"); fin_n, fin_p = c
 
 doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Composite Skill Lab Proposal – {COMPANY}</title><style>{css}</style></head><body>
 
-<!-- ============================ PAGE 1: EXECUTIVE SUMMARY ============================ -->
+<!-- ============================ P1 CHALLENGE ============================ -->
 <section class="page p1">
   <div class="hero">
     <div class="hero-top"><div class="brand light"><span class="dot"></span>{COMPANY}</div>
       <div class="meta">Quotation No. <b>{QUOTE_NO}</b><br>Date: {QUOTE_DATE} · Valid till {VALID_TILL}</div></div>
-    <div class="hero-kicker">Proposal &amp; Quotation · Prepared for the Principal and Management</div>
+    <div class="hero-kicker">Proposal · Prepared for the Principal and Management</div>
     <h1>Composite Skill Lab<br><span>A complete, CBSE-aligned skill programme for Classes 6 to 10</span></h1>
   </div>
 
@@ -233,41 +233,72 @@ doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Comp
     </div>
   </div>
 
+  
+  <div class="sec-label dark">The challenge for every CBSE school</div>
+  <div class="probs">
+    <div class="pb"><div class="pb-n">01</div><div><div class="pb-h">It is mandatory, and it will be inspected</div><p>The lab must exist and work: CBSE requires it of every affiliated school and checks it for fresh affiliation.</p></div></div>
+    <div class="pb"><div class="pb-n">02</div><div><div class="pb-h">No ready curriculum for the school's themes</div><p>Three projects a year per class, 110 hours, two vocations per theme in Classes 9–10, all to be planned.</p></div></div>
+    <div class="pb"><div class="pb-n">03</div><div><div class="pb-h">Few trained skill teachers</div><p>NCF-SE itself notes most schools will not have a trained vocational teacher.</p></div></div>
+    <div class="pb"><div class="pb-n">04</div><div><div class="pb-h">100+ items, many vendors</div><p>Specifications, quantities for 40 students, quality checks and deliveries from several suppliers.</p></div></div>
+    <div class="pb"><div class="pb-n">05</div><div><div class="pb-h">Safety and liability</div><p>Sharp tools, electricity, soldering and fertilisers in a room used by 11-year-olds.</p></div></div>
+    <div class="pb"><div class="pb-n">06</div><div><div class="pb-h">The lab goes idle after Year 1</div><p>Consumables run out, kits break, teachers change, and the lab turns into a store room.</p></div></div>
+  </div>
+
+  <div class="answer">
+    <div class="an-k">Our answer</div>
+    <div class="an-h">A ready, running Composite Skill Lab, not just a box of equipment.</div>
+    <p>{COMPANY} designs, equips, teaches and maintains the lab for you: three CBSE-aligned themes, every tool and kit, a textbook for each class, an LMS, teacher training and year-round support. Live in 4 weeks, and kept running every year after.</p>
+  </div>
   <div class="sec-label">Your three skill themes</div>
   <div class="themes">
-    <div class="theme agri"><div class="th-k">Life Forms</div><div class="th-n">Agriculture &amp; Gardening</div><div class="th-d">Kitchen garden, nursery, hydroponics, drip irrigation, soil &amp; water testing</div><div class="th-c">{agri_n} items · {agri_p} pieces</div></div>
-    <div class="theme elec"><div class="th-k">Machines &amp; Materials</div><div class="th-n">Electronics &amp; Robotics</div><div class="th-d">Circuits, Arduino, IoT, sensors, robot cars, robotic arm, AI camera</div><div class="th-c">{elec_n} items · {elec_p} pieces</div></div>
-    <div class="theme fin"><div class="th-k">Human Services</div><div class="th-n">Banking &amp; Finance</div><div class="th-d">Budgeting, banking, digital payments, saving, investing, insurance</div><div class="th-c">{fin_n} items · {fin_p} pieces</div></div>
+    <div class="theme agri"><div class="th-k">Life Forms</div><div class="th-n">Agriculture &amp; Gardening</div><div class="th-d">Kitchen garden, nursery, hydroponics, drip irrigation, soil &amp; water testing</div></div>
+    <div class="theme elec"><div class="th-k">Machines &amp; Materials</div><div class="th-n">Electronics &amp; Robotics</div><div class="th-d">Circuits, Arduino, IoT, sensors, robot cars, robotic arm, AI camera</div></div>
+    <div class="theme fin"><div class="th-k">Human Services</div><div class="th-n">Banking &amp; Finance</div><div class="th-d">Budgeting, banking, digital payments, saving, investing, insurance</div></div>
+  </div>
+</section>
+
+<!-- ============================ P2 PROBLEM -> SOLUTION ============================ -->
+<section class="page">
+  {page_header("Every challenge, solved", "The problem and our solution")}
+  <p class="lead">Setting up a Composite Skill Lab is not a purchase. It is a new subject for five classes. Here is what schools typically struggle with, what it costs them, and exactly how {COMPANY} removes each problem.</p>
+  <table class="ps"><thead><tr><th>The challenge</th><th>What it means for the school</th><th>How {COMPANY} solves it</th></tr></thead><tbody>
+    <tr><td class="c">CBSE mandate &amp; inspection</td><td>Risk during affiliation and inspection if the lab is missing, incomplete or unused.</td><td>A lab built on the CBSE guidelines, covering all three forms of work, with a signed inventory and hand-over certificate ready for inspection.</td></tr>
+    <tr><td class="c">Choosing the right themes</td><td>Themes must cover Life Forms, Machines &amp; Materials and Human Services and suit the school's context.</td><td>Agriculture &amp; Gardening, Electronics &amp; Robotics, and Banking &amp; Finance: low running cost, high engagement and strong career links.</td></tr>
+    <tr><td class="c">Curriculum for 110 hours</td><td>Teachers must design three projects a year for five classes, plus two vocations per theme in Classes 9–10.</td><td>A complete curriculum map and a textbook for every class, with a teacher handbook containing 110-hour lesson plans.</td></tr>
+    <tr><td class="c">No trained skill teacher</td><td>Hiring is costly; untrained teachers lose confidence and classes stall.</td><td>2-day on-site onboarding, termly refresher sessions, termly visits and a helpdesk on school days.</td></tr>
+    <tr><td class="c">Buying 100+ items</td><td>Weeks of vendor calls, wrong specifications, missing pieces, no single accountable party.</td><td>One supplier for {all_lines} line items, sized for a class of 40, delivered, installed, labelled and handed over.</td></tr>
+    <tr><td class="c">Safety</td><td>Injuries, electrical hazards and chemical exposure become the school's liability.</td><td>A full safety corner, insulating mats, gloves and aprons, lockable chemical storage, posters and safety SOPs for every activity.</td></tr>
+    <tr><td class="c">New-style assessment</td><td>CBSE expects assessment through observation, portfolios and projects, not written tests.</td><td>Portfolio pages in every textbook and rubric-based project tracking on the LMS.</td></tr>
+    <tr><td class="c">AI &amp; technology integration</td><td>CBSE urges AI in the lab, but few schools know where to start.</td><td>IoT and AI projects using ESP32 boards and AI camera modules, plus coding and AI activities on the LMS.</td></tr>
+    <tr><td class="c">Annual Kaushal Mela</td><td>A skills fair every year, with projects to show parents and the community.</td><td>Every class completes three showcase projects a year; we provide a Kaushal Mela planning kit and on-day support.</td></tr>
+    <tr><td class="c">Keeping the lab alive</td><td>Without upkeep, the lab is unused by Year 2: a wasted investment.</td><td>An annual plan: new textbooks, LMS renewal, training, termly visits and yearly lab upgradation with fresh consumables and new kits.</td></tr>
+  </tbody></table>
+</section>
+
+<!-- ============================ PAGE 3: THEMES & CURRICULUM ============================ -->
+<section class="page">
+  {page_header("Three themes, five years of learning", "Our solution · programme design")}
+  <div class="themes big">
+    <div class="theme agri"><div class="th-k">Life Forms</div><div class="th-n">Agriculture &amp; Gardening</div>
+      <p>Students grow, propagate and care for plants using modern, sustainable methods: kitchen gardens, nurseries, composting, hydroponics and drip irrigation, then test soil and water like real agronomists.</p>
+      <div class="voc"><b>Class 9–10 vocations:</b> Organic Gardening · Nursery &amp; Smart Farming</div></div>
+    <div class="theme elec"><div class="th-k">Machines &amp; Materials</div><div class="th-n">Electronics &amp; Robotics</div>
+      <p>From a first LED circuit to programmed robots. Students solder, code Arduino and ESP32 boards, build sensor-based IoT systems and robots, and meet AI through camera-based projects.</p>
+      <div class="voc"><b>Class 9–10 vocations:</b> Electronics &amp; IoT · Robotics &amp; Automation</div></div>
+    <div class="theme fin"><div class="th-k">Human Services</div><div class="th-n">Banking &amp; Finance</div>
+      <p>Students run a mock bank, manage budgets, learn digital payments safely, and understand saving, interest, insurance, loans and investing, ending with a business plan.</p>
+      <div class="voc"><b>Class 9–10 vocations:</b> Personal Finance · Banking &amp; Insurance</div></div>
   </div>
 
-  <div class="sec-label">Everything included</div>
-  <div class="tiles">
-    <div class="tile"><div class="tv">{lab_lines}</div><div class="tl">lab items supplied<br><small>{lab_pieces:,} pieces in total</small></div></div>
-    <div class="tile"><div class="tv">5</div><div class="tl">textbooks, one per class<br><small>Classes 6–10 · {book_copies} student copies</small></div></div>
-    <div class="tile"><div class="tv">LMS</div><div class="tl">learning platform<br><small>videos, projects, quizzes, portfolios</small></div></div>
-    <div class="tile"><div class="tv">2</div><div class="tl">days of teacher training<br><small>+ termly refreshers, visits &amp; helpdesk</small></div></div>
-    <div class="tile"><div class="tv">10</div><div class="tl">robotics kits<br><small>4 robot cars · 2 robotic arms · 4 sensor sets</small></div></div>
-    <div class="tile"><div class="tv">✓</div><div class="tl">safety corner<br><small>as per CBSE Section 4</small></div></div>
-  </div>
+  <div class="sec-label dark">Curriculum map: one project per theme, every year</div>
+  <table class="curr"><thead><tr><th>Class</th><th class="agri">Agriculture &amp; Gardening</th><th class="elec">Electronics &amp; Robotics</th><th class="fin">Banking &amp; Finance</th></tr></thead><tbody>{curr_rows}</tbody></table>
 
-  <div class="invest">
-    <div class="inv y1"><div class="iv-k">Year 1 · complete set-up</div><div class="iv-v">{YEAR1}</div><div class="iv-d">Lab kits, robotics kits, safety corner, textbooks, LMS, installation, training &amp; support</div></div>
-    <div class="inv y2"><div class="iv-k">Year 2 onwards · per year</div><div class="iv-v">{YEAR2}</div><div class="iv-d">Textbooks, LMS renewal, training &amp; support, and lab upgradation</div></div>
-  </div>
-  <div class="fine">All amounts are inclusive of GST. Detailed scope on the following pages; complete item list in Annexure A.</div>
-
-  <div class="sec-label">Why {COMPANY}</div>
-  <div class="why">
-    <div class="w"><div class="w-h">One partner, end to end</div><p>Kits, robotics, textbooks, LMS, installation and training from a single team, with one point of contact.</p></div>
-    <div class="w"><div class="w-h">Built on CBSE guidelines</div><p>Tool lists, themes and projects mapped to the CBSE Composite Skill Lab guidelines and NCF-SE 2023.</p></div>
-    <div class="w"><div class="w-h">Live in 4 weeks</div><p>From purchase order to a working lab with trained teachers in four weeks.</p></div>
-    <div class="w"><div class="w-h">Support all year</div><p>Termly visits, refreshers, helpdesk and an upgraded lab every year.</p></div>
-  </div>
+  <div class="callout"><b>Themes that work together.</b> In Class 9, the Electronics project builds an automatic watering system for the school garden. At the Kaushal Mela, students sell the garden's produce and the Finance students keep the accounts. One lab, three subjects, one connected learning experience.</div>
 </section>
 
 <!-- ============================ PAGE 2: CBSE COMPLIANCE ============================ -->
 <section class="page">
-  {page_header("How this programme meets every CBSE requirement", "CBSE compliance")}
+  {page_header("How this programme meets every CBSE requirement", "Our solution · CBSE compliance")}
   <p class="lead">The proposal is built directly on the CBSE <i>Guidelines for Setting Up Composite Skill Lab</i>, NEP 2020 and NCF-SE 2023. Each requirement below is covered by a specific part of our solution, so the school is ready for inspection and affiliation reviews from day one.</p>
   <table class="comp"><thead><tr><th>CBSE / NCF-SE requirement</th><th></th><th>How {COMPANY} delivers it</th></tr></thead><tbody>{comp_rows}</tbody></table>
 
@@ -289,30 +320,48 @@ doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Comp
   </div>
 </section>
 
-<!-- ============================ PAGE 3: THEMES & CURRICULUM ============================ -->
+<!-- ============================ PAGE 5: IMPLEMENTATION & SUPPORT ============================ -->
 <section class="page">
-  {page_header("Three themes, five years of learning", "Programme design")}
-  <div class="themes big">
-    <div class="theme agri"><div class="th-k">Life Forms</div><div class="th-n">Agriculture &amp; Gardening</div>
-      <p>Students grow, propagate and care for plants using modern, sustainable methods: kitchen gardens, nurseries, composting, hydroponics and drip irrigation, then test soil and water like real agronomists.</p>
-      <div class="voc"><b>Class 9–10 vocations:</b> Organic Gardening · Nursery &amp; Smart Farming</div></div>
-    <div class="theme elec"><div class="th-k">Machines &amp; Materials</div><div class="th-n">Electronics &amp; Robotics</div>
-      <p>From a first LED circuit to programmed robots. Students solder, code Arduino and ESP32 boards, build sensor-based IoT systems and robots, and meet AI through camera-based projects.</p>
-      <div class="voc"><b>Class 9–10 vocations:</b> Electronics &amp; IoT · Robotics &amp; Automation</div></div>
-    <div class="theme fin"><div class="th-k">Human Services</div><div class="th-n">Banking &amp; Finance</div>
-      <p>Students run a mock bank, manage budgets, learn digital payments safely, and understand saving, interest, insurance, loans and investing, ending with a business plan.</p>
-      <div class="voc"><b>Class 9–10 vocations:</b> Personal Finance · Banking &amp; Insurance</div></div>
+  {page_header("From purchase order to a working lab in 4 weeks", "Our solution · implementation")}
+  <div class="timeline">
+    <div class="tl-step"><div class="tl-w">Week 1</div><div class="tl-t">Kick-off</div><div class="tl-d">Purchase order and advance received; site visit to confirm room, garden area and power points; lab layout finalised with the school.</div></div>
+    <div class="tl-step"><div class="tl-w">Week 2–3</div><div class="tl-t">Supply</div><div class="tl-d">All kits, robotics sets, safety items and displays dispatched; textbooks printed; LMS accounts created for students and teachers.</div></div>
+    <div class="tl-step"><div class="tl-w">Week 3</div><div class="tl-t">Installation</div><div class="tl-d">Delivery, unpacking, labelling and arrangement; safety corner and wall charts installed; garden grow-bags and drip line set up.</div></div>
+    <div class="tl-step"><div class="tl-w">Week 4</div><div class="tl-t">Training &amp; hand-over</div><div class="tl-d">2-day teacher onboarding; demo classes; inventory register and hand-over certificate signed with the school.</div></div>
+    <div class="tl-step"><div class="tl-w">Ongoing</div><div class="tl-t">Support</div><div class="tl-d">Termly visits and refreshers, helpdesk, Kaushal Mela support and year-end review.</div></div>
   </div>
 
-  <div class="sec-label dark">Curriculum map: one project per theme, every year</div>
-  <table class="curr"><thead><tr><th>Class</th><th class="agri">Agriculture &amp; Gardening</th><th class="elec">Electronics &amp; Robotics</th><th class="fin">Banking &amp; Finance</th></tr></thead><tbody>{curr_rows}</tbody></table>
-
-  <div class="callout"><b>Themes that work together.</b> In Class 9, the Electronics project builds an automatic watering system for the school garden. At the Kaushal Mela, students sell the garden's produce and the Finance students keep the accounts. One lab, three subjects, one connected learning experience.</div>
+  <div class="two">
+    <div class="card"><div class="card-h">Our support commitment</div>
+      <table class="sla"><tr><td>Helpdesk</td><td>Phone, WhatsApp, email on school days</td></tr>
+      <tr><td>Response</td><td>Within 1 working day</td></tr>
+      <tr><td>On-site visits</td><td>One per term (3 per year)</td></tr>
+      <tr><td>Refresher training</td><td>One online session per term</td></tr>
+      <tr><td>Warranty</td><td>6 months on electronic modules and robotics kits against manufacturing defects</td></tr>
+      <tr><td>Hand-over</td><td>Signed inventory register &amp; completion certificate</td></tr></table></div>
+    <div class="card"><div class="card-h">Lab safety, built in</div><ul>
+      <li>Fire extinguisher, sand buckets and first-aid box at the entrance</li>
+      <li>Insulating rubber mats at electronics benches</li>
+      <li>Gloves and aprons for every working group</li>
+      <li>Lockable storage for fertilisers and chemicals</li>
+      <li>Laminated safety posters and a termly safety-drill plan</li>
+      <li>Safety SOPs for every activity in the teacher handbook</li></ul></div>
+  </div>
 </section>
 
 <!-- ============================ PAGE 4: TEXTBOOKS, LMS, TRAINING, ROBOTICS ============================ -->
 <section class="page">
-  {page_header("Textbooks, LMS, training and robotics", "What makes the programme complete")}
+  {page_header("What you get", "Features")}
+  <div class="sec-label">Everything included</div>
+  <div class="tiles">
+    <div class="tile"><div class="tv">{lab_lines}</div><div class="tl">lab items supplied<br><small>{lab_pieces:,} pieces in total</small></div></div>
+    <div class="tile"><div class="tv">5</div><div class="tl">textbooks, one per class<br><small>Classes 6–10 · {book_copies} student copies</small></div></div>
+    <div class="tile"><div class="tv">LMS</div><div class="tl">learning platform<br><small>videos, projects, quizzes, portfolios</small></div></div>
+    <div class="tile"><div class="tv">2</div><div class="tl">days of teacher training<br><small>+ termly refreshers, visits &amp; helpdesk</small></div></div>
+    <div class="tile"><div class="tv">10</div><div class="tl">robotics kits<br><small>4 robot cars · 2 robotic arms · 4 sensor sets</small></div></div>
+    <div class="tile"><div class="tv">✓</div><div class="tl">safety corner<br><small>as per CBSE Section 4</small></div></div>
+  </div>
+  <div class="sec-gap"></div>
   <div class="grid2">
     <div class="card feat"><div class="card-h">Skill textbooks, Classes 6–10</div>
       <ul><li>One full-colour book per class, covering all three themes</li>
@@ -342,38 +391,17 @@ doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Comp
   <div class="callout green"><b>Designed for a class of 40.</b> Every practical runs in four groups of ten, exactly as the CBSE tool lists are sized, so every student works hands-on in every session.</div>
 </section>
 
-<!-- ============================ PAGE 5: IMPLEMENTATION & SUPPORT ============================ -->
-<section class="page">
-  {page_header("From purchase order to a working lab in 4 weeks", "Implementation plan")}
-  <div class="timeline">
-    <div class="tl-step"><div class="tl-w">Week 1</div><div class="tl-t">Kick-off</div><div class="tl-d">Purchase order and advance received; site visit to confirm room, garden area and power points; lab layout finalised with the school.</div></div>
-    <div class="tl-step"><div class="tl-w">Week 2–3</div><div class="tl-t">Supply</div><div class="tl-d">All kits, robotics sets, safety items and displays dispatched; textbooks printed; LMS accounts created for students and teachers.</div></div>
-    <div class="tl-step"><div class="tl-w">Week 3</div><div class="tl-t">Installation</div><div class="tl-d">Delivery, unpacking, labelling and arrangement; safety corner and wall charts installed; garden grow-bags and drip line set up.</div></div>
-    <div class="tl-step"><div class="tl-w">Week 4</div><div class="tl-t">Training &amp; hand-over</div><div class="tl-d">2-day teacher onboarding; demo classes; inventory register and hand-over certificate signed with the school.</div></div>
-    <div class="tl-step"><div class="tl-w">Ongoing</div><div class="tl-t">Support</div><div class="tl-d">Termly visits and refreshers, helpdesk, Kaushal Mela support and year-end review.</div></div>
-  </div>
-
-  <div class="two">
-    <div class="card"><div class="card-h">Our support commitment</div>
-      <table class="sla"><tr><td>Helpdesk</td><td>Phone, WhatsApp, email on school days</td></tr>
-      <tr><td>Response</td><td>Within 1 working day</td></tr>
-      <tr><td>On-site visits</td><td>One per term (3 per year)</td></tr>
-      <tr><td>Refresher training</td><td>One online session per term</td></tr>
-      <tr><td>Warranty</td><td>6 months on electronic modules and robotics kits against manufacturing defects</td></tr>
-      <tr><td>Hand-over</td><td>Signed inventory register &amp; completion certificate</td></tr></table></div>
-    <div class="card"><div class="card-h">Lab safety, built in</div><ul>
-      <li>Fire extinguisher, sand buckets and first-aid box at the entrance</li>
-      <li>Insulating rubber mats at electronics benches</li>
-      <li>Gloves and aprons for every working group</li>
-      <li>Lockable storage for fertilisers and chemicals</li>
-      <li>Laminated safety posters and a termly safety-drill plan</li>
-      <li>Safety SOPs for every activity in the teacher handbook</li></ul></div>
-  </div>
+<!-- ============================ ANNEXURE A ============================ -->
+<section class="page annex">
+  {page_header("Annexure A: Complete list of items supplied", "Features · detailed scope")}
+  <p class="lead">Every item below is included in the Year 1 set-up. Quantities are sized for a class of 40 students working in four groups, in line with Annexure 1 of the CBSE guidelines. Total: <b>{all_lines} line items</b>.</p>
+  {annex}
 </section>
 
 <!-- ============================ PAGE 6: COMMERCIALS ============================ -->
 <section class="page">
   {page_header("Commercial proposal", "Investment")}
+  <p class="lead">One simple price for the complete programme described in this proposal: no hidden costs, no separate bills for books, software or training.</p>
   <div class="price-wrap">
     <div class="price y1">
       <div class="pr-k">Year 1 · complete set-up</div><div class="pr-v">{YEAR1}</div><div class="pr-s">inclusive of GST · one-time</div>
@@ -418,13 +446,6 @@ doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Comp
   <div class="fine">Quoted for up to {STUDENTS} students per class (one section each, Classes 6–10). Additional sections or students are supplied at proportional cost. Delivery within 4 weeks of purchase order and advance.</div>
 </section>
 
-<!-- ============================ ANNEXURE A ============================ -->
-<section class="page annex">
-  {page_header("Annexure A: Complete list of items supplied", "Detailed scope")}
-  <p class="lead">Every item below is included in the Year 1 investment of {YEAR1}. Quantities are sized for a class of 40 students working in four groups, in line with Annexure 1 of the CBSE guidelines. Total: <b>{all_lines} line items</b>.</p>
-  {annex}
-</section>
-
 <!-- ============================ ACCEPTANCE ============================ -->
 <section class="page accept">
   {page_header("Acceptance", "Next steps")}
@@ -437,6 +458,13 @@ doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Comp
   <div class="sign">
     <div class="sg"><div class="sg-h">For the School</div><div class="line"></div><div class="sg-l">Name &amp; designation</div><div class="line"></div><div class="sg-l">Signature, date &amp; school seal</div></div>
     <div class="sg"><div class="sg-h">For {COMPANY}</div><div class="line"></div><div class="sg-l">Authorised signatory</div><div class="line"></div><div class="sg-l">Signature &amp; date</div></div>
+  </div>
+  <div class="sec-label">Why {COMPANY}</div>
+  <div class="why">
+    <div class="w"><div class="w-h">One partner, end to end</div><p>Kits, robotics, textbooks, LMS, installation and training from a single team, with one point of contact.</p></div>
+    <div class="w"><div class="w-h">Built on CBSE guidelines</div><p>Tool lists, themes and projects mapped to the CBSE Composite Skill Lab guidelines and NCF-SE 2023.</p></div>
+    <div class="w"><div class="w-h">Live in 4 weeks</div><p>From purchase order to a working lab with trained teachers in four weeks.</p></div>
+    <div class="w"><div class="w-h">Support all year</div><p>Termly visits, refreshers, helpdesk and an upgraded lab every year.</p></div>
   </div>
   <div class="thanks">Thank you for considering {COMPANY}.<br><span>Together, let's give every student the joy of learning by doing.</span></div>
   <div class="fine">References: CBSE Circular No. Skill-75/2024 dated 23 August 2024; CBSE Guidelines for Setting Up Composite Skill Lab; National Education Policy 2020; National Curriculum Framework for School Education 2023.</div>
