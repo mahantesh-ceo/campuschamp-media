@@ -739,5 +739,261 @@
       "term": "get()",
       "meaning": "Looks up a key safely: d.get(key, default) returns the default instead of a KeyError."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "Tuples: records that don't change",
+      "md": "A **tuple** is like a list, but written with **round brackets**, and once made it **cannot be changed**:\n\n```python\nbp = (128, 84)\nprint(bp)\nprint(\"Systolic:\", bp[0])\nprint(\"Diastolic:\", bp[1])\nprint(len(bp))\n```\n\nThis prints:\n\n```\n(128, 84)\nSystolic: 128\nDiastolic: 84\n2\n```\n\nIndexing, slicing and `len()` work exactly as with lists. But `bp[0] = 130` gives an error, because tuples are **immutable**. That's a feature: a recorded reading, or a drug's (name, strength) pair, shouldn't change by accident.\n\n> **Tuple.** An ordered collection in round brackets, like (128, 84). It can be read like a list but never changed.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "Paracetamol",
+          "500",
+          "2",
+          "An error"
+        ],
+        "answer": 1,
+        "why": "dose[1] is the second item of the tuple, 500. Reading a tuple by index works just like a list.",
+        "snippet": "dose = (\"Paracetamol\", 500)\nprint(dose[1])",
+        "run": "dose = (\"Paracetamol\", 500)\nprint(dose[1])"
+      }
+    },
+    {
+      "id": "c2",
+      "title": "Unpacking a tuple",
+      "md": "You can take a tuple apart into separate variables in one line. This is called **unpacking**:\n\n```python\ndrug = (\"Amoxicillin\", 500, \"mg\")\nname, strength, unit = drug\nprint(name)\nprint(strength, unit)\n```\n\nThis prints:\n\n```\nAmoxicillin\n500 mg\n```\n\nThe number of variables on the left must match the number of items in the tuple. One more detail: a tuple with one item needs a comma, `(\"Aspirin\",)`, because `(\"Aspirin\")` is just a string in brackets.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "Insulin 10",
+          "10 units",
+          "Insulin",
+          "An error"
+        ],
+        "answer": 1,
+        "why": "Unpacking puts \"Insulin\" in name, 10 in dose and \"units\" in unit, so print(dose, unit) shows 10 units.",
+        "snippet": "drug = (\"Insulin\", 10, \"units\")\nname, dose, unit = drug\nprint(dose, unit)",
+        "run": "drug = (\"Insulin\", 10, \"units\")\nname, dose, unit = drug\nprint(dose, unit)"
+      }
+    },
+    {
+      "id": "c3",
+      "title": "Dictionaries: key and value",
+      "md": "A **dictionary** stores pairs of **key: value** inside **curly braces**. You look a value up by its key, in square brackets:\n\n```python\npatient = {\"name\": \"Ravi\", \"age\": 54, \"blood_group\": \"B+\"}\nprint(patient[\"name\"])\nprint(patient[\"age\"])\nprint(len(patient))\n```\n\nThis prints:\n\n```\nRavi\n54\n3\n```\n\nKeys are usually strings, like `\"name\"` or a drug name. Values can be anything: numbers, strings, even lists. `len()` counts the pairs.\n\n> **Dictionary.** A collection of key: value pairs in curly braces, like {\"name\": \"Ravi\", \"age\": 54}. You find a value by its key, not by position.",
+      "media": {
+        "kind": "animation",
+        "ref": "lookup"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "Ravi",
+          "54",
+          "age",
+          "KeyError"
+        ],
+        "answer": 1,
+        "why": "patient[\"age\"] looks up the value stored under the key \"age\", which is 54.",
+        "snippet": "patient = {\"name\": \"Ravi\", \"age\": 54}\nprint(patient[\"age\"])",
+        "run": "patient = {\"name\": \"Ravi\", \"age\": 54}\nprint(patient[\"age\"])"
+      }
+    },
+    {
+      "id": "c4",
+      "title": "Updating and adding",
+      "md": "Dictionaries are mutable. Assigning to a key that exists **updates** it; assigning to a new key **adds** a pair:\n\n```python\npatient = {\"name\": \"Ravi\", \"age\": 54, \"blood_group\": \"B+\"}\npatient[\"age\"] = 55\npatient[\"allergy\"] = \"Penicillin\"\nprint(patient)\n```\n\nThis prints:\n\n```\n{'name': 'Ravi', 'age': 55, 'blood_group': 'B+', 'allergy': 'Penicillin'}\n```\n\nEach key appears only once in a dictionary, so the age was replaced, not duplicated.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "An error"
+        ],
+        "answer": 1,
+        "why": "Aspirin already exists, so its value is updated, not added again. Insulin is new, so it is added. That makes 2 pairs.",
+        "snippet": "stock = {\"Aspirin\": 20}\nstock[\"Aspirin\"] = 15\nstock[\"Insulin\"] = 8\nprint(len(stock))",
+        "run": "stock = {\"Aspirin\": 20}\nstock[\"Aspirin\"] = 15\nstock[\"Insulin\"] = 8\nprint(len(stock))"
+      }
+    },
+    {
+      "id": "c5",
+      "title": "Safe lookups and looping",
+      "md": "Asking for a key that isn't there gives a `KeyError`. `get()` avoids that: it returns a default value instead. `in` checks the keys, and `.items()` gives each key and value for a loop:\n\n```python\nstock = {\"Paracetamol\": 120, \"Cetirizine\": 45}\nprint(stock.get(\"Aspirin\", 0))\nprint(\"Cetirizine\" in stock)\nfor drug, qty in stock.items():\n    print(drug, qty)\n```\n\nThis prints:\n\n```\n0\nTrue\nParacetamol 120\nCetirizine 45\n```\n\nAspirin isn't in stock, so `get` returned the default, 0.\n\n> **List, tuple or dictionary?** A list for readings in order that may grow. A tuple for a fixed record. A dictionary when you look things up by name.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "20",
+          "0",
+          "None",
+          "KeyError"
+        ],
+        "answer": 1,
+        "why": "Insulin isn't a key, so get() returns the default, 0.",
+        "snippet": "stock = {\"Aspirin\": 20}\nprint(stock.get(\"Insulin\", 0))",
+        "run": "stock = {\"Aspirin\": 20}\nprint(stock.get(\"Insulin\", 0))"
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "Put the lines in the order the program runs them",
+        "lines": [
+          {
+            "text": "doses = {\"Paracetamol\": 500, \"Ibuprofen\": 400, \"Cetirizine\": 10}",
+            "indent": 0
+          },
+          {
+            "text": "drug = \"Ibuprofen\"",
+            "indent": 0
+          },
+          {
+            "text": "print(drug, doses[drug], \"mg\")",
+            "indent": 0
+          },
+          {
+            "text": "doses[\"Amoxicillin\"] = 500",
+            "indent": 0
+          },
+          {
+            "text": "print(len(doses), \"drugs\")",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "One error comes from a missing key, the other from trying to change a tuple.\n\n**Looking up a key that isn't there**\n\nThere is no key `\"Aspirin\"`. Check with `\"Aspirin\" in doses` first, or use `doses.get(\"Aspirin\", 0)` to get a default instead of an error. Keys are case-sensitive too: `\"paracetamol\"` is not `\"Paracetamol\"`.\n\n```python\ndoses = {\"Paracetamol\": 500, \"Ibuprofen\": 400}\nprint(doses[\"Aspirin\"])\n```\n\n```text\nKeyError: 'Aspirin'\n```\n\n**Changing an item of a tuple**\n\nTuples can't be changed. Make a new tuple instead, `bp = (130, 84)`, or use a list if the values really need to change.\n\n```python\nbp = (128, 84)\nbp[0] = 130\n```\n\n```text\nTypeError: 'tuple' object does not support item assignment\n```",
+      "check": {
+        "type": "mcq",
+        "q": "What happens?",
+        "options": [
+          "t becomes (7, 10)",
+          "TypeError: tuples can't be changed",
+          "t becomes (5, 7)",
+          "Nothing happens"
+        ],
+        "answer": 1,
+        "why": "Tuples are immutable, so item assignment gives a TypeError.",
+        "snippet": "t = (5, 10)\nt[0] = 7"
+      }
+    },
+    {
+      "id": "p1",
+      "title": "Read a tuple",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "A blood pressure reading is stored as a tuple. Use **indexing** to print the two values so the output is exactly:",
+        "starterCode": "bp = (142, 92)\n\n# Print the systolic and diastolic values\n",
+        "expectedOutput": "Systolic: 142\nDiastolic: 92",
+        "hints": [
+          "The first value is bp[0], the second is bp[1].",
+          "print(\"Systolic:\", bp[0])"
+        ],
+        "mustContain": [
+          "bp[0]",
+          "bp[1]"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Look up a patient",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Use the dictionary **patient** to print the patient's name and weight, so the output is exactly:",
+        "starterCode": "patient = {\"name\": \"Meena\", \"age\": 61, \"weight\": 58}\n\n# Print: Meena weighs 58 kg\n",
+        "expectedOutput": "Meena weighs 58 kg",
+        "hints": [
+          "patient[\"name\"] gives \"Meena\".",
+          "print(patient[\"name\"], \"weighs\", patient[\"weight\"], \"kg\")"
+        ],
+        "mustContain": [
+          "patient["
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Update the stock",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Five strips of Cetirizine were sold, so its stock is now **40**. Azithromycin also arrived: **30** strips. Update and add these in the dictionary, then print it. The output must be exactly:",
+        "starterCode": "stock = {\"Paracetamol\": 120, \"Cetirizine\": 45}\n\n# Set Cetirizine to 40 and add Azithromycin: 30\n\nprint(stock)",
+        "expectedOutput": "{'Paracetamol': 120, 'Cetirizine': 40, 'Azithromycin': 30}",
+        "hints": [
+          "stock[\"Cetirizine\"] = 40 updates an existing key.",
+          "stock[\"Azithromycin\"] = 30 adds a new pair."
+        ],
+        "mustContain": [
+          "stock[",
+          "Azithromycin"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "title": "Find the bug",
+      "practice": true,
+      "check": {
+        "type": "fixbug",
+        "prompt": "This program checks a patient's allergy, but Anil has no allergy recorded and the program crashes with a KeyError. Fix it with **get()** so the output is exactly:",
+        "starterCode": "allergies = {\"Ravi\": \"Penicillin\", \"Meena\": \"Sulfa\"}\nprint(allergies[\"Anil\"])",
+        "expectedOutput": "None recorded",
+        "hints": [
+          "get() takes the key and a default value.",
+          "print(allergies.get(\"Anil\", \"None recorded\"))"
+        ],
+        "mustContain": [
+          ".get("
+        ]
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "Which is best for storing a patient's details by field name (name, age, blood group)?",
+        "options": [
+          "A list",
+          "A tuple",
+          "A dictionary",
+          "A string"
+        ],
+        "answer": 2,
+        "why": "A dictionary lets you look each detail up by its name."
+      }
+    }
   ]
 }
