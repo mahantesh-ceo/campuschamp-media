@@ -781,5 +781,259 @@
       "term": "Data pipeline",
       "meaning": "The steps data goes through: read, convert, check, summarise, report."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "Step 1: load the dataset",
+      "md": "The QC lab's file has one row per batch: the batch number, the drug, the **assay** (% of the label claim) and the **dissolution** (% dissolved in 30 minutes):\n\n```\nbatch,drug,assay,dissolution\nB101,Paracetamol,99.2,92\nB102,Paracetamol,94.1,88\nB103,Metformin,101.5,76\nB104,Metformin,100.3,85\nB105,Paracetamol,103.8,90\n```\n\nLoad it with `csv.DictReader` and convert the numbers **as you load**, so every later step can do maths straight away:\n\n```python\nimport csv\n\nwith open(\"qc.csv\", \"w\") as f:\n    f.write(\"batch,drug,assay,dissolution\\n\")\n    f.write(\"B101,Paracetamol,99.2,92\\nB102,Paracetamol,94.1,88\\n\")\n    f.write(\"B103,Metformin,101.5,76\\nB104,Metformin,100.3,85\\n\")\n    f.write(\"B105,Paracetamol,103.8,90\\n\")\n\nbatches = []\nwith open(\"qc.csv\") as f:\n    for row in csv.DictReader(f):\n        row[\"assay\"] = float(row[\"assay\"])\n        row[\"dissolution\"] = int(row[\"dissolution\"])\n        batches.append(row)\nprint(len(batches), \"batches loaded\")\nprint(batches[0])\n```\n\nThis prints:\n\n```\n5 batches loaded\n{'batch': 'B101', 'drug': 'Paracetamol', 'assay': 99.2, 'dissolution': 92}\n```\n\n`batches` is now a list of five dictionaries, with real numbers inside. In the next steps we start from this list.\n\n> **Specification.** The limits a product must meet to be released. In this lesson: assay between 95% and 105% of the label claim, and at least 80% dissolved. Real limits are set by the pharmacopoeia and differ from product to product.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "94.1",
+          "95.1",
+          "TypeError",
+          "B102"
+        ],
+        "answer": 1,
+        "why": "float() turned the text \"94.1\" into a number while loading, so adding 1 gives 95.1. Without float(), \"94.1\" + 1 would be a TypeError.",
+        "snippet": "import csv\nwith open(\"qc.csv\", \"w\") as f:\n    f.write(\"batch,assay\\nB101,99.2\\nB102,94.1\\n\")\nbatches = []\nwith open(\"qc.csv\") as f:\n    for row in csv.DictReader(f):\n        batches.append({\"batch\": row[\"batch\"], \"assay\": float(row[\"assay\"])})\nprint(batches[1][\"assay\"] + 1)",
+        "run": "import csv\nwith open(\"qc.csv\", \"w\") as f:\n    f.write(\"batch,assay\\nB101,99.2\\nB102,94.1\\n\")\nbatches = []\nwith open(\"qc.csv\") as f:\n    for row in csv.DictReader(f):\n        batches.append({\"batch\": row[\"batch\"], \"assay\": float(row[\"assay\"])})\nprint(batches[1][\"assay\"] + 1)"
+      }
+    },
+    {
+      "id": "c2",
+      "title": "Step 2: check each batch",
+      "md": "Put the specification in a **function** (Lesson 2.5), so the rule lives in one place. It returns a list of the tests a batch failed; an empty list means it passed:\n\n```python\nbatches = [\n    {\"batch\": \"B101\", \"drug\": \"Paracetamol\", \"assay\": 99.2, \"dissolution\": 92},\n    {\"batch\": \"B102\", \"drug\": \"Paracetamol\", \"assay\": 94.1, \"dissolution\": 88},\n    {\"batch\": \"B103\", \"drug\": \"Metformin\", \"assay\": 101.5, \"dissolution\": 76},\n    {\"batch\": \"B104\", \"drug\": \"Metformin\", \"assay\": 100.3, \"dissolution\": 85},\n    {\"batch\": \"B105\", \"drug\": \"Paracetamol\", \"assay\": 103.8, \"dissolution\": 90},\n]\n\ndef check(b):\n    problems = []\n    if not 95 <= b[\"assay\"] <= 105:\n        problems.append(\"assay\")\n    if b[\"dissolution\"] < 80:\n        problems.append(\"dissolution\")\n    return problems\n\nfor b in batches:\n    problems = check(b)\n    if problems:\n        print(b[\"batch\"], \"FAIL:\", problems)\n    else:\n        print(b[\"batch\"], \"PASS\")\n```\n\nThis prints:\n\n```\nB101 PASS\nB102 FAIL: ['assay']\nB103 FAIL: ['dissolution']\nB104 PASS\nB105 PASS\n```\n\n`if problems:` is True when the list has anything in it. B102 has too little drug; B103 has the right amount, but too little of it dissolves.\n\n> **One rule, one place.** If the limits change, you edit only the check() function. Every part of the program that calls it uses the new rule.",
+      "media": {
+        "kind": "animation",
+        "ref": "pipeline"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "[]",
+          "['assay']",
+          "['assay', 'dissolution']",
+          "['dissolution']"
+        ],
+        "answer": 2,
+        "why": "106.2 is outside 95 to 105, so \"assay\" is added. 78 is below 80, so \"dissolution\" is added too.",
+        "snippet": "def check(b):\n    problems = []\n    if not 95 <= b[\"assay\"] <= 105:\n        problems.append(\"assay\")\n    if b[\"dissolution\"] < 80:\n        problems.append(\"dissolution\")\n    return problems\n\nprint(check({\"assay\": 106.2, \"dissolution\": 78}))",
+        "run": "def check(b):\n    problems = []\n    if not 95 <= b[\"assay\"] <= 105:\n        problems.append(\"assay\")\n    if b[\"dissolution\"] < 80:\n        problems.append(\"dissolution\")\n    return problems\n\nprint(check({\"assay\": 106.2, \"dissolution\": 78}))"
+      }
+    },
+    {
+      "id": "c3",
+      "title": "Step 3: summarise with NumPy",
+      "md": "Collect one column into a NumPy array (Lesson 3.4) and the summary takes three lines:\n\n```python\nimport numpy as np\n\nbatches = [\n    {\"batch\": \"B101\", \"drug\": \"Paracetamol\", \"assay\": 99.2, \"dissolution\": 92},\n    {\"batch\": \"B102\", \"drug\": \"Paracetamol\", \"assay\": 94.1, \"dissolution\": 88},\n    {\"batch\": \"B103\", \"drug\": \"Metformin\", \"assay\": 101.5, \"dissolution\": 76},\n    {\"batch\": \"B104\", \"drug\": \"Metformin\", \"assay\": 100.3, \"dissolution\": 85},\n    {\"batch\": \"B105\", \"drug\": \"Paracetamol\", \"assay\": 103.8, \"dissolution\": 90},\n]\n\nvalues = []\nfor b in batches:\n    values.append(b[\"assay\"])\nassay = np.array(values)\nprint(\"Mean assay:\", round(assay.mean(), 2))\nprint(\"Lowest assay:\", assay.min())\nprint(\"Batches below 95%:\", (assay < 95).sum())\n```\n\nThis prints:\n\n```\nMean assay: 99.78\nLowest assay: 94.1\nBatches below 95%: 1\n```\n\nThe average looks fine at 99.78%, but the minimum shows one batch below the limit. That's why you always look at the extremes, not just the average.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "94.1",
+          "1",
+          "2",
+          "True"
+        ],
+        "answer": 1,
+        "why": "One value is below 95, and True counts as 1.",
+        "snippet": "import numpy as np\nassay = np.array([99.2, 94.1, 101.5])\nprint((assay < 95).sum())",
+        "run": "import numpy as np\nassay = np.array([99.2, 94.1, 101.5])\nprint((assay < 95).sum())"
+      }
+    },
+    {
+      "id": "c4",
+      "title": "Step 4: compare the drugs",
+      "md": "Use the grouping pattern from Lesson 3.6 to see the pass rate for each drug:\n\n```python\nbatches = [\n    {\"batch\": \"B101\", \"drug\": \"Paracetamol\", \"assay\": 99.2, \"dissolution\": 92},\n    {\"batch\": \"B102\", \"drug\": \"Paracetamol\", \"assay\": 94.1, \"dissolution\": 88},\n    {\"batch\": \"B103\", \"drug\": \"Metformin\", \"assay\": 101.5, \"dissolution\": 76},\n    {\"batch\": \"B104\", \"drug\": \"Metformin\", \"assay\": 100.3, \"dissolution\": 85},\n    {\"batch\": \"B105\", \"drug\": \"Paracetamol\", \"assay\": 103.8, \"dissolution\": 90},\n]\n\ntotal = {}\npassed = {}\nfor b in batches:\n    d = b[\"drug\"]\n    total[d] = total.get(d, 0) + 1\n    if 95 <= b[\"assay\"] <= 105 and b[\"dissolution\"] >= 80:\n        passed[d] = passed.get(d, 0) + 1\nfor d in total:\n    print(d, passed.get(d, 0), \"of\", total[d], \"passed\")\n```\n\nThis prints:\n\n```\nParacetamol 2 of 3 passed\nMetformin 1 of 2 passed\n```\n\nIf one product keeps failing the same test, that's a signal to investigate the process: the raw material, granulation or compression.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "1",
+          "0",
+          "KeyError",
+          "None"
+        ],
+        "answer": 1,
+        "why": "Metformin never passed, so it was never added to passed. get() returns the default 0 instead of a KeyError.",
+        "snippet": "batches = [\n    {\"drug\": \"Paracetamol\", \"ok\": True},\n    {\"drug\": \"Metformin\", \"ok\": False},\n    {\"drug\": \"Paracetamol\", \"ok\": False},\n]\npassed = {}\nfor b in batches:\n    if b[\"ok\"]:\n        passed[b[\"drug\"]] = passed.get(b[\"drug\"], 0) + 1\nprint(passed.get(\"Metformin\", 0))",
+        "run": "batches = [\n    {\"drug\": \"Paracetamol\", \"ok\": True},\n    {\"drug\": \"Metformin\", \"ok\": False},\n    {\"drug\": \"Paracetamol\", \"ok\": False},\n]\npassed = {}\nfor b in batches:\n    if b[\"ok\"]:\n        passed[b[\"drug\"]] = passed.get(b[\"drug\"], 0) + 1\nprint(passed.get(\"Metformin\", 0))"
+      }
+    },
+    {
+      "id": "c5",
+      "title": "Step 5: write the report",
+      "md": "Finally, write the decision for every batch to a **new** CSV file that the QA team can open in Excel:\n\n```python\nimport csv\n\nbatches = [\n    {\"batch\": \"B101\", \"drug\": \"Paracetamol\", \"assay\": 99.2, \"dissolution\": 92},\n    {\"batch\": \"B102\", \"drug\": \"Paracetamol\", \"assay\": 94.1, \"dissolution\": 88},\n    {\"batch\": \"B103\", \"drug\": \"Metformin\", \"assay\": 101.5, \"dissolution\": 76},\n    {\"batch\": \"B104\", \"drug\": \"Metformin\", \"assay\": 100.3, \"dissolution\": 85},\n    {\"batch\": \"B105\", \"drug\": \"Paracetamol\", \"assay\": 103.8, \"dissolution\": 90},\n]\n\nwith open(\"qc_report.csv\", \"w\", newline=\"\") as f:\n    writer = csv.writer(f)\n    writer.writerow([\"batch\", \"result\"])\n    for b in batches:\n        result = \"PASS\"\n        if not 95 <= b[\"assay\"] <= 105 or b[\"dissolution\"] < 80:\n            result = \"FAIL\"\n        writer.writerow([b[\"batch\"], result])\n\nwith open(\"qc_report.csv\") as f:\n    for line in f:\n        print(line.strip())\n```\n\nThis prints:\n\n```\nbatch,result\nB101,PASS\nB102,FAIL\nB103,FAIL\nB104,PASS\nB105,PASS\n```\n\nThe report goes to `qc_report.csv`, a new name, so the original data in `qc.csv` is never overwritten. Read → convert → check → summarise → report: you've built a complete **data pipeline**. In Unit IV, Pandas will do each of these steps in a single line.\n\n> **Never overwrite the raw data.** Always write results to a new file. If you open qc.csv with \"w\", the lab's original results are gone.",
+      "check": {
+        "type": "mcq",
+        "q": "Why write the report to qc_report.csv instead of opening qc.csv with \"w\"?",
+        "options": [
+          "It's faster",
+          "\"w\" would erase the original lab results",
+          "CSV files can't be reopened",
+          "The report must be a different format"
+        ],
+        "answer": 1,
+        "why": "Write mode erases a file first; never overwrite the raw data."
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "Put the lines in the order the program runs them",
+        "lines": [
+          {
+            "text": "import csv",
+            "indent": 0
+          },
+          {
+            "text": "with open(\"qc.csv\", \"w\") as f:",
+            "indent": 0
+          },
+          {
+            "text": "f.write(\"batch,assay,dissolution\\nB101,99.2,92\\nB102,94.1,88\\nB103,101.5,76\\n\")",
+            "indent": 1
+          },
+          {
+            "text": "total = 0",
+            "indent": 0
+          },
+          {
+            "text": "failed = []",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "Both errors come from data that wasn't prepared before the check.\n\n**Comparing text with a number**\n\nValues from a CSV file are text, and Python won't compare text with a number. Convert first: `if float(row[\"assay\"]) < 95:`.\n\n```python\nimport csv\nwith open(\"qc.csv\", \"w\") as f:\n    f.write(\"batch,assay\\nB101,99.2\\n\")\nwith open(\"qc.csv\") as f:\n    for row in csv.DictReader(f):\n        if row[\"assay\"] < 95:\n            print(row[\"batch\"], \"low\")\n```\n\n```text\nTypeError: '<' not supported between instances of 'str' and 'int'\n```\n\n**A blank cell in the file**\n\nB102's assay cell is empty, and an empty string can't become a number. Check first, as in Lesson 3.6: `if row[\"assay\"] == \"\": print(row[\"batch\"], \"assay missing\")`.\n\n```python\nimport csv\nwith open(\"qc.csv\", \"w\") as f:\n    f.write(\"batch,assay\\nB101,99.2\\nB102,\\n\")\nwith open(\"qc.csv\") as f:\n    for row in csv.DictReader(f):\n        print(row[\"batch\"], float(row[\"assay\"]))\n```\n\n```text\nValueError: could not convert string to float: ''\n```",
+      "check": {
+        "type": "mcq",
+        "q": "What happens when you run this?",
+        "options": [
+          "It prints low",
+          "TypeError: '<' not supported between instances of 'str' and 'int'",
+          "Nothing is printed",
+          "It prints 94.1"
+        ],
+        "answer": 1,
+        "why": "\"94.1\" is text, as every CSV value is. Python will not compare text with a number, so convert it first with float().",
+        "snippet": "assay = \"94.1\"\nif assay < 95:\n    print(\"low\")"
+      }
+    },
+    {
+      "id": "p1",
+      "title": "Count the batches",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "The file qc.csv has already been written for you. Read it with **csv.DictReader** and count the rows. The output must be exactly:",
+        "starterCode": "import csv\nwith open(\"qc.csv\", \"w\") as f:\n    f.write(\"batch,assay\\nB101,99.2\\nB102,94.1\\nB103,101.5\\nB104,100.3\\n\")\n\ncount = 0\n# Read qc.csv and count the batches\n\nprint(\"Batches:\", count)",
+        "expectedOutput": "Batches: 4",
+        "hints": [
+          "with open(\"qc.csv\") as f:\n    for row in csv.DictReader(f):",
+          "        count += 1"
+        ],
+        "mustContain": [
+          "DictReader"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Mean assay with NumPy",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Make a NumPy array from the **assay** list and print its mean, rounded to 1 decimal place. The output must be exactly:",
+        "starterCode": "import numpy as np\n\nassay_values = [99.2, 101.0, 100.1]\n# Print the mean assay, rounded to 1 decimal\n",
+        "expectedOutput": "Mean assay: 100.1",
+        "hints": [
+          "assay = np.array(assay_values)",
+          "print(\"Mean assay:\", round(assay.mean(), 1))"
+        ],
+        "mustContain": [
+          "np.array(",
+          ".mean()"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Dissolution failures",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Build a list of the batch numbers whose **dissolution** is below 80, and print it. The output must be exactly:",
+        "starterCode": "batches = [\n    {\"batch\": \"B101\", \"dissolution\": 92},\n    {\"batch\": \"B102\", \"dissolution\": 88},\n    {\"batch\": \"B103\", \"dissolution\": 76},\n]\nlow = []\n# Add the batch numbers with dissolution below 80\n\nprint(\"Low dissolution:\", low)",
+        "expectedOutput": "Low dissolution: ['B103']",
+        "hints": [
+          "Loop through batches and test b[\"dissolution\"] < 80.",
+          "for b in batches:\n    if b[\"dissolution\"] < 80:\n        low.append(b[\"batch\"])"
+        ],
+        "mustContain": [
+          "80",
+          ".append("
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "title": "Find the bug",
+      "practice": true,
+      "check": {
+        "type": "fixbug",
+        "prompt": "B201 fails the assay and B202 fails dissolution, so both should be rejected. But this program prints nothing. Fix the rule so the output is exactly:",
+        "starterCode": "batches = [\n    {\"batch\": \"B201\", \"assay\": 93.5, \"dissolution\": 90},\n    {\"batch\": \"B202\", \"assay\": 99.0, \"dissolution\": 72},\n    {\"batch\": \"B203\", \"assay\": 100.2, \"dissolution\": 88},\n]\nfor b in batches:\n    if b[\"assay\"] < 95 and b[\"dissolution\"] < 80:\n        print(b[\"batch\"], \"FAIL\")",
+        "expectedOutput": "B201 FAIL\nB202 FAIL",
+        "hints": [
+          "Does a batch need to fail both tests to be rejected, or just one?",
+          "Change and to or."
+        ],
+        "mustContain": [
+          " or "
+        ]
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "What is the right order for this small data pipeline?",
+        "options": [
+          "Report → read → check",
+          "Read → convert → check → summarise → report",
+          "Check → read → report",
+          "Summarise → read → convert"
+        ],
+        "answer": 1,
+        "why": "You can't check or summarise data you haven't read and converted."
+      }
+    }
   ]
 }
