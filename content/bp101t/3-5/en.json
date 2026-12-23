@@ -696,5 +696,261 @@
       "term": "csv.DictReader",
       "meaning": "Reads a CSV file and gives each row as a dictionary, using the header names as keys."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "What a CSV file is, and writing one",
+      "md": "**CSV** means **Comma-Separated Values**. It's plain text: the first line is the **header** with the column names, and each line after it is one record:\n\n```\ndrug,strips,price\nParacetamol,120,25.5\nCetirizine,45,18.0\n```\n\nTo create a file, open it in **write mode**, `\"w\"`, and `write()` text into it. Each line must end with `\\n`, the newline character:\n\n```python\nwith open(\"stock.csv\", \"w\") as f:\n    f.write(\"drug,strips\\n\")\n    f.write(\"Paracetamol,120\\n\")\n    f.write(\"Cetirizine,45\\n\")\n\nwith open(\"stock.csv\") as f:\n    for line in f:\n        print(line.strip())\n```\n\nThis prints:\n\n```\ndrug,strips\nParacetamol,120\nCetirizine,45\n```\n\n`with open(...) as f:` opens the file and **closes it automatically** when the indented block ends. Opening without a mode means **read** mode. `line.strip()` removes the `\\n` at the end of each line.\n\n> **Files in Champ Lab.** On your phone, Champ Lab keeps a file only while the program runs, so every example here writes its file first. On a computer, the same code saves stock.csv next to your program, and Excel can open it.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "2",
+          "3",
+          "1",
+          "An error"
+        ],
+        "answer": 1,
+        "why": "Each \\n ends a line, so the file has 3 lines: the header and two records. The loop counts each one.",
+        "snippet": "with open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,strips\\nORS,30\\nZinc,12\\n\")\ncount = 0\nwith open(\"s.csv\") as f:\n    for line in f:\n        count += 1\nprint(count)",
+        "run": "with open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,strips\\nORS,30\\nZinc,12\\n\")\ncount = 0\nwith open(\"s.csv\") as f:\n    for line in f:\n        count += 1\nprint(count)"
+      }
+    },
+    {
+      "id": "c2",
+      "title": "Reading rows with csv.reader",
+      "md": "You could split each line at the commas yourself, but the **csv** module does it properly, even for values that contain commas inside quotes. `csv.reader` gives each line as a **list**:\n\n```python\nimport csv\n\nwith open(\"stock.csv\", \"w\") as f:\n    f.write(\"drug,strips\\nParacetamol,120\\nCetirizine,45\\n\")\n\nwith open(\"stock.csv\") as f:\n    for row in csv.reader(f):\n        print(row)\n```\n\nThis prints:\n\n```\n['drug', 'strips']\n['Paracetamol', '120']\n['Cetirizine', '45']\n```\n\nTwo things to notice. The header comes first, so skip it with `next(reader)` when you only want the data. And **every value is a string**, even `'120'`.\n\n> **CSV values are text.** \"120\" + 5 is an error. Convert first: int(row[1]) for whole numbers, float(...) for decimals.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "['ORS', 30]",
+          "['ORS', '30']",
+          "ORS,30",
+          "['drug', 'strips']"
+        ],
+        "answer": 1,
+        "why": "next(reader) skips the header, so the first row printed is ORS. csv.reader gives every value as a string, so 30 is printed as '30'.",
+        "snippet": "import csv\nwith open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,strips\\nORS,30\\nZinc,12\\n\")\nwith open(\"s.csv\") as f:\n    reader = csv.reader(f)\n    next(reader)\n    for row in reader:\n        print(row)\n        break",
+        "run": "import csv\nwith open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,strips\\nORS,30\\nZinc,12\\n\")\nwith open(\"s.csv\") as f:\n    reader = csv.reader(f)\n    next(reader)\n    for row in reader:\n        print(row)\n        break"
+      }
+    },
+    {
+      "id": "c3",
+      "title": "Reading rows as dictionaries",
+      "md": "`csv.DictReader` uses the header names as **keys**, so each row is a **dictionary** and you look values up by column name, which is clearer and doesn't break if the columns change order:\n\n```python\nimport csv\n\nwith open(\"stock.csv\", \"w\") as f:\n    f.write(\"drug,strips\\nParacetamol,120\\nCetirizine,45\\n\")\n\ntotal = 0\nwith open(\"stock.csv\") as f:\n    for row in csv.DictReader(f):\n        print(row[\"drug\"], row[\"strips\"])\n        total += int(row[\"strips\"])\nprint(\"Total:\", total)\n```\n\nThis prints:\n\n```\nParacetamol 120\nCetirizine 45\nTotal: 165\n```\n\nThe header line isn't printed: DictReader used it for the keys. `int()` turned each text value into a number so it could be added to the total.\n\n> **Header.** The first line of a CSV file, holding the column names, like drug,strips. DictReader uses it as the keys of each row.",
+      "media": {
+        "kind": "animation",
+        "ref": "rows"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "30",
+          "42",
+          "12",
+          "KeyError"
+        ],
+        "answer": 1,
+        "why": "DictReader gives each row as a dictionary, so row[\"strips\"] is the strips value. int() turns it into a number: 30 + 12 = 42.",
+        "snippet": "import csv\nwith open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,strips\\nORS,30\\nZinc,12\\n\")\ntotal = 0\nwith open(\"s.csv\") as f:\n    for row in csv.DictReader(f):\n        total += int(row[\"strips\"])\nprint(total)",
+        "run": "import csv\nwith open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,strips\\nORS,30\\nZinc,12\\n\")\ntotal = 0\nwith open(\"s.csv\") as f:\n    for row in csv.DictReader(f):\n        total += int(row[\"strips\"])\nprint(total)"
+      }
+    },
+    {
+      "id": "c4",
+      "title": "Writing rows with csv.writer",
+      "md": "To write many rows, put them in a list of lists and let `csv.writer` add the commas and newlines. Open the file with `newline=\"\"`, which stops blank lines appearing between rows on Windows:\n\n```python\nimport csv\n\nrows = [[\"patient\", \"dose_mg\"], [\"Ravi\", 500], [\"Meena\", 250]]\nwith open(\"doses.csv\", \"w\", newline=\"\") as f:\n    csv.writer(f).writerows(rows)\n\nwith open(\"doses.csv\") as f:\n    for line in f:\n        print(line.strip())\n```\n\nThis prints:\n\n```\npatient,dose_mg\nRavi,500\nMeena,250\n```\n\n`writerow(row)` writes one row; `writerows(rows)` writes them all. Numbers are written as text automatically.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "['Ravi', 500]",
+          "Ravi,500",
+          "Ravi 500",
+          "Ravi,500,"
+        ],
+        "answer": 1,
+        "why": "csv.writer puts commas between the values and ends the row, so the file holds the line Ravi,500.",
+        "snippet": "import csv\nwith open(\"d.csv\", \"w\", newline=\"\") as f:\n    csv.writer(f).writerow([\"Ravi\", 500])\nwith open(\"d.csv\") as f:\n    print(f.read().strip())",
+        "run": "import csv\nwith open(\"d.csv\", \"w\", newline=\"\") as f:\n    csv.writer(f).writerow([\"Ravi\", 500])\nwith open(\"d.csv\") as f:\n    print(f.read().strip())"
+      }
+    },
+    {
+      "id": "c5",
+      "title": "Adding to a file, and reading all lines",
+      "md": "Opening with `\"w\"` **erases** the file first. To add lines at the end, use **append mode**, `\"a\"`. `readlines()` reads every line into a list:\n\n```python\nwith open(\"log.csv\", \"w\") as f:\n    f.write(\"time,temp\\n\")\n\nwith open(\"log.csv\", \"a\") as f:\n    f.write(\"08:00,37.2\\n\")\n    f.write(\"12:00,38.1\\n\")\n\nwith open(\"log.csv\") as f:\n    lines = f.readlines()\nprint(len(lines), \"lines\")\nprint(lines[-1].strip())\n```\n\nThis prints:\n\n```\n3 lines\n12:00,38.1\n```\n\nThe header plus two readings make 3 lines, and `lines[-1]` is the latest reading. This is how a program can keep a running log, one line per measurement.\n\n> **\"w\" erases.** Opening an existing file with \"w\" deletes what was in it. Use \"a\" to add to it, and \"r\" (or no mode) to only read it.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "3",
+          "1",
+          "2",
+          "0"
+        ],
+        "answer": 1,
+        "why": "The last open uses \"w\", which erases the file before writing. Only the 12:00 line is left, so there is 1 line.",
+        "snippet": "with open(\"log.csv\", \"w\") as f:\n    f.write(\"time,temp\\n\")\nwith open(\"log.csv\", \"a\") as f:\n    f.write(\"08:00,37.2\\n\")\nwith open(\"log.csv\", \"w\") as f:\n    f.write(\"12:00,38.1\\n\")\nwith open(\"log.csv\") as f:\n    print(len(f.readlines()))",
+        "run": "with open(\"log.csv\", \"w\") as f:\n    f.write(\"time,temp\\n\")\nwith open(\"log.csv\", \"a\") as f:\n    f.write(\"08:00,37.2\\n\")\nwith open(\"log.csv\", \"w\") as f:\n    f.write(\"12:00,38.1\\n\")\nwith open(\"log.csv\") as f:\n    print(len(f.readlines()))"
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "Put the lines in the order the program runs them",
+        "lines": [
+          {
+            "text": "import csv",
+            "indent": 0
+          },
+          {
+            "text": "with open(\"temps.csv\", \"w\") as f:",
+            "indent": 0
+          },
+          {
+            "text": "f.write(\"time,temp\\n08:00,37.2\\n12:00,38.4\\n18:00,37.8\\n\")",
+            "indent": 1
+          },
+          {
+            "text": "temps = []",
+            "indent": 0
+          },
+          {
+            "text": "with open(\"temps.csv\") as f:",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "These two errors come up in almost every first file program.\n\n**Opening a file that doesn't exist**\n\nRead mode needs the file to exist. Here the name is misspelt (`stok` for `stock`). Check the spelling and the folder; on a computer the file must be next to your program, or you give its full path. (In Champ Lab the number after Errno may differ; the message is the same.)\n\n```python\nwith open(\"stok.csv\") as f:\n    print(f.read())\n```\n\n```text\nFileNotFoundError: [Errno 2] No such file or directory: 'stok.csv'\n```\n\n**Converting the header as a number**\n\nThe first row is the header, so `row[1]` is the word `strips`, which can't become a number. Skip the header with `next(reader)` first, or use `csv.DictReader`.\n\n```python\nimport csv\nwith open(\"stock.csv\", \"w\") as f:\n    f.write(\"drug,strips\\nORS,30\\n\")\nwith open(\"stock.csv\") as f:\n    for row in csv.reader(f):\n        print(int(row[1]))\n```\n\n```text\nValueError: invalid literal for int() with base 10: 'strips'\n```",
+      "check": {
+        "type": "mcq",
+        "q": "There is no file called stok.csv. What happens when you run this?",
+        "options": [
+          "It prints nothing",
+          "It creates stok.csv",
+          "FileNotFoundError",
+          "It prints an empty line"
+        ],
+        "answer": 2,
+        "why": "Read mode needs the file to exist. A missing or misspelt file name gives FileNotFoundError.",
+        "snippet": "with open(\"stok.csv\") as f:\n    print(f.read())"
+      }
+    },
+    {
+      "id": "p1",
+      "title": "Write a file",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Inside the first `with` block, **write** the header `drug,strips` and the row `ORS,30` into stock.csv, each ending with `\\n`. The reading part is done for you. The output must be exactly:",
+        "starterCode": "# Write the two lines into stock.csv\nwith open(\"stock.csv\", \"w\") as f:\n    pass  # replace with f.write(...)\n\nwith open(\"stock.csv\") as f:\n    for line in f:\n        print(line.strip())",
+        "expectedOutput": "drug,strips\nORS,30",
+        "hints": [
+          "Each f.write() adds text; end each line with \\n.",
+          "f.write(\"drug,strips\\n\")\n    f.write(\"ORS,30\\n\")"
+        ],
+        "mustContain": [
+          "f.write("
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Skip the header",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Use the **reader** to skip the header row with **next()**, then print only the drug name from each row. The output must be exactly:",
+        "starterCode": "import csv\nwith open(\"stock.csv\", \"w\") as f:\n    f.write(\"drug,strips\\nParacetamol,120\\nCetirizine,45\\n\")\n\nwith open(\"stock.csv\") as f:\n    reader = csv.reader(f)\n    # Skip the header, then print each drug name\n",
+        "expectedOutput": "Paracetamol\nCetirizine",
+        "hints": [
+          "next(reader) reads and throws away one row.",
+          "next(reader)\n    for row in reader:\n        print(row[0])"
+        ],
+        "mustContain": [
+          "next(",
+          "row[0]"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Total from a CSV",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Read stock.csv with **csv.DictReader** and add up the **strips** column. Remember to convert each value with **int()**. The output must be exactly:",
+        "starterCode": "import csv\nwith open(\"stock.csv\", \"w\") as f:\n    f.write(\"drug,strips\\nParacetamol,120\\nCetirizine,45\\nORS,35\\n\")\n\ntotal = 0\n# Read the file and add up the strips column\n\nprint(\"Total strips:\", total)",
+        "expectedOutput": "Total strips: 200",
+        "hints": [
+          "with open(\"stock.csv\") as f:\n    for row in csv.DictReader(f):",
+          "        total += int(row[\"strips\"])"
+        ],
+        "mustContain": [
+          "DictReader",
+          "int("
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "title": "Find the bug",
+      "practice": true,
+      "check": {
+        "type": "fixbug",
+        "prompt": "This program should keep the header and add a reading below it, but the header disappears. Change **one mode** so the output is exactly:",
+        "starterCode": "with open(\"log.csv\", \"w\") as f:\n    f.write(\"time,temp\\n\")\n\nwith open(\"log.csv\", \"w\") as f:\n    f.write(\"08:00,37.2\\n\")\n\nwith open(\"log.csv\") as f:\n    for line in f:\n        print(line.strip())",
+        "expectedOutput": "time,temp\n08:00,37.2",
+        "hints": [
+          "\"w\" erases the file before writing.",
+          "Open the file the second time with \"a\" to add to it."
+        ],
+        "mustContain": [
+          "log.csv"
+        ]
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "Which mode adds lines to the end of a file without erasing it?",
+        "options": [
+          "\"r\"",
+          "\"w\"",
+          "\"a\"",
+          "\"x\""
+        ],
+        "answer": 2,
+        "why": "\"a\" is append mode."
+      }
+    }
   ]
 }
