@@ -812,8 +812,8 @@
         ],
         "answer": 1,
         "why": "The counting pattern adds 1 for each visit to its ward: ward A appears twice and ward B once.",
-        "snippet": "visits = [{\"ward\": \"A\"}, {\"ward\": \"B\"}, {\"ward\": \"A\"}]\ncounts = {}\nfor v in visits:\n    counts[v[\"ward\"]] = counts.get(v[\"ward\"], 0) + 1\nprint(counts)",
-        "run": "visits = [{\"ward\": \"A\"}, {\"ward\": \"B\"}, {\"ward\": \"A\"}]\ncounts = {}\nfor v in visits:\n    counts[v[\"ward\"]] = counts.get(v[\"ward\"], 0) + 1\nprint(counts)"
+        "snippet": "visits = [{\"ward\": \"A\"}, {\"ward\": \"B\"},\n          {\"ward\": \"A\"}]\ncounts = {}\nfor v in visits:\n    w = v[\"ward\"]\n    counts[w] = counts.get(w, 0) + 1\nprint(counts)",
+        "run": "visits = [{\"ward\": \"A\"}, {\"ward\": \"B\"},\n          {\"ward\": \"A\"}]\ncounts = {}\nfor v in visits:\n    w = v[\"ward\"]\n    counts[w] = counts.get(w, 0) + 1\nprint(counts)"
       }
     },
     {

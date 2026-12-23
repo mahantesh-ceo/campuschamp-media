@@ -713,8 +713,8 @@
         ],
         "answer": 1,
         "why": "Each \\n ends a line, so the file has 3 lines: the header and two records. The loop counts each one.",
-        "snippet": "with open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,strips\\nORS,30\\nZinc,12\\n\")\ncount = 0\nwith open(\"s.csv\") as f:\n    for line in f:\n        count += 1\nprint(count)",
-        "run": "with open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,strips\\nORS,30\\nZinc,12\\n\")\ncount = 0\nwith open(\"s.csv\") as f:\n    for line in f:\n        count += 1\nprint(count)"
+        "snippet": "with open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,qty\\nORS,30\\nZinc,12\\n\")\ncount = 0\nwith open(\"s.csv\") as f:\n    for line in f:\n        count += 1\nprint(count)",
+        "run": "with open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,qty\\nORS,30\\nZinc,12\\n\")\ncount = 0\nwith open(\"s.csv\") as f:\n    for line in f:\n        count += 1\nprint(count)"
       }
     },
     {
@@ -732,8 +732,8 @@
         ],
         "answer": 1,
         "why": "next(reader) skips the header, so the first row printed is ORS. csv.reader gives every value as a string, so 30 is printed as '30'.",
-        "snippet": "import csv\nwith open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,strips\\nORS,30\\nZinc,12\\n\")\nwith open(\"s.csv\") as f:\n    reader = csv.reader(f)\n    next(reader)\n    for row in reader:\n        print(row)\n        break",
-        "run": "import csv\nwith open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,strips\\nORS,30\\nZinc,12\\n\")\nwith open(\"s.csv\") as f:\n    reader = csv.reader(f)\n    next(reader)\n    for row in reader:\n        print(row)\n        break"
+        "snippet": "import csv\nwith open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,qty\\nORS,30\\nZinc,12\\n\")\nwith open(\"s.csv\") as f:\n    reader = csv.reader(f)\n    next(reader)\n    for row in reader:\n        print(row)\n        break",
+        "run": "import csv\nwith open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,qty\\nORS,30\\nZinc,12\\n\")\nwith open(\"s.csv\") as f:\n    reader = csv.reader(f)\n    next(reader)\n    for row in reader:\n        print(row)\n        break"
       }
     },
     {
@@ -754,9 +754,9 @@
           "KeyError"
         ],
         "answer": 1,
-        "why": "DictReader gives each row as a dictionary, so row[\"strips\"] is the strips value. int() turns it into a number: 30 + 12 = 42.",
-        "snippet": "import csv\nwith open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,strips\\nORS,30\\nZinc,12\\n\")\ntotal = 0\nwith open(\"s.csv\") as f:\n    for row in csv.DictReader(f):\n        total += int(row[\"strips\"])\nprint(total)",
-        "run": "import csv\nwith open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,strips\\nORS,30\\nZinc,12\\n\")\ntotal = 0\nwith open(\"s.csv\") as f:\n    for row in csv.DictReader(f):\n        total += int(row[\"strips\"])\nprint(total)"
+        "why": "DictReader gives each row as a dictionary, so row[\"qty\"] is the qty value. int() turns it into a number: 30 + 12 = 42.",
+        "snippet": "import csv\nwith open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,qty\\nORS,30\\nZinc,12\\n\")\ntotal = 0\nwith open(\"s.csv\") as f:\n    for row in csv.DictReader(f):\n        total += int(row[\"qty\"])\nprint(total)",
+        "run": "import csv\nwith open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,qty\\nORS,30\\nZinc,12\\n\")\ntotal = 0\nwith open(\"s.csv\") as f:\n    for row in csv.DictReader(f):\n        total += int(row[\"qty\"])\nprint(total)"
       }
     },
     {

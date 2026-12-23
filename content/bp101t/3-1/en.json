@@ -778,8 +778,8 @@
         ],
         "answer": 1,
         "why": "The list has four items, and len() counts the items, so it prints 4.",
-        "snippet": "drugs = [\"Aspirin\", \"Insulin\", \"Digoxin\", \"Warfarin\"]\nprint(len(drugs))",
-        "run": "drugs = [\"Aspirin\", \"Insulin\", \"Digoxin\", \"Warfarin\"]\nprint(len(drugs))"
+        "snippet": "drugs = [\"Aspirin\", \"Insulin\",\n         \"Digoxin\", \"Warfarin\"]\nprint(len(drugs))",
+        "run": "drugs = [\"Aspirin\", \"Insulin\",\n         \"Digoxin\", \"Warfarin\"]\nprint(len(drugs))"
       }
     },
     {
