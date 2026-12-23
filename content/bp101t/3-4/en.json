@@ -737,5 +737,260 @@
       "term": "Boolean mask",
       "meaning": "An array of True and False from a condition; arr[mask] keeps the True items."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "Making an array",
+      "md": "NumPy is imported once at the top, by custom with the short name **np**. `np.array()` turns a list into an **array**:\n\n```python\nimport numpy as np\n\ndoses = np.array([250, 500, 650])\nprint(doses)\nprint(doses.shape)\nprint(doses[0], doses[-1])\n```\n\nThis prints:\n\n```\n[250 500 650]\n(3,)\n250 650\n```\n\nAn array prints without commas. `.shape` gives its size: `(3,)` means 3 items in one row. Indexing and slicing work exactly as with lists. Unlike a list, an array holds **one type** of value, usually numbers.\n\n> **Array.** NumPy's grid of values of one type, made with np.array(). Maths on an array is done on every item at once.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "3",
+          "(3,)",
+          "[3]",
+          "(1, 3)"
+        ],
+        "answer": 1,
+        "why": ".shape gives the size of the array. (3,) means 3 items in one row.",
+        "snippet": "import numpy as np\nreadings = np.array([98, 126, 110])\nprint(readings.shape)",
+        "run": "import numpy as np\nreadings = np.array([98, 126, 110])\nprint(readings.shape)"
+      }
+    },
+    {
+      "id": "c2",
+      "title": "Maths on the whole array",
+      "md": "Here's the big idea. An operation on an array is applied to **every item**, with no loop. This is called **vectorised** maths:\n\n```python\nimport numpy as np\n\ndoses_mg = np.array([250, 500, 650])\nprint(doses_mg / 1000)\nprint(doses_mg * 2)\n\nplain_list = [250, 500, 650]\nprint(plain_list * 2)\n```\n\nThis prints:\n\n```\n[0.25 0.5  0.65]\n[ 500 1000 1300]\n[250, 500, 650, 250, 500, 650]\n```\n\nLook at the last line carefully: `* 2` on a **list** repeats the list, but on an **array** it doubles every number. That difference is why scientists use arrays for data.\n\n> **list * 2 is not array * 2.** A list repeats; an array calculates. Convert readings with np.array() before doing maths on them.",
+      "media": {
+        "kind": "animation",
+        "ref": "vector"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "[1, 2, 3, 1, 2, 3]",
+          "[2 4 6]",
+          "[1 2 3 1 2 3]",
+          "An error"
+        ],
+        "answer": 1,
+        "why": "Maths on an array is done on every item.",
+        "snippet": "import numpy as np\na = np.array([1, 2, 3])\nprint(a * 2)",
+        "run": "import numpy as np\na = np.array([1, 2, 3])\nprint(a * 2)"
+      }
+    },
+    {
+      "id": "c3",
+      "title": "Two arrays together",
+      "md": "Two arrays of the same length combine **item by item**: the first with the first, the second with the second. Here each child's dose is weight times mg per kg:\n\n```python\nimport numpy as np\n\nweight = np.array([12, 20, 35])\nmg_per_kg = np.array([15, 15, 10])\nprint(weight * mg_per_kg)\n```\n\nThis prints:\n\n```\n[180 300 350]\n```\n\n12 × 15 = 180, 20 × 15 = 300 and 35 × 10 = 350, in one line. If the lengths don't match, NumPy gives an error.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "350",
+          "[150 200]",
+          "[25 30]",
+          "[150, 200]"
+        ],
+        "answer": 1,
+        "why": "The arrays combine item by item: 10 × 15 = 150 and 20 × 10 = 200. An array prints without commas.",
+        "snippet": "import numpy as np\nweight = np.array([10, 20])\nmg_per_kg = np.array([15, 10])\nprint(weight * mg_per_kg)",
+        "run": "import numpy as np\nweight = np.array([10, 20])\nmg_per_kg = np.array([15, 10])\nprint(weight * mg_per_kg)"
+      }
+    },
+    {
+      "id": "c4",
+      "title": "Statistics in one word",
+      "md": "Arrays have methods for the summaries you need in every lab report:\n\n```python\nimport numpy as np\n\nsugar = np.array([110, 126, 98, 140, 105])\nprint(sugar.mean())\nprint(sugar.max(), sugar.min())\nprint(round(sugar.std(), 2))\n```\n\nThis prints:\n\n```\n115.8\n140 98\n15.21\n```\n\n- `mean()` is the average, `max()` and `min()` the extremes, `sum()` the total.\n- `std()` is the **standard deviation**: how spread out the readings are. A small value means consistent readings.\n- `np.median(sugar)` gives the middle value when the readings are sorted.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "60",
+          "20.0",
+          "30",
+          "10"
+        ],
+        "answer": 1,
+        "why": "The mean is (10 + 20 + 30) / 3 = 20.0.",
+        "snippet": "import numpy as np\na = np.array([10, 20, 30])\nprint(a.mean())",
+        "run": "import numpy as np\na = np.array([10, 20, 30])\nprint(a.mean())"
+      }
+    },
+    {
+      "id": "c5",
+      "title": "Filtering with a condition",
+      "md": "A comparison on an array gives an array of `True` and `False`, one for each item. Putting that inside square brackets keeps only the `True` items:\n\n```python\nimport numpy as np\n\nsugar = np.array([110, 126, 98, 140, 105])\nprint(sugar > 125)\nprint(sugar[sugar > 125])\nprint((sugar > 125).sum())\n```\n\nThis prints:\n\n```\n[False  True False  True False]\n[126 140]\n2\n```\n\nTwo readings were above 125. `True` counts as 1, so `.sum()` counts them. To combine conditions, use `&` (and) or `|` (or), with **brackets around each condition**: `sugar[(sugar > 100) & (sugar < 130)]`.\n\n> **Ready-made arrays.** np.arange(0, 25, 6) gives [0 6 12 18 24], like range(). np.linspace(0, 24, 5) gives 5 evenly spaced numbers from 0 to 24: you'll use it for time points in Unit V.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "[False  True False  True]",
+          "[104 110]",
+          "2",
+          "[72 88]"
+        ],
+        "answer": 1,
+        "why": "pulse > 100 is True for 104 and 110. Putting it inside the square brackets keeps only those readings.",
+        "snippet": "import numpy as np\npulse = np.array([72, 104, 88, 110])\nprint(pulse[pulse > 100])",
+        "run": "import numpy as np\npulse = np.array([72, 104, 88, 110])\nprint(pulse[pulse > 100])"
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "Put the lines in the order the program runs them",
+        "lines": [
+          {
+            "text": "import numpy as np",
+            "indent": 0
+          },
+          {
+            "text": "w = np.array([498, 503, 495, 510, 488, 506])",
+            "indent": 0
+          },
+          {
+            "text": "print(\"Average:\", w.mean())",
+            "indent": 0
+          },
+          {
+            "text": "print(\"Range:\", w.min(), \"to\", w.max())",
+            "indent": 0
+          },
+          {
+            "text": "out = w[(w < 490) | (w > 510)]",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "These two errors are the ones beginners meet first with NumPy.\n\n**Using np without importing it**\n\nPython doesn't know `np` until you import it. Add `import numpy as np` at the top of the program.\n\n```python\ndoses = np.array([250, 500])\nprint(doses)\n```\n\n```text\nNameError: name 'np' is not defined\n```\n\n**Combining arrays of different lengths**\n\nItem-by-item maths needs the same number of items on both sides: 3 weights but only 2 doses here. Make the arrays the same length.\n\n```python\nimport numpy as np\nweight = np.array([12, 20, 35])\nmg_per_kg = np.array([15, 10])\nprint(weight * mg_per_kg)\n```\n\n```text\nValueError: operands could not be broadcast together with shapes (3,) (2,)\n```",
+      "check": {
+        "type": "mcq",
+        "q": "What happens when you run this?",
+        "options": [
+          "It prints [250 500]",
+          "NameError: name 'np' is not defined",
+          "It prints [250, 500]",
+          "Nothing happens"
+        ],
+        "answer": 1,
+        "why": "Python does not know np until you write import numpy as np at the top.",
+        "snippet": "doses = np.array([250, 500])\nprint(doses)"
+      }
+    },
+    {
+      "id": "p1",
+      "title": "Milligrams to grams",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Turn **doses_mg** into a NumPy array and print every dose in **grams** (divide by 1000) with **one** calculation. The output must be exactly:",
+        "starterCode": "import numpy as np\n\ndoses_mg = [250, 500, 750]\n# Make an array and print the doses in grams\n",
+        "expectedOutput": "[0.25 0.5  0.75]",
+        "hints": [
+          "arr = np.array(doses_mg) makes the array.",
+          "print(np.array(doses_mg) / 1000)"
+        ],
+        "mustContain": [
+          "np.array("
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Doses for three children",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "The dose is **15 mg per kg** of body weight. Multiply the **weight** array by 15 and print the doses. The output must be exactly:",
+        "starterCode": "import numpy as np\n\nweight = np.array([10, 18, 25])\n# Print the dose for each child (15 mg per kg)\n",
+        "expectedOutput": "[150 270 375]",
+        "hints": [
+          "One multiplication works on the whole array.",
+          "print(weight * 15)"
+        ],
+        "mustContain": [
+          "15"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Average and highest temperature",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Print the **mean** temperature rounded to 1 decimal place, and the **highest** temperature. The output must be exactly:",
+        "starterCode": "import numpy as np\n\ntemps = np.array([37.2, 38.1, 36.9, 39.0, 37.8])\n# Print the mean (1 decimal) and the max\n",
+        "expectedOutput": "Mean: 37.8\nMax: 39.0",
+        "hints": [
+          "round(temps.mean(), 1) rounds the average to 1 decimal place.",
+          "print(\"Max:\", temps.max())"
+        ],
+        "mustContain": [
+          ".mean()",
+          ".max()"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "title": "Find the bug",
+      "practice": true,
+      "check": {
+        "type": "fixbug",
+        "prompt": "This program should list the readings that show fever (above 38 and below 39.5), but it crashes with a ValueError. Fix the filter so the output is exactly:",
+        "starterCode": "import numpy as np\n\ntemps = np.array([37.2, 38.1, 36.9, 39.2, 37.8])\nfever = temps[temps > 38 and temps < 39.5]\nprint(fever)",
+        "expectedOutput": "[38.1 39.2]",
+        "hints": [
+          "and doesn't work on whole arrays. NumPy uses & instead.",
+          "fever = temps[(temps > 38) & (temps < 39.5)]"
+        ],
+        "mustContain": [
+          "&"
+        ]
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "How do you combine two conditions in a NumPy filter?",
+        "options": [
+          "and / or",
+          "& / | with brackets around each condition",
+          "+ / -",
+          "You can't"
+        ],
+        "answer": 1,
+        "why": "Use & or | and put each condition in brackets."
+      }
+    }
   ]
 }
