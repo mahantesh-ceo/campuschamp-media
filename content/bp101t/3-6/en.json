@@ -753,5 +753,257 @@
       "term": "De-identification",
       "meaning": "Removing names, phone numbers and other identifiers so a record can't be traced to a person."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "Records and fields",
+      "md": "Structured data is a **table**. Each **row** is one **record** (one patient, one visit, one report) and each **column** is a **field** (age, sex, sugar):\n\n| id | age | sex | sugar (mg/dL) |\n|---|---|---|---|\n| P01 | 54 | M | 142 |\n| P02 | 61 | F | 118 |\n| P03 | 47 | F | 165 |\n\nIn Python, the natural way to hold this is a **list of dictionaries**: one dictionary per record, with the field names as keys:\n\n```python\npatients = [\n    {\"id\": \"P01\", \"age\": 54, \"sex\": \"M\", \"sugar\": 142},\n    {\"id\": \"P02\", \"age\": 61, \"sex\": \"F\", \"sugar\": 118},\n    {\"id\": \"P03\", \"age\": 47, \"sex\": \"F\", \"sugar\": 165},\n]\nprint(len(patients), \"records\")\nprint(patients[0][\"sugar\"])\nfor p in patients:\n    print(p[\"id\"], p[\"age\"])\n```\n\nThis prints:\n\n```\n3 records\n142\nP01 54\nP02 61\nP03 47\n```\n\n`patients[0]` is the first record; `patients[0][\"sugar\"]` is one field of it. A `for` loop visits every record.\n\n> **Structured data.** Data organised as records that all have the same fields, like a table. Spreadsheets, CSV files and hospital registers are structured; doctors' free-text notes are not.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "54",
+          "61",
+          "P02",
+          "KeyError"
+        ],
+        "answer": 1,
+        "why": "patients[1] is the second record, P02. Then [\"age\"] picks its age field, 61.",
+        "snippet": "patients = [\n    {\"id\": \"P01\", \"age\": 54},\n    {\"id\": \"P02\", \"age\": 61},\n]\nprint(patients[1][\"age\"])",
+        "run": "patients = [\n    {\"id\": \"P01\", \"age\": 54},\n    {\"id\": \"P02\", \"age\": 61},\n]\nprint(patients[1][\"age\"])"
+      }
+    },
+    {
+      "id": "c2",
+      "title": "Selecting records",
+      "md": "To pick out the records that match a condition, loop through the dataset and keep the ones you want. A fasting blood sugar of 126 mg/dL or more suggests diabetes:\n\n```python\npatients = [\n    {\"id\": \"P01\", \"age\": 54, \"sex\": \"M\", \"sugar\": 142},\n    {\"id\": \"P02\", \"age\": 61, \"sex\": \"F\", \"sugar\": 118},\n    {\"id\": \"P03\", \"age\": 47, \"sex\": \"F\", \"sugar\": 165},\n]\nhigh = []\nfor p in patients:\n    if p[\"sugar\"] >= 126:\n        high.append(p[\"id\"])\nprint(\"High fasting sugar:\", high)\n```\n\nThis prints:\n\n```\nHigh fasting sugar: ['P01', 'P03']\n```\n\nThis is exactly what a filter in Excel does, and in Unit IV Pandas will do it in one line.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "0"
+        ],
+        "answer": 1,
+        "why": "P01 (142) and P03 (165) are 126 or more, so two ids are added to high.",
+        "snippet": "readings = [\n    {\"id\": \"P01\", \"sugar\": 142},\n    {\"id\": \"P02\", \"sugar\": 118},\n    {\"id\": \"P03\", \"sugar\": 165},\n]\nhigh = []\nfor p in readings:\n    if p[\"sugar\"] >= 126:\n        high.append(p[\"id\"])\nprint(len(high))",
+        "run": "readings = [\n    {\"id\": \"P01\", \"sugar\": 142},\n    {\"id\": \"P02\", \"sugar\": 118},\n    {\"id\": \"P03\", \"sugar\": 165},\n]\nhigh = []\nfor p in readings:\n    if p[\"sugar\"] >= 126:\n        high.append(p[\"id\"])\nprint(len(high))"
+      }
+    },
+    {
+      "id": "c3",
+      "title": "Summaries by group",
+      "md": "Often you want to compare groups: men and women, wards, age groups. Use the counting pattern from Lesson 3.3 twice, once for the totals and once for the counts:\n\n```python\npatients = [\n    {\"id\": \"P01\", \"age\": 54, \"sex\": \"M\", \"sugar\": 142},\n    {\"id\": \"P02\", \"age\": 61, \"sex\": \"F\", \"sugar\": 118},\n    {\"id\": \"P03\", \"age\": 47, \"sex\": \"F\", \"sugar\": 165},\n]\ntotals = {}\ncounts = {}\nfor p in patients:\n    s = p[\"sex\"]\n    totals[s] = totals.get(s, 0) + p[\"sugar\"]\n    counts[s] = counts.get(s, 0) + 1\nfor s in totals:\n    print(s, totals[s] / counts[s])\n```\n\nThis prints:\n\n```\nM 142.0\nF 141.5\n```\n\nThe two women's readings average (118 + 165) / 2 = 141.5. With three patients this is easy by hand; with three thousand, the same seven lines still work.",
+      "media": {
+        "kind": "animation",
+        "ref": "table"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "{'A': 1, 'B': 1}",
+          "{'A': 2, 'B': 1}",
+          "{'A': 3}",
+          "3"
+        ],
+        "answer": 1,
+        "why": "The counting pattern adds 1 for each visit to its ward: ward A appears twice and ward B once.",
+        "snippet": "visits = [{\"ward\": \"A\"}, {\"ward\": \"B\"}, {\"ward\": \"A\"}]\ncounts = {}\nfor v in visits:\n    counts[v[\"ward\"]] = counts.get(v[\"ward\"], 0) + 1\nprint(counts)",
+        "run": "visits = [{\"ward\": \"A\"}, {\"ward\": \"B\"}, {\"ward\": \"A\"}]\ncounts = {}\nfor v in visits:\n    counts[v[\"ward\"]] = counts.get(v[\"ward\"], 0) + 1\nprint(counts)"
+      }
+    },
+    {
+      "id": "c4",
+      "title": "Missing and impossible values",
+      "md": "Real datasets are never perfect. A field may be **missing** (Python uses `None`, Excel shows a blank) or **impossible**, like an age of 540 that was meant to be 54. Check before you calculate:\n\n```python\nrecords = [\n    {\"id\": \"P04\", \"age\": 39, \"sugar\": 104},\n    {\"id\": \"P05\", \"age\": None, \"sugar\": 131},\n    {\"id\": \"P06\", \"age\": 540, \"sugar\": 98},\n]\nfor r in records:\n    if r[\"age\"] is None:\n        print(r[\"id\"], \"age missing\")\n    elif not 0 < r[\"age\"] < 120:\n        print(r[\"id\"], \"age looks wrong:\", r[\"age\"])\n```\n\nThis prints:\n\n```\nP05 age missing\nP06 age looks wrong: 540\n```\n\n`is None` tests for a missing value. `0 < age < 120` checks a range in one go. Finding these problems is called **data cleaning**, and it takes more time than the analysis itself in most real projects.\n\n> **Never guess a missing value.** Don't silently put 0 for a missing age or dose: the average will be wrong. Flag it, ask the source, or leave the record out and say so in your report.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "4",
+          "2",
+          "3",
+          "1"
+        ],
+        "answer": 1,
+        "why": "None is missing and 540 is impossible, so only 39 and 61 pass the check.",
+        "snippet": "ages = [39, None, 540, 61]\ngood = 0\nfor a in ages:\n    if a is not None and 0 < a < 120:\n        good += 1\nprint(good)",
+        "run": "ages = [39, None, 540, 61]\ngood = 0\nfor a in ages:\n    if a is not None and 0 < a < 120:\n        good += 1\nprint(good)"
+      }
+    },
+    {
+      "id": "c5",
+      "title": "Privacy: remove what identifies a patient",
+      "md": "Names, phone numbers, addresses and Aadhaar numbers **identify** a patient. Under India's **Digital Personal Data Protection Act, 2023**, health data must be protected. Before analysis, keep only the fields you need and use a code like `P01` instead of the name:\n\n```python\nvisit = {\"name\": \"Ravi Kumar\", \"phone\": \"98450 12345\", \"age\": 54, \"drug\": \"Metformin\"}\nsafe = {}\nfor key, value in visit.items():\n    if key not in (\"name\", \"phone\"):\n        safe[key] = value\nprint(safe)\n```\n\nThis prints:\n\n```\n{'age': 54, 'drug': 'Metformin'}\n```\n\nThe analysis still works, and nobody reading the file can tell who the patient is. This is called **de-identification** (or anonymisation).\n\n> **Keep a data dictionary.** A data dictionary lists every field: its name, type, unit and allowed values (age: int, years, 0 to 120). It keeps a dataset consistent when many people enter data.",
+      "check": {
+        "type": "mcq",
+        "q": "Which of these directly identifies a patient?",
+        "options": [
+          "Age",
+          "Blood group",
+          "Phone number",
+          "Fasting sugar"
+        ],
+        "answer": 2,
+        "why": "A phone number points to one person; remove it before analysis."
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "Put the lines in the order the program runs them",
+        "lines": [
+          {
+            "text": "reports = [",
+            "indent": 0
+          },
+          {
+            "text": "{\"drug\": \"Amoxicillin\", \"reaction\": \"Rash\", \"serious\": False},",
+            "indent": 1
+          },
+          {
+            "text": "{\"drug\": \"Ibuprofen\", \"reaction\": \"Gastric pain\", \"serious\": False},",
+            "indent": 1
+          },
+          {
+            "text": "{\"drug\": \"Amoxicillin\", \"reaction\": \"Anaphylaxis\", \"serious\": True},",
+            "indent": 1
+          },
+          {
+            "text": "]",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "Both errors come from records that don't look the way the program expects.\n\n**A field name spelled differently**\n\nThe field is `\"sugar\"` with a small s. Field names must match exactly. A data dictionary that fixes the spelling of every field prevents this when many people enter data.\n\n```python\npatients = [{\"id\": \"P01\", \"age\": 54, \"sugar\": 142}]\nprint(patients[0][\"Sugar\"])\n```\n\n```text\nKeyError: 'Sugar'\n```\n\n**Comparing a missing value**\n\nP05 has no age, so Python is asked whether None is less than 40, which makes no sense. Check for missing values first: `if r[\"age\"] is not None and r[\"age\"] < 40:`.\n\n```python\nrecords = [{\"id\": \"P04\", \"age\": 39}, {\"id\": \"P05\", \"age\": None}]\nfor r in records:\n    if r[\"age\"] < 40:\n        print(r[\"id\"], \"is under 40\")\n```\n\n```text\nTypeError: '<' not supported between instances of 'NoneType' and 'int'\n```",
+      "check": {
+        "type": "mcq",
+        "q": "What happens when you run this?",
+        "options": [
+          "It prints 142",
+          "KeyError: 'Sugar'",
+          "It prints None",
+          "It prints P01"
+        ],
+        "answer": 1,
+        "why": "Field names must match exactly. The key is \"sugar\" with a small s, so \"Sugar\" is not found.",
+        "snippet": "patients = [{\"id\": \"P01\", \"sugar\": 142}]\nprint(patients[0][\"Sugar\"])"
+      }
+    },
+    {
+      "id": "p1",
+      "title": "List every record",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Loop through **patients** and print each patient's id and sugar reading. The output must be exactly:",
+        "starterCode": "patients = [\n    {\"id\": \"P01\", \"age\": 54, \"sex\": \"M\", \"sugar\": 142},\n    {\"id\": \"P02\", \"age\": 61, \"sex\": \"F\", \"sugar\": 118},\n    {\"id\": \"P03\", \"age\": 47, \"sex\": \"F\", \"sugar\": 165},\n]\n\n# Print each id and sugar reading\n",
+        "expectedOutput": "P01 142\nP02 118\nP03 165",
+        "hints": [
+          "for p in patients: visits each record.",
+          "for p in patients:\n    print(p[\"id\"], p[\"sugar\"])"
+        ],
+        "mustContain": [
+          "for "
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Count the women",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Count how many records have sex **\"F\"**. The output must be exactly:",
+        "starterCode": "patients = [\n    {\"id\": \"P01\", \"age\": 54, \"sex\": \"M\", \"sugar\": 142},\n    {\"id\": \"P02\", \"age\": 61, \"sex\": \"F\", \"sugar\": 118},\n    {\"id\": \"P03\", \"age\": 47, \"sex\": \"F\", \"sugar\": 165},\n]\n\ncount = 0\n# Count the records where sex is \"F\"\n\nprint(\"Female patients:\", count)",
+        "expectedOutput": "Female patients: 2",
+        "hints": [
+          "Loop through the records and test p[\"sex\"] == \"F\".",
+          "for p in patients:\n    if p[\"sex\"] == \"F\":\n        count += 1"
+        ],
+        "mustContain": [
+          "sex"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Average age",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Add up the **age** field of every record and print the average age. The output must be exactly:",
+        "starterCode": "patients = [\n    {\"id\": \"P01\", \"age\": 54, \"sex\": \"M\", \"sugar\": 142},\n    {\"id\": \"P02\", \"age\": 61, \"sex\": \"F\", \"sugar\": 118},\n    {\"id\": \"P03\", \"age\": 47, \"sex\": \"F\", \"sugar\": 165},\n]\n\ntotal = 0\n# Add up the ages, then print the average\n",
+        "expectedOutput": "Average age: 54.0",
+        "hints": [
+          "total += p[\"age\"] inside a loop.",
+          "print(\"Average age:\", total / len(patients))"
+        ],
+        "mustContain": [
+          "age"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "title": "Find the bug",
+      "practice": true,
+      "check": {
+        "type": "fixbug",
+        "prompt": "This program should list patients over 60, but it crashes on P05, whose age is missing. Fix the condition so missing ages are skipped and the output is exactly:",
+        "starterCode": "records = [{\"id\": \"P04\", \"age\": 39}, {\"id\": \"P05\", \"age\": None}, {\"id\": \"P06\", \"age\": 72}]\nfor r in records:\n    if r[\"age\"] > 60:\n        print(r[\"id\"], \"is a senior\")",
+        "expectedOutput": "P06 is a senior",
+        "hints": [
+          "None can't be compared with a number. Check for it first.",
+          "if r[\"age\"] is not None and r[\"age\"] > 60:"
+        ],
+        "mustContain": [
+          "None"
+        ]
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "Which Python structure best holds a dataset of patient records?",
+        "options": [
+          "A single string",
+          "A list of dictionaries",
+          "A tuple of numbers",
+          "A set"
+        ],
+        "answer": 1,
+        "why": "One dictionary per record, all inside a list."
+      }
+    }
   ]
 }
