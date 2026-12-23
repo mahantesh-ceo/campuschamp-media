@@ -781,5 +781,263 @@
       "term": "Shape",
       "meaning": "The size of a table, written as (number of rows, number of columns)."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "A Series: one column, with a label for every value",
+      "md": "A list keeps values **in order**, and you reach them by position: `stock[0]`, `stock[1]`. Nothing in the list says what each number counts.\n\nA pandas **Series** keeps the same values, and puts a **label** beside each one.\n\n```python\nimport pandas as pd\n\nstock = pd.Series(\n    [120, 45, 0, 310],\n    index=[\"Paracetamol\", \"Amoxicillin\", \"Metformin\", \"Cetirizine\"],\n)\nprint(stock)\n```\n```\nParacetamol    120\nAmoxicillin     45\nMetformin        0\nCetirizine     310\ndtype: int64\n```\n\nTwo things to notice. First, the labels are printed on the left: the medicine names. Second, the last line, `dtype: int64`, is pandas telling you what kind of value the column holds: whole numbers. A column has **one** type, which is exactly what a real register column is like.\n\n> **Series.** A **Series** is a single column of data in which every value has a label. The labels together are called the **index**. Picture one column of the pharmacy's stock register: the medicine name on the left, its number on the right.",
+      "check": {
+        "type": "mcq",
+        "q": "Every Series holds one type of value, shown as its dtype. What does this print?",
+        "options": [
+          "int64",
+          "float64",
+          "object",
+          "str"
+        ],
+        "answer": 1,
+        "why": "2.5 and 5.0 are decimal numbers, so the whole column is float64. Whole numbers would give int64.",
+        "snippet": "import pandas as pd\n\ndoses = pd.Series(\n    [2.5, 5.0],\n    index=[\"ORS\", \"Zinc\"],\n)\nprint(doses.dtype)",
+        "run": "import pandas as pd\n\ndoses = pd.Series(\n    [2.5, 5.0],\n    index=[\"ORS\", \"Zinc\"],\n)\nprint(doses.dtype)"
+      }
+    },
+    {
+      "id": "c2",
+      "title": "The index: ask by name, not by position",
+      "md": "The labels are not decoration. They are how you reach a value.\n\n```python\nimport pandas as pd\n\nstock = pd.Series(\n    [120, 45, 0, 310],\n    index=[\"Paracetamol\", \"Amoxicillin\", \"Metformin\", \"Cetirizine\"],\n)\n\nprint(stock[\"Metformin\"])\nprint(list(stock.index))\n```\n```\n0\n['Paracetamol', 'Amoxicillin', 'Metformin', 'Cetirizine']\n```\n\n`stock[\"Metformin\"]` is `0`: the shelf is empty, not the value missing. And the labels must match **exactly** — `\"metformin\"` with a small m, or a stray space from a file, is a different label and pandas will refuse it.\n\nWith four medicines you could have counted positions yourself. With the two hundred medicines of a real pharmacy, asking by name is the whole difference.\n\n> **Why labels win.** In a list you have to remember that Metformin was the third medicine, and renumber everything the day a medicine is added. In a Series you ask for `\"Metformin\"` and pandas finds it, wherever it sits.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "0",
+          "45",
+          "120",
+          "KeyError"
+        ],
+        "answer": 1,
+        "why": "The label \"Zinc\" sits beside the second value, 45. You reach it by name, not by position.",
+        "snippet": "import pandas as pd\n\nstock = pd.Series(\n    [120, 45, 0],\n    index=[\"ORS\", \"Zinc\", \"Iron\"],\n)\nprint(stock[\"Zinc\"])",
+        "run": "import pandas as pd\n\nstock = pd.Series(\n    [120, 45, 0],\n    index=[\"ORS\", \"Zinc\", \"Iron\"],\n)\nprint(stock[\"Zinc\"])"
+      }
+    },
+    {
+      "id": "c3",
+      "title": "A DataFrame: many columns, one table",
+      "md": "A register is not one column. It is stock **and** price **and** expiry, lined up so that each row is one medicine. In pandas that is a **DataFrame**: several columns that share one index.\n\n```python\nimport pandas as pd\n\nstock = pd.Series(\n    [120, 45, 0, 310],\n    index=[\"Paracetamol\", \"Amoxicillin\", \"Metformin\", \"Cetirizine\"],\n)\n\nregister = pd.DataFrame({\"stock\": stock, \"price\": [10.5, 85.0, 24.0, 34.5]})\nprint(register)\n```\n```\n             stock  price\nParacetamol    120   10.5\nAmoxicillin     45   85.0\nMetformin        0   24.0\nCetirizine     310   34.5\n```\n\nYou built it from a dictionary: each **key** became a column name, each **value** became the column. The medicine names were not repeated — `stock` already carried them, so the DataFrame took its index from there.\n\nA DataFrame is the shape of everything that follows. The CSV file in the next lesson, the cleaned dataset in 4.4, the grouped summary in 4.6: all of them are DataFrames.\n\n> **DataFrame.** A **DataFrame** is a table: rows labelled by the index, columns labelled by name. Each column is a Series, and they all share the same index, which is what keeps a row together.",
+      "media": {
+        "kind": "animation",
+        "ref": "table"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "0",
+          "45",
+          "12",
+          "KeyError"
+        ],
+        "answer": 1,
+        "why": "register[\"price\"] takes out the price column as a Series. Then [\"Zinc\"] picks the value in the Zinc row: 45.",
+        "snippet": "import pandas as pd\n\nregister = pd.DataFrame(\n    {\"stock\": [60, 0],\n     \"price\": [12, 45]},\n    index=[\"ORS\", \"Zinc\"],\n)\nprint(register[\"price\"][\"Zinc\"])",
+        "run": "import pandas as pd\n\nregister = pd.DataFrame(\n    {\"stock\": [60, 0],\n     \"price\": [12, 45]},\n    index=[\"ORS\", \"Zinc\"],\n)\nprint(register[\"price\"][\"Zinc\"])"
+      }
+    },
+    {
+      "id": "c4",
+      "title": "Looking at a table: shape, columns, one column",
+      "md": "Before you analyse a table, you look at it. Three habits, used by every data scientist, every time.\n\n```python\nimport pandas as pd\n\nstock = pd.Series(\n    [120, 45, 0, 310],\n    index=[\"Paracetamol\", \"Amoxicillin\", \"Metformin\", \"Cetirizine\"],\n)\nregister = pd.DataFrame({\"stock\": stock, \"price\": [10.5, 85.0, 24.0, 34.5]})\n\nprint(register.shape)\nprint(list(register.columns))\nprint(register[\"price\"])\n```\n```\n(4, 2)\n['stock', 'price']\nParacetamol    10.5\nAmoxicillin    85.0\nMetformin      24.0\nCetirizine     34.5\nName: price, dtype: float64\n```\n\n`shape` gives **(rows, columns)** — four medicines, two columns. `columns` gives the column names. And `register[\"price\"]` pulls one column out, which comes back as a **Series**, with the medicine names still attached. That is why a Series was worth learning first: every column you take out of a table is one.\n\n> **One bracket or two.** `register[\"stock\"]` gives you one column as a **Series**. `register[[\"stock\"]]`, with two brackets, gives you a **DataFrame** with one column in it. The same numbers, a different shape — and the error you will hit in 4.5 when you ask for several columns with one bracket.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "(2, 3)",
+          "(3, 2)",
+          "6",
+          "3"
+        ],
+        "answer": 1,
+        "why": "shape is always (rows, columns). There are 3 medicines (rows) and 2 columns, stock and price.",
+        "snippet": "import pandas as pd\n\nregister = pd.DataFrame({\n    \"stock\": [60, 0, 150],\n    \"price\": [12, 45, 8],\n})\nprint(register.shape)",
+        "run": "import pandas as pd\n\nregister = pd.DataFrame({\n    \"stock\": [60, 0, 150],\n    \"price\": [12, 45, 8],\n})\nprint(register.shape)"
+      }
+    },
+    {
+      "id": "c5",
+      "title": "So was Unit III wasted?",
+      "md": "No. pandas is written **in** the loops and dictionaries you have been learning, and you can see it in the two versions of one question — the total stock in the pharmacy.\n\n```python\n# Unit III: a list of dictionaries\nrows = [\n    {\"name\": \"Paracetamol\", \"stock\": 120},\n    {\"name\": \"Amoxicillin\", \"stock\": 45},\n    {\"name\": \"Metformin\", \"stock\": 0},\n    {\"name\": \"Cetirizine\", \"stock\": 310},\n]\ntotal = 0\nfor r in rows:\n    total = total + r[\"stock\"]\nprint(total)\n```\n```\n475\n```\n\nThe same question, asked of a column:\n\n```python\n# Unit IV: the same question, asked of a column\nimport pandas as pd\n\nstock = pd.Series(\n    [120, 45, 0, 310],\n    index=[\"Paracetamol\", \"Amoxicillin\", \"Metformin\", \"Cetirizine\"],\n)\nregister = pd.DataFrame({\"stock\": stock, \"price\": [10.5, 85.0, 24.0, 34.5]})\n\nprint(register[\"stock\"].sum())\n```\n```\n475\n```\n\nThe second one is not cleverer. It is the same loop, already written, already tested, and it reads like the question. That is the whole bargain of this unit: you give up writing the loop, and in exchange you must know exactly what shape your data is in.\n\nLists and dictionaries are still the right tool for a handful of values. From a few dozen rows upward, with real columns of real types, a DataFrame is the honest answer.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "3",
+          "210",
+          "150",
+          "[60, 0, 150]"
+        ],
+        "answer": 1,
+        "why": "sum() adds every value in the column, 60 + 0 + 150 = 210. It is the same loop you wrote in Unit III, already written for you.",
+        "snippet": "import pandas as pd\n\nstock = pd.Series([60, 0, 150])\nprint(stock.sum())",
+        "run": "import pandas as pd\n\nstock = pd.Series([60, 0, 150])\nprint(stock.sum())"
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "Put the lines in the order that works. Each line needs something made on a line before it.",
+        "lines": [
+          {
+            "text": "import pandas as pd",
+            "indent": 0
+          },
+          {
+            "text": "stock = pd.Series([120, 45, 0])",
+            "indent": 0
+          },
+          {
+            "text": "register = pd.DataFrame({\"stock\": stock})",
+            "indent": 0
+          },
+          {
+            "text": "total = register[\"stock\"].sum()",
+            "indent": 0
+          },
+          {
+            "text": "print(\"Total strips:\", total)",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "Both of these come from the two things pandas is strict about: labels, and lengths.\n\n**A label that is not in the index**\n\n`Paracetmol` is missing an a. pandas does not guess: a label either matches exactly or it is a `KeyError`. Print `list(stock.index)` to see the labels you really have. When the labels came from a file, the usual culprit is an invisible space, like `\"Paracetamol \"`.\n\n```python\nimport pandas as pd\n\nstock = pd.Series(\n    [120, 45, 0, 310],\n    index=[\"Paracetamol\", \"Amoxicillin\", \"Metformin\", \"Cetirizine\"],\n)\nprint(stock[\"Paracetmol\"])\n```\n\n```text\nKeyError: 'Paracetmol'\n```\n\n**Columns of different lengths**\n\nThree medicines, two stock counts. A table cannot have a row with a name and no stock, so pandas refuses to build it. Count your lists, or leave the value as `None` to say the number is genuinely unknown.\n\n```python\nimport pandas as pd\n\nregister = pd.DataFrame({\n    \"medicine\": [\"Paracetamol\", \"Amoxicillin\", \"Metformin\"],\n    \"stock\": [120, 45],\n})\nprint(register)\n```\n\n```text\nValueError: All arrays must be of the same length\n```",
+      "check": {
+        "type": "mcq",
+        "q": "What happens when you run this?",
+        "options": [
+          "It prints 45",
+          "It prints 0",
+          "KeyError: 'zinc'",
+          "It prints None"
+        ],
+        "answer": 2,
+        "why": "Labels must match exactly. \"zinc\" with a small z is a different label from \"Zinc\", so pandas gives a KeyError.",
+        "snippet": "import pandas as pd\n\nstock = pd.Series(\n    [120, 45],\n    index=[\"ORS\", \"Zinc\"],\n)\nprint(stock[\"zinc\"])"
+      }
+    },
+    {
+      "id": "p1",
+      "title": "A Series of assay values",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Four batches were assayed. Make a **Series** named `assay` from the values `99.2`, `94.1`, `101.5`, `100.3`, labelled `\"B101\"`, `\"B102\"`, `\"B103\"`, `\"B104\"`, in that order. Print it. The output must be exactly:",
+        "starterCode": "import pandas as pd\n\n# Make the Series assay here\n\n\n# Print it\n",
+        "expectedOutput": "B101     99.2\nB102     94.1\nB103    101.5\nB104    100.3\ndtype: float64",
+        "hints": [
+          "pd.Series(values, index=labels) — both are lists.",
+          "assay = pd.Series([99.2, 94.1, 101.5, 100.3], index=[\"B101\", \"B102\", \"B103\", \"B104\"])"
+        ],
+        "mustContain": [
+          "pd.Series",
+          "index="
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Ask for one batch by name",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "The Series is made for you. Print the assay of batch **B103** by its label, then print how many batches there are. The output must be exactly:",
+        "starterCode": "import pandas as pd\n\nassay = pd.Series([99.2, 94.1, 101.5, 100.3], index=[\"B101\", \"B102\", \"B103\", \"B104\"])\n\n# Print the assay of B103\n\n# Print how many batches there are\n",
+        "expectedOutput": "101.5\n4",
+        "hints": [
+          "Use the label inside square brackets, as a string.",
+          "print(assay[\"B103\"]) and print(len(assay))"
+        ],
+        "mustContain": [
+          "assay[",
+          "len("
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Build the register",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Make a **DataFrame** named `register` with a `stock` column of `60`, `0`, `150` and a `price` column of `12.0`, `45.5`, `8.0`, with the rows labelled `\"Ibuprofen\"`, `\"Azithromycin\"`, `\"ORS\"`. Print the table, then its shape. The output must be exactly:",
+        "starterCode": "import pandas as pd\n\n# Make the DataFrame register here\n\n\n# Print the table, then its shape\n",
+        "expectedOutput": "              stock  price\nIbuprofen        60   12.0\nAzithromycin      0   45.5\nORS             150    8.0\n(3, 2)",
+        "hints": [
+          "pd.DataFrame({\"stock\": [...], \"price\": [...]}, index=[...])",
+          "print(register) on one line, print(register.shape) on the next."
+        ],
+        "mustContain": [
+          "pd.DataFrame",
+          ".shape"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "title": "Two questions about one column",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "The register is made for you. Take the `stock` column and print the **total** number of strips, then how many medicines are **out of stock** (stock equal to `0`). The output must be exactly:",
+        "starterCode": "import pandas as pd\n\nregister = pd.DataFrame({\"stock\": [60, 0, 150], \"price\": [12.0, 45.5, 8.0]},\n                        index=[\"Ibuprofen\", \"Azithromycin\", \"ORS\"])\n\n# Print the total strips\nprint(\"Total strips:\", )\n\n# Print how many medicines are out of stock\nprint(\"Out of stock:\", )\n",
+        "expectedOutput": "Total strips: 210\nOut of stock: 1",
+        "hints": [
+          "register[\"stock\"] is a Series, and a Series has .sum().",
+          "(register[\"stock\"] == 0) gives True/False for each row, and .sum() counts the Trues."
+        ],
+        "mustContain": [
+          "[\"stock\"]",
+          ".sum()"
+        ]
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "What does `register[\"price\"]` give back?",
+        "options": [
+          "A Series",
+          "A DataFrame",
+          "A list",
+          "A single number"
+        ],
+        "answer": 0,
+        "why": "One column out of a table is a Series, with the row labels still attached. Two brackets, register[[\"price\"]], would give a DataFrame."
+      }
+    }
   ]
 }
