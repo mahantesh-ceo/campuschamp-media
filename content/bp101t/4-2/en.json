@@ -746,5 +746,259 @@
       "term": "openpyxl",
       "meaning": "The library pandas uses to read and write .xlsx Excel files. Install it once with pip install openpyxl."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "One line instead of a loop",
+      "md": "Here is a pharmacy's stock file being read. The `with open(...)` block only creates the file, standing in for the store emailing it to you; the line that matters is `pd.read_csv`.\n\n```python\nimport pandas as pd\n\nwith open(\"stock.csv\", \"w\") as f:\n    f.write(\"medicine,stock,price,expiry\\n\")\n    f.write(\"Paracetamol,120,10.5,2027-03\\n\")\n    f.write(\"Amoxicillin,45,85.0,2026-08\\n\")\n    f.write(\"Metformin,0,24.0,2027-11\\n\")\n    f.write(\"Cetirizine,310,34.5,2026-12\\n\")\n\nregister = pd.read_csv(\"stock.csv\")\nprint(register)\n```\n```\n      medicine  stock  price   expiry\n0  Paracetamol    120   10.5  2027-03\n1  Amoxicillin     45   85.0  2026-08\n2    Metformin      0   24.0  2027-11\n3   Cetirizine    310   34.5  2026-12\n```\n\nThree things happened that took a whole loop in 3.5. The **header** row became the column names. Every line became a row. And `stock` and `price` arrived as **numbers**, because pandas looked at each column and decided its type for you — no `float()` anywhere.\n\nThe `0 1 2 3` down the left is an index pandas made up, because nothing told it which column holds the labels. That is the first setting to learn.\n\n> **pd.read_csv().** `pd.read_csv(\"file.csv\")` reads a CSV file into a DataFrame. The first line is taken as the header (column names), each following line becomes a row, and columns of numbers are turned into numbers.",
+      "media": {
+        "kind": "animation",
+        "ref": "readcsv"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "3012",
+          "42",
+          "2",
+          "TypeError"
+        ],
+        "answer": 1,
+        "why": "pandas saw that the qty column holds numbers and turned it into numbers while reading. So sum() adds 30 + 12 = 42. No int() needed.",
+        "snippet": "import pandas as pd\n\nwith open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,qty\\n\")\n    f.write(\"ORS,30\\nZinc,12\\n\")\n\ndf = pd.read_csv(\"s.csv\")\nprint(df[\"qty\"].sum())",
+        "run": "import pandas as pd\n\nwith open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,qty\\n\")\n    f.write(\"ORS,30\\nZinc,12\\n\")\n\ndf = pd.read_csv(\"s.csv\")\nprint(df[\"qty\"].sum())"
+      }
+    },
+    {
+      "id": "c2",
+      "title": "Choose the labels and the columns: index_col and usecols",
+      "md": "**index_col** names the column that should become the row labels. **usecols** lists the only columns you want read.\n\n```python\nimport pandas as pd\n\nwith open(\"stock.csv\", \"w\") as f:\n    f.write(\"medicine,stock,price,expiry\\n\")\n    f.write(\"Paracetamol,120,10.5,2027-03\\n\")\n    f.write(\"Amoxicillin,45,85.0,2026-08\\n\")\n    f.write(\"Metformin,0,24.0,2027-11\\n\")\n    f.write(\"Cetirizine,310,34.5,2026-12\\n\")\n\nregister = pd.read_csv(\"stock.csv\", index_col=\"medicine\",\n                       usecols=[\"medicine\", \"stock\", \"expiry\"])\nprint(register)\n```\n```\n             stock   expiry\nmedicine                   \nParacetamol    120  2027-03\nAmoxicillin     45  2026-08\nMetformin        0  2027-11\nCetirizine     310  2026-12\n```\n\nThe medicine names are now the index, so `register[\"stock\"][\"Metformin\"]` works exactly as in 4.1. The `price` column was never loaded at all. The word `medicine` on its own line is the **name of the index**: pandas remembers which column the labels came from.\n\nNote that `usecols` must include the `index_col` column, or pandas has no labels to use.\n\n> **Read only what you need.** A hospital pharmacy export can have forty columns: supplier codes, GST rates, rack numbers. `usecols` keeps your table to the three you are actually asking about, which makes every later print readable and every later mistake easier to spot.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "30",
+          "12",
+          "1",
+          "KeyError"
+        ],
+        "answer": 1,
+        "why": "index_col=\"drug\" makes the drug names the row labels. So df[\"qty\"][\"Zinc\"] finds the qty in the Zinc row: 12.",
+        "snippet": "import pandas as pd\n\nwith open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,qty\\n\")\n    f.write(\"ORS,30\\nZinc,12\\n\")\n\ndf = pd.read_csv(\"s.csv\",\n                 index_col=\"drug\")\nprint(df[\"qty\"][\"Zinc\"])",
+        "run": "import pandas as pd\n\nwith open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,qty\\n\")\n    f.write(\"ORS,30\\nZinc,12\\n\")\n\ndf = pd.read_csv(\"s.csv\",\n                 index_col=\"drug\")\nprint(df[\"qty\"][\"Zinc\"])"
+      }
+    },
+    {
+      "id": "c3",
+      "title": "Not every file uses commas: sep",
+      "md": "A comma is only one way to split a line. Many lab instruments save **tab-separated** text instead. Read such a file as if it were comma-separated and pandas will not complain — it will just get it wrong.\n\n```python\nimport pandas as pd\n\n# A dissolution tester saves its readings separated by tabs\nwith open(\"dissolution.txt\", \"w\") as f:\n    f.write(\"minute\\tpercent\\n5\\t32\\n15\\t68\\n30\\t91\\n\")\n\nwrong = pd.read_csv(\"dissolution.txt\")\nprint(wrong.shape)\n\nright = pd.read_csv(\"dissolution.txt\", sep=\"\\t\")\nprint(right)\nprint(right.shape)\n```\n```\n(3, 1)\n   minute  percent\n0       5       32\n1      15       68\n2      30       91\n(3, 2)\n```\n\n`wrong` has **one** column, because there was no comma to split on: each whole line, tabs and all, became a single value. Telling pandas the real **delimiter** with `sep=\"\\t\"` (the code for a tab) gives the two columns the instrument meant.\n\n> **One column means a wrong separator.** If `shape` says your file has just **one** column but you can see several in it, the separator is wrong. Open the file as text, look at what sits between the values (`,` `;` or a tab), and pass that as `sep`.",
+      "check": {
+        "type": "mcq",
+        "q": "This file uses tabs, not commas. What does this print?",
+        "options": [
+          "(2, 2)",
+          "(2, 1)",
+          "(3, 2)",
+          "An error"
+        ],
+        "answer": 1,
+        "why": "With no commas to split on, each whole line becomes one value. Two rows and one column: a sure sign that sep is wrong. sep=\"\\t\" would give (2, 2).",
+        "snippet": "import pandas as pd\n\nwith open(\"t.txt\", \"w\") as f:\n    f.write(\"min\\tpct\\n5\\t32\\n30\\t91\\n\")\n\ndf = pd.read_csv(\"t.txt\")\nprint(df.shape)",
+        "run": "import pandas as pd\n\nwith open(\"t.txt\", \"w\") as f:\n    f.write(\"min\\tpct\\n5\\t32\\n30\\t91\\n\")\n\ndf = pd.read_csv(\"t.txt\")\nprint(df.shape)"
+      }
+    },
+    {
+      "id": "c4",
+      "title": "Excel workbooks and their sheets",
+      "md": "An Excel file is a **workbook**, and a workbook holds one or more **sheets**. `pd.read_excel` reads one sheet into a DataFrame; `sheet_name` says which. The function at the top only builds the workbook the purchase department would send you.\n\n```python\nimport pandas as pd\n\n# The purchase department's workbook: one sheet per month\ndef make_workbook():\n    march = pd.DataFrame({\"medicine\": [\"Paracetamol\", \"ORS\"], \"strips\": [200, 80]})\n    april = pd.DataFrame({\"medicine\": [\"Paracetamol\", \"ORS\", \"Cetirizine\"],\n                          \"strips\": [150, 120, 60]})\n    with pd.ExcelWriter(\"purchase.xlsx\") as book:\n        march.to_excel(book, sheet_name=\"March\", index=False)\n        april.to_excel(book, sheet_name=\"April\", index=False)\n\n\nmake_workbook()\n\napril = pd.read_excel(\"purchase.xlsx\", sheet_name=\"April\")\nprint(april)\nprint(list(pd.read_excel(\"purchase.xlsx\", sheet_name=None)))\n```\n```\n      medicine  strips\n0  Paracetamol     150\n1          ORS     120\n2   Cetirizine      60\n['March', 'April']\n```\n\nWith `sheet_name=\"April\"` you get April. Leave `sheet_name` out and you get the **first** sheet, whatever it is called. And `sheet_name=None` reads every sheet at once into a dictionary, sheet name to DataFrame, which is how the second print listed both months.\n\npandas reads `.xlsx` files through a helper library called **openpyxl**. On your own laptop, install it once with `pip install openpyxl`. In Champ Lab it is fetched automatically the first time you run Excel code, which takes a few seconds.\n\n> **Workbook and sheet.** A **workbook** is one Excel file (`.xlsx`). A **sheet** is one tab inside it: one table. `pd.read_excel(\"file.xlsx\", sheet_name=\"April\")` reads the sheet called April.",
+      "check": {
+        "type": "mcq",
+        "q": "`pd.read_excel(\"purchase.xlsx\")` is run on a workbook with sheets March and April. Which sheet is read?",
+        "options": [
+          "April, the latest",
+          "March, the first",
+          "Both",
+          "Neither: it raises an error"
+        ],
+        "answer": 1,
+        "why": "Without sheet_name, read_excel reads the first sheet. Name the sheet you want."
+      }
+    },
+    {
+      "id": "c5",
+      "title": "Writing results out: to_csv",
+      "md": "Reading is half the job. Once you have worked something out, `to_csv` writes the DataFrame back to a file that anyone can open in Excel.\n\n```python\nimport pandas as pd\n\nregister = pd.DataFrame({\"stock\": [120, 45], \"price\": [10.5, 85.0]},\n                        index=[\"Paracetamol\", \"Amoxicillin\"])\nregister.index.name = \"medicine\"\nregister[\"value\"] = register[\"stock\"] * register[\"price\"]\n\nregister.to_csv(\"stock_value.csv\")\nprint(open(\"stock_value.csv\").read())\n```\n```\nmedicine,stock,price,value\nParacetamol,120,10.5,1260.0\nAmoxicillin,45,85.0,3825.0\n\n```\n\nThe new `value` column is stock times price for every row at once, the same vectorised arithmetic you met in NumPy. The index was written as the first column, under its name `medicine`, which is what you want when the index carries real labels.\n\nWhen the index is only the made-up `0 1 2`, it is not data, and writing it causes trouble:\n\n```python\nimport pandas as pd\n\norders = pd.DataFrame({\"medicine\": [\"ORS\", \"Cetirizine\"], \"strips\": [80, 60]})\norders.to_csv(\"orders.csv\")\nprint(pd.read_csv(\"orders.csv\"))\n```\n```\n   Unnamed: 0    medicine  strips\n0           0         ORS      80\n1           1  Cetirizine      60\n```\n\nRead the file back and the old index returns as a column called `Unnamed: 0`. Write such tables with `to_csv(\"orders.csv\", index=False)`.\n\n> **Never write over the file you read.** Give results a **new** file name, like `stock_value.csv`. If you `to_csv` onto the store's own `stock.csv`, the original is gone, exactly as with `open(\"qc.csv\", \"w\")` in 3.7.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "['strips']",
+          "['Unnamed: 0', 'strips']",
+          "['0', 'strips']",
+          "['index', 'strips']"
+        ],
+        "answer": 1,
+        "why": "to_csv wrote the made-up index 0, 1 as a first column with no name. Reading it back, pandas calls it Unnamed: 0. Write with index=False to avoid it.",
+        "snippet": "import pandas as pd\n\ndf = pd.DataFrame({\"strips\": [80, 60]})\ndf.to_csv(\"o.csv\")\nback = pd.read_csv(\"o.csv\")\nprint(list(back.columns))",
+        "run": "import pandas as pd\n\ndf = pd.DataFrame({\"strips\": [80, 60]})\ndf.to_csv(\"o.csv\")\nback = pd.read_csv(\"o.csv\")\nprint(list(back.columns))"
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "Put the lines in the order that works. Each line needs something made on a line before it.",
+        "lines": [
+          {
+            "text": "import pandas as pd",
+            "indent": 0
+          },
+          {
+            "text": "register = pd.read_csv(\"stock.csv\")",
+            "indent": 0
+          },
+          {
+            "text": "stock = register[\"stock\"]",
+            "indent": 0
+          },
+          {
+            "text": "total = stock.sum()",
+            "indent": 0
+          },
+          {
+            "text": "print(\"Total strips:\", total)",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "Both errors come from asking for something by a name that is not quite right: a file, or a column.\n\n**A file name that does not exist**\n\nThe file is `stock.csv`, with a small s. File names are matched exactly, like labels. Check the spelling and the extension, and remember that the name is looked up in the folder your program runs from. (In Champ Lab the message says `[Errno 44]` instead of `[Errno 2]`, because Python there runs inside your browser; the meaning is the same.)\n\n```python\nimport pandas as pd\n\nregister = pd.read_csv(\"Stock.csv\")\n```\n\n```text\nFileNotFoundError: [Errno 2] No such file or directory: 'Stock.csv'\n```\n\n**A column in usecols that the file does not have**\n\npandas even tells you which name it could not find: `Stock`, while the header says `stock`. Copy column names from the header itself, or read the file once without `usecols` and print `list(df.columns)`.\n\n```python\nimport pandas as pd\n\nwith open(\"stock.csv\", \"w\") as f:\n    f.write(\"medicine,stock,price\\nParacetamol,120,10.5\\n\")\nregister = pd.read_csv(\"stock.csv\", usecols=[\"medicine\", \"Stock\"])\n```\n\n```text\nValueError: Usecols do not match columns, columns expected but not found: ['Stock']\n```",
+      "check": {
+        "type": "mcq",
+        "q": "The file on disk is stock.csv, with a small s. What happens?",
+        "options": [
+          "It reads stock.csv anyway",
+          "FileNotFoundError",
+          "It creates Stock.csv",
+          "It gives an empty table"
+        ],
+        "answer": 1,
+        "why": "File names are matched exactly, like labels. Stock.csv with a capital S is a different name, so there is no such file.",
+        "snippet": "import pandas as pd\n\nregister = pd.read_csv(\"Stock.csv\")"
+      }
+    },
+    {
+      "id": "p1",
+      "title": "Read the QC file",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "The QC lab's file `qc.csv` is created for you. Read it into a DataFrame named `qc` with **pd.read_csv** and print it. The output must be exactly:",
+        "starterCode": "import pandas as pd\n\n# The QC lab's file (created here so there is a file to read)\nwith open(\"qc.csv\", \"w\") as f:\n    f.write(\"batch,drug,assay\\n\")\n    f.write(\"B101,Paracetamol,99.2\\n\")\n    f.write(\"B102,Paracetamol,94.1\\n\")\n    f.write(\"B103,Metformin,101.5\\n\")\n\n# Read qc.csv into qc and print it\n",
+        "expectedOutput": "  batch         drug  assay\n0  B101  Paracetamol   99.2\n1  B102  Paracetamol   94.1\n2  B103    Metformin  101.5",
+        "hints": [
+          "pd.read_csv takes the file name as a string.",
+          "qc = pd.read_csv(\"qc.csv\") then print(qc)"
+        ],
+        "mustContain": [
+          "pd.read_csv"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Batch numbers as labels",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Read the same file again, this time with the **batch** column as the index. Then print the assay of batch **B103**, and the table's shape. The output must be exactly:",
+        "starterCode": "import pandas as pd\n\n# The QC lab's file (created here so there is a file to read)\nwith open(\"qc.csv\", \"w\") as f:\n    f.write(\"batch,drug,assay\\n\")\n    f.write(\"B101,Paracetamol,99.2\\n\")\n    f.write(\"B102,Paracetamol,94.1\\n\")\n    f.write(\"B103,Metformin,101.5\\n\")\n\n# Read qc.csv with batch as the index\n\n# Print the assay of B103, then the shape\n",
+        "expectedOutput": "101.5\n(3, 2)",
+        "hints": [
+          "pd.read_csv(\"qc.csv\", index_col=\"batch\")",
+          "qc[\"assay\"] is a Series labelled by batch, so qc[\"assay\"][\"B103\"] is one value."
+        ],
+        "mustContain": [
+          "index_col",
+          ".shape"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Fix the instrument file",
+      "practice": true,
+      "check": {
+        "type": "fixbug",
+        "prompt": "A dissolution tester saved its readings **separated by tabs**. This program reads the file as if it used commas, so it gets one column and then fails. Fix the reading line so that the output is exactly:",
+        "starterCode": "import pandas as pd\n\n# The dissolution tester's file (created here so there is a file to read)\nwith open(\"dissolution.txt\", \"w\") as f:\n    f.write(\"minute\\tpercent\\n5\\t32\\n15\\t68\\n30\\t91\\n\")\n\nprofile = pd.read_csv(\"dissolution.txt\")\nprint(profile.shape)\nprint(profile[\"percent\"].max())\n",
+        "expectedOutput": "(3, 2)\n91",
+        "hints": [
+          "The values are separated by tabs, not commas. Which setting tells pandas the separator?",
+          "pd.read_csv(\"dissolution.txt\", sep=\"\\t\")"
+        ],
+        "mustContain": [
+          "sep="
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "title": "April's purchases",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "The purchase department's workbook `purchase.xlsx` has a **March** sheet and an **April** sheet. Read the **April** sheet into `april`, print it, then print the total strips ordered. The output must be exactly:",
+        "starterCode": "import pandas as pd\n\n# The purchase department's workbook (created here so there is a file to read)\ndef make_workbook():\n    march = pd.DataFrame({\"medicine\": [\"Paracetamol\", \"ORS\"], \"strips\": [200, 80]})\n    april = pd.DataFrame({\"medicine\": [\"Paracetamol\", \"ORS\", \"Cetirizine\"],\n                          \"strips\": [150, 120, 60]})\n    with pd.ExcelWriter(\"purchase.xlsx\") as book:\n        march.to_excel(book, sheet_name=\"March\", index=False)\n        april.to_excel(book, sheet_name=\"April\", index=False)\n\n\nmake_workbook()\n\n# Read the April sheet into april and print it\n\n\n# Print the total strips\n",
+        "expectedOutput": "      medicine  strips\n0  Paracetamol     150\n1          ORS     120\n2   Cetirizine      60\nTotal strips: 330",
+        "hints": [
+          "pd.read_excel(\"purchase.xlsx\", sheet_name=\"April\")",
+          "print(\"Total strips:\", april[\"strips\"].sum())"
+        ],
+        "mustContain": [
+          "read_excel",
+          "sheet_name"
+        ]
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "You read an instrument file and `shape` says (40, 1), though you can see three columns of numbers in it. What is the most likely cause?",
+        "options": [
+          "The file is empty",
+          "The values are separated by something other than commas, so sep is wrong",
+          "pandas cannot read text files",
+          "The index is missing"
+        ],
+        "answer": 1,
+        "why": "One column means pandas found nothing to split on. Find the real separator, often a tab, and pass it as sep."
+      }
+    }
   ]
 }
