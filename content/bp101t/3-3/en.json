@@ -737,5 +737,263 @@
       "term": "sorted()",
       "meaning": "Returns a new sorted list and leaves the original unchanged."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "Adding items to a list",
+      "md": "A list has its own functions, called **methods**, that you write after a dot. `append()` adds one item **at the end**; `insert()` adds it **at an index**:\n\n```python\nqueue = [\"Ravi\", \"Meena\"]\nqueue.append(\"Anil\")\nqueue.insert(0, \"Sita\")\nprint(queue)\nprint(len(queue))\n```\n\nThis prints:\n\n```\n['Sita', 'Ravi', 'Meena', 'Anil']\n4\n```\n\nSita went to the front, at index 0. To add **several** items from another list at once, use `extend()`: `queue.extend([\"Raju\", \"Asha\"])`.\n\n> **Method.** A function that belongs to a value and is written after a dot: queue.append(\"Anil\"). Lists, strings and dictionaries each have their own methods.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "[250, 500, 125, 650]",
+          "[125, 250, 500, 650]",
+          "[125, 650, 250, 500]",
+          "An error"
+        ],
+        "answer": 1,
+        "why": "insert(0, 125) puts 125 at the front, at index 0. append(650) adds 650 at the end.",
+        "snippet": "doses = [250, 500]\ndoses.insert(0, 125)\ndoses.append(650)\nprint(doses)",
+        "run": "doses = [250, 500]\ndoses.insert(0, 125)\ndoses.append(650)\nprint(doses)"
+      }
+    },
+    {
+      "id": "c2",
+      "title": "Removing items",
+      "md": "`remove()` deletes the first item **with that value**. `pop()` removes the **last** item and gives it back to you; `pop(0)` would remove the first:\n\n```python\ncart = [\"Paracetamol\", \"Cetirizine\", \"Ibuprofen\", \"ORS\"]\ncart.remove(\"Ibuprofen\")\nlast = cart.pop()\nprint(last)\nprint(cart)\n```\n\nThis prints:\n\n```\nORS\n['Paracetamol', 'Cetirizine']\n```\n\n`del cart[0]` also deletes an item by index, without giving it back.",
+      "media": {
+        "kind": "animation",
+        "ref": "grow"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "ORS",
+          "Cetirizine",
+          "Paracetamol",
+          "None"
+        ],
+        "answer": 1,
+        "why": "pop() with no index removes the last item and gives it back, so item is \"Cetirizine\".",
+        "snippet": "cart = [\"ORS\", \"Paracetamol\", \"Cetirizine\"]\nitem = cart.pop()\nprint(item)",
+        "run": "cart = [\"ORS\", \"Paracetamol\", \"Cetirizine\"]\nitem = cart.pop()\nprint(item)"
+      }
+    },
+    {
+      "id": "c3",
+      "title": "Sorting and summarising numbers",
+      "md": "Python has built-in functions for the questions you ask about readings every day:\n\n```python\nsugar = [140, 98, 126, 110, 98]\nprint(sorted(sugar))\nprint(min(sugar), max(sugar))\nprint(sum(sugar) / len(sugar))\nprint(sugar.count(98))\n```\n\nThis prints:\n\n```\n[98, 98, 110, 126, 140]\n98 140\n114.4\n2\n```\n\n- `sorted(list)` gives a **new** sorted list and leaves the original as it was.\n- `list.sort()` sorts the list **itself** and returns nothing. Add `reverse=True` to either for largest first.\n- `min()`, `max()` and `sum()` work on any list of numbers; `sum() / len()` is the average.\n- `count(x)` says how many times `x` appears; `index(x)` gives its first position.\n\n> **sort() returns None.** result = sugar.sort() leaves result as None. Use sugar.sort() on its own line, or result = sorted(sugar).",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "[95, 88, 72, 72]",
+          "[72, 72, 88, 95]",
+          "[72, 88, 95]",
+          "None"
+        ],
+        "answer": 1,
+        "why": "sorted() gives a new list from smallest to largest. Both 72s stay, because sorting never removes items.",
+        "snippet": "pulse = [88, 72, 95, 72]\nprint(sorted(pulse))",
+        "run": "pulse = [88, 72, 95, 72]\nprint(sorted(pulse))"
+      }
+    },
+    {
+      "id": "c4",
+      "title": "Operations on dictionaries",
+      "md": "`keys()`, `values()` and `items()` give the keys, the values and the pairs. `pop(key)` removes a pair, and `update()` adds or changes several pairs at once:\n\n```python\nstock = {\"Paracetamol\": 120, \"Cetirizine\": 45, \"ORS\": 0}\nprint(list(stock.keys()))\nprint(sum(stock.values()))\nstock.pop(\"ORS\")\nstock.update({\"Ibuprofen\": 60})\nprint(stock)\n```\n\nThis prints:\n\n```\n['Paracetamol', 'Cetirizine', 'ORS']\n165\n{'Paracetamol': 120, 'Cetirizine': 45, 'Ibuprofen': 60}\n```\n\nThe ORS shelf was empty, so it was popped out of the stock list; Ibuprofen was added with `update()`. `sum(stock.values())` adds up all the strips: 120 + 45 + 0 = 165.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "{'ORS': 20}",
+          "{'Cetirizine': 45}",
+          "{'ORS': 20, 'Cetirizine': 45}",
+          "20"
+        ],
+        "answer": 1,
+        "why": "pop(\"ORS\") removes the ORS pair from the dictionary, so only Cetirizine is left.",
+        "snippet": "stock = {\"ORS\": 20, \"Cetirizine\": 45}\nstock.pop(\"ORS\")\nprint(stock)",
+        "run": "stock = {\"ORS\": 20, \"Cetirizine\": 45}\nstock.pop(\"ORS\")\nprint(stock)"
+      }
+    },
+    {
+      "id": "c5",
+      "title": "Counting with a dictionary",
+      "md": "A dictionary is the natural way to **count** things: the key is what you count, the value is how many. `get(drug, 0)` returns 0 the first time a drug appears:\n\n```python\nsold = [\"Paracetamol\", \"ORS\", \"Paracetamol\", \"Cetirizine\", \"Paracetamol\"]\ncounts = {}\nfor drug in sold:\n    counts[drug] = counts.get(drug, 0) + 1\nprint(counts)\n```\n\nThis prints:\n\n```\n{'Paracetamol': 3, 'ORS': 1, 'Cetirizine': 1}\n```\n\nThis small pattern answers questions like \"which drug sold most today?\" or \"how many patients came from each village?\".\n\n> **The counting pattern.** counts = {} before the loop, then counts[item] = counts.get(item, 0) + 1 inside it. Remember this one; you'll use it in Unit IV too.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "KeyError"
+        ],
+        "answer": 1,
+        "why": "The first ORS gets 0 + 1 = 1 from get(). The second ORS adds 1 more, so counts[\"ORS\"] is 2.",
+        "snippet": "counts = {}\nfor d in [\"ORS\", \"ORS\", \"Aspirin\"]:\n    counts[d] = counts.get(d, 0) + 1\nprint(counts[\"ORS\"])",
+        "run": "counts = {}\nfor d in [\"ORS\", \"ORS\", \"Aspirin\"]:\n    counts[d] = counts.get(d, 0) + 1\nprint(counts[\"ORS\"])"
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "Put the lines in the order the program runs them",
+        "lines": [
+          {
+            "text": "stock = {\"Paracetamol\": 120, \"Cetirizine\": 45, \"ORS\": 20}",
+            "indent": 0
+          },
+          {
+            "text": "low = []",
+            "indent": 0
+          },
+          {
+            "text": "for drug, qty in stock.items():",
+            "indent": 0
+          },
+          {
+            "text": "if qty < 50:",
+            "indent": 1
+          },
+          {
+            "text": "low.append(drug)",
+            "indent": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "These two errors are the most common ones with list methods.\n\n**Removing a value that isn't in the list**\n\n`remove()` only works if the value is there. Check first: `if \"Aspirin\" in cart: cart.remove(\"Aspirin\")`.\n\n```python\ncart = [\"Paracetamol\", \"ORS\"]\ncart.remove(\"Aspirin\")\n```\n\n```text\nValueError: list.remove(x): x not in list\n```\n\n**Using the result of sort()**\n\n`sort()` sorts the list in place and returns `None`, so `lowest` is None. Use `sorted(sugar)` to get a new list, or simply `min(sugar)`.\n\n```python\nsugar = [140, 98, 126]\nlowest = sugar.sort()\nprint(lowest[0])\n```\n\n```text\nTypeError: 'NoneType' object is not subscriptable\n```",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "[1, 2, 3]",
+          "[3, 1, 2]",
+          "None",
+          "An error"
+        ],
+        "answer": 2,
+        "why": "sort() changes a itself and returns None.",
+        "snippet": "a = [3, 1, 2]\nb = a.sort()\nprint(b)",
+        "run": "a = [3, 1, 2]\nb = a.sort()\nprint(b)"
+      }
+    },
+    {
+      "id": "p1",
+      "title": "Manage the queue",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Anil has just arrived: add him **at the end** of the queue. Sita is an emergency: put her **at the front**. Then print the queue. The output must be exactly:",
+        "starterCode": "queue = [\"Ravi\", \"Meena\"]\n\n# Add Anil at the end and Sita at the front\n\nprint(queue)",
+        "expectedOutput": "['Sita', 'Ravi', 'Meena', 'Anil']",
+        "hints": [
+          "append() adds at the end; insert(0, ...) adds at the front.",
+          "queue.append(\"Anil\")\nqueue.insert(0, \"Sita\")"
+        ],
+        "mustContain": [
+          ".append(",
+          ".insert("
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Lightest, heaviest, average",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "These are the body weights (kg) of five patients. Print the lightest, the heaviest and the average weight, using **min()**, **max()** and **sum()**. The output must be exactly:",
+        "starterCode": "weights = [62, 48, 75, 55, 80]\n\n# Print the lightest, heaviest and average weight\n",
+        "expectedOutput": "Lightest: 48\nHeaviest: 80\nAverage: 64.0",
+        "hints": [
+          "print(\"Lightest:\", min(weights))",
+          "The average is sum(weights) / len(weights)."
+        ],
+        "mustContain": [
+          "min(",
+          "max(",
+          "sum("
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Total strips in stock",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Print the total number of strips on the shelf by adding up the **values** of the dictionary. The output must be exactly:",
+        "starterCode": "stock = {\"Paracetamol\": 120, \"Cetirizine\": 45, \"ORS\": 35}\n\n# Print the total of all the values\n",
+        "expectedOutput": "Total strips: 200",
+        "hints": [
+          "stock.values() gives just the quantities.",
+          "print(\"Total strips:\", sum(stock.values()))"
+        ],
+        "mustContain": [
+          "values()"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "title": "Find the bug",
+      "practice": true,
+      "check": {
+        "type": "fixbug",
+        "prompt": "This program should count how many times each drug was sold, but it crashes with a KeyError on the first drug. Fix the counting line so the output is exactly:",
+        "starterCode": "sold = [\"ORS\", \"Paracetamol\", \"ORS\"]\ncounts = {}\nfor drug in sold:\n    counts[drug] = counts[drug] + 1\nprint(counts)",
+        "expectedOutput": "{'ORS': 2, 'Paracetamol': 1}",
+        "hints": [
+          "The first time a drug appears, counts has no key for it yet.",
+          "counts[drug] = counts.get(drug, 0) + 1"
+        ],
+        "mustContain": [
+          ".get("
+        ]
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "Which method adds every item of another list to the end of a list?",
+        "options": [
+          "append()",
+          "insert()",
+          "extend()",
+          "add()"
+        ],
+        "answer": 2,
+        "why": "extend() adds the items one by one; append() would add the whole list as one item."
+      }
+    }
   ]
 }
