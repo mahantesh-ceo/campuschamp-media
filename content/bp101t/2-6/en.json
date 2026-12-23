@@ -809,8 +809,8 @@
         ],
         "answer": 0,
         "why": "-5 <= 0 is True, so the first return ends the function with 0. The lines below it never run.",
-        "snippet": "def safe_dose(weight_kg, mg_per_kg, max_mg):\n    if weight_kg <= 0:\n        return 0\n    dose = weight_kg * mg_per_kg\n    if dose > max_mg:\n        dose = max_mg\n    return dose\n\nprint(safe_dose(-5, 15, 500))",
-        "run": "def safe_dose(weight_kg, mg_per_kg, max_mg):\n    if weight_kg <= 0:\n        return 0\n    dose = weight_kg * mg_per_kg\n    if dose > max_mg:\n        dose = max_mg\n    return dose\n\nprint(safe_dose(-5, 15, 500))"
+        "snippet": "def safe_dose(kg, mg_per_kg, max_mg):\n    if kg <= 0:\n        return 0\n    dose = kg * mg_per_kg\n    if dose > max_mg:\n        dose = max_mg\n    return dose\n\nprint(safe_dose(-5, 15, 500))",
+        "run": "def safe_dose(kg, mg_per_kg, max_mg):\n    if kg <= 0:\n        return 0\n    dose = kg * mg_per_kg\n    if dose > max_mg:\n        dose = max_mg\n    return dose\n\nprint(safe_dose(-5, 15, 500))"
       }
     },
     {
@@ -828,8 +828,8 @@
         ],
         "answer": 1,
         "why": "150 + 300 + 500 = 950. The 40 kg dose of 600 mg was capped at 500.",
-        "snippet": "def safe_dose(weight_kg, mg_per_kg, max_mg):\n    if weight_kg <= 0:\n        return 0\n    dose = weight_kg * mg_per_kg\n    if dose > max_mg:\n        dose = max_mg\n    return dose\n\ntotal = 0\nfor w in [10, 20, 40]:\n    total += safe_dose(w, 15, 500)\nprint(total)",
-        "run": "def safe_dose(weight_kg, mg_per_kg, max_mg):\n    if weight_kg <= 0:\n        return 0\n    dose = weight_kg * mg_per_kg\n    if dose > max_mg:\n        dose = max_mg\n    return dose\n\ntotal = 0\nfor w in [10, 20, 40]:\n    total += safe_dose(w, 15, 500)\nprint(total)"
+        "snippet": "def safe_dose(kg, mg_per_kg, max_mg):\n    if kg <= 0:\n        return 0\n    dose = kg * mg_per_kg\n    if dose > max_mg:\n        dose = max_mg\n    return dose\n\ntotal = 0\nfor w in [10, 20, 40]:\n    total += safe_dose(w, 15, 500)\nprint(total)",
+        "run": "def safe_dose(kg, mg_per_kg, max_mg):\n    if kg <= 0:\n        return 0\n    dose = kg * mg_per_kg\n    if dose > max_mg:\n        dose = max_mg\n    return dose\n\ntotal = 0\nfor w in [10, 20, 40]:\n    total += safe_dose(w, 15, 500)\nprint(total)"
       }
     },
     {

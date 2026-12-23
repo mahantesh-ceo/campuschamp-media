@@ -798,8 +798,8 @@
         ],
         "answer": 1,
         "why": "float() turned the text \"94.1\" into a number while loading, so adding 1 gives 95.1. Without float(), \"94.1\" + 1 would be a TypeError.",
-        "snippet": "import csv\nwith open(\"qc.csv\", \"w\") as f:\n    f.write(\"id,assay\\nB1,99.2\\nB2,94.1\\n\")\nassays = []\nwith open(\"qc.csv\") as f:\n    for row in csv.DictReader(f):\n        assays.append(float(row[\"assay\"]))\nprint(assays[1] + 1)",
-        "run": "import csv\nwith open(\"qc.csv\", \"w\") as f:\n    f.write(\"id,assay\\nB1,99.2\\nB2,94.1\\n\")\nassays = []\nwith open(\"qc.csv\") as f:\n    for row in csv.DictReader(f):\n        assays.append(float(row[\"assay\"]))\nprint(assays[1] + 1)"
+        "snippet": "import csv\nwith open(\"qc.csv\", \"w\") as f:\n    f.write(\"id,assay\\n\")\n    f.write(\"B1,99.2\\nB2,94.1\\n\")\nassays = []\nwith open(\"qc.csv\") as f:\n    for row in csv.DictReader(f):\n        a = float(row[\"assay\"])\n        assays.append(a)\nprint(assays[1] + 1)",
+        "run": "import csv\nwith open(\"qc.csv\", \"w\") as f:\n    f.write(\"id,assay\\n\")\n    f.write(\"B1,99.2\\nB2,94.1\\n\")\nassays = []\nwith open(\"qc.csv\") as f:\n    for row in csv.DictReader(f):\n        a = float(row[\"assay\"])\n        assays.append(a)\nprint(assays[1] + 1)"
       }
     },
     {
@@ -859,8 +859,8 @@
         ],
         "answer": 1,
         "why": "Metformin never passed, so it was never added to passed. get() returns the default 0 instead of a KeyError.",
-        "snippet": "batches = [\n    {\"drug\": \"Paracetamol\", \"ok\": True},\n    {\"drug\": \"Metformin\", \"ok\": False},\n    {\"drug\": \"Paracetamol\", \"ok\": False},\n]\npassed = {}\nfor b in batches:\n    if b[\"ok\"]:\n        d = b[\"drug\"]\n        passed[d] = passed.get(d, 0) + 1\nprint(passed.get(\"Metformin\", 0))",
-        "run": "batches = [\n    {\"drug\": \"Paracetamol\", \"ok\": True},\n    {\"drug\": \"Metformin\", \"ok\": False},\n    {\"drug\": \"Paracetamol\", \"ok\": False},\n]\npassed = {}\nfor b in batches:\n    if b[\"ok\"]:\n        d = b[\"drug\"]\n        passed[d] = passed.get(d, 0) + 1\nprint(passed.get(\"Metformin\", 0))"
+        "snippet": "batches = [\n    {\"drug\": \"ORS\", \"ok\": True},\n    {\"drug\": \"Metformin\", \"ok\": False},\n    {\"drug\": \"ORS\", \"ok\": False},\n]\npassed = {}\nfor b in batches:\n    if b[\"ok\"]:\n        d = b[\"drug\"]\n        passed[d] = passed.get(d, 0) + 1\nprint(passed.get(\"Metformin\", 0))",
+        "run": "batches = [\n    {\"drug\": \"ORS\", \"ok\": True},\n    {\"drug\": \"Metformin\", \"ok\": False},\n    {\"drug\": \"ORS\", \"ok\": False},\n]\npassed = {}\nfor b in batches:\n    if b[\"ok\"]:\n        d = b[\"drug\"]\n        passed[d] = passed.get(d, 0) + 1\nprint(passed.get(\"Metformin\", 0))"
       }
     },
     {

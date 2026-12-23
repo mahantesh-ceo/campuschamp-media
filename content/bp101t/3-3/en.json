@@ -772,13 +772,13 @@
         "options": [
           "ORS",
           "Cetirizine",
-          "Paracetamol",
+          "Zinc",
           "None"
         ],
         "answer": 1,
         "why": "pop() with no index removes the last item and gives it back, so item is \"Cetirizine\".",
-        "snippet": "cart = [\"ORS\", \"Paracetamol\", \"Cetirizine\"]\nitem = cart.pop()\nprint(item)",
-        "run": "cart = [\"ORS\", \"Paracetamol\", \"Cetirizine\"]\nitem = cart.pop()\nprint(item)"
+        "snippet": "cart = [\"ORS\", \"Zinc\", \"Cetirizine\"]\nitem = cart.pop()\nprint(item)",
+        "run": "cart = [\"ORS\", \"Zinc\", \"Cetirizine\"]\nitem = cart.pop()\nprint(item)"
       }
     },
     {
