@@ -779,5 +779,258 @@
       "term": "NaN",
       "meaning": "\"Not a Number\": how pandas marks a missing value, such as an empty cell in the file."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "First look: head() and tail()",
+      "md": "The QC lab has sent results for eight batches: assay, dissolution and tablet hardness. The `data` text is the file's contents, written here so the program has a file to read. Before anything else, look at the top and the bottom.\n\n```python\nimport pandas as pd\n\n# The QC lab's results for eight batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,102.2,91,\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\nprint(qc.head())\nprint(qc.tail(2))\n```\n```\n  batch         drug  assay  dissolution  hardness\n0  B101  Paracetamol   99.2         92.0       6.1\n1  B102  Paracetamol   94.1         88.0       5.8\n2  B103    Metformin  101.5         76.0       7.4\n3  B104    Metformin  100.3         85.0       7.0\n4  B105  Paracetamol  103.8         90.0       6.3\n  batch         drug  assay  dissolution  hardness\n6  B107    Metformin   97.9         83.0       7.2\n7  B108  Amoxicillin  102.2         91.0       NaN\n```\n\n`head()` shows the first five rows, `tail(2)` the last two; put any number in the brackets. The bottom of a file is where problems hide: a half-filled last row, a total someone typed under the data, a blank line. Here it already shows one: B108 has `NaN` for hardness — pandas' mark for a **missing** value.\n\n> **Never print the whole table.** A real QC export has thousands of rows. `print(qc)` on it shows the first and last few with `...` in between, and it is easy to believe you have seen everything. Make `head()` and `tail()` your habit instead.",
+      "check": {
+        "type": "mcq",
+        "q": "This table has 6 rows. What does this print?",
+        "options": [
+          "6",
+          "5",
+          "1",
+          "2"
+        ],
+        "answer": 1,
+        "why": "head() with nothing in the brackets shows the first 5 rows, so the shorter table has 5 rows. head(2) would give 2.",
+        "snippet": "import pandas as pd\n\nqc = pd.DataFrame({\"assay\": [\n    99, 94, 101, 100, 103, 98]})\nprint(len(qc.head()))",
+        "run": "import pandas as pd\n\nqc = pd.DataFrame({\"assay\": [\n    99, 94, 101, 100, 103, 98]})\nprint(len(qc.head()))"
+      }
+    },
+    {
+      "id": "c2",
+      "title": "Size, names and types: shape, columns, dtypes",
+      "md": "Next, the three facts about the table itself.\n\n```python\nimport pandas as pd\n\n# The QC lab's results for eight batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,102.2,91,\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\nprint(qc.shape)\nprint(list(qc.columns))\nprint(qc.dtypes)\n```\n```\n(8, 5)\n['batch', 'drug', 'assay', 'dissolution', 'hardness']\nbatch           object\ndrug            object\nassay          float64\ndissolution    float64\nhardness       float64\ndtype: object\n```\n\nEight rows, five columns, and their names. `dtypes` gives each column's **type**: `object` means text, `float64` means decimal numbers, `int64` whole numbers.\n\nNow look at `dissolution`. Every value in the file is a whole number — 92, 88, 76 — and yet its type is `float64`, and `head()` printed `92.0`. That is a clue, not a quirk: one cell is empty, and an empty cell can only be held as `NaN`, which is a decimal. A whole-number column that comes back as `float64` usually has a gap in it.\n\n> **Numbers that say object.** If a column of numbers comes back as `object`, at least one cell is text: `<LOQ`, `NA`, `12,5` with a comma, a stray space. Its mean will fail or be nonsense. Check `dtypes` every time you read a file; lesson 4.4 shows how to fix it. (pandas 3.0 and later print `str` instead of `object` for text columns.)",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "int64",
+          "float64",
+          "object",
+          "NaN"
+        ],
+        "answer": 1,
+        "why": "The numbers are whole, but one cell is missing. A missing value is NaN, which is a decimal, so the whole column becomes float64.",
+        "snippet": "import pandas as pd\n\ndf = pd.DataFrame(\n    {\"diss\": [92, None, 76]}\n)\nprint(df[\"diss\"].dtype)",
+        "run": "import pandas as pd\n\ndf = pd.DataFrame(\n    {\"diss\": [92, None, 76]}\n)\nprint(df[\"diss\"].dtype)"
+      }
+    },
+    {
+      "id": "c3",
+      "title": "The one-screen summary: info()",
+      "md": "`info()` puts most of that on one screen, and adds the most useful count of all.\n\n```python\nimport pandas as pd\n\n# The QC lab's results for eight batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,102.2,91,\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\nqc.info()\n```\n```\n<class 'pandas.DataFrame'>\nRangeIndex: 8 entries, 0 to 7\nData columns (total 5 columns):\n #   Column       Non-Null Count  Dtype  \n---  ------       --------------  -----  \n 0   batch        8 non-null      object \n 1   drug         8 non-null      object \n 2   assay        8 non-null      float64\n 3   dissolution  7 non-null      float64\n 4   hardness     7 non-null      float64\ndtypes: float64(3), object(2)\nmemory usage: 328.0+ bytes\n```\n\nRead it top to bottom: 8 rows, numbered 0 to 7; 5 columns; and for each one, how many cells are **non-null** (actually filled) and its type. `assay` has 8 of 8. `dissolution` and `hardness` have **7** of 8 — each is missing one result. The last line is the memory the table uses; on a 64-bit laptop the number is a little larger than in Champ Lab, which runs inside your browser.\n\nNote that `info()` prints by itself. Do not wrap it in `print()`.\n\n> **info().** `df.info()` prints a summary of a DataFrame: the number of rows, and for every column its name, its non-null count and its type. A non-null count smaller than the number of rows means missing values.",
+      "media": {
+        "kind": "animation",
+        "ref": "inspect"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "In `qc.info()`, the dissolution column shows `7 non-null` and the table has 8 rows. What does that tell you?",
+        "options": [
+          "One dissolution result is missing",
+          "Seven batches failed",
+          "There are 7 different values",
+          "The column is text"
+        ],
+        "answer": 0,
+        "why": "Non-null means filled. 7 of 8 filled means one value is missing."
+      }
+    },
+    {
+      "id": "c4",
+      "title": "Numbers at a glance: describe()",
+      "md": "`describe()` summarises every number column at once: the statistics you calculated one by one with NumPy in Unit III.\n\n```python\nimport pandas as pd\n\n# The QC lab's results for eight batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,102.2,91,\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\nprint(qc.describe().round(2))\n```\n```\n        assay  dissolution  hardness\ncount    8.00         7.00      7.00\nmean    99.71        86.43      6.47\nstd      2.99         5.62      0.73\nmin     94.10        76.00      5.50\n25%     98.50        84.00      5.95\n50%     99.75        88.00      6.30\n75%    101.68        90.50      7.10\nmax    103.80        92.00      7.40\n```\n\nThe rows are the **count** of filled values, the **mean**, the **standard deviation**, the **min**, the 25th, 50th (median) and 75th percentiles, and the **max**. `.round(2)` only keeps the printout readable.\n\nNow read it as a QC pharmacist. The assay mean, 99.71%, looks healthy. But the **min** is 94.10, below the 95% limit: at least one batch fails, hiding behind a good average. Dissolution's min, 76, is under 80: another failure. And the counts of 7 repeat what `info()` said: one result missing in each of those columns.\n\n> **describe().** `df.describe()` gives count, mean, std, min, quartiles and max for every number column. Read **count** against the number of rows, and **min** and **max** against your limits.",
+      "check": {
+        "type": "mcq",
+        "q": "`describe()` shows an assay mean of 99.7 and a min of 94.1. The limit is 95 to 105. What do you conclude?",
+        "options": [
+          "All batches pass, because the mean is inside the limit",
+          "At least one batch fails, because the min is below 95",
+          "The data is wrong",
+          "Nothing, describe() cannot tell"
+        ],
+        "answer": 1,
+        "why": "The mean can hide a failure. min and max are what you compare with the limits."
+      }
+    },
+    {
+      "id": "c5",
+      "title": "Text columns and gaps: value_counts() and isna()",
+      "md": "`describe()` skips text columns. For those, count the categories. And finally, count the gaps directly.\n\n```python\nimport pandas as pd\n\n# The QC lab's results for eight batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,102.2,91,\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\nprint(qc[\"drug\"].value_counts())\nprint(qc[\"drug\"].nunique())\nprint(qc.isna().sum())\n```\n```\ndrug\nParacetamol    3\nMetformin      3\nAmoxicillin    2\nName: count, dtype: int64\n3\nbatch          0\ndrug           0\nassay          0\ndissolution    1\nhardness       1\ndtype: int64\n```\n\n`value_counts()` lists every different value in a column with how often it appears: three Paracetamol batches, three Metformin, two Amoxicillin. The first line, `drug`, is the column that was counted, and `Name: count` at the end says the numbers are counts. It is also how you catch spelling problems — `Paracetamol` and `paracetamol` would appear as two separate rows. `nunique()` gives just the number of different values.\n\n`isna()` marks every missing cell as True, and `.sum()` counts them per column: the same trick of True counting as 1 that you used in 4.1. One dissolution result and one hardness result are missing. Inspection tells you **what** is wrong; lesson 4.4 is about what to do with it.\n\n> **The five-line habit.** Every time you read a new file: `head()`, `tail()`, `info()`, `describe()`, `isna().sum()`. One minute, and you know the table's size, types, gaps and outliers before you trust a single number from it.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "1"
+        ],
+        "answer": 1,
+        "why": "nunique() counts different values. \"ORS\" and \"ors\" are spelt differently, so pandas counts them as two drugs: ORS, Zinc and ors make 3. This is how a spelling slip shows up.",
+        "snippet": "import pandas as pd\n\ndrugs = pd.Series(\n    [\"ORS\", \"Zinc\", \"ORS\", \"ors\"]\n)\nprint(drugs.nunique())",
+        "run": "import pandas as pd\n\ndrugs = pd.Series(\n    [\"ORS\", \"Zinc\", \"ORS\", \"ors\"]\n)\nprint(drugs.nunique())"
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "Put the lines in the order that works. Each line needs something made on a line before it.",
+        "lines": [
+          {
+            "text": "import pandas as pd",
+            "indent": 0
+          },
+          {
+            "text": "qc = pd.read_csv(\"qc_batches.csv\")",
+            "indent": 0
+          },
+          {
+            "text": "drugs = qc[\"drug\"]",
+            "indent": 0
+          },
+          {
+            "text": "counts = drugs.value_counts()",
+            "indent": 0
+          },
+          {
+            "text": "print(counts)",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "Both errors come from mixing up the two kinds of things a DataFrame has: values you read, and methods you call.\n\n**Calling shape as if it were a method**\n\n`shape` is a value that the table already has — the tuple `(3, 1)` — not an action. Brackets `()` mean \"do this\", and you cannot do a tuple. Write `qc.shape`. The same is true of `columns` and `dtypes`.\n\n```python\nimport pandas as pd\n\nqc = pd.DataFrame({\"assay\": [99.2, 94.1, 101.5]})\nprint(qc.shape())\n```\n\n```text\nTypeError: 'tuple' object is not callable\n```\n\n**Forgetting the brackets on describe()**\n\n`describe` is a method, so it has to be called first: `qc.describe()` builds the summary table, and only then can you take a column from it: `qc.describe()[\"assay\"]`.\n\n```python\nimport pandas as pd\n\nqc = pd.DataFrame({\"assay\": [99.2, 94.1, 101.5]})\nprint(qc.describe[\"assay\"])\n```\n\n```text\nTypeError: 'method' object is not subscriptable\n```",
+      "check": {
+        "type": "mcq",
+        "q": "What happens when you run this?",
+        "options": [
+          "It prints the assay summary",
+          "TypeError: 'method' object is not subscriptable",
+          "It prints 98.27",
+          "KeyError: 'assay'"
+        ],
+        "answer": 1,
+        "why": "describe is a method, so it has to be called first: qc.describe() builds the summary, then [\"assay\"] takes a column from it.",
+        "snippet": "import pandas as pd\n\nqc = pd.DataFrame(\n    {\"assay\": [99.2, 94.1, 101.5]}\n)\nprint(qc.describe[\"assay\"])"
+      }
+    },
+    {
+      "id": "p1",
+      "title": "Top and bottom",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "The QC file is read for you into `qc`. Print its **first 2 rows**, then its **last row**. The output must be exactly:",
+        "starterCode": "import pandas as pd\n\n# The QC lab's results for eight batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,102.2,91,\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\n# Print the first 2 rows\n\n# Print the last row\n",
+        "expectedOutput": "  batch         drug  assay  dissolution  hardness\n0  B101  Paracetamol   99.2         92.0       6.1\n1  B102  Paracetamol   94.1         88.0       5.8\n  batch         drug  assay  dissolution  hardness\n7  B108  Amoxicillin  102.2         91.0       NaN",
+        "hints": [
+          "head and tail take the number of rows you want.",
+          "print(qc.head(2)) and print(qc.tail(1))"
+        ],
+        "mustContain": [
+          "head(",
+          "tail("
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Size and types",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Print the table's **shape**, then the **type of every column**. The output must be exactly:",
+        "starterCode": "import pandas as pd\n\n# The QC lab's results for eight batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,102.2,91,\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\n# Print the shape\n\n# Print the type of every column\n",
+        "expectedOutput": "(8, 5)\nbatch           object\ndrug            object\nassay          float64\ndissolution    float64\nhardness       float64\ndtype: object",
+        "hints": [
+          "shape and dtypes are values, not methods: no brackets after them.",
+          "print(qc.shape) and print(qc.dtypes)"
+        ],
+        "mustContain": [
+          ".shape",
+          ".dtypes"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Summarise the assay",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Print the **describe()** summary of the **assay** column only, rounded to **2** decimals. The output must be exactly:",
+        "starterCode": "import pandas as pd\n\n# The QC lab's results for eight batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,102.2,91,\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\n# Summarise the assay column\n",
+        "expectedOutput": "count      8.00\nmean      99.71\nstd        2.99\nmin       94.10\n25%       98.50\n50%       99.75\n75%      101.68\nmax      103.80\nName: assay, dtype: float64",
+        "hints": [
+          "Take the column first, qc[\"assay\"], then call describe() on it.",
+          "print(qc[\"assay\"].describe().round(2))"
+        ],
+        "mustContain": [
+          "describe()"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "title": "How many drugs, and what is missing",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Print how many **different drugs** the file has, then the number of **missing values in each column**. The output must be exactly:",
+        "starterCode": "import pandas as pd\n\n# The QC lab's results for eight batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,102.2,91,\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\n# Print the number of different drugs\n\n# Print the missing values in each column\n",
+        "expectedOutput": "3\nbatch          0\ndrug           0\nassay          0\ndissolution    1\nhardness       1\ndtype: int64",
+        "hints": [
+          "nunique() counts the different values in a column.",
+          "print(qc[\"drug\"].nunique()) and print(qc.isna().sum())"
+        ],
+        "mustContain": [
+          "nunique()",
+          "isna()"
+        ]
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "Which method tells you how many batches there are of each drug?",
+        "options": [
+          "qc[\"drug\"].describe()",
+          "qc[\"drug\"].value_counts()",
+          "qc[\"drug\"].shape",
+          "qc.info()"
+        ],
+        "answer": 1,
+        "why": "value_counts() lists each different value with how often it appears."
+      }
+    }
   ]
 }
