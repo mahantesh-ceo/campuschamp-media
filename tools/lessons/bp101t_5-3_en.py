@@ -56,7 +56,7 @@ ax1.set_title("Day by day")
 ax1.set_xlabel("Day")
 ax1.set_ylabel("Glucose (mg/dL)")
 
-ax2.boxplot([fasting[:7], fasting[7:]], labels=["Week 1", "Week 2"])
+ax2.boxplot([fasting[:7], fasting[7:]], tick_labels=["Week 1", "Week 2"])
 ax2.set_title("Week by week")
 ax2.set_ylabel("Glucose (mg/dL)")
 

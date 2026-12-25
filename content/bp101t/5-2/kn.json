@@ -28,7 +28,7 @@
     },
     {
       "heading": "Groups ಹೋಲಿಸುವುದು: plt.boxplot()",
-      "md": "**Box plot** values ನ ಇಡೀ group ಅನ್ನು ಒಂದು ಸಣ್ಣ ಚಿತ್ರದಲ್ಲಿ ಸಂಕ್ಷೇಪಿಸುತ್ತೆ, ಹಾಗಾಗಿ ಹಲವು groups ಪಕ್ಕ ಪಕ್ಕ ಹಿಡಿಸುತ್ತವೆ.\n\n```python\nimport matplotlib.pyplot as plt\nimport statistics\n\n# Dissolution (%) at 30 minutes: 10 tablets from each production line\nline_a = [88, 91, 85, 90, 87, 92, 89, 86, 90, 88]\nline_b = [84, 79, 88, 82, 85, 80, 83, 86, 81, 70]\n\nplt.boxplot([line_a, line_b], labels=[\"Line A\", \"Line B\"])\nplt.ylabel(\"Dissolved at 30 min (%)\")\nplt.show()\n\nprint(\"Median A:\", statistics.median(line_a))\nprint(\"Median B:\", statistics.median(line_b))\n```\n```\nMedian A: 88.5\nMedian B: 82.5\n```\n![ಪಕ್ಕ ಪಕ್ಕ ಎರಡು box plots: Line A ನ box ಎತ್ತರದಲ್ಲಿ ಮತ್ತು ಕಿರಿದಾಗಿ; Line B ಗೆ 70 ರಲ್ಲಿ ಒಂಟಿ point](media/bp101t/5-2/charts/s3.png)\n\n`plt.boxplot()` ಒಂದು **lists ನ list** ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ, ಪ್ರತಿ group ಗೆ ಒಂದು box, ಮತ್ತು `labels=` ಅವಕ್ಕೆ ಹೆಸರು ಕೊಡುತ್ತೆ. ಪ್ರತಿ box ಅನ್ನು ಮಧ್ಯದಿಂದ ಹೊರಕ್ಕೆ ಓದಿ:\n\n- **Box ಒಳಗಿನ orange line** **median**, ಮಧ್ಯದ value. Python ನ built-in `statistics` module ಅದೇ number ಕೊಡುತ್ತೆ: `statistics.median()`.\n- **Box** ಮೊದಲ **quartile** (Q1) ಇಂದ ಮೂರನೆಯದು (Q3) ವರೆಗೆ, ಹಾಗಾಗಿ ಅದರಲ್ಲಿ ಮಧ್ಯದ ಅರ್ಧ values. ಎತ್ತರದ box ಎಂದರೆ ಹೆಚ್ಚು ಹರಡುವಿಕೆ.\n- **Whiskers** outliers ಅಲ್ಲದ ಅತ್ಯಂತ ಸಣ್ಣ ಮತ್ತು ದೊಡ್ಡ values ವರೆಗೆ ಚಾಚುತ್ತವೆ.\n- ಒಂಟಿ **circle** ಒಂದು **outlier**.\n\nLine A ನ median, 88.5%, line B ನ 82.5% ಗಿಂತ ಹೆಚ್ಚು, ಮತ್ತು ಅದರ box ಕಿರಿದು: line A ಹೆಚ್ಚು consistent tablets ಮಾಡುತ್ತೆ. Line B ಯ ಒಂದು tablet ಉಳಿದವುಗಳಿಗಿಂತ ತುಂಬಾ ಕೆಳಗೆ, 70 ರಲ್ಲಿ.",
+      "md": "**Box plot** values ನ ಇಡೀ group ಅನ್ನು ಒಂದು ಸಣ್ಣ ಚಿತ್ರದಲ್ಲಿ ಸಂಕ್ಷೇಪಿಸುತ್ತೆ, ಹಾಗಾಗಿ ಹಲವು groups ಪಕ್ಕ ಪಕ್ಕ ಹಿಡಿಸುತ್ತವೆ.\n\n```python\nimport matplotlib.pyplot as plt\nimport statistics\n\n# Dissolution (%) at 30 minutes: 10 tablets from each production line\nline_a = [88, 91, 85, 90, 87, 92, 89, 86, 90, 88]\nline_b = [84, 79, 88, 82, 85, 80, 83, 86, 81, 70]\n\nplt.boxplot([line_a, line_b], tick_labels=[\"Line A\", \"Line B\"])\nplt.ylabel(\"Dissolved at 30 min (%)\")\nplt.show()\n\nprint(\"Median A:\", statistics.median(line_a))\nprint(\"Median B:\", statistics.median(line_b))\n```\n```\nMedian A: 88.5\nMedian B: 82.5\n```\n![ಪಕ್ಕ ಪಕ್ಕ ಎರಡು box plots: Line A ನ box ಎತ್ತರದಲ್ಲಿ ಮತ್ತು ಕಿರಿದಾಗಿ; Line B ಗೆ 70 ರಲ್ಲಿ ಒಂಟಿ point](media/bp101t/5-2/charts/s3.png)\n\n`plt.boxplot()` ಒಂದು **lists ನ list** ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ, ಪ್ರತಿ group ಗೆ ಒಂದು box, ಮತ್ತು `tick_labels=` ಅವಕ್ಕೆ ಹೆಸರು ಕೊಡುತ್ತೆ. ಪ್ರತಿ box ಅನ್ನು ಮಧ್ಯದಿಂದ ಹೊರಕ್ಕೆ ಓದಿ:\n\n- **Box ಒಳಗಿನ orange line** **median**, ಮಧ್ಯದ value. Python ನ built-in `statistics` module ಅದೇ number ಕೊಡುತ್ತೆ: `statistics.median()`.\n- **Box** ಮೊದಲ **quartile** (Q1) ಇಂದ ಮೂರನೆಯದು (Q3) ವರೆಗೆ, ಹಾಗಾಗಿ ಅದರಲ್ಲಿ ಮಧ್ಯದ ಅರ್ಧ values. ಎತ್ತರದ box ಎಂದರೆ ಹೆಚ್ಚು ಹರಡುವಿಕೆ.\n- **Whiskers** outliers ಅಲ್ಲದ ಅತ್ಯಂತ ಸಣ್ಣ ಮತ್ತು ದೊಡ್ಡ values ವರೆಗೆ ಚಾಚುತ್ತವೆ.\n- ಒಂಟಿ **circle** ಒಂದು **outlier**.\n\nLine A ನ median, 88.5%, line B ನ 82.5% ಗಿಂತ ಹೆಚ್ಚು, ಮತ್ತು ಅದರ box ಕಿರಿದು: line A ಹೆಚ್ಚು consistent tablets ಮಾಡುತ್ತೆ. Line B ಯ ಒಂದು tablet ಉಳಿದವುಗಳಿಗಿಂತ ತುಂಬಾ ಕೆಳಗೆ, 70 ರಲ್ಲಿ.",
       "callout": {
         "title": "Median ಮತ್ತು quartiles",
         "md": "Values sort ಮಾಡಿ. **Median** ಮಧ್ಯದ್ದು (ಅರ್ಧ values ಅದರ ಕೆಳಗೆ). **Q1** ಕೆಳಗೆ ಕಾಲು ಭಾಗ values, **Q3** ಕೆಳಗೆ ಮುಕ್ಕಾಲು. **Interquartile range**, IQR = Q3 − Q1, box ನ ಅಗಲ: ಮಧ್ಯದ ಅರ್ಧದ ಹರಡುವಿಕೆ."
@@ -44,7 +44,7 @@
     },
     {
       "heading": "ಯಾವ ಪ್ರಶ್ನೆಗೆ ಯಾವ chart",
-      "md": "ನೀವು ಕೇಳುತ್ತಿರುವ ಪ್ರಶ್ನೆಯಿಂದ chart ಆರಿಸಿ, ಯಾವುದು ಆಕರ್ಷಕವಾಗಿ ಕಾಣುತ್ತೆ ಎಂಬುದರಿಂದ ಅಲ್ಲ.\n\n| ಪ್ರಶ್ನೆ | Chart | Matplotlib |\n|---|---|---|\n| ಒಂದು value ಸಮಯದ ಜೊತೆ ಹೇಗೆ ಬದಲಾಗುತ್ತೆ? | Line plot | `plt.plot(x, y)` |\n| ಒಂದು measurement ನ values ಹೇಗೆ ಹರಡಿವೆ? | Histogram | `plt.hist(values, bins=...)` |\n| ಎರಡು measurements ಜೊತೆಯಾಗಿ ಬದಲಾಗುತ್ತವೆಯೇ? | Scatter plot | `plt.scatter(x, y)` |\n| Groups ಹೇಗೆ ಹೋಲುತ್ತವೆ, outliers ಇವೆಯೇ? | Box plot | `plt.boxplot([a, b], labels=[...])` |\n\nChart ತಾನು ಮಾಡಿದ ಪ್ರಶ್ನೆಗೆ ಮಾತ್ರ ಉತ್ತರಿಸಬಲ್ಲದು. 20 tablet weights ನ line plot ಇಲ್ಲದ ಕ್ರಮವನ್ನು ಸೃಷ್ಟಿಸುತ್ತೆ. Stability study ಯ histogram ಸಮಯವನ್ನು ಮರೆಮಾಡುತ್ತೆ. ಮೂರು groups ನ scatter plot ಅವುಗಳ ಹರಡುವಿಕೆಯನ್ನು box plots ಅಷ್ಟು ಸ್ಪಷ್ಟವಾಗಿ ತೋರಿಸಲಾರದು.\n\nChamp Lab ನಲ್ಲಿ ಪ್ರತಿ run ಒಂದು chart ತೋರಿಸುತ್ತೆ: ಕೊನೆಯದಾಗಿ ಬರೆದದ್ದು. ಪ್ರತಿ chart ಅನ್ನು ತನ್ನದೇ program ನಲ್ಲಿ ಇಡಿ, ಅಥವಾ ಒಂದೊಂದಾಗಿ run ಮಾಡಿ. (ಒಂದು figure ನಲ್ಲಿ ಹಲವು charts ಇಡುವುದನ್ನು lesson 5.3 ತೋರಿಸುತ್ತೆ.)",
+      "md": "ನೀವು ಕೇಳುತ್ತಿರುವ ಪ್ರಶ್ನೆಯಿಂದ chart ಆರಿಸಿ, ಯಾವುದು ಆಕರ್ಷಕವಾಗಿ ಕಾಣುತ್ತೆ ಎಂಬುದರಿಂದ ಅಲ್ಲ.\n\n| ಪ್ರಶ್ನೆ | Chart | Matplotlib |\n|---|---|---|\n| ಒಂದು value ಸಮಯದ ಜೊತೆ ಹೇಗೆ ಬದಲಾಗುತ್ತೆ? | Line plot | `plt.plot(x, y)` |\n| ಒಂದು measurement ನ values ಹೇಗೆ ಹರಡಿವೆ? | Histogram | `plt.hist(values, bins=...)` |\n| ಎರಡು measurements ಜೊತೆಯಾಗಿ ಬದಲಾಗುತ್ತವೆಯೇ? | Scatter plot | `plt.scatter(x, y)` |\n| Groups ಹೇಗೆ ಹೋಲುತ್ತವೆ, outliers ಇವೆಯೇ? | Box plot | `plt.boxplot([a, b], tick_labels=[...])` |\n\nChart ತಾನು ಮಾಡಿದ ಪ್ರಶ್ನೆಗೆ ಮಾತ್ರ ಉತ್ತರಿಸಬಲ್ಲದು. 20 tablet weights ನ line plot ಇಲ್ಲದ ಕ್ರಮವನ್ನು ಸೃಷ್ಟಿಸುತ್ತೆ. Stability study ಯ histogram ಸಮಯವನ್ನು ಮರೆಮಾಡುತ್ತೆ. ಮೂರು groups ನ scatter plot ಅವುಗಳ ಹರಡುವಿಕೆಯನ್ನು box plots ಅಷ್ಟು ಸ್ಪಷ್ಟವಾಗಿ ತೋರಿಸಲಾರದು.\n\nChamp Lab ನಲ್ಲಿ ಪ್ರತಿ run ಒಂದು chart ತೋರಿಸುತ್ತೆ: ಕೊನೆಯದಾಗಿ ಬರೆದದ್ದು. ಪ್ರತಿ chart ಅನ್ನು ತನ್ನದೇ program ನಲ್ಲಿ ಇಡಿ, ಅಥವಾ ಒಂದೊಂದಾಗಿ run ಮಾಡಿ. (ಒಂದು figure ನಲ್ಲಿ ಹಲವು charts ಇಡುವುದನ್ನು lesson 5.3 ತೋರಿಸುತ್ತೆ.)",
       "callout": {
         "title": "ಮೊದಲು ಪ್ರಶ್ನೆ ಕೇಳಿ",
         "md": "`plt.` ಬರೆಯುವ ಮೊದಲು ಪ್ರಶ್ನೆಯನ್ನು ಪದಗಳಲ್ಲಿ ಹೇಳಿ: *weights ಹೇಗೆ ಹರಡಿವೆ?* — histogram. *Hardness disintegration ಮೇಲೆ ಪರಿಣಾಮ ಬೀರುತ್ತದೆಯೇ?* — scatter. *Line B, line A ಗಿಂತ ಕೆಟ್ಟದೇ?* — ಪಕ್ಕ ಪಕ್ಕ box plots."
@@ -121,7 +121,7 @@
       },
       {
         "title": "Labels ಗಿಂತ ಹೆಚ್ಚು boxes",
-        "md": "ಎರಡು groups, ಹಾಗಾಗಿ ಎರಡು boxes, ಆದರೆ label ಒಂದೇ. `labels=` ಗೆ ಪ್ರತಿ group ಗೆ ನಿಖರವಾಗಿ ಒಂದು ಹೆಸರು ಬೇಕು, ಅದೇ ಕ್ರಮದಲ್ಲಿ: `labels=[\"Line A\", \"Line B\"]`."
+        "md": "ಎರಡು groups, ಹಾಗಾಗಿ ಎರಡು boxes, ಆದರೆ label ಒಂದೇ. `tick_labels=` ಗೆ ಪ್ರತಿ group ಗೆ ನಿಖರವಾಗಿ ಒಂದು ಹೆಸರು ಬೇಕು, ಅದೇ ಕ್ರಮದಲ್ಲಿ: `tick_labels=[\"Line A\", \"Line B\"]`."
       }
     ]
   },
@@ -134,7 +134,7 @@
     {
       "mistake": "boxplot ಗೆ ಎರಡು ಬೇರೆ lists ಕೊಡುವುದು: `plt.boxplot(line_a, line_b)`",
       "see": "Error ಇಲ್ಲ, ಆದರೆ ಒಂದೇ box, line_a ದು, notch ಕತ್ತರಿಸಿದ್ದು: ಎರಡನೇ list ಅನ್ನು group ಅಲ್ಲ, setting (notch=) ಎಂದು ತೆಗೆದುಕೊಳ್ಳಲಾಯಿತು",
-      "fix": "Groups ಅನ್ನು ಒಂದು list ನಲ್ಲಿ ಇಡಿ: `plt.boxplot([line_a, line_b], labels=[\"A\", \"B\"])`."
+      "fix": "Groups ಅನ್ನು ಒಂದು list ನಲ್ಲಿ ಇಡಿ: `plt.boxplot([line_a, line_b], tick_labels=[\"A\", \"B\"])`."
     },
     {
       "mistake": "Box ನ line ಅನ್ನು mean ಎಂದು ಓದುವುದು",
@@ -170,7 +170,7 @@
       "title": "ಮೂರು API suppliers ಹೋಲಿಕೆ",
       "md": "ಮೂರು suppliers ನ **box plots** ಅನ್ನು ಪಕ್ಕ ಪಕ್ಕ ಬರೆಯಿರಿ, labels `S1`, `S2` ಮತ್ತು `S3`. ನಂತರ ಪ್ರತಿಯೊಂದರ **median** print ಮಾಡಿ. Output ನಿಖರವಾಗಿ ಹೀಗಿರಬೇಕು:",
       "hints": [
-        "plt.boxplot([s1, s2, s3], labels=[\"S1\", \"S2\", \"S3\"])",
+        "plt.boxplot([s1, s2, s3], tick_labels=[\"S1\", \"S2\", \"S3\"])",
         "statistics.median(s1), s2 ಮತ್ತು s3 ಗೂ ಹಾಗೆಯೇ."
       ],
       "solutionNote": "Medians ಬಹುತೇಕ ಒಂದೇ, ಆದರೆ boxes ಅಲ್ಲ: S2 ನ box ಹಲವು ಪಟ್ಟು ಎತ್ತರ. ಅದರ tablets 95.9 ಇಂದ 103.1% ವರೆಗೆ ತೂಗಾಡುತ್ತವೆ. ಎಲ್ಲವೂ 95–105% ಒಳಗೆ, ಆದರೆ ಪ್ರಶ್ನಿಸಬೇಕಾದ supplier S2. ಕೇವಲ medians ಇದನ್ನು ಮರೆಮಾಡುತ್ತಿದ್ದವು."
@@ -208,7 +208,7 @@
     },
     {
       "q": "ಯಾವುದು ಎರಡು box plots ಅನ್ನು ಪಕ್ಕ ಪಕ್ಕ ಬರೆಯುತ್ತೆ?",
-      "why": "boxplot groups ಇರುವ ಒಂದು list ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ; labels ಪ್ರತಿ box ಗೆ ಹೆಸರು ಕೊಡುತ್ತೆ."
+      "why": "boxplot groups ಇರುವ ಒಂದು list ತೆಗೆದುಕೊಳ್ಳುತ್ತೆ; tick_labels ಪ್ರತಿ box ಗೆ ಹೆಸರು ಕೊಡುತ್ತೆ."
     }
   ],
   "exam": {
@@ -249,7 +249,7 @@
         "label": "Box plot",
         "children": [
           {
-            "label": "plt.boxplot([a, b], labels)"
+            "label": "plt.boxplot([a, b], tick_labels)"
           },
           {
             "label": "Box ನಲ್ಲಿ median"
@@ -292,7 +292,7 @@
   "summary": [
     "**Histogram**, `plt.hist(values, bins=...)`, ಒಂದು measurement ಹೇಗೆ ಹರಡಿದೆ ಎಂದು ತೋರಿಸುತ್ತೆ: ಪ್ರತಿ bar ತನ್ನ bin ನ values ಎಣಿಸುತ್ತೆ.",
     "**Scatter plot**, `plt.scatter(x, y)`, ಎರಡು measurements ಜೊತೆಯಾಗಿ ಬದಲಾಗುತ್ತವೆಯೇ ಎಂದು ತೋರಿಸುತ್ತೆ; `.corr()` correlation ಕೊಡುತ್ತೆ, −1 ಇಂದ +1. Correlation ಎಂದರೆ cause ಅಲ್ಲ.",
-    "**Box plot**, `plt.boxplot([a, b], labels=[...])`, groups ಹೋಲಿಸುತ್ತೆ: box ನಲ್ಲಿ median, Q1 ಇಂದ Q3 ವರೆಗೆ box, ಸಾಮಾನ್ಯ extreme values ವರೆಗೆ whiskers.",
+    "**Box plot**, `plt.boxplot([a, b], tick_labels=[...])`, groups ಹೋಲಿಸುತ್ತೆ: box ನಲ್ಲಿ median, Q1 ಇಂದ Q3 ವರೆಗೆ box, ಸಾಮಾನ್ಯ extreme values ವರೆಗೆ whiskers.",
     "Box ಇಂದ 1.5 × IQR ಗಿಂತ ಹೆಚ್ಚು ದೂರದ points **outliers** ಆಗಿ ಬರೆಯಲ್ಪಡುತ್ತವೆ. Outlier ತನಿಖೆ ಮಾಡಲಾಗುತ್ತೆ, ಎಂದೂ delete ಅಥವಾ ಮರು-test ಮಾಡಿ ತೆಗೆಯುವುದಿಲ್ಲ.",
     "ಪ್ರಶ್ನೆಯಿಂದ chart ಆರಿಸಿ: ಸಮಯದ ಜೊತೆ ಬದಲಾವಣೆ → line, ಹರಡುವಿಕೆ → histogram, ಸಂಬಂಧ → scatter, groups → box plot."
   ],

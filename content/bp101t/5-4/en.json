@@ -52,7 +52,7 @@
     },
     {
       "heading": "AUC: the area under the curve",
-      "md": "The **AUC** (area under the curve) measures the total amount of drug the body was exposed to over time. Its unit is concentration × time: µg·h/mL.\n\nThe usual way to work it out from samples is the **trapezoidal rule**. Join each pair of neighbouring samples with a straight line, and the strip under it is a trapezium: its area is *width × (left height + right height) / 2*. Add up all the strips.\n\n```python\nimport matplotlib.pyplot as plt\nimport numpy as np\n\n# Volunteer V-03: plasma concentration after one 500 mg tablet (illustrative data)\ntimes = [0, 0.5, 1, 1.5, 2, 3, 4, 6, 8, 12, 24]\nconc = [0.0, 4.9, 6.8, 7.2, 7.1, 6.7, 6.0, 4.2, 3.0, 1.5, 0.2]\n\nauc = 0\nfor i in range(len(times) - 1):\n    width = times[i + 1] - times[i]\n    auc = auc + width * (conc[i] + conc[i + 1]) / 2\n\nplt.plot(times, conc, marker=\"o\")\nplt.fill_between(times, conc, alpha=0.3)\nplt.xlabel(\"Time after dose (h)\")\nplt.ylabel(\"Plasma concentration (µg/mL)\")\nplt.show()\n\nprint(\"AUC (0-24 h):\", round(auc, 1), \"µg·h/mL\")\nprint(\"np.trapz:\", round(np.trapz(conc, times), 1))\n```\n```\nAUC (0-24 h): 61.1 µg·h/mL\nnp.trapz: 61.1\n```\n![The curve with the area under it shaded blue from 0 to 24 hours](media/bp101t/5-4/charts/s4.png)\n\n- `range(len(times) - 1)` gives 0 to 9: ten strips between eleven samples.\n- `width` is the time between two samples. It changes, 0.5 h at the start and 12 h at the end, so each strip uses its own width.\n- `plt.fill_between(times, conc, alpha=0.3)` shades the area between the curve and 0: the AUC you can see.\n- `np.trapz(conc, times)` from NumPy does the same sum in one line, and agrees: 61.1.",
+      "md": "The **AUC** (area under the curve) measures the total amount of drug the body was exposed to over time. Its unit is concentration × time: µg·h/mL.\n\nThe usual way to work it out from samples is the **trapezoidal rule**. Join each pair of neighbouring samples with a straight line, and the strip under it is a trapezium: its area is *width × (left height + right height) / 2*. Add up all the strips.\n\n```python\nimport matplotlib.pyplot as plt\nimport numpy as np\n\n# Volunteer V-03: plasma concentration after one 500 mg tablet (illustrative data)\ntimes = [0, 0.5, 1, 1.5, 2, 3, 4, 6, 8, 12, 24]\nconc = [0.0, 4.9, 6.8, 7.2, 7.1, 6.7, 6.0, 4.2, 3.0, 1.5, 0.2]\n\nauc = 0\nfor i in range(len(times) - 1):\n    width = times[i + 1] - times[i]\n    auc = auc + width * (conc[i] + conc[i + 1]) / 2\n\nplt.plot(times, conc, marker=\"o\")\nplt.fill_between(times, conc, alpha=0.3)\nplt.xlabel(\"Time after dose (h)\")\nplt.ylabel(\"Plasma concentration (µg/mL)\")\nplt.show()\n\nprint(\"AUC (0-24 h):\", round(auc, 1), \"µg·h/mL\")\nprint(\"np.trapezoid:\", round(np.trapezoid(conc, times), 1))\n```\n```\nAUC (0-24 h): 61.1 µg·h/mL\nnp.trapezoid: 61.1\n```\n![The curve with the area under it shaded blue from 0 to 24 hours](media/bp101t/5-4/charts/s4.png)\n\n- `range(len(times) - 1)` gives 0 to 9: ten strips between eleven samples.\n- `width` is the time between two samples. It changes, 0.5 h at the start and 12 h at the end, so each strip uses its own width.\n- `plt.fill_between(times, conc, alpha=0.3)` shades the area between the curve and 0: the AUC you can see.\n- `np.trapezoid(conc, times)` from NumPy does the same sum in one line, and agrees: 61.1.",
       "callout": {
         "type": "warning",
         "title": "Generics are approved on these numbers",
@@ -416,7 +416,7 @@
       {
         "q": "What is AUC? State the trapezoidal rule.",
         "marks": 2,
-        "md": "**AUC** (area under the concentration–time curve) measures the total exposure of the body to a drug, in units like µg·h/mL. **Trapezoidal rule**: the area of each strip between two samples is *(t₂ − t₁) × (C₁ + C₂) / 2*; the AUC is the sum of all strips. In Python, `np.trapz(conc, times)`."
+        "md": "**AUC** (area under the concentration–time curve) measures the total exposure of the body to a drug, in units like µg·h/mL. **Trapezoidal rule**: the area of each strip between two samples is *(t₂ − t₁) × (C₁ + C₂) / 2*; the AUC is the sum of all strips. In Python, `np.trapezoid(conc, times)`."
       },
       {
         "q": "How is the half-life found from a semi-log plot?",
@@ -428,7 +428,7 @@
       {
         "q": "Explain a plasma concentration–time curve after an oral dose. Mark Cmax, Tmax, MEC, MTC, the therapeutic window and AUC, and describe how each is shown in Matplotlib.",
         "marks": 5,
-        "md": "After an oral dose the concentration **rises** while the drug is absorbed faster than it is removed, reaches a **peak**, then **falls** as it is eliminated.\n\n- **Cmax** — the highest concentration; **Tmax** — when it occurs. Found with `max()` and `list.index()`; marked with `plt.annotate()`.\n- **MEC** — minimum effective concentration; **MTC** — minimum toxic concentration. The band between them is the **therapeutic window**, shaded with `plt.axhspan(MEC, MTC, alpha=0.15)`; a single level with `plt.axhline()`.\n- **Duration of action** — the time the curve stays above MEC.\n- **AUC** — total exposure, by the trapezoidal rule or `np.trapz()`, shaded with `plt.fill_between(times, conc)`.\n- **Half-life** — from the slope of the falling part on a log axis, `plt.yscale(\"log\")`; t½ = 0.693 / k.\n\nThe chart needs a title, axis labels with units (h, µg/mL) and a legend."
+        "md": "After an oral dose the concentration **rises** while the drug is absorbed faster than it is removed, reaches a **peak**, then **falls** as it is eliminated.\n\n- **Cmax** — the highest concentration; **Tmax** — when it occurs. Found with `max()` and `list.index()`; marked with `plt.annotate()`.\n- **MEC** — minimum effective concentration; **MTC** — minimum toxic concentration. The band between them is the **therapeutic window**, shaded with `plt.axhspan(MEC, MTC, alpha=0.15)`; a single level with `plt.axhline()`.\n- **Duration of action** — the time the curve stays above MEC.\n- **AUC** — total exposure, by the trapezoidal rule or `np.trapezoid()`, shaded with `plt.fill_between(times, conc)`.\n- **Half-life** — from the slope of the falling part on a log axis, `plt.yscale(\"log\")`; t½ = 0.693 / k.\n\nThe chart needs a title, axis labels with units (h, µg/mL) and a legend."
       },
       {
         "q": "Write a Python program to compare the concentration–time curves of a test and a reference product, and print the Cmax and AUC ratios.",
@@ -489,7 +489,7 @@
             "label": "Trapezoidal rule"
           },
           {
-            "label": "np.trapz()"
+            "label": "np.trapezoid()"
           },
           {
             "label": "plt.fill_between()"
@@ -516,7 +516,7 @@
     "A **concentration–time curve** plots plasma concentration against time after a dose: it rises during absorption, peaks, then falls during elimination.",
     "**Cmax** is `max(conc)` and **Tmax** is `times[conc.index(cmax)]`; Cmax is the highest measured value, not a guess between samples.",
     "The **therapeutic window**, from MEC to MTC, is shaded with `plt.axhspan()`; the time the curve stays above MEC guides the dosing interval.",
-    "**AUC**, the total exposure, is worked out with the **trapezoidal rule** (or `np.trapz()`) and shaded with `plt.fill_between()`.",
+    "**AUC**, the total exposure, is worked out with the **trapezoidal rule** (or `np.trapezoid()`) and shaded with `plt.fill_between()`.",
     "On a **log scale** the falling part is a straight line; *k* comes from two points with `math.log()`, and **t½ = 0.693 / k**. Bioequivalence compares AUC and Cmax, and its data must be reported exactly as measured."
   ],
   "video": {

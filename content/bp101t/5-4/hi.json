@@ -36,7 +36,7 @@
     },
     {
       "heading": "AUC: curve के नीचे का क्षेत्रफल",
-      "md": "**AUC** (area under the curve) समय के साथ शरीर पर drug का कुल exposure मापता है। इसकी unit concentration × time है: µg·h/mL।\n\nSamples से इसे निकालने का आम तरीका **trapezoidal rule** है। पड़ोसी samples की हर जोड़ी को सीधी line से जोड़िए, तो उसके नीचे की strip एक trapezium है: उसका क्षेत्रफल *width × (बायीं ऊँचाई + दायीं ऊँचाई) / 2* है। सारी strips जोड़िए।\n\n```python\nimport matplotlib.pyplot as plt\nimport numpy as np\n\n# Volunteer V-03: plasma concentration after one 500 mg tablet (illustrative data)\ntimes = [0, 0.5, 1, 1.5, 2, 3, 4, 6, 8, 12, 24]\nconc = [0.0, 4.9, 6.8, 7.2, 7.1, 6.7, 6.0, 4.2, 3.0, 1.5, 0.2]\n\nauc = 0\nfor i in range(len(times) - 1):\n    width = times[i + 1] - times[i]\n    auc = auc + width * (conc[i] + conc[i + 1]) / 2\n\nplt.plot(times, conc, marker=\"o\")\nplt.fill_between(times, conc, alpha=0.3)\nplt.xlabel(\"Time after dose (h)\")\nplt.ylabel(\"Plasma concentration (µg/mL)\")\nplt.show()\n\nprint(\"AUC (0-24 h):\", round(auc, 1), \"µg·h/mL\")\nprint(\"np.trapz:\", round(np.trapz(conc, times), 1))\n```\n```\nAUC (0-24 h): 61.1 µg·h/mL\nnp.trapz: 61.1\n```\n![Curve, उसके नीचे 0 से 24 घंटे तक का क्षेत्र नीले रंग से shade](media/bp101t/5-4/charts/s4.png)\n\n- `range(len(times) - 1)` 0 से 9 देता है: ग्यारह samples के बीच दस strips।\n- `width` दो samples के बीच का समय है। यह बदलता है, शुरू में 0.5 h और अंत में 12 h, इसलिए हर strip अपनी width लेती है।\n- `plt.fill_between(times, conc, alpha=0.3)` curve और 0 के बीच का क्षेत्र shade करता है: दिखने वाला AUC।\n- NumPy का `np.trapz(conc, times)` एक line में वही जोड़ करता है, और सहमत है: 61.1।",
+      "md": "**AUC** (area under the curve) समय के साथ शरीर पर drug का कुल exposure मापता है। इसकी unit concentration × time है: µg·h/mL।\n\nSamples से इसे निकालने का आम तरीका **trapezoidal rule** है। पड़ोसी samples की हर जोड़ी को सीधी line से जोड़िए, तो उसके नीचे की strip एक trapezium है: उसका क्षेत्रफल *width × (बायीं ऊँचाई + दायीं ऊँचाई) / 2* है। सारी strips जोड़िए।\n\n```python\nimport matplotlib.pyplot as plt\nimport numpy as np\n\n# Volunteer V-03: plasma concentration after one 500 mg tablet (illustrative data)\ntimes = [0, 0.5, 1, 1.5, 2, 3, 4, 6, 8, 12, 24]\nconc = [0.0, 4.9, 6.8, 7.2, 7.1, 6.7, 6.0, 4.2, 3.0, 1.5, 0.2]\n\nauc = 0\nfor i in range(len(times) - 1):\n    width = times[i + 1] - times[i]\n    auc = auc + width * (conc[i] + conc[i + 1]) / 2\n\nplt.plot(times, conc, marker=\"o\")\nplt.fill_between(times, conc, alpha=0.3)\nplt.xlabel(\"Time after dose (h)\")\nplt.ylabel(\"Plasma concentration (µg/mL)\")\nplt.show()\n\nprint(\"AUC (0-24 h):\", round(auc, 1), \"µg·h/mL\")\nprint(\"np.trapezoid:\", round(np.trapezoid(conc, times), 1))\n```\n```\nAUC (0-24 h): 61.1 µg·h/mL\nnp.trapezoid: 61.1\n```\n![Curve, उसके नीचे 0 से 24 घंटे तक का क्षेत्र नीले रंग से shade](media/bp101t/5-4/charts/s4.png)\n\n- `range(len(times) - 1)` 0 से 9 देता है: ग्यारह samples के बीच दस strips।\n- `width` दो samples के बीच का समय है। यह बदलता है, शुरू में 0.5 h और अंत में 12 h, इसलिए हर strip अपनी width लेती है।\n- `plt.fill_between(times, conc, alpha=0.3)` curve और 0 के बीच का क्षेत्र shade करता है: दिखने वाला AUC।\n- NumPy का `np.trapezoid(conc, times)` एक line में वही जोड़ करता है, और सहमत है: 61.1।",
       "callout": {
         "title": "Generics इन्हीं numbers पर approve होते हैं",
         "md": "Generic को original brand के बराबर मुख्यतः **bioequivalence** study से approve किया जाता है: volunteers दोनों products लेते हैं, और उनके AUC और Cmax की तुलना होती है। ये numbers regulator के पास जाते हैं, इसलिए ठीक वही होने चाहिए जो मापा गया। अटपटे sample को हटाना, या products को मिलाने के लिए value बदलना, data fabrication है: इससे असुरक्षित दवा market में आ सकती है, और पता चलने पर regulators studies और products को reject करते हैं।"
@@ -276,7 +276,7 @@
             "label": "Trapezoidal rule"
           },
           {
-            "label": "np.trapz()"
+            "label": "np.trapezoid()"
           },
           {
             "label": "plt.fill_between()"
@@ -303,7 +303,7 @@
     "**Concentration–time curve** dose के बाद समय के सामने plasma concentration plot करता है: absorption में उठता है, peak पर पहुँचता है, फिर elimination में गिरता है।",
     "**Cmax** `max(conc)` है और **Tmax** `times[conc.index(cmax)]`; Cmax सबसे ऊँची मापी गई value है, samples के बीच का अनुमान नहीं।",
     "MEC से MTC तक की **therapeutic window** `plt.axhspan()` से shade होती है; curve MEC से ऊपर जितनी देर रहता है वह dosing interval तय करने में मदद करता है।",
-    "**AUC**, कुल exposure, **trapezoidal rule** (या `np.trapz()`) से निकलता है और `plt.fill_between()` से shade होता है।",
+    "**AUC**, कुल exposure, **trapezoidal rule** (या `np.trapezoid()`) से निकलता है और `plt.fill_between()` से shade होता है।",
     "**Log scale** पर गिरता हिस्सा सीधी line है; *k* दो points से `math.log()` से आता है, और **t½ = 0.693 / k**। Bioequivalence AUC और Cmax की तुलना करती है, और उसका data ठीक वैसा ही report होना चाहिए जैसा मापा गया।"
   ],
   "animations": [

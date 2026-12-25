@@ -61,7 +61,7 @@ import statistics
 # Dissolution (%) at 30 minutes: 10 tablets from each production line
 line_a = [88, 91, 85, 90, 87, 92, 89, 86, 90, 88]
 ''' + LINE_B + '''
-plt.boxplot([line_a, line_b], labels=["Line A", "Line B"])
+plt.boxplot([line_a, line_b], tick_labels=["Line A", "Line B"])
 plt.ylabel("Dissolved at 30 min (%)")
 plt.show()
 
@@ -102,7 +102,7 @@ TABLE = """| Question | Chart | Matplotlib |
 | How does a value change over time? | Line plot | `plt.plot(x, y)` |
 | How are the values of one measurement spread? | Histogram | `plt.hist(values, bins=...)` |
 | Do two measurements move together? | Scatter plot | `plt.scatter(x, y)` |
-| How do groups compare, and are there outliers? | Box plot | `plt.boxplot([a, b], labels=[...])` |"""
+| How do groups compare, and are there outliers? | Box plot | `plt.boxplot([a, b], tick_labels=[...])` |"""
 
 WALK = '''import matplotlib.pyplot as plt
 
@@ -172,7 +172,7 @@ s2 = [97.2, 101.8, 95.9, 103.1, 98.4, 102.5, 96.7, 100.6]
 s3 = [99.6, 99.9, 100.1, 99.4, 100.3, 99.8, 100.0, 99.7]
 '''
 T3_ASK = "# Box plots of the three suppliers side by side; then print each median"
-T3_SOL = (T3_SET + "\n" + T3_ASK + "\nplt.boxplot([s1, s2, s3], labels=[\"S1\", \"S2\", \"S3\"])\n"
+T3_SOL = (T3_SET + "\n" + T3_ASK + "\nplt.boxplot([s1, s2, s3], tick_labels=[\"S1\", \"S2\", \"S3\"])\n"
           "plt.ylabel(\"Assay (%)\")\nplt.show()\n\nprint(\"S1:\", statistics.median(s1))\n"
           "print(\"S2:\", statistics.median(s2))\nprint(\"S3:\", statistics.median(s3))\n")
 T3_OUT = "S1: 99.65\nS2: 99.5\nS3: 99.85"
@@ -231,7 +231,7 @@ L = {
         },
         {
             "heading": "Comparing groups: plt.boxplot()",
-            "md": "A **box plot** sums up a whole group of values in one small picture, so several groups fit side by side.\n\n" + C_BOX + "\n" + O_BOX + "\n" + I_BOX + "\n\n`plt.boxplot()` takes a **list of lists**, one box per group, and `labels=` names them. Read each box from the middle out:\n\n- The **orange line inside the box** is the **median**, the middle value. Python's built-in `statistics` module gives the same number: `statistics.median()`.\n- The **box** runs from the first **quartile** (Q1) to the third (Q3), so it holds the middle half of the values. A tall box means a wide spread.\n- The **whiskers** reach out to the lowest and highest values that are not outliers.\n- A lone **circle** is an **outlier**.\n\nLine A's median, 88.5%, is higher than line B's, 82.5%, and its box is narrower: line A makes more consistent tablets. Line B also has one tablet far below the rest, at 70.",
+            "md": "A **box plot** sums up a whole group of values in one small picture, so several groups fit side by side.\n\n" + C_BOX + "\n" + O_BOX + "\n" + I_BOX + "\n\n`plt.boxplot()` takes a **list of lists**, one box per group, and `tick_labels=` names them. Read each box from the middle out:\n\n- The **orange line inside the box** is the **median**, the middle value. Python's built-in `statistics` module gives the same number: `statistics.median()`.\n- The **box** runs from the first **quartile** (Q1) to the third (Q3), so it holds the middle half of the values. A tall box means a wide spread.\n- The **whiskers** reach out to the lowest and highest values that are not outliers.\n- A lone **circle** is an **outlier**.\n\nLine A's median, 88.5%, is higher than line B's, 82.5%, and its box is narrower: line A makes more consistent tablets. Line B also has one tablet far below the rest, at 70.",
             "callout": {
                 "type": "definition",
                 "title": "Median and quartiles",
@@ -282,7 +282,7 @@ L = {
             {"term": "edgecolor=\"black\"", "meaning": "An outline round each bar."},
             {"term": "plt.axvline(x)", "meaning": "A vertical line across the chart at x: a limit."},
             {"term": "plt.scatter(x, y)", "meaning": "One unjoined dot per item: do two measurements move together?"},
-            {"term": "plt.boxplot([a, b], labels=[...])", "meaning": "One box per group: median, quartiles, whiskers and outliers."},
+            {"term": "plt.boxplot([a, b], tick_labels=[...])", "meaning": "One box per group: median, quartiles, whiskers and outliers."},
         ],
     },
     "errors": {
@@ -297,10 +297,10 @@ L = {
             },
             {
                 "title": "More boxes than labels",
-                "code": "import matplotlib.pyplot as plt\n\nline_a = [88, 91, 85, 90]\nline_b = [84, 79, 88, 82]\nplt.boxplot([line_a, line_b], labels=[\"Line A\"])\nplt.show()",
+                "code": "import matplotlib.pyplot as plt\n\nline_a = [88, 91, 85, 90]\nline_b = [84, 79, 88, 82]\nplt.boxplot([line_a, line_b], tick_labels=[\"Line A\"])\nplt.show()",
                 "output": "ValueError: Dimensions of labels and X must be compatible",
                 "errorLine": 5,
-                "md": "Two groups, so two boxes, but only one label. `labels=` needs exactly one name per group, in the same order: `labels=[\"Line A\", \"Line B\"]`.",
+                "md": "Two groups, so two boxes, but only one label. `tick_labels=` needs exactly one name per group, in the same order: `tick_labels=[\"Line A\", \"Line B\"]`.",
             },
         ],
     },
@@ -313,7 +313,7 @@ L = {
         {
             "mistake": "Passing two separate lists to boxplot: `plt.boxplot(line_a, line_b)`",
             "see": "No error, but only one box, for line_a, with a notch cut in it: the second list was taken as a setting (notch=), not as a group",
-            "fix": "Put the groups in one list: `plt.boxplot([line_a, line_b], labels=[\"A\", \"B\"])`.",
+            "fix": "Put the groups in one list: `plt.boxplot([line_a, line_b], tick_labels=[\"A\", \"B\"])`.",
         },
         {
             "mistake": "Reading the line in the box as the mean",
@@ -362,7 +362,7 @@ L = {
             "expectedOutput": T3_OUT,
             "starterCode": T3_SET + "\n" + T3_ASK + "\n",
             "hints": [
-                "plt.boxplot([s1, s2, s3], labels=[\"S1\", \"S2\", \"S3\"])",
+                "plt.boxplot([s1, s2, s3], tick_labels=[\"S1\", \"S2\", \"S3\"])",
                 "statistics.median(s1), and the same for s2 and s3.",
             ],
             "solution": T3_SOL,
@@ -417,9 +417,9 @@ L = {
         },
         {
             "q": "Which draws two box plots side by side?",
-            "options": ["plt.boxplot(a, b)", "plt.boxplot([a, b], labels=[\"A\", \"B\"])", "plt.box([a, b])", "plt.hist([a, b])"],
+            "options": ["plt.boxplot(a, b)", "plt.boxplot([a, b], tick_labels=[\"A\", \"B\"])", "plt.box([a, b])", "plt.hist([a, b])"],
             "answer": 1,
-            "why": "boxplot takes one list holding the groups; labels names each box.",
+            "why": "boxplot takes one list holding the groups; tick_labels names each box.",
             "code": True,
         },
     ],
@@ -446,7 +446,7 @@ L = {
             {
                 "q": "Explain histogram, scatter plot and box plot with suitable pharmaceutical examples and Matplotlib code.",
                 "marks": 5,
-                "md": "1. **Histogram** — the distribution of one variable. Example: weights of 20 tablets in the weight variation test. `plt.hist(weights, bins=6, edgecolor=\"black\")`. A narrow hill around the average shows a well-controlled process.\n2. **Scatter plot** — the relationship between two variables measured on the same items. Example: hardness and disintegration time of 12 batches. `plt.scatter(hardness, dt)`; the correlation `df[\"hardness\"].corr(df[\"dt\"])` measures its strength (−1 to +1). Correlation does not prove cause.\n3. **Box plot** — compares groups. Example: dissolution of tablets from two production lines. `plt.boxplot([line_a, line_b], labels=[\"Line A\", \"Line B\"])`. The box spans Q1 to Q3 with the median inside; whiskers reach the extreme non-outlier values; points beyond Q1 − 1.5 × IQR or Q3 + 1.5 × IQR are outliers.\n\n**Choosing**: line plot for change over time, histogram for spread, scatter for relationships, box plot for comparing groups.",
+                "md": "1. **Histogram** — the distribution of one variable. Example: weights of 20 tablets in the weight variation test. `plt.hist(weights, bins=6, edgecolor=\"black\")`. A narrow hill around the average shows a well-controlled process.\n2. **Scatter plot** — the relationship between two variables measured on the same items. Example: hardness and disintegration time of 12 batches. `plt.scatter(hardness, dt)`; the correlation `df[\"hardness\"].corr(df[\"dt\"])` measures its strength (−1 to +1). Correlation does not prove cause.\n3. **Box plot** — compares groups. Example: dissolution of tablets from two production lines. `plt.boxplot([line_a, line_b], tick_labels=[\"Line A\", \"Line B\"])`. The box spans Q1 to Q3 with the median inside; whiskers reach the extreme non-outlier values; points beyond Q1 − 1.5 × IQR or Q3 + 1.5 × IQR are outliers.\n\n**Choosing**: line plot for change over time, histogram for spread, scatter for relationships, box plot for comparing groups.",
             },
             {
                 "q": "Write a Python program to draw a histogram of 20 tablet weights with the ±5% weight variation limits marked, and count the tablets outside the limits.",
@@ -460,7 +460,7 @@ L = {
         "children": [
             {"label": "Histogram", "children": [{"label": "plt.hist(values, bins)"}, {"label": "Bar = count per bin"}, {"label": "Shows the spread"}]},
             {"label": "Scatter", "children": [{"label": "plt.scatter(x, y)"}, {"label": "Dots, not joined"}, {"label": "Correlation −1 to +1"}]},
-            {"label": "Box plot", "children": [{"label": "plt.boxplot([a, b], labels)"}, {"label": "Median in the box"}, {"label": "Box = Q1 to Q3"}]},
+            {"label": "Box plot", "children": [{"label": "plt.boxplot([a, b], tick_labels)"}, {"label": "Median in the box"}, {"label": "Box = Q1 to Q3"}]},
             {"label": "Outliers", "children": [{"label": "Fences: 1.5 × IQR"}, {"label": "statistics.quantiles()"}, {"label": "Investigate, never delete"}]},
             {"label": "Which chart?", "children": [{"label": "Time → line"}, {"label": "Spread → histogram"}, {"label": "Groups → box plot"}]},
         ],
@@ -468,7 +468,7 @@ L = {
     "summary": [
         "A **histogram**, `plt.hist(values, bins=...)`, shows how one measurement is spread: each bar counts the values in its bin.",
         "A **scatter plot**, `plt.scatter(x, y)`, shows whether two measurements move together; `.corr()` gives the correlation, from −1 to +1. Correlation is not cause.",
-        "A **box plot**, `plt.boxplot([a, b], labels=[...])`, compares groups: the median in the box, the box from Q1 to Q3, whiskers to the extreme normal values.",
+        "A **box plot**, `plt.boxplot([a, b], tick_labels=[...])`, compares groups: the median in the box, the box from Q1 to Q3, whiskers to the extreme normal values.",
         "Points more than 1.5 × IQR beyond the box are drawn as **outliers**. An outlier is investigated, never deleted or retested away.",
         "Choose the chart by the question: change over time → line, spread → histogram, relationship → scatter, groups → box plot.",
     ],

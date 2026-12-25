@@ -41,7 +41,7 @@ T["hi"] = {
         },
         {
             "heading": "AUC: curve के नीचे का क्षेत्रफल",
-            "md": "**AUC** (area under the curve) समय के साथ शरीर पर drug का कुल exposure मापता है। इसकी unit concentration × time है: µg·h/mL।\n\nSamples से इसे निकालने का आम तरीका **trapezoidal rule** है। पड़ोसी samples की हर जोड़ी को सीधी line से जोड़िए, तो उसके नीचे की strip एक trapezium है: उसका क्षेत्रफल *width × (बायीं ऊँचाई + दायीं ऊँचाई) / 2* है। सारी strips जोड़िए।\n\n" + E.C_AUC + "\n" + E.O_AUC + "\n" + E.img("s4", "Curve, उसके नीचे 0 से 24 घंटे तक का क्षेत्र नीले रंग से shade") + "\n\n- `range(len(times) - 1)` 0 से 9 देता है: ग्यारह samples के बीच दस strips।\n- `width` दो samples के बीच का समय है। यह बदलता है, शुरू में 0.5 h और अंत में 12 h, इसलिए हर strip अपनी width लेती है।\n- `plt.fill_between(times, conc, alpha=0.3)` curve और 0 के बीच का क्षेत्र shade करता है: दिखने वाला AUC।\n- NumPy का `np.trapz(conc, times)` एक line में वही जोड़ करता है, और सहमत है: 61.1।",
+            "md": "**AUC** (area under the curve) समय के साथ शरीर पर drug का कुल exposure मापता है। इसकी unit concentration × time है: µg·h/mL।\n\nSamples से इसे निकालने का आम तरीका **trapezoidal rule** है। पड़ोसी samples की हर जोड़ी को सीधी line से जोड़िए, तो उसके नीचे की strip एक trapezium है: उसका क्षेत्रफल *width × (बायीं ऊँचाई + दायीं ऊँचाई) / 2* है। सारी strips जोड़िए।\n\n" + E.C_AUC + "\n" + E.O_AUC + "\n" + E.img("s4", "Curve, उसके नीचे 0 से 24 घंटे तक का क्षेत्र नीले रंग से shade") + "\n\n- `range(len(times) - 1)` 0 से 9 देता है: ग्यारह samples के बीच दस strips।\n- `width` दो samples के बीच का समय है। यह बदलता है, शुरू में 0.5 h और अंत में 12 h, इसलिए हर strip अपनी width लेती है।\n- `plt.fill_between(times, conc, alpha=0.3)` curve और 0 के बीच का क्षेत्र shade करता है: दिखने वाला AUC।\n- NumPy का `np.trapezoid(conc, times)` एक line में वही जोड़ करता है, और सहमत है: 61.1।",
             "callout": {"title": "Generics इन्हीं numbers पर approve होते हैं", "md": "Generic को original brand के बराबर मुख्यतः **bioequivalence** study से approve किया जाता है: volunteers दोनों products लेते हैं, और उनके AUC और Cmax की तुलना होती है। ये numbers regulator के पास जाते हैं, इसलिए ठीक वही होने चाहिए जो मापा गया। अटपटे sample को हटाना, या products को मिलाने के लिए value बदलना, data fabrication है: इससे असुरक्षित दवा market में आ सकती है, और पता चलने पर regulators studies और products को reject करते हैं।"},
         },
         {
@@ -102,7 +102,7 @@ T["hi"] = {
             {"label": "Curve", "children": [{"label": "उठना: absorption"}, {"label": "Peak"}, {"label": "गिरना: elimination"}]},
             {"label": "Peak", "children": [{"label": "Cmax = max(conc)"}, {"label": "Tmax = times[index]"}, {"label": "plt.annotate()"}]},
             {"label": "Window", "children": [{"label": "MEC और MTC"}, {"label": "plt.axhspan()"}, {"label": "Dosing interval"}]},
-            {"label": "AUC", "children": [{"label": "Trapezoidal rule"}, {"label": "np.trapz()"}, {"label": "plt.fill_between()"}]},
+            {"label": "AUC", "children": [{"label": "Trapezoidal rule"}, {"label": "np.trapezoid()"}, {"label": "plt.fill_between()"}]},
             {"label": "Half-life", "children": [{"label": "plt.yscale(\"log\")"}, {"label": "math.log() से k"}, {"label": "t½ = 0.693 / k"}]},
         ],
     },
@@ -110,7 +110,7 @@ T["hi"] = {
         "**Concentration–time curve** dose के बाद समय के सामने plasma concentration plot करता है: absorption में उठता है, peak पर पहुँचता है, फिर elimination में गिरता है।",
         "**Cmax** `max(conc)` है और **Tmax** `times[conc.index(cmax)]`; Cmax सबसे ऊँची मापी गई value है, samples के बीच का अनुमान नहीं।",
         "MEC से MTC तक की **therapeutic window** `plt.axhspan()` से shade होती है; curve MEC से ऊपर जितनी देर रहता है वह dosing interval तय करने में मदद करता है।",
-        "**AUC**, कुल exposure, **trapezoidal rule** (या `np.trapz()`) से निकलता है और `plt.fill_between()` से shade होता है।",
+        "**AUC**, कुल exposure, **trapezoidal rule** (या `np.trapezoid()`) से निकलता है और `plt.fill_between()` से shade होता है।",
         "**Log scale** पर गिरता हिस्सा सीधी line है; *k* दो points से `math.log()` से आता है, और **t½ = 0.693 / k**। Bioequivalence AUC और Cmax की तुलना करती है, और उसका data ठीक वैसा ही report होना चाहिए जैसा मापा गया।",
     ],
 }
@@ -144,7 +144,7 @@ T["kn"] = {
         },
         {
             "heading": "AUC: curve ಕೆಳಗಿನ ವಿಸ್ತೀರ್ಣ",
-            "md": "**AUC** (area under the curve) ಸಮಯದುದ್ದಕ್ಕೂ ದೇಹಕ್ಕೆ drug ನ ಒಟ್ಟು exposure ಅಳೆಯುತ್ತೆ. ಇದರ unit concentration × time: µg·h/mL.\n\nSamples ಇಂದ ಇದನ್ನು ಲೆಕ್ಕ ಹಾಕುವ ಸಾಮಾನ್ಯ ವಿಧಾನ **trapezoidal rule**. ಪಕ್ಕದ samples ನ ಪ್ರತಿ ಜೋಡಿಯನ್ನು ನೇರ line ಇಂದ ಜೋಡಿಸಿ, ಅದರ ಕೆಳಗಿನ strip ಒಂದು trapezium: ಅದರ ವಿಸ್ತೀರ್ಣ *width × (ಎಡ ಎತ್ತರ + ಬಲ ಎತ್ತರ) / 2*. ಎಲ್ಲ strips ಕೂಡಿಸಿ.\n\n" + E.C_AUC + "\n" + E.O_AUC + "\n" + E.img("s4", "Curve, ಅದರ ಕೆಳಗೆ 0 ಇಂದ 24 ಗಂಟೆವರೆಗಿನ ಪ್ರದೇಶ ನೀಲಿ ಬಣ್ಣದಲ್ಲಿ shade") + "\n\n- `range(len(times) - 1)` 0 ಇಂದ 9 ಕೊಡುತ್ತೆ: ಹನ್ನೊಂದು samples ನಡುವೆ ಹತ್ತು strips.\n- `width` ಎರಡು samples ನಡುವಿನ ಸಮಯ. ಇದು ಬದಲಾಗುತ್ತೆ, ಶುರುವಿನಲ್ಲಿ 0.5 h ಮತ್ತು ಕೊನೆಯಲ್ಲಿ 12 h, ಹಾಗಾಗಿ ಪ್ರತಿ strip ತನ್ನದೇ width ಬಳಸುತ್ತೆ.\n- `plt.fill_between(times, conc, alpha=0.3)` curve ಮತ್ತು 0 ನಡುವಿನ ಪ್ರದೇಶ shade ಮಾಡುತ್ತೆ: ಕಣ್ಣಿಗೆ ಕಾಣುವ AUC.\n- NumPy ಯ `np.trapz(conc, times)` ಒಂದೇ line ನಲ್ಲಿ ಅದೇ ಮೊತ್ತ ಮಾಡುತ್ತೆ, ಮತ್ತು ಒಪ್ಪುತ್ತೆ: 61.1.",
+            "md": "**AUC** (area under the curve) ಸಮಯದುದ್ದಕ್ಕೂ ದೇಹಕ್ಕೆ drug ನ ಒಟ್ಟು exposure ಅಳೆಯುತ್ತೆ. ಇದರ unit concentration × time: µg·h/mL.\n\nSamples ಇಂದ ಇದನ್ನು ಲೆಕ್ಕ ಹಾಕುವ ಸಾಮಾನ್ಯ ವಿಧಾನ **trapezoidal rule**. ಪಕ್ಕದ samples ನ ಪ್ರತಿ ಜೋಡಿಯನ್ನು ನೇರ line ಇಂದ ಜೋಡಿಸಿ, ಅದರ ಕೆಳಗಿನ strip ಒಂದು trapezium: ಅದರ ವಿಸ್ತೀರ್ಣ *width × (ಎಡ ಎತ್ತರ + ಬಲ ಎತ್ತರ) / 2*. ಎಲ್ಲ strips ಕೂಡಿಸಿ.\n\n" + E.C_AUC + "\n" + E.O_AUC + "\n" + E.img("s4", "Curve, ಅದರ ಕೆಳಗೆ 0 ಇಂದ 24 ಗಂಟೆವರೆಗಿನ ಪ್ರದೇಶ ನೀಲಿ ಬಣ್ಣದಲ್ಲಿ shade") + "\n\n- `range(len(times) - 1)` 0 ಇಂದ 9 ಕೊಡುತ್ತೆ: ಹನ್ನೊಂದು samples ನಡುವೆ ಹತ್ತು strips.\n- `width` ಎರಡು samples ನಡುವಿನ ಸಮಯ. ಇದು ಬದಲಾಗುತ್ತೆ, ಶುರುವಿನಲ್ಲಿ 0.5 h ಮತ್ತು ಕೊನೆಯಲ್ಲಿ 12 h, ಹಾಗಾಗಿ ಪ್ರತಿ strip ತನ್ನದೇ width ಬಳಸುತ್ತೆ.\n- `plt.fill_between(times, conc, alpha=0.3)` curve ಮತ್ತು 0 ನಡುವಿನ ಪ್ರದೇಶ shade ಮಾಡುತ್ತೆ: ಕಣ್ಣಿಗೆ ಕಾಣುವ AUC.\n- NumPy ಯ `np.trapezoid(conc, times)` ಒಂದೇ line ನಲ್ಲಿ ಅದೇ ಮೊತ್ತ ಮಾಡುತ್ತೆ, ಮತ್ತು ಒಪ್ಪುತ್ತೆ: 61.1.",
             "callout": {"title": "Generics ಈ numbers ಮೇಲೆ approve ಆಗುತ್ತವೆ", "md": "Generic ಅನ್ನು original brand ಗೆ ಸಮ ಎಂದು ಮುಖ್ಯವಾಗಿ **bioequivalence** study ಇಂದ approve ಮಾಡಲಾಗುತ್ತೆ: volunteers ಎರಡೂ products ತೆಗೆದುಕೊಳ್ಳುತ್ತಾರೆ, ಮತ್ತು ಅವರ AUC ಹಾಗೂ Cmax ಹೋಲಿಸಲಾಗುತ್ತೆ. ಈ numbers regulator ಗೆ ಹೋಗುತ್ತವೆ, ಹಾಗಾಗಿ ಅಳೆದದ್ದೇ ಆಗಿರಬೇಕು. ಅಸಹಜ sample ತೆಗೆದುಹಾಕುವುದು, ಅಥವಾ products ಹೊಂದುವಂತೆ value ಬದಲಿಸುವುದು data fabrication: ಇದು ಅಸುರಕ್ಷಿತ ಔಷಧಿಯನ್ನು market ಗೆ ತರಬಹುದು, ಮತ್ತು ಕಂಡುಹಿಡಿದಾಗ regulators studies ಮತ್ತು products ತಿರಸ್ಕರಿಸುತ್ತಾರೆ."},
         },
         {
@@ -205,7 +205,7 @@ T["kn"] = {
             {"label": "Curve", "children": [{"label": "ಏರಿಕೆ: absorption"}, {"label": "Peak"}, {"label": "ಇಳಿಕೆ: elimination"}]},
             {"label": "Peak", "children": [{"label": "Cmax = max(conc)"}, {"label": "Tmax = times[index]"}, {"label": "plt.annotate()"}]},
             {"label": "Window", "children": [{"label": "MEC ಮತ್ತು MTC"}, {"label": "plt.axhspan()"}, {"label": "Dosing interval"}]},
-            {"label": "AUC", "children": [{"label": "Trapezoidal rule"}, {"label": "np.trapz()"}, {"label": "plt.fill_between()"}]},
+            {"label": "AUC", "children": [{"label": "Trapezoidal rule"}, {"label": "np.trapezoid()"}, {"label": "plt.fill_between()"}]},
             {"label": "Half-life", "children": [{"label": "plt.yscale(\"log\")"}, {"label": "math.log() ಇಂದ k"}, {"label": "t½ = 0.693 / k"}]},
         ],
     },
@@ -213,7 +213,7 @@ T["kn"] = {
         "**Concentration–time curve** dose ನಂತರ ಸಮಯದ ಎದುರು plasma concentration plot ಮಾಡುತ್ತೆ: absorption ನಲ್ಲಿ ಏರುತ್ತೆ, peak ತಲುಪುತ್ತೆ, ನಂತರ elimination ನಲ್ಲಿ ಇಳಿಯುತ್ತೆ.",
         "**Cmax** `max(conc)` ಮತ್ತು **Tmax** `times[conc.index(cmax)]`; Cmax ಅತಿ ಹೆಚ್ಚು ಅಳೆದ value, samples ನಡುವಿನ ಅಂದಾಜು ಅಲ್ಲ.",
         "MEC ಇಂದ MTC ವರೆಗಿನ **therapeutic window** `plt.axhspan()` ಇಂದ shade ಆಗುತ್ತೆ; curve MEC ಗಿಂತ ಮೇಲೆ ಇರುವ ಸಮಯ dosing interval ಗೆ ದಾರಿ ತೋರಿಸುತ್ತೆ.",
-        "**AUC**, ಒಟ್ಟು exposure, **trapezoidal rule** (ಅಥವಾ `np.trapz()`) ಇಂದ ಲೆಕ್ಕವಾಗಿ `plt.fill_between()` ಇಂದ shade ಆಗುತ್ತೆ.",
+        "**AUC**, ಒಟ್ಟು exposure, **trapezoidal rule** (ಅಥವಾ `np.trapezoid()`) ಇಂದ ಲೆಕ್ಕವಾಗಿ `plt.fill_between()` ಇಂದ shade ಆಗುತ್ತೆ.",
         "**Log scale** ಮೇಲೆ ಇಳಿಯುವ ಭಾಗ ನೇರ line; *k* ಎರಡು points ಇಂದ `math.log()` ಮೂಲಕ, ಮತ್ತು **t½ = 0.693 / k**. Bioequivalence AUC ಮತ್ತು Cmax ಹೋಲಿಸುತ್ತೆ, ಮತ್ತು ಅದರ data ಅಳೆದಂತೆಯೇ report ಆಗಬೇಕು.",
     ],
 }
