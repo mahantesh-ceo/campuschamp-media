@@ -45,8 +45,39 @@ def shifts():
     plt.ylabel("Dissolved at 30 min (%)")
 
 
+def dissolution():
+    plt.plot([0, 10, 20, 30, 45], [0, 38, 64, 81, 92], marker="o")
+    plt.title("Dissolution, batch B-12")
+    plt.xlabel("Time (min)")
+    plt.ylabel("Drug dissolved")
+
+
+def impurity():
+    x = [0, 3, 6, 9, 12]
+    plt.plot(x, [0.1, 0.2, 0.5, 1.1, 2.0], marker="o")
+    plt.plot(x, [0.1, 0.12, 0.15, 0.2, 0.25], marker="s")
+    plt.xticks(x)
+    plt.xlabel("Month")
+    plt.ylabel("Impurity (%)")
+
+
+def same_assay():
+    x, y = [0, 3, 6, 9, 12], [100.1, 99.6, 99.0, 98.7, 98.1]
+    fig = plt.gcf()
+    fig.set_size_inches(4, 4.6)
+    for ax, name, low, high in zip(fig.subplots(2, 1), ["Chart 1", "Chart 2"], [98, 0], [100.5, 110]):
+        ax.plot(x, y, marker="o")
+        ax.set_title(name)
+        ax.set_ylim(low, high)
+        ax.set_xticks(x)
+        ax.set_ylabel("Assay (%)")
+    ax.set_xlabel("Month")
+    plt.tight_layout()
+
+
 CHARTS = {"5-1": {"check-style": drying, "check-limits": fridge},
-          "5-2": {"check-relation": disintegrant, "check-spread": shifts}}
+          "5-2": {"check-relation": disintegrant, "check-spread": shifts},
+          "5-3": {"check-names": dissolution, "check-legend": impurity, "check-axis": same_assay}}
 
 
 def main(ids):

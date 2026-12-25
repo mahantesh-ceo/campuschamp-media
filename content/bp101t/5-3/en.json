@@ -768,5 +768,274 @@
       "term": "Axes",
       "meaning": "One chart inside a figure, with its own x and y axis. Its methods: ax.plot(), ax.set_title(), ax.set_xlabel()."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "Title and axis labels",
+      "md": "Every chart in a record needs three names: what the chart is, and what each axis measures, **with its unit**.\n\n```python\nimport matplotlib.pyplot as plt\n\n# Patient P-017: blood glucose (mg/dL) for 14 days on metformin\ndays = list(range(1, 15))\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\n\nplt.plot(days, fasting, marker=\"o\")\nplt.title(\"Fasting blood glucose, patient P-017\", fontsize=14)\nplt.xlabel(\"Day\")\nplt.ylabel(\"Glucose (mg/dL)\")\nplt.show()\n\nprint(\"Week 1 mean:\", round(sum(fasting[:7]) / 7, 1))\nprint(\"Week 2 mean:\", round(sum(fasting[7:]) / 7, 1))\n```\n```\nWeek 1 mean: 171.6\nWeek 2 mean: 138.0\n```\n![Line plot of fasting glucose falling from 182 to 127 over 14 days, with a large title and labelled axes](media/bp101t/5-3/charts/s1.png)\n\n`plt.title()` puts the name above the chart. `fontsize=14` makes it larger; the default is 12. `plt.xlabel()` and `plt.ylabel()` name the axes. *Glucose (mg/dL)* matters: a reader in a lab that reports mmol/L would otherwise misread every number by a factor of 18.\n\n`fasting[:7]` is the first week and `fasting[7:]` the second, list slices. The mean fell from 171.6 to 138.0 mg/dL.\n\n> **Patient privacy.** The title names the patient by a code, *P-017*, not by name. A chart that leaves the ward — in a report, a presentation or a project — must not identify the patient. Keep the key that links codes to names in the hospital's records only.",
+      "media": {
+        "kind": "animation",
+        "ref": "anatomy"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "This chart is going into a batch record. What is missing?",
+        "options": [
+          "The unit on the x axis",
+          "The title of the chart",
+          "The unit on the y axis",
+          "The name of the x axis"
+        ],
+        "answer": 2,
+        "why": "The y axis says only \"Drug dissolved\". Is that mg or percent? Write plt.ylabel(\"Drug dissolved (%)\"). The title and Time (min) are already there.",
+        "image": {
+          "src": "media/bp101t/5-3/charts/check-names.png",
+          "alt": "Line plot titled Dissolution, batch B-12. The x axis is labelled Time (min), the y axis Drug dissolved. The line rises from 0 to 92"
+        }
+      }
+    },
+    {
+      "id": "c2",
+      "title": "Legends: label= and loc=",
+      "md": "Two lines need a legend. You met `label=` and `plt.legend()` in 5.1; `loc=` chooses where the box goes.\n\n```python\nimport matplotlib.pyplot as plt\n\n# Patient P-017: blood glucose (mg/dL) for 14 days on metformin\ndays = list(range(1, 15))\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\npost_meal = [248, 240, 244, 236, 231, 226, 220, 205, 196, 190, 184, 178, 172, 169]\n\nplt.plot(days, fasting, marker=\"o\", label=\"Fasting\")\nplt.plot(days, post_meal, marker=\"s\", label=\"2 h after a meal\")\nplt.xlabel(\"Day\")\nplt.ylabel(\"Glucose (mg/dL)\")\nplt.legend(loc=\"upper right\")\nplt.show()\n\nhigh = 0\nfor g in post_meal:\n    if g > 180:\n        high = high + 1\nprint(\"Post-meal days above 180:\", high)\n```\n```\nPost-meal days above 180: 11\n```\n![Two lines, fasting and 2 hours after a meal, with a legend box in the upper right naming them](media/bp101t/5-3/charts/s2.png)\n\nBoth lines start high on the left and fall to the right, so the **upper right** corner is empty: the legend goes there and covers no data. Other places: `\"upper left\"`, `\"lower left\"`, `\"lower right\"`, `\"center\"`, and `\"best\"`, which lets Matplotlib find the emptiest corner.\n\nThe label is what the reader sees, so write it for the reader: *2 h after a meal*, not *pp* or *line2*. Eleven of the fourteen post-meal readings are above 180 mg/dL, so the patient's control after meals still needs work.\n\n> **Legend last.** Call `plt.legend()` after all the `plt.plot()` lines. It collects the labels that exist when it runs; a line plotted after it is left out of the legend.",
+      "check": {
+        "type": "mcq",
+        "q": "This chart needs a legend. Which place covers no data?",
+        "options": [
+          "loc=\"upper right\"",
+          "loc=\"lower left\"",
+          "loc=\"lower right\"",
+          "loc=\"upper left\""
+        ],
+        "answer": 3,
+        "why": "Both lines start low, so the upper left corner is empty. One line climbs into the upper right corner, and the other runs along the bottom.",
+        "image": {
+          "src": "media/bp101t/5-3/charts/check-legend.png",
+          "alt": "Impurity in percent over 12 months. One line curves up from 0.1 at the lower left to 2.0 at the upper right; the other stays near the bottom, from 0.1 to 0.25"
+        }
+      }
+    },
+    {
+      "id": "c3",
+      "title": "Honest axes: ylim, xticks and grid",
+      "md": "Matplotlib zooms the y axis to fit the data (you saw it in 5.1). That can make a small change look huge. `plt.ylim()` sets the range yourself.\n\n```python\nimport matplotlib.pyplot as plt\n\n# Patient P-017: blood glucose (mg/dL) for 14 days on metformin\ndays = list(range(1, 15))\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\n\nplt.plot(days, fasting, marker=\"o\")\nplt.xlabel(\"Day\")\nplt.ylabel(\"Glucose (mg/dL)\")\nplt.ylim(0, 200)\nplt.xticks(days)\nplt.grid(True, alpha=0.3)\nplt.show()\n\nfall = fasting[0] - fasting[-1]\nprint(\"Fall:\", fall, \"mg/dL\")\nprint(\"Fall:\", round(fall / fasting[0] * 100, 1), \"percent\")\n```\n```\nFall: 55 mg/dL\nFall: 30.2 percent\n```\n![The fasting line on a y axis from 0 to 200, with every day marked on the x axis and a light grid](media/bp101t/5-3/charts/s3.png)\n\n- `plt.ylim(0, 200)` runs the y axis from 0 to 200, so the fall is shown at its true size: 55 mg/dL, about 30%. A real and important improvement, but not the plunge a zoomed axis would suggest.\n- `plt.xticks(days)` puts a tick at every day, 1 to 14, instead of Matplotlib's choice of every other one.\n- `plt.grid(True, alpha=0.3)` adds faint grid lines so values can be read off; `alpha` sets how see-through they are, from 0 (invisible) to 1.\n\n`plt.xlim()` does the same as `ylim` for the x axis.\n\n> **Charts that mislead.** Starting the y axis just below the data can make a drug look twice as good as a placebo when the difference is a few percent. Drug promotion in India is governed by a code of marketing practice (UCPMP) that requires claims to be accurate and not misleading, and a chart is a claim. Choose the axis range that shows the true size of the effect, and state it.",
+      "check": {
+        "type": "mcq",
+        "q": "Both charts show the same results. Why does the fall look so steep in Chart 1?",
+        "options": [
+          "Its y axis starts at 98, not at 0",
+          "Its results are lower",
+          "It covers more months",
+          "It has more points"
+        ],
+        "answer": 0,
+        "why": "The assay falls from 100.1 to 98.1, only 2 percent, in both. Chart 1 shows just the piece from 98 to 100.5, so a small fall fills the whole chart. Read the y axis before you judge the line.",
+        "image": {
+          "src": "media/bp101t/5-3/charts/check-axis.png",
+          "alt": "Two line plots of the same assay results over 12 months. Chart 1 has a y axis from 98 to 100.5 and the line falls steeply. Chart 2 has a y axis from 0 to 110 and the line looks almost flat"
+        }
+      }
+    },
+    {
+      "id": "c4",
+      "title": "Notes on the chart: annotate, text and axhspan",
+      "md": "The most important fact about this chart is not a number: the dose was doubled on day 8. Put it on the chart.\n\n```python\nimport matplotlib.pyplot as plt\n\n# Patient P-017: blood glucose (mg/dL) for 14 days on metformin\ndays = list(range(1, 15))\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\n\nplt.plot(days, fasting, marker=\"o\")\nplt.axhspan(80, 130, color=\"green\", alpha=0.15)\nplt.text(1, 85, \"Fasting target: 80-130\")\nplt.annotate(\"Dose 1000 mg\", xy=(8, 152), xytext=(9, 175),\n             arrowprops={\"arrowstyle\": \"->\"})\nplt.xlabel(\"Day\")\nplt.ylabel(\"Glucose (mg/dL)\")\nplt.ylim(70, 190)\nplt.show()\n\nin_target = 0\nfor g in fasting:\n    if 80 <= g <= 130:\n        in_target = in_target + 1\nprint(\"Days in the fasting target:\", in_target)\n```\n```\nDays in the fasting target: 2\n```\n![The fasting line with a green band from 80 to 130, a note naming the band, and an arrow at day 8 labelled Dose 1000 mg](media/bp101t/5-3/charts/s4.png)\n\n- `plt.axhspan(80, 130, ...)` shades a horizontal **band** from 80 to 130: the fasting target. `alpha=0.15` keeps it faint, behind the line.\n- `plt.text(1, 85, \"...\")` writes text with its left end at x = 1, y = 85.\n- `plt.annotate(\"Dose 1000 mg\", xy=(8, 152), xytext=(9, 175), arrowprops=...)` writes the note at `xytext` and draws an arrow to the point `xy`. `arrowprops` is a dictionary of arrow settings; `{\"arrowstyle\": \"->\"}` is a plain arrow.\n\nNow the story reads straight off the chart: the readings were falling slowly, the dose went up on day 8, and by days 13 and 14 the fasting glucose is inside the target.\n\n> **Annotation.** An **annotation** is a note on a chart that points at one place: `plt.annotate(text, xy=(x, y), xytext=(tx, ty), arrowprops={\"arrowstyle\": \"->\"})`. Use it for events — a dose change, a process change, an excursion — that explain the data.",
+      "check": {
+        "type": "mcq",
+        "q": "What does the arrow point to?",
+        "options": [
+          "The reading at hour 1",
+          "The reading at hour 3",
+          "The reading at hour 4",
+          "The words Door open"
+        ],
+        "answer": 1,
+        "why": "xy=(3, 9) is the point the arrow touches: hour 3, 9 °C. xytext=(1, 8) is only where the words start.",
+        "snippet": "import matplotlib.pyplot as plt\n\nhour = [1, 2, 3, 4]\ntemp = [5, 5, 9, 5]\nplt.plot(hour, temp, marker=\"o\")\nplt.annotate(\"Door open\",\n    xy=(3, 9), xytext=(1, 8),\n    arrowprops={\"arrowstyle\": \"->\"})\nplt.show()",
+        "run": "import matplotlib.pyplot as plt\n\nhour = [1, 2, 3, 4]\ntemp = [5, 5, 9, 5]\nplt.plot(hour, temp, marker=\"o\")\nplt.annotate(\"Door open\",\n    xy=(3, 9), xytext=(1, 8),\n    arrowprops={\"arrowstyle\": \"->\"})\nplt.show()"
+      }
+    },
+    {
+      "id": "c5",
+      "title": "Several charts in one figure: plt.subplots()",
+      "md": "A report often puts two views side by side. `plt.subplots()` makes one **figure** holding several **axes** — one per chart.\n\n```python\nimport matplotlib.pyplot as plt\n\n# Patient P-017: blood glucose (mg/dL) for 14 days on metformin\ndays = list(range(1, 15))\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\n\nfig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10, 4))\n\nax1.plot(days, fasting, marker=\"o\")\nax1.set_title(\"Day by day\")\nax1.set_xlabel(\"Day\")\nax1.set_ylabel(\"Glucose (mg/dL)\")\n\nax2.boxplot([fasting[:7], fasting[7:]], tick_labels=[\"Week 1\", \"Week 2\"])\nax2.set_title(\"Week by week\")\nax2.set_ylabel(\"Glucose (mg/dL)\")\n\nplt.tight_layout()\nplt.show()\n\nprint(\"Charts:\", len(fig.axes))\nprint(ax1.get_title(), \"|\", ax2.get_title())\n```\n```\nCharts: 2\nDay by day | Week by week\n```\n![One figure with two charts: on the left the day-by-day line, on the right box plots of week 1 and week 2](media/bp101t/5-3/charts/s5.png)\n\n`plt.subplots(1, 2, figsize=(10, 4))` makes 1 row of 2 charts, in a figure 10 by 4 inches. It returns the figure and the axes, which are unpacked into `fig`, `ax1` and `ax2`.\n\nEach axes object has its own methods. Most are the `plt` functions with `set_` in front: `ax1.set_title()`, `ax1.set_xlabel()`, `ax1.set_ylabel()`, `ax1.set_ylim()`. The drawing ones keep their names: `ax1.plot()`, `ax2.hist()`, `ax2.boxplot()`, `ax2.legend()`.\n\n`plt.tight_layout()` spaces the charts so their labels don't overlap. The left chart shows the daily trend; the right one compares the weeks.\n\nEven a single chart has one axes: `plt.gca()`, *get current axes*, returns it. The tasks use it to read your labels back: `plt.gca().get_title()`.\n\n> **Figure and axes.** The **figure** is the whole picture; each **axes** is one chart inside it, with its own x and y axis. `fig, (ax1, ax2) = plt.subplots(1, 2)` makes a figure with two axes side by side; `plt.subplots(2, 1)` stacks them.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this draw?",
+        "options": [
+          "A line plot to the left of a histogram",
+          "A histogram above a line plot",
+          "Two separate figures",
+          "A line plot above a histogram"
+        ],
+        "answer": 3,
+        "why": "subplots(2, 1) means 2 rows and 1 column, so the charts are stacked. ax1 is the top one and holds the line plot; ax2 below it holds the histogram.",
+        "snippet": "import matplotlib.pyplot as plt\n\nw = [251, 249, 250, 252, 250, 248]\nfig, (ax1, ax2) = plt.subplots(2, 1)\nax1.plot(w)\nax2.hist(w)\nplt.show()",
+        "run": "import matplotlib.pyplot as plt\n\nw = [251, 249, 250, 252, 250, 248]\nfig, (ax1, ax2) = plt.subplots(2, 1)\nax1.plot(w)\nax2.hist(w)\nplt.show()"
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "pyplot is already imported as plt. Put the lines in order, so that the chart appears with its legend.",
+        "lines": [
+          {
+            "text": "g = [182, 171, 165, 152, 141, 133]",
+            "indent": 0
+          },
+          {
+            "text": "days = range(1, len(g) + 1)",
+            "indent": 0
+          },
+          {
+            "text": "plt.plot(days, g, label=\"Fasting\")",
+            "indent": 0
+          },
+          {
+            "text": "plt.legend(loc=\"upper right\")",
+            "indent": 0
+          },
+          {
+            "text": "plt.show()",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "Both errors come from axes objects, the charts inside a figure made with plt.subplots().\n\n**Calling ax.title() instead of ax.set_title()**\n\nOn an axes, `title` is not a function: it is the title's text object, so calling it fails. The function is `ax.set_title(\"Fasting glucose\")`. The same goes for `ax.set_xlabel()`, `ax.set_ylabel()` and `ax.set_ylim()`.\n\n```python\nimport matplotlib.pyplot as plt\n\nfig, ax = plt.subplots()\nax.plot([1, 2, 3], [182, 176, 179])\nax.title(\"Fasting glucose\")\nplt.show()\n```\n\n```text\nTypeError: 'Text' object is not callable\n```\n\n**Unpacking more charts than you made**\n\n`plt.subplots(1, 2)` makes 2 charts, but the brackets ask for 3 names. Match them: `fig, (ax1, ax2) = plt.subplots(1, 2)`, or ask for `plt.subplots(1, 3)`.\n\n```python\nimport matplotlib.pyplot as plt\n\nfig, (ax1, ax2, ax3) = plt.subplots(1, 2)\nplt.show()\n```\n\n```text\nValueError: not enough values to unpack (expected 3, got 2)\n```",
+      "check": {
+        "type": "mcq",
+        "q": "What happens when you run this?",
+        "options": [
+          "It draws three charts",
+          "It draws two charts",
+          "ValueError: too many values to unpack",
+          "TypeError: 'Text' object is not callable"
+        ],
+        "answer": 2,
+        "why": "plt.subplots(1, 3) makes 3 charts, but there are only 2 names to hold them. Python stops at that line. Ask for as many charts as you have names.",
+        "snippet": "import matplotlib.pyplot as plt\n\nfig, (ax1, ax2) = plt.subplots(1, 3)\nax1.plot([182, 176, 179])\nax2.hist([182, 176, 179])\nplt.show()"
+      }
+    },
+    {
+      "id": "p1",
+      "title": "Name the chart",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Add the title `Stability at 25 °C` and the axis labels `Month` and `Assay (%)`. The last lines of the program read them back from the chart. The output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\n\n# Assay (%) of one batch in a stability study at 25 °C\nmonths = [0, 3, 6, 9, 12]\nassay = [100.1, 99.6, 99.0, 98.7, 98.1]\n\nplt.plot(months, assay, marker=\"o\")\n# Add the title \"Stability at 25 °C\" and the axis labels \"Month\" and \"Assay (%)\"\n\n# Read the labels back from the chart, so the checker can see them\nax = plt.gca()\nprint(ax.get_title())\nprint(ax.get_xlabel())\nprint(ax.get_ylabel())\nplt.show()\n",
+        "expectedOutput": "Stability at 25 °C\nMonth\nAssay (%)",
+        "hints": [
+          "plt.title(\"Stability at 25 °C\")",
+          "plt.xlabel(\"Month\") and plt.ylabel(\"Assay (%)\"), before the lines that read them back."
+        ],
+        "mustContain": [
+          "plt.title(",
+          "plt.xlabel(",
+          "plt.ylabel("
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Which room is which?",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Give the two lines the labels `Room 1` and `Room 2`, and add a **legend**. The last lines print the name of each line on the chart. The output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\n\n# Temperature (°C) of two cold rooms, every 4 hours\nhours = [0, 4, 8, 12, 16, 20]\nroom1 = [4.2, 4.5, 4.8, 5.1, 4.7, 4.4]\nroom2 = [5.6, 6.0, 6.4, 6.9, 6.3, 5.8]\n\n# Plot both rooms, labelled \"Room 1\" and \"Room 2\", and add a legend\nplt.plot(hours, room1)\nplt.plot(hours, room2)\n\n# Read the line names back from the chart\nfor line in plt.gca().get_lines():\n    print(line.get_label())\nplt.show()\n",
+        "expectedOutput": "Room 1\nRoom 2",
+        "hints": [
+          "Add label=\"Room 1\" inside the first plt.plot(), and label=\"Room 2\" inside the second.",
+          "Then plt.legend(). Without labels, Matplotlib names the lines _child0 and _child1."
+        ],
+        "mustContain": [
+          "label=",
+          "plt.legend("
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "p3",
+      "title": "An honest y axis",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Make the y axis run from **0 to 300**, and add a **grid**. The last line prints the y axis range. The output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\n\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\ndays = list(range(1, 15))\n\nplt.plot(days, fasting, marker=\"o\")\n# Make the y axis run from 0 to 300, and add a grid\n\n# Read the y axis range back from the chart\nbottom, top = plt.gca().get_ylim()\nprint(bottom, top)\nplt.show()\n",
+        "expectedOutput": "0.0 300.0",
+        "hints": [
+          "plt.ylim(0, 300)",
+          "plt.grid(True). Both go before the line that reads the range back."
+        ],
+        "mustContain": [
+          "plt.ylim(",
+          "plt.grid("
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "p4",
+      "title": "Trend and spread, side by side",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Make **one figure with two charts** using `plt.subplots(1, 2)`. Left: a line plot of hardness against sample, titled `Trend`. Right: a histogram of hardness with **4 bins**, titled `Spread`. Then print the two titles with ` | ` between them. The output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\n\n# Hardness (kN) of a tablet taken every few minutes during one compression run\nsamples = [1, 2, 3, 4, 5, 6]\nhardness = [7.2, 7.4, 7.1, 6.8, 6.5, 6.3]\n\n# One figure, two charts side by side:\n# left, hardness against sample, titled \"Trend\"; right, a histogram with 4 bins, titled \"Spread\".\n# Then print the two titles, separated by \" | \"\n",
+        "expectedOutput": "Trend | Spread",
+        "hints": [
+          "fig, (ax1, ax2) = plt.subplots(1, 2), then ax1.plot(...) and ax2.hist(hardness, bins=4).",
+          "ax1.set_title(\"Trend\"), ax2.set_title(\"Spread\"); print(ax1.get_title(), \"|\", ax2.get_title())"
+        ],
+        "mustContain": [
+          "plt.subplots(",
+          "set_title("
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "After `fig, (ax1, ax2) = plt.subplots(1, 2)`, how do you title the left chart?",
+        "options": [
+          "ax1.set_title(\"Left\")",
+          "plt.title(\"Left\")",
+          "ax1.title(\"Left\")",
+          "fig.title(\"Left\")"
+        ],
+        "answer": 0,
+        "why": "Axes methods put set_ in front: set_title, set_xlabel, set_ylabel. ax1.title(...) raises a TypeError."
+      }
+    }
   ]
 }
