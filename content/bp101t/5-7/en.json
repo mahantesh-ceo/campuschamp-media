@@ -789,5 +789,276 @@
       "term": "Number needed to treat (NNT)",
       "meaning": "How many patients must be treated to prevent one event: 100 divided by the absolute risk reduction in percentage points."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "Read the axes first",
+      "md": "Matplotlib fits the y axis to the data. That is helpful for seeing detail, but it can make a tiny change fill the whole chart. Draw the same data twice with `plt.subplots()` (5.4):\n\n```python\nimport matplotlib.pyplot as plt\n\n# Assay (% of label claim) of one batch in a stability study (the data from 5.1)\nmonths = [0, 3, 6, 9, 12]\nassay = [100.1, 99.6, 99.0, 98.7, 98.1]\n\nfig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10, 4))\n\nax1.plot(months, assay, marker=\"o\")\nax1.set_title(\"Automatic axis: looks steep\")\nax1.set_xlabel(\"Month\")\nax1.set_ylabel(\"Assay (%)\")\n\nax2.plot(months, assay, marker=\"o\")\nax2.axhline(95, color=\"red\", linestyle=\"--\", label=\"Limit 95 %\")\nax2.set_ylim(90, 102)\nax2.set_title(\"With the limit: well inside\")\nax2.set_xlabel(\"Month\")\nax2.legend()\nplt.show()\n\nprint(\"Drop in 12 months:\", round(assay[0] - assay[-1], 1), \"%\")\nprint(\"Room above the limit:\", round(assay[-1] - 95, 1), \"%\")\n```\n```\nDrop in 12 months: 2.0 %\nRoom above the limit: 3.1 %\n```\n![The same five points drawn twice: on the left the y axis runs from 98 to 100 and the line falls steeply; on the right it runs from 90 to 102 with a red limit at 95 and the line is nearly flat](media/bp101t/5-7/charts/s1.png)\n\n- On the left, the axis runs only from about 98 to 100: a **truncated axis**. The 2% fall fills the height and looks alarming.\n- On the right, `ax2.set_ylim(90, 102)` widens the range, and `ax2.axhline(95, ...)` draws the specification limit. Now the question a reviewer cares about is visible: the batch is 3.1% above its limit after a year.\n- `assay[-1]` is the last value, here month 12.\n\nNeither chart is wrong. The left one shows the trend clearly; the right one shows whether it matters. Before reading any shape, read the numbers on both axes, and ask: **compared with what?**\n\n> **Bars start at zero.** For a **line** chart, a narrow y range is fine as long as the reader can see the numbers. For a **bar** chart, the bar's length is the value, so its axis must start at 0: a bar of 98 drawn from 97 looks twice as tall as a bar of 97.5.",
+      "media": {
+        "kind": "animation",
+        "ref": "readplot"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "The lower limit is 95%. What does this chart show?",
+        "options": [
+          "A fall to almost nothing in a year",
+          "A batch that has reached its limit",
+          "A small fall of 1%, still well above the limit",
+          "No change at all in 12 months"
+        ],
+        "answer": 2,
+        "why": "Read the numbers, not the slope. The y axis runs only from 98 to 99, so a fall of 1% fills the whole chart. At 98% the batch is still 3% above its limit.",
+        "image": {
+          "src": "media/bp101t/5-7/charts/check-axis.png",
+          "alt": "Assay falling steadily from 99.0 at month 0 to 98.0 at month 12, on a y axis that runs only from 98.0 to 99.0"
+        }
+      }
+    },
+    {
+      "id": "c2",
+      "title": "A trend line, and how far to trust it",
+      "md": "A stability study asks how long a product stays within its limits. Fit the best straight line through the points and see where it meets the limit.\n\n```python\nimport matplotlib.pyplot as plt\nimport numpy as np\n\n# Assay (% of label claim) of one batch in a stability study (the data from 5.1)\nmonths = [0, 3, 6, 9, 12]\nassay = [100.1, 99.6, 99.0, 98.7, 98.1]\n\nslope, start = np.polyfit(months, assay, 1)    # the best straight line\nfuture = np.array([0, 36])                      # draw it out to month 36\n\nplt.plot(months, assay, \"o\", label=\"Measured\")\nplt.plot(future, slope * future + start, \"--\", label=\"Trend line\")\nplt.axhline(95, color=\"red\", label=\"Limit 95 %\")\nplt.title(\"Stability trend\")\nplt.xlabel(\"Month\")\nplt.ylabel(\"Assay (%)\")\nplt.ylim(90, 102)\nplt.legend()\nplt.show()\n\nprint(\"Change per month:\", round(slope, 2), \"%\")\nprint(\"Line reaches 95 % at month\", round((95 - start) / slope, 1))\n```\n```\nChange per month: -0.16 %\nLine reaches 95 % at month 31.1\n```\n![Five measured points with a dashed trend line running on to month 36, crossing the red 95% limit at about month 31](media/bp101t/5-7/charts/s2.png)\n\n- `np.polyfit(months, assay, 1)` fits a straight line (degree 1) and returns two numbers: the **slope**, the change per month, and the **start**, the value at month 0.\n- `slope * future + start` works out the line's value at months 0 and 36; NumPy does the arithmetic on both at once.\n- Where the line meets 95: `(95 - start) / slope`, month 31.1.\n\nThe data stop at month 12; the line goes on to month 36. Drawing a line beyond the data is **extrapolation**. It assumes nothing changes: the same rate, the same storage, no sudden breakdown. The further from the data, the less it can be trusted. That is why stability studies keep testing, and why a shelf life rests mainly on real data.\n\n> **Shelf life from stability data.** For a medicine, the **shelf life** is how long it stays within every specification when stored as labelled. Guidelines such as **ICH Q1E** set how it is estimated from stability data, using confidence limits rather than the line itself, and how far beyond the data it may go. A straight line from `np.polyfit()` is the first step, not the whole method.",
+      "check": {
+        "type": "mcq",
+        "q": "The assay was tested at months 0, 10 and 20. At which month does the line reach 95%?",
+        "options": [
+          "25",
+          "50",
+          "20",
+          "5"
+        ],
+        "answer": 0,
+        "why": "The line falls 0.2 a month, so it takes 25 months to lose 5. But testing stopped at month 20. Month 25 is an extrapolation: a prediction that later tests must confirm.",
+        "snippet": "import numpy as np\n\nx = [0, 10, 20]\ny = [100, 98, 96]\nslope, start = np.polyfit(x, y, 1)\nprint(round((95 - start) / slope))",
+        "run": "import numpy as np\n\nx = [0, 10, 20]\ny = [100, 98, 96]\nslope, start = np.polyfit(x, y, 1)\nprint(round((95 - start) / slope))"
+      }
+    },
+    {
+      "id": "c3",
+      "title": "Correlation is not causation",
+      "md": "A scatter plot (5.2) shows whether two things rise together. The **correlation coefficient**, **r**, puts a number on it: +1 is a perfect rising line, −1 a perfect falling one, and 0 means no straight-line relation.\n\n```python\nimport matplotlib.pyplot as plt\nimport numpy as np\n\n# 8 districts, one monsoon month (illustrative data)\nparacetamol = [120, 180, 260, 310, 150, 400, 220, 350]   # strips sold (hundreds)\ndengue = [14, 25, 30, 44, 15, 52, 31, 40]                # dengue cases reported\n\nplt.scatter(paracetamol, dengue)\nplt.title(\"Paracetamol sales and dengue cases\")\nplt.xlabel(\"Paracetamol strips sold (hundreds)\")\nplt.ylabel(\"Dengue cases\")\nplt.show()\n\nr = np.corrcoef(paracetamol, dengue)[0, 1]\nprint(\"r:\", round(r, 2))\n```\n```\nr: 0.97\n```\n![Eight districts as dots rising from bottom left to top right: more paracetamol sold where there are more dengue cases](media/bp101t/5-7/charts/s3.png)\n\n- `np.corrcoef(x, y)` returns a 2 × 2 table of correlations; `[0, 1]` picks the one between x and y.\n- An r of 0.97 is a very strong correlation.\n\nDoes paracetamol cause dengue? Of course not. The arrow runs the other way: dengue causes fever, and fever sends people to buy paracetamol. A strong r says only that two things move together. It can't tell you which causes which, or whether a third thing drives both.\n\n> **Look for the confounder.** Suppose patients taking a sleeping pill have more falls. The pill may cause them, but sleeping pills are also given more often to older patients, who fall more anyway. Age is a **confounder**: a third factor linked to both. This is why new treatments are tested in **randomised** trials, where chance, not a doctor's choice, decides who gets the drug.",
+      "check": {
+        "type": "mcq",
+        "q": "Each dot is a hospital ward. What does this chart show?",
+        "options": [
+          "Taking more medicines causes the falls",
+          "Falls make patients take more medicines",
+          "The two rise together; age could be behind both",
+          "No link: the dots are not on one line"
+        ],
+        "answer": 2,
+        "why": "The dots rise together, so there is a strong correlation. It does not tell you why. Older patients take more medicines and also fall more, so age may be the confounder.",
+        "image": {
+          "src": "media/bp101t/5-7/charts/check-wards.png",
+          "alt": "Eight dots rising from bottom left to top right: wards where patients take more medicines have more falls in a month"
+        }
+      }
+    },
+    {
+      "id": "c4",
+      "title": "Is the difference bigger than the spread?",
+      "md": "Two means are never exactly equal. Before saying one drug works better, compare the difference with how much the patients vary.\n\n```python\nimport matplotlib.pyplot as plt\nimport numpy as np\n\n# Fall in pain score (0 to 10) after a week, 6 patients per drug (illustrative data)\ndrug_a = np.array([3, 5, 2, 4, 6, 4])\ndrug_b = np.array([5, 3, 6, 4, 5, 4])\n\nmeans = [drug_a.mean(), drug_b.mean()]\nsds = [drug_a.std(ddof=1), drug_b.std(ddof=1)]\n\nplt.bar([\"Drug A\", \"Drug B\"], means, yerr=sds, capsize=8)\nplt.title(\"Mean fall in pain score ± SD, n = 6 each\")\nplt.ylabel(\"Fall in pain score\")\nplt.show()\n\nprint(\"Drug A: mean\", means[0], \"SD\", round(sds[0], 1))\nprint(\"Drug B: mean\", means[1], \"SD\", round(sds[1], 1))\nprint(\"Difference:\", means[1] - means[0])\n```\n```\nDrug A: mean 4.0 SD 1.4\nDrug B: mean 4.5 SD 1.0\nDifference: 0.5\n```\n![Two bars, 4.0 and 4.5, with error bars so long that their ranges overlap almost completely](media/bp101t/5-7/charts/s4.png)\n\n- `plt.bar(..., yerr=sds, capsize=8)` adds error bars to bars, as `plt.errorbar()` did to points in 5.6.\n- The difference in means is 0.5, but the patients within each group differ by 1 to 1.4 points (the SD). The error bars overlap almost completely.\n\nWith six patients each and this much spread, the data can't tell the drugs apart. \"Drug B gives a bigger fall in pain\" would be a claim the chart does not support. Deciding properly needs more patients and a statistical test, which you will meet in biostatistics.\n\n> **Check n.** Always look for **n**, the number of patients or samples behind each mean. A mean of 6 patients can swing a lot when one patient changes; a mean of 600 hardly moves. A chart without n, or without error bars, hides how sure anyone can be.",
+      "check": {
+        "type": "mcq",
+        "q": "The lines on the bars show ± SD. In which study does the difference between the drugs stand out from the spread?",
+        "options": [
+          "Study 1: its error bars are short",
+          "Study 2: its error bars are long",
+          "Both: the gap is 2 in each study",
+          "Neither: a gap of 2 is always too small"
+        ],
+        "answer": 0,
+        "why": "The gap is 2 in both studies. In study 1 the patients differ little, so the gap stands out. In study 2 the error bars overlap heavily, so the gap could easily be chance. A statistical test, and n, would settle it.",
+        "image": {
+          "src": "media/bp101t/5-7/charts/check-spread.png",
+          "alt": "Two bar charts side by side. In both, drug A is 4 and drug B is 6. The error bars are very short in study 1 and very long, overlapping, in study 2"
+        }
+      }
+    },
+    {
+      "id": "c5",
+      "title": "Relative and absolute: what \"50% fewer\" means",
+      "md": "Trial results are often given as a **relative** change: \"cuts heart attacks by 50%\". That sounds large. Look at the actual rates.\n\n```python\nimport matplotlib.pyplot as plt\n\n# A one-year trial, 1000 patients per group (illustrative data)\nplacebo = 20 / 1000 * 100     # % who had a heart attack\ndrug = 10 / 1000 * 100\n\nbars = plt.bar([\"Placebo\", \"Drug\"], [placebo, drug])\nplt.bar_label(bars, fmt=\"%.1f %%\")\nplt.title(\"Heart attacks in one year\")\nplt.ylabel(\"Patients (%)\")\nplt.ylim(0, 2.5)          # the axis starts at 0\nplt.show()\n\nrelative = (placebo - drug) / placebo * 100\nabsolute = placebo - drug\nprint(\"Relative risk reduction:\", round(relative), \"%\")\nprint(\"Absolute risk reduction:\", round(absolute, 1), \"percentage points\")\nprint(\"Treat\", round(100 / absolute), \"patients for a year to prevent 1 heart attack\")\n```\n```\nRelative risk reduction: 50 %\nAbsolute risk reduction: 1.0 percentage points\nTreat 100 patients for a year to prevent 1 heart attack\n```\n![Two bars on an axis from 0 to 2.5: placebo 2.0% and drug 1.0%](media/bp101t/5-7/charts/s5.png)\n\n- `plt.ylim(0, 2.5)` starts the axis at 0, so the bars' lengths are honest; `plt.bar_label(bars, fmt=\"%.1f %%\")` writes each value on its bar (5.5). In `fmt`, `%.1f` means one decimal and `%%` prints a % sign.\n- **Relative risk reduction**: (2.0 − 1.0) / 2.0 = 50%.\n- **Absolute risk reduction**: 2.0 − 1.0 = 1.0 percentage point, 1 patient in 100.\n- **Number needed to treat (NNT)**: 100 / 1.0 = 100 patients treated for a year to prevent one heart attack.\n\nAll three are true. The 50% is real, but it means 1 patient in 100 benefits, while all 100 take the drug, pay for it, and risk its side effects. A patient deciding needs the absolute numbers.\n\n> **Charts in drug promotion.** A brochure that shows only the relative reduction, or bars on an axis that starts at 0.9, can turn a small benefit into a big one. India's **Uniform Code for Pharmaceutical Marketing Practices (UCPMP 2024)** requires claims in drug promotion to be accurate, balanced and backed by evidence. As a pharmacist, read the axis, ask for the absolute numbers and n, and give patients both.",
+      "check": {
+        "type": "mcq",
+        "q": "\"50% fewer strokes!\" The code uses the % of patients who had a stroke. How many must be treated to prevent one?",
+        "options": [
+          "50",
+          "500",
+          "2",
+          "200"
+        ],
+        "answer": 1,
+        "why": "The drop from 0.4% to 0.2% is 50% in relative terms, but only 0.2 percentage points in absolute terms. 100 / 0.2 = 500, so 500 patients take the drug for one to benefit.",
+        "snippet": "placebo = 0.4\ndrug = 0.2\nprint(round(100 / (placebo - drug)))",
+        "run": "placebo = 0.4\ndrug = 0.2\nprint(round(100 / (placebo - drug)))"
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "The assay falls 0.5 a month. Fit a line, and find the month when it reaches 90. Put the lines in the order that works.",
+        "lines": [
+          {
+            "text": "import numpy as np",
+            "indent": 0
+          },
+          {
+            "text": "x = np.array([0, 6, 12])",
+            "indent": 0
+          },
+          {
+            "text": "y = 100 - 0.5 * x",
+            "indent": 0
+          },
+          {
+            "text": "slope, start = np.polyfit(x, y, 1)",
+            "indent": 0
+          },
+          {
+            "text": "month = round((90 - start) / slope)",
+            "indent": 0
+          },
+          {
+            "text": "print(\"Reaches 90 % at month\", month)",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "Both errors come from the NumPy functions used to fit and measure.\n\n**x and y of different lengths**\n\n`np.polyfit()` needs one y value for every x value. Here `assay` is missing the month 12 result. Check with `len(months)` and `len(assay)`; a missing result is a gap to report, not a number to invent.\n\n```python\nimport numpy as np\n\nmonths = [0, 3, 6, 9, 12]\nassay = [100.1, 99.6, 99.0, 98.7]\nslope, start = np.polyfit(months, assay, 1)\n```\n\n```text\nTypeError: expected x and y to have same length\n```\n\n**Rounding the whole correlation table**\n\n`np.corrcoef()` returns a 2 × 2 array, not one number, and Python's `round()` can't round an array. Pick the one value first: `r = np.corrcoef(x, y)[0, 1]`.\n\n```python\nimport numpy as np\n\nx = [1, 2, 3, 4]\ny = [2, 4, 5, 8]\nr = np.corrcoef(x, y)\nprint(round(r, 2))\n```\n\n```text\nTypeError: type numpy.ndarray doesn't define __round__ method\n```",
+      "check": {
+        "type": "mcq",
+        "q": "What happens when you run this?",
+        "options": [
+          "It prints (2, 2) and then 1.0",
+          "It prints 1.0 and then 1.0",
+          "It prints nothing, only a TypeError",
+          "It prints (2, 2), then a TypeError"
+        ],
+        "answer": 3,
+        "why": "np.corrcoef() gives a 2 × 2 table, so its shape prints first. round() cannot round a whole table. Pick the one value you need: round(r[0, 1], 2).",
+        "snippet": "import numpy as np\n\nx = [1, 2, 3]\ny = [2, 4, 6]\nr = np.corrcoef(x, y)\nprint(r.shape)\nprint(round(r, 2))"
+      }
+    },
+    {
+      "id": "p1",
+      "title": "Against the limits",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Set the y axis from **3.5 to 6.5** and draw both limits with **plt.axhline()**. Then print the highest pH and whether every value is within 4.0 to 6.0. The output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\n\n# pH of a syrup in a stability study; the limits are 4.0 to 6.0 (illustrative data)\nmonths = [0, 3, 6, 9, 12]\nph = [4.8, 4.9, 5.0, 5.1, 5.3]\n\nplt.plot(months, ph, marker=\"o\")\nplt.xlabel(\"Month\")\nplt.ylabel(\"pH\")\n# Set the y axis from 3.5 to 6.5, draw both limits, then print the highest pH\n# and whether every value is within 4.0 to 6.0\n",
+        "expectedOutput": "Highest pH: 5.3\nWithin 4.0 to 6.0: True",
+        "hints": [
+          "plt.ylim(3.5, 6.5), then plt.axhline(4.0, color=\"red\") and plt.axhline(6.0, color=\"red\"), then plt.show().",
+          "max(ph) gives the highest. Within the limits: min(ph) >= 4.0 and max(ph) <= 6.0"
+        ],
+        "mustContain": [
+          "plt.ylim(",
+          "plt.axhline("
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Where is the impurity heading?",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Fit a straight line with **np.polyfit()**, draw it out to month 24, and print the predicted impurity at month 24 and whether it is over the 0.5% limit. The output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\nimport numpy as np\n\n# A degradation impurity (%) in a stability study; the limit is 0.5 % (illustrative data)\nmonths = [0, 3, 6, 9, 12]\nimpurity = [0.10, 0.16, 0.21, 0.27, 0.34]\n\nplt.plot(months, impurity, \"o\")\nplt.axhline(0.5, color=\"red\")\n# Fit a straight line with np.polyfit(), draw it out to month 24,\n# then print the predicted impurity at month 24 (2 decimals) and whether it is over 0.5\n",
+        "expectedOutput": "Predicted at month 24: 0.57 %\nOver 0.5 %: True",
+        "hints": [
+          "slope, start = np.polyfit(months, impurity, 1); future = np.array([0, 24]); plt.plot(future, slope * future + start, \"--\")",
+          "at_24 = slope * 24 + start; print(\"Predicted at month 24:\", round(at_24, 2), \"%\")"
+        ],
+        "mustContain": [
+          "np.polyfit(",
+          "plt.plot("
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "p3",
+      "title": "A strong correlation",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Draw a **scatter plot** of ADR reports against pharmacies, then work out **r** with **np.corrcoef()** and print it to 2 decimals. The output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\nimport numpy as np\n\n# 8 districts: number of pharmacies, and ADR reports sent in one year (illustrative data)\npharmacies = [35, 60, 48, 90, 25, 72, 55, 40]\nadr_reports = [21, 40, 30, 55, 12, 47, 33, 28]\n\n# Draw a scatter plot, then work out r with np.corrcoef() and print it (2 decimals)\n",
+        "expectedOutput": "r: 0.99",
+        "hints": [
+          "plt.scatter(pharmacies, adr_reports), with axis labels and plt.show().",
+          "r = np.corrcoef(pharmacies, adr_reports)[0, 1], then print(\"r:\", round(r, 2))"
+        ],
+        "mustContain": [
+          "plt.scatter(",
+          "np.corrcoef("
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "p4",
+      "title": "Relative, absolute, NNT",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Work out the **relative risk reduction**, the **absolute risk reduction** and the **NNT**, and print them. The output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\n\n# A trial, 500 patients per group: % who had a stroke in two years (illustrative data)\nplacebo = 40 / 500 * 100\ndrug = 30 / 500 * 100\n\nbars = plt.bar([\"Placebo\", \"Drug\"], [placebo, drug])\nplt.bar_label(bars, fmt=\"%.1f %%\")\nplt.ylim(0, 10)\nplt.show()\n\n# Work out and print the relative risk reduction, the absolute risk reduction and the NNT\n",
+        "expectedOutput": "Relative: 25 %\nAbsolute: 2.0 percentage points\nNNT: 50",
+        "hints": [
+          "relative = (placebo - drug) / placebo * 100 and absolute = placebo - drug",
+          "Print round(relative), round(absolute, 1) and round(100 / absolute)."
+        ],
+        "mustContain": [
+          "placebo - drug"
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "A brochure shows \"60% fewer strokes\" with bars on an axis starting at 1.5%. What should a pharmacist do?",
+        "options": [
+          "Pass the claim on to patients",
+          "Ask for the actual rates, n and the absolute reduction",
+          "Ignore all trials",
+          "Redraw it with a log scale"
+        ],
+        "answer": 1,
+        "why": "A relative claim and a truncated axis can make a small benefit look large. The absolute numbers show what a patient can expect."
+      }
+    }
   ]
 }

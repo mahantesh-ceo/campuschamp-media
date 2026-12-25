@@ -157,12 +157,41 @@ def too_fast():
     plt.ylabel("Drug released (%)")
 
 
+def small_fall():
+    x = [0, 3, 6, 9, 12]
+    plt.plot(x, [99.0, 98.8, 98.5, 98.3, 98.0], marker="o")
+    plt.xticks(x)
+    plt.yticks([98.0, 98.5, 99.0])
+    plt.grid(True, alpha=0.4)
+    plt.xlabel("Month")
+    plt.ylabel("Assay (%)")
+
+
+def wards():
+    plt.scatter([3, 4, 5, 6, 7, 8, 9, 10], [2, 4, 3, 6, 7, 7, 10, 11])
+    plt.xticks(range(2, 12, 2))
+    plt.yticks(range(0, 13, 2))
+    plt.xlabel("Medicines per patient")
+    plt.ylabel("Falls in a month")
+
+
+def two_studies():
+    axes = plt.gcf().subplots(1, 2, sharey=True)
+    for ax, name, sd in zip(axes, ("Study 1", "Study 2"), (0.4, 3)):
+        ax.bar(["A", "B"], [4, 6], yerr=[sd, sd], capsize=8)
+        ax.set_title(name)
+        ax.set_xlabel("Drug")
+        ax.set_ylim(0, 10)
+    axes[0].set_ylabel("Fall in pain score")
+
+
 CHARTS = {"5-1": {"check-style": drying, "check-limits": fridge},
           "5-2": {"check-relation": disintegrant, "check-spread": shifts},
           "5-3": {"check-names": dissolution, "check-legend": impurity, "check-axis": same_assay},
           "5-4": {"check-parts": one_dose, "check-window": window, "check-log": log_fall},
           "5-5": {"check-axis": cut_axis, "check-stacked": serious_part},
-          "5-6": {"check-first": fast_slow, "check-s1": stage_s1, "check-limits": too_fast}}
+          "5-6": {"check-first": fast_slow, "check-s1": stage_s1, "check-limits": too_fast},
+          "5-7": {"check-axis": small_fall, "check-wards": wards, "check-spread": two_studies}}
 
 
 def main(ids):
