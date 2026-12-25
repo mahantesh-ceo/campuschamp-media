@@ -20,7 +20,7 @@ else:
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 BP_DIR = os.path.join(ROOT, "content", "bp101t")
 FORBIDDEN = ["id", "media", "clip", "film", "practice", "type", "mode", "answer", "blanks", "wrong", "lines",
-             "distractors", "starterCode", "expectedOutput", "mustContain", "run", "stdin", "snippet"]
+             "distractors", "starterCode", "expectedOutput", "mustContain", "run", "stdin", "snippet", "image", "plot"]
 
 # Video budget (founder, 2026-12-15): one concept film per lesson; walkthrough, practice and recap bites
 # have no video; error bites use shared clips from error-films.json.
@@ -214,6 +214,21 @@ def lesson_errors(lesson_dir, langs=("hi", "kn")):
             for k in ("starterCode", "expectedOutput", "stdin"):
                 if c.get(k) != t.get(k):
                     e.append(f"{lid}: practice mismatch: bite {p.get('id')} {k} differs from task {i + 1}")
+            if bool(c.get("plot")) != bool((t.get("check") or {}).get("plot")):
+                e.append(f"{lid}: practice mismatch: bite {p.get('id')} plot differs from task {i + 1}")
+
+    # Charts: the ones in the text, and the one a question asks the student to read
+    for b in bites:
+        srcs = re.findall(r"!\[[^\]]*\]\(([^)\s]+)\)", b.get("md") or "")
+        if "image" in _chk(b):
+            im = _chk(b)["image"]
+            if not isinstance(im, dict) or any(not str(im.get(k) or "").strip() for k in ("src", "alt")):
+                e.append(f"{lid}: bite {b.get('id')}: image needs src and alt")
+            else:
+                srcs.append(im["src"])
+        for src in srcs:
+            if not src.startswith("https:") and not os.path.isfile(os.path.join(ROOT, src)):
+                e.append(f"{lid}: bite {b.get('id')}: picture {src!r} not found")
 
     for b in bites:
         if isinstance(b.get("media"), dict) and b["media"].get("kind") == "video":

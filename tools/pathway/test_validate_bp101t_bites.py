@@ -205,6 +205,31 @@ class T(unittest.TestCase):
             en["bites"][-1]["check"]["stdin"] = "Ananya"
         self.assertEqual(lesson_errors(self.build(ok)), [])
 
+    def test_practice_chart_rule_must_match_task(self):
+        def m(en):
+            en["tasks"][-1]["check"] = {"plot": True}
+        self.has(lesson_errors(self.build(m)), "plot differs from task")
+        def m(en):
+            en["tasks"][-1]["check"] = {"plot": True}
+            en["bites"][-1]["check"]["plot"] = True
+        self.assertEqual(lesson_errors(self.build(m)), [])
+
+    def test_question_chart_needs_a_file_and_a_description(self):
+        def put(image):
+            def m(en):
+                en["bites"][0]["check"]["image"] = image
+            return lesson_errors(self.build(m))
+        real = "media/bp101t/5-1/charts/s1.png"
+        self.assertEqual(put({"src": real, "alt": "A falling line"}), [])
+        self.has(put({"src": real, "alt": " "}), "image needs src and alt")
+        self.has(put({"src": "media/bp101t/5-1/charts/none.png", "alt": "x"}), "not found")
+        self.has(put(real), "image needs src and alt")
+
+    def test_text_chart_must_exist(self):
+        def m(en):
+            en["bites"][0]["md"] = "![x](media/bp101t/5-1/charts/none.png)"
+        self.has(lesson_errors(self.build(m)), "not found")
+
     def test_write_stdin_must_be_text(self):
         c = {"type": "write", "prompt": "p", "starterCode": "", "expectedOutput": "1", "hints": [], "stdin": 4}
         self.has(check_errors(c), "stdin must be text")

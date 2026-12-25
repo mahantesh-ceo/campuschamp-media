@@ -121,7 +121,8 @@ def propose_bites(lesson, videos):
                                 "expectedOutput": t.get("expectedOutput", ""),
                                 "hints": t.get("hints", []),
                                 "mustContain": (t.get("check") or {}).get("mustContain", []),
-                                **({"stdin": t["stdin"]} if t.get("stdin") else {})}})
+                                **({"stdin": t["stdin"]} if t.get("stdin") else {}),
+                                **({"plot": True} if (t.get("check") or {}).get("plot") else {})}})
 
     exam = lesson.get("exam") or {}
     if (exam.get("short") or []) + (exam.get("long") or []):

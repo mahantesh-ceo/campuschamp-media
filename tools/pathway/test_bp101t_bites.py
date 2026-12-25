@@ -139,6 +139,13 @@ class T(unittest.TestCase):
                                       {"text": "print(x)", "indent": 1}, {"text": "y = 2", "indent": 0},
                                       {"text": "z = 3", "indent": 0}])
 
+    def test_practice_check_carries_the_chart_rule(self):
+        L = lesson()
+        L["tasks"][1]["check"]["plot"] = True
+        p = by_id(propose_bites(L, {}))
+        self.assertIs(p["p2"]["check"]["plot"], True)
+        self.assertNotIn("plot", p["p1"]["check"])
+
     def test_practice_check_carries_task_stdin(self):
         L = lesson()
         L["tasks"][1]["stdin"] = "Ananya\n52"
