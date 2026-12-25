@@ -265,11 +265,11 @@
       "q": "Which brackets make a dictionary?",
       "options": [
         "[ ]",
-        "( )",
         "{ }",
+        "( )",
         "< >"
       ],
-      "answer": 2,
+      "answer": 1,
       "why": "Dictionaries use curly braces with key: value pairs.",
       "code": false
     },
@@ -277,11 +277,11 @@
       "q": "t = (5, 10)\nt[0] = 7\n\nWhat happens?",
       "options": [
         "t becomes (7, 10)",
-        "TypeError: tuples can't be changed",
         "t becomes (5, 7)",
+        "TypeError: tuples can't be changed",
         "Nothing happens"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "Tuples are immutable, so item assignment gives a TypeError.",
       "code": true
     },
@@ -302,10 +302,10 @@
       "options": [
         "None",
         "0",
-        "KeyError",
-        "An empty string"
+        "An empty string",
+        "KeyError"
       ],
-      "answer": 2,
+      "answer": 3,
       "why": "A missing key raises KeyError; get() avoids it.",
       "code": true
     },
@@ -313,11 +313,11 @@
       "q": "stock = {\"Aspirin\": 20}\nprint(stock.get(\"Insulin\", 0))\n\nWhat does this print?",
       "options": [
         "20",
-        "0",
         "None",
+        "0",
         "KeyError"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "Insulin isn't a key, so get() returns the default, 0.",
       "code": true
     },
@@ -326,10 +326,10 @@
       "options": [
         "A list",
         "A tuple",
-        "A dictionary",
-        "A string"
+        "A string",
+        "A dictionary"
       ],
-      "answer": 2,
+      "answer": 3,
       "why": "A dictionary lets you look each detail up by its name.",
       "code": false
     }

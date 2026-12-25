@@ -290,23 +290,23 @@
       "q": "In nested code, how does Python know which if an else belongs to?",
       "options": [
         "The nearest if above it",
-        "The indentation",
         "The first if in the program",
+        "The indentation",
         "It guesses"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "An else pairs with the if at the same indentation.",
       "code": false
     },
     {
       "q": "Which single line means the same as this nested code (with no else)?\n\nif a:\n    if b:\n        print(\"OK\")",
       "options": [
-        "if a or b:",
         "if a and b:",
+        "if a or b:",
         "if not a:",
         "if a == b:"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "Both conditions must be True to reach print, which is exactly what and means.",
       "code": true
     },
@@ -326,23 +326,23 @@
       "q": "age = 15\nif age >= 18:\n    if age >= 65:\n        print(\"Senior\")\n    else:\n        print(\"Adult\")\nelse:\n    print(\"Minor\")\n\nWhat does this print?",
       "options": [
         "Senior",
-        "Adult",
         "Minor",
+        "Adult",
         "Nothing"
       ],
-      "answer": 2,
+      "answer": 1,
       "why": "15 >= 18 is False, so Python skips the whole outer block and runs the outer else.",
       "code": true
     },
     {
       "q": "dose is created only inside an if block whose condition was False, then printed after the if. What happens?",
       "options": [
+        "NameError",
         "It prints 0",
         "It prints None",
-        "NameError",
         "SyntaxError"
       ],
-      "answer": 2,
+      "answer": 0,
       "why": "The line that creates dose never ran, so the name doesn't exist yet.",
       "code": false
     }

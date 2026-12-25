@@ -264,12 +264,12 @@
     {
       "q": "Which keyword defines a function in Python?",
       "options": [
-        "function",
         "def",
+        "function",
         "define",
         "fun"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "Functions are defined with def, a name, brackets and a colon.",
       "code": false
     },
@@ -277,11 +277,11 @@
       "q": "def double(x):\n    return x * 2\n\nprint(double(4))\n\nWhat does this print?",
       "options": [
         "4",
-        "8",
         "x * 2",
+        "8",
         "None"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "double(4) returns 4 * 2, which is 8.",
       "code": true
     },
@@ -290,22 +290,22 @@
       "options": [
         "0",
         "An empty string",
-        "None",
-        "An error"
+        "An error",
+        "None"
       ],
-      "answer": 2,
+      "answer": 3,
       "why": "Without return, Python gives back None.",
       "code": false
     },
     {
       "q": "In def child_dose(weight, mg_per_kg):, what is weight?",
       "options": [
-        "An argument",
         "A parameter",
+        "An argument",
         "A return value",
         "A keyword"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "Names inside the brackets of def are parameters; the values passed in a call are arguments.",
       "code": true
     },
@@ -314,10 +314,10 @@
       "options": [
         "Hello",
         "Hello name",
-        "Hello Patient",
-        "Error"
+        "Error",
+        "Hello Patient"
       ],
-      "answer": 2,
+      "answer": 3,
       "why": "No argument was passed, so the default value \"Patient\" is used.",
       "code": true
     },
@@ -325,11 +325,11 @@
       "q": "What happens to lines written after return inside a function?",
       "options": [
         "They run after the return",
-        "They run first",
         "They never run",
+        "They run first",
         "They cause an error"
       ],
-      "answer": 2,
+      "answer": 1,
       "why": "return ends the function immediately.",
       "code": false
     }

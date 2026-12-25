@@ -287,11 +287,11 @@
       "q": "What does `pd.read_csv(\"stock.csv\")` give you?",
       "options": [
         "A list of lines",
-        "A DataFrame, with the header as column names",
         "A dictionary",
+        "A DataFrame, with the header as column names",
         "The file's text as one string"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "read_csv builds a DataFrame: the header row becomes the column names, every other line a row."
     },
     {
@@ -308,12 +308,12 @@
     {
       "q": "You read an instrument file and `shape` says (40, 1), though you can see three columns of numbers in it. What is the most likely cause?",
       "options": [
-        "The file is empty",
         "The values are separated by something other than commas, so sep is wrong",
+        "The file is empty",
         "pandas cannot read text files",
         "The index is missing"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "One column means pandas found nothing to split on. Find the real separator, often a tab, and pass it as sep."
     },
     {
@@ -330,12 +330,12 @@
     {
       "q": "A DataFrame with the index 0, 1, 2 is saved with `df.to_csv(\"orders.csv\")` and read back. What appears?",
       "options": [
-        "Exactly the same table",
         "An extra column called Unnamed: 0",
+        "Exactly the same table",
         "A FileNotFoundError",
         "An empty table"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "to_csv wrote the made-up index as a column without a name. Use index=False for such tables.",
       "code": true
     },
@@ -343,11 +343,11 @@
       "q": "Why do numbers from read_csv not need float() like they did with csv.DictReader?",
       "options": [
         "They are still text, you just cannot see it",
-        "pandas works out each column's type while reading, and turns number columns into numbers",
         "CSV files store numbers in binary",
-        "print() converts them"
+        "print() converts them",
+        "pandas works out each column's type while reading, and turns number columns into numbers"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "csv.DictReader hands back every value as text. read_csv looks at each column and stores numbers as numbers."
     }
   ],

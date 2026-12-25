@@ -266,22 +266,22 @@
       "q": "Which command installs NumPy?",
       "options": [
         "import numpy",
-        "pip install numpy",
         "install numpy",
-        "python numpy"
+        "python numpy",
+        "pip install numpy"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "pip install downloads and installs a library. import only uses one that is already installed."
     },
     {
       "q": "Which of these comes with Python, with nothing to install?",
       "options": [
-        "math",
         "numpy",
         "pandas",
+        "math",
         "matplotlib"
       ],
-      "answer": 0,
+      "answer": 2,
       "why": "math is part of the standard library. The others are third-party libraries."
     },
     {
@@ -299,12 +299,12 @@
     {
       "q": "After import numpy as np, how do you use NumPy?",
       "options": [
-        "numpy.mean()",
         "np.mean()",
+        "numpy.mean()",
         "as.mean()",
         "import.mean()"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "The alias np replaces the name numpy.",
       "code": true
     },
@@ -322,12 +322,12 @@
     {
       "q": "Where do you type pip install numpy?",
       "options": [
-        "In a terminal or command prompt",
         "Inside print()",
+        "In a terminal or command prompt",
         "At the top of a .py file",
         "At the >>> prompt"
       ],
-      "answer": 0,
+      "answer": 1,
       "why": "pip is a command for the terminal, not Python code."
     }
   ],

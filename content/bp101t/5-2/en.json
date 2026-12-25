@@ -330,55 +330,55 @@
       "q": "In a histogram, what does the height of a bar show?",
       "options": [
         "The value of one tablet",
-        "How many values fall in that bin",
         "The average of the bin",
+        "How many values fall in that bin",
         "The order of measurement"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "Each bar counts the values between its two bin edges."
     },
     {
       "q": "A scatter plot of hardness against disintegration time has a correlation of 0.99. What does that mean?",
       "options": [
         "Hardness causes 99% of disintegration",
-        "The two rise together, almost in a straight line",
         "There is no relationship",
-        "One rises as the other falls"
+        "One rises as the other falls",
+        "The two rise together, almost in a straight line"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "Near +1 means a strong positive straight-line relationship. Correlation alone does not prove cause."
     },
     {
       "q": "What is the line inside the box of a box plot?",
       "options": [
         "The mean",
-        "The median",
         "The maximum",
+        "The median",
         "The limit"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "The middle line is the median; the box runs from Q1 to Q3."
     },
     {
       "q": "Q1 = 80 and Q3 = 84. Above which value is a point an outlier?",
       "options": [
         "84",
-        "88",
         "90",
+        "88",
         "94"
       ],
-      "answer": 2,
+      "answer": 1,
       "why": "IQR = 4, so the upper fence is 84 + 1.5 × 4 = 90."
     },
     {
       "q": "Which draws two box plots side by side?",
       "options": [
-        "plt.boxplot(a, b)",
         "plt.boxplot([a, b], labels=[\"A\", \"B\"])",
+        "plt.boxplot(a, b)",
         "plt.box([a, b])",
         "plt.hist([a, b])"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "boxplot takes one list holding the groups; labels names each box.",
       "code": true
     }

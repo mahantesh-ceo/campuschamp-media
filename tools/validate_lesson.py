@@ -53,6 +53,10 @@ def check(lesson):
     for q in d["quiz"]:
         if not 0 <= q["answer"] < len(q["options"]):
             bad.append(f"quiz answer index out of range: {q['q'][:40]}")
+    # The site shows options as written: a quiz whose answers are mostly B can be passed by tapping B
+    right = [q["answer"] for q in d["quiz"]]
+    if len(right) >= 5 and max(map(right.count, right)) > (len(right) + 1) // 2:
+        bad.append("quiz answers sit mostly in one position: run tools/pathway/balance_answers.py --quiz")
     print(f"{lesson}: {'OK' if not bad else str(len(bad)) + ' problem(s)'}")
     for b in bad:
         print("  -", b)

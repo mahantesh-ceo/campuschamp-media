@@ -283,11 +283,11 @@
       "q": "A patient weighs 72 kg and is 1.80 m tall. What is the BMI?",
       "options": [
         "40.0",
-        "22.2",
         "20.0",
-        "25.9"
+        "25.9",
+        "22.2"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "72 ÷ 1.80² = 72 ÷ 3.24 ≈ 22.2.",
       "code": false
     },
@@ -295,11 +295,11 @@
       "q": "Which formula is Young's rule?",
       "options": [
         "weight ÷ 70 × adult dose",
-        "age ÷ (age + 12) × adult dose",
         "age × 12 ÷ adult dose",
+        "age ÷ (age + 12) × adult dose",
         "adult dose ÷ age"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "Young's rule uses age: age ÷ (age + 12) × adult dose.",
       "code": false
     },
@@ -307,23 +307,23 @@
       "q": "Using the bmi_category function from this lesson, what does bmi_category(30) return?",
       "options": [
         "Normal",
-        "Overweight",
         "Obese",
+        "Overweight",
         "Error"
       ],
-      "answer": 2,
+      "answer": 1,
       "why": "30 < 30 is False, so none of the conditions is True and the else branch returns Obese.",
       "code": true
     },
     {
       "q": "What is round(166.67)?",
       "options": [
-        "166",
         "167",
+        "166",
         "166.7",
         "170"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "round() gives the nearest whole number: 167.",
       "code": true
     },
@@ -343,11 +343,11 @@
       "q": "What does 1.70 ** 2 calculate?",
       "options": [
         "1.70 × 2",
-        "1.70 × 1.70",
         "1.70 ÷ 2",
-        "1.70 + 2"
+        "1.70 + 2",
+        "1.70 × 1.70"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "** is the power operator: 1.70 squared.",
       "code": true
     }

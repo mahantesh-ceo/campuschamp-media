@@ -262,23 +262,23 @@
     {
       "q": "What data type does input() always give?",
       "options": [
+        "str",
         "int",
         "float",
-        "str",
         "bool"
       ],
-      "answer": 2,
+      "answer": 0,
       "why": "input() always gives text (a string), even when the user types a number."
     },
     {
       "q": "x = input(\"Number: \") and the user types 20. What does print(x * 2) show?",
       "options": [
-        "2020",
         "40",
+        "2020",
         "40.0",
         "Error"
       ],
-      "answer": 0,
+      "answer": 1,
       "why": "x is the text \"20\", and * repeats text.",
       "code": true
     },
@@ -287,34 +287,34 @@
       "options": [
         "A B",
         "A,B",
-        "AB",
-        "A\"\"B"
+        "A\"\"B",
+        "AB"
       ],
-      "answer": 2,
+      "answer": 3,
       "why": "sep=\"\" puts nothing between the items.",
       "code": true
     },
     {
       "q": "dose = 500. Which line prints Dose: 500 mg?",
       "options": [
+        "print(f\"Dose: {dose} mg\")",
         "print(\"Dose: {dose} mg\")",
         "print(f\"Dose: dose mg\")",
-        "print(\"Dose: \" + dose + \" mg\")",
-        "print(f\"Dose: {dose} mg\")"
+        "print(\"Dose: \" + dose + \" mg\")"
       ],
-      "answer": 3,
+      "answer": 0,
       "why": "Only the f-string with {dose} puts the value inside the text.",
       "code": true
     },
     {
       "q": "What does print(f\"{2 / 3:.2f}\") show?",
       "options": [
-        "0.67",
         "0.66",
         "0.6666666666666666",
-        "2/3"
+        "2/3",
+        "0.67"
       ],
-      "answer": 0,
+      "answer": 3,
       "why": ":.2f shows two decimal places, rounded: 0.67.",
       "code": true
     },
@@ -322,11 +322,11 @@
       "q": "What does print(\"Hi\", end=\"!\") show?",
       "options": [
         "Hi",
-        "Hi!",
         "Hi !",
+        "Hi!",
         "!Hi"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "end=\"!\" prints ! at the end instead of a new line.",
       "code": true
     }

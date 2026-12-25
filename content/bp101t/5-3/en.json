@@ -331,12 +331,12 @@
     {
       "q": "Which line gives the y axis the name *Glucose (mg/dL)*?",
       "options": [
-        "plt.title(\"Glucose (mg/dL)\")",
         "plt.ylabel(\"Glucose (mg/dL)\")",
+        "plt.title(\"Glucose (mg/dL)\")",
         "plt.legend(\"Glucose (mg/dL)\")",
         "plt.yticks(\"Glucose (mg/dL)\")"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "ylabel names the y axis; title names the whole chart.",
       "code": true
     },
@@ -354,23 +354,23 @@
     {
       "q": "Why set `plt.ylim(0, 200)` on a chart of a fall from 182 to 127?",
       "options": [
-        "To make the fall look bigger",
         "To show the change at its true size",
+        "To make the fall look bigger",
         "Because Matplotlib cannot draw without it",
         "To add a grid"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "An automatic zoom can exaggerate a change. Starting from 0 shows its real size."
     },
     {
       "q": "What does `plt.annotate(\"Dose 1000 mg\", xy=(8, 152), xytext=(9, 175), arrowprops={\"arrowstyle\": \"->\"})` draw?",
       "options": [
         "A line from day 8 to day 9",
-        "The note at (9, 175) with an arrow to the point (8, 152)",
         "A shaded band",
+        "The note at (9, 175) with an arrow to the point (8, 152)",
         "A second chart"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "xytext is where the note goes; xy is the point the arrow points at."
     },
     {
@@ -378,10 +378,10 @@
       "options": [
         "plt.title(\"Left\")",
         "ax1.title(\"Left\")",
-        "ax1.set_title(\"Left\")",
-        "fig.title(\"Left\")"
+        "fig.title(\"Left\")",
+        "ax1.set_title(\"Left\")"
       ],
-      "answer": 2,
+      "answer": 3,
       "why": "Axes methods put set_ in front: set_title, set_xlabel, set_ylabel. ax1.title(...) raises a TypeError.",
       "code": true
     },

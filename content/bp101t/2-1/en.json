@@ -274,23 +274,23 @@
       "q": "What must come at the end of an if line?",
       "options": [
         "A semicolon ;",
-        "A colon :",
         "A full stop .",
+        "A colon :",
         "Nothing"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "if, elif and else lines all end with a colon.",
       "code": false
     },
     {
       "q": "In an if-elif-else chain, how many blocks run?",
       "options": [
-        "All the True ones",
         "Exactly one",
+        "All the True ones",
         "At least two",
         "None"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "Python runs the first block whose condition is True (or else), then skips the rest.",
       "code": false
     },
@@ -310,11 +310,11 @@
       "q": "What does elif mean?",
       "options": [
         "End if",
-        "Else if",
         "Either if",
-        "Exit if"
+        "Exit if",
+        "Else if"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "elif is short for \"else if\": check another condition.",
       "code": false
     },

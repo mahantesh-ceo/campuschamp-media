@@ -311,12 +311,12 @@
     {
       "q": "You read a row from a CSV file. What should you usually do before comparing its numbers?",
       "options": [
-        "Sort it",
         "Convert the text values with float() or int()",
+        "Sort it",
         "Write it to a new file",
         "Nothing"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "CSV values are text; comparisons and maths need numbers.",
       "code": false
     },
@@ -324,23 +324,23 @@
       "q": "The assay limit is 95 to 105. Which condition is True for a passing assay a?",
       "options": [
         "a > 95 or a < 105",
-        "95 <= a <= 105",
         "a == 100",
+        "95 <= a <= 105",
         "a < 95 and a > 105"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "A chained comparison checks both ends of the range.",
       "code": true
     },
     {
       "q": "A batch must be rejected if it fails the assay OR the dissolution test. Which operator joins the two fail conditions?",
       "options": [
-        "and",
         "or",
+        "and",
         "not",
         "=="
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "Failing any one test is enough to reject the batch.",
       "code": true
     },
@@ -348,11 +348,11 @@
       "q": "Why write the report to qc_report.csv instead of opening qc.csv with \"w\"?",
       "options": [
         "It's faster",
-        "\"w\" would erase the original lab results",
         "CSV files can't be reopened",
+        "\"w\" would erase the original lab results",
         "The report must be a different format"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "Write mode erases a file first; never overwrite the raw data.",
       "code": false
     },
@@ -360,11 +360,11 @@
       "q": "assay = np.array([99.2, 94.1, 101.5])\nprint((assay < 95).sum())\n\nWhat does this print?",
       "options": [
         "94.1",
-        "1",
         "2",
-        "True"
+        "True",
+        "1"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "One value is below 95, and True counts as 1.",
       "code": true
     },

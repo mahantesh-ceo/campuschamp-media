@@ -302,11 +302,11 @@
       "q": "What does `qc[[\"batch\", \"assay\"]]` give you?",
       "options": [
         "The value in row batch, column assay",
-        "A DataFrame with only the batch and assay columns",
         "A KeyError",
-        "A Series named batch"
+        "A Series named batch",
+        "A DataFrame with only the batch and assay columns"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "The inner brackets make a list of names; a list of columns gives a smaller DataFrame.",
       "code": true
     },
@@ -314,45 +314,45 @@
       "q": "What is `qc[\"assay\"] < 95`?",
       "options": [
         "The batches with low assay",
-        "One True or False",
         "A Series of True and False, one per batch",
+        "One True or False",
         "The number of low batches"
       ],
-      "answer": 2,
+      "answer": 1,
       "why": "A comparison on a column gives a mask. Putting it inside qc[...] is what keeps the rows."
     },
     {
       "q": "Which keeps the batches whose assay is below 95 **or** above 105?",
       "options": [
         "qc[(qc[\"assay\"] < 95) or (qc[\"assay\"] > 105)]",
-        "qc[(qc[\"assay\"] < 95) | (qc[\"assay\"] > 105)]",
         "qc[qc[\"assay\"] < 95 | qc[\"assay\"] > 105]",
+        "qc[(qc[\"assay\"] < 95) | (qc[\"assay\"] > 105)]",
         "qc[(qc[\"assay\"] < 95) & (qc[\"assay\"] > 105)]"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "| means or, and each condition needs brackets. & would ask for both at once, which no value can be.",
       "code": true
     },
     {
       "q": "A batch has an assay of exactly 105.0. Is `qc[\"assay\"].between(95, 105)` True for it?",
       "options": [
-        "Yes, between() includes both ends",
         "No, 105 is the limit",
         "Only if it is a float",
-        "It raises an error"
+        "It raises an error",
+        "Yes, between() includes both ends"
       ],
-      "answer": 0,
+      "answer": 3,
       "why": "between() includes both ends by default, as a pharmacopoeial range does."
     },
     {
       "q": "`ok` is a mask of batches inside the limits. Which gives the batches outside them?",
       "options": [
+        "qc[~ok]",
         "qc[not ok]",
         "qc[-ok]",
-        "qc[~ok]",
         "qc[!ok]"
       ],
-      "answer": 2,
+      "answer": 0,
       "why": "~ flips every True and False in a mask. not works only on a single True or False.",
       "code": true
     },

@@ -297,12 +297,12 @@
     {
       "q": "n = 1\nwhile n < 4:\n    print(n)\n    n += 1\n\nWhat does this print?",
       "options": [
-        "1 2 3 (one per line)",
         "1 2 3 4 (one per line)",
         "4",
+        "1 2 3 (one per line)",
         "Nothing"
       ],
-      "answer": 0,
+      "answer": 2,
       "why": "The loop runs for n = 1, 2 and 3. When n is 4, n < 4 is False.",
       "code": true
     },
@@ -311,10 +311,10 @@
       "options": [
         "Python gives an error",
         "It runs once",
-        "It runs forever (an infinite loop)",
-        "It never runs"
+        "It never runs",
+        "It runs forever (an infinite loop)"
       ],
-      "answer": 2,
+      "answer": 3,
       "why": "If the condition stays True, the loop keeps going round.",
       "code": false
     },
@@ -334,11 +334,11 @@
       "q": "What does continue do?",
       "options": [
         "Ends the loop",
-        "Skips the rest of this round and goes to the next one",
         "Repeats the same round",
+        "Skips the rest of this round and goes to the next one",
         "Nothing"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "continue skips the remaining lines of the block for this round only.",
       "code": false
     },
@@ -346,11 +346,11 @@
       "q": "You want to keep asking for a dose until a valid one is typed. Which loop fits best?",
       "options": [
         "for with range(10)",
-        "while",
         "if-else",
-        "No loop"
+        "No loop",
+        "while"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "You don't know how many tries it will take, so while (often while True with break) fits.",
       "code": false
     },

@@ -310,22 +310,22 @@
       "q": "In `plt.plot(months, assay)`, what does `months` give?",
       "options": [
         "The y values, up the side",
-        "The x values, along the bottom",
         "The title",
-        "The colour of the line"
+        "The colour of the line",
+        "The x values, along the bottom"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "The first list is x and the second is y. Each pair becomes one point."
     },
     {
       "q": "What does `plt.plot([0, 3, 6], [100.1, 99.6])` do?",
       "options": [
+        "Raises a ValueError: x and y must have same first dimension",
         "Draws two points",
         "Draws three points with the last y as 0",
-        "Raises a ValueError: x and y must have same first dimension",
         "Draws nothing and prints nothing"
       ],
-      "answer": 2,
+      "answer": 0,
       "why": "Three x values but two y values. Every x needs its y.",
       "code": true
     },
@@ -333,11 +333,11 @@
       "q": "Which draws circles on the points with a dashed line?",
       "options": [
         "plt.plot(x, y, marker=\"--\", linestyle=\"o\")",
-        "plt.plot(x, y, marker=\"o\", linestyle=\"--\")",
         "plt.plot(x, y, style=\"circle dashed\")",
-        "plt.plot(x, y, \"circle\")"
+        "plt.plot(x, y, \"circle\")",
+        "plt.plot(x, y, marker=\"o\", linestyle=\"--\")"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "marker sets the point symbol (\"o\" is a circle) and linestyle the line (\"--\" is dashed).",
       "code": true
     },
@@ -355,23 +355,23 @@
     {
       "q": "What does `plt.axhline(95)` draw?",
       "options": [
-        "A vertical line at x = 95",
         "A horizontal line across the chart at y = 95",
+        "A vertical line at x = 95",
         "A point at (95, 95)",
         "95 lines"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "axhline is a horizontal line at a y value, used for limits. axvline is vertical."
     },
     {
       "q": "A fridge reading of 9.4 °C is above the 8 °C limit. What should the chart in the QC record show?",
       "options": [
         "Leave the point out so the chart looks normal",
-        "Change it to 8.0",
         "Show it exactly as measured, with the limit line, and report it",
+        "Change it to 8.0",
         "Average it with its neighbours"
       ],
-      "answer": 2,
+      "answer": 1,
       "why": "A record chart must show every measured value. Hiding or changing an excursion is data falsification."
     }
   ],

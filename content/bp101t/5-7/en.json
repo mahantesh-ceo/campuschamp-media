@@ -349,23 +349,23 @@
     {
       "q": "A line chart of assay falls from 100.1 to 98.1 and fills the whole height. What should you check first?",
       "options": [
-        "The colour of the line",
         "The numbers on the y axis",
+        "The colour of the line",
         "The title",
         "The number of points"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "Matplotlib fits the axis to the data, so a small change can fill the chart. The axis numbers show how big it really is."
     },
     {
       "q": "What does `slope, start = np.polyfit(months, assay, 1)` give?",
       "options": [
         "The highest and lowest values",
-        "The slope and the month-0 value of the best straight line",
         "The mean and the SD",
-        "Two predictions"
+        "Two predictions",
+        "The slope and the month-0 value of the best straight line"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "Degree 1 means a straight line; polyfit returns its slope first, then its value at x = 0.",
       "code": true
     },
@@ -385,32 +385,32 @@
       "options": [
         "Ice cream causes heat stroke",
         "Heat stroke causes ice cream sales",
-        "They rise together; a third factor, hot weather, may drive both",
-        "Nothing, r is too low"
+        "Nothing, r is too low",
+        "They rise together; a third factor, hot weather, may drive both"
       ],
-      "answer": 2,
+      "answer": 3,
       "why": "Correlation shows they move together, not why. Hot weather is a confounder linked to both."
     },
     {
       "q": "Placebo 4%, drug 2%. What is the number needed to treat?",
       "options": [
+        "50",
         "2",
         "25",
-        "50",
         "100"
       ],
-      "answer": 2,
+      "answer": 0,
       "why": "The absolute reduction is 2 percentage points, so NNT = 100 / 2 = 50."
     },
     {
       "q": "A brochure shows \"60% fewer strokes\" with bars on an axis starting at 1.5%. What should a pharmacist do?",
       "options": [
         "Pass the claim on to patients",
-        "Ask for the actual rates, n and the absolute reduction",
         "Ignore all trials",
+        "Ask for the actual rates, n and the absolute reduction",
         "Redraw it with a log scale"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "A relative claim and a truncated axis can make a small benefit look large. The absolute numbers show what a patient can expect."
     }
   ],

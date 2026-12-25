@@ -221,34 +221,34 @@
     {
       "q": "What does IDE stand for?",
       "options": [
-        "Integrated Development Environment",
         "Internal Data Editor",
         "Integrated Drug Encyclopedia",
+        "Integrated Development Environment",
         "Interactive Design Engine"
       ],
-      "answer": 0,
+      "answer": 2,
       "why": "IDE stands for Integrated Development Environment: one place to write, run and fix code."
     },
     {
       "q": "Which tool runs code in small cells and shows the output or graph right below each cell?",
       "options": [
         "Notepad",
-        "Jupyter Notebook",
         "Command Prompt",
-        "Microsoft Word"
+        "Microsoft Word",
+        "Jupyter Notebook"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "Jupyter Notebook runs code cell by cell and shows results directly below, which is great for data and graphs."
     },
     {
       "q": "While installing Python on Windows, which option prevents the error \"'python' is not recognized\"?",
       "options": [
         "Install for all users",
-        "Add python.exe to PATH",
         "Disable path length limit",
+        "Add python.exe to PATH",
         "Download debug binaries"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "Adding python.exe to PATH lets Windows find the python command from any folder."
     },
     {
@@ -266,11 +266,11 @@
       "q": "Which IDE is a free editor made by Microsoft?",
       "options": [
         "PyCharm",
-        "Jupyter Notebook",
         "VS Code",
+        "Jupyter Notebook",
         "Anaconda"
       ],
-      "answer": 2,
+      "answer": 1,
       "why": "VS Code (Visual Studio Code) is a free editor by Microsoft. With the Python extension it works as a full Python IDE."
     }
   ],

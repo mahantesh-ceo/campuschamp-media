@@ -289,56 +289,56 @@
     {
       "q": "What does `qc.head()` show when you give it no number?",
       "options": [
-        "The first row",
         "The first 5 rows",
+        "The first row",
         "The column names only",
         "The whole table"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "head() shows 5 rows by default. head(3) shows 3."
     },
     {
       "q": "A column has only whole numbers in the file, but `dtypes` says `float64`. What is the most likely reason?",
       "options": [
         "pandas always uses decimals",
-        "At least one cell is empty, and a missing value (NaN) needs a decimal type",
         "The numbers are too large",
-        "The file was saved wrongly"
+        "The file was saved wrongly",
+        "At least one cell is empty, and a missing value (NaN) needs a decimal type"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "NaN is a float, so one gap turns a whole-number column into float64."
     },
     {
       "q": "In `qc.info()`, the dissolution column shows `7 non-null` and the table has 8 rows. What does that tell you?",
       "options": [
-        "One dissolution result is missing",
         "Seven batches failed",
+        "One dissolution result is missing",
         "There are 7 different values",
         "The column is text"
       ],
-      "answer": 0,
+      "answer": 1,
       "why": "Non-null means filled. 7 of 8 filled means one value is missing."
     },
     {
       "q": "`describe()` shows an assay mean of 99.7 and a min of 94.1. The limit is 95 to 105. What do you conclude?",
       "options": [
         "All batches pass, because the mean is inside the limit",
-        "At least one batch fails, because the min is below 95",
         "The data is wrong",
+        "At least one batch fails, because the min is below 95",
         "Nothing, describe() cannot tell"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "The mean can hide a failure. min and max are what you compare with the limits."
     },
     {
       "q": "Which method tells you how many batches there are of each drug?",
       "options": [
-        "qc[\"drug\"].describe()",
         "qc[\"drug\"].value_counts()",
+        "qc[\"drug\"].describe()",
         "qc[\"drug\"].shape",
         "qc.info()"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "value_counts() lists each different value with how often it appears.",
       "code": true
     },
@@ -346,11 +346,11 @@
       "q": "`print(qc.shape())` raises an error. Why?",
       "options": [
         "qc is empty",
-        "shape is a value (a tuple), not a method, so it cannot be called with ()",
         "shape needs a number inside the brackets",
-        "print cannot show tuples"
+        "print cannot show tuples",
+        "shape is a value (a tuple), not a method, so it cannot be called with ()"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "shape, columns and dtypes are values; head(), info() and describe() are methods.",
       "code": true
     }

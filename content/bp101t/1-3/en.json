@@ -278,11 +278,11 @@
       "q": "What is the data type of 52.5?",
       "options": [
         "int",
-        "float",
         "str",
-        "bool"
+        "bool",
+        "float"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "52.5 has a decimal point, so it is a float."
     },
     {
@@ -311,12 +311,12 @@
     {
       "q": "What does print(type(\"500\")) show?",
       "options": [
+        "<class 'str'>",
         "<class 'int'>",
         "<class 'float'>",
-        "<class 'str'>",
         "<class 'bool'>"
       ],
-      "answer": 2,
+      "answer": 0,
       "why": "\"500\" is in quotes, so it is text (a string), not a number.",
       "code": true
     },

@@ -1,5 +1,5 @@
 import copy, unittest
-from tools.pathway.balance_answers import balance
+from tools.pathway.balance_answers import balance, balance_quiz
 
 
 def bites(n, opts=("w", "x", "y", "z"), answer=1):
@@ -37,11 +37,27 @@ class BalanceTest(unittest.TestCase):
         balance(b, "4-2")
         self.assertEqual(b[-1], before)
 
+    def test_leaves_options_that_are_letters_in_place(self):
+        b = bites(6) + bites(1, ("A", "B", "A and B", "Nothing"), 0)
+        before = copy.deepcopy(b[-1])
+        balance(b, "2-1")
+        self.assertEqual(b[-1], before)
+
     def test_leaves_other_checks_alone(self):
         b = [{"id": "w1", "check": {"type": "parsons", "lines": []}}, {"id": "r1"}] + bites(5)
         before = copy.deepcopy(b[:2])
         balance(b, "1-1")
         self.assertEqual(b[:2], before)
+
+    def test_quiz_keeps_questions_whose_options_are_translated(self):
+        quiz = [b["check"] for b in bites(5)]
+        before = copy.deepcopy(quiz)
+        hi = [{"q": "x"}, {"options": list("abcd")}, {}, {"options": list("abcd")}, {"options": list("abcd")}]
+        balance_quiz(quiz, [hi, [{}] * 5], "1-1")
+        self.assertEqual([quiz[i] for i in (1, 3, 4)], [before[i] for i in (1, 3, 4)])
+        self.assertTrue({quiz[0]["answer"], quiz[2]["answer"]}.isdisjoint({1}))
+        for q in quiz:
+            self.assertEqual(q["options"][q["answer"]], "x")
 
 
 if __name__ == "__main__":

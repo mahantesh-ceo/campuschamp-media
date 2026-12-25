@@ -341,34 +341,34 @@
       "q": "On a concentration–time curve, what is **Tmax**?",
       "options": [
         "The highest concentration",
-        "The time the highest concentration was reached",
         "The time the drug is fully removed",
+        "The time the highest concentration was reached",
         "The half-life"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "Cmax is the highest concentration; Tmax is when it was reached."
     },
     {
       "q": "`times = [0, 1, 2, 4]` and `conc = [0.0, 5.1, 6.3, 4.0]`. What does `times[conc.index(max(conc))]` give?",
       "options": [
         "6.3",
-        "2",
         "4",
-        "1"
+        "1",
+        "2"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "max(conc) is 6.3, at position 2; times[2] is 2, so Tmax is 2 h.",
       "code": true
     },
     {
       "q": "What does the **AUC** of a concentration–time curve measure?",
       "options": [
-        "How fast the drug is absorbed",
         "The total exposure of the body to the drug over time",
+        "How fast the drug is absorbed",
         "The highest concentration",
         "The dose in the tablet"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "AUC adds up concentration over time, so it measures total exposure, in units like µg·h/mL."
     },
     {
@@ -386,22 +386,22 @@
       "q": "Why plot the falling part of the curve on a log scale?",
       "options": [
         "It makes the curve look smoother",
-        "It turns it into a straight line, whose slope gives the half-life",
         "A log scale shows the 0 h sample better",
+        "It turns it into a straight line, whose slope gives the half-life",
         "It increases the AUC"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "Most drugs lose the same fraction per hour, which is a straight line on a log axis. A log axis cannot show 0."
     },
     {
       "q": "In a bioequivalence study, one volunteer's sample makes the generic look worse. What should the analyst do?",
       "options": [
+        "Report it as measured, and investigate it under the study's written rules",
         "Drop the sample",
         "Replace it with the average of its neighbours",
-        "Report it as measured, and investigate it under the study's written rules",
         "Change the volunteer's code"
       ],
-      "answer": 2,
+      "answer": 0,
       "why": "Regulators approve generics on these numbers. Removing or changing data is fabrication; unusual results are investigated and reported."
     }
   ],

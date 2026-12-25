@@ -210,11 +210,11 @@
       "q": "Who created Python?",
       "options": [
         "Dennis Ritchie",
-        "Guido van Rossum",
         "James Gosling",
-        "Bjarne Stroustrup"
+        "Bjarne Stroustrup",
+        "Guido van Rossum"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "Guido van Rossum created Python; it was first released in 1991."
     },
     {
@@ -232,11 +232,11 @@
       "q": "Which line correctly shows the word Hello on the screen?",
       "options": [
         "Print(\"Hello\")",
-        "print(\"Hello\")",
         "print(Hello)",
-        "show \"Hello\""
+        "show \"Hello\"",
+        "print(\"Hello\")"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "print must be lowercase, and text must be inside quotes.",
       "code": true
     },

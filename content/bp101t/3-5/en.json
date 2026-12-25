@@ -291,11 +291,11 @@
       "q": "What does CSV stand for?",
       "options": [
         "Computer Stored Values",
-        "Comma-Separated Values",
         "Column Sorted Variables",
+        "Comma-Separated Values",
         "Coded Sheet View"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "CSV files separate values with commas.",
       "code": false
     },
@@ -303,23 +303,23 @@
       "q": "Which mode adds lines to the end of a file without erasing it?",
       "options": [
         "\"r\"",
-        "\"w\"",
         "\"a\"",
+        "\"w\"",
         "\"x\""
       ],
-      "answer": 2,
+      "answer": 1,
       "why": "\"a\" is append mode.",
       "code": true
     },
     {
       "q": "What type are the values that csv.reader gives you?",
       "options": [
+        "str",
         "int",
         "float",
-        "str",
         "It depends on the value"
       ],
-      "answer": 2,
+      "answer": 0,
       "why": "Everything read from a text file is a string until you convert it.",
       "code": false
     },
@@ -327,23 +327,23 @@
       "q": "Why do we write with open(...) as f:?",
       "options": [
         "It's faster",
-        "The file is closed automatically at the end of the block",
         "It makes the file a CSV",
-        "It skips the header"
+        "It skips the header",
+        "The file is closed automatically at the end of the block"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "with closes the file for you, even if an error happens.",
       "code": true
     },
     {
       "q": "What is each row from csv.DictReader?",
       "options": [
+        "A dictionary keyed by the header",
         "A list",
         "A string",
-        "A dictionary keyed by the header",
         "A tuple"
       ],
-      "answer": 2,
+      "answer": 0,
       "why": "DictReader uses the header names as keys.",
       "code": false
     },
@@ -351,11 +351,11 @@
       "q": "What happens if you open an existing file with \"w\"?",
       "options": [
         "Lines are added at the end",
-        "It is erased and starts empty",
         "An error",
-        "It opens read-only"
+        "It opens read-only",
+        "It is erased and starts empty"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "Write mode erases the file before writing.",
       "code": true
     }

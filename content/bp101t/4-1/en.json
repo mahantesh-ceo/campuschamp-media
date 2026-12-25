@@ -285,23 +285,23 @@
     {
       "q": "What does a Series have that a plain Python list does not?",
       "options": [
-        "A label for every value",
         "More values",
         "Colour",
-        "A file name"
+        "A file name",
+        "A label for every value"
       ],
-      "answer": 0,
+      "answer": 3,
       "why": "A Series is a column of values plus an index: a label for each value. A list has only positions."
     },
     {
       "q": "What is a DataFrame?",
       "options": [
-        "A single column of labelled values",
         "A table: several columns sharing one index",
+        "A single column of labelled values",
         "A file on the disk",
         "Another name for a list of lists"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "Each column of a DataFrame is a Series, and they share one index, which is what holds a row together."
     },
     {
@@ -320,11 +320,11 @@
       "q": "A register has 50 medicines and 4 columns. What does `register.shape` give?",
       "options": [
         "(4, 50)",
-        "(50, 4)",
         "200",
+        "(50, 4)",
         "50"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "shape is always (rows, columns): 50 rows of medicines, 4 columns."
     },
     {

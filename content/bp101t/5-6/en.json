@@ -360,56 +360,56 @@
       "q": "What does a dissolution profile plot?",
       "options": [
         "Drug in the blood against time",
-        "% of the labelled dose released against time",
         "Tablet weight against time",
-        "Hardness against time"
+        "Hardness against time",
+        "% of the labelled dose released against time"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "Dissolution is measured in a vessel, not in the body: % of the dose dissolved at each time. Blood levels are the concentration–time curve of 5.4."
     },
     {
       "q": "`arr` holds 6 rows (tablets) and 8 columns (times). What does `arr.mean(axis=0)` give?",
       "options": [
         "One number",
-        "6 means, one per tablet",
         "8 means, one per time point",
+        "6 means, one per tablet",
         "An error"
       ],
-      "answer": 2,
+      "answer": 1,
       "why": "axis=0 works down the rows, so each column is averaged: one mean per time.",
       "code": true
     },
     {
       "q": "Q = 80% at 30 min. At stage S1, what must each of the six tablets release?",
       "options": [
+        "At least 85%",
         "At least 75%",
         "At least 80%",
-        "At least 85%",
         "Exactly 80%"
       ],
-      "answer": 2,
+      "answer": 0,
       "why": "Stage S1 needs every tablet at Q + 5%, here 85%. Otherwise the test goes on to S2."
     },
     {
       "q": "Two profiles give f2 = 72. What does that mean?",
       "options": [
-        "They are similar (f2 ≥ 50)",
         "They are different",
         "72% is released",
-        "The test is 72% as fast"
+        "The test is 72% as fast",
+        "They are similar (f2 ≥ 50)"
       ],
-      "answer": 0,
+      "answer": 3,
       "why": "f2 runs from 0 to 100; 50 or more counts as similar."
     },
     {
       "q": "What does `plt.errorbar(times, mean, yerr=sd)` draw?",
       "options": [
         "Bars from 0 to the mean",
-        "The mean at each time with a vertical line one SD above and below",
         "Only the SD",
+        "The mean at each time with a vertical line one SD above and below",
         "A shaded band"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "yerr= sets how far each error bar reaches above and below its point.",
       "code": true
     },
@@ -417,11 +417,11 @@
       "q": "One tablet in stage S1 releases 79%, and the analyst suspects the vessel. What is right?",
       "options": [
         "Drop it and test one more",
-        "Re-run all six until they pass",
         "Report it, investigate under the written procedure, and continue as the method says",
+        "Re-run all six until they pass",
         "Average it with the next tablet"
       ],
-      "answer": 2,
+      "answer": 1,
       "why": "Dropping or re-testing to pass is testing into compliance. Every result is reported and investigated."
     }
   ],

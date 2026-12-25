@@ -332,11 +332,11 @@
       "q": "Which chart suits the number of ADR reports for each of six reaction types?",
       "options": [
         "A line plot",
-        "A bar chart",
         "A histogram",
-        "A scatter plot"
+        "A scatter plot",
+        "A bar chart"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "Separate categories are compared with bars. Line plots are for change over time; histograms for the spread of one measurement."
     },
     {
@@ -353,12 +353,12 @@
     {
       "q": "What does `bottom=non_serious` do in `plt.bar(drugs, serious, bottom=non_serious)`?",
       "options": [
-        "Draws the bars upside down",
         "Starts each serious bar on top of the non-serious bar",
+        "Draws the bars upside down",
         "Puts the bars at the bottom of the chart",
         "Sorts the bars"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "bottom= sets where each bar starts, so the serious part stacks on the non-serious part.",
       "code": true
     },
@@ -366,11 +366,11 @@
       "q": "Why are grouped bars drawn at `x - width / 2` and `x + width / 2`?",
       "options": [
         "To make them thinner",
-        "So the two bars of each pair sit side by side instead of on top of each other",
         "To sort them",
+        "So the two bars of each pair sit side by side instead of on top of each other",
         "To start them at zero"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "Both sets share the positions in x; shifting by half a bar width each way places them next to each other."
     },
     {
@@ -387,12 +387,12 @@
     {
       "q": "Which of these makes an ADR **serious**?",
       "options": [
-        "A very itchy rash",
         "It needed hospital admission",
+        "A very itchy rash",
         "It was reported by a doctor",
         "It happened twice"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "Serious means death, a threat to life, hospital admission or a longer stay, lasting disability, or a birth defect. Intensity alone is severity, not seriousness."
     }
   ],

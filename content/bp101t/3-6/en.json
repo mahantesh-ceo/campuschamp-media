@@ -300,11 +300,11 @@
       "q": "In a dataset table, what is one row?",
       "options": [
         "A field",
-        "A record",
         "A file",
+        "A record",
         "A header"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "Each row is one record: one patient, visit or report.",
       "code": false
     },
@@ -324,23 +324,23 @@
       "q": "Which Python structure best holds a dataset of patient records?",
       "options": [
         "A single string",
-        "A list of dictionaries",
         "A tuple of numbers",
-        "A set"
+        "A set",
+        "A list of dictionaries"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "One dictionary per record, all inside a list.",
       "code": false
     },
     {
       "q": "How do you test whether a field is missing (None)?",
       "options": [
-        "if x == 0:",
         "if x is None:",
+        "if x == 0:",
         "if x == \"\":",
         "if not x > 0:"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "is None checks for Python's missing value.",
       "code": true
     },

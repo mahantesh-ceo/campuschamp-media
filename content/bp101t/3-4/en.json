@@ -261,11 +261,11 @@
       "q": "import numpy as np\na = np.array([1, 2, 3])\nprint(a * 2)\n\nWhat does this print?",
       "options": [
         "[1, 2, 3, 1, 2, 3]",
-        "[2 4 6]",
         "[1 2 3 1 2 3]",
-        "An error"
+        "An error",
+        "[2 4 6]"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "Maths on an array is done on every item.",
       "code": true
     },
@@ -273,11 +273,11 @@
       "q": "print([1, 2, 3] * 2)\n\nWhat does this print?",
       "options": [
         "[2, 4, 6]",
-        "[1, 2, 3, 1, 2, 3]",
         "[2 4 6]",
+        "[1, 2, 3, 1, 2, 3]",
         "An error"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "* on a list repeats the list.",
       "code": true
     },
@@ -285,23 +285,23 @@
       "q": "What does import numpy as np do?",
       "options": [
         "Installs NumPy",
-        "Loads NumPy so you can use it as np",
         "Makes an array called np",
-        "Nothing"
+        "Nothing",
+        "Loads NumPy so you can use it as np"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "It loads the library under the short name np.",
       "code": false
     },
     {
       "q": "a = np.array([10, 20, 30])\nprint(a.mean())\n\nWhat does this print?",
       "options": [
-        "60",
         "20.0",
+        "60",
         "30",
         "10"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "The mean is (10 + 20 + 30) / 3 = 20.0.",
       "code": true
     },
@@ -321,11 +321,11 @@
       "q": "How do you combine two conditions in a NumPy filter?",
       "options": [
         "and / or",
-        "& / | with brackets around each condition",
         "+ / -",
+        "& / | with brackets around each condition",
         "You can't"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "Use & or | and put each condition in brackets.",
       "code": false
     }

@@ -293,11 +293,11 @@
       "q": "What is \"Insulin\"[-1]?",
       "options": [
         "I",
-        "n",
         "l",
-        "Error"
+        "Error",
+        "n"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "A negative index counts from the end; -1 is the last character.",
       "code": true
     },
@@ -328,12 +328,12 @@
     {
       "q": "What does \"500,mg\".split(\",\") give?",
       "options": [
-        "['500', 'mg']",
         "['500,mg']",
         "500 mg",
+        "['500', 'mg']",
         "Error"
       ],
-      "answer": 0,
+      "answer": 2,
       "why": "split(\",\") breaks the text at the comma into two parts.",
       "code": true
     }

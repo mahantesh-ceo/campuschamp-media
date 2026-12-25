@@ -310,22 +310,22 @@
       "q": "Which rows does `qc.drop_duplicates()` remove?",
       "options": [
         "Every row with a missing value",
-        "Rows that match an earlier row in every column",
         "Rows with the same drug name",
-        "The first copy of each repeated row"
+        "The first copy of each repeated row",
+        "Rows that match an earlier row in every column"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "It removes exact copies and keeps the first one. Use subset=[\"batch\"] to compare one column only."
     },
     {
       "q": "A drug column holds the value `\" paracetamol \"`. What does `.str.strip().str.title()` turn it into?",
       "options": [
-        "\"paracetamol\"",
         "\"Paracetamol\"",
+        "\"paracetamol\"",
         "\" Paracetamol \"",
         "\"PARACETAMOL\""
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "strip removes the spaces at both ends; title capitalises the first letter of each word.",
       "code": true
     },
@@ -333,22 +333,22 @@
       "q": "`pd.to_numeric(qc[\"dissolution\"], errors=\"coerce\")` meets the word `pending`. What happens?",
       "options": [
         "It raises a ValueError",
-        "It becomes 0",
         "It becomes NaN",
+        "It becomes 0",
         "The row is deleted"
       ],
-      "answer": 2,
+      "answer": 1,
       "why": "coerce turns anything that is not a number into NaN, so look at the words before you coerce."
     },
     {
       "q": "8 batches: two are missing dissolution and a different one is missing hardness. How many rows does `qc.dropna()` keep?",
       "options": [
+        "5",
         "8",
         "6",
-        "5",
         "3"
       ],
-      "answer": 2,
+      "answer": 0,
       "why": "A bare dropna() removes a row with a gap in any column: three rows go, five stay."
     },
     {
@@ -368,10 +368,10 @@
       "options": [
         "Fill it with the median",
         "Fill it with the mean",
-        "Leave it missing and have the batch tested",
-        "Delete B107 from the record"
+        "Delete B107 from the record",
+        "Leave it missing and have the batch tested"
       ],
-      "answer": 2,
+      "answer": 3,
       "why": "A filled value is an estimate. In a record it is invented data; fill only in an analysis copy, and say so."
     }
   ],

@@ -293,11 +293,11 @@
       "q": "What does `qc.groupby(\"drug\")[\"dissolution\"].mean()` return?",
       "options": [
         "The mean dissolution of all batches",
-        "One mean dissolution for each drug",
         "The dissolution of the first batch of each drug",
-        "A table of every batch, sorted by drug"
+        "A table of every batch, sorted by drug",
+        "One mean dissolution for each drug"
       ],
-      "answer": 1,
+      "answer": 3,
       "why": "groupby splits by drug, mean is applied to each group, and the answers are combined: one per drug."
     },
     {
@@ -316,44 +316,44 @@
       "q": "`fail` is True for each failed batch. What does `qc.groupby(\"line\")[\"fail\"].mean()` give?",
       "options": [
         "The number of failures on each line",
-        "The fraction of each line's batches that failed",
         "The mean dissolution of each line",
+        "The fraction of each line's batches that failed",
         "An error, because fail is True/False"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "True counts as 1 and False as 0, so the mean is the fraction that are True. sum() would give the count."
     },
     {
       "q": "What is the difference between `groupby(...).size()` and `groupby(...)[\"col\"].count()`?",
       "options": [
-        "None",
         "size counts rows; count counts filled values of col, leaving out NaN",
+        "None",
         "size counts columns; count counts rows",
         "count works only on numbers"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "With missing values, count is smaller than size by the number of NaN in each group."
     },
     {
       "q": "In `pd.pivot_table(qc, values=\"dissolution\", index=\"drug\", columns=\"line\", aggfunc=\"mean\")`, what are the rows?",
       "options": [
         "The batches",
-        "The lines",
         "The drugs",
+        "The lines",
         "The dissolution values"
       ],
-      "answer": 2,
+      "answer": 1,
       "why": "index sets the rows and columns sets the columns; values is the column that is summarised."
     },
     {
       "q": "How do you list a Series of group means with the largest first?",
       "options": [
         "s.sort_values()",
-        "s.sort_values(ascending=False)",
         "s.sort_index()",
+        "s.sort_values(ascending=False)",
         "s.max()"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "sort_values sorts smallest first by default; ascending=False reverses it.",
       "code": true
     }
