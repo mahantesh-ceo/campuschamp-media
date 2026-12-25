@@ -780,5 +780,273 @@
       "term": "Bioequivalence",
       "meaning": "When a generic gives the same AUC and Cmax as the original brand, within accepted limits, across a study's volunteers."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "A concentration–time curve",
+      "md": "Time goes on the x axis and the drug's **plasma concentration** (the amount in the liquid part of the blood) on the y axis. Join the samples with a line and mark each one.\n\n```python\nimport matplotlib.pyplot as plt\n\n# Volunteer V-03: plasma concentration after one 500 mg tablet (illustrative data)\ntimes = [0, 0.5, 1, 1.5, 2, 3, 4, 6, 8, 12, 24]\nconc = [0.0, 4.9, 6.8, 7.2, 7.1, 6.7, 6.0, 4.2, 3.0, 1.5, 0.2]\n\nplt.plot(times, conc, marker=\"o\")\nplt.title(\"Volunteer V-03, 500 mg tablet\")\nplt.xlabel(\"Time after dose (h)\")\nplt.ylabel(\"Plasma concentration (µg/mL)\")\nplt.show()\n\nprint(\"Samples:\", len(times))\nprint(\"Last sample:\", times[-1], \"h\")\n```\n```\nSamples: 11\nLast sample: 24 h\n```\n![Concentration-time curve rising from 0 to a peak of 7.2 at 1.5 hours, then falling to 0.2 by 24 hours](media/bp101t/5-4/charts/s1.png)\n\nThe curve has three parts:\n\n- **Rising**, 0 to 1.5 h: the tablet dissolves and the drug is absorbed faster than the body removes it.\n- **The peak**, at 1.5 h: absorption and removal are equal for a moment.\n- **Falling**, after 1.5 h: absorption is nearly over, and the liver and kidneys remove the drug.\n\nThe samples are close together early (every 30 minutes) and far apart later (every 4 to 12 hours). The curve changes fast near the peak, so that is where samples are needed. Each line between two samples is a straight-line guess; the real curve is smooth.\n\n> **Volunteers, not data points.** Every point is a blood sample from a person. In India, studies like this need approval from an ethics committee and the drug regulator, and each volunteer's written informed consent, under the New Drugs and Clinical Trials Rules, 2019. The volunteer is named by a code, *V-03*, and the number of samples is kept to what the study needs.",
+      "media": {
+        "kind": "animation",
+        "ref": "ctcurve"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "What is happening between 4 h and 8 h?",
+        "options": [
+          "Removal is faster than absorption",
+          "Absorption is faster than removal",
+          "The two are equal",
+          "All of the drug is gone"
+        ],
+        "answer": 0,
+        "why": "The curve is falling, so the liver and kidneys remove the drug faster than it comes in. It was the other way round before the peak at 2 h.",
+        "image": {
+          "src": "media/bp101t/5-4/charts/check-parts.png",
+          "alt": "Concentration-time curve: it rises from 0 to a peak of 5.6 at 2 hours, then falls to 4.4 at 4 hours, 2.0 at 8 hours and 0.9 at 12 hours"
+        }
+      }
+    },
+    {
+      "id": "c2",
+      "title": "Cmax and Tmax",
+      "md": "**Cmax** is the highest concentration measured; **Tmax** is the time it was reached. `max()` finds the highest value, and `list.index()` gives its position, which points to the matching time.\n\n```python\nimport matplotlib.pyplot as plt\n\n# Volunteer V-03: plasma concentration after one 500 mg tablet (illustrative data)\ntimes = [0, 0.5, 1, 1.5, 2, 3, 4, 6, 8, 12, 24]\nconc = [0.0, 4.9, 6.8, 7.2, 7.1, 6.7, 6.0, 4.2, 3.0, 1.5, 0.2]\n\ncmax = max(conc)          # the highest concentration\ni = conc.index(cmax)      # its position in the list\ntmax = times[i]           # the time at that position\n\nplt.plot(times, conc, marker=\"o\")\nplt.annotate(\"Cmax \" + str(cmax), xy=(tmax, cmax), xytext=(5, 7.8),\n             arrowprops={\"arrowstyle\": \"->\"})\nplt.xlabel(\"Time after dose (h)\")\nplt.ylabel(\"Plasma concentration (µg/mL)\")\nplt.ylim(0, 9)\nplt.show()\n\nprint(\"Cmax:\", cmax, \"µg/mL\")\nprint(\"Tmax:\", tmax, \"h\")\n```\n```\nCmax: 7.2 µg/mL\nTmax: 1.5 h\n```\n![The same curve with an arrow from a note reading Cmax 7.2 pointing at the peak at 1.5 hours](media/bp101t/5-4/charts/s2.png)\n\n`conc.index(7.2)` is 3, and `times[3]` is 1.5: the two lists line up position by position. `str(cmax)` turns the number into text so it can be joined to `\"Cmax \"` for the note.\n\nCmax matters for safety, because side effects often follow the peak. Tmax tells you how fast the drug acts: a painkiller with a Tmax of 30 minutes works sooner than one with a Tmax of 3 hours.\n\n> **The highest sample, not the true peak.** Cmax is the highest **measured** value. The true peak may fall between two samples, at 1.3 h or 1.8 h. That is why studies sample often around the expected Tmax, and why Cmax is reported as measured, never read off a smooth line drawn by eye.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "5.8",
+          "2",
+          "1",
+          "4"
+        ],
+        "answer": 2,
+        "why": "max(conc) is 5.8, and it is at index 2. times[2] is 1, so Tmax is 1 h. The index is only the position, not the time.",
+        "snippet": "times = [0, 0.5, 1, 2, 4]\nconc = [0, 2.1, 5.8, 5.1, 2.4]\ncmax = max(conc)\ni = conc.index(cmax)\nprint(times[i])",
+        "run": "times = [0, 0.5, 1, 2, 4]\nconc = [0, 2.1, 5.8, 5.1, 2.4]\ncmax = max(conc)\ni = conc.index(cmax)\nprint(times[i])"
+      }
+    },
+    {
+      "id": "c3",
+      "title": "The therapeutic window",
+      "md": "A drug works only above its **minimum effective concentration (MEC)**, and may become toxic above its **minimum toxic concentration (MTC)**. The band between them is the **therapeutic window**. `plt.axhspan()` (from 5.3) shades it.\n\n```python\nimport matplotlib.pyplot as plt\n\n# Volunteer V-03: plasma concentration after one 500 mg tablet (illustrative data)\ntimes = [0, 0.5, 1, 1.5, 2, 3, 4, 6, 8, 12, 24]\nconc = [0.0, 4.9, 6.8, 7.2, 7.1, 6.7, 6.0, 4.2, 3.0, 1.5, 0.2]\nMEC = 2    # minimum effective concentration (µg/mL)\nMTC = 10   # minimum toxic concentration (µg/mL)\n\nplt.plot(times, conc, marker=\"o\", label=\"Plasma concentration\")\nplt.axhspan(MEC, MTC, color=\"green\", alpha=0.15, label=\"Therapeutic window\")\nplt.xlabel(\"Time after dose (h)\")\nplt.ylabel(\"Plasma concentration (µg/mL)\")\nplt.ylim(0, 12)\nplt.legend()\nplt.show()\n\nabove = []\nfor i in range(len(times)):\n    if conc[i] >= MEC:\n        above.append(times[i])\nprint(\"Above MEC from\", above[0], \"h to\", above[-1], \"h\")\nprint(\"Peak below MTC:\", max(conc) < MTC)\n```\n```\nAbove MEC from 0.5 h to 8 h\nPeak below MTC: True\n```\n![The curve with a green band from 2 to 10; the curve is inside the band from 0.5 to 8 hours](media/bp101t/5-4/charts/s3.png)\n\nThe loop keeps the time of every sample at or above MEC. `above[0]` is the first, `above[-1]` the last. The drug is in the window from about 0.5 h to 8 h, and the peak, 7.2, stays below the toxic level.\n\nThat is the idea behind dosing intervals: after about 8 hours this dose falls below the useful level, so a drug like this would be taken every 8 hours, three times a day. The MEC and MTC here are illustrative; each real drug has its own.\n\n> **Narrow windows need monitoring.** For a few drugs the window is narrow: the toxic level is not far above the effective one. Digoxin, lithium, phenytoin and theophylline are examples. Hospitals measure their levels in patients' blood and adjust the dose, which is called **therapeutic drug monitoring**. A chart like this one, with the window shaded, is how the results are read.",
+      "check": {
+        "type": "mcq",
+        "q": "The green band is the therapeutic window. What is the problem with this dose?",
+        "options": [
+          "It never reaches the effective level",
+          "It stays below the window for 6 hours",
+          "It is still in the window at 8 h",
+          "The peak goes above the toxic level"
+        ],
+        "answer": 3,
+        "why": "At 1 h the concentration is 11.5, above the MTC of 8, so the patient could be harmed. A smaller dose, or a slow-release tablet with a flatter peak, may stay inside the window.",
+        "image": {
+          "src": "media/bp101t/5-4/charts/check-window.png",
+          "alt": "Concentration-time curve with a green band from 3 (MEC) to 8 (MTC). The curve peaks at 11.5 at 1 hour, above the band, comes back into it by 3 hours, and is below it at 8 hours"
+        }
+      }
+    },
+    {
+      "id": "c4",
+      "title": "AUC: the area under the curve",
+      "md": "The **AUC** (area under the curve) measures the total amount of drug the body was exposed to over time. Its unit is concentration × time: µg·h/mL.\n\nThe usual way to work it out from samples is the **trapezoidal rule**. Join each pair of neighbouring samples with a straight line, and the strip under it is a trapezium: its area is *width × (left height + right height) / 2*. Add up all the strips.\n\n```python\nimport matplotlib.pyplot as plt\nimport numpy as np\n\n# Volunteer V-03: plasma concentration after one 500 mg tablet (illustrative data)\ntimes = [0, 0.5, 1, 1.5, 2, 3, 4, 6, 8, 12, 24]\nconc = [0.0, 4.9, 6.8, 7.2, 7.1, 6.7, 6.0, 4.2, 3.0, 1.5, 0.2]\n\nauc = 0\nfor i in range(len(times) - 1):\n    width = times[i + 1] - times[i]\n    auc = auc + width * (conc[i] + conc[i + 1]) / 2\n\nplt.plot(times, conc, marker=\"o\")\nplt.fill_between(times, conc, alpha=0.3)\nplt.xlabel(\"Time after dose (h)\")\nplt.ylabel(\"Plasma concentration (µg/mL)\")\nplt.show()\n\nprint(\"AUC (0-24 h):\", round(auc, 1), \"µg·h/mL\")\nprint(\"np.trapezoid:\", round(np.trapezoid(conc, times), 1))\n```\n```\nAUC (0-24 h): 61.1 µg·h/mL\nnp.trapezoid: 61.1\n```\n![The curve with the area under it shaded blue from 0 to 24 hours](media/bp101t/5-4/charts/s4.png)\n\n- `range(len(times) - 1)` gives 0 to 9: ten strips between eleven samples.\n- `width` is the time between two samples. It changes, 0.5 h at the start and 12 h at the end, so each strip uses its own width.\n- `plt.fill_between(times, conc, alpha=0.3)` shades the area between the curve and 0: the AUC you can see.\n- `np.trapezoid(conc, times)` from NumPy does the same sum in one line, and agrees: 61.1. (Older programs call it `np.trapz`. The newest NumPy no longer has that name.)\n\n> **Generics are approved on these numbers.** A generic is approved as equal to the original brand mainly through a **bioequivalence** study: volunteers take both products, and their AUC and Cmax are compared. Those numbers go to the regulator, so they must be exactly what was measured. Dropping an awkward sample, or changing a value to make the products match, is data fabrication: it can put an unsafe medicine on the market, and regulators reject studies and products when they find it.",
+      "check": {
+        "type": "mcq",
+        "q": "This is the area of one strip, from 2 h to 4 h. What does it print?",
+        "options": [
+          "20.0",
+          "10.0",
+          "5.0",
+          "12.0"
+        ],
+        "answer": 1,
+        "why": "The width is 4 − 2 = 2 hours, and the average height is (6 + 4) / 2 = 5. The area is 2 × 5 = 10 µg·h/mL. The AUC is the sum of all such strips.",
+        "snippet": "times = [2, 4]\nconc = [6, 4]\nwidth = times[1] - times[0]\nprint(width * (conc[0] + conc[1]) / 2)",
+        "run": "times = [2, 4]\nconc = [6, 4]\nwidth = times[1] - times[0]\nprint(width * (conc[0] + conc[1]) / 2)"
+      }
+    },
+    {
+      "id": "c5",
+      "title": "Half-life on a log scale",
+      "md": "The **half-life** (t½) is the time it takes the concentration to fall by half. On a normal axis the falling part is a curve. On a **log scale**, where equal distances on the axis mean equal ratios (1 to 2 is as far as 2 to 4), it becomes a straight line, and the half-life can be read from its slope.\n\n```python\nimport matplotlib.pyplot as plt\nimport math\n\n# Volunteer V-03: plasma concentration after one 500 mg tablet (illustrative data)\ntimes = [0, 0.5, 1, 1.5, 2, 3, 4, 6, 8, 12, 24]\nconc = [0.0, 4.9, 6.8, 7.2, 7.1, 6.7, 6.0, 4.2, 3.0, 1.5, 0.2]\n\nfig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10, 4))\n\nax1.plot(times, conc, marker=\"o\")\nax1.set_title(\"Linear scale\")\nax1.set_xlabel(\"Time after dose (h)\")\nax1.set_ylabel(\"Plasma concentration (µg/mL)\")\n\nax2.plot(times[1:], conc[1:], marker=\"o\")   # skip 0 h: a log axis cannot show 0\nax2.set_yscale(\"log\")\nax2.set_yticks([0.2, 0.5, 1, 2, 5])\nax2.set_yticklabels([\"0.2\", \"0.5\", \"1\", \"2\", \"5\"])\nax2.set_title(\"Log scale\")\nax2.set_xlabel(\"Time after dose (h)\")\n\nplt.tight_layout()\nplt.show()\n\n# Two points on the straight part: 4 h (index 6) and 12 h (index 9)\nk = (math.log(conc[6]) - math.log(conc[9])) / (times[9] - times[6])\nprint(\"k:\", round(k, 3), \"per h\")\nprint(\"Half-life:\", round(math.log(2) / k, 1), \"h\")\n```\n```\nk: 0.173 per h\nHalf-life: 4.0 h\n```\n![Two charts: on the left the curve on a normal axis; on the right on a log axis, where the falling part is a straight line](media/bp101t/5-4/charts/s5.png)\n\n- `ax2.set_yscale(\"log\")` makes the y axis logarithmic. With one chart, it is `plt.yscale(\"log\")`. `set_yticks()` and `set_yticklabels()` put plain numbers on it instead of powers of 10.\n- `times[1:]` and `conc[1:]` skip the sample at 0 h: the log of 0 does not exist, so a log axis cannot show it.\n- `math.log()` is the natural logarithm (ln). The elimination rate constant is *k = (ln C₁ − ln C₂) / (t₂ − t₁)*, using two samples from the straight part.\n- The half-life is *ln 2 / k*, about *0.693 / k*: 0.693 / 0.173 = 4.0 h.\n\nCheck it on the data: 6.0 at 4 h, 3.0 at 8 h, 1.5 at 12 h. It halves every 4 hours. After about five half-lives, 20 h here, almost all of the drug is gone.\n\n> **Half-life.** The **half-life** (t½) is the time for the plasma concentration to fall to half. For most drugs it is the same at any concentration, which is why the falling part is a straight line on a log scale. Work it out as *t½ = 0.693 / k*, where *k* is the elimination rate constant.",
+      "check": {
+        "type": "mcq",
+        "q": "This is the falling part of a curve, on a log scale. What is the half-life?",
+        "options": [
+          "8 h",
+          "2 h",
+          "6 h",
+          "3 h"
+        ],
+        "answer": 3,
+        "why": "Find how long one halving takes. It is 8 at 2 h and 4 at 5 h: 3 hours. The next halving, from 4 to 2, takes 3 hours again, which is why the line is straight.",
+        "image": {
+          "src": "media/bp101t/5-4/charts/check-log.png",
+          "alt": "Straight falling line on a log axis: 8 at 2 hours, 4 at 5 hours, 2 at 8 hours and 1 at 11 hours"
+        }
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "Compare the Cmax of a generic with the brand. Put the lines in the order that works. Each line needs something made on a line before it.",
+        "lines": [
+          {
+            "text": "brand, generic = [0, 8, 5], [0, 7, 5]",
+            "indent": 0
+          },
+          {
+            "text": "b, g = max(brand), max(generic)",
+            "indent": 0
+          },
+          {
+            "text": "ratio = g / b * 100",
+            "indent": 0
+          },
+          {
+            "text": "ok = 80 <= ratio <= 125",
+            "indent": 0
+          },
+          {
+            "text": "print(\"Inside 80-125%:\", ok)",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "Both errors come from the calculations behind the curve, not the chart.\n\n**Calling .index() on a NumPy array**\n\n`index()` belongs to lists. A NumPy array finds the position of its largest value with `np.argmax(conc)`, which here gives 3. Or keep the data in a list and use `conc.index(max(conc))`.\n\n```python\nimport numpy as np\n\nconc = np.array([0.0, 4.9, 6.8, 7.2, 7.1])\ni = conc.index(conc.max())\n```\n\n```text\nAttributeError: 'numpy.ndarray' object has no attribute 'index'\n```\n\n**Taking the log of 0**\n\nThe sample at 0 h is 0, and the log of 0 does not exist. Work out *k* from two samples on the falling part, after the peak: `math.log(conc[1])` and `math.log(conc[2])`.\n\n```python\nimport math\n\ntimes = [0, 4, 12]\nconc = [0.0, 6.0, 1.5]\nk = (math.log(conc[0]) - math.log(conc[2])) / (times[2] - times[0])\n```\n\n```text\nValueError: expected a positive input, got 0.0\n```",
+      "check": {
+        "type": "mcq",
+        "q": "What happens when you run this?",
+        "options": [
+          "It prints 1.8 and 1.1, then a ValueError",
+          "It prints 1.8, 1.1 and 0.0",
+          "It prints 1.8, 1.1 and 1.0",
+          "It prints nothing, only a ValueError"
+        ],
+        "answer": 0,
+        "why": "The logs of 6 and 3 are printed first. Then the loop reaches 0. The log of 0 does not exist, so Python stops there. Use only samples above 0.",
+        "snippet": "import math\n\nfor c in [6.0, 3.0, 0.0]:\n    print(round(math.log(c), 1))"
+      }
+    },
+    {
+      "id": "p1",
+      "title": "Find the peak",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Find **Cmax** and **Tmax** for this capsule and print them with their units. The output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\n\n# Volunteer V-11: plasma concentration (µg/mL) after one capsule (illustrative data)\ntimes = [0, 0.5, 1, 1.5, 2, 3, 4, 6, 8]\nconc = [0.0, 2.9, 5.8, 7.4, 6.9, 4.8, 3.1, 1.3, 0.5]\n\nplt.plot(times, conc, marker=\"o\")\nplt.xlabel(\"Time after dose (h)\")\nplt.ylabel(\"Plasma concentration (µg/mL)\")\nplt.show()\n\n# Find Cmax and Tmax, then print them\n",
+        "expectedOutput": "Cmax: 7.4 µg/mL\nTmax: 1.5 h",
+        "hints": [
+          "cmax = max(conc)",
+          "conc.index(cmax) gives the position; times[...] at that position is Tmax. print(\"Cmax:\", cmax, \"µg/mL\")"
+        ],
+        "mustContain": [
+          "max(",
+          ".index("
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Inside the window?",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Shade the **therapeutic window** from MEC to MTC with `plt.axhspan()`. Then count the samples **inside** the window (MEC to MTC, both included) and the samples **above MTC**. The output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\n\n# Volunteer V-11: plasma concentration (µg/mL) after one capsule (illustrative data)\ntimes = [0, 0.5, 1, 1.5, 2, 3, 4, 6, 8]\nconc = [0.0, 2.9, 5.8, 7.4, 6.9, 4.8, 3.1, 1.3, 0.5]\nMEC = 1.5   # µg/mL\nMTC = 6     # µg/mL\n\nplt.plot(times, conc, marker=\"o\")\nplt.xlabel(\"Time after dose (h)\")\nplt.ylabel(\"Plasma concentration (µg/mL)\")\n# Shade the therapeutic window from MEC to MTC with plt.axhspan(),\n# then count the samples inside the window (MEC to MTC) and the samples above MTC\n\nplt.show()\n",
+        "expectedOutput": "Samples in the window: 4\nSamples above MTC: 2",
+        "hints": [
+          "plt.axhspan(MEC, MTC, color=\"green\", alpha=0.15), before plt.show().",
+          "Two counters at 0, then for c in conc: if MEC <= c <= MTC add 1 to one; elif c > MTC add 1 to the other."
+        ],
+        "mustContain": [
+          "plt.axhspan(",
+          "for "
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "p3",
+      "title": "The area under the curve",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Shade the area under the curve with `plt.fill_between()`. Then work out the **AUC** with the **trapezoidal rule** in a loop, and print it rounded to 1 decimal. The output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\n\n# Volunteer V-11: plasma concentration (µg/mL) after one capsule (illustrative data)\ntimes = [0, 0.5, 1, 1.5, 2, 3, 4, 6, 8]\nconc = [0.0, 2.9, 5.8, 7.4, 6.9, 4.8, 3.1, 1.3, 0.5]\n\nplt.plot(times, conc, marker=\"o\")\nplt.xlabel(\"Time after dose (h)\")\nplt.ylabel(\"Plasma concentration (µg/mL)\")\n# Shade the area under the curve with plt.fill_between(),\n# then work out the AUC with the trapezoidal rule and print it, rounded to 1 decimal\n\nplt.show()\n",
+        "expectedOutput": "AUC: 25.8 µg·h/mL",
+        "hints": [
+          "plt.fill_between(times, conc, alpha=0.3), before plt.show().",
+          "auc = 0, then for i in range(len(times) - 1): auc = auc + (times[i + 1] - times[i]) * (conc[i] + conc[i + 1]) / 2"
+        ],
+        "mustContain": [
+          "plt.fill_between(",
+          "range("
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "p4",
+      "title": "How long does it last?",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Make the y axis a **log scale**. Then work out the **half-life** from the samples at 4 h and 16 h, and print it rounded to 1 decimal. The output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\nimport math\n\n# Patient P-022: plasma concentration (µg/mL) of a drug given as one tablet (illustrative data)\ntimes = [1, 2, 4, 8, 12, 16, 24]\nconc = [6.1, 9.0, 8.0, 5.0, 3.2, 2.0, 0.8]\n\nplt.plot(times, conc, marker=\"o\")\nplt.xlabel(\"Time after dose (h)\")\nplt.ylabel(\"Plasma concentration (µg/mL)\")\n\n# Make the y axis a log scale.\n# Then work out the half-life from the samples at 4 h (index 2) and 16 h (index 5).\nprint(plt.gca().get_yscale())\n",
+        "expectedOutput": "log\nHalf-life: 6.0 h",
+        "hints": [
+          "plt.yscale(\"log\") after the plot, then plt.show().",
+          "k = (math.log(conc[2]) - math.log(conc[5])) / (times[5] - times[2]); the half-life is math.log(2) / k."
+        ],
+        "mustContain": [
+          "yscale(",
+          "math.log("
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "What does the **AUC** of a concentration–time curve measure?",
+        "options": [
+          "How fast the drug is absorbed",
+          "The total exposure of the body to the drug over time",
+          "The highest concentration",
+          "The dose in the tablet"
+        ],
+        "answer": 1,
+        "why": "AUC adds up concentration over time, so it measures total exposure, in units like µg·h/mL."
+      }
+    }
   ]
 }

@@ -75,9 +75,40 @@ def same_assay():
     plt.tight_layout()
 
 
+def one_dose():
+    x = [0, 1, 2, 4, 6, 8, 12]
+    plt.plot(x, [0.0, 4.1, 5.6, 4.4, 3.0, 2.0, 0.9], marker="o")
+    plt.xticks(range(0, 13, 2))
+    plt.xlabel("Time after dose (h)")
+    plt.ylabel("Concentration (µg/mL)")
+
+
+def window():
+    plt.plot([0, 0.5, 1, 2, 3, 4, 6, 8], [0.0, 6.0, 11.5, 9.0, 7.0, 5.5, 3.4, 2.1], marker="o")
+    plt.axhspan(3, 8, color="green", alpha=0.15)
+    plt.text(8.2, 8, "MTC", ha="right", va="bottom")
+    plt.text(2, 2.9, "MEC", va="top")
+    plt.ylim(0, 13)
+    plt.xlabel("Time after dose (h)")
+    plt.ylabel("Concentration (µg/mL)")
+
+
+def log_fall():
+    x = [2, 5, 8, 11]
+    plt.plot(x, [8, 4, 2, 1], marker="o")
+    plt.yscale("log")
+    plt.minorticks_off()
+    plt.yticks([1, 2, 4, 8], ["1", "2", "4", "8"])
+    plt.xticks(x)
+    plt.grid(True, alpha=0.4)
+    plt.xlabel("Time after dose (h)")
+    plt.ylabel("Concentration (µg/mL)")
+
+
 CHARTS = {"5-1": {"check-style": drying, "check-limits": fridge},
           "5-2": {"check-relation": disintegrant, "check-spread": shifts},
-          "5-3": {"check-names": dissolution, "check-legend": impurity, "check-axis": same_assay}}
+          "5-3": {"check-names": dissolution, "check-legend": impurity, "check-axis": same_assay},
+          "5-4": {"check-parts": one_dose, "check-window": window, "check-log": log_fall}}
 
 
 def main(ids):
