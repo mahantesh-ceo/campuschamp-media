@@ -33,7 +33,20 @@ def fridge():
     plt.ylabel("Temperature (°C)")
 
 
-CHARTS = {"5-1": {"check-style": drying, "check-limits": fridge}}
+def disintegrant():
+    plt.scatter([2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6, 6.5], [11.8, 11.0, 10.4, 9.1, 8.8, 7.4, 6.9, 5.6, 5.3, 4.0])
+    plt.xlabel("Disintegrant (%)")
+    plt.ylabel("Disintegration time (min)")
+
+
+def shifts():
+    plt.boxplot([[86, 95, 90, 97, 83, 93, 88, 96], [89, 90, 88, 91, 89, 90, 88, 90], [84, 90, 80, 87, 92, 82, 88, 85]],
+                tick_labels=["Day", "Evening", "Night"])
+    plt.ylabel("Dissolved at 30 min (%)")
+
+
+CHARTS = {"5-1": {"check-style": drying, "check-limits": fridge},
+          "5-2": {"check-relation": disintegrant, "check-spread": shifts}}
 
 
 def main(ids):

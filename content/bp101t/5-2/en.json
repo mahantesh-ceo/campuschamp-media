@@ -764,5 +764,267 @@
       "term": "Outlier",
       "meaning": "A value more than 1.5 x IQR beyond the box. It is investigated, never deleted."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "How values are spread: plt.hist()",
+      "md": "A **histogram** cuts the range of values into equal slices, called **bins**, counts the values in each bin, and draws one bar per bin.\n\n```python\nimport matplotlib.pyplot as plt\n\n# Twenty tablets of one batch, weighed one by one (mg)\nweights = [248.2, 251.5, 249.8, 252.3, 247.1, 250.6, 253.9, 249.0, 246.5, 251.1,\n           250.2, 248.7, 255.4, 249.5, 252.8, 250.9, 244.8, 251.7, 249.9, 250.4]\n\nplt.hist(weights, bins=range(244, 258, 2), edgecolor=\"black\")\nplt.xlabel(\"Weight (mg)\")\nplt.ylabel(\"Number of tablets\")\nplt.show()\n\nprint(\"Tablets:\", len(weights))\nprint(\"Lightest:\", min(weights), \"Heaviest:\", max(weights))\n```\n```\nTablets: 20\nLightest: 244.8 Heaviest: 255.4\n```\n![Histogram of 20 tablet weights: six bars from 244 to 256 mg, tallest at 248 to 252 mg](media/bp101t/5-2/charts/s1.png)\n\n`bins=range(244, 258, 2)` gives the bin edges 244, 246, ... 256: six bins, 2 mg wide. The first bar counts the tablets from 244 up to 246 mg, and so on. `edgecolor=\"black\"` outlines each bar so they don't run together.\n\nThe shape is the message: a hill in the middle, at 248 to 252 mg, with fewer tablets at each side. Most tablets are close to the average, and the lightest and heaviest are only about 5 mg either side. That is a well-controlled compression run.\n\n`bins` can also be a number: `bins=6` makes six equal bins between the smallest and largest value. Too few bins hide the shape; too many leave gaps, because each bin catches only one or two values. For 20 to 50 values, 5 to 8 bins usually work.\n\n> **Histogram.** A **histogram** shows how the values of one measurement are spread. The x axis is the measurement, cut into **bins**; the height of each bar is how many values fall in that bin. `plt.hist(values, bins=...)` draws it.",
+      "media": {
+        "kind": "animation",
+        "ref": "hist"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "How tall is the middle bar?",
+        "options": [
+          "3",
+          "2",
+          "6",
+          "1"
+        ],
+        "answer": 0,
+        "why": "The middle bin runs from 248 up to 252 mg. Three weights fall in it: 249, 250 and 251. The bar's height is how many values are in the bin.",
+        "snippet": "import matplotlib.pyplot as plt\n\nw = [245, 247, 249, 250, 251, 253]\nplt.hist(w, bins=[244, 248, 252, 256],\n         edgecolor=\"black\")\nplt.show()",
+        "run": "import matplotlib.pyplot as plt\n\nw = [245, 247, 249, 250, 251, 253]\nplt.hist(w, bins=[244, 248, 252, 256],\n         edgecolor=\"black\")\nplt.show()"
+      }
+    },
+    {
+      "id": "c2",
+      "title": "Do two measurements move together? plt.scatter()",
+      "md": "A **scatter plot** puts one dot per item, at its x and y, and does **not** join them. Here each dot is a batch.\n\n```python\nimport matplotlib.pyplot as plt\nimport pandas as pd\n\n# Hardness (kN) and disintegration time (min) of 12 batches\nbatches = pd.DataFrame({\n    \"hardness\": [4.1, 4.8, 5.2, 5.5, 6.0, 6.3, 6.8, 7.1, 7.5, 8.0, 8.4, 9.0],\n    \"dt\": [3.2, 4.0, 4.1, 5.0, 5.4, 5.2, 6.3, 6.9, 7.0, 8.1, 8.8, 9.6],\n})\n\nplt.scatter(batches[\"hardness\"], batches[\"dt\"])\nplt.xlabel(\"Hardness (kN)\")\nplt.ylabel(\"Disintegration time (min)\")\nplt.show()\n\nprint(\"Correlation:\", round(batches[\"hardness\"].corr(batches[\"dt\"]), 2))\n```\n```\nCorrelation: 0.99\n```\n![Scatter plot: 12 points rising from left to right, harder tablets taking longer to disintegrate](media/bp101t/5-2/charts/s2.png)\n\nThe dots rise from left to right: the harder the tablets were pressed, the longer they took to disintegrate. The **correlation**, from pandas' `.corr()`, puts a number on it, from −1 to +1. Near +1 means the two rise together almost in a straight line, near −1 means one falls as the other rises, and near 0 means no straight-line relationship.\n\n0.99 is very strong. It is also a trade-off the formulator has to manage: pressing harder makes tablets that survive packing and transport, but every batch here must still disintegrate within the 15-minute limit for uncoated tablets.\n\nWhy no line? These are 12 separate batches, not one thing measured over time. Joining them would invent a path that never happened.\n\n> **Correlation is not cause.** A scatter plot shows that two things move together, not why. Here the cause is physical and well known. But if a plot showed that batches made on Mondays have lower assay, the day itself is not the cause; something that happens on Mondays is, and that needs investigating.",
+      "check": {
+        "type": "mcq",
+        "q": "Each dot is one batch. What is the correlation?",
+        "options": [
+          "Near +1",
+          "Near 0",
+          "Near −1",
+          "Near 100"
+        ],
+        "answer": 2,
+        "why": "The dots fall from left to right, almost in a straight line: more disintegrant, less time. That is a strong negative correlation, near −1. A correlation is never outside −1 to +1.",
+        "image": {
+          "src": "media/bp101t/5-2/charts/check-relation.png",
+          "alt": "Disintegration time against percent disintegrant for ten batches: the dots go down steadily from 11.8 minutes at 2% to 4 minutes at 6.5%"
+        }
+      }
+    },
+    {
+      "id": "c3",
+      "title": "Comparing groups: plt.boxplot()",
+      "md": "A **box plot** sums up a whole group of values in one small picture, so several groups fit side by side.\n\n```python\nimport matplotlib.pyplot as plt\nimport statistics\n\n# Dissolution (%) at 30 minutes: 10 tablets from each production line\nline_a = [88, 91, 85, 90, 87, 92, 89, 86, 90, 88]\nline_b = [84, 79, 88, 82, 85, 80, 83, 86, 81, 70]\n\nplt.boxplot([line_a, line_b], tick_labels=[\"Line A\", \"Line B\"])\nplt.ylabel(\"Dissolved at 30 min (%)\")\nplt.show()\n\nprint(\"Median A:\", statistics.median(line_a))\nprint(\"Median B:\", statistics.median(line_b))\n```\n```\nMedian A: 88.5\nMedian B: 82.5\n```\n![Two box plots side by side: Line A's box is higher and narrower; Line B has a lone point at 70](media/bp101t/5-2/charts/s3.png)\n\n`plt.boxplot()` takes a **list of lists**, one box per group, and `tick_labels=` names them. (Older programs write `labels=`. That name is being removed from Matplotlib, so use `tick_labels=`.) Read each box from the middle out:\n\n- The **orange line inside the box** is the **median**, the middle value. Python's built-in `statistics` module gives the same number: `statistics.median()`.\n- The **box** runs from the first **quartile** (Q1) to the third (Q3), so it holds the middle half of the values. A tall box means a wide spread.\n- The **whiskers** reach out to the lowest and highest values that are not outliers.\n- A lone **circle** is an **outlier**.\n\nLine A's median, 88.5%, is higher than line B's, 82.5%, and its box is narrower: line A makes more consistent tablets. Line B also has one tablet far below the rest, at 70.\n\n> **Median and quartiles.** Sort the values. The **median** is the middle one (half the values are below it). **Q1** has a quarter of the values below it, **Q3** three quarters. The **interquartile range**, IQR = Q3 − Q1, is the width of the box: the spread of the middle half.",
+      "check": {
+        "type": "mcq",
+        "q": "Which shift makes the most consistent tablets?",
+        "options": [
+          "Night",
+          "Evening",
+          "Day",
+          "All three are equal"
+        ],
+        "answer": 1,
+        "why": "Consistent means a small spread, so look for the shortest box and whiskers: the evening shift. The day shift has the highest median, but its tablets vary much more.",
+        "image": {
+          "src": "media/bp101t/5-2/charts/check-spread.png",
+          "alt": "Three box plots of dissolution. Day: median 91.5, box from 87.5 to 95.25. Evening: median 89.5, box from 88.75 to 90. Night: median 86, box from 83.5 to 88.5"
+        }
+      }
+    },
+    {
+      "id": "c4",
+      "title": "How a box plot finds outliers",
+      "md": "Matplotlib does not guess which points are outliers. It uses a fixed rule, and you can work it out yourself.\n\n```python\nimport matplotlib.pyplot as plt\nimport statistics\n\nline_b = [84, 79, 88, 82, 85, 80, 83, 86, 81, 70]\nq1, q2, q3 = statistics.quantiles(line_b, n=4, method=\"inclusive\")\niqr = q3 - q1\nlow = q1 - 1.5 * iqr\nhigh = q3 + 1.5 * iqr\n\nplt.boxplot(line_b)\nplt.ylabel(\"Dissolved at 30 min (%)\")\nplt.show()\n\nprint(\"Q1:\", q1, \"Median:\", q2, \"Q3:\", q3)\nprint(\"Fences:\", low, \"to\", high)\nfor x in line_b:\n    if x < low or x > high:\n        print(\"Outlier:\", x)\n```\n```\nQ1: 80.25 Median: 82.5 Q3: 84.75\nFences: 73.5 to 91.5\nOutlier: 70\n```\n![One box plot of Line B, with the point at 70 drawn as a circle below the lower whisker](media/bp101t/5-2/charts/s4.png)\n\n`statistics.quantiles(line_b, n=4, method=\"inclusive\")` cuts the sorted values into four quarters and returns the three cut points: Q1, the median and Q3. `method=\"inclusive\"` is the same method Matplotlib uses.\n\nThe box is 84.75 − 80.25 = 4.5 wide. The **fences** are 1.5 box-widths beyond each end of the box: 80.25 − 6.75 = 73.5 and 84.75 + 6.75 = 91.5. Any value outside the fences is drawn as a circle. 70 is below 73.5, so it is an outlier; 79, the next lowest, is inside, so the lower whisker stops there.\n\n> **An outlier is a result.** A box plot marks a value as unusual; it does not make it wrong. In QC, a tablet that dissolved only 70% is investigated: was it a test error, or a real defect? It is never deleted because it spoils the chart, and the batch is never retested until it passes. Throwing away or retesting results until they look good is called *testing into compliance*, and it is a serious GMP violation.",
+      "check": {
+        "type": "mcq",
+        "q": "For one batch, Q1 is 98 and Q3 is 102. Which value is drawn as an outlier?",
+        "options": [
+          "107",
+          "96",
+          "91",
+          "104"
+        ],
+        "answer": 2,
+        "why": "IQR = 102 − 98 = 4, and 1.5 × 4 = 6. The fences are 98 − 6 = 92 and 102 + 6 = 108. Only 91 is outside them."
+      }
+    },
+    {
+      "id": "c5",
+      "title": "Which chart for which question",
+      "md": "Pick the chart by the question you are asking, not by what looks impressive.\n\n| Question | Chart | Matplotlib |\n|---|---|---|\n| How does a value change over time? | Line plot | `plt.plot(x, y)` |\n| How are the values of one measurement spread? | Histogram | `plt.hist(values, bins=...)` |\n| Do two measurements move together? | Scatter plot | `plt.scatter(x, y)` |\n| How do groups compare, and are there outliers? | Box plot | `plt.boxplot([a, b], tick_labels=[...])` |\n\nA chart can only answer the question it was built for. A line plot of 20 tablet weights invents an order that doesn't exist. A histogram of a stability study hides the time. A scatter plot of three groups can't show their spread as clearly as box plots.\n\nIn Champ Lab, each run shows one chart: the last one drawn. Put each chart in its own program, or run them one at a time. (Lesson 5.3 shows how to put several charts in one figure.)\n\n> **Ask the question first.** Before you write `plt.`, say the question in words: *how are the weights spread?* — histogram. *Does hardness affect disintegration?* — scatter. *Is line B worse than line A?* — box plots side by side.",
+      "check": {
+        "type": "mcq",
+        "q": "Fifteen batches were mixed for different times. Does mixing longer make the blend more uniform? Which chart answers this?",
+        "options": [
+          "plt.scatter(mixing_time, uniformity)",
+          "plt.hist(mixing_time)",
+          "plt.boxplot(uniformity)",
+          "plt.hist(uniformity)"
+        ],
+        "answer": 0,
+        "why": "The question is whether two measurements move together, so each batch needs a dot at both its values: a scatter plot. A histogram or a box plot shows one measurement at a time."
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "pyplot is already imported as plt. Put the lines in the order that works. Each line needs something made on a line before it.",
+        "lines": [
+          {
+            "text": "w = [245, 247, 249, 250, 251, 253]",
+            "indent": 0
+          },
+          {
+            "text": "low = min(w) - 1",
+            "indent": 0
+          },
+          {
+            "text": "edges = range(low, low + 12, 2)",
+            "indent": 0
+          },
+          {
+            "text": "plt.hist(w, bins=edges)",
+            "indent": 0
+          },
+          {
+            "text": "plt.show()",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "Both errors come from a mismatch between what you give the chart and what it needs.\n\n**x and y of different sizes in a scatter plot**\n\nFour hardness values but three disintegration times: one batch has no y. Like `plt.plot()`, `plt.scatter()` needs one y for every x. Count both lists with `len()` and find the missing result.\n\n```python\nimport matplotlib.pyplot as plt\n\nhardness = [4.1, 4.8, 5.2, 5.5]\ndt = [3.2, 4.0, 4.1]\nplt.scatter(hardness, dt)\nplt.show()\n```\n\n```text\nValueError: x and y must be the same size\n```\n\n**More boxes than labels**\n\nTwo groups, so two boxes, but only one label. `tick_labels=` needs exactly one name per group, in the same order: `tick_labels=[\"Line A\", \"Line B\"]`.\n\n```python\nimport matplotlib.pyplot as plt\n\nline_a = [88, 91, 85, 90]\nline_b = [84, 79, 88, 82]\nplt.boxplot([line_a, line_b], tick_labels=[\"Line A\"])\nplt.show()\n```\n\n```text\nValueError: Dimensions of labels and X must be compatible\n```",
+      "check": {
+        "type": "mcq",
+        "q": "What happens when you run this?",
+        "options": [
+          "It draws two dots",
+          "It draws three dots, the last at 0",
+          "IndexError: list index out of range",
+          "ValueError: x and y must be the same size"
+        ],
+        "answer": 3,
+        "why": "Three hardness values but only two times. Every dot needs an x and a y, so Matplotlib stops and draws nothing.",
+        "snippet": "import matplotlib.pyplot as plt\n\nhardness = [4.1, 4.8, 5.2]\ntime = [3.2, 4.0]\nplt.scatter(hardness, time)\nplt.show()"
+      }
+    },
+    {
+      "id": "p1",
+      "title": "Spread of capsule fill weights",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Draw a **histogram** of `fill` with **6 bins** and **black edges**. Then print the lightest and heaviest fill weights. The chart must appear, and the output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\n\n# Fill weight (mg) of 20 capsules from one batch\nfill = [301.2, 296.8, 303.5, 299.1, 305.0, 297.4, 300.6, 302.2, 298.3, 294.9,\n        300.1, 304.1, 299.7, 301.8, 296.2, 302.9, 300.4, 298.8, 303.1, 299.5]\n\n# Histogram with 6 bins and black edges; then print the lightest and heaviest\n",
+        "expectedOutput": "Lightest: 294.9\nHeaviest: 305.0",
+        "hints": [
+          "plt.hist(fill, bins=6, edgecolor=\"black\"), then plt.show().",
+          "min(fill) and max(fill) give the lightest and heaviest."
+        ],
+        "mustContain": [
+          "plt.hist(",
+          "bins=6"
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Harder tablets, less friable?",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Draw a **scatter plot** of friability (y) against hardness (x), with axis labels. Then print their **correlation**, rounded to 2 decimals. The output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\nimport pandas as pd\n\n# Hardness (kN) and friability (% weight lost) of 8 trial batches\ntrials = pd.DataFrame({\n    \"hardness\": [4.0, 4.5, 5.1, 5.6, 6.2, 6.8, 7.3, 7.9],\n    \"friability\": [0.95, 0.82, 0.70, 0.61, 0.50, 0.43, 0.35, 0.30],\n})\n\n# Scatter plot of friability against hardness; then print the correlation\n",
+        "expectedOutput": "Correlation: -0.99",
+        "hints": [
+          "plt.scatter(trials[\"hardness\"], trials[\"friability\"])",
+          "round(trials[\"hardness\"].corr(trials[\"friability\"]), 2)"
+        ],
+        "mustContain": [
+          "plt.scatter(",
+          ".corr("
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Compare three API suppliers",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Draw **box plots** of the three suppliers side by side, labelled `S1`, `S2` and `S3`. Then print the **median** of each. The output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\nimport statistics\n\n# Assay (%) of 8 tablets made with the API from each of three suppliers\ns1 = [99.1, 100.4, 98.7, 99.8, 100.9, 99.5, 100.2, 99.0]\ns2 = [97.2, 101.8, 95.9, 103.1, 98.4, 102.5, 96.7, 100.6]\ns3 = [99.6, 99.9, 100.1, 99.4, 100.3, 99.8, 100.0, 99.7]\n\n# Box plots of the three suppliers side by side; then print each median\n",
+        "expectedOutput": "S1: 99.65\nS2: 99.5\nS3: 99.85",
+        "hints": [
+          "plt.boxplot([s1, s2, s3], tick_labels=[\"S1\", \"S2\", \"S3\"])",
+          "statistics.median(s1), and the same for s2 and s3."
+        ],
+        "mustContain": [
+          "plt.boxplot(",
+          "labels="
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "p4",
+      "title": "Find the under-filled bottle",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Work out the quartiles with `statistics.quantiles()`, then the **fences** (1.5 × IQR beyond Q1 and Q3). Draw a **box plot** of `vol`, print the fences rounded to **2** decimals, and print each **outlier**. The output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\nimport statistics\n\n# Volume (mL) of syrup in 12 bottles from the filling line\nvol = [100.2, 99.8, 100.5, 100.1, 99.6, 100.3, 97.1, 100.0, 99.9, 100.4, 100.2, 99.7]\n\n# Box plot; then the fences (to 2 decimals) and each outlier\n",
+        "expectedOutput": "Fences: 99.1 to 100.9\nOutlier: 97.1",
+        "hints": [
+          "q1, q2, q3 = statistics.quantiles(vol, n=4, method=\"inclusive\"); iqr = q3 - q1",
+          "low = q1 - 1.5 * iqr and high = q3 + 1.5 * iqr; loop over vol and print each v below low or above high."
+        ],
+        "mustContain": [
+          "plt.boxplot(",
+          "quantiles("
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "What is the line inside the box of a box plot?",
+        "options": [
+          "The mean",
+          "The median",
+          "The maximum",
+          "The limit"
+        ],
+        "answer": 1,
+        "why": "The middle line is the median; the box runs from Q1 to Q3."
+      }
+    }
   ]
 }
