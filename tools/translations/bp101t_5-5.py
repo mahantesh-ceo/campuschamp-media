@@ -32,7 +32,7 @@ T["hi"] = {
         {
             "heading": "Sorted, आड़ी bars, labels के साथ",
             "md": "बेतरतीब क्रम की bars reader को ढूँढने पर मजबूर करती हैं। उन्हें sort कीजिए, आड़ा कीजिए ताकि लंबे नाम आ जाएँ, और हर bar पर value लिखिए।\n\n" + E.C_SORT + "\n" + E.O_SORT + "\n" + E.img("s2", "आड़ी bars, नीचे dizziness 9 से ऊपर skin rash 46 तक sorted, हर एक के सिरे पर उसका count लिखा") + "\n\n- `sorted(data, key=data.get)` dictionary के नामों को उनकी values से sort करता है: `key=` `sorted()` को बताता है कि क्या compare करना है, और `data.get` हर नाम का count देखता है।\n- `[data[r] for r in order]` counts को उसी sorted क्रम में बनाता है।\n- `plt.barh()` **आड़ी** bars बनाता है: नाम y axis पर, values x के साथ। यह पहला नाम सबसे नीचे बनाता है, इसलिए smallest-first सबसे बड़ी bar को ऊपर रखता है।\n- `plt.bar()` और `plt.barh()` bars लौटाते हैं; `plt.bar_label(bars)` हर value को उसकी bar के सिरे पर लिखता है।",
-            "callout": {"title": "Bars शून्य से शुरू होती हैं", "md": "Bar अपनी value अपनी **लंबाई** से दिखाती है, इसलिए axis 0 से शुरू होनी चाहिए। अगर bar axis 40 से शुरू हो, तो 46 का count 41 से आठ गुना लंबा दिखता है। Matplotlib bars को खुद 0 से शुरू करता है: इसे `plt.ylim()` या `plt.xlim()` से मत बदलिए।"},
+            "callout": {"title": "Bars शून्य से शुरू होती हैं", "md": "Bar अपनी value अपनी **लंबाई** से दिखाती है, इसलिए axis 0 से शुरू होनी चाहिए। अगर bar axis 40 से शुरू हो, तो 46 का count 41 से छह गुना लंबा दिखता है। Matplotlib bars को खुद 0 से शुरू करता है: इसे `plt.ylim()` या `plt.xlim()` से मत बदलिए।"},
         },
         {
             "heading": "Counts या rates?",
@@ -135,7 +135,7 @@ T["kn"] = {
         {
             "heading": "Sorted, ಅಡ್ಡ bars, labels ಜೊತೆ",
             "md": "ಅಸ್ತವ್ಯಸ್ತ ಕ್ರಮದ bars reader ಅನ್ನು ಹುಡುಕುವಂತೆ ಮಾಡುತ್ತವೆ. ಅವನ್ನು sort ಮಾಡಿ, ಉದ್ದ ಹೆಸರುಗಳು ಹಿಡಿಸುವಂತೆ ಅಡ್ಡ ಮಾಡಿ, ಮತ್ತು ಪ್ರತಿ bar ಮೇಲೆ value ಬರೆಯಿರಿ.\n\n" + E.C_SORT + "\n" + E.O_SORT + "\n" + E.img("s2", "ಅಡ್ಡ bars, ಕೆಳಗೆ dizziness 9 ಇಂದ ಮೇಲೆ skin rash 46 ವರೆಗೆ sorted, ಪ್ರತಿಯೊಂದರ ತುದಿಯಲ್ಲಿ ಅದರ count ಬರೆದಿದೆ") + "\n\n- `sorted(data, key=data.get)` dictionary ಯ ಹೆಸರುಗಳನ್ನು ಅವುಗಳ values ಪ್ರಕಾರ sort ಮಾಡುತ್ತೆ: `key=` `sorted()` ಗೆ ಏನನ್ನು ಹೋಲಿಸಬೇಕು ಎಂದು ಹೇಳುತ್ತೆ, ಮತ್ತು `data.get` ಪ್ರತಿ ಹೆಸರಿನ count ನೋಡುತ್ತೆ.\n- `[data[r] for r in order]` counts ಅನ್ನು ಅದೇ sorted ಕ್ರಮದಲ್ಲಿ ಕಟ್ಟುತ್ತೆ.\n- `plt.barh()` **ಅಡ್ಡ** bars ಬರೆಯುತ್ತೆ: ಹೆಸರುಗಳು y axis ಮೇಲೆ, values x ಉದ್ದಕ್ಕೂ. ಇದು ಮೊದಲ ಹೆಸರನ್ನು ಕೆಳಗೆ ಬರೆಯುತ್ತೆ, ಹಾಗಾಗಿ smallest-first ಅತಿ ದೊಡ್ಡ bar ಅನ್ನು ಮೇಲೆ ಇಡುತ್ತೆ.\n- `plt.bar()` ಮತ್ತು `plt.barh()` bars ಕೊಡುತ್ತವೆ; `plt.bar_label(bars)` ಪ್ರತಿ value ಅನ್ನು ಅದರ bar ನ ತುದಿಯಲ್ಲಿ ಬರೆಯುತ್ತೆ.",
-            "callout": {"title": "Bars ಸೊನ್ನೆಯಿಂದ ಶುರು", "md": "Bar ತನ್ನ value ಅನ್ನು ತನ್ನ **ಉದ್ದದಿಂದ** ತೋರಿಸುತ್ತೆ, ಹಾಗಾಗಿ axis 0 ಇಂದ ಶುರುವಾಗಬೇಕು. Bar axis 40 ಇಂದ ಶುರುವಾದರೆ, 46 ರ count 41 ಗಿಂತ ಎಂಟು ಪಟ್ಟು ಉದ್ದ ಕಾಣುತ್ತೆ. Matplotlib bars ಅನ್ನು ತಾನೇ 0 ಇಂದ ಶುರು ಮಾಡುತ್ತೆ: ಅದನ್ನು `plt.ylim()` ಅಥವಾ `plt.xlim()` ಇಂದ ಬದಲಿಸಬೇಡಿ."},
+            "callout": {"title": "Bars ಸೊನ್ನೆಯಿಂದ ಶುರು", "md": "Bar ತನ್ನ value ಅನ್ನು ತನ್ನ **ಉದ್ದದಿಂದ** ತೋರಿಸುತ್ತೆ, ಹಾಗಾಗಿ axis 0 ಇಂದ ಶುರುವಾಗಬೇಕು. Bar axis 40 ಇಂದ ಶುರುವಾದರೆ, 46 ರ count 41 ಗಿಂತ ಆರು ಪಟ್ಟು ಉದ್ದ ಕಾಣುತ್ತೆ. Matplotlib bars ಅನ್ನು ತಾನೇ 0 ಇಂದ ಶುರು ಮಾಡುತ್ತೆ: ಅದನ್ನು `plt.ylim()` ಅಥವಾ `plt.xlim()` ಇಂದ ಬದಲಿಸಬೇಡಿ."},
         },
         {
             "heading": "Counts ಅಥವಾ rates?",

@@ -256,7 +256,7 @@ L = {
             "callout": {
                 "type": "tip",
                 "title": "Bars start at zero",
-                "md": "A bar shows its value by its **length**, so the axis must start at 0. If a bar axis starts at 40, a count of 46 looks eight times as long as 41. Matplotlib starts bars at 0 by itself: don't change it with `plt.ylim()` or `plt.xlim()`.",
+                "md": "A bar shows its value by its **length**, so the axis must start at 0. If a bar axis starts at 40, a count of 46 looks six times as long as 41. Matplotlib starts bars at 0 by itself: don't change it with `plt.ylim()` or `plt.xlim()`.",
             },
         },
         {
