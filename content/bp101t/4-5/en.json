@@ -767,5 +767,263 @@
       "term": ".loc",
       "meaning": "Selects rows and columns by label or mask; with = it changes those values in the table."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "Columns: one or several",
+      "md": "You met single brackets in 4.1. One name in single brackets gives one column, a Series. A **list** of names gives a smaller table.\n\n```python\nimport pandas as pd\n\n# Cleaned QC results for ten batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,79,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,106.2,91,6.0\nB109,Paracetamol,100.9,87,6.4\nB110,Amoxicillin,96.4,84,5.9\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\nprint(qc[\"assay\"].head(3))\nprint(qc[[\"batch\", \"assay\"]].head(3))\n```\n```\n0     99.2\n1     94.1\n2    101.5\nName: assay, dtype: float64\n  batch  assay\n0  B101   99.2\n1  B102   94.1\n2  B103  101.5\n```\n\nThe outer brackets are the selection; the inner brackets make the list `[\"batch\", \"assay\"]`. Hence the double brackets. The first print is a Series, with a `Name:` line under it; the second is a DataFrame, with column headings. You choose the columns, in the order you want them.\n\n> **Show the columns that answer the question.** A report on failed assays needs `batch` and `assay`, not hardness. `qc[[\"batch\", \"assay\"]]` keeps the printout to what the reader has to see.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "(2,)",
+          "(2, 1)",
+          "(1, 2)",
+          "KeyError"
+        ],
+        "answer": 1,
+        "why": "The inner brackets make a list, and a list of column names always gives a DataFrame, even with one name in it: 2 rows, 1 column. df[\"assay\"] would give a Series with shape (2,).",
+        "snippet": "import pandas as pd\n\ndf = pd.DataFrame({\n    \"batch\": [\"B1\", \"B2\"],\n    \"assay\": [99.2, 94.1],\n})\nprint(df[[\"assay\"]].shape)",
+        "run": "import pandas as pd\n\ndf = pd.DataFrame({\n    \"batch\": [\"B1\", \"B2\"],\n    \"assay\": [99.2, 94.1],\n})\nprint(df[[\"assay\"]].shape)"
+      }
+    },
+    {
+      "id": "c2",
+      "title": "Masks: keep the rows where a condition is True",
+      "md": "Compare a whole column with a number and pandas compares **every** value, as NumPy did with arrays in Unit III. Put the result inside the table's brackets and only the matching rows come back.\n\n```python\nimport pandas as pd\n\n# Cleaned QC results for ten batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,79,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,106.2,91,6.0\nB109,Paracetamol,100.9,87,6.4\nB110,Amoxicillin,96.4,84,5.9\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\nlow = qc[\"assay\"] < 95\nprint(low.head(3))\nprint(low.sum())\nprint(qc[low])\nprint(qc[qc[\"dissolution\"] < 80])\n```\n```\n0    False\n1     True\n2    False\nName: assay, dtype: bool\n1\n  batch         drug  assay  dissolution  hardness\n1  B102  Paracetamol   94.1           88       5.8\n  batch         drug  assay  dissolution  hardness\n2  B103    Metformin  101.5           76       7.4\n5  B106  Amoxicillin   98.7           79       5.5\n```\n\n`low` holds one True or False for each batch. A True/False column like this is a **mask**: `low.sum()` counts its Trues (one low batch), and `qc[low]` lays it over the table and lets only the True rows through, so B102 comes back.\n\nThe last line does both steps at once. Read `qc[qc[\"dissolution\"] < 80]` from the inside out: make the mask, then keep the rows it marks: B103 and B106, the two batches below the 80% dissolution limit. The rows keep their original labels, and `qc` itself is unchanged: filtering hands you a new, smaller table.\n\n> **Mask and filter.** A **mask** is a Series of True and False, one per row, made by a condition such as `qc[\"assay\"] < 95`, using `<`, `<=`, `>`, `>=`, `==` or `!=`. **Filtering**, `df[mask]`, keeps only the rows where the mask is True.",
+      "media": {
+        "kind": "animation",
+        "ref": "mask"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "[94, 93]",
+          "[False, True, False, True]",
+          "2",
+          "[1, 3]"
+        ],
+        "answer": 0,
+        "why": "low is the mask False, True, False, True. assay[low] keeps only the values where it is True: 94 and 93.",
+        "snippet": "import pandas as pd\n\nassay = pd.Series([99, 94, 106, 93])\nlow = assay < 95\nprint(list(assay[low]))",
+        "run": "import pandas as pd\n\nassay = pd.Series([99, 94, 106, 93])\nlow = assay < 95\nprint(list(assay[low]))"
+      }
+    },
+    {
+      "id": "c3",
+      "title": "Two conditions: & and |",
+      "md": "Assay has two limits, so failing it means below 95 **or** above 105. Python's `and` and `or` cannot combine whole columns; pandas uses `|` for or and `&` for and.\n\n```python\nimport pandas as pd\n\n# Cleaned QC results for ten batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,79,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,106.2,91,6.0\nB109,Paracetamol,100.9,87,6.4\nB110,Amoxicillin,96.4,84,5.9\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\n# Assay too low OR too high\nprint(qc[(qc[\"assay\"] < 95) | (qc[\"assay\"] > 105)])\n\n# Metformin AND dissolution at least 80\nprint(qc[(qc[\"drug\"] == \"Metformin\") & (qc[\"dissolution\"] >= 80)])\n```\n```\n  batch         drug  assay  dissolution  hardness\n1  B102  Paracetamol   94.1           88       5.8\n7  B108  Amoxicillin  106.2           91       6.0\n  batch       drug  assay  dissolution  hardness\n3  B104  Metformin  100.3           85       7.0\n6  B107  Metformin   97.9           83       7.2\n```\n\n`|` keeps a row if **either** condition is True: B102 is too low, B108 too high. `&` keeps a row only if **both** are True: the Metformin batches that also passed dissolution — B103 is Metformin, but its 76% fails.\n\nEvery condition needs its own **round brackets**. `&` and `|` are worked out before `<` and `==`, so without brackets Python tries `95 | qc[\"assay\"]` first and fails with a confusing TypeError.\n\n> **& and |, in brackets.** Write `(qc[\"assay\"] < 95) | (qc[\"assay\"] > 105)`: `|` and `&`, never `or` and `and`, and each condition in its own brackets. These two rules cover nearly every error you will meet in filtering.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "2",
+          "0",
+          "3",
+          "1"
+        ],
+        "answer": 0,
+        "why": "| keeps a row if either side is True. Batch 1 is low on assay and batch 2 is slow on dissolution, so 2 rows. With & it would be 0: no batch fails both.",
+        "snippet": "import pandas as pd\n\ndf = pd.DataFrame({\n    \"assay\": [94, 99, 106],\n    \"diss\": [88, 76, 91],\n})\nlow = df[\"assay\"] < 95\nslow = df[\"diss\"] < 80\nprint((low | slow).sum())",
+        "run": "import pandas as pd\n\ndf = pd.DataFrame({\n    \"assay\": [94, 99, 106],\n    \"diss\": [88, 76, 91],\n})\nlow = df[\"assay\"] < 95\nslow = df[\"diss\"] < 80\nprint((low | slow).sum())"
+      }
+    },
+    {
+      "id": "c4",
+      "title": "Limits and lists: between(), ~ and isin()",
+      "md": "Specifications are ranges, and pandas has a method for exactly that. It also has a quick way to test against a list.\n\n```python\nimport pandas as pd\n\n# Cleaned QC results for ten batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,79,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,106.2,91,6.0\nB109,Paracetamol,100.9,87,6.4\nB110,Amoxicillin,96.4,84,5.9\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\nok = qc[\"assay\"].between(95, 105)\nprint(ok.sum())\nprint(qc[~ok])\n\nwanted = qc[qc[\"drug\"].isin([\"Metformin\", \"Amoxicillin\"])]\nprint(list(wanted[\"batch\"]))\n```\n```\n8\n  batch         drug  assay  dissolution  hardness\n1  B102  Paracetamol   94.1           88       5.8\n7  B108  Amoxicillin  106.2           91       6.0\n['B103', 'B104', 'B106', 'B107', 'B108', 'B110']\n```\n\n`between(95, 105)` is True when a value is inside the range, **including** 95 and 105 themselves — exactly how a pharmacopoeial limit reads. Eight batches are inside.\n\n`~` turns every True into False and every False into True, so `qc[~ok]` is the batches **outside** the limits: B102 and B108, the same two that the `|` condition found, written more plainly.\n\n`isin([...])` is True when the value is any of the items in the list: here, every Metformin or Amoxicillin batch. It replaces a chain of `==` conditions joined by `|`.\n\n> **Name your masks.** `ok = qc[\"assay\"].between(95, 105)` reads like the specification, and you can reuse it: `qc[ok]` for the passes, `qc[~ok]` for the failures, `ok.sum()` to count them. A named mask is easier to check than a long condition typed twice.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "[94.9, 105.1]",
+          "[94.9, 95.0, 105.0, 105.1]",
+          "[95.0, 105.0]",
+          "[]"
+        ],
+        "answer": 0,
+        "why": "between(95, 105) includes both ends, so 95 and 105 are inside. ~ flips the mask, leaving the two values outside the limits: 94.9 and 105.1.",
+        "snippet": "import pandas as pd\n\na = pd.Series([94.9, 95, 105, 105.1])\nok = a.between(95, 105)\nprint(list(a[~ok]))",
+        "run": "import pandas as pd\n\na = pd.Series([94.9, 95, 105, 105.1])\nok = a.between(95, 105)\nprint(list(a[~ok]))"
+      }
+    },
+    {
+      "id": "c5",
+      "title": ".loc: rows and columns together, and setting values",
+      "md": "`.loc[rows, columns]` picks rows **and** columns in one step, and it can also **change** the values it picks.\n\n```python\nimport pandas as pd\n\n# Cleaned QC results for ten batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,79,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,106.2,91,6.0\nB109,Paracetamol,100.9,87,6.4\nB110,Amoxicillin,96.4,84,5.9\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\nprint(qc.loc[qc[\"dissolution\"] < 80, [\"batch\", \"dissolution\"]])\n\nqc[\"status\"] = \"Pass\"\nqc.loc[qc[\"dissolution\"] < 80, \"status\"] = \"Fail\"\nprint(qc[\"status\"].value_counts())\n```\n```\n  batch  dissolution\n2  B103           76\n5  B106           79\nstatus\nPass    8\nFail    2\nName: count, dtype: int64\n```\n\nThe first print uses a mask for the rows and a list for the columns: the failed batches, showing only the two columns that matter.\n\nThen a new `status` column is made, `Pass` for everyone. `qc.loc[mask, \"status\"] = \"Fail\"` overwrites it in just the rows where dissolution is below 80. Eight batches pass and two fail.\n\n`.loc` works with labels, so `qc.loc[2, \"assay\"]` is 101.5, the assay of the row labelled 2. Its partner `.iloc` works with positions, like a list; `.loc` is the one to use with masks.\n\n> **Change values with .loc on the table itself.** `fails = qc[qc[\"dissolution\"] < 80]` makes a new, separate table. Writing `fails[\"status\"] = \"Fail\"` changes that copy, not `qc`, and pandas prints a long `SettingWithCopyWarning`. To change `qc`, use `qc.loc[condition, \"column\"] = value`.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "['Pass', 'Fail', 'Fail']",
+          "['Pass', 'Pass', 'Pass']",
+          "['Fail', 'Pass', 'Pass']",
+          "['Fail']"
+        ],
+        "answer": 0,
+        "why": "Every batch starts as Pass. .loc[slow, \"status\"] = \"Fail\" changes only the rows where the mask is True: 76 and 79 are below 80.",
+        "snippet": "import pandas as pd\n\ndf = pd.DataFrame(\n    {\"diss\": [92, 76, 79]}\n)\ndf[\"status\"] = \"Pass\"\nslow = df[\"diss\"] < 80\ndf.loc[slow, \"status\"] = \"Fail\"\nprint(list(df[\"status\"]))",
+        "run": "import pandas as pd\n\ndf = pd.DataFrame(\n    {\"diss\": [92, 76, 79]}\n)\ndf[\"status\"] = \"Pass\"\nslow = df[\"diss\"] < 80\ndf.loc[slow, \"status\"] = \"Fail\"\nprint(list(df[\"status\"]))"
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "Put the lines in the order that works. Each line needs something made on a line before it.",
+        "lines": [
+          {
+            "text": "import pandas as pd",
+            "indent": 0
+          },
+          {
+            "text": "qc = pd.read_csv(\"qc_batches.csv\")",
+            "indent": 0
+          },
+          {
+            "text": "ok = qc[\"assay\"].between(95, 105)",
+            "indent": 0
+          },
+          {
+            "text": "held = qc[~ok]",
+            "indent": 0
+          },
+          {
+            "text": "print(list(held[\"batch\"]))",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "Both errors come from writing pandas as if it were plain Python.\n\n**Using and instead of &**\n\n`and` needs a single True or False on each side, but each side here is a whole column of them, so Python cannot decide. Use `&`, which combines the two masks row by row: `(qc[\"assay\"] >= 95) & (qc[\"dissolution\"] >= 80)`. The same error comes from `or` (use `|`) and `not` (use `~`).\n\n```python\nimport pandas as pd\n\nqc = pd.DataFrame({\"assay\": [99.2, 94.1, 106.2], \"dissolution\": [92, 88, 76]})\nprint(qc[(qc[\"assay\"] >= 95) and (qc[\"dissolution\"] >= 80)])\n```\n\n```text\nValueError: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().\n```\n\n**Two column names in single brackets**\n\nWith single brackets, pandas looks for **one** column whose name is the pair `('batch', 'assay')`, and there is none. Several columns need a list inside the brackets: `qc[[\"batch\", \"assay\"]]`.\n\n```python\nimport pandas as pd\n\nqc = pd.DataFrame({\"batch\": [\"B101\", \"B102\"], \"assay\": [99.2, 94.1]})\nprint(qc[\"batch\", \"assay\"])\n```\n\n```text\nKeyError: ('batch', 'assay')\n```",
+      "check": {
+        "type": "mcq",
+        "q": "What happens when you run this?",
+        "options": [
+          "It prints the batches that pass",
+          "ValueError: The truth value of a Series is ambiguous",
+          "It prints an empty table",
+          "KeyError: 'diss'"
+        ],
+        "answer": 1,
+        "why": "and needs one True or False on each side, but each side is a whole column of them. Use & to combine two masks row by row.",
+        "snippet": "import pandas as pd\n\nqc = pd.DataFrame({\n    \"assay\": [99, 94],\n    \"diss\": [92, 76],\n})\nprint(qc[(qc[\"assay\"] >= 95)\n         and (qc[\"diss\"] >= 80)])"
+      }
+    },
+    {
+      "id": "p1",
+      "title": "Two columns",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Print only the **batch** and **dissolution** columns, for the **first 3** batches. The output must be exactly:",
+        "starterCode": "import pandas as pd\n\n# Cleaned QC results for ten batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,79,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,106.2,91,6.0\nB109,Paracetamol,100.9,87,6.4\nB110,Amoxicillin,96.4,84,5.9\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\n# Print batch and dissolution for the first 3 batches\n",
+        "expectedOutput": "  batch  dissolution\n0  B101           92\n1  B102           88\n2  B103           76",
+        "hints": [
+          "Several columns need a list inside the brackets: qc[[\"batch\", \"dissolution\"]].",
+          "print(qc[[\"batch\", \"dissolution\"]].head(3))"
+        ],
+        "mustContain": [
+          "[[\"batch\", \"dissolution\"]]",
+          "head(3)"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Dissolution failures",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "The dissolution limit is **at least 80**. Print the rows of the batches that are **below 80**, then **how many** there are. The output must be exactly:",
+        "starterCode": "import pandas as pd\n\n# Cleaned QC results for ten batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,79,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,106.2,91,6.0\nB109,Paracetamol,100.9,87,6.4\nB110,Amoxicillin,96.4,84,5.9\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\n# Make a mask for dissolution below 80\n\n# Print the failing rows\n\n# Print how many there are\n",
+        "expectedOutput": "  batch         drug  assay  dissolution  hardness\n2  B103    Metformin  101.5           76       7.4\n5  B106  Amoxicillin   98.7           79       5.5\n2",
+        "hints": [
+          "low = qc[\"dissolution\"] < 80 makes the mask.",
+          "print(qc[low]), then print(low.sum())"
+        ],
+        "mustContain": [
+          "< 80",
+          ".sum()"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Outside the assay limits",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Use **between()** and **~** to print the list of batch numbers whose assay is **outside 95 to 105**. The output must be exactly:",
+        "starterCode": "import pandas as pd\n\n# Cleaned QC results for ten batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,79,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,106.2,91,6.0\nB109,Paracetamol,100.9,87,6.4\nB110,Amoxicillin,96.4,84,5.9\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\n# Make a mask for assay inside 95 to 105\n\n# Print the batch numbers outside the limits\n",
+        "expectedOutput": "['B102', 'B108']",
+        "hints": [
+          "ok = qc[\"assay\"].between(95, 105); ~ok is True for the batches outside.",
+          "print(list(qc[~ok][\"batch\"]))"
+        ],
+        "mustContain": [
+          "between(95, 105)",
+          "~"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "title": "Flag the hard Metformin tablets",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Make a **note** column that says `OK` for every batch. Then, with **.loc**, set it to `Check` for **Metformin** batches whose **hardness is above 7**. Print how many of each note there are. The output must be exactly:",
+        "starterCode": "import pandas as pd\n\n# Cleaned QC results for ten batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,79,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,106.2,91,6.0\nB109,Paracetamol,100.9,87,6.4\nB110,Amoxicillin,96.4,84,5.9\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\n# A note column, OK for every batch\n\n# Check for Metformin with hardness above 7\n\n# Count the notes\n",
+        "expectedOutput": "note\nOK       8\nCheck    2\nName: count, dtype: int64",
+        "hints": [
+          "hard = (qc[\"drug\"] == \"Metformin\") & (qc[\"hardness\"] > 7)",
+          "qc[\"note\"] = \"OK\", then qc.loc[hard, \"note\"] = \"Check\", then print(qc[\"note\"].value_counts())"
+        ],
+        "mustContain": [
+          ".loc[",
+          "&"
+        ]
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "Which line sets status to Hold for the failing batches in `qc` itself?",
+        "options": [
+          "qc[fail][\"status\"] = \"Hold\"",
+          "qc.loc[fail, \"status\"] = \"Hold\"",
+          "qc[\"status\"][fail] == \"Hold\"",
+          "qc.iloc[fail] = \"Hold\""
+        ],
+        "answer": 1,
+        "why": ".loc[rows, column] = value changes the original table in just those rows."
+      }
+    }
   ]
 }
