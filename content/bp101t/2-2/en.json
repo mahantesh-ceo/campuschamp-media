@@ -702,11 +702,11 @@
         "q": "What does this print?",
         "options": [
           "X",
-          "Y",
           "Z",
+          "Y",
           "Nothing"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "a > 3 is True, so Python enters the outer block; b > 3 is False, so the inner else prints Y.",
         "snippet": "a = 5\nb = 2\nif a > 3:\n    if b > 3:\n        print(\"X\")\n    else:\n        print(\"Y\")\nelse:\n    print(\"Z\")",
         "run": "a = 5\nb = 2\nif a > 3:\n    if b > 3:\n        print(\"X\")\n    else:\n        print(\"Y\")\nelse:\n    print(\"Z\")"
@@ -742,11 +742,11 @@
         "q": "Which single line means the same as this nested code (with no else)?",
         "options": [
           "if a or b:",
-          "if a and b:",
           "if not a:",
-          "if a == b:"
+          "if a == b:",
+          "if a and b:"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Both conditions must be True to reach print, which is exactly what and means.",
         "snippet": "if a:\n    if b:\n        print(\"OK\")"
       }
@@ -778,12 +778,12 @@
         "type": "mcq",
         "q": "What does this print?",
         "options": [
+          "Minor",
           "Senior",
           "Adult",
-          "Minor",
           "Nothing"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "15 >= 18 is False, so Python skips the whole outer block and runs the outer else.",
         "snippet": "age = 15\nif age >= 18:\n    if age >= 65:\n        print(\"Senior\")\n    else:\n        print(\"Adult\")\nelse:\n    print(\"Minor\")",
         "run": "age = 15\nif age >= 18:\n    if age >= 65:\n        print(\"Senior\")\n    else:\n        print(\"Adult\")\nelse:\n    print(\"Minor\")"
@@ -833,11 +833,11 @@
         "q": "This stops with an IndentationError. How many spaces should the else have?",
         "options": [
           "2",
-          "4",
           "6",
-          "8"
+          "8",
+          "4"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "The else must line up with the if it belongs to. if age < 2: has 4 spaces, so its else needs 4 too.",
         "snippet": "age = 8\nif age < 12:\n    if age < 2:\n        print(\"Infant\")\n      else:\n        print(\"Child\")"
       }

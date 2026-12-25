@@ -122,6 +122,12 @@ class T(unittest.TestCase):
             del en["bites"][:3]
         self.has(lesson_errors(self.build(m, lambda l, t: t.update(bites=t["bites"][3:]))), "5-8 learning")
 
+    def test_same_answer_position_fails(self):
+        def m(en):
+            for b in en["bites"][:5]:
+                b["check"].update(options=["a", "b", "c", "d"], answer=1)
+        self.has(lesson_errors(self.build(m), langs=()), "right answer is B in 5 of 5")
+
     def test_no_parsons_fails(self):
         def m(en):
             en["bites"][5] = mcq(9)

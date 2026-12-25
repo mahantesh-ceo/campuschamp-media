@@ -715,12 +715,12 @@
         "type": "mcq",
         "q": "A program is most like which of these?",
         "options": [
-          "A prescription: clear instructions, written in order and followed exactly",
           "A medicine shelf: things stored in rows",
           "A bill: a record of what was sold",
+          "A prescription: clear instructions, written in order and followed exactly",
           "A signboard: a name shown outside the shop"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "A program is a list of clear instructions, written in order, that a computer follows exactly, just like a prescription."
       }
     },
@@ -739,12 +739,12 @@
         "type": "mcq",
         "q": "Why do we write programs in a programming language and not in plain English?",
         "options": [
-          "Computers do not understand English",
           "English is too short to write instructions",
+          "Computers do not understand English",
           "Programming languages are older than English",
           "Plain English cannot be typed on a computer"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "Computers do not understand English, so we write our instructions in a programming language that both humans and computers can understand."
       }
     },
@@ -763,12 +763,12 @@
         "type": "mcq",
         "q": "Which of these is a reason Python is in your syllabus?",
         "options": [
-          "It reads almost like English, and it is free to use",
           "It is the only programming language there is",
           "It can only be used for games",
-          "It must be paid for every year"
+          "It must be paid for every year",
+          "It reads almost like English, and it is free to use"
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "Python reads almost like English and is free, which makes it easy for beginners. It is also widely used in pharmacy and healthcare."
       }
     },
@@ -956,12 +956,12 @@
         "type": "mcq",
         "q": "Which of these is true about Python?",
         "options": [
-          "The interpreter runs your code one line at a time, from top to bottom",
           "The interpreter runs the last line first and works upward",
+          "The interpreter runs your code one line at a time, from top to bottom",
           "The interpreter runs every line at the same moment",
           "The interpreter picks a random line to run first"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "The interpreter reads your code and runs it one line at a time, from top to bottom."
       }
     }

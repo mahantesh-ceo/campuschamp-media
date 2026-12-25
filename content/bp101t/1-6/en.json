@@ -670,12 +670,12 @@
         "type": "mcq",
         "q": "What does print(len(\"Aspirin\")) show?",
         "options": [
-          "6",
           "7",
+          "6",
           "8",
           "Error"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "\"Aspirin\" has 7 characters, and len() counts every one of them.",
         "run": "print(len(\"Aspirin\"))"
       }
@@ -689,11 +689,11 @@
         "q": "drug = \"Insulin\". What does print(drug[-1]) show?",
         "options": [
           "I",
-          "n",
           "l",
+          "n",
           "Error"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "A negative index counts from the end, so -1 is the last character: n.",
         "run": "drug = \"Insulin\"\nprint(drug[-1])"
       }
@@ -711,11 +711,11 @@
         "q": "code = \"BP101T\". What does print(code[2:5]) show?",
         "options": [
           "P10",
-          "101",
           "1011",
-          "BP1"
+          "BP1",
+          "101"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "The slice takes indexes 2, 3 and 4, and stops just before 5.",
         "run": "code = \"BP101T\"\nprint(code[2:5])"
       }
@@ -728,12 +728,12 @@
         "type": "mcq",
         "q": "What does print(\"  dose  \".strip() + \"!\") show?",
         "options": [
-          "dose!",
           "  dose!",
+          "dose!",
           "dose  !",
           "  dose  !"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "strip() removes the spaces from both ends, so the ! sits right after dose.",
         "run": "print(\"  dose  \".strip() + \"!\")"
       }
@@ -746,12 +746,12 @@
         "type": "mcq",
         "q": "What does print(\"500,mg\".split(\",\")) show?",
         "options": [
-          "['500', 'mg']",
           "['500,mg']",
           "500 mg",
+          "['500', 'mg']",
           "Error"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "split(\",\") breaks the text at the comma into two parts.",
         "run": "print(\"500,mg\".split(\",\"))"
       }
@@ -900,11 +900,11 @@
         "q": "What does print(\"aspirin\" in \"Aspirin 75 mg\") show?",
         "options": [
           "True",
-          "False",
           "aspirin",
-          "Error"
+          "Error",
+          "False"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Searches are case-sensitive: a small a is not a capital A. Compare with .lower() on both sides.",
         "run": "print(\"aspirin\" in \"Aspirin 75 mg\")"
       }

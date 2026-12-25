@@ -748,11 +748,11 @@
         "q": "What does this print?",
         "options": [
           "[250, 500, 125, 650]",
-          "[125, 250, 500, 650]",
           "[125, 650, 250, 500]",
-          "An error"
+          "An error",
+          "[125, 250, 500, 650]"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "insert(0, 125) puts 125 at the front, at index 0. append(650) adds 650 at the end.",
         "snippet": "doses = [250, 500]\ndoses.insert(0, 125)\ndoses.append(650)\nprint(doses)",
         "run": "doses = [250, 500]\ndoses.insert(0, 125)\ndoses.append(650)\nprint(doses)"
@@ -789,12 +789,12 @@
         "type": "mcq",
         "q": "What does this print?",
         "options": [
-          "[95, 88, 72, 72]",
           "[72, 72, 88, 95]",
+          "[95, 88, 72, 72]",
           "[72, 88, 95]",
           "None"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "sorted() gives a new list from smallest to largest. Both 72s stay, because sorting never removes items.",
         "snippet": "pulse = [88, 72, 95, 72]\nprint(sorted(pulse))",
         "run": "pulse = [88, 72, 95, 72]\nprint(sorted(pulse))"
@@ -809,11 +809,11 @@
         "q": "What does this print?",
         "options": [
           "{'ORS': 20}",
-          "{'Cetirizine': 45}",
           "{'ORS': 20, 'Cetirizine': 45}",
+          "{'Cetirizine': 45}",
           "20"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "pop(\"ORS\") removes the ORS pair from the dictionary, so only Cetirizine is left.",
         "snippet": "stock = {\"ORS\": 20, \"Cetirizine\": 45}\nstock.pop(\"ORS\")\nprint(stock)",
         "run": "stock = {\"ORS\": 20, \"Cetirizine\": 45}\nstock.pop(\"ORS\")\nprint(stock)"
@@ -881,12 +881,12 @@
         "type": "mcq",
         "q": "What does this print?",
         "options": [
+          "None",
           "[1, 2, 3]",
           "[3, 1, 2]",
-          "None",
           "An error"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "sort() changes a itself and returns None.",
         "snippet": "a = [3, 1, 2]\nb = a.sort()\nprint(b)",
         "run": "a = [3, 1, 2]\nb = a.sort()\nprint(b)"

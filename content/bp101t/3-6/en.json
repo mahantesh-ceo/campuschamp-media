@@ -764,11 +764,11 @@
         "q": "What does this print?",
         "options": [
           "54",
-          "61",
           "P02",
+          "61",
           "KeyError"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "patients[1] is the second record, P02. Then [\"age\"] picks its age field, 61.",
         "snippet": "patients = [\n    {\"id\": \"P01\", \"age\": 54},\n    {\"id\": \"P02\", \"age\": 61},\n]\nprint(patients[1][\"age\"])",
         "run": "patients = [\n    {\"id\": \"P01\", \"age\": 54},\n    {\"id\": \"P02\", \"age\": 61},\n]\nprint(patients[1][\"age\"])"
@@ -806,11 +806,11 @@
         "q": "What does this print?",
         "options": [
           "{'A': 1, 'B': 1}",
-          "{'A': 2, 'B': 1}",
           "{'A': 3}",
-          "3"
+          "3",
+          "{'A': 2, 'B': 1}"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "The counting pattern adds 1 for each visit to its ward: ward A appears twice and ward B once.",
         "snippet": "visits = [{\"ward\": \"A\"}, {\"ward\": \"B\"},\n          {\"ward\": \"A\"}]\ncounts = {}\nfor v in visits:\n    w = v[\"ward\"]\n    counts[w] = counts.get(w, 0) + 1\nprint(counts)",
         "run": "visits = [{\"ward\": \"A\"}, {\"ward\": \"B\"},\n          {\"ward\": \"A\"}]\ncounts = {}\nfor v in visits:\n    w = v[\"ward\"]\n    counts[w] = counts.get(w, 0) + 1\nprint(counts)"
@@ -845,10 +845,10 @@
         "options": [
           "Age",
           "Blood group",
-          "Phone number",
-          "Fasting sugar"
+          "Fasting sugar",
+          "Phone number"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "A phone number points to one person; remove it before analysis."
       }
     },
@@ -896,11 +896,11 @@
         "q": "What happens when you run this?",
         "options": [
           "It prints 142",
-          "KeyError: 'Sugar'",
           "It prints None",
+          "KeyError: 'Sugar'",
           "It prints P01"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Field names must match exactly. The key is \"sugar\" with a small s, so \"Sugar\" is not found.",
         "snippet": "patients = [{\"id\": \"P01\", \"sugar\": 142}]\nprint(patients[0][\"Sugar\"])"
       }
@@ -996,12 +996,12 @@
         "type": "mcq",
         "q": "Which Python structure best holds a dataset of patient records?",
         "options": [
-          "A single string",
           "A list of dictionaries",
+          "A single string",
           "A tuple of numbers",
           "A set"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "One dictionary per record, all inside a list."
       }
     }

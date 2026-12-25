@@ -725,12 +725,12 @@
         "type": "mcq",
         "q": "What does this print?",
         "options": [
-          "['ORS', 30]",
           "['ORS', '30']",
+          "['ORS', 30]",
           "ORS,30",
           "['drug', 'strips']"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "next(reader) skips the header, so the first row printed is ORS. csv.reader gives every value as a string, so 30 is printed as '30'.",
         "snippet": "import csv\nwith open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,qty\\n\")\n    f.write(\"ORS,30\\nZinc,12\\n\")\nwith open(\"s.csv\") as f:\n    reader = csv.reader(f)\n    next(reader)\n    for row in reader:\n        print(row)\n        break",
         "run": "import csv\nwith open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,qty\\n\")\n    f.write(\"ORS,30\\nZinc,12\\n\")\nwith open(\"s.csv\") as f:\n    reader = csv.reader(f)\n    next(reader)\n    for row in reader:\n        print(row)\n        break"
@@ -768,11 +768,11 @@
         "q": "What does this print?",
         "options": [
           "['Ravi', 500]",
-          "Ravi,500",
           "Ravi 500",
+          "Ravi,500",
           "Ravi,500,"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "csv.writer puts commas between the values and ends the row, so the file holds the line Ravi,500.",
         "snippet": "import csv\nwith open(\"d.csv\", \"w\",\n          newline=\"\") as f:\n    w = csv.writer(f)\n    w.writerow([\"Ravi\", 500])\nwith open(\"d.csv\") as f:\n    print(f.read().strip())",
         "run": "import csv\nwith open(\"d.csv\", \"w\",\n          newline=\"\") as f:\n    w = csv.writer(f)\n    w.writerow([\"Ravi\", 500])\nwith open(\"d.csv\") as f:\n    print(f.read().strip())"
@@ -787,11 +787,11 @@
         "q": "What does this print?",
         "options": [
           "3",
-          "1",
           "2",
-          "0"
+          "0",
+          "1"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "The last open uses \"w\", which erases the file before writing. Only the 12:00 line is left, so there is 1 line.",
         "snippet": "with open(\"log.csv\", \"w\") as f:\n    f.write(\"time,temp\\n\")\nwith open(\"log.csv\", \"a\") as f:\n    f.write(\"08:00,37.2\\n\")\nwith open(\"log.csv\", \"w\") as f:\n    f.write(\"12:00,38.1\\n\")\nwith open(\"log.csv\") as f:\n    print(len(f.readlines()))",
         "run": "with open(\"log.csv\", \"w\") as f:\n    f.write(\"time,temp\\n\")\nwith open(\"log.csv\", \"a\") as f:\n    f.write(\"08:00,37.2\\n\")\nwith open(\"log.csv\", \"w\") as f:\n    f.write(\"12:00,38.1\\n\")\nwith open(\"log.csv\") as f:\n    print(len(f.readlines()))"
@@ -840,12 +840,12 @@
         "type": "mcq",
         "q": "There is no file called stok.csv. What happens when you run this?",
         "options": [
+          "FileNotFoundError",
           "It prints nothing",
           "It creates stok.csv",
-          "FileNotFoundError",
           "It prints an empty line"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "Read mode needs the file to exist. A missing or misspelt file name gives FileNotFoundError.",
         "snippet": "with open(\"stok.csv\") as f:\n    print(f.read())"
       }

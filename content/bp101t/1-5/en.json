@@ -683,11 +683,11 @@
         "q": "What data type does input() always give?",
         "options": [
           "int",
-          "float",
           "str",
+          "float",
           "bool"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "input() always gives text (a string), even when the user types a number."
       }
     },
@@ -703,12 +703,12 @@
         "type": "mcq",
         "q": "x = input(\"Number: \") and the user types 20. What does print(x * 2) show?",
         "options": [
-          "2020",
           "40",
           "40.0",
+          "2020",
           "Error"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "x is the text \"20\", and * repeats text."
       }
     },
@@ -721,11 +721,11 @@
         "q": "What does print(\"A\", \"B\", sep=\"\") show?",
         "options": [
           "A B",
-          "A,B",
           "AB",
+          "A,B",
           "A\"\"B"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "sep=\"\" puts nothing between the items.",
         "run": "print(\"A\", \"B\", sep=\"\")"
       }
@@ -755,12 +755,12 @@
         "type": "mcq",
         "q": "What does print(f\"{2 / 3:.2f}\") show?",
         "options": [
-          "0.67",
           "0.66",
           "0.6666666666666666",
+          "0.67",
           "2/3"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": ":.2f shows two decimal places, rounded: 0.67.",
         "run": "print(f\"{2 / 3:.2f}\")"
       }
@@ -912,11 +912,11 @@
         "q": "What does print(\"Hi\", end=\"!\") show?",
         "options": [
           "Hi",
-          "Hi!",
           "Hi !",
-          "!Hi"
+          "!Hi",
+          "Hi!"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "end=\"!\" prints ! at the end instead of a new line.",
         "run": "print(\"Hi\", end=\"!\")"
       }

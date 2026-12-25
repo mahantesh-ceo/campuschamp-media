@@ -687,11 +687,11 @@
         "q": "What does this print?",
         "options": [
           "Fever",
-          "Check done",
           "Fever, then Check done",
-          "Nothing"
+          "Nothing",
+          "Check done"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "37.2 >= 38.0 is False, so the indented print(\"Fever\") is skipped. print(\"Check done\") is not indented, so it always runs.",
         "snippet": "temp = 37.2\nif temp >= 38.0:\n    print(\"Fever\")\nprint(\"Check done\")",
         "run": "temp = 37.2\nif temp >= 38.0:\n    print(\"Fever\")\nprint(\"Check done\")"
@@ -705,12 +705,12 @@
         "type": "mcq",
         "q": "What must come at the end of an if line?",
         "options": [
-          "A semicolon ;",
           "A colon :",
+          "A semicolon ;",
           "A full stop .",
           "Nothing"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "if, elif and else lines all end with a colon."
       }
     },
@@ -745,12 +745,12 @@
         "type": "mcq",
         "q": "The conditions are in the wrong order. What does this print?",
         "options": [
-          "Stage 1",
           "Normal",
           "Stage 1, then Normal",
+          "Stage 1",
           "Stage 2"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Python stops at the first True condition. 118 < 140 is True, so \"Normal\" is never reached. That is why the narrowest case goes first.",
         "snippet": "systolic = 118\nif systolic < 140:\n    print(\"Stage 1\")\nelif systolic < 120:\n    print(\"Normal\")\nelse:\n    print(\"Stage 2\")",
         "run": "systolic = 118\nif systolic < 140:\n    print(\"Stage 1\")\nelif systolic < 120:\n    print(\"Normal\")\nelse:\n    print(\"Stage 2\")"
@@ -764,12 +764,12 @@
         "type": "mcq",
         "q": "What does this print?",
         "options": [
-          "Child dose",
           "Check the weight",
+          "Child dose",
           "Child dose, then Check the weight",
           "Error"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "and needs both sides to be True. 8 < 12 is True, but 30 < 25 is False, so the else block runs.",
         "snippet": "age = 8\nweight_kg = 30\nif age < 12 and weight_kg < 25:\n    print(\"Child dose\")\nelse:\n    print(\"Check the weight\")",
         "run": "age = 8\nweight_kg = 30\nif age < 12 and weight_kg < 25:\n    print(\"Child dose\")\nelse:\n    print(\"Check the weight\")"
@@ -920,11 +920,11 @@
         "q": "In an if-elif-else chain, how many blocks run?",
         "options": [
           "All the True ones",
-          "Exactly one",
           "At least two",
+          "Exactly one",
           "None"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Python runs the first block whose condition is True (or else), then skips the rest."
       }
     }

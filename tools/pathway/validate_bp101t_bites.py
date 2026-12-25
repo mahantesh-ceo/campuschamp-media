@@ -198,6 +198,12 @@ def lesson_errors(lesson_dir, langs=("hi", "kn")):
             e.append(f"{lid}: bite {b.get('id')}: parsons must be mode code in BP101T")
     if not any(_chk(b).get("type") == "parsons" for b in learning):
         e.append(f"{lid}: no parsons bite among learning bites")
+    # The app shows options as written: a lesson of all-B answers can be passed by tapping B
+    right = [c.get("answer") for c in map(_chk, learning) if c.get("type") == "mcq" and len(c.get("options") or []) == 4]
+    for i in range(4):
+        if len(right) >= 5 and right.count(i) > len(right) // 2:
+            e.append(f"{lid}: right answer is {'ABCD'[i]} in {right.count(i)} of {len(right)} questions: "
+                     "run balance_answers.py")
 
     tasks = en.get("tasks") or []
     if len(practice) != len(tasks):

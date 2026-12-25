@@ -819,12 +819,12 @@
         "type": "mcq",
         "q": "What does this print?",
         "options": [
-          "2",
           "0",
           "3",
+          "2",
           "1"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "| keeps a row if either side is True. Batch 1 is low on assay and batch 2 is slow on dissolution, so 2 rows. With & it would be 0: no batch fails both.",
         "snippet": "import pandas as pd\n\ndf = pd.DataFrame({\n    \"assay\": [94, 99, 106],\n    \"diss\": [88, 76, 91],\n})\nlow = df[\"assay\"] < 95\nslow = df[\"diss\"] < 80\nprint((low | slow).sum())",
         "run": "import pandas as pd\n\ndf = pd.DataFrame({\n    \"assay\": [94, 99, 106],\n    \"diss\": [88, 76, 91],\n})\nlow = df[\"assay\"] < 95\nslow = df[\"diss\"] < 80\nprint((low | slow).sum())"
@@ -838,12 +838,12 @@
         "type": "mcq",
         "q": "What does this print?",
         "options": [
-          "[94.9, 105.1]",
           "[94.9, 95.0, 105.0, 105.1]",
           "[95.0, 105.0]",
-          "[]"
+          "[]",
+          "[94.9, 105.1]"
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "between(95, 105) includes both ends, so 95 and 105 are inside. ~ flips the mask, leaving the two values outside the limits: 94.9 and 105.1.",
         "snippet": "import pandas as pd\n\na = pd.Series([94.9, 95, 105, 105.1])\nok = a.between(95, 105)\nprint(list(a[~ok]))",
         "run": "import pandas as pd\n\na = pd.Series([94.9, 95, 105, 105.1])\nok = a.between(95, 105)\nprint(list(a[~ok]))"
@@ -857,12 +857,12 @@
         "type": "mcq",
         "q": "What does this print?",
         "options": [
-          "['Pass', 'Fail', 'Fail']",
           "['Pass', 'Pass', 'Pass']",
           "['Fail', 'Pass', 'Pass']",
+          "['Pass', 'Fail', 'Fail']",
           "['Fail']"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Every batch starts as Pass. .loc[slow, \"status\"] = \"Fail\" changes only the rows where the mask is True: 76 and 79 are below 80.",
         "snippet": "import pandas as pd\n\ndf = pd.DataFrame(\n    {\"diss\": [92, 76, 79]}\n)\ndf[\"status\"] = \"Pass\"\nslow = df[\"diss\"] < 80\ndf.loc[slow, \"status\"] = \"Fail\"\nprint(list(df[\"status\"]))",
         "run": "import pandas as pd\n\ndf = pd.DataFrame(\n    {\"diss\": [92, 76, 79]}\n)\ndf[\"status\"] = \"Pass\"\nslow = df[\"diss\"] < 80\ndf.loc[slow, \"status\"] = \"Fail\"\nprint(list(df[\"status\"]))"
@@ -912,11 +912,11 @@
         "q": "What happens when you run this?",
         "options": [
           "It prints the batches that pass",
-          "ValueError: The truth value of a Series is ambiguous",
           "It prints an empty table",
-          "KeyError: 'diss'"
+          "KeyError: 'diss'",
+          "ValueError: The truth value of a Series is ambiguous"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "and needs one True or False on each side, but each side is a whole column of them. Use & to combine two masks row by row.",
         "snippet": "import pandas as pd\n\nqc = pd.DataFrame({\n    \"assay\": [99, 94],\n    \"diss\": [92, 76],\n})\nprint(qc[(qc[\"assay\"] >= 95)\n         and (qc[\"diss\"] >= 80)])"
       }

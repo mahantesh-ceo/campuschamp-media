@@ -744,11 +744,11 @@
         "q": "Why does this lesson put each calculation in its own function?",
         "options": [
           "Python requires it",
-          "It runs faster",
           "It can be reused, tested and fixed in one place",
+          "It runs faster",
           "To avoid using if"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "Small named functions are reusable, easy to test, and fixed once for every caller."
       }
     },
@@ -764,12 +764,12 @@
         "type": "mcq",
         "q": "A patient weighs 72 kg and is 1.80 m tall. What does this print?",
         "options": [
-          "40.0",
           "22.2",
+          "40.0",
           "20.0",
           "25.9"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "72 ÷ 1.80² = 72 ÷ 3.24 ≈ 22.2.",
         "snippet": "def bmi(weight_kg, height_m):\n    return weight_kg / height_m ** 2\n\nprint(f\"{bmi(72, 1.80):.1f}\")",
         "run": "def bmi(weight_kg, height_m):\n    return weight_kg / height_m ** 2\n\nprint(f\"{bmi(72, 1.80):.1f}\")"
@@ -783,12 +783,12 @@
         "type": "mcq",
         "q": "A 12-year-old, adult dose 500 mg. What does this print?",
         "options": [
-          "250",
           "500",
           "42",
+          "250",
           "300"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "12 ÷ (12 + 12) × 500 = 0.5 × 500 = 250.",
         "snippet": "def youngs_rule(age, adult_dose):\n    return age / (age + 12) * adult_dose\n\nprint(round(youngs_rule(12, 500)))",
         "run": "def youngs_rule(age, adult_dose):\n    return age / (age + 12) * adult_dose\n\nprint(round(youngs_rule(12, 500)))"
@@ -802,12 +802,12 @@
         "type": "mcq",
         "q": "Someone typed a weight of -5 kg. What does this print?",
         "options": [
-          "0",
           "-75",
           "500",
-          "Error"
+          "Error",
+          "0"
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "-5 <= 0 is True, so the first return ends the function with 0. The lines below it never run.",
         "snippet": "def safe_dose(kg, mg_per_kg, max_mg):\n    if kg <= 0:\n        return 0\n    dose = kg * mg_per_kg\n    if dose > max_mg:\n        dose = max_mg\n    return dose\n\nprint(safe_dose(-5, 15, 500))",
         "run": "def safe_dose(kg, mg_per_kg, max_mg):\n    if kg <= 0:\n        return 0\n    dose = kg * mg_per_kg\n    if dose > max_mg:\n        dose = max_mg\n    return dose\n\nprint(safe_dose(-5, 15, 500))"
@@ -875,12 +875,12 @@
         "type": "mcq",
         "q": "This stops with a ZeroDivisionError. Which line, at the start of bmi(), prevents it?",
         "options": [
-          "if height_m <= 0: return 0",
           "if weight_kg > 0: return 0",
           "weight_kg = 0",
+          "if height_m <= 0: return 0",
           "height_m = height_m ** 2"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Checking the height first means Python never divides by zero.",
         "snippet": "def bmi(weight_kg, height_m):\n    return weight_kg / height_m ** 2\n\nprint(bmi(68, 0))"
       }
@@ -981,10 +981,10 @@
         "options": [
           "Normal",
           "Overweight",
-          "Obese",
-          "Error"
+          "Error",
+          "Obese"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "30 < 30 is False, so none of the conditions is True and the else branch returns Obese."
       }
     }

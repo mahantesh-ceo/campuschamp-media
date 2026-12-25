@@ -791,12 +791,12 @@
         "type": "mcq",
         "q": "Every Series holds one type of value, shown as its dtype. What does this print?",
         "options": [
-          "int64",
           "float64",
+          "int64",
           "object",
           "str"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "2.5 and 5.0 are decimal numbers, so the whole column is float64. Whole numbers would give int64.",
         "snippet": "import pandas as pd\n\ndoses = pd.Series(\n    [2.5, 5.0],\n    index=[\"ORS\", \"Zinc\"],\n)\nprint(doses.dtype)",
         "run": "import pandas as pd\n\ndoses = pd.Series(\n    [2.5, 5.0],\n    index=[\"ORS\", \"Zinc\"],\n)\nprint(doses.dtype)"
@@ -811,11 +811,11 @@
         "q": "What does this print?",
         "options": [
           "0",
-          "45",
           "120",
-          "KeyError"
+          "KeyError",
+          "45"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "The label \"Zinc\" sits beside the second value, 45. You reach it by name, not by position.",
         "snippet": "import pandas as pd\n\nstock = pd.Series(\n    [120, 45, 0],\n    index=[\"ORS\", \"Zinc\", \"Iron\"],\n)\nprint(stock[\"Zinc\"])",
         "run": "import pandas as pd\n\nstock = pd.Series(\n    [120, 45, 0],\n    index=[\"ORS\", \"Zinc\", \"Iron\"],\n)\nprint(stock[\"Zinc\"])"
@@ -833,12 +833,12 @@
         "type": "mcq",
         "q": "What does this print?",
         "options": [
-          "0",
           "45",
+          "0",
           "12",
           "KeyError"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "register[\"price\"] takes out the price column as a Series. Then [\"Zinc\"] picks the value in the Zinc row: 45.",
         "snippet": "import pandas as pd\n\nregister = pd.DataFrame(\n    {\"stock\": [60, 0],\n     \"price\": [12, 45]},\n    index=[\"ORS\", \"Zinc\"],\n)\nprint(register[\"price\"][\"Zinc\"])",
         "run": "import pandas as pd\n\nregister = pd.DataFrame(\n    {\"stock\": [60, 0],\n     \"price\": [12, 45]},\n    index=[\"ORS\", \"Zinc\"],\n)\nprint(register[\"price\"][\"Zinc\"])"
@@ -853,11 +853,11 @@
         "q": "What does this print?",
         "options": [
           "(2, 3)",
-          "(3, 2)",
           "6",
+          "(3, 2)",
           "3"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "shape is always (rows, columns). There are 3 medicines (rows) and 2 columns, stock and price.",
         "snippet": "import pandas as pd\n\nregister = pd.DataFrame({\n    \"stock\": [60, 0, 150],\n    \"price\": [12, 45, 8],\n})\nprint(register.shape)",
         "run": "import pandas as pd\n\nregister = pd.DataFrame({\n    \"stock\": [60, 0, 150],\n    \"price\": [12, 45, 8],\n})\nprint(register.shape)"
@@ -872,11 +872,11 @@
         "q": "What does this print?",
         "options": [
           "3",
-          "210",
           "150",
-          "[60, 0, 150]"
+          "[60, 0, 150]",
+          "210"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "sum() adds every value in the column, 60 + 0 + 150 = 210. It is the same loop you wrote in Unit III, already written for you.",
         "snippet": "import pandas as pd\n\nstock = pd.Series([60, 0, 150])\nprint(stock.sum())",
         "run": "import pandas as pd\n\nstock = pd.Series([60, 0, 150])\nprint(stock.sum())"
@@ -1030,12 +1030,12 @@
         "type": "mcq",
         "q": "What does `register[\"price\"]` give back?",
         "options": [
-          "A Series",
           "A DataFrame",
+          "A Series",
           "A list",
           "A single number"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "One column out of a table is a Series, with the row labels still attached. Two brackets, register[[\"price\"]], would give a DataFrame."
       }
     }

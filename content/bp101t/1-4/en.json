@@ -767,12 +767,12 @@
         "type": "mcq",
         "q": "What does print(int(\"500\") + 5) show?",
         "options": [
-          "5005",
           "505",
+          "5005",
           "Error",
           "500"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "int(\"500\") converts the text to the number 500, so the answer is 505.",
         "run": "print(int(\"500\") + 5)"
       }
@@ -786,11 +786,11 @@
         "q": "What does print(int(2.9)) show?",
         "options": [
           "3",
-          "2",
           "2.9",
-          "Error"
+          "Error",
+          "2"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "int() cuts off the decimal part. It does not round, so 2.9 becomes 2.",
         "run": "print(int(2.9))"
       }
@@ -808,11 +808,11 @@
         "q": "There are 17 tablets. What does print(17 % 5) show?",
         "options": [
           "3",
-          "3.4",
           "2",
+          "3.4",
           "5"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "% gives the remainder: 5 goes into 17 three times (15), leaving 2.",
         "run": "print(17 % 5)"
       }
@@ -826,11 +826,11 @@
         "q": "age = 16. What does print(age >= 18 and age <= 60) show?",
         "options": [
           "True",
-          "False",
           "16",
+          "False",
           "Error"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "and needs both sides to be True. 16 is not 18 or over, so the answer is False.",
         "run": "age = 16\nprint(age >= 18 and age <= 60)"
       }
@@ -844,11 +844,11 @@
         "q": "Which gives the average of 98 and 102?",
         "options": [
           "98 + 102 / 2",
-          "(98 + 102) / 2",
           "98 + (102 / 2)",
-          "98 / 2 + 102"
+          "98 / 2 + 102",
+          "(98 + 102) / 2"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Brackets make Python add first, then divide: 200 / 2 = 100.0."
       }
     },
@@ -895,12 +895,12 @@
         "type": "mcq",
         "q": "weight = int(\"52.5\") stops with a ValueError. Which line stores 52.5 as a number without an error?",
         "options": [
-          "weight = float(\"52.5\")",
           "weight = int(\"52.5\")",
           "weight = int(\"fifty two\")",
+          "weight = float(\"52.5\")",
           "weight = \"52.5\""
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "float() converts text that has a decimal point. int() only converts whole numbers, and \"52.5\" in quotes is still text."
       }
     },
@@ -997,12 +997,12 @@
         "type": "mcq",
         "q": "What does print(10 / 2) show?",
         "options": [
-          "5",
           "5.0",
+          "5",
           "2",
           "Error"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "/ always gives a float, even when it divides exactly, so 10 / 2 is 5.0.",
         "run": "print(10 / 2)"
       }

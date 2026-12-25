@@ -747,12 +747,12 @@
         "type": "mcq",
         "q": "What does this print?",
         "options": [
-          "3",
           "(3,)",
+          "3",
           "[3]",
           "(1, 3)"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": ".shape gives the size of the array. (3,) means 3 items in one row.",
         "snippet": "import numpy as np\nreadings = np.array([98, 126, 110])\nprint(readings.shape)",
         "run": "import numpy as np\nreadings = np.array([98, 126, 110])\nprint(readings.shape)"
@@ -771,11 +771,11 @@
         "q": "What does this print?",
         "options": [
           "[1, 2, 3, 1, 2, 3]",
-          "[2 4 6]",
           "[1 2 3 1 2 3]",
+          "[2 4 6]",
           "An error"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Maths on an array is done on every item.",
         "snippet": "import numpy as np\na = np.array([1, 2, 3])\nprint(a * 2)",
         "run": "import numpy as np\na = np.array([1, 2, 3])\nprint(a * 2)"
@@ -790,11 +790,11 @@
         "q": "What does this print?",
         "options": [
           "350",
-          "[150 200]",
           "[25 30]",
-          "[150, 200]"
+          "[150, 200]",
+          "[150 200]"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "The arrays combine item by item: 10 × 15 = 150 and 20 × 10 = 200. An array prints without commas.",
         "snippet": "import numpy as np\nweight = np.array([10, 20])\nmg_per_kg = np.array([15, 10])\nprint(weight * mg_per_kg)",
         "run": "import numpy as np\nweight = np.array([10, 20])\nmg_per_kg = np.array([15, 10])\nprint(weight * mg_per_kg)"
@@ -808,12 +808,12 @@
         "type": "mcq",
         "q": "What does this print?",
         "options": [
-          "60",
           "20.0",
+          "60",
           "30",
           "10"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "The mean is (10 + 20 + 30) / 3 = 20.0.",
         "snippet": "import numpy as np\na = np.array([10, 20, 30])\nprint(a.mean())",
         "run": "import numpy as np\na = np.array([10, 20, 30])\nprint(a.mean())"
@@ -828,11 +828,11 @@
         "q": "What does this print?",
         "options": [
           "[False  True False  True]",
-          "[104 110]",
           "2",
+          "[104 110]",
           "[72 88]"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "pulse > 100 is True for 104 and 110. Putting it inside the square brackets keeps only those readings.",
         "snippet": "import numpy as np\npulse = np.array([72, 104, 88, 110])\nprint(pulse[pulse > 100])",
         "run": "import numpy as np\npulse = np.array([72, 104, 88, 110])\nprint(pulse[pulse > 100])"
@@ -984,11 +984,11 @@
         "q": "How do you combine two conditions in a NumPy filter?",
         "options": [
           "and / or",
-          "& / | with brackets around each condition",
           "+ / -",
-          "You can't"
+          "You can't",
+          "& / | with brackets around each condition"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Use & or | and put each condition in brackets."
       }
     }

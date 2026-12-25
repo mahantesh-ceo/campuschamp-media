@@ -728,11 +728,11 @@
         "q": "The arguments are in the wrong order. What does this print?",
         "options": [
           "Cetirizine: 10 mg",
-          "10: Cetirizine mg",
           "Error",
+          "10: Cetirizine mg",
           "drug: mg mg"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Arguments are matched to parameters in order, so drug gets 10 and mg gets \"Cetirizine\".",
         "snippet": "def dose_label(drug, mg):\n    print(f\"{drug}: {mg} mg\")\n\ndose_label(10, \"Cetirizine\")",
         "run": "def dose_label(drug, mg):\n    print(f\"{drug}: {mg} mg\")\n\ndose_label(10, \"Cetirizine\")"
@@ -750,12 +750,12 @@
         "type": "mcq",
         "q": "What does this print?",
         "options": [
-          "4",
           "8",
+          "4",
           "x * 2",
           "None"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "double(4) returns 4 * 2, which is 8.",
         "snippet": "def double(x):\n    return x * 2\n\nprint(double(4))",
         "run": "def double(x):\n    return x * 2\n\nprint(double(4))"
@@ -788,12 +788,12 @@
         "type": "mcq",
         "q": "What does this print?",
         "options": [
-          "0",
           "10",
+          "0",
           "None",
           "Error"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "The total inside the function is local, so the total outside stays 0. The returned 10 was never stored.",
         "snippet": "def total_tablets(per_day, days):\n    total = per_day * days\n    return total\n\ntotal = 0\ntotal_tablets(2, 5)\nprint(total)",
         "run": "def total_tablets(per_day, days):\n    total = per_day * days\n    return total\n\ntotal = 0\ntotal_tablets(2, 5)\nprint(total)"
@@ -946,10 +946,10 @@
         "options": [
           "0",
           "An empty string",
-          "None",
-          "An error"
+          "An error",
+          "None"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "Without return, Python gives back None."
       }
     }

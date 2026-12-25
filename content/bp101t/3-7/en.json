@@ -792,11 +792,11 @@
         "q": "What does this print?",
         "options": [
           "94.1",
-          "95.1",
           "TypeError",
-          "B102"
+          "B102",
+          "95.1"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "float() turned the text \"94.1\" into a number while loading, so adding 1 gives 95.1. Without float(), \"94.1\" + 1 would be a TypeError.",
         "snippet": "import csv\nwith open(\"qc.csv\", \"w\") as f:\n    f.write(\"id,assay\\n\")\n    f.write(\"B1,99.2\\nB2,94.1\\n\")\nassays = []\nwith open(\"qc.csv\") as f:\n    for row in csv.DictReader(f):\n        a = float(row[\"assay\"])\n        assays.append(a)\nprint(assays[1] + 1)",
         "run": "import csv\nwith open(\"qc.csv\", \"w\") as f:\n    f.write(\"id,assay\\n\")\n    f.write(\"B1,99.2\\nB2,94.1\\n\")\nassays = []\nwith open(\"qc.csv\") as f:\n    for row in csv.DictReader(f):\n        a = float(row[\"assay\"])\n        assays.append(a)\nprint(assays[1] + 1)"
@@ -814,12 +814,12 @@
         "type": "mcq",
         "q": "What does this print?",
         "options": [
+          "['assay', 'dissolution']",
           "[]",
           "['assay']",
-          "['assay', 'dissolution']",
           "['dissolution']"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "106.2 is outside 95 to 105, so \"assay\" is added. 78 is below 80, so \"dissolution\" is added too.",
         "snippet": "def check(b):\n    problems = []\n    if not 95 <= b[\"assay\"] <= 105:\n        problems.append(\"assay\")\n    if b[\"dissolution\"] < 80:\n        problems.append(\"dissolution\")\n    return problems\n\nb = {\"assay\": 106.2, \"dissolution\": 78}\nprint(check(b))",
         "run": "def check(b):\n    problems = []\n    if not 95 <= b[\"assay\"] <= 105:\n        problems.append(\"assay\")\n    if b[\"dissolution\"] < 80:\n        problems.append(\"dissolution\")\n    return problems\n\nb = {\"assay\": 106.2, \"dissolution\": 78}\nprint(check(b))"
@@ -834,11 +834,11 @@
         "q": "What does this print?",
         "options": [
           "94.1",
-          "1",
           "2",
+          "1",
           "True"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "One value is below 95, and True counts as 1.",
         "snippet": "import numpy as np\nassay = np.array([99.2, 94.1, 101.5])\nprint((assay < 95).sum())",
         "run": "import numpy as np\nassay = np.array([99.2, 94.1, 101.5])\nprint((assay < 95).sum())"
@@ -872,11 +872,11 @@
         "q": "Why write the report to qc_report.csv instead of opening qc.csv with \"w\"?",
         "options": [
           "It's faster",
-          "\"w\" would erase the original lab results",
           "CSV files can't be reopened",
-          "The report must be a different format"
+          "The report must be a different format",
+          "\"w\" would erase the original lab results"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Write mode erases a file first; never overwrite the raw data."
       }
     },
@@ -923,12 +923,12 @@
         "type": "mcq",
         "q": "What happens when you run this?",
         "options": [
-          "It prints low",
           "TypeError: '<' not supported between instances of 'str' and 'int'",
+          "It prints low",
           "Nothing is printed",
           "It prints 94.1"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "\"94.1\" is text, as every CSV value is. Python will not compare text with a number, so convert it first with float().",
         "snippet": "assay = \"94.1\"\nif assay < 95:\n    print(\"low\")"
       }

@@ -793,11 +793,11 @@
         "q": "What does dose_mg = 500 do?",
         "options": [
           "Checks if dose_mg equals 500",
-          "Stores 500 in a variable called dose_mg",
           "Prints 500",
-          "Adds 500 to dose_mg"
+          "Adds 500 to dose_mg",
+          "Stores 500 in a variable called dose_mg"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "= means store: the value on the right goes into the variable on the left."
       },
       "clip": {
@@ -846,11 +846,11 @@
         "q": "What is the data type of 52.5?",
         "options": [
           "int",
-          "float",
           "str",
+          "float",
           "bool"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "52.5 has a decimal point, so it is a float."
       }
     },
@@ -871,10 +871,10 @@
         "options": [
           "<class 'int'>",
           "<class 'float'>",
-          "<class 'str'>",
-          "<class 'bool'>"
+          "<class 'bool'>",
+          "<class 'str'>"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "\"500\" is in quotes, so it is text (a string), not a number.",
         "run": "print(type(\"500\"))"
       },
@@ -899,12 +899,12 @@
         "type": "mcq",
         "q": "dose = \"500\". What does print(dose * 3) show?",
         "options": [
-          "1500",
           "500500500",
+          "1500",
           "An error",
           "500 3"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "\"500\" is in quotes, so it is text. With text, * repeats it: 500500500. Without quotes, 500 * 3 gives 1500.",
         "run": "dose = \"500\"\nprint(dose * 3)"
       },
@@ -976,12 +976,12 @@
         "type": "mcq",
         "q": "print(\"Dose: \" + 500) gives a TypeError. Which line prints Dose: 500 without an error?",
         "options": [
-          "print(\"Dose:\", 500)",
           "print(\"Dose: \" + 500 + \"\")",
           "print(Dose: 500)",
+          "print(\"Dose:\", 500)",
           "print(\"Dose: \" - 500)"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "+ cannot join a string and an integer. A comma lets print() show both, with a space between them."
       }
     },
@@ -1074,11 +1074,11 @@
         "q": "in_stock = True. What is the data type of in_stock?",
         "options": [
           "str",
-          "int",
           "bool",
+          "int",
           "float"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "True and False are booleans (bool)."
       }
     }

@@ -659,12 +659,12 @@
         "type": "mcq",
         "q": "import math. What does print(math.sqrt(49)) show?",
         "options": [
-          "7",
           "7.0",
+          "7",
           "49",
           "Error"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "math.sqrt() always gives a float, so the square root of 49 is 7.0.",
         "run": "import math\nprint(math.sqrt(49))"
       }
@@ -678,11 +678,11 @@
         "q": "import math. What does print(math.ceil(4.1)) show?",
         "options": [
           "4",
-          "5",
           "4.1",
+          "5",
           "Error"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "ceil rounds up to the next whole number.",
         "run": "import math\nprint(math.ceil(4.1))"
       }
@@ -695,12 +695,12 @@
         "type": "mcq",
         "q": "After import numpy as np, how do you use NumPy?",
         "options": [
-          "numpy.mean()",
           "np.mean()",
+          "numpy.mean()",
           "as.mean()",
           "import.mean()"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "The alias np replaces the name numpy."
       }
     },
@@ -712,12 +712,12 @@
         "type": "mcq",
         "q": "Which of these comes with Python, with nothing to install?",
         "options": [
-          "math",
           "numpy",
+          "math",
           "pandas",
           "matplotlib"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "math is part of the standard library. The others are third-party libraries."
       }
     },
@@ -733,12 +733,12 @@
         "type": "mcq",
         "q": "Where do you type pip install numpy?",
         "options": [
-          "In a terminal or command prompt",
           "Inside print()",
           "At the top of a .py file",
-          "At the >>> prompt"
+          "At the >>> prompt",
+          "In a terminal or command prompt"
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "pip is a command for the terminal, not Python code."
       }
     },
@@ -785,12 +785,12 @@
         "type": "mcq",
         "q": "import math, then print(sqrt(16)) stops with a NameError. Which line prints 4.0?",
         "options": [
-          "print(math.sqrt(16))",
           "print(sqrt.math(16))",
           "print(math(sqrt(16)))",
+          "print(math.sqrt(16))",
           "print(import sqrt(16))"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "import math brings in the module, so its tools need the module name and a dot: math.sqrt(16)."
       }
     },

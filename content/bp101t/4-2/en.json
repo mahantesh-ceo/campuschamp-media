@@ -761,11 +761,11 @@
         "q": "What does this print?",
         "options": [
           "3012",
-          "42",
           "2",
-          "TypeError"
+          "TypeError",
+          "42"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "pandas saw that the qty column holds numbers and turned it into numbers while reading. So sum() adds 30 + 12 = 42. No int() needed.",
         "snippet": "import pandas as pd\n\nwith open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,qty\\n\")\n    f.write(\"ORS,30\\nZinc,12\\n\")\n\ndf = pd.read_csv(\"s.csv\")\nprint(df[\"qty\"].sum())",
         "run": "import pandas as pd\n\nwith open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,qty\\n\")\n    f.write(\"ORS,30\\nZinc,12\\n\")\n\ndf = pd.read_csv(\"s.csv\")\nprint(df[\"qty\"].sum())"
@@ -780,11 +780,11 @@
         "q": "What does this print?",
         "options": [
           "30",
-          "12",
           "1",
+          "12",
           "KeyError"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "index_col=\"drug\" makes the drug names the row labels. So df[\"qty\"][\"Zinc\"] finds the qty in the Zinc row: 12.",
         "snippet": "import pandas as pd\n\nwith open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,qty\\n\")\n    f.write(\"ORS,30\\nZinc,12\\n\")\n\ndf = pd.read_csv(\"s.csv\",\n                 index_col=\"drug\")\nprint(df[\"qty\"][\"Zinc\"])",
         "run": "import pandas as pd\n\nwith open(\"s.csv\", \"w\") as f:\n    f.write(\"drug,qty\\n\")\n    f.write(\"ORS,30\\nZinc,12\\n\")\n\ndf = pd.read_csv(\"s.csv\",\n                 index_col=\"drug\")\nprint(df[\"qty\"][\"Zinc\"])"
@@ -798,12 +798,12 @@
         "type": "mcq",
         "q": "This file uses tabs, not commas. What does this print?",
         "options": [
-          "(2, 2)",
           "(2, 1)",
+          "(2, 2)",
           "(3, 2)",
           "An error"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "With no commas to split on, each whole line becomes one value. Two rows and one column: a sure sign that sep is wrong. sep=\"\\t\" would give (2, 2).",
         "snippet": "import pandas as pd\n\nwith open(\"t.txt\", \"w\") as f:\n    f.write(\"min\\tpct\\n5\\t32\\n30\\t91\\n\")\n\ndf = pd.read_csv(\"t.txt\")\nprint(df.shape)",
         "run": "import pandas as pd\n\nwith open(\"t.txt\", \"w\") as f:\n    f.write(\"min\\tpct\\n5\\t32\\n30\\t91\\n\")\n\ndf = pd.read_csv(\"t.txt\")\nprint(df.shape)"
@@ -834,12 +834,12 @@
         "type": "mcq",
         "q": "What does this print?",
         "options": [
-          "['strips']",
           "['Unnamed: 0', 'strips']",
+          "['strips']",
           "['0', 'strips']",
           "['index', 'strips']"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "to_csv wrote the made-up index 0, 1 as a first column with no name. Reading it back, pandas calls it Unnamed: 0. Write with index=False to avoid it.",
         "snippet": "import pandas as pd\n\ndf = pd.DataFrame({\"strips\": [80, 60]})\ndf.to_csv(\"o.csv\")\nback = pd.read_csv(\"o.csv\")\nprint(list(back.columns))",
         "run": "import pandas as pd\n\ndf = pd.DataFrame({\"strips\": [80, 60]})\ndf.to_csv(\"o.csv\")\nback = pd.read_csv(\"o.csv\")\nprint(list(back.columns))"
@@ -889,11 +889,11 @@
         "q": "The file on disk is stock.csv, with a small s. What happens?",
         "options": [
           "It reads stock.csv anyway",
-          "FileNotFoundError",
           "It creates Stock.csv",
-          "It gives an empty table"
+          "It gives an empty table",
+          "FileNotFoundError"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "File names are matched exactly, like labels. Stock.csv with a capital S is a different name, so there is no such file.",
         "snippet": "import pandas as pd\n\nregister = pd.read_csv(\"Stock.csv\")"
       }
@@ -992,11 +992,11 @@
         "q": "You read an instrument file and `shape` says (40, 1), though you can see three columns of numbers in it. What is the most likely cause?",
         "options": [
           "The file is empty",
-          "The values are separated by something other than commas, so sep is wrong",
           "pandas cannot read text files",
+          "The values are separated by something other than commas, so sep is wrong",
           "The index is missing"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "One column means pandas found nothing to split on. Find the real separator, often a tab, and pass it as sep."
       }
     }

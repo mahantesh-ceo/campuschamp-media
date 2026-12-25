@@ -736,12 +736,12 @@
         "type": "mcq",
         "q": "How many times is \"Done\" printed?",
         "options": [
-          "Once",
           "3 times",
           "4 times",
-          "Never"
+          "Never",
+          "Once"
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "print(\"Done\") is not indented, so it is outside the loop. It runs once, after the loop finishes.",
         "snippet": "for day in range(1, 4):\n    print(\"Tablet\")\nprint(\"Done\")"
       }
@@ -754,12 +754,12 @@
         "type": "mcq",
         "q": "What does range(0, 10, 5) give?",
         "options": [
-          "0, 5",
           "0, 5, 10",
           "5, 10",
+          "0, 5",
           "0 to 10"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Start at 0, add 5 each time, and stop before 10."
       }
     },
@@ -771,12 +771,12 @@
         "type": "mcq",
         "q": "What is printed?",
         "options": [
-          "ABC on one line",
           "A, B and C on separate lines",
+          "ABC on one line",
           "3",
           "Error"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "The loop visits each character, and each print starts a new line.",
         "snippet": "for ch in \"ABC\":\n    print(ch)"
       }
@@ -790,11 +790,11 @@
         "q": "What does this print?",
         "options": [
           "3",
-          "4",
           "6",
+          "4",
           "10"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "1 + 2 + 3 = 6.",
         "snippet": "total = 0\nfor n in range(1, 4):\n    total += n\nprint(total)",
         "run": "total = 0\nfor n in range(1, 4):\n    total += n\nprint(total)"
@@ -808,12 +808,12 @@
         "type": "mcq",
         "q": "What does this print?",
         "options": [
-          "1",
           "2",
+          "1",
           "3",
           "4"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "38.5 and 39.1 are 38.0 or more, so fevers goes up twice.",
         "snippet": "temps = [37.0, 38.5, 39.1, 36.9]\nfevers = 0\nfor t in temps:\n    if t >= 38.0:\n        fevers += 1\nprint(fevers)",
         "run": "temps = [37.0, 38.5, 39.1, 36.9]\nfevers = 0\nfor t in temps:\n    if t >= 38.0:\n        fevers += 1\nprint(fevers)"
@@ -862,12 +862,12 @@
         "type": "mcq",
         "q": "This stops with a SyntaxError. What is missing?",
         "options": [
-          "A colon at the end of the for line",
           "Brackets around day",
           "Quotes around range",
+          "A colon at the end of the for line",
           "4 more spaces before print"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Like if, a for line must end with a colon: for day in range(1, 4):",
         "snippet": "for day in range(1, 4)\n    print(day)"
       }

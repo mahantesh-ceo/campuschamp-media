@@ -790,11 +790,11 @@
         "q": "This table has 6 rows. What does this print?",
         "options": [
           "6",
-          "5",
           "1",
+          "5",
           "2"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "head() with nothing in the brackets shows the first 5 rows, so the shorter table has 5 rows. head(2) would give 2.",
         "snippet": "import pandas as pd\n\nqc = pd.DataFrame({\"assay\": [\n    99, 94, 101, 100, 103, 98]})\nprint(len(qc.head()))",
         "run": "import pandas as pd\n\nqc = pd.DataFrame({\"assay\": [\n    99, 94, 101, 100, 103, 98]})\nprint(len(qc.head()))"
@@ -808,12 +808,12 @@
         "type": "mcq",
         "q": "What does this print?",
         "options": [
-          "int64",
           "float64",
+          "int64",
           "object",
           "NaN"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "The numbers are whole, but one cell is missing. A missing value is NaN, which is a decimal, so the whole column becomes float64.",
         "snippet": "import pandas as pd\n\ndf = pd.DataFrame(\n    {\"diss\": [92, None, 76]}\n)\nprint(df[\"diss\"].dtype)",
         "run": "import pandas as pd\n\ndf = pd.DataFrame(\n    {\"diss\": [92, None, 76]}\n)\nprint(df[\"diss\"].dtype)"
@@ -831,12 +831,12 @@
         "type": "mcq",
         "q": "In `qc.info()`, the dissolution column shows `7 non-null` and the table has 8 rows. What does that tell you?",
         "options": [
-          "One dissolution result is missing",
           "Seven batches failed",
           "There are 7 different values",
+          "One dissolution result is missing",
           "The column is text"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "Non-null means filled. 7 of 8 filled means one value is missing."
       }
     },
@@ -849,11 +849,11 @@
         "q": "`describe()` shows an assay mean of 99.7 and a min of 94.1. The limit is 95 to 105. What do you conclude?",
         "options": [
           "All batches pass, because the mean is inside the limit",
-          "At least one batch fails, because the min is below 95",
           "The data is wrong",
-          "Nothing, describe() cannot tell"
+          "Nothing, describe() cannot tell",
+          "At least one batch fails, because the min is below 95"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "The mean can hide a failure. min and max are what you compare with the limits."
       }
     },
@@ -920,11 +920,11 @@
         "q": "What happens when you run this?",
         "options": [
           "It prints the assay summary",
-          "TypeError: 'method' object is not subscriptable",
           "It prints 98.27",
-          "KeyError: 'assay'"
+          "KeyError: 'assay'",
+          "TypeError: 'method' object is not subscriptable"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "describe is a method, so it has to be called first: qc.describe() builds the summary, then [\"assay\"] takes a column from it.",
         "snippet": "import pandas as pd\n\nqc = pd.DataFrame(\n    {\"assay\": [99.2, 94.1, 101.5]}\n)\nprint(qc.describe[\"assay\"])"
       }

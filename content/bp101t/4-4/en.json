@@ -789,12 +789,12 @@
         "type": "mcq",
         "q": "What does this print?",
         "options": [
+          "object",
           "int64",
           "float64",
-          "object",
           "NaN"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "One word, pending, is not a number, so pandas reads the whole column as text: object. You cannot average it until the word is dealt with.",
         "snippet": "import pandas as pd\n\nwith open(\"d.csv\", \"w\") as f:\n    f.write(\"diss\\n92\\npending\\n\")\n\ndf = pd.read_csv(\"d.csv\")\nprint(df[\"diss\"].dtype)",
         "run": "import pandas as pd\n\nwith open(\"d.csv\", \"w\") as f:\n    f.write(\"diss\\n92\\npending\\n\")\n\ndf = pd.read_csv(\"d.csv\")\nprint(df[\"diss\"].dtype)"
@@ -808,12 +808,12 @@
         "type": "mcq",
         "q": "What does this print?",
         "options": [
-          "4",
           "3",
           "2",
+          "4",
           "Error"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "B2 appears twice, but its qty is 20 once and 25 the other time. drop_duplicates() removes only rows that match in every column, so nothing is removed.",
         "snippet": "import pandas as pd\n\ndf = pd.DataFrame({\n    \"batch\": [\"B1\", \"B2\", \"B2\", \"B3\"],\n    \"qty\": [10, 20, 25, 30],\n})\nprint(len(df.drop_duplicates()))",
         "run": "import pandas as pd\n\ndf = pd.DataFrame({\n    \"batch\": [\"B1\", \"B2\", \"B2\", \"B3\"],\n    \"qty\": [10, 20, 25, 30],\n})\nprint(len(df.drop_duplicates()))"
@@ -827,12 +827,12 @@
         "type": "mcq",
         "q": "What does this print?",
         "options": [
-          "['ORS', 'ORS']",
           "['Ors', 'Ors']",
+          "['ORS', 'ORS']",
           "[' Ors', 'Ors ']",
           "['ors', 'ors']"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "strip() removes the spaces at the ends, and title() makes the first letter capital and the rest small. So both become Ors: one spelling, even if not the usual one.",
         "snippet": "import pandas as pd\n\ns = pd.Series([\" ors\", \"ORS \"])\nt = s.str.strip().str.title()\nprint(list(t))",
         "run": "import pandas as pd\n\ns = pd.Series([\" ors\", \"ORS \"])\nt = s.str.strip().str.title()\nprint(list(t))"
@@ -846,12 +846,12 @@
         "type": "mcq",
         "q": "What does this print?",
         "options": [
-          "90.0",
           "60.0",
           "nan",
-          "ValueError"
+          "ValueError",
+          "90.0"
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "errors=\"coerce\" turns pending into NaN. mean() skips NaN, so it averages 92 and 88: 90.0.",
         "snippet": "import pandas as pd\n\ns = pd.Series([\"92\", \"pending\", \"88\"])\nn = pd.to_numeric(s, errors=\"coerce\")\nprint(n.mean())",
         "run": "import pandas as pd\n\ns = pd.Series([\"92\", \"pending\", \"88\"])\nn = pd.to_numeric(s, errors=\"coerce\")\nprint(n.mean())"
@@ -866,11 +866,11 @@
         "q": "What does this print?",
         "options": [
           "3",
-          "2",
           "1",
+          "2",
           "0"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "A bare dropna() removes every row with a gap in any column. Row 2 is missing diss and row 3 is missing hard, so only the first row is left.",
         "snippet": "import pandas as pd\n\ndf = pd.DataFrame({\n    \"diss\": [92, None, 85],\n    \"hard\": [6.1, 5.5, None],\n})\nprint(len(df.dropna()))",
         "run": "import pandas as pd\n\ndf = pd.DataFrame({\n    \"diss\": [92, None, 85],\n    \"hard\": [6.1, 5.5, None],\n})\nprint(len(df.dropna()))"
@@ -924,11 +924,11 @@
         "q": "What happens when you run this?",
         "options": [
           "The names lose their spaces",
-          "AttributeError: 'Series' object has no attribute 'strip'",
           "It prints the column unchanged",
+          "AttributeError: 'Series' object has no attribute 'strip'",
           "KeyError: 'drug'"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "strip() belongs to one string, and qc[\"drug\"] is a whole column. Put .str in between: qc[\"drug\"].str.strip().",
         "snippet": "import pandas as pd\n\nqc = pd.DataFrame(\n    {\"drug\": [\"ORS \", \"zinc\"]}\n)\nqc[\"drug\"] = qc[\"drug\"].strip()"
       }
@@ -1029,11 +1029,11 @@
         "q": "B107's hardness was never measured. In the batch record, what should you do?",
         "options": [
           "Fill it with the median",
-          "Fill it with the mean",
           "Leave it missing and have the batch tested",
+          "Fill it with the mean",
           "Delete B107 from the record"
         ],
-        "answer": 2,
+        "answer": 1,
         "why": "A filled value is an estimate. In a record it is invented data; fill only in an analysis copy, and say so."
       }
     }

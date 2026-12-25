@@ -741,12 +741,12 @@
         "type": "mcq",
         "q": "What does this print?",
         "options": [
-          "6",
           "12",
+          "6",
           "18",
           "24"
         ],
-        "answer": 1,
+        "answer": 0,
         "why": "The amount goes 40, 20, 10. Then 10 > 10 is False, so the loop stops after two rounds of 6 hours.",
         "snippet": "amount = 40\nhours = 0\nwhile amount > 10:\n    amount = amount / 2\n    hours += 6\nprint(hours)",
         "run": "amount = 40\nhours = 0\nwhile amount > 10:\n    amount = amount / 2\n    hours += 6\nprint(hours)"
@@ -761,11 +761,11 @@
         "q": "You want to keep asking for a dose until a valid one is typed. Which loop fits best?",
         "options": [
           "for with range(10)",
-          "while",
           "if-else",
+          "while",
           "No loop"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "You don't know how many tries it will take, so while (often while True with break) fits."
       }
     },
@@ -779,10 +779,10 @@
         "options": [
           "Python gives an error",
           "It runs once",
-          "It runs forever (an infinite loop)",
-          "It never runs"
+          "It never runs",
+          "It runs forever (an infinite loop)"
         ],
-        "answer": 2,
+        "answer": 3,
         "why": "If the condition stays True, the loop keeps going round."
       }
     },
@@ -867,12 +867,12 @@
         "type": "mcq",
         "q": "This stops with SyntaxError: 'break' outside loop. Why?",
         "options": [
-          "break only works inside a for or while loop",
           "1200 is too big for Python",
           "The if needs an else",
-          "break must be written BREAK"
+          "break must be written BREAK",
+          "break only works inside a for or while loop"
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "There is no loop here, so there is nothing for break to leave. Use if-else instead.",
         "snippet": "dose = 1200\nif dose > 1000:\n    break"
       }
@@ -968,12 +968,12 @@
         "type": "mcq",
         "q": "How many times is A printed?",
         "options": [
-          "0",
           "1",
+          "0",
           "10",
           "Forever"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": "10 > 10 is False at the very first check, so the block never runs.",
         "snippet": "count = 10\nwhile count > 10:\n    print(\"A\")"
       }

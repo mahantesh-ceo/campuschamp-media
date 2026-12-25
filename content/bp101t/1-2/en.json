@@ -669,11 +669,11 @@
         "q": "While installing Python on Windows, which option prevents the error \"'python' is not recognized\"?",
         "options": [
           "Install for all users",
-          "Add python.exe to PATH",
           "Disable path length limit",
-          "Download debug binaries"
+          "Download debug binaries",
+          "Add python.exe to PATH"
         ],
-        "answer": 1,
+        "answer": 3,
         "why": "Adding python.exe to PATH lets Windows find the python command from any folder."
       },
       "clip": {
@@ -726,11 +726,11 @@
         "q": "Which tool runs code in small cells and shows the output or graph right below each cell?",
         "options": [
           "Notepad",
-          "Jupyter Notebook",
           "Command Prompt",
+          "Jupyter Notebook",
           "Microsoft Word"
         ],
-        "answer": 1,
+        "answer": 2,
         "why": "Jupyter Notebook runs code cell by cell and shows results directly below, which is great for data and graphs."
       },
       "clip": {
@@ -755,11 +755,11 @@
         "q": "Which of these is NOT an advantage of an IDE over a text editor?",
         "options": [
           "Syntax highlighting",
+          "Running programs without Python installed",
           "Auto-completion",
-          "Debugging tools",
-          "Running programs without Python installed"
+          "Debugging tools"
         ],
-        "answer": 3,
+        "answer": 1,
         "why": "An IDE still needs Python installed. It makes writing, running and fixing code easier, but it doesn't replace the interpreter."
       }
     },
@@ -778,12 +778,12 @@
         "type": "mcq",
         "q": "You only have a phone. Where can you run this course's Python code?",
         "options": [
-          "In Champ Lab, in your phone's browser",
           "Nowhere: Python needs a laptop",
           "Only after installing PyCharm on the phone",
-          "In the phone's calculator app"
+          "In the phone's calculator app",
+          "In Champ Lab, in your phone's browser"
         ],
-        "answer": 0,
+        "answer": 3,
         "why": "Champ Lab runs Python inside your browser, even on a phone. Google Colab also works online with a Google account."
       },
       "clip": {
@@ -846,12 +846,12 @@
         "type": "mcq",
         "q": "You typed python --version at the >>> prompt and saw NameError: name 'python' is not defined. What should you do?",
         "options": [
-          "Type exit() to leave Python, then run the command in Command Prompt or Terminal",
           "Reinstall Python",
           "Put quotes around python and try again",
+          "Type exit() to leave Python, then run the command in Command Prompt or Terminal",
           "Restart the computer"
         ],
-        "answer": 0,
+        "answer": 2,
         "why": "python --version is a terminal command. Inside Python, python is just an unknown name, so Python raises a NameError."
       }
     },
@@ -960,12 +960,12 @@
         "type": "mcq",
         "q": "Which IDE is a free editor made by Microsoft?",
         "options": [
+          "VS Code",
           "PyCharm",
           "Jupyter Notebook",
-          "VS Code",
           "Anaconda"
         ],
-        "answer": 2,
+        "answer": 0,
         "why": "VS Code (Visual Studio Code) is a free editor by Microsoft. With the Python extension it works as a full Python IDE."
       }
     }
