@@ -800,5 +800,278 @@
       "term": "Testing into compliance",
       "meaning": "Dropping results or re-testing until a batch passes; regulators treat it as falsifying data."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "A dissolution profile",
+      "md": "Time goes on the x axis, and the **percentage of the labelled dose released** on the y axis. The profile always starts at 0 and rises towards 100%.\n\n```python\nimport matplotlib.pyplot as plt\n\n# Batch R-21: mean % of drug released from 6 tablets (illustrative data)\ntimes = [0, 5, 10, 15, 20, 30, 45, 60]\nreleased = [0, 30, 55, 72, 82, 91, 96, 98]\n\nplt.plot(times, released, marker=\"o\")\nplt.title(\"Dissolution profile, batch R-21\")\nplt.xlabel(\"Time (min)\")\nplt.ylabel(\"Drug released (%)\")\nplt.ylim(0, 105)\nplt.xticks(times)\nplt.show()\n\nprint(\"At 30 min:\", released[times.index(30)], \"%\")\n```\n```\nAt 30 min: 91 %\n```\n![Dissolution profile rising steeply from 0 to 82% at 20 minutes, then levelling off at 98% by 60 minutes](media/bp101t/5-6/charts/s1.png)\n\n- `plt.ylim(0, 105)` shows the whole range from 0 to 100%, with a little room above.\n- `plt.xticks(times)` puts a tick at every sampling time, so the reader can see when samples were taken.\n- `times.index(30)` finds the position of 30 min, and `released[...]` gives the value there: 91%.\n\nThis is an **immediate-release** tablet: most of the drug comes out in the first 20 minutes, then the curve levels off as little is left to dissolve.\n\n> **The dissolution test.** Each tablet goes into a vessel of liquid (often 900 mL) kept at 37 °C, about body temperature, and stirred by a paddle or held in a rotating basket. Samples are drawn at set times and analysed for drug. The pharmacopoeia (IP, USP) sets the apparatus; each product's monograph sets the liquid, speed, times and limits.",
+      "media": {
+        "kind": "animation",
+        "ref": "dissolution"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "Which tablet is first to release 80% of its drug, and when?",
+        "options": [
+          "Tablet A, at 15 min",
+          "Tablet B, at 45 min",
+          "Tablet A, at 45 min",
+          "Both, at 60 min"
+        ],
+        "answer": 0,
+        "why": "Go across from 80% until you meet a curve. Tablet A gets there at 15 min and tablet B only at 45 min. By 60 min they look the same, so the early samples show the difference.",
+        "image": {
+          "src": "media/bp101t/5-6/charts/check-first.png",
+          "alt": "Two dissolution profiles. Tablet A reaches 80% at 15 minutes and tablet B reaches 80% at 45 minutes. Both are near 100% at 60 minutes"
+        }
+      }
+    },
+    {
+      "id": "c2",
+      "title": "Six tablets: mean ± SD with error bars",
+      "md": "One curve hides how much the tablets differ. Keep all six as a 2D NumPy array, one **row** per tablet and one **column** per time, and summarise each column.\n\n```python\nimport matplotlib.pyplot as plt\nimport numpy as np\n\n# Batch R-21: % released, one row per tablet (vessel), one column per time\ntimes = np.array([0, 5, 10, 15, 20, 30, 45, 60])\nref = np.array([\n    [0, 26, 51, 68, 80, 89, 94, 97],\n    [0, 32, 57, 74, 83, 92, 97, 98],\n    [0, 36, 61, 78, 85, 94, 99, 99],\n    [0, 28, 53, 70, 81, 90, 95, 98],\n    [0, 24, 49, 66, 79, 88, 93, 97],\n    [0, 34, 59, 76, 84, 93, 98, 99],\n])\n\nmean = ref.mean(axis=0)            # down each column: one mean per time\nsd = ref.std(axis=0, ddof=1)       # sample standard deviation per time\n\nplt.errorbar(times, mean, yerr=sd, marker=\"o\", capsize=4)\nplt.title(\"Batch R-21, mean ± SD of 6 tablets\")\nplt.xlabel(\"Time (min)\")\nplt.ylabel(\"Drug released (%)\")\nplt.ylim(0, 105)\nplt.show()\n\nprint(\"Mean at 15 min:\", mean[3], \"%\")\nprint(\"SD at 15 min:\", round(sd[3], 1), \"%\")\n```\n```\nMean at 15 min: 72.0 %\nSD at 15 min: 4.7 %\n```\n![The same profile drawn as means with vertical error bars; the bars are widest from 5 to 15 minutes](media/bp101t/5-6/charts/s2.png)\n\n- `ref.mean(axis=0)` works **down** each column, giving one mean per time point. `axis=1` would work across each row instead: one mean per tablet.\n- `ref.std(axis=0, ddof=1)` is the **sample standard deviation**: it divides by n − 1 (5) rather than n (6), which is right when six tablets stand for a whole batch.\n- `plt.errorbar(times, mean, yerr=sd, capsize=4)` draws the means with a vertical bar one SD up and one SD down at each point; `capsize=` adds the small caps.\n\nThe bars are widest from 5 to 15 minutes, while the tablets are still breaking up, and narrow once most of the drug has dissolved.\n\n> **ddof=1 for a sample.** NumPy's `std()` divides by n unless told otherwise (`ddof=0`). Pharmacopoeia and lab reports use the **sample** standard deviation, dividing by n − 1: write `ddof=1`. With six tablets the difference is about 10%, enough to change a reported value.",
+      "check": {
+        "type": "mcq",
+        "q": "Each row is a tablet and each column is a time. What does this print?",
+        "options": [
+          "[85. 89.]",
+          "87.0",
+          "[164 184]",
+          "[82. 92.]"
+        ],
+        "answer": 3,
+        "why": "axis=0 works down each column: (80 + 84) / 2 = 82 and (90 + 94) / 2 = 92. That gives one mean per time. axis=1 would give [85. 89.], one mean per tablet.",
+        "snippet": "import numpy as np\n\na = np.array([[80, 90], [84, 94]])\nprint(a.mean(axis=0))",
+        "run": "import numpy as np\n\na = np.array([[80, 90], [84, 94]])\nprint(a.mean(axis=0))"
+      }
+    },
+    {
+      "id": "c3",
+      "title": "Does the batch pass? Q and stage S1",
+      "md": "A specification such as **Q = 80% at 30 minutes** means 80% of the labelled dose should be dissolved by then. The test runs in stages. At **stage S1**, six tablets are tested and **each one** must release at least **Q + 5%**, here 85%.\n\n```python\nimport matplotlib.pyplot as plt\n\n# Batch R-22: % released at 30 min from each of 6 tablets (illustrative data)\nvessels = [\"V1\", \"V2\", \"V3\", \"V4\", \"V5\", \"V6\"]\nat_30 = [92, 95, 88, 83, 94, 90]\nQ = 80                       # the specification: Q = 80% at 30 min\n\nplt.bar(vessels, at_30)\nplt.axhline(Q + 5, color=\"orange\", linestyle=\"--\", label=\"S1 limit: Q + 5 = 85 %\")\nplt.axhline(Q, color=\"red\", label=\"Q = 80 %\")\nplt.title(\"Batch R-22, 30 min\")\nplt.ylabel(\"Drug released (%)\")\nplt.ylim(0, 115)                         # room above the bars for the legend\nplt.legend(loc=\"upper center\", ncol=2)   # ncol=2: the two entries side by side\nplt.show()\n\nbelow = 0\nfor v in at_30:\n    if v < Q + 5:\n        below = below + 1\nprint(\"Below 85 %:\", below)\nif below == 0:\n    print(\"Stage S1: pass\")\nelse:\n    print(\"Stage S1: fail, test 6 more tablets (S2)\")\n```\n```\nBelow 85 %: 1\nStage S1: fail, test 6 more tablets (S2)\n```\n![Six bars for six tablets at 30 minutes, with a dashed line at 85 and a red line at 80; V4, at 83, is below the dashed line](media/bp101t/5-6/charts/s3.png)\n\nTablet V4 released 83%: above Q, but below Q + 5. The batch has not failed; it goes to **stage S2**, where six more tablets are tested and the average of all twelve must be at least Q, with no tablet below Q − 15%. A bar chart (5.5) with the two limits drawn makes the decision visible at a glance.\n\n> **Report every tablet.** It can be tempting to call V4 \"a bad vessel\", drop it, or re-test until a run passes. That is **testing into compliance**, and regulators treat it as falsifying data. A low result is reported, then investigated under the lab's written procedure; the stages exist precisely to handle it. A tablet that releases too little may not work for the patient who takes it.",
+      "check": {
+        "type": "mcq",
+        "q": "Q = 80% at 30 min. What happens to this batch at stage S1?",
+        "options": [
+          "It goes on to stage S2: V3 is below 85",
+          "It passes: the average is above 85",
+          "It passes: every tablet is above 80",
+          "It is rejected at once: V3 is too low"
+        ],
+        "answer": 0,
+        "why": "At S1 every single tablet needs Q + 5, which is 85. V3 released 82, so the average does not matter. The batch has not failed yet: six more tablets are tested at S2.",
+        "image": {
+          "src": "media/bp101t/5-6/charts/check-s1.png",
+          "alt": "Six bars for tablets V1 to V6 at 30 minutes: 91, 88, 82, 95, 90 and 94, with a dashed line at 85 and a red line at 80. Only V3 is below the dashed line"
+        }
+      }
+    },
+    {
+      "id": "c4",
+      "title": "Comparing two products: the similarity factor f2",
+      "md": "Before a generic is approved, or when a factory changes a process, its dissolution profile is compared with the reference. The usual measure is the **similarity factor f2**:\n\n*f2 = 50 × log₁₀(100 / √(1 + mean of (R − T)²))*\n\n```python\nimport matplotlib.pyplot as plt\nimport math\n\ntimes = [0, 5, 10, 15, 20, 30, 45, 60]\nref = [0, 30, 55, 72, 82, 91, 96, 98]     # reference brand, mean of 12 tablets\ntest = [0, 24, 47, 66, 78, 89, 95, 98]    # generic test batch, mean of 12 tablets\n\nplt.plot(times, ref, marker=\"o\", label=\"Reference (R)\")\nplt.plot(times, test, marker=\"s\", label=\"Test (T)\")\nplt.title(\"Reference vs test\")\nplt.xlabel(\"Time (min)\")\nplt.ylabel(\"Drug released (%)\")\nplt.ylim(0, 105)\nplt.legend(loc=\"lower right\")\nplt.show()\n\n# f2 uses the points from 5 to 30 min (positions 1 to 5)\nr = ref[1:6]\nt = test[1:6]\ntotal = 0\nfor i in range(len(r)):\n    total = total + (r[i] - t[i]) ** 2\nf2 = 50 * math.log10(100 / math.sqrt(1 + total / len(r)))\nprint(\"f2:\", round(f2, 1))\nprint(\"Similar:\", f2 >= 50)\n```\n```\nf2: 62.3\nSimilar: True\n```\n![Two dissolution profiles; the test curve runs a few percent below the reference until 30 minutes, then they meet](media/bp101t/5-6/charts/s4.png)\n\n- `ref[1:6]` and `test[1:6]` take the points from 5 to 30 minutes. The 0 point is left out, and so are the points after both products have passed 85%: once both are nearly fully dissolved they match anyway and would make any two products look alike.\n- The loop adds up the squared differences; `math.sqrt()` and `math.log10()` finish the formula.\n- Identical profiles give f2 = 100. An average difference of 10% at every point gives about 50.\n\n**f2 of 50 or more** means the profiles are similar. Here f2 is 62.3.\n\n> **Similarity factor (f2).** **f2** is a score from 0 to 100 that measures how close two dissolution profiles are; 100 means identical. Regulators, including India's CDSCO, accept **f2 ≥ 50** as similar, with rules on the number of tablets (12 per product) and which time points to use.",
+      "check": {
+        "type": "mcq",
+        "q": "Two profiles are exactly the same, so the total of the squared differences is 0. What is their f2?",
+        "options": [
+          "0.0",
+          "100.0",
+          "50.0",
+          "1.0"
+        ],
+        "answer": 1,
+        "why": "With no difference, f2 is 50 × log₁₀(100) = 50 × 2 = 100, the best score. As the gap between the profiles grows, f2 falls. At 50 or more they count as similar.",
+        "snippet": "import math\n\ntotal = 0\nx = math.sqrt(1 + total / 5)\nprint(50 * math.log10(100 / x))",
+        "run": "import math\n\ntotal = 0\nx = math.sqrt(1 + total / 5)\nprint(50 * math.log10(100 / x))"
+      }
+    },
+    {
+      "id": "c5",
+      "title": "Extended release: limits at several times",
+      "md": "An **extended-release** tablet is designed to release its drug slowly, over 12 or 24 hours, so it can be taken once or twice a day. Its specification has limits at several times: not too little early (or it won't work), not too much early (or it is unsafe), and nearly all by the end.\n\n```python\nimport matplotlib.pyplot as plt\n\n# An extended-release tablet, mean of 6 (illustrative data); time in hours\nhours = [0, 1, 2, 4, 6, 8, 12]\nreleased = [0, 31, 45, 63, 76, 85, 96]\nlimits = {1: (20, 40), 4: (50, 75), 12: (80, 100)}   # time: (lowest, highest) %\n\nplt.plot(hours, released, marker=\"o\", label=\"Released\")\nfor h in limits:\n    low, high = limits[h]\n    plt.vlines(h, low, high, color=\"green\", linewidth=10, alpha=0.3)\nplt.title(\"Extended-release tablet with its limits\")\nplt.xlabel(\"Time (h)\")\nplt.ylabel(\"Drug released (%)\")\nplt.ylim(0, 105)\nplt.show()\n\nfor h in limits:\n    low, high = limits[h]\n    value = released[hours.index(h)]\n    print(h, \"h:\", value, \"%, limits\", low, \"to\", high, \"->\", low <= value <= high)\n```\n```\n1 h: 31 %, limits 20 to 40 -> True\n4 h: 63 %, limits 50 to 75 -> True\n12 h: 96 %, limits 80 to 100 -> True\n```\n![An extended-release profile rising slowly over 12 hours, passing through green bars marking the limits at 1, 4 and 12 hours](media/bp101t/5-6/charts/s5.png)\n\n- `limits` is a dictionary (3.2): each time maps to a tuple of the lowest and highest allowed %.\n- `low, high = limits[h]` unpacks the tuple into two names.\n- `plt.vlines(h, low, high, linewidth=10, alpha=0.3)` draws a thick, see-through vertical bar from `low` to `high` at time `h`: the allowed window. The profile must pass through every bar.\n\nAll three points are inside their limits.\n\n> **Dose dumping.** If an extended-release tablet releases too fast, the patient gets a large part of the whole day's dose at once: **dose dumping**. For a strong painkiller or a heart drug that can be dangerous. That is why the early limits have a **highest** value, and why some products are also tested in liquid containing alcohol.",
+      "check": {
+        "type": "mcq",
+        "q": "The green bars are the limits for this extended-release tablet. What is wrong?",
+        "options": [
+          "It releases too little by 4 hours",
+          "It does not release enough by 12 hours",
+          "It releases too much in the first hour",
+          "Nothing: it is inside all three limits"
+        ],
+        "answer": 2,
+        "why": "At 1 h it has released 55%, and the most allowed is 40%. The patient would get too much of the day's dose at once: dose dumping. The results at 4 h and 12 h are inside their limits.",
+        "image": {
+          "src": "media/bp101t/5-6/charts/check-limits.png",
+          "alt": "Release curve with green limit bars: 20 to 40 at 1 hour, 50 to 75 at 4 hours and 80 to 100 at 12 hours. The curve is at 55 at 1 hour, above its bar, at 70 at 4 hours and at 97 at 12 hours"
+        }
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "Column 1 holds the results at 30 min. Find the lowest one, and check it against 85. Put the lines in the order that works.",
+        "lines": [
+          {
+            "text": "import numpy as np",
+            "indent": 0
+          },
+          {
+            "text": "a = np.array([[74, 90], [70, 83]])",
+            "indent": 0
+          },
+          {
+            "text": "at_30 = a[:, 1]",
+            "indent": 0
+          },
+          {
+            "text": "lowest = at_30.min()",
+            "indent": 0
+          },
+          {
+            "text": "ok = lowest >= 85",
+            "indent": 0
+          },
+          {
+            "text": "print(\"All at 85 or more:\", ok)",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "Both errors come from the arithmetic and indexing behind the profiles.\n\n**Subtracting two lists**\n\nPython lists can't be subtracted item by item. Either loop over the positions, `ref[i] - test[i]`, as the f2 code does, or make them NumPy arrays: `np.array(ref) - np.array(test)` gives `[6 8 6]`.\n\n```python\nref = [30, 55, 72]\ntest = [24, 47, 66]\ndiff = ref - test\n```\n\n```text\nTypeError: unsupported operand type(s) for -: 'list' and 'list'\n```\n\n**A column that isn't there**\n\nIn `test[:, 3]`, `:` means every row and `3` is the column. *axis 1* is the columns, and there are only 3, numbered 0 to 2. Count columns from 0: the third time point is column 2.\n\n```python\nimport numpy as np\n\ntest = np.array([[0, 26, 49], [0, 20, 43]])\nprint(test[:, 3])\n```\n\n```text\nIndexError: index 3 is out of bounds for axis 1 with size 3\n```",
+      "check": {
+        "type": "mcq",
+        "q": "The array has 2 rows and 3 columns. What happens when you run this?",
+        "options": [
+          "It prints 9 and then 3",
+          "It prints 9, then an IndexError",
+          "It prints 9 and then 0",
+          "It prints nothing, only an IndexError"
+        ],
+        "answer": 1,
+        "why": "a[0, 2] is row 0, column 2: 9. Then a[2, 0] asks for row 2, but the rows are only 0 and 1. The row always comes first, then the column.",
+        "snippet": "import numpy as np\n\na = np.array([[0, 6, 9], [0, 2, 3]])\nprint(a[0, 2])\nprint(a[2, 0])"
+      }
+    },
+    {
+      "id": "p1",
+      "title": "When does it reach 80%?",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Plot the profile, then find the **first time** at which 80% or more is released, and print it. Stop the loop as soon as you find it. The output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\n\n# Batch R-23: mean % released (illustrative data)\ntimes = [0, 5, 10, 15, 20, 30, 45, 60]\nreleased = [0, 22, 41, 58, 71, 84, 93, 97]\n\n# Plot the profile, then find the first time at which 80 % or more is released\n",
+        "expectedOutput": "First at or above 80 %: 30 min",
+        "hints": [
+          "plt.plot(times, released, marker=\"o\"), with axis labels and plt.show().",
+          "for i in range(len(times)): if released[i] >= 80: print(...) and then break."
+        ],
+        "mustContain": [
+          "plt.plot(",
+          "break"
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Mean and spread",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Work out the **mean** and the **sample SD** at each time point (down each column), draw them with **plt.errorbar()**, and print the values at 10 min. The output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\nimport numpy as np\n\n# Generic batch T: % released, one row per tablet\ntimes = np.array([0, 5, 10, 15, 20, 30, 45, 60])\ntest = np.array([\n    [0, 26, 49, 67, 79, 90, 96, 99],\n    [0, 20, 43, 64, 76, 87, 93, 97],\n    [0, 28, 51, 68, 80, 91, 97, 98],\n    [0, 22, 45, 65, 77, 88, 94, 98],\n    [0, 30, 53, 69, 81, 92, 98, 99],\n    [0, 18, 41, 63, 75, 86, 92, 97],\n])\n\n# Work out the mean and the sample SD at each time (down each column),\n# draw them with plt.errorbar(), and print the mean and SD at 10 min (position 2)\n",
+        "expectedOutput": "Mean at 10 min: 47.0 %\nSD at 10 min: 4.7 %",
+        "hints": [
+          "mean = test.mean(axis=0) and sd = test.std(axis=0, ddof=1)",
+          "plt.errorbar(times, mean, yerr=sd, capsize=4); 10 min is position 2: mean[2] and round(sd[2], 1)."
+        ],
+        "mustContain": [
+          "plt.errorbar(",
+          "axis=0",
+          "ddof=1"
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Stage S1",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Draw a dashed line at **Q + 5**. Then count the tablets that released less than Q + 5 and print the **stage S1** result: `pass` if there are none, `fail` otherwise. The output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\n\n# Batch R-24: % released at 30 min from each of 6 tablets (illustrative data)\nvessels = [\"V1\", \"V2\", \"V3\", \"V4\", \"V5\", \"V6\"]\nat_30 = [87, 91, 86, 89, 93, 88]\nQ = 80\n\nplt.bar(vessels, at_30)\n# Draw a dashed line at Q + 5, then count the tablets below Q + 5\n# and print the stage S1 result\n",
+        "expectedOutput": "Below 85 %: 0\nStage S1: pass",
+        "hints": [
+          "plt.axhline(Q + 5, linestyle=\"--\"), then plt.show().",
+          "below = 0; for v in at_30: if v < Q + 5: below = below + 1. Then if below == 0: print(\"Stage S1: pass\") else ..."
+        ],
+        "mustContain": [
+          "plt.axhline(",
+          "for "
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "p4",
+      "title": "Similar or not?",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Work out **f2** for the two profiles, then print it rounded to 1 decimal and whether it is at least 50. The output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\nimport math\n\n# Mean % released at 5, 10, 15, 20 and 30 min (illustrative data)\ntimes = [5, 10, 15, 20, 30]\nref = [30, 55, 72, 82, 91]\ntest = [12, 28, 45, 60, 80]\n\nplt.plot(times, ref, marker=\"o\", label=\"Reference\")\nplt.plot(times, test, marker=\"s\", label=\"Test\")\nplt.legend()\nplt.show()\n\n# Work out f2 for these two profiles, then print it (1 decimal) and whether f2 >= 50\n",
+        "expectedOutput": "f2: 33.0\nSimilar: False",
+        "hints": [
+          "total = 0; for i in range(len(ref)): total = total + (ref[i] - test[i]) ** 2",
+          "f2 = 50 * math.log10(100 / math.sqrt(1 + total / len(ref)))"
+        ],
+        "mustContain": [
+          "math.log10(",
+          "math.sqrt("
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "One tablet in stage S1 releases 79%, and the analyst suspects the vessel. What is right?",
+        "options": [
+          "Drop it and test one more",
+          "Re-run all six until they pass",
+          "Average it with the next tablet",
+          "Report it, investigate under the written procedure, and continue as the method says"
+        ],
+        "answer": 3,
+        "why": "Dropping or re-testing to pass is testing into compliance. Every result is reported and investigated."
+      }
+    }
   ]
 }

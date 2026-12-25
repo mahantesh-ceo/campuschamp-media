@@ -122,11 +122,47 @@ def serious_part():
     plt.legend()
 
 
+def fast_slow():
+    x = [0, 15, 30, 45, 60]
+    plt.plot(x, [0, 80, 93, 97, 98], marker="o", label="Tablet A")
+    plt.plot(x, [0, 35, 62, 80, 96], marker="s", label="Tablet B")
+    plt.xticks(x)
+    plt.yticks(range(0, 101, 20))
+    plt.grid(True, alpha=0.4)
+    plt.xlabel("Time (min)")
+    plt.ylabel("Drug released (%)")
+    plt.legend(loc="lower right")
+
+
+def stage_s1():
+    tablets = ["V1", "V2", "V3", "V4", "V5", "V6"]
+    bars = plt.bar(tablets, [91, 88, 82, 95, 90, 94])
+    plt.bar_label(bars, label_type="center", color="white", fontsize=12)
+    plt.axhline(85, color="black", linestyle="--", label="Q + 5 = 85")
+    plt.axhline(80, color="red", label="Q = 80")
+    plt.ylim(0, 125)
+    plt.yticks(range(0, 101, 20))
+    plt.ylabel("Released at 30 min (%)")
+    plt.legend(loc="upper center", ncol=2)
+
+
+def too_fast():
+    x = [0, 1, 2, 4, 6, 8, 12]
+    plt.plot(x, [0, 55, 62, 70, 80, 88, 97], marker="o")
+    for hour, low, high in ((1, 20, 40), (4, 50, 75), (12, 80, 100)):
+        plt.vlines(hour, low, high, color="green", linewidth=10, alpha=0.3)
+    plt.xticks([0, 1, 4, 8, 12])
+    plt.yticks(range(0, 101, 20))
+    plt.xlabel("Time (h)")
+    plt.ylabel("Drug released (%)")
+
+
 CHARTS = {"5-1": {"check-style": drying, "check-limits": fridge},
           "5-2": {"check-relation": disintegrant, "check-spread": shifts},
           "5-3": {"check-names": dissolution, "check-legend": impurity, "check-axis": same_assay},
           "5-4": {"check-parts": one_dose, "check-window": window, "check-log": log_fall},
-          "5-5": {"check-axis": cut_axis, "check-stacked": serious_part}}
+          "5-5": {"check-axis": cut_axis, "check-stacked": serious_part},
+          "5-6": {"check-first": fast_slow, "check-s1": stage_s1, "check-limits": too_fast}}
 
 
 def main(ids):
