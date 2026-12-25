@@ -779,5 +779,263 @@
       "term": "fillna()",
       "meaning": "Replaces missing values with a value you give, such as 0 or the column's median."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "Four problems in one file",
+      "md": "Here is the file as it arrived. It is small enough to print whole, and the second print lists every different drug name in it.\n\n```python\nimport pandas as pd\n\n# The QC lab's file, as it arrived\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,paracetamol,94.1,88,5.8\nB103,Metformin ,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,pending,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,\nB108,Paracetamol,102.2,90,6.6\n\"\"\"\nwith open(\"qc_raw.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_raw.csv\")\n\nprint(qc)\nprint(list(qc[\"drug\"].unique()))\n```\n```\n  batch         drug  assay dissolution  hardness\n0  B101  Paracetamol   99.2          92       6.1\n1  B102  paracetamol   94.1          88       5.8\n2  B103   Metformin   101.5          76       7.4\n3  B104    Metformin  100.3          85       7.0\n4  B104    Metformin  100.3          85       7.0\n5  B105  Paracetamol  103.8     pending       6.3\n6  B106  Amoxicillin   98.7         NaN       5.5\n7  B107    Metformin   97.9          83       NaN\n8  B108  Paracetamol  102.2          90       6.6\n['Paracetamol', 'paracetamol', 'Metformin ', 'Metformin', 'Amoxicillin']\n```\n\nCount the problems:\n\n1. **A duplicate.** Rows 3 and 4 are the same batch, B104, typed twice.\n2. **Untidy text.** `paracetamol` has a small p, and `Metformin ` has a space after it — you can only see it inside the quotes of the list. To pandas those are different drugs, so five names stand for three drugs.\n3. **A word in a number column.** B105's dissolution is `pending`: the test has not been done yet. Because of that one word, the whole column is text, and its numbers print without the `.0` that 4.3's float columns had.\n4. **Missing values.** B106 has no dissolution result and B107 no hardness: `NaN`.\n\nThe rest of this lesson fixes them in that order.\n\n> **Data cleaning.** **Data cleaning** means correcting a dataset's problems — duplicates, inconsistent text, wrong types and missing values — before you analyse it. Doing it in code, not by editing the file by hand, leaves a record of every change, and the same program cleans next month's file.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "int64",
+          "float64",
+          "object",
+          "NaN"
+        ],
+        "answer": 2,
+        "why": "One word, pending, is not a number, so pandas reads the whole column as text: object. You cannot average it until the word is dealt with.",
+        "snippet": "import pandas as pd\n\nwith open(\"d.csv\", \"w\") as f:\n    f.write(\"diss\\n92\\npending\\n\")\n\ndf = pd.read_csv(\"d.csv\")\nprint(df[\"diss\"].dtype)",
+        "run": "import pandas as pd\n\nwith open(\"d.csv\", \"w\") as f:\n    f.write(\"diss\\n92\\npending\\n\")\n\ndf = pd.read_csv(\"d.csv\")\nprint(df[\"diss\"].dtype)"
+      }
+    },
+    {
+      "id": "c2",
+      "title": "Duplicates: duplicated() and drop_duplicates()",
+      "md": "`duplicated()` marks each row that is an exact copy of an earlier one with True, so `.sum()` counts the copies. `drop_duplicates()` returns the table without them, keeping the first.\n\n```python\nimport pandas as pd\n\n# The QC lab's file, as it arrived\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,paracetamol,94.1,88,5.8\nB103,Metformin ,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,pending,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,\nB108,Paracetamol,102.2,90,6.6\n\"\"\"\nwith open(\"qc_raw.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_raw.csv\")\n\nprint(qc.duplicated().sum())\nqc = qc.drop_duplicates()\nprint(qc.shape)\nprint(qc.tail(3))\n```\n```\n1\n(8, 5)\n  batch         drug  assay dissolution  hardness\n6  B106  Amoxicillin   98.7         NaN       5.5\n7  B107    Metformin   97.9          83       NaN\n8  B108  Paracetamol  102.2          90       6.6\n```\n\nNine rows become eight. Look at the index in the last print: 6, 7, 8 — and if you printed the whole table you would see that label 4 is gone. pandas keeps each row's original label, so the numbers no longer run 0 to 7 without a gap. That is fine; labels are names, not positions.\n\nLike most pandas methods, `drop_duplicates()` does **not** change `qc`. It gives you a new table, and `qc = ...` is what keeps it.\n\n> **Exact copies only.** `drop_duplicates()` removes a row only if **every** column matches. If B104 had been typed a second time as `metformin`, it would not count as a copy. So tidy the text first, as the walkthrough below does. To treat any repeat of the same batch number as a duplicate, whatever else differs, use `qc.drop_duplicates(subset=[\"batch\"])`.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "4",
+          "3",
+          "2",
+          "Error"
+        ],
+        "answer": 0,
+        "why": "B2 appears twice, but its qty is 20 once and 25 the other time. drop_duplicates() removes only rows that match in every column, so nothing is removed.",
+        "snippet": "import pandas as pd\n\ndf = pd.DataFrame({\n    \"batch\": [\"B1\", \"B2\", \"B2\", \"B3\"],\n    \"qty\": [10, 20, 25, 30],\n})\nprint(len(df.drop_duplicates()))",
+        "run": "import pandas as pd\n\ndf = pd.DataFrame({\n    \"batch\": [\"B1\", \"B2\", \"B2\", \"B3\"],\n    \"qty\": [10, 20, 25, 30],\n})\nprint(len(df.drop_duplicates()))"
+      }
+    },
+    {
+      "id": "c3",
+      "title": "Tidy the text: .str.strip() and .str.title()",
+      "md": "Python strings have `strip()` and `title()`, from Unit I. A column is not a string, but its `.str` part applies a string method to **every value** in it at once.\n\n```python\nimport pandas as pd\n\n# The QC lab's file, as it arrived\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,paracetamol,94.1,88,5.8\nB103,Metformin ,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,pending,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,\nB108,Paracetamol,102.2,90,6.6\n\"\"\"\nwith open(\"qc_raw.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_raw.csv\")\n\nqc[\"drug\"] = qc[\"drug\"].str.strip().str.title()\nprint(list(qc[\"drug\"].unique()))\n\nqc = qc.drop_duplicates()\nprint(qc[\"drug\"].value_counts())\n```\n```\n['Paracetamol', 'Metformin', 'Amoxicillin']\ndrug\nParacetamol    4\nMetformin      3\nAmoxicillin    1\nName: count, dtype: int64\n```\n\n`.str.strip()` removes spaces at the start and end of each name, so `Metformin ` becomes `Metformin`. `.str.title()` gives each word a capital first letter, so `paracetamol` becomes `Paracetamol`. Five names become the three real drugs, and with the duplicate dropped `value_counts()` now counts what is really there: four Paracetamol batches, three Metformin, one Amoxicillin.\n\nThe result is put back into the same column with `qc[\"drug\"] = ...`; without that, the tidy names would be printed once and lost.\n\n> **The .str accessor.** `column.str.method()` runs a string method on every value of a text column and returns a new column. `.str.strip()`, `.str.lower()`, `.str.upper()`, `.str.title()` and `.str.replace(\"old\", \"new\")` are the ones you will use most.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "['ORS', 'ORS']",
+          "['Ors', 'Ors']",
+          "[' Ors', 'Ors ']",
+          "['ors', 'ors']"
+        ],
+        "answer": 1,
+        "why": "strip() removes the spaces at the ends, and title() makes the first letter capital and the rest small. So both become Ors: one spelling, even if not the usual one.",
+        "snippet": "import pandas as pd\n\ns = pd.Series([\" ors\", \"ORS \"])\nt = s.str.strip().str.title()\nprint(list(t))",
+        "run": "import pandas as pd\n\ns = pd.Series([\" ors\", \"ORS \"])\nt = s.str.strip().str.title()\nprint(list(t))"
+      }
+    },
+    {
+      "id": "c4",
+      "title": "Words in a number column: pd.to_numeric()",
+      "md": "`dissolution` is text because of one word. `pd.to_numeric()` converts a column to numbers, and `errors=\"coerce\"` tells it what to do with anything that is not a number: turn it into `NaN`.\n\n```python\nimport pandas as pd\n\n# The QC lab's file, as it arrived\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,paracetamol,94.1,88,5.8\nB103,Metformin ,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,pending,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,\nB108,Paracetamol,102.2,90,6.6\n\"\"\"\nwith open(\"qc_raw.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_raw.csv\")\n\nprint(qc[\"dissolution\"].dtype)\nqc[\"dissolution\"] = pd.to_numeric(qc[\"dissolution\"], errors=\"coerce\")\nprint(qc[\"dissolution\"].dtype)\nprint(qc[\"dissolution\"])\n```\n```\nobject\nfloat64\n0    92.0\n1    88.0\n2    76.0\n3    85.0\n4    85.0\n5     NaN\n6     NaN\n7    83.0\n8    90.0\nName: dissolution, dtype: float64\n```\n\nThe column is `float64` now, so you can average it. `pending` at label 5 has become `NaN`, and so the column has **two** missing values: B105's, which was not tested yet, and B106's, which was empty in the file.\n\nWithout `errors=\"coerce\"`, `pd.to_numeric()` stops at `pending` with an error, and so does `astype(float)`. That error is useful: it tells you exactly which word was in the way.\n\n> **Look before you coerce.** `errors=\"coerce\"` turns **every** non-number into `NaN`, including ones that meant something. `pending` means \"test not done\"; `<LOQ` means \"below the limit of quantitation\", which is a real result. Print the column's `unique()` values first, and decide about each word before you let them all become blanks.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "90.0",
+          "60.0",
+          "nan",
+          "ValueError"
+        ],
+        "answer": 0,
+        "why": "errors=\"coerce\" turns pending into NaN. mean() skips NaN, so it averages 92 and 88: 90.0.",
+        "snippet": "import pandas as pd\n\ns = pd.Series([\"92\", \"pending\", \"88\"])\nn = pd.to_numeric(s, errors=\"coerce\")\nprint(n.mean())",
+        "run": "import pandas as pd\n\ns = pd.Series([\"92\", \"pending\", \"88\"])\nn = pd.to_numeric(s, errors=\"coerce\")\nprint(n.mean())"
+      }
+    },
+    {
+      "id": "c5",
+      "title": "Missing values: drop them or fill them",
+      "md": "Three gaps are left: two in dissolution and one in hardness. There are two ways to handle a gap: **drop** the row, or **fill** the gap with a value.\n\n```python\nimport pandas as pd\n\n# The QC lab's file, as it arrived\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,paracetamol,94.1,88,5.8\nB103,Metformin ,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,pending,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,\nB108,Paracetamol,102.2,90,6.6\n\"\"\"\nwith open(\"qc_raw.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_raw.csv\")\nqc[\"dissolution\"] = pd.to_numeric(qc[\"dissolution\"], errors=\"coerce\")\nqc = qc.drop_duplicates()\n\n# Choice 1: drop rows that have a gap\nprint(len(qc.dropna()))\ntested = qc.dropna(subset=[\"dissolution\"])\nprint(len(tested))\n\n# Choice 2: fill the gap with the median\nmiddle = qc[\"hardness\"].median()\nqc[\"hardness\"] = qc[\"hardness\"].fillna(middle)\nprint(middle)\nprint(qc[\"hardness\"].isna().sum())\n```\n```\n5\n6\n6.3\n0\n```\n\n**Drop.** A bare `dropna()` removes every row with a gap in **any** column: only 5 of 8 batches survive, and B107 goes even though its dissolution result, 83, was good. `dropna(subset=[\"dissolution\"])` looks only at that column and keeps all 6 tested batches. To average a column you need neither: `mean()` already skips `NaN`.\n\n**Fill.** `fillna()` puts a value into the gaps. The **median**, the middle value, is a common choice because one unusual batch cannot drag it the way it drags a mean. B107's hardness now reads 6.3 and the column has no gaps.\n\n> **Never fill a result in a QC record.** Nobody measured B107's hardness; 6.3 is an estimate. In a batch record a filled-in number is invented data, a data-integrity failure: leave it missing and have the batch tested. Use `fillna()` only on a copy made for analysis, such as a chart, and say in the report that you filled values and how.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this print?",
+        "options": [
+          "3",
+          "2",
+          "1",
+          "0"
+        ],
+        "answer": 2,
+        "why": "A bare dropna() removes every row with a gap in any column. Row 2 is missing diss and row 3 is missing hard, so only the first row is left.",
+        "snippet": "import pandas as pd\n\ndf = pd.DataFrame({\n    \"diss\": [92, None, 85],\n    \"hard\": [6.1, 5.5, None],\n})\nprint(len(df.dropna()))",
+        "run": "import pandas as pd\n\ndf = pd.DataFrame({\n    \"diss\": [92, None, 85],\n    \"hard\": [6.1, 5.5, None],\n})\nprint(len(df.dropna()))"
+      },
+      "media": {
+        "kind": "animation",
+        "ref": "clean"
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "Put the lines in the order that works. Each line needs something made on a line before it.",
+        "lines": [
+          {
+            "text": "import pandas as pd",
+            "indent": 0
+          },
+          {
+            "text": "qc = pd.read_csv(\"qc_raw.csv\")",
+            "indent": 0
+          },
+          {
+            "text": "names = qc[\"drug\"].str.strip()",
+            "indent": 0
+          },
+          {
+            "text": "tidy = names.str.title()",
+            "indent": 0
+          },
+          {
+            "text": "print(tidy.unique())",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "Both errors come from treating a whole column as if it were one value.\n\n**Converting a column that has a word in it**\n\n`astype(float)` has to convert every value, and `pending` is not a number. The message names the word that stopped it, which is the first thing to know. Decide what that word means; if it should become a blank, use `pd.to_numeric(qc[\"dissolution\"], errors=\"coerce\")`.\n\n```python\nimport pandas as pd\n\nqc = pd.DataFrame({\"dissolution\": [\"92\", \"88\", \"pending\"]})\nqc[\"dissolution\"] = qc[\"dissolution\"].astype(float)\n```\n\n```text\nValueError: could not convert string to float: 'pending'\n```\n\n**Using a string method without .str**\n\n`strip()` belongs to a single string, and `qc[\"drug\"]` is a whole column, a Series. Put `.str` in between so the method runs on every value: `qc[\"drug\"].str.strip()`.\n\n```python\nimport pandas as pd\n\nqc = pd.DataFrame({\"drug\": [\"Metformin \", \"paracetamol\"]})\nqc[\"drug\"] = qc[\"drug\"].strip()\n```\n\n```text\nAttributeError: 'Series' object has no attribute 'strip'\n```",
+      "check": {
+        "type": "mcq",
+        "q": "What happens when you run this?",
+        "options": [
+          "The names lose their spaces",
+          "AttributeError: 'Series' object has no attribute 'strip'",
+          "It prints the column unchanged",
+          "KeyError: 'drug'"
+        ],
+        "answer": 1,
+        "why": "strip() belongs to one string, and qc[\"drug\"] is a whole column. Put .str in between: qc[\"drug\"].str.strip().",
+        "snippet": "import pandas as pd\n\nqc = pd.DataFrame(\n    {\"drug\": [\"ORS \", \"zinc\"]}\n)\nqc[\"drug\"] = qc[\"drug\"].strip()"
+      }
+    },
+    {
+      "id": "p1",
+      "title": "Remove the duplicate",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Print **how many** rows are duplicates, then remove them, keeping the result in `qc`, and print the new **shape**. The output must be exactly:",
+        "starterCode": "import pandas as pd\n\n# The QC lab's file, as it arrived\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,paracetamol,94.1,88,5.8\nB103,Metformin ,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,pending,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,\nB108,Paracetamol,102.2,90,6.6\n\"\"\"\nwith open(\"qc_raw.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_raw.csv\")\n\n# Print the number of duplicate rows\n\n# Remove them\n\n# Print the shape\n",
+        "expectedOutput": "1\n(8, 5)",
+        "hints": [
+          "duplicated() gives True for each copy; .sum() counts the Trues.",
+          "print(qc.duplicated().sum()), then qc = qc.drop_duplicates(), then print(qc.shape)"
+        ],
+        "mustContain": [
+          "duplicated()",
+          "drop_duplicates()"
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "title": "One spelling per drug",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "The starter prints the names as they arrived. Tidy the **drug** column so the spaces at the ends are gone and every name starts with a capital letter. Then print the list of different names again. The output must be exactly:",
+        "starterCode": "import pandas as pd\n\n# The QC lab's file, as it arrived\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,paracetamol,94.1,88,5.8\nB103,Metformin ,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,pending,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,\nB108,Paracetamol,102.2,90,6.6\n\"\"\"\nwith open(\"qc_raw.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_raw.csv\")\n\n# The names as they arrived\nprint(list(qc[\"drug\"].unique()))\n\n# Tidy the drug names\n\n# Print the different names\n",
+        "expectedOutput": "['Paracetamol', 'paracetamol', 'Metformin ', 'Metformin', 'Amoxicillin']\n['Paracetamol', 'Metformin', 'Amoxicillin']",
+        "hints": [
+          "Use .str.strip() and .str.title() on qc[\"drug\"], and put the result back in qc[\"drug\"].",
+          "qc[\"drug\"] = qc[\"drug\"].str.strip().str.title(), then print(list(qc[\"drug\"].unique()))"
+        ],
+        "mustContain": [
+          ".str.strip()",
+          ".str.title()"
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Make dissolution a number",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Convert the **dissolution** column to numbers, turning anything that is not a number into `NaN`. Then print the column's **type** and how many values in it are **missing**. The output must be exactly:",
+        "starterCode": "import pandas as pd\n\n# The QC lab's file, as it arrived\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,paracetamol,94.1,88,5.8\nB103,Metformin ,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,pending,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,\nB108,Paracetamol,102.2,90,6.6\n\"\"\"\nwith open(\"qc_raw.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_raw.csv\")\n\n# Convert dissolution to numbers\n\n# Print its type\n\n# Print how many values are missing\n",
+        "expectedOutput": "float64\n2",
+        "hints": [
+          "pd.to_numeric(qc[\"dissolution\"], errors=\"coerce\"), put back into qc[\"dissolution\"].",
+          "Then print(qc[\"dissolution\"].dtype) and print(qc[\"dissolution\"].isna().sum())"
+        ],
+        "mustContain": [
+          "to_numeric(",
+          "coerce"
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "title": "Fill the hardness gap for a chart",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "You are preparing a hardness chart, and every batch needs a value on it. The duplicate is already removed. Find the **median** hardness, print it, fill the gap with it, and print how many hardness values are still missing. The output must be exactly:",
+        "starterCode": "import pandas as pd\n\n# The QC lab's file, as it arrived\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,paracetamol,94.1,88,5.8\nB103,Metformin ,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,pending,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,\nB108,Paracetamol,102.2,90,6.6\n\"\"\"\nwith open(\"qc_raw.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_raw.csv\")\nqc = qc.drop_duplicates()\n\n# Find and print the median hardness\n\n# Fill the gap with it\n\n# Print how many hardness values are missing\n",
+        "expectedOutput": "6.3\n0",
+        "hints": [
+          "middle = qc[\"hardness\"].median()",
+          "qc[\"hardness\"] = qc[\"hardness\"].fillna(middle), then print(qc[\"hardness\"].isna().sum())"
+        ],
+        "mustContain": [
+          "median()",
+          "fillna("
+        ]
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "B107's hardness was never measured. In the batch record, what should you do?",
+        "options": [
+          "Fill it with the median",
+          "Fill it with the mean",
+          "Leave it missing and have the batch tested",
+          "Delete B107 from the record"
+        ],
+        "answer": 2,
+        "why": "A filled value is an estimate. In a record it is invented data; fill only in an analysis copy, and say so."
+      }
+    }
   ]
 }
