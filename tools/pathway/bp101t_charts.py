@@ -105,10 +105,28 @@ def log_fall():
     plt.ylabel("Concentration (µg/mL)")
 
 
+def cut_axis():
+    plt.bar(["Ward A", "Ward B"], [42, 48], width=0.5)
+    plt.ylim(40, 50)
+    plt.yticks(range(40, 51, 2))
+    plt.ylabel("Number of reports")
+
+
+def serious_part():
+    drugs = ["Drug A", "Drug B", "Drug C"]
+    plt.bar(drugs, [90, 30, 60], width=0.6, label="Non-serious")
+    plt.bar(drugs, [10, 20, 20], width=0.6, bottom=[90, 30, 60], label="Serious", color="red")
+    plt.yticks(range(0, 101, 10))
+    plt.grid(True, axis="y", alpha=0.4)
+    plt.ylabel("Number of reports")
+    plt.legend()
+
+
 CHARTS = {"5-1": {"check-style": drying, "check-limits": fridge},
           "5-2": {"check-relation": disintegrant, "check-spread": shifts},
           "5-3": {"check-names": dissolution, "check-legend": impurity, "check-axis": same_assay},
-          "5-4": {"check-parts": one_dose, "check-window": window, "check-log": log_fall}}
+          "5-4": {"check-parts": one_dose, "check-window": window, "check-log": log_fall},
+          "5-5": {"check-axis": cut_axis, "check-stacked": serious_part}}
 
 
 def main(ids):

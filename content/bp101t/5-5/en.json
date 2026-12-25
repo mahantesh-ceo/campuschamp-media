@@ -755,5 +755,273 @@
       "term": "Signal",
       "meaning": "In pharmacovigilance, a possible link between a drug and a reaction that is worth investigating; not proof."
     }
+  ],
+  "bites": [
+    {
+      "id": "c1",
+      "title": "Bar charts: plt.bar()",
+      "md": "Line plots (5.1) show change over time. When the x axis is a set of separate **categories** — reactions, drugs, wards — use a **bar chart**: one bar per category, its height the value.\n\n```python\nimport matplotlib.pyplot as plt\n\n# Suspected ADR reports at one hospital in a year, by reaction (illustrative data)\nreactions = [\"Nausea\", \"Skin rash\", \"Headache\", \"Diarrhoea\", \"Dizziness\", \"Itching\"]\ncounts = [38, 46, 12, 21, 9, 17]\n\nplt.bar(reactions, counts)\nplt.title(\"Suspected ADR reports by reaction, one year\")\nplt.xlabel(\"Reaction\")\nplt.ylabel(\"Number of reports\")\nplt.show()\n\nprint(\"Reports:\", sum(counts))\nprint(\"Most common:\", reactions[counts.index(max(counts))])\n```\n```\nReports: 143\nMost common: Skin rash\n```\n![Bar chart of six reaction types; skin rash is tallest at 46, dizziness shortest at 9](media/bp101t/5-5/charts/s1.png)\n\n`plt.bar(reactions, counts)` takes the category names and the heights, in the same order. Matplotlib spaces the names evenly along the x axis. `sum(counts)` is the total, and `counts.index(max(counts))` finds the position of the biggest count, as in 5.4.\n\nSkin rash is the most common reaction reported here, 46 of 143 reports.\n\n> **ADR and PvPI.** An **adverse drug reaction (ADR)** is a harmful, unintended response to a medicine at a normal dose. In India, suspected ADRs are reported to the **Pharmacovigilance Programme of India (PvPI)**, run by the Indian Pharmacopoeia Commission through ADR monitoring centres in hospitals and medical colleges. Doctors, pharmacists, nurses and patients can all report. A report is a **suspicion**: it says the reaction followed the drug, not that the drug certainly caused it.",
+      "check": {
+        "type": "mcq",
+        "q": "What does this draw?",
+        "options": [
+          "Two bars, and ENT is the taller one",
+          "A line going up from ICU to ENT",
+          "Seventeen bars, one for each report",
+          "Two bars of the same height"
+        ],
+        "answer": 0,
+        "why": "plt.bar() draws one bar for each category. Its height is the value, so ENT reaches 12 and ICU only 5. A line would suggest that ICU changes into ENT, but they are separate wards.",
+        "snippet": "import matplotlib.pyplot as plt\n\nwards = [\"ICU\", \"ENT\"]\nreports = [5, 12]\nplt.bar(wards, reports)\nplt.show()",
+        "run": "import matplotlib.pyplot as plt\n\nwards = [\"ICU\", \"ENT\"]\nreports = [5, 12]\nplt.bar(wards, reports)\nplt.show()"
+      }
+    },
+    {
+      "id": "c2",
+      "title": "Sorted, horizontal bars with labels",
+      "md": "Bars in random order make the reader hunt. Sort them, turn them sideways so long names fit, and write the value on each bar.\n\n```python\nimport matplotlib.pyplot as plt\n\ndata = {\"Nausea\": 38, \"Skin rash\": 46, \"Headache\": 12,\n        \"Diarrhoea\": 21, \"Dizziness\": 9, \"Itching\": 17}\n\norder = sorted(data, key=data.get)        # names, smallest count first\nvalues = [data[r] for r in order]\n\nbars = plt.barh(order, values)\nplt.bar_label(bars)                       # write each count at the end of its bar\nplt.title(\"Suspected ADR reports by reaction, one year\")\nplt.xlabel(\"Number of reports\")\nplt.show()\n\nprint(\"Smallest to largest:\", order)\n```\n```\nSmallest to largest: ['Dizziness', 'Headache', 'Itching', 'Diarrhoea', 'Nausea', 'Skin rash']\n```\n![Horizontal bars sorted from dizziness, 9, at the bottom to skin rash, 46, at the top, each with its count written at its end](media/bp101t/5-5/charts/s2.png)\n\n- `sorted(data, key=data.get)` sorts the dictionary's names by their values: `key=` tells `sorted()` what to compare, and `data.get` looks up each name's count.\n- `[data[r] for r in order]` builds the counts in the same sorted order.\n- `plt.barh()` draws **horizontal** bars: names on the y axis, values along x. It draws the first name at the bottom, so smallest-first puts the biggest bar on top.\n- `plt.bar()` and `plt.barh()` return the bars; `plt.bar_label(bars)` writes each value at the end of its bar.\n\n> **Bars start at zero.** A bar shows its value by its **length**, so the axis must start at 0. If a bar axis starts at 40, a count of 46 looks six times as long as 41. Matplotlib starts bars at 0 by itself: don't change it with `plt.ylim()` or `plt.xlim()`.",
+      "check": {
+        "type": "mcq",
+        "q": "Ward B's bar looks four times as tall as Ward A's. What do the numbers say?",
+        "options": [
+          "B has four times as many reports as A",
+          "B has 8 reports and A has only 2",
+          "B has 48 reports and A has 42: only 6 more",
+          "B has 40 more reports than A"
+        ],
+        "answer": 2,
+        "why": "Read the axis: it starts at 40, not 0. So the bars show only the part above 40, which is 2 for A and 8 for B. Drawn from 0, the two bars look almost the same.",
+        "image": {
+          "src": "media/bp101t/5-5/charts/check-axis.png",
+          "alt": "Bar chart with a y axis that starts at 40: Ward A's bar ends at 42 and Ward B's at 48"
+        }
+      }
+    },
+    {
+      "id": "c3",
+      "title": "Counts or rates?",
+      "md": "A drug that is prescribed more will collect more reports even if it is no more harmful. To compare fairly, divide by how many times it was used: the **reporting rate**.\n\n*rate per 1000 = reports / prescriptions × 1000*\n\n```python\nimport matplotlib.pyplot as plt\n\n# One year at one hospital (illustrative data)\ndrugs = [\"Antibiotic A\", \"Antibiotic B\", \"Antibiotic C\"]\nreports = [120, 45, 80]\nprescriptions = [60000, 9000, 25000]\n\nrates = []\nfor i in range(len(drugs)):\n    rates.append(reports[i] / prescriptions[i] * 1000)\n    print(drugs[i] + \":\", reports[i], \"reports,\", round(rates[i], 1), \"per 1000\")\n\nfig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10, 4))\nax1.bar(drugs, reports)\nax1.set_title(\"Reports\")\nax1.set_ylabel(\"Number of reports\")\nax2.bar(drugs, rates, color=\"orange\")\nax2.set_title(\"Reports per 1000 prescriptions\")\nax2.set_ylabel(\"Rate per 1000\")\nplt.tight_layout()\nplt.show()\n```\n```\nAntibiotic A: 120 reports, 2.0 per 1000\nAntibiotic B: 45 reports, 5.0 per 1000\nAntibiotic C: 80 reports, 3.2 per 1000\n```\n![Two bar charts: by number of reports Antibiotic A is tallest; by reports per 1000 prescriptions Antibiotic B is tallest](media/bp101t/5-5/charts/s3.png)\n\nThe two charts tell opposite stories. By count, Antibiotic A looks worst. By rate, A is the lowest: 2 reports per 1000 prescriptions, against 5 for B.\n\n`× 1000` turns a tiny fraction (0.005) into a number people can read (5 per 1000). Small rates are often given per 10,000 or per 100,000 instead; always say which.\n\n> **Reports are not cases.** Most ADRs are never reported, so a reporting rate is not the true rate of harm. Reporting also rises when a drug is new, in the news, or watched closely. Rates help a pharmacovigilance team spot a **signal** — a possible link worth investigating — but a chart of reports alone cannot prove that one drug is more dangerous than another.",
+      "media": {
+        "kind": "animation",
+        "ref": "rates"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "Drug X has 90 reports from 30,000 prescriptions. Drug Y has 40 reports from 5,000. Which one should be looked at first?",
+        "options": [
+          "Y: 8 reports per 1000, against 3 for X",
+          "X: it has more than twice as many reports",
+          "X: 9 reports per 1000, against 8 for Y",
+          "Neither: the two rates are the same"
+        ],
+        "answer": 0,
+        "why": "X is used six times as often, so it collects more reports. Per 1000 prescriptions, Y has 8 and X has 3. That makes Y a signal to look into, not proof that it is more harmful.",
+        "snippet": "x = 90 / 30000 * 1000\ny = 40 / 5000 * 1000\nprint(x, y)",
+        "run": "x = 90 / 30000 * 1000\ny = 40 / 5000 * 1000\nprint(x, y)"
+      }
+    },
+    {
+      "id": "c4",
+      "title": "Grouped bars: two years side by side",
+      "md": "To compare two groups in each category, put their bars side by side. Each pair shares one position on the x axis, shifted half a bar left and right.\n\n```python\nimport matplotlib.pyplot as plt\nimport numpy as np\n\n# Suspected ADR reports per quarter at one hospital (illustrative data)\nquarters = [\"Q1\", \"Q2\", \"Q3\", \"Q4\"]\ny2023 = [28, 31, 35, 30]\ny2024 = [36, 40, 44, 41]\n\nx = np.arange(len(quarters))   # 0, 1, 2, 3: one position per quarter\nwidth = 0.4\n\nplt.bar(x - width / 2, y2023, width=width, label=\"2023\")\nplt.bar(x + width / 2, y2024, width=width, label=\"2024\")\nplt.xticks(x, quarters)\nplt.title(\"Suspected ADR reports per quarter\")\nplt.ylabel(\"Number of reports\")\nplt.legend()\nplt.show()\n\nprint(\"2023:\", sum(y2023))\nprint(\"2024:\", sum(y2024))\nprint(\"Change:\", round((sum(y2024) - sum(y2023)) / sum(y2023) * 100, 1), \"%\")\n```\n```\n2023: 124\n2024: 161\nChange: 29.8 %\n```\n![Pairs of bars for each quarter, 2023 and 2024 side by side; every 2024 bar is taller](media/bp101t/5-5/charts/s4.png)\n\n- `np.arange(len(quarters))` gives the positions 0, 1, 2, 3, as a NumPy array (3.4), so `x - width / 2` shifts every position at once.\n- `width=0.4` makes each bar 0.4 wide; two of them fill 0.8 of the space, leaving a gap between quarters.\n- `plt.xticks(x, quarters)` puts the quarter names under the pairs.\n\nReports rose by about 30% in 2024, in every quarter.\n\n> **More reports can be good news.** If the hospital trained its staff to report ADRs at the start of 2024, a rise in reports most likely means **better reporting**, not more harm. Before reading a change in reports as a change in safety, ask what changed in how people report.",
+      "check": {
+        "type": "mcq",
+        "q": "Both sets of bars are drawn at x, with no shift. What do you see?",
+        "options": [
+          "Four bars, side by side in pairs",
+          "Two tall bars, 15 and 13 high",
+          "An error, because x is used twice",
+          "The second set is drawn over the first"
+        ],
+        "answer": 3,
+        "why": "Both sets stand in the same places, so the second one hides the first. It looks stacked, but the first bar is still 9 high, and only its top shows. The bar of 5 is hidden completely. Shift each set half a bar, x - width / 2 and x + width / 2, to see all four.",
+        "snippet": "import matplotlib.pyplot as plt\n\nx = [0, 1]\nplt.bar(x, [9, 5], width=0.4)\nplt.bar(x, [6, 8], width=0.4)\nplt.show()",
+        "run": "import matplotlib.pyplot as plt\n\nx = [0, 1]\nplt.bar(x, [9, 5], width=0.4)\nplt.bar(x, [6, 8], width=0.4)\nplt.show()"
+      }
+    },
+    {
+      "id": "c5",
+      "title": "Stacked bars: parts of a whole",
+      "md": "Not all reactions are equal. A stacked bar splits each bar into parts — here **serious** and **non-serious** reports — so the reader sees both the total and the mix.\n\n```python\nimport matplotlib.pyplot as plt\n\ndrugs = [\"Antibiotic A\", \"Antibiotic B\", \"Antibiotic C\"]\nserious = [6, 9, 4]\nnon_serious = [114, 36, 76]\n\nplt.bar(drugs, non_serious, label=\"Non-serious\")\nplt.bar(drugs, serious, bottom=non_serious, label=\"Serious\", color=\"red\")\nplt.title(\"Suspected ADR reports by seriousness\")\nplt.ylabel(\"Number of reports\")\nplt.legend()\nplt.show()\n\nfor i in range(len(drugs)):\n    total = serious[i] + non_serious[i]\n    print(drugs[i] + \":\", round(serious[i] / total * 100, 1), \"% serious\")\n```\n```\nAntibiotic A: 5.0 % serious\nAntibiotic B: 20.0 % serious\nAntibiotic C: 5.0 % serious\n```\n![Stacked bars for three antibiotics: a large non-serious part with a small red serious part on top; Antibiotic B's red part is the largest share](media/bp101t/5-5/charts/s5.png)\n\nThe second `plt.bar()` has `bottom=non_serious`: each serious bar starts where the non-serious bar ends, so the two stack up to the total. A different `color=` makes the serious part stand out.\n\nAntibiotic B has fewer reports than A, but one in five of them is serious, four times A's share. With its higher rate (step 3), B is the drug the centre would look at first.\n\n> **Serious ADR.** An ADR is **serious** if it results in death, is life-threatening, needs hospital admission or a longer stay, causes lasting disability, or causes a birth defect. Serious reports are sent on quickly and reviewed first. *Serious* is about the outcome; *severe* only describes intensity: a severe headache is not usually serious.",
+      "check": {
+        "type": "mcq",
+        "q": "Which drug has the largest share of serious reports?",
+        "options": [
+          "Drug A: it has the tallest bar",
+          "Drug B: 20 of its 50 reports",
+          "Drug C: 20 of its 80 reports",
+          "B and C: their red parts are equal"
+        ],
+        "answer": 1,
+        "why": "A share compares the red part with the whole bar. B has 20 of 50, which is 40%. C also has 20, but out of 80, which is 25%. A has 10 of 100, which is 10%.",
+        "image": {
+          "src": "media/bp101t/5-5/charts/check-stacked.png",
+          "alt": "Stacked bars of non-serious reports with serious ones in red on top. Drug A: 90 and 10. Drug B: 30 and 20. Drug C: 60 and 20"
+        }
+      }
+    },
+    {
+      "id": "w1",
+      "title": "Watch it run",
+      "media": {
+        "kind": "walkthrough",
+        "ref": "walkthrough"
+      },
+      "check": {
+        "type": "parsons",
+        "mode": "code",
+        "prompt": "Draw sorted bars, with the count written on each one. Put the lines in the order that works.",
+        "lines": [
+          {
+            "text": "data = {\"Rash\": 46, \"Nausea\": 38}",
+            "indent": 0
+          },
+          {
+            "text": "order = sorted(data, key=data.get)",
+            "indent": 0
+          },
+          {
+            "text": "values = [data[r] for r in order]",
+            "indent": 0
+          },
+          {
+            "text": "bars = plt.barh(order, values)",
+            "indent": 0
+          },
+          {
+            "text": "plt.bar_label(bars)",
+            "indent": 0
+          },
+          {
+            "text": "plt.show()",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1",
+      "title": "When Python gets stuck",
+      "md": "Both errors come from the numbers behind the bars.\n\n**Names and values of different lengths**\n\nFour names but three values: Matplotlib can't pair them. *arg 0* is the first argument, the names (4 items); *arg 1* is the values (3). Give every category exactly one value.\n\n```python\nimport matplotlib.pyplot as plt\n\ndrugs = [\"A\", \"B\", \"C\", \"D\"]\nreports = [120, 45, 80]\nplt.bar(drugs, reports)\nplt.show()\n```\n\n```text\nValueError: shape mismatch: objects cannot be broadcast to a single shape.  Mismatch is between arg 0 with shape (4,) and arg 1 with shape (3,).\n```\n\n**Dividing by zero prescriptions**\n\nThe loop prints 2.0 and 5.0, then stops: the third drug has 0 prescriptions recorded, and nothing can be divided by 0. A drug with reports but no prescriptions points to missing data: check the records. In the loop, skip it with `if prescriptions[i] == 0: continue`.\n\n```python\nreports = [120, 45, 3]\nprescriptions = [60000, 9000, 0]\nfor i in range(3):\n    print(reports[i] / prescriptions[i] * 1000)\n```\n\n```text\nZeroDivisionError: division by zero\n```",
+      "check": {
+        "type": "mcq",
+        "q": "What happens when you run this?",
+        "options": [
+          "Two bars, 46 and 38 high",
+          "Three bars, the last one without a name",
+          "Three bars, the last one also called Nausea",
+          "A ValueError: 2 names but 3 values"
+        ],
+        "answer": 3,
+        "why": "Every bar needs one name and one value. Python does not guess which name is missing and does not drop the extra value. It stops with a shape mismatch.",
+        "snippet": "import matplotlib.pyplot as plt\n\nnames = [\"Rash\", \"Nausea\"]\ncounts = [46, 38, 12]\nplt.bar(names, counts)\nplt.show()"
+      }
+    },
+    {
+      "id": "p1",
+      "title": "Reports by age",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Draw a **bar chart** of the reports by age group, with axis labels. The last lines count the bars and name the biggest group. The output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\n\n# Suspected ADR reports in one year, by age group (illustrative data)\nages = [\"0-17\", \"18-40\", \"41-60\", \"61+\"]\ncounts = [14, 38, 47, 52]\n\n# Draw a bar chart of counts by age group, with axis labels\n\n# Count the bars on the chart, and name the biggest group\nprint(\"Bars:\", len(plt.gca().patches))\nprint(\"Most reports:\", ages[counts.index(max(counts))])\n",
+        "expectedOutput": "Bars: 4\nMost reports: 61+",
+        "hints": [
+          "plt.bar(ages, counts)",
+          "plt.xlabel(\"Age group\") and plt.ylabel(\"Number of reports\"), before the lines that read the chart back."
+        ],
+        "mustContain": [
+          "plt.bar("
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Count or rate?",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Work out each ward's **reports per 1000 patients**, print it rounded to 1 decimal, and draw a **bar chart** of the rates. The output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\n\n# Suspected ADR reports and patients treated in one year, by ward (illustrative data)\nwards = [\"Medicine\", \"Surgery\", \"Paediatrics\"]\nreports = [42, 18, 9]\npatients = [3500, 3000, 600]\n\n# Work out each ward's reports per 1000 patients, print it, and draw a bar chart of the rates\n",
+        "expectedOutput": "Medicine: 12.0\nSurgery: 6.0\nPaediatrics: 15.0",
+        "hints": [
+          "for i in range(len(wards)): rate = reports[i] / patients[i] * 1000",
+          "print(wards[i] + \":\", round(rate, 1)), add each rate to a list, then plt.bar(wards, rates)."
+        ],
+        "mustContain": [
+          "plt.bar(",
+          "/"
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Two hospitals, side by side",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Draw **grouped bars**: Hospital 1 shifted half a bar left, Hospital 2 half a bar right, labelled `Hospital 1` and `Hospital 2`, with the reaction names under each pair and a **legend**. The last lines read the chart back. The output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\nimport numpy as np\n\n# Suspected ADR reports in one year at two hospitals, by reaction (illustrative data)\nreactions = [\"Rash\", \"Nausea\", \"Diarrhoea\", \"Dizziness\"]\nhosp1 = [46, 38, 21, 9]\nhosp2 = [30, 41, 15, 12]\n\nx = np.arange(len(reactions))\nwidth = 0.4\n\n# Draw grouped bars: Hospital 1 to the left of each position, Hospital 2 to the right,\n# with labels \"Hospital 1\" and \"Hospital 2\", the reaction names under the pairs, and a legend\n\n# Read the chart back\nprint(\"Bars:\", len(plt.gca().patches))\nprint(\"Legend:\", plt.gca().get_legend_handles_labels()[1])\n",
+        "expectedOutput": "Bars: 8\nLegend: ['Hospital 1', 'Hospital 2']",
+        "hints": [
+          "plt.bar(x - width / 2, hosp1, width=width, label=\"Hospital 1\"), and the same with + for hosp2.",
+          "plt.xticks(x, reactions), then plt.legend(), before the lines that read the chart back."
+        ],
+        "mustContain": [
+          "width=",
+          "plt.xticks("
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "p4",
+      "title": "How many are serious?",
+      "practice": true,
+      "check": {
+        "type": "write",
+        "prompt": "Draw **stacked bars**: non-serious at the bottom, serious on top of them. Then print each drug's percentage of serious reports, rounded to 1 decimal. The output must be exactly:",
+        "starterCode": "import matplotlib.pyplot as plt\n\ndrugs = [\"Antibiotic D\", \"Antibiotic E\"]\nserious = [3, 8]\nnon_serious = [27, 56]\n\n# Draw stacked bars: non-serious at the bottom, serious on top of it.\n# Then print each drug's percentage of serious reports, rounded to 1 decimal\n",
+        "expectedOutput": "Antibiotic D: 10.0 % serious\nAntibiotic E: 12.5 % serious",
+        "hints": [
+          "plt.bar(drugs, non_serious), then plt.bar(drugs, serious, bottom=non_serious).",
+          "In a loop: total = serious[i] + non_serious[i]; print(drugs[i] + \":\", round(serious[i] / total * 100, 1), \"% serious\")"
+        ],
+        "mustContain": [
+          "bottom="
+        ],
+        "plot": true
+      }
+    },
+    {
+      "id": "r1",
+      "title": "Exam Corner",
+      "media": {
+        "kind": "exam",
+        "ref": "exam"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Summary",
+      "media": {
+        "kind": "summary",
+        "ref": "summary"
+      },
+      "check": {
+        "type": "mcq",
+        "q": "Which of these makes an ADR **serious**?",
+        "options": [
+          "A very itchy rash",
+          "It needed hospital admission",
+          "It was reported by a doctor",
+          "It happened twice"
+        ],
+        "answer": 1,
+        "why": "Serious means death, a threat to life, hospital admission or a longer stay, lasting disability, or a birth defect. Intensity alone is severity, not seriousness."
+      }
+    }
   ]
 }
