@@ -1,0 +1,170 @@
+[
+ {
+  "bite": "c3",
+  "episode": 1,
+  "title": "DataFrame: a table that stays together",
+  "idea": "Separate lists can fall apart: sort a single list and the values no longer belong together. A DataFrame is a table. Every row has a label, every column has a name, and a row always stays together.",
+  "check": "MCQ: \"What does this print?\"",
+  "covers": "explanation: why separate lists are risky, DataFrame from a dictionary, index, a single column is a Series (c1, c3, c4), a value by column and label (c2, c3); looks ahead to sorting; exam note.",
+  "setting": "The first-aid box of a college hostel: bandages, cotton and gloves. Narrator only.",
+  "words": 388,
+  "seconds": 210,
+  "beats": [
+   {
+    "id": "c3-01",
+    "speaker": "host",
+    "say": "This is the first-aid box of a hostel. It has bandages, cotton, and gloves. For every item, we write down the quantity, and the price.",
+    "screen": "Indigo sky, small planet. An open first-aid box; bandage, cotton, gloves with quantity and price tags.",
+    "part": "The first-aid box",
+    "start": 0.0,
+    "seconds": 14.0
+   },
+   {
+    "id": "c3-02",
+    "speaker": "host",
+    "say": "So far, we would make three lists. The first price belongs to the first name. The position holds everything together.",
+    "screen": "Three strips: names, quantity, price; lines join the positions.",
+    "part": "Three lists",
+    "start": 14.0,
+    "seconds": 11.0
+   },
+   {
+    "id": "c3-03",
+    "speaker": "host",
+    "say": "But now, somebody sorts the price list. Look at the bandages. Their price is wrong now. And Python shows no error message.",
+    "screen": "Only the price strip sorts to 8, 20, 30; the lines turn red.",
+    "part": "Three lists",
+    "start": 25.0,
+    "seconds": 12.0
+   },
+   {
+    "id": "c3-04",
+    "speaker": "host",
+    "say": "We need something that keeps every row together. We need a table. And this is our new word. DataFrame. It is a table in Python, with names for the columns, and labels for the rows.",
+    "screen": "New word: DataFrame.",
+    "part": "A table",
+    "start": 37.0,
+    "seconds": 18.5
+   },
+   {
+    "id": "c3-05",
+    "speaker": "host",
+    "say": "DataFrames come from a library with the name pandas. We import it, and give it a short name, p d. Almost everybody uses this short name.",
+    "screen": "import pandas as pd types in.",
+    "code": "import pandas as pd",
+    "highlight": 1,
+    "part": "Build it",
+    "start": 55.5,
+    "seconds": 14.0
+   },
+   {
+    "id": "c3-06",
+    "speaker": "host",
+    "say": "Then we write p d, dot, DataFrame, and give it a dictionary. Every key becomes the name of a column. And its list becomes the values in that column.",
+    "screen": "The dictionary types in; two columns drop down.",
+    "code": "import pandas as pd\n\nbox = pd.DataFrame({\n    \"qty\": [12, 5, 40],\n    \"price\": [20, 30, 8]})",
+    "highlight": 4,
+    "part": "Build it",
+    "start": 69.5,
+    "seconds": 15.5
+   },
+   {
+    "id": "c3-07",
+    "speaker": "host",
+    "say": "Now the rows need their labels. We write them here, after the word index. Every label sits in front of its row.",
+    "screen": "index= types in; three labels slide in front of the rows.",
+    "code": "import pandas as pd\n\nbox = pd.DataFrame({\n    \"qty\": [12, 5, 40],\n    \"price\": [20, 30, 8]},\n    index=[\"Bandage\", \"Cotton\",\n           \"Gloves\"])",
+    "highlight": 6,
+    "part": "Build it",
+    "start": 85.0,
+    "seconds": 12.0
+   },
+   {
+    "id": "c3-08",
+    "speaker": "host",
+    "say": "We print it, and here is our table. It has columns with names, and rows with labels. The same picture, on the screen.",
+    "screen": "Run: the printed table.",
+    "code": "import pandas as pd\n\nbox = pd.DataFrame({\n    \"qty\": [12, 5, 40],\n    \"price\": [20, 30, 8]},\n    index=[\"Bandage\", \"Cotton\",\n           \"Gloves\"])\nprint(box)",
+    "highlight": 8,
+    "output": "         qty  price\nBandage   12     20\nCotton     5     30\nGloves    40      8",
+    "part": "Run it",
+    "start": 97.0,
+    "seconds": 12.5
+   },
+   {
+    "id": "c3-09",
+    "speaker": "host",
+    "say": "Read it like a register. A row is a single item, with everything about it. A column is a single question, for all the items.",
+    "screen": "The row Cotton lights up, then the column price.",
+    "part": "Read it",
+    "start": 109.5,
+    "seconds": 13.5
+   },
+   {
+    "id": "c3-10",
+    "speaker": "host",
+    "say": "We can take a column out of the table. We write its name in square brackets. We get all the prices, and the labels come with them. A single column like this is called a Series.",
+    "screen": "The price column slides out with its labels; tag: Series.",
+    "code": "import pandas as pd\n\nbox = pd.DataFrame({\n    \"qty\": [12, 5, 40],\n    \"price\": [20, 30, 8]},\n    index=[\"Bandage\", \"Cotton\",\n           \"Gloves\"])\nprint(box[\"price\"])",
+    "highlight": 8,
+    "output": "Bandage    20\nCotton     30\nGloves      8\nName: price, dtype: int64",
+    "part": "One column",
+    "start": 123.0,
+    "seconds": 19.0
+   },
+   {
+    "id": "c3-11",
+    "speaker": "host",
+    "say": "And now we add a second pair of brackets, with the word Cotton. Make a guess. What will we see?",
+    "screen": "box[\"price\"][\"Cotton\"] types in; question mark. A held pause.",
+    "code": "import pandas as pd\n\nbox = pd.DataFrame({\n    \"qty\": [12, 5, 40],\n    \"price\": [20, 30, 8]},\n    index=[\"Bandage\", \"Cotton\",\n           \"Gloves\"])\nprint(box[\"price\"][\"Cotton\"])",
+    "highlight": 8,
+    "part": "One value",
+    "start": 142.0,
+    "seconds": 11.0
+   },
+   {
+    "id": "c3-12",
+    "speaker": "host",
+    "say": "We see thirty. First, Python takes the column. Then it looks for the label. No counting of positions.",
+    "screen": "Column lights, then row; the cell 30 glows.",
+    "code": "import pandas as pd\n\nbox = pd.DataFrame({\n    \"qty\": [12, 5, 40],\n    \"price\": [20, 30, 8]},\n    index=[\"Bandage\", \"Cotton\",\n           \"Gloves\"])\nprint(box[\"price\"][\"Cotton\"])",
+    "highlight": 8,
+    "output": "30",
+    "part": "One value",
+    "start": 153.0,
+    "seconds": 10.0
+   },
+   {
+    "id": "c3-13",
+    "speaker": "host",
+    "say": "Do you remember the trouble with the lists? Let us sort the table by price. The gloves go up, and they take their quantity with them. Every row stays together.",
+    "screen": "sort_values: whole rows move; no value gets lost.",
+    "code": "import pandas as pd\n\nbox = pd.DataFrame({\n    \"qty\": [12, 5, 40],\n    \"price\": [20, 30, 8]},\n    index=[\"Bandage\", \"Cotton\",\n           \"Gloves\"])\nprint(box.sort_values(\"price\"))",
+    "highlight": 8,
+    "output": "         qty  price\nGloves    40      8\nBandage   12     20\nCotton     5     30",
+    "part": "Sort it again",
+    "start": 163.0,
+    "seconds": 16.0
+   },
+   {
+    "id": "c3-14",
+    "speaker": "host",
+    "say": "For the exam, remember this. A DataFrame is a table. A Series is a single column of it. And the index holds the labels of the rows.",
+    "screen": "EXAM NOTE sticky: DataFrame, Series, index.",
+    "part": "Exam note",
+    "start": 179.0,
+    "seconds": 14.5
+   },
+   {
+    "id": "c3-15",
+    "speaker": "host",
+    "say": "Your turn. You will see a small table, and a line with two pairs of brackets. First find the column. Then find the row. What will the screen show?",
+    "screen": "A table with question marks; two brackets. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 193.5,
+    "seconds": 16.9
+   }
+  ]
+ }
+]

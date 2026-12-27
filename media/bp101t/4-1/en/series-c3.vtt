@@ -1,0 +1,235 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:03.700
+<v Narrator>This is the first-aid box of a hostel.
+
+2
+00:00:03.750 --> 00:00:06.393
+<v Narrator>It has bandages, cotton, and gloves.
+
+3
+00:00:06.443 --> 00:00:10.232
+<v Narrator>For every item, we write down
+the quantity, and the price.
+
+4
+00:00:11.581 --> 00:00:14.565
+<v Narrator>So far, we would make three lists.
+
+5
+00:00:14.615 --> 00:00:17.385
+<v Narrator>The first price belongs to the first name.
+
+6
+00:00:17.436 --> 00:00:19.849
+<v Narrator>The position holds everything together.
+
+7
+00:00:21.199 --> 00:00:24.248
+<v Narrator>But now, somebody sorts the price list.
+
+8
+00:00:24.298 --> 00:00:25.916
+<v Narrator>Look at the bandages.
+
+9
+00:00:25.966 --> 00:00:27.904
+<v Narrator>Their price is wrong now.
+
+10
+00:00:27.954 --> 00:00:30.818
+<v Narrator>And Python shows no error message.
+
+11
+00:00:32.468 --> 00:00:35.771
+<v Narrator>We need something that
+keeps every row together.
+
+12
+00:00:35.821 --> 00:00:37.076
+<v Narrator>We need a table.
+
+13
+00:00:37.126 --> 00:00:39.192
+<v Narrator>And this is our new word.
+
+14
+00:00:39.242 --> 00:00:40.363
+<v Narrator>DataFrame.
+
+15
+00:00:40.413 --> 00:00:46.372
+<v Narrator>It is a table in Python, with names for
+the columns, and labels for the rows.
+
+16
+00:00:48.022 --> 00:00:51.611
+<v Narrator>DataFrames come from a
+library with the name pandas.
+
+17
+00:00:51.661 --> 00:00:55.290
+<v Narrator>We import it, and give
+it a short name, p d.
+
+18
+00:00:55.340 --> 00:00:58.292
+<v Narrator>Almost everybody uses this short name.
+
+19
+00:00:59.642 --> 00:01:04.908
+<v Narrator>Then we write p d, dot, DataFrame,
+and give it a dictionary.
+
+20
+00:01:04.958 --> 00:01:07.532
+<v Narrator>Every key becomes the name of a column.
+
+21
+00:01:07.582 --> 00:01:10.593
+<v Narrator>And its list becomes the
+values in that column.
+
+22
+00:01:12.043 --> 00:01:14.453
+<v Narrator>Now the rows need their labels.
+
+23
+00:01:14.503 --> 00:01:17.560
+<v Narrator>We write them here, after the word index.
+
+24
+00:01:17.610 --> 00:01:20.333
+<v Narrator>Every label sits in front of its row.
+
+25
+00:01:21.783 --> 00:01:24.645
+<v Narrator>We print it, and here is our table.
+
+26
+00:01:24.695 --> 00:01:28.239
+<v Narrator>It has columns with names,
+and rows with labels.
+
+27
+00:01:28.289 --> 00:01:30.644
+<v Narrator>The same picture, on the screen.
+
+28
+00:01:32.294 --> 00:01:34.034
+<v Narrator>Read it like a register.
+
+29
+00:01:34.084 --> 00:01:38.092
+<v Narrator>A row is a single item,
+with everything about it.
+
+30
+00:01:38.142 --> 00:01:41.988
+<v Narrator>A column is a single
+question, for all the items.
+
+31
+00:01:43.438 --> 00:01:45.633
+<v Narrator>We can take a column out of the table.
+
+32
+00:01:45.684 --> 00:01:48.279
+<v Narrator>We write its name in square brackets.
+
+33
+00:01:48.329 --> 00:01:52.104
+<v Narrator>We get all the prices, and
+the labels come with them.
+
+34
+00:01:52.154 --> 00:01:55.291
+<v Narrator>A single column like
+this is called a Series.
+
+35
+00:01:56.841 --> 00:02:01.050
+<v Narrator>And now we add a second pair of
+brackets, with the word Cotton.
+
+36
+00:02:01.100 --> 00:02:02.312
+<v Narrator>Make a guess.
+
+37
+00:02:02.362 --> 00:02:03.693
+<v Narrator>What will we see?
+
+38
+00:02:06.043 --> 00:02:07.726
+<v Narrator>We see thirty.
+
+39
+00:02:07.776 --> 00:02:10.003
+<v Narrator>First, Python takes the column.
+
+40
+00:02:10.053 --> 00:02:11.956
+<v Narrator>Then it looks for the label.
+
+41
+00:02:12.006 --> 00:02:13.917
+<v Narrator>No counting of positions.
+
+42
+00:02:15.468 --> 00:02:17.941
+<v Narrator>Do you remember the
+trouble with the lists?
+
+43
+00:02:17.991 --> 00:02:20.283
+<v Narrator>Let us sort the table by price.
+
+44
+00:02:20.333 --> 00:02:24.053
+<v Narrator>The gloves go up, and they
+take their quantity with them.
+
+45
+00:02:24.103 --> 00:02:26.088
+<v Narrator>Every row stays together.
+
+46
+00:02:27.838 --> 00:02:30.210
+<v Narrator>For the exam, remember this.
+
+47
+00:02:30.260 --> 00:02:32.124
+<v Narrator>A DataFrame is a table.
+
+48
+00:02:32.174 --> 00:02:34.853
+<v Narrator>A Series is a single column of it.
+
+49
+00:02:34.903 --> 00:02:38.113
+<v Narrator>And the index holds
+the labels of the rows.
+
+50
+00:02:39.863 --> 00:02:40.816
+<v Narrator>Your turn.
+
+51
+00:02:40.867 --> 00:02:45.035
+<v Narrator>You will see a small table, and a
+line with two pairs of brackets.
+
+52
+00:02:45.085 --> 00:02:46.520
+<v Narrator>First find the column.
+
+53
+00:02:46.570 --> 00:02:47.909
+<v Narrator>Then find the row.
+
+54
+00:02:47.959 --> 00:02:49.549
+<v Narrator>What will the screen show?
+
