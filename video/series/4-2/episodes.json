@@ -1,0 +1,182 @@
+[
+ {
+  "bite": "c1",
+  "episode": 1,
+  "title": "read_csv: the whole file in a single line",
+  "idea": "pandas reads a whole CSV file with a single line: the header becomes the column names, every line becomes a row, and columns with only numbers become numbers. A single strange value keeps the whole column as text.",
+  "check": "MCQ: \"What does this print?\"",
+  "covers": "explanation: pd.read_csv, header, the default index 0 1 2, types per column, .sum() (c1); a column that stays text; looks back to 3.5 and ahead to 4.4; exam note.",
+  "setting": "The sales file of the second shop, from the film of chapter 3.5. Narrator only.",
+  "words": 382,
+  "seconds": 208,
+  "beats": [
+   {
+    "id": "c1-01",
+    "speaker": "host",
+    "say": "Do you remember this file? It comes from the second shop. Every line has an item, and how many of them were sold.",
+    "screen": "Indigo sky, small planet. The paper sales.csv from chapter 3.5.",
+    "part": "An old friend",
+    "start": 0.0,
+    "seconds": 12.5
+   },
+   {
+    "id": "c1-02",
+    "speaker": "host",
+    "say": "Last time, we opened the file, wrote a loop, and turned text into numbers. That was a lot of work, just for a total.",
+    "screen": "The nine-line program of chapter 3.5, small, next to the file.",
+    "part": "An old friend",
+    "start": 12.5,
+    "seconds": 13.0
+   },
+   {
+    "id": "c1-03",
+    "speaker": "host",
+    "say": "With pandas, all of this is a single line. We write p d, dot, read csv, and the name of the file. The result is a DataFrame. Many people call it d f.",
+    "screen": "The old program folds up; df = pd.read_csv(\"sales.csv\") types in.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"sales.csv\")",
+    "highlight": 3,
+    "part": "A single line",
+    "start": 25.5,
+    "seconds": 17.5
+   },
+   {
+    "id": "c1-04",
+    "speaker": "host",
+    "say": "Let us look inside this line. First, pandas takes the header. These words become the names of the columns.",
+    "screen": "The header line flies out of the paper and becomes the head of a table.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"sales.csv\")",
+    "highlight": 3,
+    "part": "What it does",
+    "start": 43.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c1-05",
+    "speaker": "host",
+    "say": "Then it goes on, line by line. It cuts at every comma, and puts the values into a row.",
+    "screen": "Lines fly over, cut at the comma, into rows.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"sales.csv\")",
+    "highlight": 3,
+    "part": "What it does",
+    "start": 53.5,
+    "seconds": 10.5
+   },
+   {
+    "id": "c1-06",
+    "speaker": "host",
+    "say": "And then comes the clever part. It looks at every column. Are there only numbers in it? Then the column becomes a column of numbers. The names stay text.",
+    "screen": "A lens moves over each column; tags: text, number.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"sales.csv\")",
+    "highlight": 3,
+    "part": "What it does",
+    "start": 64.0,
+    "seconds": 15.5
+   },
+   {
+    "id": "c1-07",
+    "speaker": "host",
+    "say": "We print the table. Our values are all there. But look at the left side. Who wrote these numbers?",
+    "screen": "Run: the table; the index 0 1 2 lights up.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"sales.csv\")\nprint(df)",
+    "highlight": 4,
+    "output": "   item  qty\n0  Soap   40\n1   Gel   25\n2  Mask   60",
+    "part": "Run it",
+    "start": 79.5,
+    "seconds": 10.5
+   },
+   {
+    "id": "c1-08",
+    "speaker": "host",
+    "say": "Pandas did. Our file has no labels for the rows. So pandas counts them, and it starts at zero.",
+    "screen": "The three labels count up.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"sales.csv\")\nprint(df)",
+    "highlight": 4,
+    "part": "Run it",
+    "start": 90.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c1-09",
+    "speaker": "host",
+    "say": "Now the total. We take the column, quantity, and call sum. No loop, and no int. Make a guess. What will we see?",
+    "screen": "print(df[\"qty\"].sum()) types in; question mark. A held pause.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"sales.csv\")\nprint(df[\"qty\"].sum())",
+    "highlight": 4,
+    "part": "The total",
+    "start": 100.5,
+    "seconds": 12.5
+   },
+   {
+    "id": "c1-10",
+    "speaker": "host",
+    "say": "It is the same answer as last time, from a program with far less to write.",
+    "screen": "Run: 125.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"sales.csv\")\nprint(df[\"qty\"].sum())",
+    "highlight": 4,
+    "output": "125",
+    "part": "The total",
+    "start": 113.0,
+    "seconds": 9.0
+   },
+   {
+    "id": "c1-11",
+    "speaker": "host",
+    "say": "Now, stay careful. This is the file from Monday. Nobody counted the gel, so somebody typed a question mark.",
+    "screen": "A second paper, monday.csv; the line Gel,? lights up.",
+    "part": "A strange value",
+    "start": 122.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c1-12",
+    "speaker": "host",
+    "say": "We run the same program with this file. What do you think? An error message? Or a number?",
+    "screen": "The file name changes to monday.csv; question mark. A held pause.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"monday.csv\")\nprint(df[\"qty\"].sum())",
+    "highlight": 3,
+    "part": "A strange value",
+    "start": 132.5,
+    "seconds": 10.0
+   },
+   {
+    "id": "c1-13",
+    "speaker": "host",
+    "say": "Neither. Because of a single question mark, the whole column stays text. And with text, sum just puts the pieces together, side by side.",
+    "screen": "Output 40?60; the column's tag flips from number to text.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"monday.csv\")\nprint(df[\"qty\"].sum())",
+    "highlight": 4,
+    "output": "40?60",
+    "part": "A strange value",
+    "start": 142.5,
+    "seconds": 13.0
+   },
+   {
+    "id": "c1-14",
+    "speaker": "host",
+    "say": "No error, just nonsense. So make this your habit. After reading a file, print the table and look at it, before you count anything. How we clean such values, you will learn in a later chapter.",
+    "screen": "A habit card: read, look, then count.",
+    "part": "A strange value",
+    "start": 155.5,
+    "seconds": 19.0
+   },
+   {
+    "id": "c1-15",
+    "speaker": "host",
+    "say": "For the exam, remember this. Read csv turns a file into a DataFrame. The first line gives the names of the columns. And a column with only numbers becomes numbers.",
+    "screen": "EXAM NOTE sticky: pd.read_csv, first line, only numbers.",
+    "part": "Exam note",
+    "start": 174.5,
+    "seconds": 16.0
+   },
+   {
+    "id": "c1-16",
+    "speaker": "host",
+    "say": "Your turn. You will see a small file, and a program that reads it. Are there only numbers in the column? Then add them on paper. What will the screen show?",
+    "screen": "A paper with question marks, an arrow, a table. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 190.5,
+    "seconds": 17.9
+   }
+  ]
+ }
+]

@@ -1,0 +1,239 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:02.272
+<v Narrator>Do you remember this file?
+
+2
+00:00:02.322 --> 00:00:04.179
+<v Narrator>It comes from the second shop.
+
+3
+00:00:04.229 --> 00:00:08.267
+<v Narrator>Every line has an item, and
+how many of them were sold.
+
+4
+00:00:09.617 --> 00:00:15.000
+<v Narrator>Last time, we opened the file, wrote
+a loop, and turned text into numbers.
+
+5
+00:00:15.050 --> 00:00:18.268
+<v Narrator>That was a lot of work, just for a total.
+
+6
+00:00:19.718 --> 00:00:23.155
+<v Narrator>With pandas, all of this is a single line.
+
+7
+00:00:23.206 --> 00:00:27.892
+<v Narrator>We write p d, dot, read csv,
+and the name of the file.
+
+8
+00:00:27.942 --> 00:00:29.838
+<v Narrator>The result is a DataFrame.
+
+9
+00:00:29.888 --> 00:00:32.710
+<v Narrator>Many people call it d f.
+
+10
+00:00:34.160 --> 00:00:36.119
+<v Narrator>Let us look inside this line.
+
+11
+00:00:36.169 --> 00:00:38.801
+<v Narrator>First, pandas takes the header.
+
+12
+00:00:38.852 --> 00:00:41.766
+<v Narrator>These words become the
+names of the columns.
+
+13
+00:00:43.115 --> 00:00:45.293
+<v Narrator>Then it goes on, line by line.
+
+14
+00:00:45.344 --> 00:00:49.545
+<v Narrator>It cuts at every comma, and
+puts the values into a row.
+
+15
+00:00:50.895 --> 00:00:52.954
+<v Narrator>And then comes the clever part.
+
+16
+00:00:53.004 --> 00:00:54.780
+<v Narrator>It looks at every column.
+
+17
+00:00:54.830 --> 00:00:56.710
+<v Narrator>Are there only numbers in it?
+
+18
+00:00:56.760 --> 00:00:59.476
+<v Narrator>Then the column becomes
+a column of numbers.
+
+19
+00:00:59.526 --> 00:01:01.368
+<v Narrator>The names stay text.
+
+20
+00:01:02.918 --> 00:01:04.323
+<v Narrator>We print the table.
+
+21
+00:01:04.373 --> 00:01:06.432
+<v Narrator>Our values are all there.
+
+22
+00:01:06.482 --> 00:01:08.156
+<v Narrator>But look at the left side.
+
+23
+00:01:08.206 --> 00:01:10.129
+<v Narrator>Who wrote these numbers?
+
+24
+00:01:11.678 --> 00:01:13.046
+<v Narrator>Pandas did.
+
+25
+00:01:13.097 --> 00:01:15.790
+<v Narrator>Our file has no labels for the rows.
+
+26
+00:01:15.840 --> 00:01:19.365
+<v Narrator>So pandas counts them,
+and it starts at zero.
+
+27
+00:01:20.815 --> 00:01:21.974
+<v Narrator>Now the total.
+
+28
+00:01:22.024 --> 00:01:25.410
+<v Narrator>We take the column,
+quantity, and call sum.
+
+29
+00:01:25.460 --> 00:01:27.486
+<v Narrator>No loop, and no int.
+
+30
+00:01:27.536 --> 00:01:28.720
+<v Narrator>Make a guess.
+
+31
+00:01:28.771 --> 00:01:30.106
+<v Narrator>What will we see?
+
+32
+00:01:32.456 --> 00:01:37.551
+<v Narrator>It is the same answer as last time,
+from a program with far less to write.
+
+33
+00:01:39.001 --> 00:01:40.748
+<v Narrator>Now, stay careful.
+
+34
+00:01:40.798 --> 00:01:42.821
+<v Narrator>This is the file from Monday.
+
+35
+00:01:42.872 --> 00:01:47.113
+<v Narrator>Nobody counted the gel, so
+somebody typed a question mark.
+
+36
+00:01:48.563 --> 00:01:51.161
+<v Narrator>We run the same program with this file.
+
+37
+00:01:51.211 --> 00:01:52.444
+<v Narrator>What do you think?
+
+38
+00:01:52.494 --> 00:01:54.197
+<v Narrator>An error message?
+
+39
+00:01:54.247 --> 00:01:55.451
+<v Narrator>Or a number?
+
+40
+00:01:57.801 --> 00:01:58.597
+<v Narrator>Neither.
+
+41
+00:01:58.647 --> 00:02:03.251
+<v Narrator>Because of a single question
+mark, the whole column stays text.
+
+42
+00:02:03.301 --> 00:02:08.053
+<v Narrator>And with text, sum just puts the
+pieces together, side by side.
+
+43
+00:02:09.703 --> 00:02:12.038
+<v Narrator>No error, just nonsense.
+
+44
+00:02:12.088 --> 00:02:14.061
+<v Narrator>So make this your habit.
+
+45
+00:02:14.112 --> 00:02:19.804
+<v Narrator>After reading a file, print the table and
+look at it, before you count anything.
+
+46
+00:02:19.854 --> 00:02:24.207
+<v Narrator>How we clean such values, you
+will learn in a later chapter.
+
+47
+00:02:25.857 --> 00:02:28.295
+<v Narrator>For the exam, remember this.
+
+48
+00:02:28.345 --> 00:02:32.004
+<v Narrator>Read csv turns a file into a DataFrame.
+
+49
+00:02:32.054 --> 00:02:34.751
+<v Narrator>The first line gives the
+names of the columns.
+
+50
+00:02:34.802 --> 00:02:38.300
+<v Narrator>And a column with only
+numbers becomes numbers.
+
+51
+00:02:40.050 --> 00:02:41.001
+<v Narrator>Your turn.
+
+52
+00:02:41.051 --> 00:02:44.447
+<v Narrator>You will see a small file,
+and a program that reads it.
+
+53
+00:02:44.497 --> 00:02:46.627
+<v Narrator>Are there only numbers in the column?
+
+54
+00:02:46.677 --> 00:02:48.492
+<v Narrator>Then add them on paper.
+
+55
+00:02:48.542 --> 00:02:50.164
+<v Narrator>What will the screen show?
+

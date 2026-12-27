@@ -756,6 +756,13 @@
         "kind": "animation",
         "ref": "readcsv"
       },
+      "film": {
+        "mp4": "media/bp101t/4-2/en/series-c1.mp4",
+        "poster": "media/bp101t/4-2/en/series-c1.jpg",
+        "captions": "media/bp101t/4-2/en/series-c1.vtt",
+        "seconds": 173,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "What does this print?",
