@@ -1,0 +1,231 @@
+[
+ {
+  "bite": "c4",
+  "episode": 1,
+  "title": "if-elif-else: one of many paths",
+  "idea": "Python checks the conditions from top to bottom, runs the first block whose condition is True, and skips the rest. So the order of the conditions matters.",
+  "check": "MCQ: \"The conditions are in the wrong order. What does this print?\"",
+  "covers": "explanation: condition and if (c1), colon and indentation (c2), else (c3), elif and order (c4); animation branch; glossary Condition, if statement, else, elif, Block, Indentation; exam note.",
+  "setting": "The same small planet; the vaccine fridge at Campus Pharmacy with a thermometer; the reading travels as a ball past the questions; a code panel and its output panel. Narrator only.",
+  "words": 405,
+  "seconds": 224,
+  "beats": [
+   {
+    "id": "c4-01",
+    "speaker": "host",
+    "say": "The vaccines at Campus Pharmacy live in a fridge. If the fridge gets too warm, they can spoil. If they freeze, many of them spoil too.",
+    "screen": "Indigo sky, small planet. A glass fridge with vaccine vials; the display turns red and warm, then blue and icy.",
+    "part": "The problem",
+    "start": 0.0,
+    "seconds": 14.0
+   },
+   {
+    "id": "c4-02",
+    "speaker": "host",
+    "say": "The temperature must stay between two and eight degrees. Raj checks it every morning. Can a program check it for him?",
+    "screen": "A thermometer beside the fridge with a green band from 2 to 8. The Raj, Campus Pharmacy pill.",
+    "part": "The problem",
+    "start": 14.0,
+    "seconds": 11.5
+   },
+   {
+    "id": "c4-03",
+    "speaker": "host",
+    "say": "Yes. A program can ask a question, and then choose what to do. The answer must be True or False. Such a question is called a condition.",
+    "screen": "New word: CONDITION. A question card with two exits, True and False.",
+    "part": "if",
+    "start": 25.5,
+    "seconds": 14.5
+   },
+   {
+    "id": "c4-04",
+    "speaker": "host",
+    "say": "Here is the first question. If the temperature is above eight, print, too warm.",
+    "screen": "Code types in: temp = 11, if temp > 8:, print(\"Too warm\").",
+    "code": "temp = 11\nif temp > 8:\n    print(\"Too warm\")",
+    "highlight": 2,
+    "part": "if",
+    "start": 40.0,
+    "seconds": 8.0
+   },
+   {
+    "id": "c4-05",
+    "speaker": "host",
+    "say": "Look at two small things. There is a colon at the end of the if line. And the next line starts with four spaces.",
+    "screen": "The colon is ringed; the four spaces light up as four small squares.",
+    "code": "temp = 11\nif temp > 8:\n    print(\"Too warm\")",
+    "highlight": 2,
+    "part": "if",
+    "start": 48.0,
+    "seconds": 13.0
+   },
+   {
+    "id": "c4-06",
+    "speaker": "host",
+    "say": "Those spaces are called indentation. They tell Python that this line belongs to the if.",
+    "screen": "A bracket joins the indented line to the if line; the word 'indentation' beside it.",
+    "code": "temp = 11\nif temp > 8:\n    print(\"Too warm\")",
+    "highlight": 3,
+    "part": "if",
+    "start": 61.0,
+    "seconds": 8.5
+   },
+   {
+    "id": "c4-07",
+    "speaker": "host",
+    "say": "Run it. The reading is eleven, so the condition is True. Python goes in, and prints, too warm.",
+    "screen": "The ball with 11 rolls to the question, turns off at True; output Too warm.",
+    "code": "temp = 11\nif temp > 8:\n    print(\"Too warm\")",
+    "highlight": 3,
+    "output": "Too warm",
+    "part": "if",
+    "start": 69.5,
+    "seconds": 10.0
+   },
+   {
+    "id": "c4-08",
+    "speaker": "host",
+    "say": "The next morning, the reading is five. Make a guess. What will the screen show?",
+    "screen": "temp = 5. The output panel waits. A held pause.",
+    "code": "temp = 5\nif temp > 8:\n    print(\"Too warm\")",
+    "highlight": 1,
+    "part": "if",
+    "start": 79.5,
+    "seconds": 8.5
+   },
+   {
+    "id": "c4-09",
+    "speaker": "host",
+    "say": "Nothing at all! The condition is False, so Python skips the line.",
+    "screen": "The ball with 5 rolls past the question and off the end; the output stays empty.",
+    "code": "temp = 5\nif temp > 8:\n    print(\"Too warm\")",
+    "highlight": 2,
+    "part": "if",
+    "start": 88.0,
+    "seconds": 7.0
+   },
+   {
+    "id": "c4-10",
+    "speaker": "host",
+    "say": "But Raj wants an answer every day. So add else. It means, in every other case.",
+    "screen": "Two lines join the code: else:, print(\"Safe\"). A second card appears below the first. Output Safe.",
+    "code": "temp = 5\nif temp > 8:\n    print(\"Too warm\")\nelse:\n    print(\"Safe\")",
+    "highlight": 4,
+    "output": "Safe",
+    "part": "else",
+    "start": 95.0,
+    "seconds": 9.0
+   },
+   {
+    "id": "c4-11",
+    "speaker": "host",
+    "say": "Then, on a cold morning, the fridge is at minus three. The vaccines are freezing. And the program says, safe!",
+    "screen": "Frost covers the fridge; temp = -3; output Safe with a red cross.",
+    "code": "temp = -3\nif temp > 8:\n    print(\"Too warm\")\nelse:\n    print(\"Safe\")",
+    "highlight": 5,
+    "output": "Safe",
+    "part": "else",
+    "start": 104.0,
+    "seconds": 11.0
+   },
+   {
+    "id": "c4-12",
+    "speaker": "host",
+    "say": "The program needs another question. Between if and else, write elif. It is short for else if.",
+    "screen": "New word: ELIF. A third card slides in between the two.",
+    "code": "temp = -3\nif temp > 8:\n    print(\"Too warm\")\nelif temp < 2:\n    print(\"Too cold\")\nelse:\n    print(\"Safe\")",
+    "highlight": 4,
+    "part": "elif",
+    "start": 115.0,
+    "seconds": 9.5
+   },
+   {
+    "id": "c4-13",
+    "speaker": "host",
+    "say": "Python starts at the top. Is it above eight? False. Is it below two? True! So it prints, too cold.",
+    "screen": "The ball rolls past the first card, turns off at the second; output Too cold.",
+    "code": "temp = -3\nif temp > 8:\n    print(\"Too warm\")\nelif temp < 2:\n    print(\"Too cold\")\nelse:\n    print(\"Safe\")",
+    "highlight": 5,
+    "output": "Too cold",
+    "part": "elif",
+    "start": 124.5,
+    "seconds": 11.0
+   },
+   {
+    "id": "c4-14",
+    "speaker": "host",
+    "say": "And there it stops. Python does not even look at the lines below. The first True wins.",
+    "screen": "The cards below go dim; 'The first True wins' on a banner.",
+    "code": "temp = -3\nif temp > 8:\n    print(\"Too warm\")\nelif temp < 2:\n    print(\"Too cold\")\nelse:\n    print(\"Safe\")",
+    "highlight": 5,
+    "part": "elif",
+    "start": 135.5,
+    "seconds": 9.5
+   },
+   {
+    "id": "c4-15",
+    "speaker": "host",
+    "say": "Now be careful with the order. Here is a smaller program, with one more rule. Above twenty-five degrees, do not use the vaccine. Raj adds it below the first question.",
+    "screen": "Code: elif temp > 25:, print(\"Do not use\") under if temp > 8.",
+    "code": "temp = 5\nif temp > 8:\n    print(\"Too warm\")\nelif temp > 25:\n    print(\"Do not use\")\nelse:\n    print(\"Safe\")",
+    "highlight": 4,
+    "part": "The order matters",
+    "start": 145.0,
+    "seconds": 16.5
+   },
+   {
+    "id": "c4-16",
+    "speaker": "host",
+    "say": "At night the power fails, and the reading is thirty. Read the code from the top. What will it print?",
+    "screen": "temp = 30; the fridge goes dark and red. The ball waits at the top. A held pause.",
+    "code": "temp = 30\nif temp > 8:\n    print(\"Too warm\")\nelif temp > 25:\n    print(\"Do not use\")\nelse:\n    print(\"Safe\")",
+    "highlight": 1,
+    "part": "The order matters",
+    "start": 161.5,
+    "seconds": 11.0
+   },
+   {
+    "id": "c4-17",
+    "speaker": "host",
+    "say": "It prints only, too warm. The first question was already True. So Python never reached the rule that matters.",
+    "screen": "The ball turns off at the first card; the second card stays dim; output Too warm with a red cross.",
+    "code": "temp = 30\nif temp > 8:\n    print(\"Too warm\")\nelif temp > 25:\n    print(\"Do not use\")\nelse:\n    print(\"Safe\")",
+    "highlight": 3,
+    "output": "Too warm",
+    "part": "The order matters",
+    "start": 172.5,
+    "seconds": 10.5
+   },
+   {
+    "id": "c4-18",
+    "speaker": "host",
+    "say": "So ask the strictest question first. Change the order, and run it again. Now the program is right.",
+    "screen": "The two cards swap places; output Do not use with a tick.",
+    "code": "temp = 30\nif temp > 25:\n    print(\"Do not use\")\nelif temp > 8:\n    print(\"Too warm\")\nelse:\n    print(\"Safe\")",
+    "highlight": 3,
+    "output": "Do not use",
+    "part": "The order matters",
+    "start": 183.0,
+    "seconds": 10.0
+   },
+   {
+    "id": "c4-19",
+    "speaker": "host",
+    "say": "For the exam, remember this. Python checks from top to bottom. It runs the first True block, and skips the rest. Else runs only when nothing above it was True.",
+    "screen": "EXAM NOTE sticky: top to bottom; first True runs, the rest are skipped; else: nothing above was True.",
+    "part": "Exam note",
+    "start": 193.0,
+    "seconds": 16.0
+   },
+   {
+    "id": "c4-20",
+    "speaker": "host",
+    "say": "Your turn. You will see some conditions in the wrong order. Start at the top, and find the first True. What will the program print?",
+    "screen": "Three question cards with blank conditions, a waiting ball, an empty output. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 209.0,
+    "seconds": 14.9
+   }
+  ]
+ }
+]

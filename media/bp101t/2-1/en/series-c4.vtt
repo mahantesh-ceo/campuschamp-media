@@ -1,0 +1,276 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:04.289
+<v Narrator>The vaccines at Campus
+Pharmacy live in a fridge.
+
+2
+00:00:04.339 --> 00:00:07.265
+<v Narrator>If the fridge gets too
+warm, they can spoil.
+
+3
+00:00:07.315 --> 00:00:10.190
+<v Narrator>If they freeze, many of them spoil too.
+
+4
+00:00:11.140 --> 00:00:14.588
+<v Narrator>The temperature must stay
+between two and eight degrees.
+
+5
+00:00:14.638 --> 00:00:16.629
+<v Narrator>Raj checks it every morning.
+
+6
+00:00:16.679 --> 00:00:18.691
+<v Narrator>Can a program check it for him?
+
+7
+00:00:19.641 --> 00:00:20.477
+<v Narrator>Yes.
+
+8
+00:00:20.527 --> 00:00:24.483
+<v Narrator>A program can ask a question,
+and then choose what to do.
+
+9
+00:00:24.533 --> 00:00:27.067
+<v Narrator>The answer must be True or False.
+
+10
+00:00:27.117 --> 00:00:29.790
+<v Narrator>Such a question is called a condition.
+
+11
+00:00:31.140 --> 00:00:32.771
+<v Narrator>Here is the first question.
+
+12
+00:00:32.822 --> 00:00:36.323
+<v Narrator>If the temperature is above
+eight, print, too warm.
+
+13
+00:00:37.673 --> 00:00:39.492
+<v Narrator>Look at two small things.
+
+14
+00:00:39.542 --> 00:00:42.821
+<v Narrator>There is a colon at
+the end of the if line.
+
+15
+00:00:42.871 --> 00:00:45.753
+<v Narrator>And the next line starts with four spaces.
+
+16
+00:00:47.204 --> 00:00:49.811
+<v Narrator>Those spaces are called indentation.
+
+17
+00:00:49.861 --> 00:00:53.457
+<v Narrator>They tell Python that this
+line belongs to the if.
+
+18
+00:00:54.807 --> 00:00:55.717
+<v Narrator>Run it.
+
+19
+00:00:55.767 --> 00:00:59.163
+<v Narrator>The reading is eleven,
+so the condition is True.
+
+20
+00:00:59.213 --> 00:01:02.256
+<v Narrator>Python goes in, and prints, too warm.
+
+21
+00:01:03.506 --> 00:01:06.265
+<v Narrator>The next morning, the reading is five.
+
+22
+00:01:06.315 --> 00:01:07.522
+<v Narrator>Make a guess.
+
+23
+00:01:07.572 --> 00:01:09.380
+<v Narrator>What will the screen show?
+
+24
+00:01:11.530 --> 00:01:12.803
+<v Narrator>Nothing at all!
+
+25
+00:01:12.853 --> 00:01:16.679
+<v Narrator>The condition is False,
+so Python skips the line.
+
+26
+00:01:18.029 --> 00:01:20.930
+<v Narrator>But Raj wants an answer every day.
+
+27
+00:01:20.980 --> 00:01:22.530
+<v Narrator>So add else.
+
+28
+00:01:22.580 --> 00:01:25.232
+<v Narrator>It means, in every other case.
+
+29
+00:01:26.782 --> 00:01:30.646
+<v Narrator>Then, on a cold morning, the
+fridge is at minus three.
+
+30
+00:01:30.696 --> 00:01:32.588
+<v Narrator>The vaccines are freezing.
+
+31
+00:01:32.638 --> 00:01:35.104
+<v Narrator>And the program says, safe!
+
+32
+00:01:36.654 --> 00:01:38.991
+<v Narrator>The program needs another question.
+
+33
+00:01:39.041 --> 00:01:42.640
+<v Narrator>Between if and else, write elif.
+
+34
+00:01:42.690 --> 00:01:44.768
+<v Narrator>It is short for else if.
+
+35
+00:01:46.118 --> 00:01:48.029
+<v Narrator>Python starts at the top.
+
+36
+00:01:48.079 --> 00:01:49.636
+<v Narrator>Is it above eight?
+
+37
+00:01:49.686 --> 00:01:50.670
+<v Narrator>False.
+
+38
+00:01:50.721 --> 00:01:52.054
+<v Narrator>Is it below two?
+
+39
+00:01:52.104 --> 00:01:52.853
+<v Narrator>True!
+
+40
+00:01:52.904 --> 00:01:55.255
+<v Narrator>So it prints, too cold.
+
+41
+00:01:56.605 --> 00:01:58.211
+<v Narrator>And there it stops.
+
+42
+00:01:58.261 --> 00:02:00.975
+<v Narrator>Python does not even
+look at the lines below.
+
+43
+00:02:01.025 --> 00:02:02.720
+<v Narrator>The first True wins.
+
+44
+00:02:04.071 --> 00:02:06.140
+<v Narrator>Now be careful with the order.
+
+45
+00:02:06.190 --> 00:02:09.252
+<v Narrator>Here is a smaller program,
+with one more rule.
+
+46
+00:02:09.302 --> 00:02:12.846
+<v Narrator>Above twenty-five degrees,
+do not use the vaccine.
+
+47
+00:02:12.896 --> 00:02:15.793
+<v Narrator>Raj adds it below the first question.
+
+48
+00:02:17.143 --> 00:02:21.079
+<v Narrator>At night the power fails,
+and the reading is thirty.
+
+49
+00:02:21.129 --> 00:02:22.936
+<v Narrator>Read the code from the top.
+
+50
+00:02:22.987 --> 00:02:24.388
+<v Narrator>What will it print?
+
+51
+00:02:26.738 --> 00:02:28.729
+<v Narrator>It prints only, too warm.
+
+52
+00:02:28.779 --> 00:02:31.056
+<v Narrator>The first question was already True.
+
+53
+00:02:31.106 --> 00:02:34.322
+<v Narrator>So Python never reached
+the rule that matters.
+
+54
+00:02:35.772 --> 00:02:38.297
+<v Narrator>So ask the strictest question first.
+
+55
+00:02:38.347 --> 00:02:40.785
+<v Narrator>Change the order, and run it again.
+
+56
+00:02:40.835 --> 00:02:42.565
+<v Narrator>Now the program is right.
+
+57
+00:02:44.215 --> 00:02:46.303
+<v Narrator>For the exam, remember this.
+
+58
+00:02:46.353 --> 00:02:48.487
+<v Narrator>Python checks from top to bottom.
+
+59
+00:02:48.537 --> 00:02:51.995
+<v Narrator>It runs the first True
+block, and skips the rest.
+
+60
+00:02:52.045 --> 00:02:55.178
+<v Narrator>Else runs only when
+nothing above it was True.
+
+61
+00:02:56.928 --> 00:02:57.818
+<v Narrator>Your turn.
+
+62
+00:02:57.868 --> 00:03:00.804
+<v Narrator>You will see some conditions
+in the wrong order.
+
+63
+00:03:00.854 --> 00:03:03.816
+<v Narrator>Start at the top, and find the first True.
+
+64
+00:03:03.866 --> 00:03:05.717
+<v Narrator>What will the program print?
+
