@@ -1,0 +1,236 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.087
+<v Narrator>A hospital pharmacy has a red counter,
+a blue counter, and a green counter.
+
+2
+00:00:06.137 --> 00:00:08.655
+<v Narrator>Patients say, we wait too long.
+
+3
+00:00:08.705 --> 00:00:10.484
+<v Narrator>But at which counter?
+
+4
+00:00:11.833 --> 00:00:15.340
+<v Narrator>For a morning, somebody
+writes down every patient.
+
+5
+00:00:15.390 --> 00:00:18.738
+<v Narrator>The counter, and the
+waiting time in minutes.
+
+6
+00:00:18.788 --> 00:00:20.947
+<v Narrator>Every slip of paper is a row.
+
+7
+00:00:22.497 --> 00:00:24.955
+<v Narrator>Let us take the mean of the whole column.
+
+8
+00:00:25.005 --> 00:00:27.101
+<v Narrator>A little more than eight minutes.
+
+9
+00:00:27.151 --> 00:00:28.408
+<v Narrator>That sounds fine.
+
+10
+00:00:28.458 --> 00:00:31.210
+<v Narrator>But it does not tell us
+which counter is slow.
+
+11
+00:00:32.860 --> 00:00:34.914
+<v Narrator>How would you do it by hand?
+
+12
+00:00:34.964 --> 00:00:37.553
+<v Narrator>You would make a pile for every colour.
+
+13
+00:00:37.604 --> 00:00:40.567
+<v Narrator>Then you would work out
+the average of every pile.
+
+14
+00:00:40.617 --> 00:00:42.156
+<v Narrator>Pandas does the same.
+
+15
+00:00:43.706 --> 00:00:45.658
+<v Narrator>The command is group by.
+
+16
+00:00:45.708 --> 00:00:48.730
+<v Narrator>In the brackets, we
+write the column counter.
+
+17
+00:00:48.780 --> 00:00:52.144
+<v Narrator>Rows with the same counter
+come into the same group.
+
+18
+00:00:52.194 --> 00:00:54.064
+<v Narrator>This step is called split.
+
+19
+00:00:55.714 --> 00:00:58.689
+<v Narrator>Next, we choose the column to work on.
+
+20
+00:00:58.739 --> 00:00:59.849
+<v Narrator>It is wait.
+
+21
+00:00:59.899 --> 00:01:01.875
+<v Narrator>And we choose a calculation.
+
+22
+00:01:01.925 --> 00:01:03.371
+<v Narrator>It is the mean.
+
+23
+00:01:03.421 --> 00:01:05.808
+<v Narrator>Pandas now does it for every group.
+
+24
+00:01:05.858 --> 00:01:08.096
+<v Narrator>This step is called apply.
+
+25
+00:01:09.646 --> 00:01:11.139
+<v Narrator>Look at the blue group.
+
+26
+00:01:11.189 --> 00:01:13.241
+<v Narrator>Its values are on the screen.
+
+27
+00:01:13.291 --> 00:01:15.201
+<v Narrator>What is the mean of this group?
+
+28
+00:01:15.251 --> 00:01:16.461
+<v Narrator>Make a guess.
+
+29
+00:01:18.811 --> 00:01:21.030
+<v Narrator>Fourteen minutes at the blue counter.
+
+30
+00:01:21.081 --> 00:01:22.859
+<v Narrator>Six at the green counter.
+
+31
+00:01:22.909 --> 00:01:25.326
+<v Narrator>And only four at the red counter.
+
+32
+00:01:26.975 --> 00:01:30.511
+<v Narrator>The answers come together
+in a new, small table.
+
+33
+00:01:30.562 --> 00:01:35.766
+<v Narrator>The names of the groups are its
+labels, in the order of the alphabet.
+
+34
+00:01:35.816 --> 00:01:38.226
+<v Narrator>This last step is called combine.
+
+35
+00:01:39.876 --> 00:01:41.922
+<v Narrator>Now the pharmacy knows what to do.
+
+36
+00:01:41.973 --> 00:01:44.462
+<v Narrator>The blue counter needs another person.
+
+37
+00:01:44.512 --> 00:01:47.004
+<v Narrator>The single average was hiding this.
+
+38
+00:01:48.654 --> 00:01:51.480
+<v Narrator>You will often see all
+this in a single line.
+
+39
+00:01:51.530 --> 00:01:53.367
+<v Narrator>Read it from left to right.
+
+40
+00:01:53.417 --> 00:01:54.926
+<v Narrator>Split by counter.
+
+41
+00:01:54.977 --> 00:01:56.496
+<v Narrator>Take the column wait.
+
+42
+00:01:56.546 --> 00:01:58.024
+<v Narrator>Work out the mean.
+
+43
+00:01:59.673 --> 00:02:01.448
+<v Narrator>You can change the last part.
+
+44
+00:02:01.498 --> 00:02:05.452
+<v Narrator>With count, you see how many
+values are in each group.
+
+45
+00:02:05.502 --> 00:02:07.131
+<v Narrator>Always look at this too.
+
+46
+00:02:07.181 --> 00:02:10.718
+<v Narrator>A mean from very few
+patients can be pure luck.
+
+47
+00:02:12.368 --> 00:02:15.142
+<v Narrator>For the exam, remember these words.
+
+48
+00:02:15.192 --> 00:02:17.240
+<v Narrator>Split the rows into groups.
+
+49
+00:02:17.291 --> 00:02:19.945
+<v Narrator>Apply a calculation to every group.
+
+50
+00:02:19.995 --> 00:02:22.717
+<v Narrator>Combine the answers into a new table.
+
+51
+00:02:24.467 --> 00:02:25.436
+<v Narrator>Your turn.
+
+52
+00:02:25.486 --> 00:02:28.654
+<v Narrator>You will see a small
+table, and a group by.
+
+53
+00:02:28.704 --> 00:02:30.672
+<v Narrator>Make the groups on paper.
+
+54
+00:02:30.722 --> 00:02:34.365
+<v Narrator>Then take only the group whose
+name is in the last brackets.
+
+55
+00:02:34.415 --> 00:02:35.814
+<v Narrator>What is its answer?
+

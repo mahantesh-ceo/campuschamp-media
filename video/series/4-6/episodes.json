@@ -1,0 +1,156 @@
+[
+ {
+  "bite": "c1",
+  "episode": 1,
+  "title": "groupby(): split, apply, combine",
+  "idea": "A single average hides the differences between groups. groupby() splits the rows into groups that share a name, applies the same calculation to every group, and combines the answers into one small table.",
+  "check": "MCQ: \"What does this print?\"",
+  "covers": "explanation: why an overall mean is not enough, groupby(), split, pick a column, apply mean(), combine; count() for the size of a group (c1); exam note.",
+  "setting": "A hospital pharmacy with a red, a blue and a green counter: at which counter do patients wait too long? Narrator only.",
+  "words": 367,
+  "seconds": 199,
+  "beats": [
+   {
+    "id": "c1-01",
+    "speaker": "host",
+    "say": "A hospital pharmacy has a red counter, a blue counter, and a green counter. Patients say, we wait too long. But at which counter?",
+    "screen": "Indigo sky, small planet. Three coloured counters with small queues; question mark.",
+    "part": "Three counters",
+    "start": 0.0,
+    "seconds": 13.0
+   },
+   {
+    "id": "c1-02",
+    "speaker": "host",
+    "say": "For a morning, somebody writes down every patient. The counter, and the waiting time in minutes. Every slip of paper is a row.",
+    "screen": "Eight coloured slips appear: counter and minutes.",
+    "part": "Three counters",
+    "start": 13.0,
+    "seconds": 12.5
+   },
+   {
+    "id": "c1-03",
+    "speaker": "host",
+    "say": "Let us take the mean of the whole column. A little more than eight minutes. That sounds fine. But it does not tell us which counter is slow.",
+    "screen": "print(df[\"wait\"].mean()): 8.25; question mark over the counters.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"wait.csv\")\nprint(df[\"wait\"].mean())",
+    "highlight": 4,
+    "output": "8.25",
+    "part": "A single average",
+    "start": 25.5,
+    "seconds": 15.0
+   },
+   {
+    "id": "c1-04",
+    "speaker": "host",
+    "say": "How would you do it by hand? You would make a pile for every colour. Then you would work out the average of every pile. Pandas does the same.",
+    "screen": "The slips slide into a red, a blue and a green pile.",
+    "part": "By hand",
+    "start": 40.5,
+    "seconds": 15.5
+   },
+   {
+    "id": "c1-05",
+    "speaker": "host",
+    "say": "The command is group by. In the brackets, we write the column counter. Rows with the same counter come into the same group. This step is called split.",
+    "screen": "g = df.groupby(\"counter\"); three boxes: Blue, Green, Red. SPLIT.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"wait.csv\")\ng = df.groupby(\"counter\")",
+    "highlight": 4,
+    "part": "Split",
+    "start": 56.0,
+    "seconds": 15.0
+   },
+   {
+    "id": "c1-06",
+    "speaker": "host",
+    "say": "Next, we choose the column to work on. It is wait. And we choose a calculation. It is the mean. Pandas now does it for every group. This step is called apply.",
+    "screen": "g[\"wait\"].mean(); mean() stands under every box. APPLY.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"wait.csv\")\ng = df.groupby(\"counter\")\nprint(g[\"wait\"].mean())",
+    "highlight": 5,
+    "part": "Apply",
+    "start": 71.0,
+    "seconds": 17.0
+   },
+   {
+    "id": "c1-07",
+    "speaker": "host",
+    "say": "Look at the blue group. Its values are on the screen. What is the mean of this group? Make a guess.",
+    "screen": "The blue box glows, question mark below. A held pause.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"wait.csv\")\ng = df.groupby(\"counter\")\nprint(g[\"wait\"].mean())",
+    "highlight": 5,
+    "part": "Apply",
+    "start": 88.0,
+    "seconds": 11.5
+   },
+   {
+    "id": "c1-08",
+    "speaker": "host",
+    "say": "Fourteen minutes at the blue counter. Six at the green counter. And only four at the red counter.",
+    "screen": "14.0, 6.0, 4.0 drop out of the boxes; the output appears.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"wait.csv\")\ng = df.groupby(\"counter\")\nprint(g[\"wait\"].mean())",
+    "highlight": 5,
+    "output": "counter\nBlue     14.0\nGreen     6.0\nRed       4.0\nName: wait, dtype: float64",
+    "part": "Combine",
+    "start": 99.5,
+    "seconds": 10.0
+   },
+   {
+    "id": "c1-09",
+    "speaker": "host",
+    "say": "The answers come together in a new, small table. The names of the groups are its labels, in the order of the alphabet. This last step is called combine.",
+    "screen": "The three answers move together. COMBINE.",
+    "part": "Combine",
+    "start": 109.5,
+    "seconds": 15.5
+   },
+   {
+    "id": "c1-10",
+    "speaker": "host",
+    "say": "Now the pharmacy knows what to do. The blue counter needs another person. The single average was hiding this.",
+    "screen": "A second person joins the blue counter; 8.25 crossed out.",
+    "part": "The answer",
+    "start": 125.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c1-11",
+    "speaker": "host",
+    "say": "You will often see all this in a single line. Read it from left to right. Split by counter. Take the column wait. Work out the mean.",
+    "screen": "df.groupby(\"counter\")[\"wait\"].mean(); three parts light up.",
+    "part": "Read it",
+    "start": 135.5,
+    "seconds": 14.5
+   },
+   {
+    "id": "c1-12",
+    "speaker": "host",
+    "say": "You can change the last part. With count, you see how many values are in each group. Always look at this too. A mean from very few patients can be pure luck.",
+    "screen": "mean() turns into count(): 3, 2, 3.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"wait.csv\")\ng = df.groupby(\"counter\")\nprint(g[\"wait\"].count())",
+    "highlight": 5,
+    "output": "counter\nBlue     3\nGreen    2\nRed      3\nName: wait, dtype: int64",
+    "part": "How many?",
+    "start": 150.0,
+    "seconds": 17.0
+   },
+   {
+    "id": "c1-13",
+    "speaker": "host",
+    "say": "For the exam, remember these words. Split the rows into groups. Apply a calculation to every group. Combine the answers into a new table.",
+    "screen": "EXAM NOTE sticky: split, apply, combine.",
+    "part": "Exam note",
+    "start": 167.0,
+    "seconds": 13.0
+   },
+   {
+    "id": "c1-14",
+    "speaker": "host",
+    "say": "Your turn. You will see a small table, and a group by. Make the groups on paper. Then take only the group whose name is in the last brackets. What is its answer?",
+    "screen": "Slips with question marks fall into two boxes. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 180.0,
+    "seconds": 18.9
+   }
+  ]
+ }
+]
