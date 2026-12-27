@@ -729,6 +729,13 @@
         "kind": "animation",
         "ref": "pip"
       },
+      "film": {
+        "mp4": "media/bp101t/1-7/en/series-c5.mp4",
+        "poster": "media/bp101t/1-7/en/series-c5.jpg",
+        "captions": "media/bp101t/1-7/en/series-c5.vtt",
+        "seconds": 196,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "Where do you type pip install numpy?",

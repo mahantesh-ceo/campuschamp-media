@@ -1,0 +1,252 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:03.506
+<v Narrator>Raj has to pack thirty-five tablets.
+
+2
+00:00:03.556 --> 00:00:05.451
+<v Narrator>Each strip holds ten.
+
+3
+00:00:05.501 --> 00:00:07.538
+<v Narrator>How many strips does he need?
+
+4
+00:00:08.489 --> 00:00:10.983
+<v Narrator>Python says three point five.
+
+5
+00:00:11.033 --> 00:00:13.406
+<v Narrator>But nobody can pack half a strip.
+
+6
+00:00:13.456 --> 00:00:16.419
+<v Narrator>Raj needs a tool that rounds up.
+
+7
+00:00:17.570 --> 00:00:19.821
+<v Narrator>He could write that tool himself.
+
+8
+00:00:19.871 --> 00:00:24.211
+<v Narrator>But somebody has already written
+it, and tested it, and shared it.
+
+9
+00:00:25.361 --> 00:00:28.602
+<v Narrator>A file of ready-made
+code is called a module.
+
+10
+00:00:28.652 --> 00:00:33.133
+<v Narrator>A collection of modules for one
+kind of job is called a library.
+
+11
+00:00:34.483 --> 00:00:37.775
+<v Narrator>The math module has the tool Raj wants.
+
+12
+00:00:37.825 --> 00:00:41.962
+<v Narrator>To use it, write import math
+at the top of the program.
+
+13
+00:00:43.112 --> 00:00:47.008
+<v Narrator>Then write math, a dot,
+and the name of the tool.
+
+14
+00:00:47.058 --> 00:00:50.263
+<v Narrator>This one is called
+ceil, short for ceiling.
+
+15
+00:00:50.313 --> 00:00:51.422
+<v Narrator>It rounds up.
+
+16
+00:00:52.772 --> 00:00:53.591
+<v Narrator>Run it.
+
+17
+00:00:53.642 --> 00:00:55.703
+<v Narrator>Raj needs four strips.
+
+18
+00:00:57.053 --> 00:00:59.325
+<v Narrator>Raj did not install anything.
+
+19
+00:00:59.375 --> 00:01:03.735
+<v Narrator>The math module came with
+Python, and so did many others.
+
+20
+00:01:03.786 --> 00:01:07.023
+<v Narrator>Together, they are called
+the standard library.
+
+21
+00:01:08.473 --> 00:01:11.310
+<v Narrator>But some libraries are not on this shelf.
+
+22
+00:01:11.360 --> 00:01:15.900
+<v Narrator>For fast work on long lists of
+numbers, scientists use NumPy.
+
+23
+00:01:15.950 --> 00:01:18.218
+<v Narrator>So Raj tries to import it.
+
+24
+00:01:19.368 --> 00:01:21.055
+<v Narrator>Python cannot run it.
+
+25
+00:01:21.105 --> 00:01:24.835
+<v Narrator>The message says, no module named NumPy.
+
+26
+00:01:24.885 --> 00:01:26.137
+<v Narrator>Make a guess.
+
+27
+00:01:26.187 --> 00:01:27.494
+<v Narrator>What went wrong?
+
+28
+00:01:29.644 --> 00:01:31.204
+<v Narrator>The spelling is right.
+
+29
+00:01:31.254 --> 00:01:34.905
+<v Narrator>The library is just not
+on this computer yet.
+
+30
+00:01:36.154 --> 00:01:38.930
+<v Narrator>Think of a medicine that is not in stock.
+
+31
+00:01:38.980 --> 00:01:40.903
+<v Narrator>First you order it.
+
+32
+00:01:40.953 --> 00:01:42.541
+<v Narrator>Then you can use it.
+
+33
+00:01:43.692 --> 00:01:47.158
+<v Narrator>Python has a big store
+on the internet for this.
+
+34
+00:01:47.208 --> 00:01:51.852
+<v Narrator>It is called the Python Package
+Index, and its libraries are free.
+
+35
+00:01:53.103 --> 00:01:58.144
+<v Narrator>And the tool that brings a library from
+the store to your computer is called pip.
+
+36
+00:01:59.494 --> 00:02:02.268
+<v Narrator>You do not write pip in your program.
+
+37
+00:02:02.318 --> 00:02:06.420
+<v Narrator>You open the terminal, and
+type pip install numpy.
+
+38
+00:02:07.970 --> 00:02:11.403
+<v Narrator>Pip downloads the library,
+and puts it on your shelf.
+
+39
+00:02:11.453 --> 00:02:13.472
+<v Narrator>You do this only once.
+
+40
+00:02:14.921 --> 00:02:16.953
+<v Narrator>Now go back to the program.
+
+41
+00:02:17.003 --> 00:02:18.935
+<v Narrator>The same import works.
+
+42
+00:02:18.985 --> 00:02:22.671
+<v Narrator>Most people also give it a short name, np.
+
+43
+00:02:22.721 --> 00:02:25.894
+<v Narrator>That short name is called an alias.
+
+44
+00:02:27.444 --> 00:02:29.431
+<v Narrator>So keep these two apart.
+
+45
+00:02:29.481 --> 00:02:32.729
+<v Narrator>Pip install puts a
+library on your computer.
+
+46
+00:02:32.779 --> 00:02:34.383
+<v Narrator>You do it once.
+
+47
+00:02:34.433 --> 00:02:37.239
+<v Narrator>Import brings the library
+into your program.
+
+48
+00:02:37.289 --> 00:02:39.508
+<v Narrator>You do it in every program.
+
+49
+00:02:41.058 --> 00:02:44.865
+<v Narrator>In Champ Lab, NumPy is
+already installed for you.
+
+50
+00:02:44.915 --> 00:02:47.725
+<v Narrator>So there, you only write the import.
+
+51
+00:02:48.975 --> 00:02:51.573
+<v Narrator>For the exam, remember this.
+
+52
+00:02:51.623 --> 00:02:54.222
+<v Narrator>The standard library comes with Python.
+
+53
+00:02:54.272 --> 00:02:59.222
+<v Narrator>Other libraries come from the Python
+Package Index, and pip installs them.
+
+54
+00:02:59.272 --> 00:03:03.204
+<v Narrator>Pip is for the terminal, and
+import is for the program.
+
+55
+00:03:04.954 --> 00:03:05.928
+<v Narrator>Your turn.
+
+56
+00:03:05.978 --> 00:03:09.438
+<v Narrator>A friend wants to use
+pandas on a new computer.
+
+57
+00:03:09.488 --> 00:03:13.140
+<v Narrator>What must she do first,
+and where must she type it?
+
