@@ -1,0 +1,245 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:02.795
+<v Narrator>The college has a blood camp.
+
+2
+00:00:02.845 --> 00:00:05.208
+<v Narrator>Every bag has a blood group on it.
+
+3
+00:00:05.259 --> 00:00:09.298
+<v Narrator>The doctor asks, how many
+bags do we have of each group?
+
+4
+00:00:10.548 --> 00:00:12.798
+<v Narrator>On paper, you would do this.
+
+5
+00:00:12.848 --> 00:00:15.444
+<v Narrator>Write the group, and draw a line.
+
+6
+00:00:15.494 --> 00:00:19.432
+<v Narrator>The next time you see it,
+draw another line next to it.
+
+7
+00:00:20.781 --> 00:00:23.549
+<v Narrator>In Python, our paper is a dictionary.
+
+8
+00:00:23.599 --> 00:00:25.613
+<v Narrator>The key is the blood group.
+
+9
+00:00:25.663 --> 00:00:28.396
+<v Narrator>The value is how many we have seen.
+
+10
+00:00:29.746 --> 00:00:31.815
+<v Narrator>Here are the bags, in a list.
+
+11
+00:00:31.865 --> 00:00:33.784
+<v Narrator>And here is our dictionary.
+
+12
+00:00:33.835 --> 00:00:38.836
+<v Narrator>The curly braces are empty, because
+we have not counted anything yet.
+
+13
+00:00:40.086 --> 00:00:41.812
+<v Narrator>Now a for loop.
+
+14
+00:00:41.862 --> 00:00:44.914
+<v Narrator>It takes the bags, one after the other.
+
+15
+00:00:44.964 --> 00:00:48.526
+<v Narrator>In every round, g is the group on the bag.
+
+16
+00:00:49.776 --> 00:00:53.378
+<v Narrator>For every bag, we want
+the old count, plus one.
+
+17
+00:00:53.428 --> 00:00:55.041
+<v Narrator>But look at the first bag.
+
+18
+00:00:55.091 --> 00:00:56.817
+<v Narrator>There is no drawer for it.
+
+19
+00:00:56.867 --> 00:01:00.146
+<v Narrator>If we ask for its count,
+we get a key error.
+
+20
+00:01:01.596 --> 00:01:04.401
+<v Narrator>So we ask in a polite way, with get.
+
+21
+00:01:04.451 --> 00:01:07.454
+<v Narrator>Get says, give me the value of this key.
+
+22
+00:01:07.504 --> 00:01:10.724
+<v Narrator>And if there is no such key, give me zero.
+
+23
+00:01:12.174 --> 00:01:15.170
+<v Narrator>Then we add one, and put
+it back in the drawer.
+
+24
+00:01:16.420 --> 00:01:17.659
+<v Narrator>Let us run it.
+
+25
+00:01:17.709 --> 00:01:19.759
+<v Narrator>The first bag is group O.
+
+26
+00:01:19.809 --> 00:01:22.818
+<v Narrator>There is no drawer yet, so get gives zero.
+
+27
+00:01:22.869 --> 00:01:26.117
+<v Narrator>Add one, and a new drawer opens.
+
+28
+00:01:27.467 --> 00:01:29.399
+<v Narrator>The next bag is group B.
+
+29
+00:01:29.449 --> 00:01:30.825
+<v Narrator>It is also new.
+
+30
+00:01:30.875 --> 00:01:32.602
+<v Narrator>So it gets a drawer too.
+
+31
+00:01:33.852 --> 00:01:36.109
+<v Narrator>And now, group O again.
+
+32
+00:01:36.159 --> 00:01:37.393
+<v Narrator>Make a guess.
+
+33
+00:01:37.443 --> 00:01:39.360
+<v Narrator>What will get give us this time?
+
+34
+00:01:41.710 --> 00:01:43.323
+<v Narrator>The drawer is there now.
+
+35
+00:01:43.373 --> 00:01:45.748
+<v Narrator>So get gives the old count.
+
+36
+00:01:45.798 --> 00:01:48.345
+<v Narrator>We add one, and put it back.
+
+37
+00:01:48.395 --> 00:01:49.714
+<v Narrator>No new drawer.
+
+38
+00:01:51.064 --> 00:01:53.390
+<v Narrator>The last bags go the same way.
+
+39
+00:01:53.440 --> 00:01:55.256
+<v Narrator>Group A is new.
+
+40
+00:01:55.306 --> 00:01:57.719
+<v Narrator>And group O goes up again.
+
+41
+00:01:59.069 --> 00:02:02.817
+<v Narrator>The loop is over, and Python
+prints the dictionary.
+
+42
+00:02:02.868 --> 00:02:04.776
+<v Narrator>There is the answer for the doctor.
+
+43
+00:02:06.325 --> 00:02:10.463
+<v Narrator>In books, you will often see
+both steps in a single line.
+
+44
+00:02:10.513 --> 00:02:13.678
+<v Narrator>It looks harder, but
+it does the same thing.
+
+45
+00:02:13.729 --> 00:02:15.820
+<v Narrator>Old count, or zero.
+
+46
+00:02:15.870 --> 00:02:16.813
+<v Narrator>Plus one.
+
+47
+00:02:16.863 --> 00:02:17.969
+<v Narrator>Put it back.
+
+48
+00:02:19.419 --> 00:02:22.588
+<v Narrator>This small pattern can
+count almost anything.
+
+49
+00:02:22.638 --> 00:02:24.590
+<v Narrator>Which product sells the most?
+
+50
+00:02:24.640 --> 00:02:27.522
+<v Narrator>How many patients come from each village?
+
+51
+00:02:28.873 --> 00:02:31.333
+<v Narrator>For the exam, remember this.
+
+52
+00:02:31.383 --> 00:02:33.480
+<v Narrator>Start with an empty dictionary.
+
+53
+00:02:33.530 --> 00:02:36.524
+<v Narrator>Get gives the old count, or zero.
+
+54
+00:02:36.574 --> 00:02:39.477
+<v Narrator>Then add one, and put it back.
+
+55
+00:02:41.227 --> 00:02:42.220
+<v Narrator>Your turn.
+
+56
+00:02:42.270 --> 00:02:45.064
+<v Narrator>You will see a list, and this pattern.
+
+57
+00:02:45.114 --> 00:02:48.695
+<v Narrator>Draw the drawers on paper,
+and go round by round.
+
+58
+00:02:48.745 --> 00:02:50.624
+<v Narrator>What is the count at the end?
+

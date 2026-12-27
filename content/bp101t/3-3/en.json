@@ -823,6 +823,13 @@
       "id": "c5",
       "title": "Counting with a dictionary",
       "md": "A dictionary is the natural way to **count** things: the key is what you count, the value is how many. `get(drug, 0)` returns 0 the first time a drug appears:\n\n```python\nsold = [\"Paracetamol\", \"ORS\", \"Paracetamol\", \"Cetirizine\", \"Paracetamol\"]\ncounts = {}\nfor drug in sold:\n    counts[drug] = counts.get(drug, 0) + 1\nprint(counts)\n```\n\nThis prints:\n\n```\n{'Paracetamol': 3, 'ORS': 1, 'Cetirizine': 1}\n```\n\nThis small pattern answers questions like \"which drug sold most today?\" or \"how many patients came from each village?\".\n\n> **The counting pattern.** counts = {} before the loop, then counts[item] = counts.get(item, 0) + 1 inside it. Remember this one; you'll use it in Unit IV too.",
+      "film": {
+        "mp4": "media/bp101t/3-3/en/series-c5.mp4",
+        "poster": "media/bp101t/3-3/en/series-c5.jpg",
+        "captions": "media/bp101t/3-3/en/series-c5.vtt",
+        "seconds": 173,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "What does this print?",

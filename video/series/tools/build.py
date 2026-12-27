@@ -12,6 +12,7 @@ It
 Exit code 1 if any check fails (files are still written so you can inspect them).
 """
 import json, re, sys, os, importlib.util
+import contextlib, tempfile
 sys.dont_write_bytecode = True  # keep video/series/tools free of __pycache__
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -90,7 +91,11 @@ def verify_outputs(ep):
         revealed = [line for b in g['beats'] for line in b.get('out', [])]
         if not revealed:
             continue
-        actual = run((ECHO.format(g['typed']) if g['typed'] else '') + g['code']).rstrip('\n').split('\n')
+        # An episode with files={name: text} runs in an empty folder that holds those files.
+        with tempfile.TemporaryDirectory() as folder, contextlib.chdir(folder):
+            for name, text in ep.get('files', {}).items():
+                with open(name, 'w', encoding='utf-8') as fh: fh.write(text)
+            actual = run((ECHO.format(g['typed']) if g['typed'] else '') + g['code']).rstrip('\n').split('\n')
         if revealed != actual:
             problems.append(f"{ep['bite']}: output mismatch for code {g['code']!r}\n  shown:  {revealed}\n  python: {actual}")
 

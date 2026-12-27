@@ -1,0 +1,198 @@
+[
+ {
+  "bite": "c5",
+  "episode": 1,
+  "title": "Counting with a dictionary",
+  "idea": "To count things, keep a dictionary: the key is the thing, the value is how many. get gives the old count, or zero the first time.",
+  "check": "MCQ: \"What does this print?\"",
+  "covers": "explanation: an empty dictionary, a for loop, get with a default of 0, add 1 and put it back (c5); uses 2.3 and 3.2; exam note.",
+  "setting": "A blood camp at the college; every bag has a blood group on it. Narrator only.",
+  "words": 401,
+  "seconds": 220,
+  "beats": [
+   {
+    "id": "c5-01",
+    "speaker": "host",
+    "say": "The college has a blood camp. Every bag has a blood group on it. The doctor asks, how many bags do we have of each group?",
+    "screen": "Indigo sky, small planet. Five blood bags in a row: O, B, O, A, O; the doctor's question.",
+    "part": "The question",
+    "start": 0.0,
+    "seconds": 14.0
+   },
+   {
+    "id": "c5-02",
+    "speaker": "host",
+    "say": "On paper, you would do this. Write the group, and draw a line. The next time you see it, draw another line next to it.",
+    "screen": "A paper with O, B, A and tally marks that grow with every bag.",
+    "part": "The question",
+    "start": 14.0,
+    "seconds": 13.5
+   },
+   {
+    "id": "c5-03",
+    "speaker": "host",
+    "say": "In Python, our paper is a dictionary. The key is the blood group. The value is how many we have seen.",
+    "screen": "The paper turns into a cabinet: key = group, value = how many.",
+    "part": "The plan",
+    "start": 27.5,
+    "seconds": 11.5
+   },
+   {
+    "id": "c5-04",
+    "speaker": "host",
+    "say": "Here are the bags, in a list. And here is our dictionary. The curly braces are empty, because we have not counted anything yet.",
+    "screen": "camp = [...] and count = {} type in; an empty cabinet.",
+    "code": "camp = [\"O\", \"B\", \"O\",\n        \"A\", \"O\"]\ncount = {}",
+    "highlight": 3,
+    "part": "Write it",
+    "start": 39.0,
+    "seconds": 13.0
+   },
+   {
+    "id": "c5-05",
+    "speaker": "host",
+    "say": "Now a for loop. It takes the bags, one after the other. In every round, g is the group on the bag.",
+    "screen": "for g in camp: types in; the first bag gets the tag g.",
+    "code": "camp = [\"O\", \"B\", \"O\",\n        \"A\", \"O\"]\ncount = {}\nfor g in camp:\n    pass",
+    "highlight": 4,
+    "part": "Write it",
+    "start": 52.0,
+    "seconds": 12.0
+   },
+   {
+    "id": "c5-06",
+    "speaker": "host",
+    "say": "For every bag, we want the old count, plus one. But look at the first bag. There is no drawer for it. If we ask for its count, we get a key error.",
+    "screen": "count[g] knocks at an empty cabinet: KeyError.",
+    "part": "The first time",
+    "start": 64.0,
+    "seconds": 17.5
+   },
+   {
+    "id": "c5-07",
+    "speaker": "host",
+    "say": "So we ask in a polite way, with get. Get says, give me the value of this key. And if there is no such key, give me zero.",
+    "screen": "count.get(g, 0): the key g, and 0 if it is not there.",
+    "code": "camp = [\"O\", \"B\", \"O\",\n        \"A\", \"O\"]\ncount = {}\nfor g in camp:\n    old = count.get(g, 0)",
+    "highlight": 5,
+    "part": "The first time",
+    "start": 81.5,
+    "seconds": 15.0
+   },
+   {
+    "id": "c5-08",
+    "speaker": "host",
+    "say": "Then we add one, and put it back in the drawer.",
+    "screen": "count[g] = old + 1 types in, then print(count).",
+    "code": "camp = [\"O\", \"B\", \"O\",\n        \"A\", \"O\"]\ncount = {}\nfor g in camp:\n    old = count.get(g, 0)\n    count[g] = old + 1",
+    "highlight": 6,
+    "part": "The first time",
+    "start": 96.5,
+    "seconds": 6.5
+   },
+   {
+    "id": "c5-09",
+    "speaker": "host",
+    "say": "Let us run it. The first bag is group O. There is no drawer yet, so get gives zero. Add one, and a new drawer opens.",
+    "screen": "Round 1: 0 goes to old, 1 goes into the new drawer O.",
+    "code": "camp = [\"O\", \"B\", \"O\",\n        \"A\", \"O\"]\ncount = {}\nfor g in camp:\n    old = count.get(g, 0)\n    count[g] = old + 1\nprint(count)",
+    "highlight": 6,
+    "part": "Run it",
+    "start": 103.0,
+    "seconds": 14.0
+   },
+   {
+    "id": "c5-10",
+    "speaker": "host",
+    "say": "The next bag is group B. It is also new. So it gets a drawer too.",
+    "screen": "Round 2: a drawer B with 1.",
+    "code": "camp = [\"O\", \"B\", \"O\",\n        \"A\", \"O\"]\ncount = {}\nfor g in camp:\n    old = count.get(g, 0)\n    count[g] = old + 1\nprint(count)",
+    "highlight": 6,
+    "part": "Run it",
+    "start": 117.0,
+    "seconds": 9.0
+   },
+   {
+    "id": "c5-11",
+    "speaker": "host",
+    "say": "And now, group O again. Make a guess. What will get give us this time?",
+    "screen": "Round 3: g = O; the box old has a question mark. A held pause.",
+    "code": "camp = [\"O\", \"B\", \"O\",\n        \"A\", \"O\"]\ncount = {}\nfor g in camp:\n    old = count.get(g, 0)\n    count[g] = old + 1\nprint(count)",
+    "highlight": 5,
+    "part": "Run it",
+    "start": 126.0,
+    "seconds": 8.5
+   },
+   {
+    "id": "c5-12",
+    "speaker": "host",
+    "say": "The drawer is there now. So get gives the old count. We add one, and put it back. No new drawer.",
+    "screen": "1 goes to old, 2 goes back into the drawer O.",
+    "code": "camp = [\"O\", \"B\", \"O\",\n        \"A\", \"O\"]\ncount = {}\nfor g in camp:\n    old = count.get(g, 0)\n    count[g] = old + 1\nprint(count)",
+    "highlight": 6,
+    "part": "Run it",
+    "start": 134.5,
+    "seconds": 11.5
+   },
+   {
+    "id": "c5-13",
+    "speaker": "host",
+    "say": "The last bags go the same way. Group A is new. And group O goes up again.",
+    "screen": "Rounds 4 and 5: a drawer A with 1; O becomes 3.",
+    "code": "camp = [\"O\", \"B\", \"O\",\n        \"A\", \"O\"]\ncount = {}\nfor g in camp:\n    old = count.get(g, 0)\n    count[g] = old + 1\nprint(count)",
+    "highlight": 6,
+    "part": "Run it",
+    "start": 146.0,
+    "seconds": 9.5
+   },
+   {
+    "id": "c5-14",
+    "speaker": "host",
+    "say": "The loop is over, and Python prints the dictionary. There is the answer for the doctor.",
+    "screen": "Output {'O': 3, 'B': 1, 'A': 1}.",
+    "code": "camp = [\"O\", \"B\", \"O\",\n        \"A\", \"O\"]\ncount = {}\nfor g in camp:\n    old = count.get(g, 0)\n    count[g] = old + 1\nprint(count)",
+    "highlight": 7,
+    "output": "{'O': 3, 'B': 1, 'A': 1}",
+    "part": "The answer",
+    "start": 155.5,
+    "seconds": 9.0
+   },
+   {
+    "id": "c5-15",
+    "speaker": "host",
+    "say": "In books, you will often see both steps in a single line. It looks harder, but it does the same thing. Old count, or zero. Plus one. Put it back.",
+    "screen": "count[g] = count.get(g, 0) + 1, its three parts light up one after the other.",
+    "part": "In a single line",
+    "start": 164.5,
+    "seconds": 16.0
+   },
+   {
+    "id": "c5-16",
+    "speaker": "host",
+    "say": "This small pattern can count almost anything. Which product sells the most? How many patients come from each village?",
+    "screen": "Three cards: products, villages, blood groups, each with small counts.",
+    "part": "In a single line",
+    "start": 180.5,
+    "seconds": 10.5
+   },
+   {
+    "id": "c5-17",
+    "speaker": "host",
+    "say": "For the exam, remember this. Start with an empty dictionary. Get gives the old count, or zero. Then add one, and put it back.",
+    "screen": "EXAM NOTE sticky: empty dictionary, get, add 1, put it back.",
+    "part": "Exam note",
+    "start": 191.0,
+    "seconds": 13.0
+   },
+   {
+    "id": "c5-18",
+    "speaker": "host",
+    "say": "Your turn. You will see a list, and this pattern. Draw the drawers on paper, and go round by round. What is the count at the end?",
+    "screen": "Empty drawers with question marks. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 204.0,
+    "seconds": 15.9
+   }
+  ]
+ }
+]
