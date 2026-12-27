@@ -1,0 +1,198 @@
+[
+ {
+  "bite": "c3",
+  "episode": 1,
+  "title": "The while loop, and how it stops",
+  "idea": "A while loop asks its question before every round. Something inside the block must change the answer, or the loop never ends.",
+  "check": "MCQ: \"What happens if nothing in a while loop ever changes its condition?\"",
+  "covers": "explanation: while loop (c1), a loop with an end and an infinite loop (c3), how to stop it; animation loop; exam note.",
+  "setting": "Raj fills small bottles from a can of cough syrup, as long as there is enough for a full bottle. Narrator only.",
+  "words": 415,
+  "seconds": 227,
+  "beats": [
+   {
+    "id": "c3-01",
+    "speaker": "host",
+    "say": "Campus Pharmacy buys cough syrup in a big can. Raj fills it into small bottles. Each bottle holds a hundred millilitres.",
+    "screen": "Indigo sky, small planet. A big can with a tap; the first bottle fills.",
+    "part": "The problem",
+    "start": 0.0,
+    "seconds": 11.5
+   },
+   {
+    "id": "c3-02",
+    "speaker": "host",
+    "say": "How many bottles will he fill? He does not know. So he follows a simple rule. While there is enough syrup for a full bottle, he fills the next bottle.",
+    "screen": "Raj, Campus Pharmacy pill. The rule on a card.",
+    "part": "The problem",
+    "start": 11.5,
+    "seconds": 16.0
+   },
+   {
+    "id": "c3-03",
+    "speaker": "host",
+    "say": "Python has a loop for this kind of work. It is called a while loop.",
+    "screen": "New word: WHILE LOOP, repeats while the answer is True.",
+    "part": "Ask, then repeat",
+    "start": 27.5,
+    "seconds": 8.5
+   },
+   {
+    "id": "c3-04",
+    "speaker": "host",
+    "say": "It asks a question first. If the answer is True, it runs the block. Then it goes back, and asks the same question again. When the answer is False, it stops.",
+    "screen": "A flow: question, True, block, back to the question; False, stop.",
+    "part": "Ask, then repeat",
+    "start": 36.0,
+    "seconds": 16.5
+   },
+   {
+    "id": "c3-05",
+    "speaker": "host",
+    "say": "Let us write it. First, the syrup in the can. Then a counter for the bottles. It starts at zero.",
+    "screen": "syrup = 450 and bottles = 0 type in; the can shows 450 ml.",
+    "code": "syrup = 450\nbottles = 0",
+    "highlight": 1,
+    "part": "Write it",
+    "start": 52.5,
+    "seconds": 11.0
+   },
+   {
+    "id": "c3-06",
+    "speaker": "host",
+    "say": "Now the loop. While syrup is a hundred or more. Python will ask this question before every round.",
+    "screen": "while syrup >= 100: types in; a question card appears.",
+    "code": "syrup = 450\nbottles = 0\nwhile syrup >= 100:\n    syrup -= 100",
+    "highlight": 3,
+    "part": "Write it",
+    "start": 63.5,
+    "seconds": 10.0
+   },
+   {
+    "id": "c3-07",
+    "speaker": "host",
+    "say": "Inside the loop, we take a hundred millilitres out of the can. And we count the bottle. After the loop, we print the counter.",
+    "screen": "syrup -= 100, bottles += 1 and print(bottles) type in.",
+    "code": "syrup = 450\nbottles = 0\nwhile syrup >= 100:\n    syrup -= 100\n    bottles += 1\nprint(bottles)",
+    "highlight": 4,
+    "part": "Write it",
+    "start": 73.5,
+    "seconds": 13.0
+   },
+   {
+    "id": "c3-08",
+    "speaker": "host",
+    "say": "Run it. Is there enough syrup? Yes. So Python runs the block. The can goes down, and the counter goes up.",
+    "screen": "450 is enough: True. The can drops to 350; bottle 1 stands on the shelf.",
+    "code": "syrup = 450\nbottles = 0\nwhile syrup >= 100:\n    syrup -= 100\n    bottles += 1\nprint(bottles)",
+    "highlight": 3,
+    "part": "Round by round",
+    "start": 86.5,
+    "seconds": 11.5
+   },
+   {
+    "id": "c3-09",
+    "speaker": "host",
+    "say": "Then Python goes back, and asks again. Yes, there is still enough. It fills the next bottle, and the next, and the next.",
+    "screen": "350, 250, 150, 50; four bottles.",
+    "code": "syrup = 450\nbottles = 0\nwhile syrup >= 100:\n    syrup -= 100\n    bottles += 1\nprint(bottles)",
+    "highlight": 4,
+    "part": "Round by round",
+    "start": 98.0,
+    "seconds": 12.5
+   },
+   {
+    "id": "c3-10",
+    "speaker": "host",
+    "say": "Now look at the can. Only fifty millilitres are left. Make a guess. Will the loop run again?",
+    "screen": "The can shows 50 ml; the question card shows a question mark. A held pause.",
+    "code": "syrup = 450\nbottles = 0\nwhile syrup >= 100:\n    syrup -= 100\n    bottles += 1\nprint(bottles)",
+    "highlight": 3,
+    "part": "Round by round",
+    "start": 110.5,
+    "seconds": 10.0
+   },
+   {
+    "id": "c3-11",
+    "speaker": "host",
+    "say": "No. That is not enough for a full bottle. The answer is False now, so the loop stops. Python goes to the last line, and prints four.",
+    "screen": "False; the bar leaves the loop; output 4.",
+    "code": "syrup = 450\nbottles = 0\nwhile syrup >= 100:\n    syrup -= 100\n    bottles += 1\nprint(bottles)",
+    "highlight": 6,
+    "output": "4",
+    "part": "It stops",
+    "start": 120.5,
+    "seconds": 14.5
+   },
+   {
+    "id": "c3-12",
+    "speaker": "host",
+    "say": "Now see the most common mistake with a while loop. We forget this line. It is the line that takes syrup out of the can.",
+    "screen": "syrup -= 100 is ringed, then it fades out and leaves a gap.",
+    "code": "syrup = 450\nbottles = 0\nwhile syrup >= 100:\n    bottles += 1\nprint(bottles)",
+    "highlight": 3,
+    "part": "The loop that never stops",
+    "start": 135.0,
+    "seconds": 13.5
+   },
+   {
+    "id": "c3-13",
+    "speaker": "host",
+    "say": "Python runs the block. But the can stays full. So the answer is always True. The loop goes round and round, and never stops.",
+    "screen": "The can stays at 450; the bar races; the counter runs wild.",
+    "code": "syrup = 450\nbottles = 0\nwhile syrup >= 100:\n    bottles += 1\nprint(bottles)",
+    "highlight": 4,
+    "part": "The loop that never stops",
+    "start": 148.5,
+    "seconds": 13.0
+   },
+   {
+    "id": "c3-14",
+    "speaker": "host",
+    "say": "This is called an infinite loop. You get no error message. You get no output. The program just looks stuck.",
+    "screen": "New word: INFINITE LOOP. The output box stays empty.",
+    "code": "syrup = 450\nbottles = 0\nwhile syrup >= 100:\n    bottles += 1\nprint(bottles)",
+    "highlight": 4,
+    "part": "The loop that never stops",
+    "start": 161.5,
+    "seconds": 11.0
+   },
+   {
+    "id": "c3-15",
+    "speaker": "host",
+    "say": "Do not worry. Press the Stop button. Or hold the Control key, and press C. Your computer is safe.",
+    "screen": "A red Stop button; the keys Ctrl and C.",
+    "part": "How to stop it",
+    "start": 172.5,
+    "seconds": 10.5
+   },
+   {
+    "id": "c3-16",
+    "speaker": "host",
+    "say": "Then ask yourself this question. Which line in my loop changes the condition? Here, it is the line that takes syrup out.",
+    "screen": "while syrup >= 100: and syrup -= 100, the word syrup lights up in both.",
+    "part": "How to stop it",
+    "start": 183.0,
+    "seconds": 12.0
+   },
+   {
+    "id": "c3-17",
+    "speaker": "host",
+    "say": "For the exam, remember this. A while loop repeats while its condition is True. Something inside the loop must change the condition. If nothing changes it, the loop is infinite.",
+    "screen": "EXAM NOTE sticky: while loop, Inside the loop, Infinite loop.",
+    "part": "Exam note",
+    "start": 195.0,
+    "seconds": 16.0
+   },
+   {
+    "id": "c3-18",
+    "speaker": "host",
+    "say": "Your turn. Next time you see a while loop, find its condition. Then find the line that changes it. What will happen if that line is missing?",
+    "screen": "A loop with an empty gap inside. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 211.0,
+    "seconds": 15.9
+   }
+  ]
+ }
+]

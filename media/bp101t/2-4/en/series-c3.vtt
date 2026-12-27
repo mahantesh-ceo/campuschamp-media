@@ -1,0 +1,279 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:04.211
+<v Narrator>Campus Pharmacy buys
+cough syrup in a big can.
+
+2
+00:00:04.261 --> 00:00:06.930
+<v Narrator>Raj fills it into small bottles.
+
+3
+00:00:06.980 --> 00:00:10.062
+<v Narrator>Each bottle holds a hundred millilitres.
+
+4
+00:00:11.012 --> 00:00:13.022
+<v Narrator>How many bottles will he fill?
+
+5
+00:00:13.072 --> 00:00:14.281
+<v Narrator>He does not know.
+
+6
+00:00:14.331 --> 00:00:16.360
+<v Narrator>So he follows a simple rule.
+
+7
+00:00:16.410 --> 00:00:20.963
+<v Narrator>While there is enough syrup for a
+full bottle, he fills the next bottle.
+
+8
+00:00:22.114 --> 00:00:24.931
+<v Narrator>Python has a loop for this kind of work.
+
+9
+00:00:24.981 --> 00:00:26.859
+<v Narrator>It is called a while loop.
+
+10
+00:00:28.109 --> 00:00:30.200
+<v Narrator>It asks a question first.
+
+11
+00:00:30.250 --> 00:00:33.282
+<v Narrator>If the answer is True, it runs the block.
+
+12
+00:00:33.332 --> 00:00:36.626
+<v Narrator>Then it goes back, and asks
+the same question again.
+
+13
+00:00:36.676 --> 00:00:39.493
+<v Narrator>When the answer is False, it stops.
+
+14
+00:00:40.844 --> 00:00:42.162
+<v Narrator>Let us write it.
+
+15
+00:00:42.212 --> 00:00:44.644
+<v Narrator>First, the syrup in the can.
+
+16
+00:00:44.695 --> 00:00:46.777
+<v Narrator>Then a counter for the bottles.
+
+17
+00:00:46.827 --> 00:00:48.399
+<v Narrator>It starts at zero.
+
+18
+00:00:49.549 --> 00:00:50.680
+<v Narrator>Now the loop.
+
+19
+00:00:50.730 --> 00:00:53.195
+<v Narrator>While syrup is a hundred or more.
+
+20
+00:00:53.245 --> 00:00:56.773
+<v Narrator>Python will ask this
+question before every round.
+
+21
+00:00:58.022 --> 00:01:01.979
+<v Narrator>Inside the loop, we take a hundred
+millilitres out of the can.
+
+22
+00:01:02.029 --> 00:01:03.457
+<v Narrator>And we count the bottle.
+
+23
+00:01:03.507 --> 00:01:06.006
+<v Narrator>After the loop, we print the counter.
+
+24
+00:01:07.356 --> 00:01:08.271
+<v Narrator>Run it.
+
+25
+00:01:08.321 --> 00:01:09.899
+<v Narrator>Is there enough syrup?
+
+26
+00:01:09.949 --> 00:01:10.759
+<v Narrator>Yes.
+
+27
+00:01:10.809 --> 00:01:12.748
+<v Narrator>So Python runs the block.
+
+28
+00:01:12.798 --> 00:01:15.977
+<v Narrator>The can goes down, and
+the counter goes up.
+
+29
+00:01:17.327 --> 00:01:20.445
+<v Narrator>Then Python goes back, and asks again.
+
+30
+00:01:20.495 --> 00:01:22.874
+<v Narrator>Yes, there is still enough.
+
+31
+00:01:22.924 --> 00:01:26.684
+<v Narrator>It fills the next bottle,
+and the next, and the next.
+
+32
+00:01:28.233 --> 00:01:29.665
+<v Narrator>Now look at the can.
+
+33
+00:01:29.716 --> 00:01:32.251
+<v Narrator>Only fifty millilitres are left.
+
+34
+00:01:32.301 --> 00:01:33.581
+<v Narrator>Make a guess.
+
+35
+00:01:33.631 --> 00:01:35.315
+<v Narrator>Will the loop run again?
+
+36
+00:01:37.665 --> 00:01:38.243
+<v Narrator>No.
+
+37
+00:01:38.294 --> 00:01:40.658
+<v Narrator>That is not enough for a full bottle.
+
+38
+00:01:40.708 --> 00:01:44.271
+<v Narrator>The answer is False
+now, so the loop stops.
+
+39
+00:01:44.322 --> 00:01:47.629
+<v Narrator>Python goes to the last
+line, and prints four.
+
+40
+00:01:49.079 --> 00:01:52.273
+<v Narrator>Now see the most common
+mistake with a while loop.
+
+41
+00:01:52.323 --> 00:01:53.815
+<v Narrator>We forget this line.
+
+42
+00:01:53.865 --> 00:01:56.799
+<v Narrator>It is the line that takes
+syrup out of the can.
+
+43
+00:01:58.149 --> 00:01:59.867
+<v Narrator>Python runs the block.
+
+44
+00:01:59.918 --> 00:02:01.626
+<v Narrator>But the can stays full.
+
+45
+00:02:01.676 --> 00:02:03.746
+<v Narrator>So the answer is always True.
+
+46
+00:02:03.796 --> 00:02:07.265
+<v Narrator>The loop goes round and
+round, and never stops.
+
+47
+00:02:08.815 --> 00:02:11.198
+<v Narrator>This is called an infinite loop.
+
+48
+00:02:11.248 --> 00:02:13.214
+<v Narrator>You get no error message.
+
+49
+00:02:13.265 --> 00:02:15.015
+<v Narrator>You get no output.
+
+50
+00:02:15.065 --> 00:02:17.128
+<v Narrator>The program just looks stuck.
+
+51
+00:02:18.478 --> 00:02:19.637
+<v Narrator>Do not worry.
+
+52
+00:02:19.687 --> 00:02:21.302
+<v Narrator>Press the Stop button.
+
+53
+00:02:21.352 --> 00:02:24.514
+<v Narrator>Or hold the Control key, and press C.
+
+54
+00:02:24.565 --> 00:02:26.360
+<v Narrator>Your computer is safe.
+
+55
+00:02:27.509 --> 00:02:29.759
+<v Narrator>Then ask yourself this question.
+
+56
+00:02:29.810 --> 00:02:32.508
+<v Narrator>Which line in my loop
+changes the condition?
+
+57
+00:02:32.558 --> 00:02:35.484
+<v Narrator>Here, it is the line that takes syrup out.
+
+58
+00:02:36.834 --> 00:02:39.280
+<v Narrator>For the exam, remember this.
+
+59
+00:02:39.330 --> 00:02:42.709
+<v Narrator>A while loop repeats while
+its condition is True.
+
+60
+00:02:42.759 --> 00:02:46.135
+<v Narrator>Something inside the loop
+must change the condition.
+
+61
+00:02:46.185 --> 00:02:49.780
+<v Narrator>If nothing changes it,
+the loop is infinite.
+
+62
+00:02:51.531 --> 00:02:52.489
+<v Narrator>Your turn.
+
+63
+00:02:52.539 --> 00:02:56.208
+<v Narrator>Next time you see a while
+loop, find its condition.
+
+64
+00:02:56.258 --> 00:02:58.484
+<v Narrator>Then find the line that changes it.
+
+65
+00:02:58.534 --> 00:03:01.127
+<v Narrator>What will happen if that line is missing?
+

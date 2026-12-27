@@ -358,6 +358,8 @@
   const dots = (x0, y0, x1, y1, col = '#8B87F5', op = 0.7) => `<path d="M${f(x0)},${f(y0)} L${f(x1)},${f(y1)}" stroke="${col}" stroke-width="10" stroke-dasharray="4 20" stroke-linecap="round" opacity="${op}"/>`;
   const arrow = (x0, y0, x1, y1, col, k = 1) => { if (k <= 0) return ''; const a = Math.atan2(y1 - y0, x1 - x0), x = x0 + (x1 - x0) * E.clamp(k), y = y0 + (y1 - y0) * E.clamp(k), h = (d) => `${f(x - 24 * Math.cos(a + d))},${f(y - 24 * Math.sin(a + d))}`; return `<path d="M${f(x0)},${f(y0)} L${f(x)},${f(y)} M${h(0.6)} L${f(x)},${f(y)} L${h(-0.6)}" fill="none" stroke="${col}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>`; };
 
+  // scissors pointing down, blades opening by a (degrees)
+  const scissors = (a) => { const half = (d) => `<g transform="rotate(${f(d * a)})"><path d="M${-7 * d},-6 L${2 * d},92 L${9 * d},-6 Z" fill="#E8ECF8" stroke="#8D97B5" stroke-width="3" stroke-linejoin="round"/><path d="M${1 * d},-6 L${-14 * d},-44" stroke="#FF6FB5" stroke-width="13" stroke-linecap="round"/><circle cx="${-24 * d}" cy="-68" r="24" fill="none" stroke="#FF6FB5" stroke-width="12"/></g>`; return half(1) + half(-1) + '<circle r="6" fill="#5A6382"/>'; };
   // ---------- shared scenes, used by every film from chapter 2.1 ----------
   // the exam note: rows [[left, right, tin]]; x is where the right-hand text starts
   function examNote(T, title, rows, tin, o = {}) {
@@ -383,5 +385,5 @@
     return { shots, scene };
   }
 
-  E.kit = { A, W, r, seg, env, f, C, PXR, PS, PY, FS, LH, OX, BOX_H, STEP_COL, STEPS, pop, put, txt, sky, ground, computer, MONO, darken, pill, newWord, ADV, bigWord, fadeTo, CW, FIRST, OUT4, RED, KEYWORD, spans, TW, panelH, lineY, TX, colX, codePanel, OS, OH, outRowY, outX, dot, stepSlot, hop, card, shown, newWordBlock, chip, odY, RC, outPanelE, typeRows, tagPill, fadeIn, camStill, bigTick, sticky, mono, cross, cursorAt, BOX_W, valChip, varBox, SHELF, shelf, fly, beam, slate, codePt, EF2, errW, errBox, TYPES, typeTag, qTag, pillBox, LEX, cap, cut, press, rajPill, PXL, strip, toolbox, gap, plank, shelfR, term, store, van, desk, examNote, yourTurn, film, ease, ball, verdict, qCard, resTag, dots, arrow };
+  E.kit = { A, W, r, seg, env, f, C, PXR, PS, PY, FS, LH, OX, BOX_H, STEP_COL, STEPS, pop, put, txt, sky, ground, computer, MONO, darken, pill, newWord, ADV, bigWord, fadeTo, CW, FIRST, OUT4, RED, KEYWORD, spans, TW, panelH, lineY, TX, colX, codePanel, OS, OH, outRowY, outX, dot, stepSlot, hop, card, shown, newWordBlock, chip, odY, RC, outPanelE, typeRows, tagPill, fadeIn, camStill, bigTick, sticky, mono, cross, cursorAt, BOX_W, valChip, varBox, SHELF, shelf, fly, beam, slate, codePt, EF2, errW, errBox, TYPES, typeTag, qTag, pillBox, LEX, cap, cut, press, rajPill, PXL, strip, toolbox, gap, plank, shelfR, term, store, van, desk, examNote, yourTurn, film, ease, ball, verdict, qCard, resTag, dots, arrow, scissors };
 })();
