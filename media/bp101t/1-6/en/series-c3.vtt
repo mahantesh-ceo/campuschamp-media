@@ -1,0 +1,227 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:04.199
+<v Narrator>A new box of medicine
+arrives at Campus Pharmacy.
+
+2
+00:00:04.249 --> 00:00:07.287
+<v Narrator>Raj finds a long code printed on it.
+
+3
+00:00:08.037 --> 00:00:10.280
+<v Narrator>This code hides three facts.
+
+4
+00:00:10.331 --> 00:00:14.432
+<v Narrator>The medicine, the batch,
+and the year it expires.
+
+5
+00:00:14.482 --> 00:00:16.772
+<v Narrator>How can a program pull them apart?
+
+6
+00:00:17.922 --> 00:00:20.404
+<v Narrator>Look at it the way Python does.
+
+7
+00:00:20.454 --> 00:00:23.032
+<v Narrator>Every character has a position number.
+
+8
+00:00:23.083 --> 00:00:25.684
+<v Narrator>That number is called its index.
+
+9
+00:00:27.033 --> 00:00:29.396
+<v Narrator>Python starts counting from zero.
+
+10
+00:00:29.446 --> 00:00:33.527
+<v Narrator>So the letter P, the first
+character, is at index zero.
+
+11
+00:00:34.677 --> 00:00:39.386
+<v Narrator>Write the index in square brackets,
+and Python gives you that character.
+
+12
+00:00:40.537 --> 00:00:42.803
+<v Narrator>Before you look, make a guess.
+
+13
+00:00:42.853 --> 00:00:44.807
+<v Narrator>What is at index four?
+
+14
+00:00:46.957 --> 00:00:48.332
+<v Narrator>It is the letter B.
+
+15
+00:00:48.382 --> 00:00:52.114
+<v Narrator>The dash has a number too,
+because every character counts.
+
+16
+00:00:53.364 --> 00:00:56.145
+<v Narrator>But Raj does not want single letters.
+
+17
+00:00:56.195 --> 00:00:58.201
+<v Narrator>He wants a whole piece.
+
+18
+00:00:58.251 --> 00:01:01.379
+<v Narrator>A piece of a string is called a slice.
+
+19
+00:01:02.629 --> 00:01:06.223
+<v Narrator>Write where to start, then
+a colon, then where to end.
+
+20
+00:01:07.373 --> 00:01:08.844
+<v Narrator>Start at zero.
+
+21
+00:01:08.894 --> 00:01:11.098
+<v Narrator>Stop just before three.
+
+22
+00:01:11.148 --> 00:01:15.491
+<v Narrator>The piece is PCM, which
+is short for paracetamol.
+
+23
+00:01:17.041 --> 00:01:18.405
+<v Narrator>Remember this well.
+
+24
+00:01:18.455 --> 00:01:21.602
+<v Narrator>The start is taken, but the end is not.
+
+25
+00:01:21.652 --> 00:01:24.385
+<v Narrator>This is where most students lose marks.
+
+26
+00:01:25.935 --> 00:01:27.451
+<v Narrator>Now the batch number.
+
+27
+00:01:27.501 --> 00:01:29.333
+<v Narrator>It starts at index four.
+
+28
+00:01:29.383 --> 00:01:30.617
+<v Narrator>Make a guess.
+
+29
+00:01:30.668 --> 00:01:32.399
+<v Narrator>What should the end be?
+
+30
+00:01:34.749 --> 00:01:37.741
+<v Narrator>The last character we want is at six.
+
+31
+00:01:37.791 --> 00:01:40.970
+<v Narrator>So the end must be seven, the next number.
+
+32
+00:01:42.520 --> 00:01:44.092
+<v Narrator>Here is a quick check.
+
+33
+00:01:44.142 --> 00:01:47.321
+<v Narrator>End minus start gives
+the length of the piece.
+
+34
+00:01:47.372 --> 00:01:50.011
+<v Narrator>Count the characters, and you are safe.
+
+35
+00:01:51.460 --> 00:01:53.930
+<v Narrator>The year is at the very end.
+
+36
+00:01:53.980 --> 00:01:56.332
+<v Narrator>Python can count backwards too.
+
+37
+00:01:56.382 --> 00:01:58.950
+<v Narrator>The last character is at minus one.
+
+38
+00:02:00.300 --> 00:02:03.873
+<v Narrator>So start at minus four,
+and leave the end empty.
+
+39
+00:02:03.923 --> 00:02:07.676
+<v Narrator>An empty end means, go right to the end.
+
+40
+00:02:09.227 --> 00:02:11.458
+<v Narrator>You can leave the start empty too.
+
+41
+00:02:11.508 --> 00:02:15.442
+<v Narrator>An empty start means, begin
+from the first character.
+
+42
+00:02:16.692 --> 00:02:19.385
+<v Narrator>And do not worry about the code itself.
+
+43
+00:02:19.435 --> 00:02:21.638
+<v Narrator>Slicing never changes it.
+
+44
+00:02:21.688 --> 00:02:24.463
+<v Narrator>It only gives you a copy of that piece.
+
+45
+00:02:25.714 --> 00:02:28.639
+<v Narrator>Now the next box, with a different code.
+
+46
+00:02:28.689 --> 00:02:32.092
+<v Narrator>The program stays the same,
+and the new facts come out.
+
+47
+00:02:33.842 --> 00:02:36.250
+<v Narrator>For the exam, remember this.
+
+48
+00:02:36.300 --> 00:02:38.263
+<v Narrator>Counting starts at zero.
+
+49
+00:02:38.313 --> 00:02:42.309
+<v Narrator>A slice takes the start, and
+stops just before the end.
+
+50
+00:02:42.359 --> 00:02:45.118
+<v Narrator>A negative index counts from the end.
+
+51
+00:02:46.868 --> 00:02:47.774
+<v Narrator>Your turn.
+
+52
+00:02:47.824 --> 00:02:51.419
+<v Narrator>You get a new code,
+with a start and an end.
+
+53
+00:02:51.469 --> 00:02:53.751
+<v Narrator>Which characters will the slice take?
+

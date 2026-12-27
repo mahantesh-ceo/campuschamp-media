@@ -1,0 +1,230 @@
+[
+ {
+  "bite": "c3",
+  "episode": 1,
+  "title": "Slicing: a piece of a string",
+  "idea": "Every character has an index, counted from 0. text[start:end] takes the characters from start up to, but not including, end. Negative indexes count from the end.",
+  "check": "MCQ: \"code = \"BP101T\". What does print(code[2:5]) show?\"",
+  "covers": "explanation: indexing and negative index (c2), slicing (c3); animation slice; glossary Index, Slice; exam note.",
+  "setting": "The same small planet; a medicine box at Campus Pharmacy whose code lies across the screen as twelve numbered tiles; a code panel and its output panel. Narrator only.",
+  "words": 373,
+  "seconds": 209,
+  "beats": [
+   {
+    "id": "c3-01",
+    "speaker": "host",
+    "say": "A new box of medicine arrives at Campus Pharmacy. Raj finds a long code printed on it.",
+    "screen": "Indigo sky, small planet. A medicine box lands; its label shows PCM-B12-2027. The Raj, Campus Pharmacy pill.",
+    "part": "The problem",
+    "start": 0.0,
+    "seconds": 9.5
+   },
+   {
+    "id": "c3-02",
+    "speaker": "host",
+    "say": "This code hides three facts. The medicine, the batch, and the year it expires. How can a program pull them apart?",
+    "screen": "The code grows into twelve tiles; three question cards: Medicine ?, Batch ?, Expires ?.",
+    "part": "The problem",
+    "start": 9.5,
+    "seconds": 11.5
+   },
+   {
+    "id": "c3-03",
+    "speaker": "host",
+    "say": "Look at it the way Python does. Every character has a position number. That number is called its index.",
+    "screen": "New word: INDEX. Numbers pop in one by one under the tiles, 0 to 11.",
+    "part": "Index",
+    "start": 21.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c3-04",
+    "speaker": "host",
+    "say": "Python starts counting from zero. So the letter P, the first character, is at index zero.",
+    "screen": "The 0 under P glows; a crossed-out 1 above it.",
+    "part": "Index",
+    "start": 31.5,
+    "seconds": 9.0
+   },
+   {
+    "id": "c3-05",
+    "speaker": "host",
+    "say": "Write the index in square brackets, and Python gives you that character.",
+    "screen": "Code: print(batch[0]). The P tile lifts; output P.",
+    "code": "batch = \"PCM-B12-2027\"\nprint(batch[0])",
+    "highlight": 2,
+    "output": "P",
+    "part": "Index",
+    "start": 40.5,
+    "seconds": 7.0
+   },
+   {
+    "id": "c3-06",
+    "speaker": "host",
+    "say": "Before you look, make a guess. What is at index four?",
+    "screen": "Code: print(batch[4]); the output waits. A held pause.",
+    "code": "batch = \"PCM-B12-2027\"\nprint(batch[4])",
+    "highlight": 2,
+    "part": "Index",
+    "start": 47.5,
+    "seconds": 6.5
+   },
+   {
+    "id": "c3-07",
+    "speaker": "host",
+    "say": "It is the letter B. The dash has a number too, because every character counts.",
+    "screen": "Output B; the B tile lifts; then the dash at 3 glows.",
+    "code": "batch = \"PCM-B12-2027\"\nprint(batch[4])",
+    "highlight": 2,
+    "output": "B",
+    "part": "Index",
+    "start": 54.0,
+    "seconds": 8.5
+   },
+   {
+    "id": "c3-08",
+    "speaker": "host",
+    "say": "But Raj does not want single letters. He wants a whole piece. A piece of a string is called a slice.",
+    "screen": "New word: SLICE. Scissors slide in beside the tiles.",
+    "part": "Slice",
+    "start": 62.5,
+    "seconds": 11.5
+   },
+   {
+    "id": "c3-09",
+    "speaker": "host",
+    "say": "Write where to start, then a colon, then where to end.",
+    "screen": "Code: print(batch[0:3]); start, colon and end light up in turn.",
+    "code": "batch = \"PCM-B12-2027\"\nprint(batch[0:3])",
+    "highlight": 2,
+    "part": "Slice",
+    "start": 74.0,
+    "seconds": 6.5
+   },
+   {
+    "id": "c3-10",
+    "speaker": "host",
+    "say": "Start at zero. Stop just before three. The piece is PCM, which is short for paracetamol.",
+    "screen": "A start flag at 0; scissors cut just before 3; the three tiles lift out; output PCM; the Medicine card fills.",
+    "code": "batch = \"PCM-B12-2027\"\nprint(batch[0:3])",
+    "highlight": 2,
+    "output": "PCM",
+    "part": "Slice",
+    "start": 80.5,
+    "seconds": 9.0
+   },
+   {
+    "id": "c3-11",
+    "speaker": "host",
+    "say": "Remember this well. The start is taken, but the end is not. This is where most students lose marks.",
+    "screen": "Tile 0 gets a tick 'taken'; tile 3 gets a cross 'not taken'.",
+    "part": "Slice",
+    "start": 89.5,
+    "seconds": 10.5
+   },
+   {
+    "id": "c3-12",
+    "speaker": "host",
+    "say": "Now the batch number. It starts at index four. Make a guess. What should the end be?",
+    "screen": "Code: print(batch[4:?]); tiles 4, 5, 6 glow softly; a held pause.",
+    "code": "batch = \"PCM-B12-2027\"\nprint(batch[0:3])",
+    "part": "The batch",
+    "start": 100.0,
+    "seconds": 9.5
+   },
+   {
+    "id": "c3-13",
+    "speaker": "host",
+    "say": "The last character we want is at six. So the end must be seven, the next number.",
+    "screen": "The end becomes 7; scissors cut before 7; output B12; the Batch card fills.",
+    "code": "batch = \"PCM-B12-2027\"\nprint(batch[0:3])\nprint(batch[4:7])",
+    "highlight": 3,
+    "output": "PCM\nB12",
+    "part": "The batch",
+    "start": 109.5,
+    "seconds": 9.5
+   },
+   {
+    "id": "c3-14",
+    "speaker": "host",
+    "say": "Here is a quick check. End minus start gives the length of the piece. Count the characters, and you are safe.",
+    "screen": "7 - 4 = 3 beside the three tiles B, 1, 2, with a tick.",
+    "part": "The batch",
+    "start": 119.0,
+    "seconds": 11.5
+   },
+   {
+    "id": "c3-15",
+    "speaker": "host",
+    "say": "The year is at the very end. Python can count backwards too. The last character is at minus one.",
+    "screen": "A second row of numbers pops in from the right: -1, -2, -3, -4.",
+    "part": "The year",
+    "start": 130.5,
+    "seconds": 10.5
+   },
+   {
+    "id": "c3-16",
+    "speaker": "host",
+    "say": "So start at minus four, and leave the end empty. An empty end means, go right to the end.",
+    "screen": "Code: print(batch[-4:]); the four tiles lift; output 2027; the Expires card fills.",
+    "code": "batch = \"PCM-B12-2027\"\nprint(batch[0:3])\nprint(batch[4:7])\nprint(batch[-4:])",
+    "highlight": 4,
+    "output": "PCM\nB12\n2027",
+    "part": "The year",
+    "start": 141.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c3-17",
+    "speaker": "host",
+    "say": "You can leave the start empty too. An empty start means, begin from the first character.",
+    "screen": "Code: line 2 becomes print(batch[:3]); the PCM tiles lift; the same output PCM.",
+    "code": "batch = \"PCM-B12-2027\"\nprint(batch[:3])\nprint(batch[4:7])\nprint(batch[-4:])",
+    "highlight": 2,
+    "output": "PCM\nB12\n2027",
+    "part": "The year",
+    "start": 151.5,
+    "seconds": 9.0
+   },
+   {
+    "id": "c3-18",
+    "speaker": "host",
+    "say": "And do not worry about the code itself. Slicing never changes it. It only gives you a copy of that piece.",
+    "screen": "The three copied pieces sit in the cards; the twelve tiles are still whole, with a tick.",
+    "part": "The year",
+    "start": 160.5,
+    "seconds": 11.5
+   },
+   {
+    "id": "c3-19",
+    "speaker": "host",
+    "say": "Now the next box, with a different code. The program stays the same, and the new facts come out.",
+    "screen": "The tiles flip to IBU-C45-2028; the same three cuts; output IBU, C45, 2028.",
+    "code": "batch = \"IBU-C45-2028\"\nprint(batch[:3])\nprint(batch[4:7])\nprint(batch[-4:])",
+    "highlight": 1,
+    "output": "IBU\nC45\n2028",
+    "part": "The next box",
+    "start": 172.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c3-20",
+    "speaker": "host",
+    "say": "For the exam, remember this. Counting starts at zero. A slice takes the start, and stops just before the end. A negative index counts from the end.",
+    "screen": "EXAM NOTE sticky: text[0] first character; text[start:end] stops before end; text[-1] last character.",
+    "part": "Exam note",
+    "start": 182.5,
+    "seconds": 14.5
+   },
+   {
+    "id": "c3-21",
+    "speaker": "host",
+    "say": "Your turn. You get a new code, with a start and an end. Which characters will the slice take?",
+    "screen": "Six blank tiles with numbers, a start flag and scissors, a question mark. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 197.0,
+    "seconds": 11.9
+   }
+  ]
+ }
+]

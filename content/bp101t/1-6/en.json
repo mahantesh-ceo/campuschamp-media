@@ -706,6 +706,13 @@
         "kind": "animation",
         "ref": "slice"
       },
+      "film": {
+        "mp4": "media/bp101t/1-6/en/series-c3.mp4",
+        "poster": "media/bp101t/1-6/en/series-c3.jpg",
+        "captions": "media/bp101t/1-6/en/series-c3.vtt",
+        "seconds": 176,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "code = \"BP101T\". What does print(code[2:5]) show?",
