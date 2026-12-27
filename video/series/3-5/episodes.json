@@ -1,0 +1,179 @@
+[
+ {
+  "bite": "c3",
+  "episode": 1,
+  "title": "CSV files: every row is a dictionary",
+  "idea": "A CSV file is plain text: a header line, then one line for each record. DictReader turns every line into a dictionary, with the header as the keys. The values are text, so change them with int before you count.",
+  "check": "MCQ: \"What does this print?\"",
+  "covers": "explanation: what a CSV file is, with open (c1); csv.DictReader, keys from the header, int before a sum (c3); values are text (c2); exam note.",
+  "setting": "The second shop of Campus Pharmacy sends its sales as a file, sales.csv. Narrator only.",
+  "words": 396,
+  "seconds": 215,
+  "beats": [
+   {
+    "id": "c3-01",
+    "speaker": "host",
+    "say": "Campus Pharmacy has a second shop. Every evening, it sends Raj a file with its sales. This file is called sales dot csv.",
+    "screen": "Indigo sky, small planet. A second shop; a file sales.csv flies to Raj.",
+    "part": "The file",
+    "start": 0.0,
+    "seconds": 12.5
+   },
+   {
+    "id": "c3-02",
+    "speaker": "host",
+    "say": "Let us look inside. It is only text. Every line is a record, and a comma stands between the values. That is why it is called CSV. Comma separated values.",
+    "screen": "The file opens: item,qty / Soap,40 / Gel,25 / Mask,60. The commas light up. New word: CSV.",
+    "part": "The file",
+    "start": 12.5,
+    "seconds": 16.0
+   },
+   {
+    "id": "c3-03",
+    "speaker": "host",
+    "say": "The first line is special. It is the header. It gives the name of every column. Here, item, and quantity.",
+    "screen": "The header line lights up: item, qty.",
+    "part": "The file",
+    "start": 28.5,
+    "seconds": 11.0
+   },
+   {
+    "id": "c3-04",
+    "speaker": "host",
+    "say": "First, we open the file, and call it f. The word with is helpful. It closes the file for us, when the block ends.",
+    "screen": "import csv, with open(...) as f: type in.",
+    "code": "import csv\n\nwith open(\"sales.csv\") as f:",
+    "highlight": 3,
+    "part": "Open it",
+    "start": 39.5,
+    "seconds": 13.0
+   },
+   {
+    "id": "c3-05",
+    "speaker": "host",
+    "say": "Now we need a reader. It comes from the csv module, and it is called DictReader. That is short for dictionary reader.",
+    "screen": "rows = csv.DictReader(f) types in.",
+    "code": "import csv\n\nwith open(\"sales.csv\") as f:\n    rows = csv.DictReader(f)",
+    "highlight": 4,
+    "part": "Read it",
+    "start": 52.5,
+    "seconds": 12.0
+   },
+   {
+    "id": "c3-06",
+    "speaker": "host",
+    "say": "It takes the header first. These names become the keys. Then it takes the next line, and puts every value under its key. So a line becomes a dictionary.",
+    "screen": "item and qty fly to the labels of two drawers; Soap and 40 fall in.",
+    "part": "Read it",
+    "start": 64.5,
+    "seconds": 15.5
+   },
+   {
+    "id": "c3-07",
+    "speaker": "host",
+    "say": "A for loop gives us the rows, one after the other. Let us print them.",
+    "screen": "for row in rows: print(row) types in.",
+    "code": "import csv\n\nwith open(\"sales.csv\") as f:\n    rows = csv.DictReader(f)\n    for row in rows:\n        print(row)",
+    "highlight": 6,
+    "part": "Read it",
+    "start": 80.0,
+    "seconds": 8.5
+   },
+   {
+    "id": "c3-08",
+    "speaker": "host",
+    "say": "We get three rows, for soap, gel, and mask. The header is not here, because it is now the keys. But look at the numbers. They have quote marks around them.",
+    "screen": "Three dictionaries in the output; the quotes around '40' light up.",
+    "code": "import csv\n\nwith open(\"sales.csv\") as f:\n    rows = csv.DictReader(f)\n    for row in rows:\n        print(row)",
+    "highlight": 6,
+    "output": "{'item': 'Soap', 'qty': '40'}\n{'item': 'Gel', 'qty': '25'}\n{'item': 'Mask', 'qty': '60'}",
+    "part": "Run it",
+    "start": 88.5,
+    "seconds": 16.5
+   },
+   {
+    "id": "c3-09",
+    "speaker": "host",
+    "say": "Raj wants the total. So we start with zero. In every round, we take the quantity from the row by its name, and add it to the total.",
+    "screen": "total = 0, n = row[\"qty\"], total = total + n type in.",
+    "code": "import csv\n\ntotal = 0\nwith open(\"sales.csv\") as f:\n    rows = csv.DictReader(f)\n    for row in rows:\n        n = row[\"qty\"]\n        total = total + n\nprint(total)",
+    "highlight": 7,
+    "part": "The total",
+    "start": 105.0,
+    "seconds": 15.0
+   },
+   {
+    "id": "c3-10",
+    "speaker": "host",
+    "say": "Remember the quote marks, and make a guess. What will happen when we run it?",
+    "screen": "A held pause over the program.",
+    "code": "import csv\n\ntotal = 0\nwith open(\"sales.csv\") as f:\n    rows = csv.DictReader(f)\n    for row in rows:\n        n = row[\"qty\"]\n        total = total + n\nprint(total)",
+    "highlight": 8,
+    "part": "The total",
+    "start": 120.0,
+    "seconds": 8.5
+   },
+   {
+    "id": "c3-11",
+    "speaker": "host",
+    "say": "We get a type error. For Python, everything in a file is text. This is not the number forty. It is only text that looks like a number. You cannot add text to a number.",
+    "screen": "TypeError; the value '40' as two letters next to the total 0.",
+    "code": "import csv\n\ntotal = 0\nwith open(\"sales.csv\") as f:\n    rows = csv.DictReader(f)\n    for row in rows:\n        n = row[\"qty\"]\n        total = total + n\nprint(total)",
+    "highlight": 8,
+    "part": "The total",
+    "start": 128.5,
+    "seconds": 18.5
+   },
+   {
+    "id": "c3-12",
+    "speaker": "host",
+    "say": "The cure is short. Put int around it. Now the text becomes a number.",
+    "screen": "n = int(row[\"qty\"]); the quotes fall off.",
+    "code": "import csv\n\ntotal = 0\nwith open(\"sales.csv\") as f:\n    rows = csv.DictReader(f)\n    for row in rows:\n        n = int(row[\"qty\"])\n        total = total + n\nprint(total)",
+    "highlight": 7,
+    "part": "The total",
+    "start": 147.0,
+    "seconds": 8.0
+   },
+   {
+    "id": "c3-13",
+    "speaker": "host",
+    "say": "Watch the total grow. First the soap, then the gel, then the mask. And here is the answer for Raj.",
+    "screen": "40, 65, 125; output 125.",
+    "code": "import csv\n\ntotal = 0\nwith open(\"sales.csv\") as f:\n    rows = csv.DictReader(f)\n    for row in rows:\n        n = int(row[\"qty\"])\n        total = total + n\nprint(total)",
+    "highlight": 9,
+    "output": "125",
+    "part": "Run it again",
+    "start": 155.0,
+    "seconds": 11.0
+   },
+   {
+    "id": "c3-14",
+    "speaker": "host",
+    "say": "Next month, the shop adds a column in front. Does our program still work? It does. We asked for the quantity by its name, and not by its place.",
+    "screen": "A new column date slides in front; qty is still found.",
+    "part": "Why by name?",
+    "start": 166.0,
+    "seconds": 15.5
+   },
+   {
+    "id": "c3-15",
+    "speaker": "host",
+    "say": "For the exam, remember this. The first line of a CSV file is the header. DictReader gives every row as a dictionary. And the values are text, so change them with int, or float.",
+    "screen": "EXAM NOTE sticky: header, DictReader, int().",
+    "part": "Exam note",
+    "start": 181.5,
+    "seconds": 18.0
+   },
+   {
+    "id": "c3-16",
+    "speaker": "host",
+    "say": "Your turn. You will see a file, and a loop that adds. Follow the total on paper, round by round. What is in it at the end?",
+    "screen": "A small file with question marks and an empty total box. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 199.5,
+    "seconds": 15.9
+   }
+  ]
+ }
+]

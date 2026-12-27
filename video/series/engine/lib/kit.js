@@ -385,5 +385,20 @@
     return { shots, scene };
   }
 
-  E.kit = { A, W, r, seg, env, f, C, PXR, PS, PY, FS, LH, OX, BOX_H, STEP_COL, STEPS, pop, put, txt, sky, ground, computer, MONO, darken, pill, newWord, ADV, bigWord, fadeTo, CW, FIRST, OUT4, RED, KEYWORD, spans, TW, panelH, lineY, TX, colX, codePanel, OS, OH, outRowY, outX, dot, stepSlot, hop, card, shown, newWordBlock, chip, odY, RC, outPanelE, typeRows, tagPill, fadeIn, camStill, bigTick, sticky, mono, cross, cursorAt, BOX_W, valChip, varBox, SHELF, shelf, fly, beam, slate, codePt, EF2, errW, errBox, TYPES, typeTag, qTag, pillBox, LEX, cap, cut, press, rajPill, PXL, strip, toolbox, gap, plank, shelfR, term, store, van, desk, examNote, yourTurn, film, ease, ball, verdict, qCard, resTag, dots, arrow, scissors };
+  // A data table (Units 4 and 5). Top left corner at 0,0. cols: [{ n, w, col, k, hi, num }], rows: [{ l, v, y, k, hi, col, vc, vo }],
+  // where y is the row's place (may be a fraction while it moves), k its opacity, hi its highlight, vc/vo colour/opacity per cell.
+  function table(o) {
+    const h = o.h || 84, lw = o.lw ?? 230, fs = o.fs || 46, n = o.n || o.rows.length, W0 = lw + o.cols.reduce((a, c) => a + c.w, 0), lk = o.lk ?? 1; let x = lw, w = '';
+    w += `<rect x="6" y="9" width="${W0}" height="${h * (n + 1)}" rx="24" fill="#05041A" opacity="0.4"/><rect x="0" y="0" width="${W0}" height="${h * (n + 1)}" rx="24" fill="#14113F" stroke="${o.stroke || '#5B4FC4'}" stroke-width="5"/><path d="M0,${h} v-${h - 24} q0,-24 24,-24 h${W0 - 48} q24,0 24,24 v${h - 24}Z" fill="#2B2470"/>`;
+    const X = []; for (const c of o.cols) { X.push(x); if (c.hi > 0) w += `<rect x="${x + 5}" y="5" width="${c.w - 10}" height="${h * (n + 1) - 10}" rx="18" fill="${c.col || C.amber}" opacity="${(0.28 * c.hi).toFixed(3)}"/>`; x += c.w; }
+    if (o.idx) w += txt(26, h * 0.5 + fs * 0.34, o.idx, fs * 0.8, '#C9C5FF', 700, MONO, 'start', lk);
+    o.cols.forEach((c, i) => { w += txt(X[i] + c.w - 26, h * 0.5 + fs * 0.34, c.n, fs, c.col || C.cyan, 800, MONO, 'end', c.k ?? 1); });
+    o.rows.forEach((r, j) => { const y = h * (1 + (r.y ?? j)), k = r.k ?? 1; if (k <= 0) return;
+      w += `<g opacity="${k.toFixed(3)}" transform="translate(${f(r.x || 0)} ${f(y)})">` + (r.hi > 0 ? `<rect x="6" y="5" width="${W0 - 12}" height="${h - 10}" rx="16" fill="${r.col || C.amber}" opacity="${(0.32 * r.hi).toFixed(3)}"/>` : '') + (r.solid ? `<rect x="4" y="3" width="${W0 - 8}" height="${h - 6}" rx="16" fill="#231E63" stroke="${r.col || C.amber}" stroke-width="4"/>` : '')
+        + (r.l != null ? txt(26, h * 0.5 + fs * 0.34, r.l, fs * (o.lfs || 1), r.lc || '#FFFFFF', 700, o.lfont || 'Lexend', 'start', lk * (r.lk ?? 1)) : '')
+        + r.v.map((v, i) => { const c = o.cols[i], g = o.cell && o.cell[0] === j && o.cell[1] === i ? o.cell[2] : 0; return (g > 0 ? `<rect x="${X[i] + 8}" y="7" width="${c.w - 16}" height="${h - 14}" rx="16" fill="${C.amber}" opacity="${g.toFixed(3)}"/>` : '') + (v == null || v === '' ? '' : txt(X[i] + c.w - 26, h * 0.5 + fs * 0.34, v, fs, g > 0.5 ? '#14113F' : (r.vc && r.vc[i]) || '#FFFFFF', 700, MONO, 'end', (c.k ?? 1) * ((r.vo && r.vo[i]) ?? 1))); }).join('') + '</g>'; });
+    return w;
+  }
+
+  E.kit = { table, A, W, r, seg, env, f, C, PXR, PS, PY, FS, LH, OX, BOX_H, STEP_COL, STEPS, pop, put, txt, sky, ground, computer, MONO, darken, pill, newWord, ADV, bigWord, fadeTo, CW, FIRST, OUT4, RED, KEYWORD, spans, TW, panelH, lineY, TX, colX, codePanel, OS, OH, outRowY, outX, dot, stepSlot, hop, card, shown, newWordBlock, chip, odY, RC, outPanelE, typeRows, tagPill, fadeIn, camStill, bigTick, sticky, mono, cross, cursorAt, BOX_W, valChip, varBox, SHELF, shelf, fly, beam, slate, codePt, EF2, errW, errBox, TYPES, typeTag, qTag, pillBox, LEX, cap, cut, press, rajPill, PXL, strip, toolbox, gap, plank, shelfR, term, store, van, desk, examNote, yourTurn, film, ease, ball, verdict, qCard, resTag, dots, arrow, scissors };
 })();

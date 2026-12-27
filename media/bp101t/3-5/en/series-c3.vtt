@@ -1,0 +1,242 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:03.030
+<v Narrator>Campus Pharmacy has a second shop.
+
+2
+00:00:03.080 --> 00:00:06.919
+<v Narrator>Every evening, it sends
+Raj a file with its sales.
+
+3
+00:00:06.970 --> 00:00:09.956
+<v Narrator>This file is called sales dot csv.
+
+4
+00:00:11.205 --> 00:00:12.761
+<v Narrator>Let us look inside.
+
+5
+00:00:12.812 --> 00:00:14.358
+<v Narrator>It is only text.
+
+6
+00:00:14.408 --> 00:00:18.842
+<v Narrator>Every line is a record, and a
+comma stands between the values.
+
+7
+00:00:18.892 --> 00:00:21.568
+<v Narrator>That is why it is called CSV.
+
+8
+00:00:21.618 --> 00:00:23.548
+<v Narrator>Comma separated values.
+
+9
+00:00:24.998 --> 00:00:26.841
+<v Narrator>The first line is special.
+
+10
+00:00:26.891 --> 00:00:28.227
+<v Narrator>It is the header.
+
+11
+00:00:28.277 --> 00:00:30.731
+<v Narrator>It gives the name of every column.
+
+12
+00:00:30.781 --> 00:00:32.874
+<v Narrator>Here, item, and quantity.
+
+13
+00:00:34.224 --> 00:00:37.979
+<v Narrator>First, we open the file, and call it f.
+
+14
+00:00:38.029 --> 00:00:40.159
+<v Narrator>The word with is helpful.
+
+15
+00:00:40.209 --> 00:00:43.761
+<v Narrator>It closes the file for
+us, when the block ends.
+
+16
+00:00:45.111 --> 00:00:46.731
+<v Narrator>Now we need a reader.
+
+17
+00:00:46.781 --> 00:00:50.922
+<v Narrator>It comes from the csv module,
+and it is called DictReader.
+
+18
+00:00:50.973 --> 00:00:53.357
+<v Narrator>That is short for dictionary reader.
+
+19
+00:00:54.607 --> 00:00:56.421
+<v Narrator>It takes the header first.
+
+20
+00:00:56.471 --> 00:00:58.662
+<v Narrator>These names become the keys.
+
+21
+00:00:58.712 --> 00:01:02.941
+<v Narrator>Then it takes the next line, and
+puts every value under its key.
+
+22
+00:01:02.991 --> 00:01:05.068
+<v Narrator>So a line becomes a dictionary.
+
+23
+00:01:06.618 --> 00:01:10.641
+<v Narrator>A for loop gives us the
+rows, one after the other.
+
+24
+00:01:10.691 --> 00:01:12.032
+<v Narrator>Let us print them.
+
+25
+00:01:13.282 --> 00:01:16.996
+<v Narrator>We get three rows, for
+soap, gel, and mask.
+
+26
+00:01:17.046 --> 00:01:20.742
+<v Narrator>The header is not here,
+because it is now the keys.
+
+27
+00:01:20.793 --> 00:01:22.479
+<v Narrator>But look at the numbers.
+
+28
+00:01:22.529 --> 00:01:24.712
+<v Narrator>They have quote marks around them.
+
+29
+00:01:26.262 --> 00:01:27.849
+<v Narrator>Raj wants the total.
+
+30
+00:01:27.899 --> 00:01:30.022
+<v Narrator>So we start with zero.
+
+31
+00:01:30.072 --> 00:01:36.042
+<v Narrator>In every round, we take the quantity from
+the row by its name, and add it to the total.
+
+32
+00:01:37.392 --> 00:01:40.248
+<v Narrator>Remember the quote
+marks, and make a guess.
+
+33
+00:01:40.298 --> 00:01:42.331
+<v Narrator>What will happen when we run it?
+
+34
+00:01:44.681 --> 00:01:46.156
+<v Narrator>We get a type error.
+
+35
+00:01:46.206 --> 00:01:49.536
+<v Narrator>For Python, everything in a file is text.
+
+36
+00:01:49.586 --> 00:01:51.592
+<v Narrator>This is not the number forty.
+
+37
+00:01:51.642 --> 00:01:54.582
+<v Narrator>It is only text that looks like a number.
+
+38
+00:01:54.632 --> 00:01:56.830
+<v Narrator>You cannot add text to a number.
+
+39
+00:01:58.380 --> 00:01:59.960
+<v Narrator>The cure is short.
+
+40
+00:02:00.010 --> 00:02:01.815
+<v Narrator>Put int around it.
+
+41
+00:02:01.865 --> 00:02:03.924
+<v Narrator>Now the text becomes a number.
+
+42
+00:02:05.274 --> 00:02:06.989
+<v Narrator>Watch the total grow.
+
+43
+00:02:07.039 --> 00:02:10.569
+<v Narrator>First the soap, then
+the gel, then the mask.
+
+44
+00:02:10.619 --> 00:02:12.812
+<v Narrator>And here is the answer for Raj.
+
+45
+00:02:14.362 --> 00:02:17.805
+<v Narrator>Next month, the shop
+adds a column in front.
+
+46
+00:02:17.855 --> 00:02:19.773
+<v Narrator>Does our program still work?
+
+47
+00:02:19.823 --> 00:02:20.742
+<v Narrator>It does.
+
+48
+00:02:20.792 --> 00:02:25.163
+<v Narrator>We asked for the quantity by
+its name, and not by its place.
+
+49
+00:02:26.713 --> 00:02:29.046
+<v Narrator>For the exam, remember this.
+
+50
+00:02:29.096 --> 00:02:32.067
+<v Narrator>The first line of a
+CSV file is the header.
+
+51
+00:02:32.117 --> 00:02:35.277
+<v Narrator>DictReader gives every
+row as a dictionary.
+
+52
+00:02:35.327 --> 00:02:39.889
+<v Narrator>And the values are text, so
+change them with int, or float.
+
+53
+00:02:41.638 --> 00:02:42.602
+<v Narrator>Your turn.
+
+54
+00:02:42.652 --> 00:02:46.064
+<v Narrator>You will see a file, and a loop that adds.
+
+55
+00:02:46.114 --> 00:02:49.358
+<v Narrator>Follow the total on paper, round by round.
+
+56
+00:02:49.408 --> 00:02:51.728
+<v Narrator>What is in it at the end?
+

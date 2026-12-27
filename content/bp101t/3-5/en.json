@@ -744,6 +744,13 @@
         "kind": "animation",
         "ref": "rows"
       },
+      "film": {
+        "mp4": "media/bp101t/3-5/en/series-c3.mp4",
+        "poster": "media/bp101t/3-5/en/series-c3.jpg",
+        "captions": "media/bp101t/3-5/en/series-c3.vtt",
+        "seconds": 174,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "What does this print?",
