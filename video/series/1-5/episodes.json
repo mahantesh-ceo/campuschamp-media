@@ -1,0 +1,229 @@
+[
+ {
+  "bite": "c2",
+  "episode": 1,
+  "title": "input() always gives text",
+  "idea": "input() shows a question, waits, and gives the answer back as text, even when it looks like a number. Convert it straight away: float(input(...)) or int(input(...)).",
+  "check": "MCQ: \"x = input(\"Number: \") and the user types 20. What does print(x * 2) show?\"",
+  "covers": "explanation: input() and the prompt (c1), text from input() and converting it (c2); animation input; glossary Function, input(), User, Prompt; exam note.",
+  "setting": "The same small planet; the Campus Pharmacy counter with a prescription for a child, a code panel, its output panel and a labelled box. Narrator only.",
+  "words": 365,
+  "seconds": 205,
+  "beats": [
+   {
+    "id": "c2-01",
+    "speaker": "host",
+    "say": "A mother brings her child's prescription to Campus Pharmacy. The doctor wrote ten milligrams for every kilogram.",
+    "screen": "Indigo sky, small planet. A prescription slip: Paracetamol syrup, '10 mg for each kg'; the Raj, Campus Pharmacy pill.",
+    "part": "The problem",
+    "start": 0.0,
+    "seconds": 9.5
+   },
+   {
+    "id": "c2-02",
+    "speaker": "host",
+    "say": "So Raj needs the child's weight. But every child has a different weight. How will the program know it?",
+    "screen": "Three weighing scales pop in, each with a '? kg' display; a computer looks at them, puzzled.",
+    "part": "The problem",
+    "start": 9.5,
+    "seconds": 10.5
+   },
+   {
+    "id": "c2-03",
+    "speaker": "host",
+    "say": "It can ask. The input function shows a question on the screen. That question is called the prompt.",
+    "screen": "Code: weight = input(\"Weight (kg): \"). New word: PROMPT. The prompt text glows and appears in the output panel.",
+    "code": "weight = input(\"Weight (kg): \")",
+    "highlight": 1,
+    "part": "Asking",
+    "start": 20.0,
+    "seconds": 10.0
+   },
+   {
+    "id": "c2-04",
+    "speaker": "host",
+    "say": "Then Python waits. Nothing moves until somebody types an answer and presses Enter.",
+    "screen": "Output: 'Weight (kg): ' with a blinking cursor. The amber bar stands still on line 1; a pause sign.",
+    "code": "weight = input(\"Weight (kg): \")",
+    "highlight": 1,
+    "part": "Asking",
+    "start": 30.0,
+    "seconds": 7.5
+   },
+   {
+    "id": "c2-05",
+    "speaker": "host",
+    "say": "Raj types twelve, and presses Enter. The answer goes into the box called weight.",
+    "screen": "The 12 is typed after the prompt, the Enter key presses, and the answer flies into the box 'weight'.",
+    "code": "weight = input(\"Weight (kg): \")",
+    "highlight": 1,
+    "output": "Weight (kg): 12",
+    "part": "Asking",
+    "start": 37.5,
+    "seconds": 8.0
+   },
+   {
+    "id": "c2-06",
+    "speaker": "host",
+    "say": "Now work out the dose. Multiply the weight by ten, and print it.",
+    "screen": "Two more lines type in: dose = weight * 10 and print(\"Dose:\", dose, \"mg\").",
+    "code": "weight = input(\"Weight (kg): \")\ndose = weight * 10\nprint(\"Dose:\", dose, \"mg\")",
+    "highlight": 2,
+    "part": "The strange dose",
+    "start": 45.5,
+    "seconds": 7.5
+   },
+   {
+    "id": "c2-07",
+    "speaker": "host",
+    "say": "Before you look, make a guess. What dose will the screen show?",
+    "screen": "The output waits after 'Weight (kg): 12'. A held pause.",
+    "code": "weight = input(\"Weight (kg): \")\ndose = weight * 10\nprint(\"Dose:\", dose, \"mg\")",
+    "highlight": 3,
+    "output": "Weight (kg): 12",
+    "part": "The strange dose",
+    "start": 53.0,
+    "seconds": 7.0
+   },
+   {
+    "id": "c2-08",
+    "speaker": "host",
+    "say": "Look at that! It is not a dose at all. Python wrote the same digits again and again.",
+    "screen": "Output: Dose: 12121212121212121212 mg. The copies of 12 light up one after another.",
+    "code": "weight = input(\"Weight (kg): \")\ndose = weight * 10\nprint(\"Dose:\", dose, \"mg\")",
+    "highlight": 3,
+    "output": "Dose: 12121212121212121212 mg",
+    "part": "The strange dose",
+    "start": 60.0,
+    "seconds": 10.0
+   },
+   {
+    "id": "c2-09",
+    "speaker": "host",
+    "say": "And Python showed no error. It did exactly what the code said. So always read the answer, and ask if it makes sense.",
+    "screen": "The output stays; a 'no error' tag; then a magnifier card: 'Does this dose make sense?'",
+    "code": "weight = input(\"Weight (kg): \")\ndose = weight * 10\nprint(\"Dose:\", dose, \"mg\")",
+    "highlight": 3,
+    "part": "The strange dose",
+    "start": 70.0,
+    "seconds": 12.5
+   },
+   {
+    "id": "c2-10",
+    "speaker": "host",
+    "say": "Open the box, and you will see why. The answer is in quotes. It is text, not a number.",
+    "screen": "The box lid opens: \"12\" with glowing quotes and a str tag.",
+    "part": "Why",
+    "start": 82.5,
+    "seconds": 10.5
+   },
+   {
+    "id": "c2-11",
+    "speaker": "host",
+    "say": "This is the rule. Input always gives text, even when somebody types a number.",
+    "screen": "Big rule card: input() always gives text. Three answers go in (Ravi, 12, 8.5) and come out in quotes.",
+    "part": "Why",
+    "start": 93.0,
+    "seconds": 8.0
+   },
+   {
+    "id": "c2-12",
+    "speaker": "host",
+    "say": "Why? Because Python cannot guess what you mean. A name, a phone number and a weight all come from the same keys.",
+    "screen": "A keyboard; three typed answers rise from it: Ravi, 98450 01234, 12. All three get the same str tag.",
+    "part": "Why",
+    "start": 101.0,
+    "seconds": 12.0
+   },
+   {
+    "id": "c2-13",
+    "speaker": "host",
+    "say": "And when the star meets text, it does not multiply. It repeats the text.",
+    "screen": "\"12\" * 10 makes ten copies of 12 in a row.",
+    "part": "Why",
+    "start": 113.0,
+    "seconds": 8.0
+   },
+   {
+    "id": "c2-14",
+    "speaker": "host",
+    "say": "So convert the answer straight away. Put float around input, and the text becomes a number.",
+    "screen": "float( ) wraps input( ) on line 1.",
+    "code": "weight = float(input(\"Weight (kg): \"))\ndose = weight * 10\nprint(\"Dose:\", dose, \"mg\")",
+    "highlight": 1,
+    "part": "The fix",
+    "start": 121.0,
+    "seconds": 9.0
+   },
+   {
+    "id": "c2-15",
+    "speaker": "host",
+    "say": "Read it from the inside. First, input gives the text. Then float turns that text into a number.",
+    "screen": "A small machine line: the answer goes through input( ) and comes out as \"12\", then through float( ) and comes out as 12.0.",
+    "part": "The fix",
+    "start": 130.0,
+    "seconds": 10.0
+   },
+   {
+    "id": "c2-16",
+    "speaker": "host",
+    "say": "Run it again, with the same answer. Now the dose is one hundred and twenty milligrams.",
+    "screen": "Output: Weight (kg): 12, then Dose: 120.0 mg, with a tick.",
+    "code": "weight = float(input(\"Weight (kg): \"))\ndose = weight * 10\nprint(\"Dose:\", dose, \"mg\")",
+    "highlight": 3,
+    "output": "Weight (kg): 12\nDose: 120.0 mg",
+    "part": "The fix",
+    "start": 140.0,
+    "seconds": 9.0
+   },
+   {
+    "id": "c2-17",
+    "speaker": "host",
+    "say": "Why float? Because a weight can have a decimal point. For things you count, like tablets, use int.",
+    "screen": "Two cards: float( ) with a weighing scale showing 8.5 kg; int( ) with a row of tablets.",
+    "part": "Float or int",
+    "start": 149.0,
+    "seconds": 10.0
+   },
+   {
+    "id": "c2-18",
+    "speaker": "host",
+    "say": "Now the next child, who weighs eight point five kilograms. The program stays the same. Only the answer changes.",
+    "screen": "The same code runs again: Weight (kg): 8.5, then Dose: 85.0 mg.",
+    "code": "weight = float(input(\"Weight (kg): \"))\ndose = weight * 10\nprint(\"Dose:\", dose, \"mg\")",
+    "highlight": 3,
+    "output": "Weight (kg): 8.5\nDose: 85.0 mg",
+    "part": "The next child",
+    "start": 159.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c2-19",
+    "speaker": "host",
+    "say": "One more tip. Write the unit inside your question. Then people type only the number, and nothing else.",
+    "screen": "\"Weight (kg): \" with (kg) glowing; the answer 12 gets a tick, the answer '12 kg' gets a cross.",
+    "part": "A good question",
+    "start": 169.5,
+    "seconds": 10.0
+   },
+   {
+    "id": "c2-20",
+    "speaker": "host",
+    "say": "For the exam, remember this. Input always gives a string. For whole numbers, use the int function. For decimal numbers, use the float function.",
+    "screen": "EXAM NOTE sticky: input( ) gives str, int(input( )) gives int, float(input( )) gives float.",
+    "part": "Exam note",
+    "start": 179.5,
+    "seconds": 13.0
+   },
+   {
+    "id": "c2-21",
+    "speaker": "host",
+    "say": "Your turn. A program asks for a number, but nobody converts the answer. What will the star do with it?",
+    "screen": "A number with a question mark, input( ), a star, and three question marks. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 192.5,
+    "seconds": 12.4
+   }
+  ]
+ }
+]

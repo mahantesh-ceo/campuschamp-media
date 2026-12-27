@@ -1,0 +1,239 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:04.059
+<v Narrator>A mother brings her child's
+prescription to Campus Pharmacy.
+
+2
+00:00:04.109 --> 00:00:07.399
+<v Narrator>The doctor wrote ten
+milligrams for every kilogram.
+
+3
+00:00:08.148 --> 00:00:10.499
+<v Narrator>So Raj needs the child's weight.
+
+4
+00:00:10.549 --> 00:00:13.074
+<v Narrator>But every child has a different weight.
+
+5
+00:00:13.124 --> 00:00:14.961
+<v Narrator>How will the program know it?
+
+6
+00:00:16.111 --> 00:00:17.410
+<v Narrator>It can ask.
+
+7
+00:00:17.460 --> 00:00:20.730
+<v Narrator>The input function shows
+a question on the screen.
+
+8
+00:00:20.780 --> 00:00:23.088
+<v Narrator>That question is called the prompt.
+
+9
+00:00:24.238 --> 00:00:25.992
+<v Narrator>Then Python waits.
+
+10
+00:00:26.042 --> 00:00:30.420
+<v Narrator>Nothing moves until somebody
+types an answer and presses Enter.
+
+11
+00:00:32.171 --> 00:00:35.119
+<v Narrator>Raj types twelve, and presses Enter.
+
+12
+00:00:35.169 --> 00:00:38.209
+<v Narrator>The answer goes into
+the box called weight.
+
+13
+00:00:39.460 --> 00:00:41.247
+<v Narrator>Now work out the dose.
+
+14
+00:00:41.297 --> 00:00:44.344
+<v Narrator>Multiply the weight by ten, and print it.
+
+15
+00:00:45.094 --> 00:00:47.642
+<v Narrator>Before you look, make a guess.
+
+16
+00:00:47.692 --> 00:00:49.785
+<v Narrator>What dose will the screen show?
+
+17
+00:00:51.935 --> 00:00:52.977
+<v Narrator>Look at that!
+
+18
+00:00:53.027 --> 00:00:54.725
+<v Narrator>It is not a dose at all.
+
+19
+00:00:54.775 --> 00:00:57.730
+<v Narrator>Python wrote the same
+digits again and again.
+
+20
+00:00:59.279 --> 00:01:01.408
+<v Narrator>And Python showed no error.
+
+21
+00:01:01.458 --> 00:01:03.970
+<v Narrator>It did exactly what the code said.
+
+22
+00:01:04.021 --> 00:01:08.361
+<v Narrator>So always read the answer,
+and ask if it makes sense.
+
+23
+00:01:09.711 --> 00:01:12.508
+<v Narrator>Open the box, and you will see why.
+
+24
+00:01:12.558 --> 00:01:14.929
+<v Narrator>The answer is in quotes.
+
+25
+00:01:14.979 --> 00:01:17.244
+<v Narrator>It is text, not a number.
+
+26
+00:01:18.594 --> 00:01:19.889
+<v Narrator>This is the rule.
+
+27
+00:01:19.939 --> 00:01:23.775
+<v Narrator>Input always gives text, even
+when somebody types a number.
+
+28
+00:01:25.225 --> 00:01:26.055
+<v Narrator>Why?
+
+29
+00:01:26.105 --> 00:01:29.069
+<v Narrator>Because Python cannot guess what you mean.
+
+30
+00:01:29.119 --> 00:01:33.670
+<v Narrator>A name, a phone number and a
+weight all come from the same keys.
+
+31
+00:01:34.920 --> 00:01:38.860
+<v Narrator>And when the star meets
+text, it does not multiply.
+
+32
+00:01:38.910 --> 00:01:40.546
+<v Narrator>It repeats the text.
+
+33
+00:01:41.896 --> 00:01:44.149
+<v Narrator>So convert the answer straight away.
+
+34
+00:01:44.200 --> 00:01:48.222
+<v Narrator>Put float around input, and
+the text becomes a number.
+
+35
+00:01:49.371 --> 00:01:51.094
+<v Narrator>Read it from the inside.
+
+36
+00:01:51.145 --> 00:01:53.760
+<v Narrator>First, input gives the text.
+
+37
+00:01:53.810 --> 00:01:56.891
+<v Narrator>Then float turns that text into a number.
+
+38
+00:01:58.440 --> 00:02:00.785
+<v Narrator>Run it again, with the same answer.
+
+39
+00:02:00.836 --> 00:02:04.360
+<v Narrator>Now the dose is one hundred
+and twenty milligrams.
+
+40
+00:02:05.909 --> 00:02:07.022
+<v Narrator>Why float?
+
+41
+00:02:07.072 --> 00:02:09.541
+<v Narrator>Because a weight can have a decimal point.
+
+42
+00:02:09.591 --> 00:02:13.244
+<v Narrator>For things you count,
+like tablets, use int.
+
+43
+00:02:14.494 --> 00:02:18.230
+<v Narrator>Now the next child, who weighs
+eight point five kilograms.
+
+44
+00:02:18.280 --> 00:02:20.099
+<v Narrator>The program stays the same.
+
+45
+00:02:20.149 --> 00:02:22.093
+<v Narrator>Only the answer changes.
+
+46
+00:02:23.543 --> 00:02:24.691
+<v Narrator>One more tip.
+
+47
+00:02:24.741 --> 00:02:27.195
+<v Narrator>Write the unit inside your question.
+
+48
+00:02:27.245 --> 00:02:30.765
+<v Narrator>Then people type only the
+number, and nothing else.
+
+49
+00:02:32.015 --> 00:02:34.562
+<v Narrator>For the exam, remember this.
+
+50
+00:02:34.612 --> 00:02:37.022
+<v Narrator>Input always gives a string.
+
+51
+00:02:37.072 --> 00:02:40.163
+<v Narrator>For whole numbers, use the int function.
+
+52
+00:02:40.213 --> 00:02:43.449
+<v Narrator>For decimal numbers,
+use the float function.
+
+53
+00:02:45.199 --> 00:02:46.131
+<v Narrator>Your turn.
+
+54
+00:02:46.181 --> 00:02:50.927
+<v Narrator>A program asks for a number,
+but nobody converts the answer.
+
+55
+00:02:50.977 --> 00:02:52.933
+<v Narrator>What will the star do with it?
+

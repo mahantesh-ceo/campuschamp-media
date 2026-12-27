@@ -70,14 +70,18 @@ def check_numbers(bid, say):
         if len(hits) > 1 and hits not in SINGLE_QUANTITIES:
             problems.append(f"{bid}: {len(hits)} number-words in one sentence: {sent!r} -> {hits}")
 
+# A beat with typed=[...] runs with those answers given to input(), echoed after the prompt as a screen shows them.
+ECHO = "_answers = {!r}\ndef input(prompt=''):\n    answer = _answers.pop(0)\n    print(f'{{prompt}}{{answer}}')\n    return answer\n"
+
+
 def verify_outputs(ep):
     groups, cur = [], None
     for b in ep['beats']:
         code = b.get('code')
         if code is None:
             cur = None; continue
-        if cur is None or cur['code'] != code:
-            cur = {'code': code, 'beats': []}; groups.append(cur)
+        if cur is None or cur['code'] != code or cur['typed'] != b.get('typed'):
+            cur = {'code': code, 'typed': b.get('typed'), 'beats': []}; groups.append(cur)
         cur['beats'].append(b)
     for g in groups:
         for b in g['beats']:
@@ -86,7 +90,7 @@ def verify_outputs(ep):
         revealed = [line for b in g['beats'] for line in b.get('out', [])]
         if not revealed:
             continue
-        actual = run(g['code']).rstrip('\n').split('\n')
+        actual = run((ECHO.format(g['typed']) if g['typed'] else '') + g['code']).rstrip('\n').split('\n')
         if revealed != actual:
             problems.append(f"{ep['bite']}: output mismatch for code {g['code']!r}\n  shown:  {revealed}\n  python: {actual}")
 

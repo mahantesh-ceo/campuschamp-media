@@ -699,6 +699,13 @@
         "kind": "animation",
         "ref": "input"
       },
+      "film": {
+        "mp4": "media/bp101t/1-5/en/series-c2.mp4",
+        "poster": "media/bp101t/1-5/en/series-c2.jpg",
+        "captions": "media/bp101t/1-5/en/series-c2.vtt",
+        "seconds": 175,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "x = input(\"Number: \") and the user types 20. What does print(x * 2) show?",
