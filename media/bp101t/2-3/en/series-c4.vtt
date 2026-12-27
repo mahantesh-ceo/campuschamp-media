@@ -1,0 +1,256 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:03.394
+<v Narrator>A delivery reaches Campus Pharmacy.
+
+2
+00:00:03.444 --> 00:00:05.407
+<v Narrator>There are four boxes of syrup.
+
+3
+00:00:05.457 --> 00:00:09.584
+<v Narrator>The number on each box tells
+how many bottles are inside.
+
+4
+00:00:10.535 --> 00:00:12.429
+<v Narrator>Raj wants a single number.
+
+5
+00:00:12.479 --> 00:00:14.574
+<v Narrator>How many bottles came in all?
+
+6
+00:00:14.624 --> 00:00:16.074
+<v Narrator>Here it is easy.
+
+7
+00:00:16.125 --> 00:00:19.906
+<v Narrator>But on a busy day, there
+can be a hundred boxes.
+
+8
+00:00:21.055 --> 00:00:22.964
+<v Narrator>So watch how he works.
+
+9
+00:00:23.014 --> 00:00:24.446
+<v Narrator>He takes a box.
+
+10
+00:00:24.497 --> 00:00:26.889
+<v Narrator>He adds its number to the counter.
+
+11
+00:00:26.939 --> 00:00:30.643
+<v Narrator>Then he takes the next box,
+and does the same thing again.
+
+12
+00:00:31.893 --> 00:00:35.660
+<v Narrator>Doing the same steps again
+and again is called a loop.
+
+13
+00:00:37.010 --> 00:00:38.261
+<v Narrator>Let us write it.
+
+14
+00:00:38.311 --> 00:00:42.159
+<v Narrator>The numbers go into a list,
+inside square brackets.
+
+15
+00:00:43.309 --> 00:00:45.163
+<v Narrator>The counter starts at zero.
+
+16
+00:00:45.213 --> 00:00:50.677
+<v Narrator>This line comes before the loop, because
+Raj clears the counter only once.
+
+17
+00:00:51.928 --> 00:00:52.992
+<v Narrator>Now the loop.
+
+18
+00:00:53.042 --> 00:00:56.345
+<v Narrator>The line says, for n in boxes.
+
+19
+00:00:56.395 --> 00:00:57.854
+<v Narrator>Read it like this.
+
+20
+00:00:57.904 --> 00:01:01.233
+<v Narrator>For each number in boxes,
+do the lines below.
+
+21
+00:01:02.584 --> 00:01:05.659
+<v Narrator>In every round, n holds the next number.
+
+22
+00:01:05.709 --> 00:01:08.446
+<v Narrator>And the line inside adds it to the total.
+
+23
+00:01:08.496 --> 00:01:11.168
+<v Narrator>After the loop, we print the total.
+
+24
+00:01:12.519 --> 00:01:14.064
+<v Narrator>Let us run it slowly.
+
+25
+00:01:14.114 --> 00:01:16.873
+<v Narrator>In the first round, n is twelve.
+
+26
+00:01:16.923 --> 00:01:19.772
+<v Narrator>The total goes from zero to that number.
+
+27
+00:01:21.222 --> 00:01:24.290
+<v Narrator>Then Python goes back
+to the top of the loop.
+
+28
+00:01:24.340 --> 00:01:25.907
+<v Narrator>Now n is eight.
+
+29
+00:01:25.958 --> 00:01:27.965
+<v Narrator>The total becomes twenty.
+
+30
+00:01:29.415 --> 00:01:30.978
+<v Narrator>Back to the top again.
+
+31
+00:01:31.029 --> 00:01:33.631
+<v Narrator>The next box has twenty bottles.
+
+32
+00:01:33.681 --> 00:01:34.871
+<v Narrator>Make a guess.
+
+33
+00:01:34.921 --> 00:01:36.347
+<v Narrator>What is the total now?
+
+34
+00:01:38.697 --> 00:01:39.994
+<v Narrator>It is forty.
+
+35
+00:01:40.044 --> 00:01:42.396
+<v Narrator>Then the last box adds five more.
+
+36
+00:01:42.447 --> 00:01:44.821
+<v Narrator>The total becomes forty-five.
+
+37
+00:01:46.371 --> 00:01:49.817
+<v Narrator>There are no more boxes, so the loop ends.
+
+38
+00:01:49.868 --> 00:01:53.966
+<v Narrator>Python moves on to the last
+line, and prints the total.
+
+39
+00:01:55.316 --> 00:01:58.805
+<v Narrator>Each round of a loop is
+also called an iteration.
+
+40
+00:01:58.855 --> 00:02:01.088
+<v Narrator>This list had four numbers.
+
+41
+00:02:01.139 --> 00:02:03.892
+<v Narrator>So the loop made four iterations.
+
+42
+00:02:05.342 --> 00:02:06.937
+<v Narrator>Now look at the last line.
+
+43
+00:02:06.987 --> 00:02:09.018
+<v Narrator>It starts at the left edge.
+
+44
+00:02:09.068 --> 00:02:12.218
+<v Narrator>So it runs only once, after the loop.
+
+45
+00:02:12.269 --> 00:02:14.737
+<v Narrator>What if we push it four spaces in?
+
+46
+00:02:16.686 --> 00:02:18.496
+<v Narrator>Now it is inside the loop.
+
+47
+00:02:18.547 --> 00:02:20.865
+<v Narrator>So it runs in every round.
+
+48
+00:02:20.915 --> 00:02:23.691
+<v Narrator>You see the total growing, line by line.
+
+49
+00:02:25.441 --> 00:02:28.329
+<v Narrator>And on that busy day with a hundred boxes?
+
+50
+00:02:28.379 --> 00:02:30.621
+<v Narrator>Raj changes only the list.
+
+51
+00:02:30.671 --> 00:02:32.466
+<v Narrator>The loop stays the same.
+
+52
+00:02:33.816 --> 00:02:36.298
+<v Narrator>For the exam, remember this.
+
+53
+00:02:36.348 --> 00:02:40.217
+<v Narrator>A for loop runs its block for each value.
+
+54
+00:02:40.267 --> 00:02:43.385
+<v Narrator>Start the total at zero, before the loop.
+
+55
+00:02:43.435 --> 00:02:45.434
+<v Narrator>Add to it inside the loop.
+
+56
+00:02:45.484 --> 00:02:47.489
+<v Narrator>After the loop, print it.
+
+57
+00:02:49.239 --> 00:02:50.213
+<v Narrator>Your turn.
+
+58
+00:02:50.263 --> 00:02:53.051
+<v Narrator>You will see a loop that adds numbers.
+
+59
+00:02:53.101 --> 00:02:54.823
+<v Narrator>Draw a small table.
+
+60
+00:02:54.874 --> 00:02:58.578
+<v Narrator>Write n, and the total, for every round.
+
+61
+00:02:58.628 --> 00:03:00.573
+<v Narrator>What is the total at the end?
+

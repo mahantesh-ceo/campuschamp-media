@@ -785,6 +785,13 @@
       "id": "c4",
       "title": "Adding up with a loop",
       "md": "To add up values, start a **total** at 0 **before** the loop, and add to it **inside** the loop. This is called an **accumulator**.\n\nAn adult's paracetamol doses for one day:\n\n```python\ndoses = [500, 500, 650, 500]\ntotal = 0\nfor dose in doses:\n    total += dose\nprint(\"Total today:\", total, \"mg\")\nif total > 4000:\n    print(\"Above the daily limit!\")\n```\n\nThis prints `Total today: 2150 mg`. Nothing else prints, because 2150 is not above 4000 mg, the usual daily limit for adults.\n\n`total += dose` is the shortcut from Lesson 1.4: it means `total = total + dose`.\n\n> **Start the total outside the loop.** If total = 0 is inside the loop, it goes back to 0 every time round, and you only get the last value.",
+      "film": {
+        "mp4": "media/bp101t/2-3/en/series-c4.mp4",
+        "poster": "media/bp101t/2-3/en/series-c4.jpg",
+        "captions": "media/bp101t/2-3/en/series-c4.vtt",
+        "seconds": 183,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "What does this print?",

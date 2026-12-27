@@ -1,0 +1,210 @@
+[
+ {
+  "bite": "c4",
+  "episode": 1,
+  "title": "The for loop: adding up, one round at a time",
+  "idea": "A for loop runs its block once for each value. Start the total at 0 before the loop, add to it inside the loop, and use it after the loop.",
+  "check": "MCQ: \"What does this print?\"",
+  "covers": "explanation: for loop, loop variable, iteration (c1), a list of values (c3), accumulator (c4); animation loop; exam note.",
+  "setting": "A delivery at Campus Pharmacy: four boxes on a belt pass one by one; a trace table fills round by round. Narrator only.",
+  "words": 407,
+  "seconds": 224,
+  "beats": [
+   {
+    "id": "c4-01",
+    "speaker": "host",
+    "say": "A delivery reaches Campus Pharmacy. There are four boxes of syrup. The number on each box tells how many bottles are inside.",
+    "screen": "Indigo sky, small planet. Four boxes roll in on a belt: 12, 8, 20, 5.",
+    "part": "The problem",
+    "start": 0.0,
+    "seconds": 12.0
+   },
+   {
+    "id": "c4-02",
+    "speaker": "host",
+    "say": "Raj wants a single number. How many bottles came in all? Here it is easy. But on a busy day, there can be a hundred boxes.",
+    "screen": "Raj, Campus Pharmacy pill. A big question mark on a counter; more and more boxes behind.",
+    "part": "The problem",
+    "start": 12.0,
+    "seconds": 14.0
+   },
+   {
+    "id": "c4-03",
+    "speaker": "host",
+    "say": "So watch how he works. He takes a box. He adds its number to the counter. Then he takes the next box, and does the same thing again.",
+    "screen": "Box after box passes the counter; an arrow goes round.",
+    "part": "Again and again",
+    "start": 26.0,
+    "seconds": 15.0
+   },
+   {
+    "id": "c4-04",
+    "speaker": "host",
+    "say": "Doing the same steps again and again is called a loop.",
+    "screen": "New word: LOOP, the same steps, again and again.",
+    "part": "Again and again",
+    "start": 41.0,
+    "seconds": 6.5
+   },
+   {
+    "id": "c4-05",
+    "speaker": "host",
+    "say": "Let us write it. The numbers go into a list, inside square brackets.",
+    "screen": "boxes = [12, 8, 20, 5] types in; the brackets are ringed.",
+    "code": "boxes = [12, 8, 20, 5]",
+    "highlight": 1,
+    "part": "Write it",
+    "start": 47.5,
+    "seconds": 7.5
+   },
+   {
+    "id": "c4-06",
+    "speaker": "host",
+    "say": "The counter starts at zero. This line comes before the loop, because Raj clears the counter only once.",
+    "screen": "total = 0 types in; the counter shows 0.",
+    "code": "boxes = [12, 8, 20, 5]\ntotal = 0",
+    "highlight": 2,
+    "part": "Write it",
+    "start": 55.0,
+    "seconds": 10.0
+   },
+   {
+    "id": "c4-07",
+    "speaker": "host",
+    "say": "Now the loop. The line says, for n in boxes. Read it like this. For each number in boxes, do the lines below.",
+    "screen": "for n in boxes: types in; the colon at the end.",
+    "code": "boxes = [12, 8, 20, 5]\ntotal = 0\nfor n in boxes:\n    total += n",
+    "highlight": 3,
+    "part": "Write it",
+    "start": 65.0,
+    "seconds": 12.5
+   },
+   {
+    "id": "c4-08",
+    "speaker": "host",
+    "say": "In every round, n holds the next number. And the line inside adds it to the total. After the loop, we print the total.",
+    "screen": "total += n and print(total) type in; n is shown as a small box that will hold each number.",
+    "code": "boxes = [12, 8, 20, 5]\ntotal = 0\nfor n in boxes:\n    total += n\nprint(total)",
+    "highlight": 4,
+    "part": "Write it",
+    "start": 77.5,
+    "seconds": 13.0
+   },
+   {
+    "id": "c4-09",
+    "speaker": "host",
+    "say": "Let us run it slowly. In the first round, n is twelve. The total goes from zero to that number.",
+    "screen": "The box 12 moves under the counter; the table shows round 1, n 12, total 12.",
+    "code": "boxes = [12, 8, 20, 5]\ntotal = 0\nfor n in boxes:\n    total += n\nprint(total)",
+    "highlight": 4,
+    "part": "Round by round",
+    "start": 90.5,
+    "seconds": 11.0
+   },
+   {
+    "id": "c4-10",
+    "speaker": "host",
+    "say": "Then Python goes back to the top of the loop. Now n is eight. The total becomes twenty.",
+    "screen": "The bar jumps back to the for line. Round 2, n 8, total 20.",
+    "code": "boxes = [12, 8, 20, 5]\ntotal = 0\nfor n in boxes:\n    total += n\nprint(total)",
+    "highlight": 4,
+    "part": "Round by round",
+    "start": 101.5,
+    "seconds": 10.0
+   },
+   {
+    "id": "c4-11",
+    "speaker": "host",
+    "say": "Back to the top again. The next box has twenty bottles. Make a guess. What is the total now?",
+    "screen": "Round 3, n 20, total ?. A held pause.",
+    "code": "boxes = [12, 8, 20, 5]\ntotal = 0\nfor n in boxes:\n    total += n\nprint(total)",
+    "highlight": 3,
+    "part": "Round by round",
+    "start": 111.5,
+    "seconds": 10.5
+   },
+   {
+    "id": "c4-12",
+    "speaker": "host",
+    "say": "It is forty. Then the last box adds five more. The total becomes forty-five.",
+    "screen": "Round 3 total 40; round 4, n 5, total 45.",
+    "code": "boxes = [12, 8, 20, 5]\ntotal = 0\nfor n in boxes:\n    total += n\nprint(total)",
+    "highlight": 4,
+    "part": "Round by round",
+    "start": 122.0,
+    "seconds": 8.5
+   },
+   {
+    "id": "c4-13",
+    "speaker": "host",
+    "say": "There are no more boxes, so the loop ends. Python moves on to the last line, and prints the total.",
+    "screen": "The bar leaves the loop; output 45.",
+    "code": "boxes = [12, 8, 20, 5]\ntotal = 0\nfor n in boxes:\n    total += n\nprint(total)",
+    "highlight": 5,
+    "output": "45",
+    "part": "After the loop",
+    "start": 130.5,
+    "seconds": 11.0
+   },
+   {
+    "id": "c4-14",
+    "speaker": "host",
+    "say": "Each round of a loop is also called an iteration. This list had four numbers. So the loop made four iterations.",
+    "screen": "The four rows of the table light up. New word: ITERATION.",
+    "part": "After the loop",
+    "start": 141.5,
+    "seconds": 11.5
+   },
+   {
+    "id": "c4-15",
+    "speaker": "host",
+    "say": "Now look at the last line. It starts at the left edge. So it runs only once, after the loop. What if we push it four spaces in?",
+    "screen": "print(total) slides under total += n.",
+    "code": "boxes = [12, 8, 20, 5]\ntotal = 0\nfor n in boxes:\n    total += n\n    print(total)",
+    "highlight": 5,
+    "part": "Inside or outside?",
+    "start": 153.0,
+    "seconds": 15.0
+   },
+   {
+    "id": "c4-16",
+    "speaker": "host",
+    "say": "Now it is inside the loop. So it runs in every round. You see the total growing, line by line.",
+    "screen": "Output: 12, 20, 40, 45, one line for each round.",
+    "code": "boxes = [12, 8, 20, 5]\ntotal = 0\nfor n in boxes:\n    total += n\n    print(total)",
+    "highlight": 5,
+    "output": "12\n20\n40\n45",
+    "part": "Inside or outside?",
+    "start": 168.0,
+    "seconds": 11.0
+   },
+   {
+    "id": "c4-17",
+    "speaker": "host",
+    "say": "And on that busy day with a hundred boxes? Raj changes only the list. The loop stays the same.",
+    "screen": "The list grows longer; the two loop lines do not change.",
+    "part": "Why loops matter",
+    "start": 179.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c4-18",
+    "speaker": "host",
+    "say": "For the exam, remember this. A for loop runs its block for each value. Start the total at zero, before the loop. Add to it inside the loop. After the loop, print it.",
+    "screen": "EXAM NOTE sticky: Before, total = 0; Inside, total += n; After, print(total).",
+    "part": "Exam note",
+    "start": 189.5,
+    "seconds": 17.5
+   },
+   {
+    "id": "c4-19",
+    "speaker": "host",
+    "say": "Your turn. You will see a loop that adds numbers. Draw a small table. Write n, and the total, for every round. What is the total at the end?",
+    "screen": "An empty table: round, n, total. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 207.0,
+    "seconds": 16.9
+   }
+  ]
+ }
+]
