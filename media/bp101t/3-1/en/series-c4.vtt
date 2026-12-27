@@ -1,0 +1,225 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:04.966
+<v Narrator>Every evening, Raj writes
+down how many strips he sold.
+
+2
+00:00:05.016 --> 00:00:08.471
+<v Narrator>From Monday to Friday,
+he has five numbers.
+
+3
+00:00:09.521 --> 00:00:12.393
+<v Narrator>We could make a new
+variable for every day.
+
+4
+00:00:12.443 --> 00:00:16.419
+<v Narrator>But after a year, that would
+be hundreds of variables.
+
+5
+00:00:16.469 --> 00:00:17.900
+<v Narrator>There is a better way.
+
+6
+00:00:19.150 --> 00:00:20.926
+<v Narrator>It is called a list.
+
+7
+00:00:20.976 --> 00:00:25.180
+<v Narrator>A list keeps many values, in
+order, under a single name.
+
+8
+00:00:26.530 --> 00:00:30.731
+<v Narrator>We write it in square brackets,
+with a comma between the values.
+
+9
+00:00:31.981 --> 00:00:34.273
+<v Narrator>Every value has a place number.
+
+10
+00:00:34.323 --> 00:00:36.163
+<v Narrator>We call it the index.
+
+11
+00:00:36.214 --> 00:00:37.696
+<v Narrator>And be careful here.
+
+12
+00:00:37.746 --> 00:00:40.056
+<v Narrator>Python starts to count at zero.
+
+13
+00:00:41.405 --> 00:00:45.425
+<v Narrator>So to get the first value, we
+write zero in the brackets.
+
+14
+00:00:45.475 --> 00:00:47.315
+<v Narrator>It prints thirty.
+
+15
+00:00:48.565 --> 00:00:50.355
+<v Narrator>What about index two?
+
+16
+00:00:50.405 --> 00:00:51.608
+<v Narrator>Make a guess.
+
+17
+00:00:53.958 --> 00:00:56.335
+<v Narrator>It is twenty, the third box.
+
+18
+00:00:56.385 --> 00:00:58.316
+<v Narrator>Because we started at zero.
+
+19
+00:00:59.666 --> 00:01:02.438
+<v Narrator>Now the owner asks for a part of the week.
+
+20
+00:01:02.488 --> 00:01:05.333
+<v Narrator>Only Tuesday, Wednesday and Thursday.
+
+21
+00:01:05.383 --> 00:01:08.066
+<v Narrator>How do we take a part of a list?
+
+22
+00:01:09.416 --> 00:01:12.706
+<v Narrator>Do you remember how we cut
+a piece out of a string?
+
+23
+00:01:12.756 --> 00:01:14.724
+<v Narrator>A list works the same way.
+
+24
+00:01:14.774 --> 00:01:16.438
+<v Narrator>We take a slice.
+
+25
+00:01:16.488 --> 00:01:21.050
+<v Narrator>In the brackets, we write where to
+start, a colon, and where to stop.
+
+26
+00:01:22.399 --> 00:01:24.339
+<v Narrator>Think of a pair of scissors.
+
+27
+00:01:24.389 --> 00:01:27.901
+<v Narrator>Every index stands at
+the left edge of its box.
+
+28
+00:01:27.951 --> 00:01:31.036
+<v Narrator>We cut at the start,
+and we cut at the stop.
+
+29
+00:01:32.386 --> 00:01:35.959
+<v Narrator>What is between the cuts
+comes out, as a new list.
+
+30
+00:01:37.310 --> 00:01:39.455
+<v Narrator>Look at the box at index four.
+
+31
+00:01:39.505 --> 00:01:41.355
+<v Narrator>It is not in the slice.
+
+32
+00:01:41.405 --> 00:01:42.883
+<v Narrator>We cut before it.
+
+33
+00:01:42.933 --> 00:01:46.025
+<v Narrator>So the start is in, and the stop is out.
+
+34
+00:01:47.375 --> 00:01:49.258
+<v Narrator>And here is a quick check.
+
+35
+00:01:49.308 --> 00:01:52.764
+<v Narrator>Stop minus start tells you
+how many values you get.
+
+36
+00:01:54.114 --> 00:01:55.717
+<v Narrator>Is our list broken now?
+
+37
+00:01:55.767 --> 00:01:56.355
+<v Narrator>No.
+
+38
+00:01:56.406 --> 00:01:59.817
+<v Narrator>Print the list, and all
+the values are still there.
+
+39
+00:01:59.867 --> 00:02:02.035
+<v Narrator>A slice is only a copy.
+
+40
+00:02:03.384 --> 00:02:05.440
+<v Narrator>You can also leave out a number.
+
+41
+00:02:05.491 --> 00:02:09.408
+<v Narrator>With no start, Python
+begins at the first value.
+
+42
+00:02:10.657 --> 00:02:13.588
+<v Narrator>With no stop, it goes on to the end.
+
+43
+00:02:14.938 --> 00:02:17.234
+<v Narrator>For the exam, remember this.
+
+44
+00:02:17.284 --> 00:02:19.122
+<v Narrator>The first index is zero.
+
+45
+00:02:19.172 --> 00:02:21.296
+<v Narrator>The start is in the slice.
+
+46
+00:02:21.346 --> 00:02:22.713
+<v Narrator>The stop is not.
+
+47
+00:02:22.763 --> 00:02:25.333
+<v Narrator>And the list itself does not change.
+
+48
+00:02:27.083 --> 00:02:28.179
+<v Narrator>Your turn.
+
+49
+00:02:28.229 --> 00:02:30.660
+<v Narrator>You will see a list and a slice.
+
+50
+00:02:30.710 --> 00:02:33.464
+<v Narrator>Write the index under every value.
+
+51
+00:02:33.515 --> 00:02:34.803
+<v Narrator>Draw the cuts.
+
+52
+00:02:34.853 --> 00:02:37.018
+<v Narrator>Which values are between them?
+
