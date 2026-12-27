@@ -1,0 +1,200 @@
+[
+ {
+  "bite": "c3",
+  "episode": 1,
+  "title": "Functions: return or print?",
+  "idea": "A function is a small machine: something goes in, an answer comes back. return hands the answer to the program; print only shows it on the screen.",
+  "check": "MCQ: \"What does this print?\"",
+  "covers": "explanation: def, a call (c1), a parameter (c2), return and None (c3); animation call; exam note.",
+  "setting": "Raj works out the price of tablet strips all day, so the film builds a machine for it. Narrator only.",
+  "words": 349,
+  "seconds": 194,
+  "beats": [
+   {
+    "id": "c3-01",
+    "speaker": "host",
+    "say": "At Campus Pharmacy, each strip of tablets costs twenty rupees. All day long, Raj does the same sum. The number of strips, times the price.",
+    "screen": "Indigo sky, small planet. Strips on a counter; the same sum again and again.",
+    "part": "The problem",
+    "start": 0.0,
+    "seconds": 13.5
+   },
+   {
+    "id": "c3-02",
+    "speaker": "host",
+    "say": "So let us build a small machine for it. He puts in the number of strips. The machine does the sum, and gives the answer back.",
+    "screen": "A machine with a funnel on top and a way out on the side.",
+    "part": "The problem",
+    "start": 13.5,
+    "seconds": 14.0
+   },
+   {
+    "id": "c3-03",
+    "speaker": "host",
+    "say": "In Python, a machine like this is called a function. It has a name, and it does a single job.",
+    "screen": "New word: FUNCTION, a block of code with a name.",
+    "part": "A machine with a name",
+    "start": 27.5,
+    "seconds": 11.0
+   },
+   {
+    "id": "c3-04",
+    "speaker": "host",
+    "say": "The word def tells Python, I am building a function. Its name is price. In the brackets, we write what it needs. The number of strips.",
+    "screen": "def price(strips): types in; the machine gets its name plate and its funnel label.",
+    "code": "def price(strips):\n    return strips * 20",
+    "highlight": 1,
+    "part": "Build it",
+    "start": 38.5,
+    "seconds": 14.0
+   },
+   {
+    "id": "c3-05",
+    "speaker": "host",
+    "say": "Inside, it does the sum. And the word return gives the answer back.",
+    "screen": "return strips * 20 types in; the way out lights up.",
+    "code": "def price(strips):\n    return strips * 20",
+    "highlight": 2,
+    "part": "Build it",
+    "start": 52.5,
+    "seconds": 7.5
+   },
+   {
+    "id": "c3-06",
+    "speaker": "host",
+    "say": "Run it now, and nothing happens. We built the machine, but nobody used it.",
+    "screen": "Run; the output stays empty; the machine sleeps.",
+    "code": "def price(strips):\n    return strips * 20",
+    "highlight": 2,
+    "part": "Build it",
+    "start": 60.0,
+    "seconds": 8.0
+   },
+   {
+    "id": "c3-07",
+    "speaker": "host",
+    "say": "To use a function, we call it. We write its name, and put three in the brackets.",
+    "screen": "cost = price(3) types in.",
+    "code": "def price(strips):\n    return strips * 20\n\ncost = price(3)\nprint(cost)",
+    "highlight": 4,
+    "part": "Use it",
+    "start": 68.0,
+    "seconds": 9.5
+   },
+   {
+    "id": "c3-08",
+    "speaker": "host",
+    "say": "Now watch. Three goes in. The machine works out sixty. And return sends it back, to the place where we called.",
+    "screen": "3 drops into the funnel; the gears turn; 60 comes out and lands in the box cost.",
+    "code": "def price(strips):\n    return strips * 20\n\ncost = price(3)\nprint(cost)",
+    "highlight": 2,
+    "part": "Use it",
+    "start": 77.5,
+    "seconds": 11.5
+   },
+   {
+    "id": "c3-09",
+    "speaker": "host",
+    "say": "So the answer is in cost. We can print it.",
+    "screen": "Output 60.",
+    "code": "def price(strips):\n    return strips * 20\n\ncost = price(3)\nprint(cost)",
+    "highlight": 5,
+    "output": "60",
+    "part": "Use it",
+    "start": 89.0,
+    "seconds": 6.0
+   },
+   {
+    "id": "c3-10",
+    "speaker": "host",
+    "say": "And we can use it again. This customer wants home delivery, for ten rupees more. We add it to cost. The screen shows seventy.",
+    "screen": "print(cost + 10); output 70.",
+    "code": "def price(strips):\n    return strips * 20\n\ncost = price(3)\nprint(cost + 10)",
+    "highlight": 5,
+    "output": "70",
+    "part": "Use it",
+    "start": 95.0,
+    "seconds": 13.0
+   },
+   {
+    "id": "c3-11",
+    "speaker": "host",
+    "say": "Now look closely. We change only this word. Not return, but print.",
+    "screen": "return turns into print on line 2.",
+    "code": "def price(strips):\n    print(strips * 20)\n\ncost = price(3)\nprint(cost)",
+    "highlight": 2,
+    "part": "One word changes",
+    "start": 108.0,
+    "seconds": 7.0
+   },
+   {
+    "id": "c3-12",
+    "speaker": "host",
+    "say": "We run it with three strips again. Make a guess. What will the screen show?",
+    "screen": "The machine now has a screen, and its way out is closed. A held pause.",
+    "code": "def price(strips):\n    print(strips * 20)\n\ncost = price(3)\nprint(cost)",
+    "highlight": 4,
+    "part": "One word changes",
+    "start": 115.0,
+    "seconds": 8.5
+   },
+   {
+    "id": "c3-13",
+    "speaker": "host",
+    "say": "First, it shows sixty. That looks right. But then it shows None!",
+    "screen": "Output: 60, then None.",
+    "code": "def price(strips):\n    print(strips * 20)\n\ncost = price(3)\nprint(cost)",
+    "highlight": 5,
+    "output": "60\nNone",
+    "part": "One word changes",
+    "start": 123.5,
+    "seconds": 7.0
+   },
+   {
+    "id": "c3-14",
+    "speaker": "host",
+    "say": "This machine has a screen, but no way out. It showed the number to us. But it gave nothing back to the program.",
+    "screen": "60 on the machine's screen; the way out is closed; the box cost waits.",
+    "part": "What went wrong",
+    "start": 130.5,
+    "seconds": 12.5
+   },
+   {
+    "id": "c3-15",
+    "speaker": "host",
+    "say": "So cost holds None. That is the Python word for nothing. And you cannot add a delivery charge to nothing.",
+    "screen": "None in the box; cost + 10 is crossed out.",
+    "part": "What went wrong",
+    "start": 143.0,
+    "seconds": 11.0
+   },
+   {
+    "id": "c3-16",
+    "speaker": "host",
+    "say": "So remember the difference. Print shows a value to you. Return gives a value to the program.",
+    "screen": "Two cards: print, for your eyes; return, for the program.",
+    "part": "Return or print?",
+    "start": 154.0,
+    "seconds": 9.5
+   },
+   {
+    "id": "c3-17",
+    "speaker": "host",
+    "say": "For the exam, remember this. The word def builds a function. Its name with brackets calls it. Return sends the answer back. Without return, you get None.",
+    "screen": "EXAM NOTE sticky: def, call, return, no return.",
+    "part": "Exam note",
+    "start": 163.5,
+    "seconds": 14.5
+   },
+   {
+    "id": "c3-18",
+    "speaker": "host",
+    "say": "Your turn. You will see a short function, and a call. Follow the number. What goes in? What comes back? And what does the last line print?",
+    "screen": "A machine with a question mark at each end. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 178.0,
+    "seconds": 15.9
+   }
+  ]
+ }
+]

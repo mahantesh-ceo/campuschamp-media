@@ -1,0 +1,238 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:05.357
+<v Narrator>At Campus Pharmacy, each strip
+of tablets costs twenty rupees.
+
+2
+00:00:05.407 --> 00:00:08.571
+<v Narrator>All day long, Raj does the same sum.
+
+3
+00:00:08.621 --> 00:00:11.629
+<v Narrator>The number of strips, times the price.
+
+4
+00:00:12.680 --> 00:00:15.164
+<v Narrator>So let us build a small machine for it.
+
+5
+00:00:15.214 --> 00:00:17.307
+<v Narrator>He puts in the number of strips.
+
+6
+00:00:17.357 --> 00:00:20.470
+<v Narrator>The machine does the sum,
+and gives the answer back.
+
+7
+00:00:21.720 --> 00:00:25.619
+<v Narrator>In Python, a machine like
+this is called a function.
+
+8
+00:00:25.669 --> 00:00:29.058
+<v Narrator>It has a name, and it does a single job.
+
+9
+00:00:30.308 --> 00:00:34.742
+<v Narrator>The word def tells Python,
+I am building a function.
+
+10
+00:00:34.792 --> 00:00:36.644
+<v Narrator>Its name is price.
+
+11
+00:00:36.695 --> 00:00:39.922
+<v Narrator>In the brackets, we write what it needs.
+
+12
+00:00:39.972 --> 00:00:41.608
+<v Narrator>The number of strips.
+
+13
+00:00:42.858 --> 00:00:45.146
+<v Narrator>Inside, it does the sum.
+
+14
+00:00:45.196 --> 00:00:48.547
+<v Narrator>And the word return gives the answer back.
+
+15
+00:00:49.696 --> 00:00:52.353
+<v Narrator>Run it now, and nothing happens.
+
+16
+00:00:52.404 --> 00:00:55.414
+<v Narrator>We built the machine, but nobody used it.
+
+17
+00:00:56.763 --> 00:00:59.064
+<v Narrator>To use a function, we call it.
+
+18
+00:00:59.114 --> 00:01:02.552
+<v Narrator>We write its name, and
+put three in the brackets.
+
+19
+00:01:03.703 --> 00:01:04.708
+<v Narrator>Now watch.
+
+20
+00:01:04.758 --> 00:01:06.136
+<v Narrator>Three goes in.
+
+21
+00:01:06.186 --> 00:01:08.302
+<v Narrator>The machine works out sixty.
+
+22
+00:01:08.352 --> 00:01:11.880
+<v Narrator>And return sends it back, to
+the place where we called.
+
+23
+00:01:13.430 --> 00:01:15.564
+<v Narrator>So the answer is in cost.
+
+24
+00:01:15.614 --> 00:01:16.723
+<v Narrator>We can print it.
+
+25
+00:01:17.973 --> 00:01:19.711
+<v Narrator>And we can use it again.
+
+26
+00:01:19.761 --> 00:01:23.242
+<v Narrator>This customer wants home
+delivery, for ten rupees more.
+
+27
+00:01:23.292 --> 00:01:25.295
+<v Narrator>We add it to cost.
+
+28
+00:01:25.346 --> 00:01:27.188
+<v Narrator>The screen shows seventy.
+
+29
+00:01:28.538 --> 00:01:29.961
+<v Narrator>Now look closely.
+
+30
+00:01:30.012 --> 00:01:32.113
+<v Narrator>We change only this word.
+
+31
+00:01:32.163 --> 00:01:34.288
+<v Narrator>Not return, but print.
+
+32
+00:01:35.638 --> 00:01:37.880
+<v Narrator>We run it with three strips again.
+
+33
+00:01:37.930 --> 00:01:39.059
+<v Narrator>Make a guess.
+
+34
+00:01:39.109 --> 00:01:40.821
+<v Narrator>What will the screen show?
+
+35
+00:01:43.171 --> 00:01:45.357
+<v Narrator>First, it shows sixty.
+
+36
+00:01:45.408 --> 00:01:46.623
+<v Narrator>That looks right.
+
+37
+00:01:46.673 --> 00:01:48.943
+<v Narrator>But then it shows None!
+
+38
+00:01:50.493 --> 00:01:53.754
+<v Narrator>This machine has a screen, but no way out.
+
+39
+00:01:53.804 --> 00:01:55.797
+<v Narrator>It showed the number to us.
+
+40
+00:01:55.847 --> 00:01:58.712
+<v Narrator>But it gave nothing back to the program.
+
+41
+00:02:00.062 --> 00:02:01.722
+<v Narrator>So cost holds None.
+
+42
+00:02:01.772 --> 00:02:04.354
+<v Narrator>That is the Python word for nothing.
+
+43
+00:02:04.405 --> 00:02:07.327
+<v Narrator>And you cannot add a
+delivery charge to nothing.
+
+44
+00:02:08.677 --> 00:02:10.379
+<v Narrator>So remember the difference.
+
+45
+00:02:10.429 --> 00:02:12.196
+<v Narrator>Print shows a value to you.
+
+46
+00:02:12.246 --> 00:02:14.705
+<v Narrator>Return gives a value to the program.
+
+47
+00:02:16.056 --> 00:02:18.047
+<v Narrator>For the exam, remember this.
+
+48
+00:02:18.097 --> 00:02:20.560
+<v Narrator>The word def builds a function.
+
+49
+00:02:20.610 --> 00:02:22.807
+<v Narrator>Its name with brackets calls it.
+
+50
+00:02:22.857 --> 00:02:25.073
+<v Narrator>Return sends the answer back.
+
+51
+00:02:25.123 --> 00:02:27.620
+<v Narrator>Without return, you get None.
+
+52
+00:02:29.370 --> 00:02:30.326
+<v Narrator>Your turn.
+
+53
+00:02:30.376 --> 00:02:33.261
+<v Narrator>You will see a short function, and a call.
+
+54
+00:02:33.311 --> 00:02:34.649
+<v Narrator>Follow the number.
+
+55
+00:02:34.700 --> 00:02:35.893
+<v Narrator>What goes in?
+
+56
+00:02:35.943 --> 00:02:37.346
+<v Narrator>What comes back?
+
+57
+00:02:37.396 --> 00:02:39.617
+<v Narrator>And what does the last line print?
+
