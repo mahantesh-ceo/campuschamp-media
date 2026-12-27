@@ -1,0 +1,169 @@
+[
+ {
+  "bite": "c5",
+  "episode": 1,
+  "title": "Missing values: drop them or fill them?",
+  "idea": "An empty cell does not mean zero. It means nobody knows. pandas can skip it, drop the row, or fill the gap with an estimate such as the median. In a record, never fill: a filled value is invented.",
+  "check": "MCQ: \"What does this print?\"",
+  "covers": "explanation: NaN, mean() skips gaps, why zero is wrong, dropna(), subset, fillna() with the median, data integrity (c5); uses the median from 4.3; exam note.",
+  "setting": "A health check at a college: pulse and hours of sleep of five students. Narrator only.",
+  "words": 423,
+  "seconds": 228,
+  "beats": [
+   {
+    "id": "c5-01",
+    "speaker": "host",
+    "say": "There is a health check at a college. For five students, the nurse writes down the pulse, and the hours of sleep.",
+    "screen": "Indigo sky, small planet. Five students; a table with pulse and sleep fills up.",
+    "part": "Two gaps",
+    "start": 0.0,
+    "seconds": 12.0
+   },
+   {
+    "id": "c5-02",
+    "speaker": "host",
+    "say": "But the table has gaps. Ravi came late, so nobody took his pulse. And Meera forgot to say how long she sleeps. Pandas shows such a gap as N a N. It means, not a number.",
+    "screen": "Two cells stay empty; they turn into NaN.",
+    "part": "Two gaps",
+    "start": 12.0,
+    "seconds": 19.0
+   },
+   {
+    "id": "c5-03",
+    "speaker": "host",
+    "say": "What is the average pulse? We ask for the mean. Pandas simply skips the gap. It works with the values that are there.",
+    "screen": "p.mean(): 74.0; the gap is stepped over.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"health.csv\")\np = df[\"pulse\"]\nprint(p.mean())",
+    "highlight": 5,
+    "output": "74.0",
+    "part": "pandas skips",
+    "start": 31.0,
+    "seconds": 12.5
+   },
+   {
+    "id": "c5-04",
+    "speaker": "host",
+    "say": "Now somebody says, I do not like gaps. Let us write a zero there. The word for this is fill n a. What happens to the average? Make a guess.",
+    "screen": "fillna(0) types in; the gap becomes 0; question mark. A held pause.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"health.csv\")\np = df[\"pulse\"].fillna(0)\nprint(p.mean())",
+    "highlight": 4,
+    "part": "Is it zero?",
+    "start": 43.5,
+    "seconds": 16.0
+   },
+   {
+    "id": "c5-05",
+    "speaker": "host",
+    "say": "The average falls far too low. And think about it. A pulse of zero? But Ravi is alive and well. An empty cell does not mean zero. It means, we do not know.",
+    "screen": "59.2 in red; Ravi waves; empty is not zero.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"health.csv\")\np = df[\"pulse\"].fillna(0)\nprint(p.mean())",
+    "highlight": 5,
+    "output": "59.2",
+    "part": "Is it zero?",
+    "start": 59.5,
+    "seconds": 17.5
+   },
+   {
+    "id": "c5-06",
+    "speaker": "host",
+    "say": "So here are honest ways to handle a gap. You can choose to drop a row that has a gap. We write drop n a. How many rows will stay? Make a guess.",
+    "screen": "df.dropna() types in; question mark. A held pause.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"health.csv\")\nd = df.dropna()\nprint(len(d))",
+    "highlight": 4,
+    "part": "Drop",
+    "start": 77.0,
+    "seconds": 17.5
+   },
+   {
+    "id": "c5-07",
+    "speaker": "host",
+    "say": "Only three. Ravi is gone, and Meera is gone. But wait. Her pulse was fine. We wanted the pulse, and we threw a good value away.",
+    "screen": "Two rows slide out; Meera's 80 glows as it leaves.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"health.csv\")\nd = df.dropna()\nprint(len(d))",
+    "highlight": 5,
+    "output": "3",
+    "part": "Drop",
+    "start": 94.5,
+    "seconds": 14.0
+   },
+   {
+    "id": "c5-08",
+    "speaker": "host",
+    "say": "So tell pandas where to look. With the word subset, it checks only the column pulse. Now Meera stays, and only Ravi leaves.",
+    "screen": "subset=[\"pulse\"]; Meera's row comes back.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"health.csv\")\nd = df.dropna(subset=[\"pulse\"])\nprint(len(d))",
+    "highlight": 4,
+    "output": "4",
+    "part": "Drop",
+    "start": 108.5,
+    "seconds": 12.5
+   },
+   {
+    "id": "c5-09",
+    "speaker": "host",
+    "say": "The other way is to fill the gap with an estimate. A good choice is the median, the value in the middle. A single strange value cannot pull it.",
+    "screen": "The four sleep values in order; the middle glows: 6.5.",
+    "part": "Fill",
+    "start": 121.0,
+    "seconds": 15.5
+   },
+   {
+    "id": "c5-10",
+    "speaker": "host",
+    "say": "We take the column sleep, and fill the gap with its median. Meera gets this middle value. And the gap is closed.",
+    "screen": "fillna(s.median()); the gap becomes 6.5, drawn in another colour.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"health.csv\")\ns = df[\"sleep\"]\ns = s.fillna(s.median())\nprint(list(s))",
+    "highlight": 5,
+    "output": "[7.0, 6.0, 6.5, 8.0, 5.0]",
+    "part": "Fill",
+    "start": 136.5,
+    "seconds": 12.0
+   },
+   {
+    "id": "c5-11",
+    "speaker": "host",
+    "say": "But stop. Nobody measured this value. We made it up. In the record of a patient, or in the record of a lab, that is not allowed. There, a gap stays a gap, until somebody measures again.",
+    "screen": "A patient record with 6.5 stamped: invented; then the gap returns with a note.",
+    "part": "Be honest",
+    "start": 148.5,
+    "seconds": 19.5
+   },
+   {
+    "id": "c5-12",
+    "speaker": "host",
+    "say": "So fill only a copy, for example for a chart. And write in your report how you filled it.",
+    "screen": "A copy of the table goes to a chart; a note: filled with the median.",
+    "part": "Be honest",
+    "start": 168.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c5-13",
+    "speaker": "host",
+    "say": "Before you touch a gap, ask yourself. Which column do I need? Is this a record? And will people know what I did?",
+    "screen": "Three question cards.",
+    "part": "Which way?",
+    "start": 178.5,
+    "seconds": 12.5
+   },
+   {
+    "id": "c5-14",
+    "speaker": "host",
+    "say": "For the exam, remember this. N a N is a missing value, and it is not zero. Drop n a removes rows with a gap. Fill n a puts a value into the gap.",
+    "screen": "EXAM NOTE sticky: NaN, dropna(), fillna().",
+    "part": "Exam note",
+    "start": 191.0,
+    "seconds": 18.0
+   },
+   {
+    "id": "c5-15",
+    "speaker": "host",
+    "say": "Your turn. You will see a small table with some gaps, and the program calls drop n a. Go row by row. Is there a gap in it? How many rows will stay?",
+    "screen": "A table with question marks and gaps. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 209.0,
+    "seconds": 18.9
+   }
+  ]
+ }
+]

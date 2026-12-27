@@ -861,6 +861,13 @@
       "id": "c5",
       "title": "Missing values: drop them or fill them",
       "md": "Three gaps are left: two in dissolution and one in hardness. There are two ways to handle a gap: **drop** the row, or **fill** the gap with a value.\n\n```python\nimport pandas as pd\n\n# The QC lab's file, as it arrived\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,paracetamol,94.1,88,5.8\nB103,Metformin ,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,pending,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,\nB108,Paracetamol,102.2,90,6.6\n\"\"\"\nwith open(\"qc_raw.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_raw.csv\")\nqc[\"dissolution\"] = pd.to_numeric(qc[\"dissolution\"], errors=\"coerce\")\nqc = qc.drop_duplicates()\n\n# Choice 1: drop rows that have a gap\nprint(len(qc.dropna()))\ntested = qc.dropna(subset=[\"dissolution\"])\nprint(len(tested))\n\n# Choice 2: fill the gap with the median\nmiddle = qc[\"hardness\"].median()\nqc[\"hardness\"] = qc[\"hardness\"].fillna(middle)\nprint(middle)\nprint(qc[\"hardness\"].isna().sum())\n```\n```\n5\n6\n6.3\n0\n```\n\n**Drop.** A bare `dropna()` removes every row with a gap in **any** column: only 5 of 8 batches survive, and B107 goes even though its dissolution result, 83, was good. `dropna(subset=[\"dissolution\"])` looks only at that column and keeps all 6 tested batches. To average a column you need neither: `mean()` already skips `NaN`.\n\n**Fill.** `fillna()` puts a value into the gaps. The **median**, the middle value, is a common choice because one unusual batch cannot drag it the way it drags a mean. B107's hardness now reads 6.3 and the column has no gaps.\n\n> **Never fill a result in a QC record.** Nobody measured B107's hardness; 6.3 is an estimate. In a batch record a filled-in number is invented data, a data-integrity failure: leave it missing and have the batch tested. Use `fillna()` only on a copy made for analysis, such as a chart, and say in the report that you filled values and how.",
+      "film": {
+        "mp4": "media/bp101t/4-4/en/series-c5.mp4",
+        "poster": "media/bp101t/4-4/en/series-c5.jpg",
+        "captions": "media/bp101t/4-4/en/series-c5.vtt",
+        "seconds": 182,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "What does this print?",
