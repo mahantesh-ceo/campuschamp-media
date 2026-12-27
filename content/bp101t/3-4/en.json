@@ -823,6 +823,13 @@
       "id": "c5",
       "title": "Filtering with a condition",
       "md": "A comparison on an array gives an array of `True` and `False`, one for each item. Putting that inside square brackets keeps only the `True` items:\n\n```python\nimport numpy as np\n\nsugar = np.array([110, 126, 98, 140, 105])\nprint(sugar > 125)\nprint(sugar[sugar > 125])\nprint((sugar > 125).sum())\n```\n\nThis prints:\n\n```\n[False  True False  True False]\n[126 140]\n2\n```\n\nTwo readings were above 125. `True` counts as 1, so `.sum()` counts them. To combine conditions, use `&` (and) or `|` (or), with **brackets around each condition**: `sugar[(sugar > 100) & (sugar < 130)]`.\n\n> **Ready-made arrays.** np.arange(0, 25, 6) gives [0 6 12 18 24], like range(). np.linspace(0, 24, 5) gives 5 evenly spaced numbers from 0 to 24: you'll use it for time points in Unit V.",
+      "film": {
+        "mp4": "media/bp101t/3-4/en/series-c5.mp4",
+        "poster": "media/bp101t/3-4/en/series-c5.jpg",
+        "captions": "media/bp101t/3-4/en/series-c5.vtt",
+        "seconds": 164,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "What does this print?",

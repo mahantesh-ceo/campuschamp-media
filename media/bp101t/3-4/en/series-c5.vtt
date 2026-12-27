@@ -1,0 +1,216 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:04.083
+<v Narrator>Campus Pharmacy keeps
+its vaccines in a fridge.
+
+2
+00:00:04.133 --> 00:00:07.038
+<v Narrator>It must never be warmer
+than eight degrees.
+
+3
+00:00:07.088 --> 00:00:10.614
+<v Narrator>So every morning, Raj
+writes down the temperature.
+
+4
+00:00:11.865 --> 00:00:13.629
+<v Narrator>Which mornings were too warm?
+
+5
+00:00:13.679 --> 00:00:17.743
+<v Narrator>With a loop, we would look at
+the values one after the other.
+
+6
+00:00:17.793 --> 00:00:19.852
+<v Narrator>But there is a faster way.
+
+7
+00:00:21.102 --> 00:00:24.772
+<v Narrator>It is called NumPy, a toolbox for numbers.
+
+8
+00:00:24.822 --> 00:00:27.639
+<v Narrator>NumPy turns a list into an array.
+
+9
+00:00:27.689 --> 00:00:31.433
+<v Narrator>An array is a row of
+numbers that work together.
+
+10
+00:00:32.784 --> 00:00:37.012
+<v Narrator>First, we import NumPy,
+with the short name np.
+
+11
+00:00:37.062 --> 00:00:40.690
+<v Narrator>Then we give our list to np dot array.
+
+12
+00:00:40.741 --> 00:00:43.760
+<v Narrator>We call the result t, for temperature.
+
+13
+00:00:45.010 --> 00:00:46.832
+<v Narrator>Now we ask a question.
+
+14
+00:00:46.882 --> 00:00:49.760
+<v Narrator>Which values of t are more than eight?
+
+15
+00:00:49.810 --> 00:00:52.114
+<v Narrator>We ask it only once.
+
+16
+00:00:52.164 --> 00:00:53.335
+<v Narrator>Make a guess.
+
+17
+00:00:53.385 --> 00:00:55.059
+<v Narrator>What will Python print?
+
+18
+00:00:57.408 --> 00:00:59.980
+<v Narrator>Every value gets its own answer.
+
+19
+00:01:00.030 --> 00:01:03.534
+<v Narrator>False, True, False, True, False.
+
+20
+00:01:03.584 --> 00:01:07.247
+<v Narrator>We asked a single question,
+and we did not write a loop.
+
+21
+00:01:08.697 --> 00:01:11.730
+<v Narrator>This row of answers is called a mask.
+
+22
+00:01:11.780 --> 00:01:13.947
+<v Narrator>Think of a card with windows.
+
+23
+00:01:13.997 --> 00:01:17.714
+<v Narrator>Where the answer is True,
+there is an open window.
+
+24
+00:01:17.764 --> 00:01:20.180
+<v Narrator>Where it is False, it is closed.
+
+25
+00:01:21.530 --> 00:01:26.362
+<v Narrator>Now put the mask into square
+brackets, after the name of the array.
+
+26
+00:01:27.513 --> 00:01:29.941
+<v Narrator>The mask slides over the values.
+
+27
+00:01:29.991 --> 00:01:32.672
+<v Narrator>Only the ones in an open window stay.
+
+28
+00:01:32.723 --> 00:01:34.683
+<v Narrator>These are the warm mornings.
+
+29
+00:01:36.233 --> 00:01:38.895
+<v Narrator>You can read this line like a sentence.
+
+30
+00:01:38.945 --> 00:01:42.307
+<v Narrator>Give me t, where t is more than eight.
+
+31
+00:01:43.657 --> 00:01:46.193
+<v Narrator>And how many warm mornings were there?
+
+32
+00:01:46.243 --> 00:01:49.128
+<v Narrator>For Python, True counts as one.
+
+33
+00:01:49.178 --> 00:01:51.248
+<v Narrator>And False counts as zero.
+
+34
+00:01:51.298 --> 00:01:53.822
+<v Narrator>So we add up the mask, with sum.
+
+35
+00:01:55.172 --> 00:01:56.678
+<v Narrator>It prints two.
+
+36
+00:01:56.728 --> 00:01:58.718
+<v Narrator>Time to call the fridge mechanic.
+
+37
+00:02:00.169 --> 00:02:01.334
+<v Narrator>Now be careful.
+
+38
+00:02:01.384 --> 00:02:04.972
+<v Narrator>Can we ask the same question
+to the list, and not the array?
+
+39
+00:02:07.322 --> 00:02:09.424
+<v Narrator>No, we get a type error.
+
+40
+00:02:09.474 --> 00:02:12.765
+<v Narrator>A list cannot answer for
+all its values together.
+
+41
+00:02:12.815 --> 00:02:14.660
+<v Narrator>Only an array can.
+
+42
+00:02:14.710 --> 00:02:17.554
+<v Narrator>So change the list into an array first.
+
+43
+00:02:19.004 --> 00:02:21.526
+<v Narrator>For the exam, remember this.
+
+44
+00:02:21.576 --> 00:02:24.705
+<v Narrator>A question on an array
+gives True and False.
+
+45
+00:02:24.755 --> 00:02:28.178
+<v Narrator>In square brackets, it
+keeps only the True values.
+
+46
+00:02:28.228 --> 00:02:31.446
+<v Narrator>And the sum of the mask
+tells you how many.
+
+47
+00:02:33.196 --> 00:02:34.138
+<v Narrator>Your turn.
+
+48
+00:02:34.188 --> 00:02:37.011
+<v Narrator>You will see an array and a question.
+
+49
+00:02:37.061 --> 00:02:39.991
+<v Narrator>Write True or False under every value.
+
+50
+00:02:40.041 --> 00:02:41.376
+<v Narrator>Which values stay?
+

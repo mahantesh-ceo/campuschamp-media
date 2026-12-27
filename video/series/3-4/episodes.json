@@ -1,0 +1,182 @@
+[
+ {
+  "bite": "c5",
+  "episode": 1,
+  "title": "NumPy: keep only what you need",
+  "idea": "Ask an array one question and every value gets its own answer. That row of True and False is a mask: put it in the brackets, and only the True values stay.",
+  "check": "MCQ: \"What does this print?\"",
+  "covers": "explanation: import numpy, an array (c1), maths on the whole array (c2), a condition gives True and False, filtering, counting with sum (c5); exam note.",
+  "setting": "The vaccine fridge of Campus Pharmacy, measured on five mornings; it must not be warmer than 8 degrees. Narrator only.",
+  "words": 357,
+  "seconds": 196,
+  "beats": [
+   {
+    "id": "c5-01",
+    "speaker": "host",
+    "say": "Campus Pharmacy keeps its vaccines in a fridge. It must never be warmer than eight degrees. So every morning, Raj writes down the temperature.",
+    "screen": "Indigo sky, small planet. A fridge with a thermometer; five readings appear: 5, 9, 4, 11, 6; the limit: 8 degrees.",
+    "part": "The fridge",
+    "start": 0.0,
+    "seconds": 13.0
+   },
+   {
+    "id": "c5-02",
+    "speaker": "host",
+    "say": "Which mornings were too warm? With a loop, we would look at the values one after the other. But there is a faster way.",
+    "screen": "A magnifying glass goes from box to box.",
+    "part": "The fridge",
+    "start": 13.0,
+    "seconds": 13.0
+   },
+   {
+    "id": "c5-03",
+    "speaker": "host",
+    "say": "It is called NumPy, a toolbox for numbers. NumPy turns a list into an array. An array is a row of numbers that work together.",
+    "screen": "New word: ARRAY; the five boxes slide together into one block.",
+    "part": "An array",
+    "start": 26.0,
+    "seconds": 13.5
+   },
+   {
+    "id": "c5-04",
+    "speaker": "host",
+    "say": "First, we import NumPy, with the short name np. Then we give our list to np dot array. We call the result t, for temperature.",
+    "screen": "The four lines type in.",
+    "code": "import numpy as np\n\ndays = [5, 9, 4, 11, 6]\nt = np.array(days)",
+    "highlight": 4,
+    "part": "An array",
+    "start": 39.5,
+    "seconds": 13.5
+   },
+   {
+    "id": "c5-05",
+    "speaker": "host",
+    "say": "Now we ask a question. Which values of t are more than eight? We ask it only once. Make a guess. What will Python print?",
+    "screen": "print(t > 8) types in. A held pause.",
+    "code": "import numpy as np\n\ndays = [5, 9, 4, 11, 6]\nt = np.array(days)\n\nprint(t > 8)",
+    "highlight": 6,
+    "part": "One question",
+    "start": 53.0,
+    "seconds": 13.5
+   },
+   {
+    "id": "c5-06",
+    "speaker": "host",
+    "say": "Every value gets its own answer. False, True, False, True, False. We asked a single question, and we did not write a loop.",
+    "screen": "The question falls on all the boxes together; under each box, True or False.",
+    "code": "import numpy as np\n\ndays = [5, 9, 4, 11, 6]\nt = np.array(days)\n\nprint(t > 8)",
+    "highlight": 6,
+    "output": "[False  True False  True False]",
+    "part": "One question",
+    "start": 66.5,
+    "seconds": 12.5
+   },
+   {
+    "id": "c5-07",
+    "speaker": "host",
+    "say": "This row of answers is called a mask. Think of a card with windows. Where the answer is True, there is an open window. Where it is False, it is closed.",
+    "screen": "New word mask: a card with open and closed windows.",
+    "part": "The mask",
+    "start": 79.0,
+    "seconds": 16.5
+   },
+   {
+    "id": "c5-08",
+    "speaker": "host",
+    "say": "Now put the mask into square brackets, after the name of the array.",
+    "screen": "print(t[t > 8]) types in.",
+    "code": "import numpy as np\n\ndays = [5, 9, 4, 11, 6]\nt = np.array(days)\n\nprint(t[t > 8])",
+    "highlight": 6,
+    "part": "The mask",
+    "start": 95.5,
+    "seconds": 7.5
+   },
+   {
+    "id": "c5-09",
+    "speaker": "host",
+    "say": "The mask slides over the values. Only the ones in an open window stay. These are the warm mornings.",
+    "screen": "The card moves over the row; 9 and 11 come out; output [ 9 11].",
+    "code": "import numpy as np\n\ndays = [5, 9, 4, 11, 6]\nt = np.array(days)\n\nprint(t[t > 8])",
+    "highlight": 6,
+    "output": "[ 9 11]",
+    "part": "The mask",
+    "start": 103.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c5-10",
+    "speaker": "host",
+    "say": "You can read this line like a sentence. Give me t, where t is more than eight.",
+    "screen": "t[ t > 8 ] with its two parts marked: give me t / where t > 8.",
+    "code": "import numpy as np\n\ndays = [5, 9, 4, 11, 6]\nt = np.array(days)\n\nprint(t[t > 8])",
+    "highlight": 6,
+    "part": "The mask",
+    "start": 113.5,
+    "seconds": 9.5
+   },
+   {
+    "id": "c5-11",
+    "speaker": "host",
+    "say": "And how many warm mornings were there? For Python, True counts as one. And False counts as zero. So we add up the mask, with sum.",
+    "screen": "0, 1, 0, 1, 0 under the answers; print((t > 8).sum()) types in.",
+    "code": "import numpy as np\n\ndays = [5, 9, 4, 11, 6]\nt = np.array(days)\n\nprint((t > 8).sum())",
+    "highlight": 6,
+    "part": "How many?",
+    "start": 123.0,
+    "seconds": 14.0
+   },
+   {
+    "id": "c5-12",
+    "speaker": "host",
+    "say": "It prints two. Time to call the fridge mechanic.",
+    "screen": "Output 2; the fridge gets a warning sign.",
+    "code": "import numpy as np\n\ndays = [5, 9, 4, 11, 6]\nt = np.array(days)\n\nprint((t > 8).sum())",
+    "highlight": 6,
+    "output": "2",
+    "part": "How many?",
+    "start": 137.0,
+    "seconds": 5.5
+   },
+   {
+    "id": "c5-13",
+    "speaker": "host",
+    "say": "Now be careful. Can we ask the same question to the list, and not the array?",
+    "screen": "print(days > 8) types in. A held pause.",
+    "code": "import numpy as np\n\ndays = [5, 9, 4, 11, 6]\nt = np.array(days)\n\nprint(days > 8)",
+    "highlight": 6,
+    "part": "A common mistake",
+    "start": 142.5,
+    "seconds": 9.0
+   },
+   {
+    "id": "c5-14",
+    "speaker": "host",
+    "say": "No, we get a type error. A list cannot answer for all its values together. Only an array can. So change the list into an array first.",
+    "screen": "TypeError; the list with separate boxes, the array as one block.",
+    "code": "import numpy as np\n\ndays = [5, 9, 4, 11, 6]\nt = np.array(days)\n\nprint(days > 8)",
+    "highlight": 6,
+    "part": "A common mistake",
+    "start": 151.5,
+    "seconds": 14.5
+   },
+   {
+    "id": "c5-15",
+    "speaker": "host",
+    "say": "For the exam, remember this. A question on an array gives True and False. In square brackets, it keeps only the True values. And the sum of the mask tells you how many.",
+    "screen": "EXAM NOTE sticky: t > 8, t[t > 8], (t > 8).sum().",
+    "part": "Exam note",
+    "start": 166.0,
+    "seconds": 17.5
+   },
+   {
+    "id": "c5-16",
+    "speaker": "host",
+    "say": "Your turn. You will see an array and a question. Write True or False under every value. Which values stay?",
+    "screen": "A row of boxes and a card with windows, all question marks. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 183.5,
+    "seconds": 12.4
+   }
+  ]
+ }
+]
