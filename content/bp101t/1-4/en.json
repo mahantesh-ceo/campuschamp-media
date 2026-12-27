@@ -803,6 +803,13 @@
         "kind": "animation",
         "ref": "strips"
       },
+      "film": {
+        "mp4": "media/bp101t/1-4/en/series-c3.mp4",
+        "poster": "media/bp101t/1-4/en/series-c3.jpg",
+        "captions": "media/bp101t/1-4/en/series-c3.vtt",
+        "seconds": 180,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "There are 17 tablets. What does print(17 % 5) show?",

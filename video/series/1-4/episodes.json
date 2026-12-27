@@ -1,0 +1,254 @@
+[
+ {
+  "bite": "c3",
+  "episode": 1,
+  "title": "Arithmetic operators",
+  "idea": "An operator is a symbol that does something with values. / divides and always gives a float, // keeps only the whole number (full strips), % gives the remainder (loose tablets).",
+  "check": "MCQ: \"There are 17 tablets. What does print(17 % 5) show?\"",
+  "covers": "explanation: converting with int(), arithmetic operators; animation strips; glossary Operator, Arithmetic operator, Floor division, Modulus; exam note.",
+  "setting": "The same small planet; a Campus Pharmacy counter with twenty five tablets, strips of ten, a code panel and its output panel. Narrator only.",
+  "words": 379,
+  "seconds": 214,
+  "beats": [
+   {
+    "id": "c3-01",
+    "speaker": "host",
+    "say": "At Campus Pharmacy, Raj has to pack twenty five tablets. Each strip holds ten.",
+    "screen": "Indigo sky, small planet. A prescription slip '25 tablets'; 25 white tablets drop onto the counter; an empty strip with ten pockets.",
+    "part": "The problem",
+    "start": 0.0,
+    "seconds": 8.0
+   },
+   {
+    "id": "c3-02",
+    "speaker": "host",
+    "say": "How many full strips can he fill? And how many loose tablets will be left?",
+    "screen": "Two question cards: 'Full strips ?' and 'Loose tablets ?'.",
+    "part": "The problem",
+    "start": 8.0,
+    "seconds": 8.5
+   },
+   {
+    "id": "c3-03",
+    "speaker": "host",
+    "say": "He could count them by hand, for every prescription. Or he could write a small program.",
+    "screen": "More prescription slips slide in behind the first; then a code panel replaces them.",
+    "part": "The problem",
+    "start": 16.5,
+    "seconds": 9.0
+   },
+   {
+    "id": "c3-04",
+    "speaker": "host",
+    "say": "The number comes from a label, so it is text, in quotes. Python cannot divide text.",
+    "screen": "Code: tablets = \"25\". The quotes glow; a str tag hangs under the box; a divide sign bounces off it.",
+    "code": "tablets = \"25\"",
+    "highlight": 1,
+    "part": "Text to number",
+    "start": 25.5,
+    "seconds": 9.0
+   },
+   {
+    "id": "c3-05",
+    "speaker": "host",
+    "say": "So first, convert it. The int function turns the text into a whole number.",
+    "screen": "int( ) wraps the text; the box value changes from \"25\" to 25; its tag flips from str to int.",
+    "code": "tablets = int(\"25\")",
+    "highlight": 1,
+    "part": "Text to number",
+    "start": 34.5,
+    "seconds": 8.0
+   },
+   {
+    "id": "c3-06",
+    "speaker": "host",
+    "say": "Now Python can calculate. A symbol that does something with values is called an operator.",
+    "screen": "New word: OPERATOR, 'a symbol that does something with values'; seven symbols orbit in.",
+    "part": "Operators",
+    "start": 42.5,
+    "seconds": 8.5
+   },
+   {
+    "id": "c3-07",
+    "speaker": "host",
+    "say": "Some you know from school. Plus adds. Minus subtracts. The star multiplies.",
+    "screen": "Three cards: 500 + 250 = 750, 30 - 12 = 18, 500 * 3 = 1500.",
+    "part": "Operators",
+    "start": 51.0,
+    "seconds": 7.0
+   },
+   {
+    "id": "c3-08",
+    "speaker": "host",
+    "say": "And the slash divides. Divide the tablets by ten.",
+    "screen": "Code gains print(tablets / 10); the slash glows.",
+    "code": "tablets = int(\"25\")\nprint(tablets / 10)",
+    "highlight": 2,
+    "part": "Divide",
+    "start": 58.0,
+    "seconds": 5.5
+   },
+   {
+    "id": "c3-09",
+    "speaker": "host",
+    "say": "Python shows two point five. That is correct, but it does not answer the question.",
+    "screen": "Output 2.5. On the counter, two full strips and a half-filled one; both question cards still show '?'.",
+    "code": "tablets = int(\"25\")\nprint(tablets / 10)",
+    "highlight": 2,
+    "output": "2.5",
+    "part": "Divide",
+    "start": 63.5,
+    "seconds": 8.5
+   },
+   {
+    "id": "c3-10",
+    "speaker": "host",
+    "say": "For full strips, write the slash twice. Python divides, and keeps only the whole number.",
+    "screen": "The / becomes //; the .5 falls off 2.5.",
+    "code": "tablets = int(\"25\")\nprint(tablets // 10)",
+    "highlight": 2,
+    "part": "Full strips",
+    "start": 72.0,
+    "seconds": 8.5
+   },
+   {
+    "id": "c3-11",
+    "speaker": "host",
+    "say": "The answer is two. Watch the tablets fill the strips.",
+    "screen": "Output 2. Twenty tablets fly into two strips; 'Full strips' card turns to 2 with a tick.",
+    "code": "tablets = int(\"25\")\nprint(tablets // 10)",
+    "highlight": 2,
+    "output": "2",
+    "part": "Full strips",
+    "start": 80.5,
+    "seconds": 6.0
+   },
+   {
+    "id": "c3-12",
+    "speaker": "host",
+    "say": "Now the tablets left over. Use the percentage sign. Here, it has nothing to do with exam marks.",
+    "screen": "A third line types in: print(tablets % 10); the % glows; a '50 % marks' card is crossed out.",
+    "code": "tablets = int(\"25\")\nprint(tablets // 10)\nprint(tablets % 10)",
+    "highlight": 3,
+    "part": "Loose tablets",
+    "start": 86.5,
+    "seconds": 10.0
+   },
+   {
+    "id": "c3-13",
+    "speaker": "host",
+    "say": "Before you look, make a guess. What will Python show this time?",
+    "screen": "The loose tablets sit under a question mark; the output waits. A held pause.",
+    "code": "tablets = int(\"25\")\nprint(tablets // 10)\nprint(tablets % 10)",
+    "highlight": 3,
+    "part": "Loose tablets",
+    "start": 96.5,
+    "seconds": 7.0
+   },
+   {
+    "id": "c3-14",
+    "speaker": "host",
+    "say": "It gives the remainder, which is what is left after dividing. Five tablets are left.",
+    "screen": "Output 2, then 5. The five loose tablets glow in a tray; 'Loose tablets' card turns to 5 with a tick.",
+    "code": "tablets = int(\"25\")\nprint(tablets // 10)\nprint(tablets % 10)",
+    "highlight": 3,
+    "output": "2\n5",
+    "part": "Loose tablets",
+    "start": 103.5,
+    "seconds": 8.5
+   },
+   {
+    "id": "c3-15",
+    "speaker": "host",
+    "say": "So remember it like this. The double slash counts the full strips. The percentage sign counts the loose tablets.",
+    "screen": "Two big cards: // with a full strip, % with loose tablets.",
+    "part": "Loose tablets",
+    "start": 112.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c3-16",
+    "speaker": "host",
+    "say": "You can check your answer too. Put the strips and the loose tablets back together, and you get the same total.",
+    "screen": "2 strips x 10, plus 5 loose, equals 25, with a tick.",
+    "part": "Check it",
+    "start": 122.5,
+    "seconds": 11.5
+   },
+   {
+    "id": "c3-17",
+    "speaker": "host",
+    "say": "This matters at the counter. If Raj forgets the loose tablets, the patient goes home without enough medicine.",
+    "screen": "A Campus Pharmacy bag with only the two strips and a red 'not enough' tag; then the loose tablets hop in and it turns mint.",
+    "part": "Check it",
+    "start": 134.0,
+    "seconds": 10.0
+   },
+   {
+    "id": "c3-18",
+    "speaker": "host",
+    "say": "Now a new prescription, for thirty tablets. Change the number, and run the same program again. What will you see?",
+    "screen": "The 25 in the code becomes 30; thirty tablets on the counter.",
+    "code": "tablets = int(\"30\")\nprint(tablets // 10)\nprint(tablets % 10)",
+    "highlight": 1,
+    "part": "Another prescription",
+    "start": 144.0,
+    "seconds": 11.0
+   },
+   {
+    "id": "c3-19",
+    "speaker": "host",
+    "say": "Every strip is full. Nothing is left over, so the remainder is zero.",
+    "screen": "Output 3, then 0. Three full strips; the loose tray is empty.",
+    "code": "tablets = int(\"30\")\nprint(tablets // 10)\nprint(tablets % 10)",
+    "highlight": 3,
+    "output": "3\n0",
+    "part": "Another prescription",
+    "start": 155.0,
+    "seconds": 7.5
+   },
+   {
+    "id": "c3-20",
+    "speaker": "host",
+    "say": "Be careful with the single slash. Even now, it shows three point zero. The single slash always gives a float.",
+    "screen": "Code with print(tablets / 10); output 3.0; the .0 glows with a float tag.",
+    "code": "tablets = int(\"30\")\nprint(tablets / 10)",
+    "highlight": 2,
+    "output": "3.0",
+    "part": "Watch out",
+    "start": 162.5,
+    "seconds": 11.0
+   },
+   {
+    "id": "c3-21",
+    "speaker": "host",
+    "say": "The last operator is the double star. It means power, like the small raised number you write in maths.",
+    "screen": "2 with a small raised 3 becomes print(2 ** 3); then 2 x 2 x 2; output 8.",
+    "code": "print(2 ** 3)",
+    "highlight": 1,
+    "output": "8",
+    "part": "One more",
+    "start": 173.5,
+    "seconds": 10.5
+   },
+   {
+    "id": "c3-22",
+    "speaker": "host",
+    "say": "For the exam, remember this. The single slash gives a float. The double slash is called floor division, and keeps the whole number. The percentage sign is called modulus, and gives the remainder.",
+    "screen": "EXAM NOTE sticky: a small table, 25 / 10 is 2.5, 25 // 10 is 2, 25 % 10 is 5.",
+    "part": "Exam note",
+    "start": 184.0,
+    "seconds": 17.5
+   },
+   {
+    "id": "c3-23",
+    "speaker": "host",
+    "say": "Your turn. A new number of tablets, and a smaller strip. Which operator tells you how many are left over?",
+    "screen": "A small strip with five pockets, a few tablets and three operator chips /, //, % with a question mark. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 201.5,
+    "seconds": 12.4
+   }
+  ]
+ }
+]

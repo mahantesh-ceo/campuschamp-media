@@ -1,0 +1,242 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:04.954
+<v Narrator>At Campus Pharmacy, Raj has
+to pack twenty five tablets.
+
+2
+00:00:05.004 --> 00:00:06.856
+<v Narrator>Each strip holds ten.
+
+3
+00:00:07.605 --> 00:00:10.001
+<v Narrator>How many full strips can he fill?
+
+4
+00:00:10.051 --> 00:00:12.756
+<v Narrator>And how many loose tablets will be left?
+
+5
+00:00:13.906 --> 00:00:17.420
+<v Narrator>He could count them by hand,
+for every prescription.
+
+6
+00:00:17.470 --> 00:00:19.867
+<v Narrator>Or he could write a small program.
+
+7
+00:00:20.517 --> 00:00:24.586
+<v Narrator>The number comes from a label,
+so it is text, in quotes.
+
+8
+00:00:24.636 --> 00:00:26.618
+<v Narrator>Python cannot divide text.
+
+9
+00:00:27.268 --> 00:00:29.191
+<v Narrator>So first, convert it.
+
+10
+00:00:29.242 --> 00:00:33.029
+<v Narrator>The int function turns the
+text into a whole number.
+
+11
+00:00:33.679 --> 00:00:35.889
+<v Narrator>Now Python can calculate.
+
+12
+00:00:35.939 --> 00:00:39.913
+<v Narrator>A symbol that does something with
+values is called an operator.
+
+13
+00:00:41.064 --> 00:00:42.811
+<v Narrator>Some you know from school.
+
+14
+00:00:42.861 --> 00:00:43.887
+<v Narrator>Plus adds.
+
+15
+00:00:43.938 --> 00:00:45.592
+<v Narrator>Minus subtracts.
+
+16
+00:00:45.642 --> 00:00:47.551
+<v Narrator>The star multiplies.
+
+17
+00:00:48.501 --> 00:00:50.591
+<v Narrator>And the slash divides.
+
+18
+00:00:50.641 --> 00:00:52.784
+<v Narrator>Divide the tablets by ten.
+
+19
+00:00:53.434 --> 00:00:55.743
+<v Narrator>Python shows two point five.
+
+20
+00:00:55.793 --> 00:00:58.980
+<v Narrator>That is correct, but it does
+not answer the question.
+
+21
+00:01:00.030 --> 00:01:03.233
+<v Narrator>For full strips, write the slash twice.
+
+22
+00:01:03.283 --> 00:01:06.594
+<v Narrator>Python divides, and keeps
+only the whole number.
+
+23
+00:01:07.244 --> 00:01:08.853
+<v Narrator>The answer is two.
+
+24
+00:01:08.903 --> 00:01:11.228
+<v Narrator>Watch the tablets fill the strips.
+
+25
+00:01:12.778 --> 00:01:14.696
+<v Narrator>Now the tablets left over.
+
+26
+00:01:14.746 --> 00:01:16.609
+<v Narrator>Use the percentage sign.
+
+27
+00:01:16.659 --> 00:01:19.939
+<v Narrator>Here, it has nothing
+to do with exam marks.
+
+28
+00:01:20.590 --> 00:01:22.952
+<v Narrator>Before you look, make a guess.
+
+29
+00:01:23.002 --> 00:01:25.093
+<v Narrator>What will Python show this time?
+
+30
+00:01:27.243 --> 00:01:31.195
+<v Narrator>It gives the remainder, which
+is what is left after dividing.
+
+31
+00:01:31.245 --> 00:01:33.009
+<v Narrator>Five tablets are left.
+
+32
+00:01:34.359 --> 00:01:36.214
+<v Narrator>So remember it like this.
+
+33
+00:01:36.264 --> 00:01:38.777
+<v Narrator>The double slash counts the full strips.
+
+34
+00:01:38.827 --> 00:01:41.947
+<v Narrator>The percentage sign
+counts the loose tablets.
+
+35
+00:01:43.197 --> 00:01:44.936
+<v Narrator>You can check your answer too.
+
+36
+00:01:44.986 --> 00:01:49.882
+<v Narrator>Put the strips and the loose tablets back
+together, and you get the same total.
+
+37
+00:01:51.232 --> 00:01:53.048
+<v Narrator>This matters at the counter.
+
+38
+00:01:53.098 --> 00:01:58.449
+<v Narrator>If Raj forgets the loose tablets, the
+patient goes home without enough medicine.
+
+39
+00:02:00.399 --> 00:02:03.639
+<v Narrator>Now a new prescription,
+for thirty tablets.
+
+40
+00:02:03.689 --> 00:02:07.020
+<v Narrator>Change the number, and run
+the same program again.
+
+41
+00:02:07.070 --> 00:02:08.416
+<v Narrator>What will you see?
+
+42
+00:02:10.166 --> 00:02:11.754
+<v Narrator>Every strip is full.
+
+43
+00:02:11.804 --> 00:02:15.257
+<v Narrator>Nothing is left over, so
+the remainder is zero.
+
+44
+00:02:16.507 --> 00:02:19.245
+<v Narrator>Be careful with the single slash.
+
+45
+00:02:19.295 --> 00:02:22.019
+<v Narrator>Even now, it shows three point zero.
+
+46
+00:02:22.069 --> 00:02:25.008
+<v Narrator>The single slash always gives a float.
+
+47
+00:02:26.159 --> 00:02:28.800
+<v Narrator>The last operator is the double star.
+
+48
+00:02:28.850 --> 00:02:33.602
+<v Narrator>It means power, like the small
+raised number you write in maths.
+
+49
+00:02:34.952 --> 00:02:37.229
+<v Narrator>For the exam, remember this.
+
+50
+00:02:37.279 --> 00:02:39.682
+<v Narrator>The single slash gives a float.
+
+51
+00:02:39.732 --> 00:02:44.384
+<v Narrator>The double slash is called floor
+division, and keeps the whole number.
+
+52
+00:02:44.434 --> 00:02:48.713
+<v Narrator>The percentage sign is called
+modulus, and gives the remainder.
+
+53
+00:02:50.463 --> 00:02:51.414
+<v Narrator>Your turn.
+
+54
+00:02:51.464 --> 00:02:54.831
+<v Narrator>A new number of tablets,
+and a smaller strip.
+
+55
+00:02:54.882 --> 00:02:57.882
+<v Narrator>Which operator tells you
+how many are left over?
+
