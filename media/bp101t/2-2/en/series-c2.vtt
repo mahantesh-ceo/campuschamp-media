@@ -1,0 +1,243 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:03.590
+<v Narrator>Raj is at the counter of Campus Pharmacy.
+
+2
+00:00:03.640 --> 00:00:05.975
+<v Narrator>Some medicines need a prescription.
+
+3
+00:00:06.025 --> 00:00:07.164
+<v Narrator>Some do not.
+
+4
+00:00:08.114 --> 00:00:10.373
+<v Narrator>So he asks a first question.
+
+5
+00:00:10.423 --> 00:00:12.624
+<v Narrator>Does this medicine need a prescription?
+
+6
+00:00:12.674 --> 00:00:15.032
+<v Narrator>If it does not, he simply gives it.
+
+7
+00:00:15.982 --> 00:00:19.397
+<v Narrator>But if it does, he asks a second question.
+
+8
+00:00:19.447 --> 00:00:21.292
+<v Narrator>Does the customer have one?
+
+9
+00:00:22.442 --> 00:00:24.769
+<v Narrator>Look where the second question lives.
+
+10
+00:00:24.819 --> 00:00:26.660
+<v Narrator>It is inside the first.
+
+11
+00:00:26.710 --> 00:00:31.310
+<v Narrator>Raj asks it only when
+the first answer is yes.
+
+12
+00:00:31.360 --> 00:00:34.930
+<v Narrator>In Python, this is called a nested if.
+
+13
+00:00:36.480 --> 00:00:37.748
+<v Narrator>Let us write it.
+
+14
+00:00:37.799 --> 00:00:40.092
+<v Narrator>The first two lines are the facts.
+
+15
+00:00:40.142 --> 00:00:44.761
+<v Narrator>This medicine needs a prescription,
+and the customer does not have one.
+
+16
+00:00:46.010 --> 00:00:47.654
+<v Narrator>Now the first question.
+
+17
+00:00:47.705 --> 00:00:51.522
+<v Narrator>Everything that belongs to it
+moves four spaces to the right.
+
+18
+00:00:52.771 --> 00:00:54.830
+<v Narrator>The second question goes inside.
+
+19
+00:00:54.880 --> 00:00:57.533
+<v Narrator>And the line below it moves four more.
+
+20
+00:00:57.583 --> 00:00:59.081
+<v Narrator>That makes eight.
+
+21
+00:01:00.431 --> 00:01:02.613
+<v Narrator>Now there are two else lines.
+
+22
+00:01:02.663 --> 00:01:06.333
+<v Narrator>The first else starts after four spaces.
+
+23
+00:01:06.383 --> 00:01:08.841
+<v Narrator>So it belongs to the inner if.
+
+24
+00:01:10.192 --> 00:01:13.168
+<v Narrator>The last one starts at the left edge.
+
+25
+00:01:13.218 --> 00:01:15.578
+<v Narrator>So it belongs to the outer if.
+
+26
+00:01:15.628 --> 00:01:19.708
+<v Narrator>An else pairs with the
+if that lines up with it.
+
+27
+00:01:21.259 --> 00:01:22.299
+<v Narrator>Run it.
+
+28
+00:01:22.349 --> 00:01:26.151
+<v Narrator>The first answer is True,
+so Python goes inside.
+
+29
+00:01:26.201 --> 00:01:28.521
+<v Narrator>The second answer is False.
+
+30
+00:01:28.571 --> 00:01:31.404
+<v Narrator>So it prints, ask for a prescription.
+
+31
+00:01:32.954 --> 00:01:35.426
+<v Narrator>The next customer wants cough drops.
+
+32
+00:01:35.476 --> 00:01:37.589
+<v Narrator>They do not need a prescription.
+
+33
+00:01:37.640 --> 00:01:38.821
+<v Narrator>Make a guess.
+
+34
+00:01:38.871 --> 00:01:40.966
+<v Narrator>Which line will Python print?
+
+35
+00:01:43.316 --> 00:01:45.639
+<v Narrator>The first answer is False.
+
+36
+00:01:45.689 --> 00:01:50.438
+<v Narrator>So Python skips the whole room,
+and goes to the outer else.
+
+37
+00:01:50.488 --> 00:01:52.820
+<v Narrator>It never asked the second question.
+
+38
+00:01:54.370 --> 00:01:57.662
+<v Narrator>Now watch how a small
+mistake becomes a big one.
+
+39
+00:01:57.712 --> 00:01:59.504
+<v Narrator>Here is a shorter program.
+
+40
+00:01:59.554 --> 00:02:02.690
+<v Narrator>It has only one else, at the left edge.
+
+41
+00:02:04.040 --> 00:02:07.893
+<v Narrator>Someone pushes that else
+four spaces to the right.
+
+42
+00:02:07.943 --> 00:02:09.511
+<v Narrator>It still looks neat.
+
+43
+00:02:09.561 --> 00:02:11.771
+<v Narrator>Python shows no error.
+
+44
+00:02:13.121 --> 00:02:17.042
+<v Narrator>The medicine needs a prescription,
+and the customer has none.
+
+45
+00:02:17.092 --> 00:02:18.454
+<v Narrator>Read it slowly.
+
+46
+00:02:18.504 --> 00:02:19.876
+<v Narrator>What will it print?
+
+47
+00:02:22.226 --> 00:02:24.567
+<v Narrator>It prints, no prescription needed.
+
+48
+00:02:24.617 --> 00:02:27.748
+<v Narrator>That is wrong, and it is dangerous!
+
+49
+00:02:29.298 --> 00:02:34.517
+<v Narrator>The else now lines up with the inner
+if, so it belongs to the inner if.
+
+50
+00:02:34.567 --> 00:02:38.100
+<v Narrator>Python follows the spaces,
+not what you meant.
+
+51
+00:02:39.749 --> 00:02:42.275
+<v Narrator>For the exam, remember this.
+
+52
+00:02:42.325 --> 00:02:46.236
+<v Narrator>A nested if is an if inside another if.
+
+53
+00:02:46.287 --> 00:02:49.237
+<v Narrator>Each level adds four spaces.
+
+54
+00:02:49.287 --> 00:02:53.384
+<v Narrator>And an else pairs with the
+if at the same indentation.
+
+55
+00:02:55.134 --> 00:02:56.130
+<v Narrator>Your turn.
+
+56
+00:02:56.180 --> 00:02:59.019
+<v Narrator>Look at every else line,
+and go straight up.
+
+57
+00:02:59.069 --> 00:03:00.658
+<v Narrator>Which if does it meet?
+
