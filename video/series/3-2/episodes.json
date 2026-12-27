@@ -1,0 +1,191 @@
+[
+ {
+  "bite": "c3",
+  "episode": 1,
+  "title": "Dictionaries: find it by name",
+  "idea": "A list finds a value by its place. A dictionary finds it by its name: every value has a key, like a label on a drawer.",
+  "check": "MCQ: \"What does this print?\"",
+  "covers": "explanation: key and value, lookup (c3); updating and adding (c4); a missing key gives KeyError (e1); exam note.",
+  "setting": "The price list of Campus Pharmacy becomes a cabinet with a label on every drawer. Narrator only.",
+  "words": 356,
+  "seconds": 196,
+  "beats": [
+   {
+    "id": "c3-01",
+    "speaker": "host",
+    "say": "A customer asks Raj, how much is the hand gel? Raj has all his prices in a list.",
+    "screen": "Indigo sky, small planet. A customer's question; a row of boxes: 40, 85, 10.",
+    "part": "The problem",
+    "start": 0.0,
+    "seconds": 10.0
+   },
+   {
+    "id": "c3-02",
+    "speaker": "host",
+    "say": "But a list only knows place numbers. Which of these is the gel? Raj has to remember it. And a real shop has hundreds of products.",
+    "screen": "Index 0, 1, 2 under the boxes, a question mark over each; more and more boxes.",
+    "part": "The problem",
+    "start": 10.0,
+    "seconds": 14.0
+   },
+   {
+    "id": "c3-03",
+    "speaker": "host",
+    "say": "So let us do what every shop does. Put a label on every drawer. Now you read the label, open the drawer, and there is the price.",
+    "screen": "A cabinet with the labels Soap, Gel, Mask; the Gel drawer opens: 85.",
+    "part": "Labels",
+    "start": 24.0,
+    "seconds": 14.5
+   },
+   {
+    "id": "c3-04",
+    "speaker": "host",
+    "say": "In Python, this is a dictionary. The label is called the key. What is inside is called the value.",
+    "screen": "New word: DICTIONARY; arrows: key, value.",
+    "part": "Labels",
+    "start": 38.5,
+    "seconds": 10.5
+   },
+   {
+    "id": "c3-05",
+    "speaker": "host",
+    "say": "We write it in curly braces. First the key, then a colon, then the value. After each pair, a comma.",
+    "screen": "price = { \"Soap\": 40, ... } types in; the drawers appear with the lines.",
+    "code": "price = {\n    \"Soap\": 40,\n    \"Gel\": 85,\n    \"Mask\": 10\n}",
+    "highlight": 2,
+    "part": "Write it",
+    "start": 49.0,
+    "seconds": 11.0
+   },
+   {
+    "id": "c3-06",
+    "speaker": "host",
+    "say": "Now the customer wants the price of the gel. We do not write a place number. We write the key, in square brackets.",
+    "screen": "print(price[\"Gel\"]) types in.",
+    "code": "price = {\n    \"Soap\": 40,\n    \"Gel\": 85,\n    \"Mask\": 10\n}\nprint(price[\"Gel\"])",
+    "highlight": 6,
+    "part": "Look it up",
+    "start": 60.0,
+    "seconds": 12.5
+   },
+   {
+    "id": "c3-07",
+    "speaker": "host",
+    "say": "Python reads the labels, finds Gel, and opens the drawer. Eighty five rupees.",
+    "screen": "The Gel drawer opens; output 85.",
+    "code": "price = {\n    \"Soap\": 40,\n    \"Gel\": 85,\n    \"Mask\": 10\n}\nprint(price[\"Gel\"])",
+    "highlight": 6,
+    "output": "85",
+    "part": "Look it up",
+    "start": 72.5,
+    "seconds": 7.5
+   },
+   {
+    "id": "c3-08",
+    "speaker": "host",
+    "say": "Next, the price of the mask goes up. We write the key again, and give it a new value.",
+    "screen": "price[\"Mask\"] = 15 types in.",
+    "code": "price = {\n    \"Soap\": 40,\n    \"Gel\": 85,\n    \"Mask\": 10\n}\nprice[\"Mask\"] = 15\nprint(price[\"Mask\"])",
+    "highlight": 6,
+    "part": "Change it",
+    "start": 80.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c3-09",
+    "speaker": "host",
+    "say": "Make a guess. Will there be a second drawer for the mask? Or will the old price go away?",
+    "screen": "A held pause; two pictures with question marks.",
+    "code": "price = {\n    \"Soap\": 40,\n    \"Gel\": 85,\n    \"Mask\": 10\n}\nprice[\"Mask\"] = 15\nprint(price[\"Mask\"])",
+    "highlight": 6,
+    "part": "Change it",
+    "start": 90.5,
+    "seconds": 10.5
+   },
+   {
+    "id": "c3-10",
+    "speaker": "host",
+    "say": "The old price goes away. A key can be there only once. So now, the mask is fifteen rupees.",
+    "screen": "10 flies out of the drawer, 15 goes in; output 15.",
+    "code": "price = {\n    \"Soap\": 40,\n    \"Gel\": 85,\n    \"Mask\": 10\n}\nprice[\"Mask\"] = 15\nprint(price[\"Mask\"])",
+    "highlight": 7,
+    "output": "15",
+    "part": "Change it",
+    "start": 101.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c3-11",
+    "speaker": "host",
+    "say": "And what if the key is new? Raj starts to sell a pain balm. The line looks just the same.",
+    "screen": "price[\"Balm\"] = 60 types in.",
+    "code": "price = {\n    \"Soap\": 40,\n    \"Gel\": 85,\n    \"Mask\": 10\n}\nprice[\"Mask\"] = 15\nprice[\"Balm\"] = 60\nprint(len(price))",
+    "highlight": 7,
+    "part": "Add to it",
+    "start": 111.5,
+    "seconds": 11.0
+   },
+   {
+    "id": "c3-12",
+    "speaker": "host",
+    "say": "There is no label with this name. So Python makes a new drawer. Now we have four of them.",
+    "screen": "A fourth drawer slides in; output 4.",
+    "code": "price = {\n    \"Soap\": 40,\n    \"Gel\": 85,\n    \"Mask\": 10\n}\nprice[\"Mask\"] = 15\nprice[\"Balm\"] = 60\nprint(len(price))",
+    "highlight": 8,
+    "output": "4",
+    "part": "Add to it",
+    "start": 122.5,
+    "seconds": 10.5
+   },
+   {
+    "id": "c3-13",
+    "speaker": "host",
+    "say": "Now be careful with this. Somebody types gel with a small letter. Will Python find it?",
+    "screen": "print(price[\"gel\"]); a held pause.",
+    "code": "price = {\n    \"Soap\": 40,\n    \"Gel\": 85,\n    \"Mask\": 10\n}\nprice[\"Mask\"] = 15\nprice[\"Balm\"] = 60\nprint(price[\"gel\"])",
+    "highlight": 8,
+    "part": "A wrong label",
+    "start": 133.0,
+    "seconds": 9.0
+   },
+   {
+    "id": "c3-14",
+    "speaker": "host",
+    "say": "It will not. We get a key error. For Python, a small letter and a capital letter are different. The key must match exactly.",
+    "screen": "KeyError: 'gel'; the labels Gel and gel side by side.",
+    "code": "price = {\n    \"Soap\": 40,\n    \"Gel\": 85,\n    \"Mask\": 10\n}\nprice[\"Mask\"] = 15\nprice[\"Balm\"] = 60\nprint(price[\"gel\"])",
+    "highlight": 8,
+    "part": "A wrong label",
+    "start": 142.0,
+    "seconds": 13.0
+   },
+   {
+    "id": "c3-15",
+    "speaker": "host",
+    "say": "So which should you use? If the order matters, use a list. If you want to find things by name, use a dictionary.",
+    "screen": "Two cards: list, numbered boxes; dictionary, labelled drawers.",
+    "part": "List or dictionary?",
+    "start": 155.0,
+    "seconds": 12.5
+   },
+   {
+    "id": "c3-16",
+    "speaker": "host",
+    "say": "For the exam, remember this. A dictionary keeps pairs of key and value, in curly braces. An old key changes the value. A new key adds a pair.",
+    "screen": "EXAM NOTE sticky: the pair, old key, new key, wrong key.",
+    "part": "Exam note",
+    "start": 167.5,
+    "seconds": 15.0
+   },
+   {
+    "id": "c3-17",
+    "speaker": "host",
+    "say": "Your turn. You will see a dictionary, and a key in square brackets. Read the labels. Which drawer opens, and what is inside?",
+    "screen": "A cabinet with question marks. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 182.5,
+    "seconds": 13.9
+   }
+  ]
+ }
+]

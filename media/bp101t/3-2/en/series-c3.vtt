@@ -1,0 +1,221 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:04.549
+<v Narrator>A customer asks Raj, how
+much is the hand gel?
+
+2
+00:00:04.599 --> 00:00:07.204
+<v Narrator>Raj has all his prices in a list.
+
+3
+00:00:08.354 --> 00:00:11.429
+<v Narrator>But a list only knows place numbers.
+
+4
+00:00:11.479 --> 00:00:13.047
+<v Narrator>Which of these is the gel?
+
+5
+00:00:13.098 --> 00:00:14.902
+<v Narrator>Raj has to remember it.
+
+6
+00:00:14.952 --> 00:00:17.929
+<v Narrator>And a real shop has hundreds of products.
+
+7
+00:00:19.180 --> 00:00:21.927
+<v Narrator>So let us do what every shop does.
+
+8
+00:00:21.977 --> 00:00:23.908
+<v Narrator>Put a label on every drawer.
+
+9
+00:00:23.958 --> 00:00:27.895
+<v Narrator>Now you read the label, open the
+drawer, and there is the price.
+
+10
+00:00:29.245 --> 00:00:31.845
+<v Narrator>In Python, this is a dictionary.
+
+11
+00:00:31.895 --> 00:00:33.867
+<v Narrator>The label is called the key.
+
+12
+00:00:33.917 --> 00:00:36.470
+<v Narrator>What is inside is called the value.
+
+13
+00:00:37.820 --> 00:00:40.238
+<v Narrator>We write it in curly braces.
+
+14
+00:00:40.288 --> 00:00:43.283
+<v Narrator>First the key, then a
+colon, then the value.
+
+15
+00:00:43.333 --> 00:00:45.735
+<v Narrator>After each pair, a comma.
+
+16
+00:00:46.985 --> 00:00:49.494
+<v Narrator>Now the customer wants
+the price of the gel.
+
+17
+00:00:49.544 --> 00:00:51.749
+<v Narrator>We do not write a place number.
+
+18
+00:00:51.800 --> 00:00:54.735
+<v Narrator>We write the key, in square brackets.
+
+19
+00:00:55.985 --> 00:01:00.133
+<v Narrator>Python reads the labels, finds
+Gel, and opens the drawer.
+
+20
+00:01:00.183 --> 00:01:01.768
+<v Narrator>Eighty five rupees.
+
+21
+00:01:03.218 --> 00:01:06.416
+<v Narrator>Next, the price of the mask goes up.
+
+22
+00:01:06.466 --> 00:01:10.001
+<v Narrator>We write the key again,
+and give it a new value.
+
+23
+00:01:11.252 --> 00:01:12.503
+<v Narrator>Make a guess.
+
+24
+00:01:12.553 --> 00:01:15.258
+<v Narrator>Will there be a second
+drawer for the mask?
+
+25
+00:01:15.308 --> 00:01:17.773
+<v Narrator>Or will the old price go away?
+
+26
+00:01:20.123 --> 00:01:21.775
+<v Narrator>The old price goes away.
+
+27
+00:01:21.825 --> 00:01:24.502
+<v Narrator>A key can be there only once.
+
+28
+00:01:24.553 --> 00:01:27.796
+<v Narrator>So now, the mask is fifteen rupees.
+
+29
+00:01:29.246 --> 00:01:31.388
+<v Narrator>And what if the key is new?
+
+30
+00:01:31.438 --> 00:01:33.872
+<v Narrator>Raj starts to sell a pain balm.
+
+31
+00:01:33.922 --> 00:01:35.806
+<v Narrator>The line looks just the same.
+
+32
+00:01:37.056 --> 00:01:39.134
+<v Narrator>There is no label with this name.
+
+33
+00:01:39.184 --> 00:01:41.556
+<v Narrator>So Python makes a new drawer.
+
+34
+00:01:41.606 --> 00:01:43.178
+<v Narrator>Now we have four of them.
+
+35
+00:01:44.628 --> 00:01:46.481
+<v Narrator>Now be careful with this.
+
+36
+00:01:46.531 --> 00:01:49.342
+<v Narrator>Somebody types gel with a small letter.
+
+37
+00:01:49.392 --> 00:01:51.013
+<v Narrator>Will Python find it?
+
+38
+00:01:53.363 --> 00:01:54.421
+<v Narrator>It will not.
+
+39
+00:01:54.472 --> 00:01:55.938
+<v Narrator>We get a key error.
+
+40
+00:01:55.988 --> 00:02:00.621
+<v Narrator>For Python, a small letter and
+a capital letter are different.
+
+41
+00:02:00.671 --> 00:02:02.783
+<v Narrator>The key must match exactly.
+
+42
+00:02:04.233 --> 00:02:05.893
+<v Narrator>So which should you use?
+
+43
+00:02:05.943 --> 00:02:08.506
+<v Narrator>If the order matters, use a list.
+
+44
+00:02:08.556 --> 00:02:11.882
+<v Narrator>If you want to find things
+by name, use a dictionary.
+
+45
+00:02:13.231 --> 00:02:15.522
+<v Narrator>For the exam, remember this.
+
+46
+00:02:15.573 --> 00:02:20.543
+<v Narrator>A dictionary keeps pairs of
+key and value, in curly braces.
+
+47
+00:02:20.593 --> 00:02:22.728
+<v Narrator>An old key changes the value.
+
+48
+00:02:22.778 --> 00:02:24.746
+<v Narrator>A new key adds a pair.
+
+49
+00:02:26.496 --> 00:02:27.467
+<v Narrator>Your turn.
+
+50
+00:02:27.517 --> 00:02:31.638
+<v Narrator>You will see a dictionary,
+and a key in square brackets.
+
+51
+00:02:31.689 --> 00:02:33.360
+<v Narrator>Read the labels.
+
+52
+00:02:33.410 --> 00:02:36.520
+<v Narrator>Which drawer opens, and what is inside?
+
