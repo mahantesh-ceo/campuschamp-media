@@ -774,6 +774,13 @@
         "kind": "animation",
         "ref": "hist"
       },
+      "film": {
+        "mp4": "media/bp101t/5-2/en/series-c1.mp4",
+        "poster": "media/bp101t/5-2/en/series-c1.jpg",
+        "captions": "media/bp101t/5-2/en/series-c1.vtt",
+        "seconds": 156,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "How tall is the middle bar?",
