@@ -1,0 +1,237 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:03.247
+<v Narrator>A salesman comes to Campus Pharmacy.
+
+2
+00:00:03.297 --> 00:00:05.053
+<v Narrator>He shows Raj a chart.
+
+3
+00:00:05.103 --> 00:00:07.927
+<v Narrator>Look, he says, everybody
+is buying my soap!
+
+4
+00:00:07.977 --> 00:00:11.417
+<v Narrator>And really, the line
+shoots up like a rocket.
+
+5
+00:00:12.867 --> 00:00:15.548
+<v Narrator>Raj wants to order twenty boxes.
+
+6
+00:00:15.598 --> 00:00:18.619
+<v Narrator>But first he looks at
+the numbers up the side.
+
+7
+00:00:18.669 --> 00:00:20.523
+<v Narrator>They do not begin at zero.
+
+8
+00:00:20.573 --> 00:00:22.433
+<v Narrator>They begin near two hundred.
+
+9
+00:00:24.083 --> 00:00:25.741
+<v Narrator>Did the salesman cheat?
+
+10
+00:00:25.791 --> 00:00:27.040
+<v Narrator>Not even that.
+
+11
+00:00:27.090 --> 00:00:29.493
+<v Narrator>Let us draw his numbers in Python.
+
+12
+00:00:29.544 --> 00:00:32.587
+<v Narrator>First the weeks, then the pieces sold.
+
+13
+00:00:32.637 --> 00:00:34.327
+<v Narrator>And then we plot them.
+
+14
+00:00:35.876 --> 00:00:40.094
+<v Narrator>Matplotlib makes the axis fit the data.
+
+15
+00:00:40.144 --> 00:00:44.681
+<v Narrator>The smallest value goes to the
+bottom, the largest value to the top.
+
+16
+00:00:44.731 --> 00:00:47.837
+<v Narrator>So even a small change
+fills the whole picture.
+
+17
+00:00:49.488 --> 00:00:53.432
+<v Narrator>Now we want to see the same
+numbers, starting from zero.
+
+18
+00:00:53.482 --> 00:00:55.241
+<v Narrator>How will the line look then?
+
+19
+00:00:55.291 --> 00:00:56.367
+<v Narrator>Make a guess.
+
+20
+00:00:58.717 --> 00:01:01.463
+<v Narrator>The command is called y lim.
+
+21
+00:01:01.513 --> 00:01:04.550
+<v Narrator>That means, the limits of the y axis.
+
+22
+00:01:04.600 --> 00:01:07.437
+<v Narrator>First the lowest value, then the highest.
+
+23
+00:01:07.487 --> 00:01:12.752
+<v Narrator>Here, we begin at zero, and we go
+a little higher than his best week.
+
+24
+00:01:14.402 --> 00:01:16.329
+<v Narrator>And the rocket is gone.
+
+25
+00:01:16.379 --> 00:01:18.463
+<v Narrator>The line is almost flat.
+
+26
+00:01:18.513 --> 00:01:20.060
+<v Narrator>The data is the same.
+
+27
+00:01:20.111 --> 00:01:22.412
+<v Narrator>Only the axis is different.
+
+28
+00:01:24.161 --> 00:01:26.362
+<v Narrator>How big is the change really?
+
+29
+00:01:26.412 --> 00:01:29.249
+<v Narrator>The last value minus the first value.
+
+30
+00:01:29.299 --> 00:01:31.865
+<v Narrator>He sold six more pieces of soap.
+
+31
+00:01:31.915 --> 00:01:35.018
+<v Narrator>That is an increase of three percent.
+
+32
+00:01:36.669 --> 00:01:39.570
+<v Narrator>Is a zoomed axis always wrong?
+
+33
+00:01:39.620 --> 00:01:40.225
+<v Narrator>No.
+
+34
+00:01:40.275 --> 00:01:41.630
+<v Narrator>Think of a fever.
+
+35
+00:01:41.680 --> 00:01:45.872
+<v Narrator>From zero, a dangerous
+fever looks flat, too.
+
+36
+00:01:45.922 --> 00:01:48.162
+<v Narrator>Zooming is fine, if you say it.
+
+37
+00:01:48.212 --> 00:01:51.022
+<v Narrator>The reader must see
+where the numbers begin.
+
+38
+00:01:52.672 --> 00:01:55.491
+<v Narrator>Two more commands make
+a chart easy to read.
+
+39
+00:01:55.541 --> 00:01:59.461
+<v Narrator>The command x ticks puts
+a mark at every week.
+
+40
+00:01:59.511 --> 00:02:03.927
+<v Narrator>And grid draws light lines, so
+that you can read the values.
+
+41
+00:02:05.577 --> 00:02:08.135
+<v Narrator>Alpha says how strong the colour is.
+
+42
+00:02:08.185 --> 00:02:13.261
+<v Narrator>A small alpha means pale lines,
+and the data stays in front.
+
+43
+00:02:13.312 --> 00:02:14.596
+<v Narrator>Raj smiles.
+
+44
+00:02:14.646 --> 00:02:17.704
+<v Narrator>He orders a single box, as always.
+
+45
+00:02:19.354 --> 00:02:21.448
+<v Narrator>For the exam, remember this.
+
+46
+00:02:21.499 --> 00:02:24.954
+<v Narrator>Y lim sets the range of the y axis.
+
+47
+00:02:25.004 --> 00:02:27.974
+<v Narrator>X ticks sets the marks along the bottom.
+
+48
+00:02:28.024 --> 00:02:30.409
+<v Narrator>Grid draws the helping lines.
+
+49
+00:02:30.459 --> 00:02:33.669
+<v Narrator>And read the axis,
+before you read the line.
+
+50
+00:02:35.419 --> 00:02:36.378
+<v Narrator>Your turn.
+
+51
+00:02:36.428 --> 00:02:39.330
+<v Narrator>You will see the same
+results in two charts.
+
+52
+00:02:39.380 --> 00:02:42.245
+<v Narrator>In the first chart, the fall looks steep.
+
+53
+00:02:42.295 --> 00:02:44.803
+<v Narrator>In the second chart, it looks small.
+
+54
+00:02:44.853 --> 00:02:47.134
+<v Narrator>Look at the numbers up the side.
+
+55
+00:02:47.185 --> 00:02:49.530
+<v Narrator>Why does the fall look so steep?
+

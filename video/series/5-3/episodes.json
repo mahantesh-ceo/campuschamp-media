@@ -1,0 +1,141 @@
+[
+ {
+  "bite": "c3",
+  "episode": 1,
+  "title": "Honest axes: the chart that made soap look like a rocket",
+  "idea": "Matplotlib zooms the y axis to fit the data, so a small change can look huge. plt.ylim() sets the range yourself. Read the axis first, then look at the line, and say the change as a number.",
+  "check": "MCQ: \"Both charts show the same results. Why does the fall look so steep in Chart 1?\"",
+  "covers": "explanation: automatic zoom, plt.ylim(), the size of a change in percent, when a zoomed axis is fine, plt.xticks(), plt.grid() with alpha (c3); exam note.",
+  "setting": "A salesman shows Raj a chart at Campus Pharmacy: the soap sales shoot up. Raj reads the axis. Narrator only.",
+  "words": 382,
+  "seconds": 205,
+  "beats": [
+   {
+    "id": "c3-01",
+    "speaker": "host",
+    "say": "A salesman comes to Campus Pharmacy. He shows Raj a chart. Look, he says, everybody is buying my soap! And really, the line shoots up like a rocket.",
+    "screen": "Campus Pharmacy counter: Raj and a salesman with a poster. A line shoots from corner to corner.",
+    "part": "The salesman",
+    "start": 0.0,
+    "seconds": 15.0
+   },
+   {
+    "id": "c3-02",
+    "speaker": "host",
+    "say": "Raj wants to order twenty boxes. But first he looks at the numbers up the side. They do not begin at zero. They begin near two hundred.",
+    "screen": "The y axis glows: 200 to 206. Raj stops.",
+    "part": "The salesman",
+    "start": 15.0,
+    "seconds": 14.5
+   },
+   {
+    "id": "c3-03",
+    "speaker": "host",
+    "say": "Did the salesman cheat? Not even that. Let us draw his numbers in Python. First the weeks, then the pieces sold. And then we plot them.",
+    "screen": "weeks, qty and plt.plot() type in; the same steep chart appears.",
+    "code": "import matplotlib.pyplot as plt\n\nweeks = [1, 2, 3, 4, 5]\nqty = [200, 202, 203, 205, 206]\nplt.plot(weeks, qty)\nplt.show()",
+    "highlight": 5,
+    "part": "Why it is steep",
+    "start": 29.5,
+    "seconds": 14.0
+   },
+   {
+    "id": "c3-04",
+    "speaker": "host",
+    "say": "Matplotlib makes the axis fit the data. The smallest value goes to the bottom, the largest value to the top. So even a small change fills the whole picture.",
+    "screen": "Smallest value pulled to the bottom, largest to the top.",
+    "part": "Why it is steep",
+    "start": 43.5,
+    "seconds": 15.5
+   },
+   {
+    "id": "c3-05",
+    "speaker": "host",
+    "say": "Now we want to see the same numbers, starting from zero. How will the line look then? Make a guess.",
+    "screen": "An empty chart with an axis from 0 to 250. A held pause.",
+    "part": "Set the range",
+    "start": 59.0,
+    "seconds": 11.0
+   },
+   {
+    "id": "c3-06",
+    "speaker": "host",
+    "say": "The command is called y lim. That means, the limits of the y axis. First the lowest value, then the highest. Here, we begin at zero, and we go a little higher than his best week.",
+    "screen": "plt.ylim(0, 250) types in.",
+    "code": "import matplotlib.pyplot as plt\n\nweeks = [1, 2, 3, 4, 5]\nqty = [200, 202, 203, 205, 206]\nplt.plot(weeks, qty)\nplt.ylim(0, 250)\nplt.show()",
+    "highlight": 6,
+    "part": "Set the range",
+    "start": 70.0,
+    "seconds": 19.0
+   },
+   {
+    "id": "c3-07",
+    "speaker": "host",
+    "say": "And the rocket is gone. The line is almost flat. The data is the same. Only the axis is different.",
+    "screen": "The axis stretches; the steep line sinks to an almost flat line.",
+    "part": "Set the range",
+    "start": 89.0,
+    "seconds": 11.0
+   },
+   {
+    "id": "c3-08",
+    "speaker": "host",
+    "say": "How big is the change really? The last value minus the first value. He sold six more pieces of soap. That is an increase of three percent.",
+    "screen": "206 - 200 = 6. Output: 6 and 3.0.",
+    "code": "qty = [200, 202, 203, 205, 206]\nrise = qty[-1] - qty[0]\nprint(rise)\nprint(round(rise / qty[0] * 100, 1))",
+    "highlight": 2,
+    "output": "6\n3.0",
+    "part": "Say it as a number",
+    "start": 100.0,
+    "seconds": 14.5
+   },
+   {
+    "id": "c3-09",
+    "speaker": "host",
+    "say": "Is a zoomed axis always wrong? No. Think of a fever. From zero, a dangerous fever looks flat, too. Zooming is fine, if you say it. The reader must see where the numbers begin.",
+    "screen": "A fever chart from zero looks flat; zoomed, it shows. A label: axis starts at 98.",
+    "part": "Is zooming wrong?",
+    "start": 114.5,
+    "seconds": 18.0
+   },
+   {
+    "id": "c3-10",
+    "speaker": "host",
+    "say": "Two more commands make a chart easy to read. The command x ticks puts a mark at every week. And grid draws light lines, so that you can read the values.",
+    "screen": "plt.xticks(weeks) and plt.grid(True, alpha=0.3) type in; marks and light lines appear.",
+    "code": "import matplotlib.pyplot as plt\n\nweeks = [1, 2, 3, 4, 5]\nqty = [200, 202, 203, 205, 206]\nplt.plot(weeks, qty)\nplt.ylim(0, 250)\nplt.xticks(weeks)\nplt.grid(True, alpha=0.3)\nplt.show()",
+    "highlight": 7,
+    "part": "Easy to read",
+    "start": 132.5,
+    "seconds": 16.5
+   },
+   {
+    "id": "c3-11",
+    "speaker": "host",
+    "say": "Alpha says how strong the colour is. A small alpha means pale lines, and the data stays in front. Raj smiles. He orders a single box, as always.",
+    "screen": "alpha=0.3 glows; the grid is pale. Raj with a single box.",
+    "part": "Easy to read",
+    "start": 149.0,
+    "seconds": 15.0
+   },
+   {
+    "id": "c3-12",
+    "speaker": "host",
+    "say": "For the exam, remember this. Y lim sets the range of the y axis. X ticks sets the marks along the bottom. Grid draws the helping lines. And read the axis, before you read the line.",
+    "screen": "EXAM NOTE sticky: ylim, xticks, grid, read the axis first.",
+    "part": "Exam note",
+    "start": 164.0,
+    "seconds": 19.0
+   },
+   {
+    "id": "c3-13",
+    "speaker": "host",
+    "say": "Your turn. You will see the same results in two charts. In the first chart, the fall looks steep. In the second chart, it looks small. Look at the numbers up the side. Why does the fall look so steep?",
+    "screen": "Two charts with question marks on the axes. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 183.0,
+    "seconds": 22.4
+   }
+  ]
+ }
+]

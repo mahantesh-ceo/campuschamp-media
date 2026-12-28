@@ -820,6 +820,13 @@
       "id": "c3",
       "title": "Honest axes: ylim, xticks and grid",
       "md": "Matplotlib zooms the y axis to fit the data (you saw it in 5.1). That can make a small change look huge. `plt.ylim()` sets the range yourself.\n\n```python\nimport matplotlib.pyplot as plt\n\n# Patient P-017: blood glucose (mg/dL) for 14 days on metformin\ndays = list(range(1, 15))\nfasting = [182, 176, 179, 171, 168, 165, 160, 152, 146, 141, 138, 133, 129, 127]\n\nplt.plot(days, fasting, marker=\"o\")\nplt.xlabel(\"Day\")\nplt.ylabel(\"Glucose (mg/dL)\")\nplt.ylim(0, 200)\nplt.xticks(days)\nplt.grid(True, alpha=0.3)\nplt.show()\n\nfall = fasting[0] - fasting[-1]\nprint(\"Fall:\", fall, \"mg/dL\")\nprint(\"Fall:\", round(fall / fasting[0] * 100, 1), \"percent\")\n```\n```\nFall: 55 mg/dL\nFall: 30.2 percent\n```\n![The fasting line on a y axis from 0 to 200, with every day marked on the x axis and a light grid](media/bp101t/5-3/charts/s3.png)\n\n- `plt.ylim(0, 200)` runs the y axis from 0 to 200, so the fall is shown at its true size: 55 mg/dL, about 30%. A real and important improvement, but not the plunge a zoomed axis would suggest.\n- `plt.xticks(days)` puts a tick at every day, 1 to 14, instead of Matplotlib's choice of every other one.\n- `plt.grid(True, alpha=0.3)` adds faint grid lines so values can be read off; `alpha` sets how see-through they are, from 0 (invisible) to 1.\n\n`plt.xlim()` does the same as `ylim` for the x axis.\n\n> **Charts that mislead.** Starting the y axis just below the data can make a drug look twice as good as a placebo when the difference is a few percent. Drug promotion in India is governed by a code of marketing practice (UCPMP) that requires claims to be accurate and not misleading, and a chart is a claim. Choose the axis range that shows the true size of the effect, and state it.",
+      "film": {
+        "mp4": "media/bp101t/5-3/en/series-c3.mp4",
+        "poster": "media/bp101t/5-3/en/series-c3.jpg",
+        "captions": "media/bp101t/5-3/en/series-c3.vtt",
+        "seconds": 172,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "Both charts show the same results. Why does the fall look so steep in Chart 1?",
