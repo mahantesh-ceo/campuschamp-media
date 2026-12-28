@@ -1,0 +1,240 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:03.858
+<v Narrator>Your college runs a
+health camp in a village.
+
+2
+00:00:03.908 --> 00:00:08.946
+<v Narrator>The people stand on a scale, and a student
+writes down their weight, in kilos.
+
+3
+00:00:10.195 --> 00:00:13.527
+<v Narrator>In the evening, you type
+the weights into a list.
+
+4
+00:00:13.577 --> 00:00:15.409
+<v Narrator>But this card is empty.
+
+5
+00:00:15.459 --> 00:00:19.328
+<v Narrator>For an empty place,
+Python has the word None.
+
+6
+00:00:20.678 --> 00:00:22.900
+<v Narrator>The doctor wants the average weight.
+
+7
+00:00:22.950 --> 00:00:26.361
+<v Narrator>So we add up the list,
+and divide by its length.
+
+8
+00:00:26.411 --> 00:00:27.711
+<v Narrator>What will happen?
+
+9
+00:00:27.761 --> 00:00:28.969
+<v Narrator>Make a guess.
+
+10
+00:00:31.319 --> 00:00:33.005
+<v Narrator>We get a type error.
+
+11
+00:00:33.056 --> 00:00:35.571
+<v Narrator>You cannot add nothing to a number.
+
+12
+00:00:35.621 --> 00:00:38.183
+<v Narrator>That is annoying, but it is honest.
+
+13
+00:00:38.233 --> 00:00:40.860
+<v Narrator>Python tells us that something is wrong.
+
+14
+00:00:42.310 --> 00:00:45.414
+<v Narrator>So we take the None out, and run it again.
+
+15
+00:00:45.464 --> 00:00:47.119
+<v Narrator>Now we get an answer.
+
+16
+00:00:47.170 --> 00:00:48.766
+<v Narrator>But look at it.
+
+17
+00:00:48.816 --> 00:00:51.603
+<v Narrator>Can this be the average
+weight in a village?
+
+18
+00:00:53.253 --> 00:00:54.222
+<v Narrator>It cannot.
+
+19
+00:00:54.272 --> 00:00:55.998
+<v Narrator>Here is the reason.
+
+20
+00:00:56.048 --> 00:00:58.482
+<v Narrator>This person is sixty four kilos.
+
+21
+00:00:58.532 --> 00:01:00.444
+<v Narrator>Somebody forgot the point.
+
+22
+00:01:00.494 --> 00:01:03.168
+<v Narrator>And look, there is no error message.
+
+23
+00:01:03.218 --> 00:01:05.927
+<v Narrator>Python does not know how heavy people are.
+
+24
+00:01:07.576 --> 00:01:10.193
+<v Narrator>So we check the values before we count.
+
+25
+00:01:10.243 --> 00:01:12.597
+<v Narrator>We build a gate with two questions.
+
+26
+00:01:12.648 --> 00:01:16.158
+<v Narrator>The first question is,
+is there a value at all?
+
+27
+00:01:16.208 --> 00:01:18.514
+<v Narrator>We write, if w is None.
+
+28
+00:01:19.864 --> 00:01:22.688
+<v Narrator>The second question is, can this be true?
+
+29
+00:01:22.738 --> 00:01:25.953
+<v Narrator>A grown person has more than twenty kilos.
+
+30
+00:01:26.003 --> 00:01:27.791
+<v Narrator>And less than two hundred.
+
+31
+00:01:27.841 --> 00:01:32.032
+<v Narrator>In Python, we can write it in
+a single line, like in maths.
+
+32
+00:01:33.482 --> 00:01:36.845
+<v Narrator>Only a value that passes
+goes into the good list.
+
+33
+00:01:36.895 --> 00:01:39.421
+<v Narrator>For everything else, we print a note.
+
+34
+00:01:40.770 --> 00:01:41.874
+<v Narrator>Watch the gate.
+
+35
+00:01:41.925 --> 00:01:43.464
+<v Narrator>The first two pass.
+
+36
+00:01:43.514 --> 00:01:45.497
+<v Narrator>Here is the empty place.
+
+37
+00:01:45.547 --> 00:01:46.573
+<v Narrator>It is missing.
+
+38
+00:01:46.623 --> 00:01:50.219
+<v Narrator>And this is more than two hundred
+kilos, so we must check it.
+
+39
+00:01:50.269 --> 00:01:52.255
+<v Narrator>The last value passes.
+
+40
+00:01:53.605 --> 00:01:56.988
+<v Narrator>Now the average comes
+from the good values only.
+
+41
+00:01:57.038 --> 00:01:58.395
+<v Narrator>Sixty kilos.
+
+42
+00:01:58.445 --> 00:01:59.787
+<v Narrator>That can be true.
+
+43
+00:02:01.337 --> 00:02:04.277
+<v Narrator>But what do we do with the others?
+
+44
+00:02:04.327 --> 00:02:06.090
+<v Narrator>Do not make up a number.
+
+45
+00:02:06.140 --> 00:02:09.549
+<v Narrator>Take out the paper card,
+or ask the person again.
+
+46
+00:02:10.999 --> 00:02:13.667
+<v Narrator>This work is called data cleaning.
+
+47
+00:02:13.717 --> 00:02:15.327
+<v Narrator>It is not exciting.
+
+48
+00:02:15.378 --> 00:02:19.453
+<v Narrator>But in real projects, it often
+takes more time than the counting.
+
+49
+00:02:20.903 --> 00:02:23.265
+<v Narrator>For the exam, remember this.
+
+50
+00:02:23.315 --> 00:02:26.450
+<v Narrator>For a missing value, ask, is None.
+
+51
+00:02:26.501 --> 00:02:29.543
+<v Narrator>For an impossible value, check the range.
+
+52
+00:02:29.593 --> 00:02:32.284
+<v Narrator>And clean the data before you calculate.
+
+53
+00:02:34.034 --> 00:02:35.011
+<v Narrator>Your turn.
+
+54
+00:02:35.061 --> 00:02:38.990
+<v Narrator>You will see a list with
+some bad values, and a check.
+
+55
+00:02:39.040 --> 00:02:41.306
+<v Narrator>Send every value through the gate.
+
+56
+00:02:41.356 --> 00:02:43.057
+<v Narrator>How many of them pass?
+

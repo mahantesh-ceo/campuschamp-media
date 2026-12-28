@@ -1,0 +1,171 @@
+[
+ {
+  "bite": "c4",
+  "episode": 1,
+  "title": "Check the data before you count",
+  "idea": "A missing value stops the program. An impossible value does not: it gives a wrong answer without a word. So send every value through two questions first: is it there, and can it be true?",
+  "check": "MCQ: \"What does this print?\"",
+  "covers": "explanation: missing values and None, impossible values, is None, a range in one go, data cleaning (c4); uses 2.6 and 3.3; exam note.",
+  "setting": "A health camp in a village, run by the students. Five people stand on a scale. Narrator only.",
+  "words": 382,
+  "seconds": 207,
+  "beats": [
+   {
+    "id": "c4-01",
+    "speaker": "host",
+    "say": "Your college runs a health camp in a village. The people stand on a scale, and a student writes down their weight, in kilos.",
+    "screen": "Indigo sky, small planet. Five people; a scale; five cards with 58, 62, an empty card, 640, 60.",
+    "part": "The camp",
+    "start": 0.0,
+    "seconds": 13.0
+   },
+   {
+    "id": "c4-02",
+    "speaker": "host",
+    "say": "In the evening, you type the weights into a list. But this card is empty. For an empty place, Python has the word None.",
+    "screen": "The cards become the list; the empty card gets None.",
+    "code": "kg = [58, 62, None, 640, 60]",
+    "highlight": 1,
+    "part": "The camp",
+    "start": 13.0,
+    "seconds": 13.0
+   },
+   {
+    "id": "c4-03",
+    "speaker": "host",
+    "say": "The doctor wants the average weight. So we add up the list, and divide by its length. What will happen? Make a guess.",
+    "screen": "print(sum(kg) / len(kg)) types in. A held pause.",
+    "code": "kg = [58, 62, None, 640, 60]\n\nprint(sum(kg) / len(kg))",
+    "highlight": 3,
+    "part": "The first problem",
+    "start": 26.0,
+    "seconds": 12.5
+   },
+   {
+    "id": "c4-04",
+    "speaker": "host",
+    "say": "We get a type error. You cannot add nothing to a number. That is annoying, but it is honest. Python tells us that something is wrong.",
+    "screen": "TypeError; the scale shows a red sign.",
+    "code": "kg = [58, 62, None, 640, 60]\n\nprint(sum(kg) / len(kg))",
+    "highlight": 3,
+    "part": "The first problem",
+    "start": 38.5,
+    "seconds": 14.0
+   },
+   {
+    "id": "c4-05",
+    "speaker": "host",
+    "say": "So we take the None out, and run it again. Now we get an answer. But look at it. Can this be the average weight in a village?",
+    "screen": "None is gone; the scale shows 205.0 kg.",
+    "code": "kg = [58, 62, 640, 60]\n\nprint(sum(kg) / len(kg))",
+    "highlight": 3,
+    "output": "205.0",
+    "part": "The second problem",
+    "start": 52.5,
+    "seconds": 15.0
+   },
+   {
+    "id": "c4-06",
+    "speaker": "host",
+    "say": "It cannot. Here is the reason. This person is sixty four kilos. Somebody forgot the point. And look, there is no error message. Python does not know how heavy people are.",
+    "screen": "64.0 loses its point and becomes 640; no error; the wrong answer stays.",
+    "part": "The second problem",
+    "start": 67.5,
+    "seconds": 16.5
+   },
+   {
+    "id": "c4-07",
+    "speaker": "host",
+    "say": "So we check the values before we count. We build a gate with two questions. The first question is, is there a value at all? We write, if w is None.",
+    "screen": "A gate appears; if w is None: print(\"missing\") types in.",
+    "code": "kg = [58, 62, None, 640, 60]\ngood = []\nfor w in kg:\n    if w is None:\n        print(\"missing\")",
+    "highlight": 4,
+    "part": "Two questions",
+    "start": 84.0,
+    "seconds": 16.5
+   },
+   {
+    "id": "c4-08",
+    "speaker": "host",
+    "say": "The second question is, can this be true? A grown person has more than twenty kilos. And less than two hundred. In Python, we can write it in a single line, like in maths.",
+    "screen": "elif 20 < w < 200 types in; a ruler from 20 to 200.",
+    "code": "kg = [58, 62, None, 640, 60]\ngood = []\nfor w in kg:\n    if w is None:\n        print(\"missing\")\n    elif 20 < w < 200:\n        good.append(w)\n    else:\n        print(\"check\", w)",
+    "highlight": 6,
+    "part": "Two questions",
+    "start": 100.5,
+    "seconds": 18.0
+   },
+   {
+    "id": "c4-09",
+    "speaker": "host",
+    "say": "Only a value that passes goes into the good list. For everything else, we print a note.",
+    "screen": "good.append(w), else: print(\"check\", w); two trays: good, and ask again.",
+    "code": "kg = [58, 62, None, 640, 60]\ngood = []\nfor w in kg:\n    if w is None:\n        print(\"missing\")\n    elif 20 < w < 200:\n        good.append(w)\n    else:\n        print(\"check\", w)\nprint(sum(good) / len(good))",
+    "highlight": 7,
+    "part": "Two questions",
+    "start": 118.5,
+    "seconds": 9.5
+   },
+   {
+    "id": "c4-10",
+    "speaker": "host",
+    "say": "Watch the gate. The first two pass. Here is the empty place. It is missing. And this is more than two hundred kilos, so we must check it. The last value passes.",
+    "screen": "58 and 62 pass; None and 640 go to the other tray; 60 passes.",
+    "code": "kg = [58, 62, None, 640, 60]\ngood = []\nfor w in kg:\n    if w is None:\n        print(\"missing\")\n    elif 20 < w < 200:\n        good.append(w)\n    else:\n        print(\"check\", w)\nprint(sum(good) / len(good))",
+    "highlight": 9,
+    "output": "missing\ncheck 640",
+    "part": "Run it",
+    "start": 128.0,
+    "seconds": 17.0
+   },
+   {
+    "id": "c4-11",
+    "speaker": "host",
+    "say": "Now the average comes from the good values only. Sixty kilos. That can be true.",
+    "screen": "Output 60.0; the scale shows 60.0 kg in green.",
+    "code": "kg = [58, 62, None, 640, 60]\ngood = []\nfor w in kg:\n    if w is None:\n        print(\"missing\")\n    elif 20 < w < 200:\n        good.append(w)\n    else:\n        print(\"check\", w)\nprint(sum(good) / len(good))",
+    "highlight": 10,
+    "output": "60.0",
+    "part": "Run it",
+    "start": 145.0,
+    "seconds": 8.5
+   },
+   {
+    "id": "c4-12",
+    "speaker": "host",
+    "say": "But what do we do with the others? Do not make up a number. Take out the paper card, or ask the person again.",
+    "screen": "Three cards: make up a number (cross), look at the paper card (tick), ask again (tick).",
+    "part": "And the others?",
+    "start": 153.5,
+    "seconds": 13.0
+   },
+   {
+    "id": "c4-13",
+    "speaker": "host",
+    "say": "This work is called data cleaning. It is not exciting. But in real projects, it often takes more time than the counting.",
+    "screen": "New word: DATA CLEANING; two bars, cleaning longer than counting.",
+    "part": "New word",
+    "start": 166.5,
+    "seconds": 12.0
+   },
+   {
+    "id": "c4-14",
+    "speaker": "host",
+    "say": "For the exam, remember this. For a missing value, ask, is None. For an impossible value, check the range. And clean the data before you calculate.",
+    "screen": "EXAM NOTE sticky: is None, 20 < w < 200, clean first.",
+    "part": "Exam note",
+    "start": 178.5,
+    "seconds": 14.0
+   },
+   {
+    "id": "c4-15",
+    "speaker": "host",
+    "say": "Your turn. You will see a list with some bad values, and a check. Send every value through the gate. How many of them pass?",
+    "screen": "Cards with question marks in front of the gate. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 192.5,
+    "seconds": 14.9
+   }
+  ]
+ }
+]

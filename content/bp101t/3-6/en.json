@@ -820,6 +820,13 @@
       "id": "c4",
       "title": "Missing and impossible values",
       "md": "Real datasets are never perfect. A field may be **missing** (Python uses `None`, Excel shows a blank) or **impossible**, like an age of 540 that was meant to be 54. Check before you calculate:\n\n```python\nrecords = [\n    {\"id\": \"P04\", \"age\": 39, \"sugar\": 104},\n    {\"id\": \"P05\", \"age\": None, \"sugar\": 131},\n    {\"id\": \"P06\", \"age\": 540, \"sugar\": 98},\n]\nfor r in records:\n    if r[\"age\"] is None:\n        print(r[\"id\"], \"age missing\")\n    elif not 0 < r[\"age\"] < 120:\n        print(r[\"id\"], \"age looks wrong:\", r[\"age\"])\n```\n\nThis prints:\n\n```\nP05 age missing\nP06 age looks wrong: 540\n```\n\n`is None` tests for a missing value. `0 < age < 120` checks a range in one go. Finding these problems is called **data cleaning**, and it takes more time than the analysis itself in most real projects.\n\n> **Never guess a missing value.** Don't silently put 0 for a missing age or dose: the average will be wrong. Flag it, ask the source, or leave the record out and say so in your report.",
+      "film": {
+        "mp4": "media/bp101t/3-6/en/series-c4.mp4",
+        "poster": "media/bp101t/3-6/en/series-c4.jpg",
+        "captions": "media/bp101t/3-6/en/series-c4.vtt",
+        "seconds": 166,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "What does this print?",
