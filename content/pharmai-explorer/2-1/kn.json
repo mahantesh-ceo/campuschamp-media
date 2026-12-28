@@ -25,10 +25,12 @@
       "md": "AI tool ನಲ್ಲಿ ನೀವು type ಮಾಡೋದೇ **prompt**. **Prompt engineering** ಅಂದ್ರೆ ಅದನ್ನ ಎಚ್ಚರಿಕೆಯಿಂದ ಬರೆಯೋದು, ಅಷ್ಟೇ.\n\n| ಭಾಗ | ಇದು ಏನು ಹೇಳುತ್ತೆ | Example |\n|---|---|---|\n| **Role** | ಅದು ಯಾರಾಗಿ ಉತ್ತರಿಸಬೇಕು? | \"Act as a pharmacy teacher\" |\n| **Task** | ಏನು ಮಾಡಬೇಕು? | \"Write a card on how to mix ORS\" |\n| **Context** | ಯಾರಿಗೆ, ಎಲ್ಲಿ? | \"For parents at a shop counter\" |\n| **Format** | ಹೇಗೆ ಕಾಣಬೇಕು? | \"5 short points, simple words\" |\n| **Limits** | ಏನು ಮಾಡಬಾರದು? | \"No doses. Use only the label text I paste\" |\n\nಪ್ರತಿ ಸಲ ಐದೂ ಬೇಕಿಲ್ಲ. ಆದ್ರೆ ಉತ್ತರ ಇಷ್ಟ ಆಗದಿದ್ರೆ ಸಾಮಾನ್ಯವಾಗಿ ಇವುಗಳಲ್ಲಿ ಒಂದು ಬಿಟ್ಟುಹೋಗಿರುತ್ತೆ.",
       "listen": [
         {
-          "say": "ಒಳ್ಳೆ prompt ಗೆ ಐದು ಭಾಗ: role, task, context, format ಮತ್ತು limits."
+          "say": "ಒಳ್ಳೆ prompt ಗೆ ಐದು ಭಾಗ: role, task, context, format ಮತ್ತು limits.",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "ಉತ್ತರ ಇಷ್ಟ ಆಗದಿದ್ರೆ ಬಿಟ್ಟುಹೋದ ಭಾಗ ಹುಡುಕಿ."
+          "say": "ಉತ್ತರ ಇಷ್ಟ ಆಗದಿದ್ರೆ ಬಿಟ್ಟುಹೋದ ಭಾಗ ಹುಡುಕಿ.",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -55,10 +57,12 @@
       "md": "**ದುರ್ಬಲ:** `Explain antacids`\n\nಓದೋರು ಯಾರು, ಎಷ್ಟು ಉದ್ದ, ಯಾಕೆ ಅಂತ model ಊಹಿಸಬೇಕಾಗುತ್ತೆ.\n\n**ಗಟ್ಟಿ:** `Act as a pharmacology teacher. Explain how antacids work to a first-year B.Pharm student. Use one everyday comparison and 4 short points. If you are unsure of something, say so.`\n\nಏನು ಬದಲಾಯ್ತು?\n\n- ಓದೋರು ಯಾರು ಅಂತ ಹೇಳಿದ್ವಿ, level ಸರಿಯಾಯ್ತು\n- ಉದ್ದ ನಿಗದಿ ಮಾಡಿದ್ವಿ, essay ಬರಲಿಲ್ಲ\n- **ಸಂದೇಹ ಇದ್ರೆ ಹೇಳು** ಅಂತ ಹೇಳಿದ್ವಿ\n\nಸಂದೇಹ ಹೇಳು ಅನ್ನೋದು ಸಹಾಯ ಮಾಡುತ್ತೆ, ಆದ್ರೆ ನಿಜ ಅನ್ನೋ guarantee **ಅಲ್ಲ**. Facts ನೀವು check ಮಾಡಲೇಬೇಕು.",
       "listen": [
         {
-          "say": "ಓದೋರು ಯಾರು ಅಂತ ಹೇಳಿ, ಉದ್ದ ನಿಗದಿ ಮಾಡಿ, ಸಂದೇಹ ಇದ್ರೆ ಹೇಳು ಅಂತ ಕೇಳಿ."
+          "say": "ಓದೋರು ಯಾರು ಅಂತ ಹೇಳಿ, ಉದ್ದ ನಿಗದಿ ಮಾಡಿ, ಸಂದೇಹ ಇದ್ರೆ ಹೇಳು ಅಂತ ಕೇಳಿ.",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "ಒಳ್ಳೆ prompt ನಿಂದ ಒಳ್ಳೆ ಉತ್ತರ ಸಿಗುತ್ತೆ, ಆದ್ರೂ facts check ಮಾಡಿ."
+          "say": "ಒಳ್ಳೆ prompt ನಿಂದ ಒಳ್ಳೆ ಉತ್ತರ ಸಿಗುತ್ತೆ, ಆದ್ರೂ facts check ಮಾಡಿ.",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -80,10 +84,12 @@
       "md": "ಈ lesson ನ ಅತ್ಯಂತ safe trick: **ನಿಮ್ಮದೇ text ಕೊಡಿ**.\n\n\"Storage rules ಏನು?\" ಅಂತ ಕೇಳೋ ಬದಲು label ಅಥವಾ textbook ನ ಸರಿಯಾದ ಭಾಗ paste ಮಾಡಿ ಹೀಗೆ ಹೇಳಿ:\n\n`Use only the text below. If the answer is not in the text, reply \"Not in the text\".`\n\nಈಗ tool ನೀವು ನಂಬೋ text ಅನ್ನ **rewrite** ಮಾಡ್ತಿದೆ, ನೆನಪಿಂದ ಹೇಳ್ತಿಲ್ಲ. Rewrite ಮಾಡೋದ್ರಲ್ಲಿ chatbot ಗಳು ತುಂಬಾ ಚೆನ್ನಾಗಿವೆ.\n\nಆದ್ರೂ ಅದು ಒಂದು line ಬಿಡಬಹುದು ಅಥವಾ number ಬದಲಿಸಬಹುದು. ಹಾಗಾಗಿ result ಅನ್ನ original ಜೊತೆ line by line ಹೋಲಿಸಿ.\n\n**Patient details ಎಂದೂ paste ಮಾಡಬೇಡಿ.** ಅದನ್ನ Unit 3 ರಲ್ಲಿ ನೋಡೋಣ.",
       "listen": [
         {
-          "say": "ನಂಬೋ text paste ಮಾಡಿ, ಅದನ್ನ ಮಾತ್ರ ಬಳಸು ಅಂತ ಹೇಳಿ."
+          "say": "ನಂಬೋ text paste ಮಾಡಿ, ಅದನ್ನ ಮಾತ್ರ ಬಳಸು ಅಂತ ಹೇಳಿ.",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "ಆಮೇಲೆ result ಅನ್ನ original ಜೊತೆ line by line ಹೋಲಿಸಿ."
+          "say": "ಆಮೇಲೆ result ಅನ್ನ original ಜೊತೆ line by line ಹೋಲಿಸಿ.",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -107,10 +113,12 @@
       "md": "ಮೊದಲ ಉತ್ತರ ಒಂದು draft. ಒಳ್ಳೆ users **iterate** ಮಾಡ್ತಾರೆ: ಓದಿ, ಒಂದು ಸಲಕ್ಕೆ ಒಂದು ಬದಲಾವಣೆ ಕೇಳ್ತಾರೆ.\n\n- \"Make it half as long.\"\n- \"Use words a 12-year-old knows.\"\n- \"Point 3 repeats point 1. Remove it.\"\n- \"Now write it in Kannada.\"\n\n**ಒಂದು ಸಲಕ್ಕೆ ಒಂದು ಬದಲಾವಣೆ** ಕೇಳಿ, ಯಾವುದರಿಂದ ಏನು ಬದಲಾಯ್ತು ಅಂತ ಗೊತ್ತಾಗುತ್ತೆ.\n\nTopic ಬದಲಾದ್ರೆ **ಹೊಸ chat** ಶುರು ಮಾಡಿ. ಹಳೆ messages ಹೊಸ ಉತ್ತರವನ್ನ ಗೊಂದಲ ಮಾಡಬಹುದು.\n\nಕೆಲಸ ಆದ್ಮೇಲೆ ನಿಲ್ಲಿಸಿ. Fact check ಅನ್ನ **final** version ಮೇಲೆ ಮಾಡಿ, ಯಾಕಂದ್ರೆ ಪ್ರತಿ round ನಲ್ಲೂ ಹೊಸ ತಪ್ಪು ಬರಬಹುದು.",
       "listen": [
         {
-          "say": "ಮೊದಲ ಉತ್ತರವನ್ನ draft ಅಂತ ತಿಳಿಯಿರಿ, ಒಂದು ಸಲಕ್ಕೆ ಒಂದು ಬದಲಾವಣೆ ಕೇಳಿ."
+          "say": "ಮೊದಲ ಉತ್ತರವನ್ನ draft ಅಂತ ತಿಳಿಯಿರಿ, ಒಂದು ಸಲಕ್ಕೆ ಒಂದು ಬದಲಾವಣೆ ಕೇಳಿ.",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "Facts ಅನ್ನ final version ಮೇಲೆ check ಮಾಡಿ, ಮೊದಲನೆಯದರ ಮೇಲೆ ಅಲ್ಲ."
+          "say": "Facts ಅನ್ನ final version ಮೇಲೆ check ಮಾಡಿ, ಮೊದಲನೆಯದರ ಮೇಲೆ ಅಲ್ಲ.",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {
@@ -151,10 +159,12 @@
       "md": "ಇದು ಮತ್ತೆ ಮತ್ತೆ ಬಳಸಬಹುದಾದ ಪೂರ್ತಿ prompt. Brackets ಒಳಗಿರೋದನ್ನ ಬದಲಿಸಿ.\n\n```text\nAct as a pharmacy teacher.\nMake 5 multiple-choice questions from the text below.\nThey are for [first-year students] revising [dosage forms].\nGive 4 options each, then the answers in a separate list.\nUse only the text below. Do not add outside facts.\n[paste your notes here]\n```\n\nNotes ಮೇಲಿರೋ ಐದು lines ಇದೇ ಕ್ರಮದಲ್ಲಿವೆ: **role, task, context, format, limits**.\n\nಕೆಲಸ ಮಾಡೋ prompts ಅನ್ನ notes ನಲ್ಲಿ save ಮಾಡಿ. ಅಂತಹ ಚಿಕ್ಕ library ವರ್ಷ ಪೂರ್ತಿ ಸಮಯ ಉಳಿಸುತ್ತೆ.",
       "listen": [
         {
-          "say": "ಕ್ರಮ ಹೀಗಿದೆ: role, task, context, format, limits."
+          "say": "ಕ್ರಮ ಹೀಗಿದೆ: role, task, context, format, limits.",
+          "audio": "b5-01.mp3"
         },
         {
-          "say": "ಕೆಲಸ ಮಾಡೋ prompts ಅನ್ನ save ಮಾಡಿ, ಮತ್ತೆ ಬಳಸಿ."
+          "say": "ಕೆಲಸ ಮಾಡೋ prompts ಅನ್ನ save ಮಾಡಿ, ಮತ್ತೆ ಬಳಸಿ.",
+          "audio": "b5-02.mp3"
         }
       ],
       "check": {

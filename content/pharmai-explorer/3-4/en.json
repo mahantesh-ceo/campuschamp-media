@@ -28,10 +28,12 @@
       "md": "Ask a chatbot to add 200 bills, and it may guess. Ask a **program**, and it adds them the same way **every time**.\n\n| Chatbot | Program |\n|---|---|\n| Predicts likely words | Follows your exact steps |\n| The answer can change | Same input, same output |\n| Good for drafts and ideas | Good for counting and checking |\n\nAI can write code for you. But if you can't **read** it, you can't tell when it is wrong. That is the same rule you learned for drug information: **check before you trust**.\n\n**Python** is a popular language to start with, because it reads almost like English.",
       "listen": [
         {
-          "say": "A chatbot predicts. A program follows your exact steps, the same way every time."
+          "say": "A chatbot predicts. A program follows your exact steps, the same way every time.",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "If you can read code, you can tell when AI writes it wrong."
+          "say": "If you can read code, you can tell when AI writes it wrong.",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -53,10 +55,12 @@
       "md": "Read this from top to bottom, like a recipe:\n\n```python\nname = \"Raj\"\nmessage = \"Hello \" + name\nprint(message)\n```\n\n- Line 1 puts the text `Raj` in a box called `name`. Such a box is a **variable**.\n- Line 2 joins `Hello ` and the name, and keeps the result in `message`.\n- Line 3, `print()`, **shows** it on the screen: `Hello Raj`.\n\nText goes inside **quotation marks**. Python runs **one line at a time, from the top**, so a box must be filled before you use it.",
       "listen": [
         {
-          "say": "A variable is a named box that keeps a value."
+          "say": "A variable is a named box that keeps a value.",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "Print shows a value on the screen. Python runs one line at a time, from the top."
+          "say": "Print shows a value on the screen. Python runs one line at a time, from the top.",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -88,10 +92,12 @@
       "md": "Python can also calculate. Numbers have **no** quotation marks.\n\n```python\nstrips = 12\ntablets_per_strip = 10\ntotal = strips * tablets_per_strip\nprint(total)\n```\n\nThis prints `120`.\n\n- `*` means multiply\n- `+` adds numbers, and also joins two pieces of text\n- a variable name has no spaces, so we write `tablets_per_strip`\n\nChange 12 to 20 and the program gives the new total by itself. That is the power of a variable: change one place, and the rest follows.",
       "listen": [
         {
-          "say": "Numbers go without quotation marks. The star means multiply."
+          "say": "Numbers go without quotation marks. The star means multiply.",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "Change the number in one place, and the total changes by itself."
+          "say": "Change the number in one place, and the total changes by itself.",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -116,10 +122,12 @@
       "md": "Your turn. Campus Pharmacy has **8** boxes of masks, with **25** masks in each box.\n\nWrite a program that calculates the total and prints it. Use variables, as in the last bite.\n\nThen press **Run**. If a red error appears, don't worry. Everybody who codes sees errors every day. Read the **last line** of the message first, because it says what went wrong.\n\nCommon causes:\n\n- a spelling difference between two names\n- a missing bracket\n- `Print` with a capital P",
       "listen": [
         {
-          "say": "Write the program, press run, and read the last line of any error first."
+          "say": "Write the program, press run, and read the last line of any error first.",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "Errors are normal. Everybody who codes sees them every day."
+          "say": "Errors are normal. Everybody who codes sees them every day.",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {
@@ -144,10 +152,12 @@
       "md": "You have reached the last bite of **AI in Pharmacy**, the first level. The Pathway has four:\n\n| Level | Name | What you do |\n|---|---|---|\n| 1 | **AI in Pharmacy** | Use AI safely, without code |\n| 2 | **Python Foundations for Pharmacy** | Learn Python from the first line |\n| 3 | **Applied Pharma Data** | Statistics, clinical data, simple machine learning |\n| 4 | **Industry & Research Capstone** | QSAR, drug safety signals and a portfolio project |\n\nThe Pathway page shows which levels are open today.\n\n**Now:** take the free assessment for this level. Score **70% or more** and your certificate is ready.",
       "listen": [
         {
-          "say": "The next level is Python Foundations for Pharmacy, from the very first line."
+          "say": "The next level is Python Foundations for Pharmacy, from the very first line.",
+          "audio": "b5-01.mp3"
         },
         {
-          "say": "Take the free assessment, and score seventy percent or more for your certificate."
+          "say": "Take the free assessment, and score seventy percent or more for your certificate.",
+          "audio": "b5-02.mp3"
         }
       ],
       "check": {

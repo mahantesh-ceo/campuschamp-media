@@ -25,10 +25,12 @@
       "md": "200 bills ಕೂಡಿಸು ಅಂತ chatbot ಗೆ ಹೇಳಿದ್ರೆ ಅದು ಊಹಿಸಬಹುದು. **Program** ಅವನ್ನ **ಪ್ರತಿ ಸಲ** ಒಂದೇ ರೀತಿ ಕೂಡಿಸುತ್ತೆ.\n\n| Chatbot | Program |\n|---|---|\n| ಮುಂದಿನ ಪದಗಳನ್ನ ಊಹಿಸುತ್ತೆ | ನಿಮ್ಮ steps ಅನ್ನ ಹಾಗೇ ಮಾಡುತ್ತೆ |\n| ಉತ್ತರ ಬದಲಾಗಬಹುದು | ಅದೇ input ಗೆ ಅದೇ output |\n| Draft, ideas ಗೆ ಒಳ್ಳೇದು | ಎಣಿಸೋಕೆ, check ಮಾಡೋಕೆ ಒಳ್ಳೇದು |\n\nAI ನಿಮಗೆ code ಬರೆದುಕೊಡಬಹುದು. ಆದ್ರೆ ಅದನ್ನ **ಓದೋಕೆ** ಬರದಿದ್ರೆ ತಪ್ಪು ಹಿಡಿಯೋಕಾಗಲ್ಲ. ಔಷಧಿ ಮಾಹಿತಿಗೆ ಕಲಿತ ನಿಯಮವೇ ಇಲ್ಲೂ: **ನಂಬೋ ಮುಂಚೆ check**.\n\nಶುರು ಮಾಡೋಕೆ **Python** ಜನಪ್ರಿಯ, ಯಾಕಂದ್ರೆ ಅದು ಬಹುತೇಕ English ತರಹ ಓದಬಹುದು.",
       "listen": [
         {
-          "say": "Chatbot ಊಹಿಸುತ್ತೆ. Program ನಿಮ್ಮ steps ಅನ್ನ ಪ್ರತಿ ಸಲ ಹಾಗೇ ಮಾಡುತ್ತೆ."
+          "say": "Chatbot ಊಹಿಸುತ್ತೆ. Program ನಿಮ್ಮ steps ಅನ್ನ ಪ್ರತಿ ಸಲ ಹಾಗೇ ಮಾಡುತ್ತೆ.",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "Code ಓದೋಕೆ ಬಂದ್ರೆ AI ತಪ್ಪು ಬರೆದಾಗ ಗೊತ್ತಾಗುತ್ತೆ."
+          "say": "Code ಓದೋಕೆ ಬಂದ್ರೆ AI ತಪ್ಪು ಬರೆದಾಗ ಗೊತ್ತಾಗುತ್ತೆ.",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -50,10 +52,12 @@
       "md": "ಇದನ್ನ recipe ತರಹ ಮೇಲಿಂದ ಕೆಳಗೆ ಓದಿ:\n\n```python\nname = \"Raj\"\nmessage = \"Hello \" + name\nprint(message)\n```\n\n- Line 1 `Raj` text ಅನ್ನ `name` ಅನ್ನೋ ಡಬ್ಬದಲ್ಲಿ ಇಡುತ್ತೆ. ಇಂತಹ ಡಬ್ಬವೇ **variable**.\n- Line 2 `Hello ` ಮತ್ತು ಹೆಸರನ್ನ ಸೇರಿಸಿ `message` ನಲ್ಲಿ ಇಡುತ್ತೆ.\n- Line 3, `print()`, ಅದನ್ನ screen ಮೇಲೆ **ತೋರಿಸುತ್ತೆ**: `Hello Raj`.\n\nText ಅನ್ನ **quotation marks** ಒಳಗೆ ಬರೀಬೇಕು. Python **ಮೇಲಿಂದ ಒಂದೊಂದೇ line** run ಮಾಡುತ್ತೆ, ಹಾಗಾಗಿ ಬಳಸೋ ಮುಂಚೆ ಡಬ್ಬ ತುಂಬಿರಬೇಕು.",
       "listen": [
         {
-          "say": "Variable ಅಂದ್ರೆ value ಇಡೋ, ಹೆಸರಿರೋ ಡಬ್ಬ."
+          "say": "Variable ಅಂದ್ರೆ value ಇಡೋ, ಹೆಸರಿರೋ ಡಬ್ಬ.",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "Print value ಅನ್ನ screen ಮೇಲೆ ತೋರಿಸುತ್ತೆ. Python ಮೇಲಿಂದ ಒಂದೊಂದೇ line run ಮಾಡುತ್ತೆ."
+          "say": "Print value ಅನ್ನ screen ಮೇಲೆ ತೋರಿಸುತ್ತೆ. Python ಮೇಲಿಂದ ಒಂದೊಂದೇ line run ಮಾಡುತ್ತೆ.",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -85,10 +89,12 @@
       "md": "Python ಲೆಕ್ಕ ಕೂಡ ಮಾಡುತ್ತೆ. Numbers ಗೆ quotation marks **ಬೇಡ**.\n\n```python\nstrips = 12\ntablets_per_strip = 10\ntotal = strips * tablets_per_strip\nprint(total)\n```\n\nಇದು `120` print ಮಾಡುತ್ತೆ.\n\n- `*` ಅಂದ್ರೆ ಗುಣಾಕಾರ\n- `+` numbers ಕೂಡಿಸುತ್ತೆ, ಎರಡು text ಅನ್ನೂ ಸೇರಿಸುತ್ತೆ\n- variable ಹೆಸರಲ್ಲಿ space ಇರಲ್ಲ, ಅದಕ್ಕೆ `tablets_per_strip` ಅಂತ ಬರೀತೀವಿ\n\n12 ಅನ್ನ 20 ಮಾಡಿದ್ರೆ program ತಾನೇ ಹೊಸ total ಕೊಡುತ್ತೆ. ಇದೇ variable ನ ಶಕ್ತಿ: ಒಂದು ಕಡೆ ಬದಲಿಸಿ, ಉಳಿದದ್ದು ತಾನೇ ಆಗುತ್ತೆ.",
       "listen": [
         {
-          "say": "Numbers ಅನ್ನ quotation marks ಇಲ್ಲದೆ ಬರೀತೀವಿ. Star ಅಂದ್ರೆ ಗುಣಾಕಾರ."
+          "say": "Numbers ಅನ್ನ quotation marks ಇಲ್ಲದೆ ಬರೀತೀವಿ. Star ಅಂದ್ರೆ ಗುಣಾಕಾರ.",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "Number ಅನ್ನ ಒಂದು ಕಡೆ ಬದಲಿಸಿ, total ತಾನೇ ಬದಲಾಗುತ್ತೆ."
+          "say": "Number ಅನ್ನ ಒಂದು ಕಡೆ ಬದಲಿಸಿ, total ತಾನೇ ಬದಲಾಗುತ್ತೆ.",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -113,10 +119,12 @@
       "md": "ಈಗ ನಿಮ್ಮ ಸರದಿ. Campus Pharmacy ಯಲ್ಲಿ masks ನ **8** boxes ಇವೆ, ಪ್ರತಿ box ನಲ್ಲಿ **25** masks.\n\nTotal ಲೆಕ್ಕ ಮಾಡಿ print ಮಾಡೋ program ಬರೆಯಿರಿ. ಹಿಂದಿನ bite ತರಹ variables ಬಳಸಿ.\n\nಆಮೇಲೆ **Run** ಒತ್ತಿ. ಕೆಂಪು error ಬಂದ್ರೆ ಹೆದರಬೇಡಿ. Code ಬರೆಯೋ ಎಲ್ಲರೂ ದಿನಾ errors ನೋಡ್ತಾರೆ. Message ನ **ಕೊನೆ line** ಮೊದಲು ಓದಿ, ಏನು ತಪ್ಪಾಯ್ತು ಅಂತ ಅದೇ ಹೇಳುತ್ತೆ.\n\nಸಾಮಾನ್ಯ ಕಾರಣಗಳು:\n\n- ಎರಡು ಕಡೆ ಹೆಸರಿನ spelling ಬೇರೆ\n- bracket ಬಿಟ್ಟುಹೋಗಿದೆ\n- `Print` ನಲ್ಲಿ ದೊಡ್ಡ P",
       "listen": [
         {
-          "say": "Program ಬರೆದು run ಒತ್ತಿ, error ನ ಕೊನೆ line ಮೊದಲು ಓದಿ."
+          "say": "Program ಬರೆದು run ಒತ್ತಿ, error ನ ಕೊನೆ line ಮೊದಲು ಓದಿ.",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "Errors ಸಾಮಾನ್ಯ. Code ಬರೆಯೋ ಎಲ್ಲರೂ ದಿನಾ ನೋಡ್ತಾರೆ."
+          "say": "Errors ಸಾಮಾನ್ಯ. Code ಬರೆಯೋ ಎಲ್ಲರೂ ದಿನಾ ನೋಡ್ತಾರೆ.",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {
@@ -141,10 +149,12 @@
       "md": "ಇದು **AI in Pharmacy**, ಅಂದ್ರೆ ಮೊದಲ level ನ ಕೊನೆ bite. Pathway ನಲ್ಲಿ ನಾಲ್ಕು levels ಇವೆ:\n\n| Level | ಹೆಸರು | ನೀವು ಏನು ಮಾಡ್ತೀರಿ |\n|---|---|---|\n| 1 | **AI in Pharmacy** | Code ಇಲ್ಲದೆ AI ಅನ್ನ safe ಆಗಿ ಬಳಸೋದು |\n| 2 | **Python Foundations for Pharmacy** | ಮೊದಲ line ಇಂದ Python ಕಲಿಯೋದು |\n| 3 | **Applied Pharma Data** | Statistics, clinical data, ಸರಳ machine learning |\n| 4 | **Industry & Research Capstone** | QSAR, drug safety signals ಮತ್ತು ಒಂದು portfolio project |\n\nಇವತ್ತು ಯಾವ levels ತೆರೆದಿವೆ ಅಂತ Pathway page ನಲ್ಲಿ ಕಾಣುತ್ತೆ.\n\n**ಈಗ:** ಈ level ನ free assessment ಬರೆಯಿರಿ. **70% ಅಥವಾ ಹೆಚ್ಚು** score ಮಾಡಿದ್ರೆ ನಿಮ್ಮ certificate ಸಿದ್ಧ.",
       "listen": [
         {
-          "say": "ಮುಂದಿನ level Python Foundations for Pharmacy, ಮೊದಲ line ಇಂದಲೇ."
+          "say": "ಮುಂದಿನ level Python Foundations for Pharmacy, ಮೊದಲ line ಇಂದಲೇ.",
+          "audio": "b5-01.mp3"
         },
         {
-          "say": "Free assessment ಬರೆಯಿರಿ, certificate ಗೆ seventy percent ಅಥವಾ ಹೆಚ್ಚು score ಮಾಡಿ."
+          "say": "Free assessment ಬರೆಯಿರಿ, certificate ಗೆ seventy percent ಅಥವಾ ಹೆಚ್ಚು score ಮಾಡಿ.",
+          "audio": "b5-02.mp3"
         }
       ],
       "check": {

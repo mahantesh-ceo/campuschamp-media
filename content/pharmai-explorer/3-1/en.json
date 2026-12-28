@@ -28,10 +28,12 @@
       "md": "India's privacy law is the **Digital Personal Data Protection Act, 2023**, or **DPDP Act**.\n\nIt says **personal data** is any data about a person who can be **identified** by it, or in relation to it.\n\n| Clearly personal | Personal when joined together |\n|---|---|\n| Name, phone number, photo | Age + small town + rare illness |\n| Address, prescription with a name | Bed number + date + hospital |\n\nThe second column surprises people. No name is there, yet neighbours could guess who it is.\n\nThe Act covers data in **digital** form, and paper that is later **digitised**. Photographing a prescription makes it digital.",
       "listen": [
         {
-          "say": "Personal data is any data that can identify a person."
+          "say": "Personal data is any data that can identify a person.",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "Small details joined together can also point to one person."
+          "say": "Small details joined together can also point to one person.",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -53,10 +55,12 @@
       "md": "When you type into a public chatbot, the text **leaves your phone** and goes to a company's computers. You can't be sure how long it stays there.\n\nSo keep these out:\n\n- names, phone numbers, addresses, ID numbers\n- photos of prescriptions, reports or patients\n- exact dates of birth and hospital numbers\n- your employer's private files\n\nWhat can go in? A **general question**: `What should a leaflet about eye drops explain?`\n\n**Counter test:** would you read this text aloud in a full shop? If not, don't paste it.",
       "listen": [
         {
-          "say": "Never paste names, numbers, photos or reports of a patient."
+          "say": "Never paste names, numbers, photos or reports of a patient.",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "If you would not read it aloud in a full shop, don't paste it."
+          "say": "If you would not read it aloud in a full shop, don't paste it.",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -81,10 +85,12 @@
       "md": "Removing details that point to a person is called **anonymising**.\n\n**Before:** \"Sunita Rao, 34, from Vidyanagar, takes tablet X for epilepsy and is getting married on 5 March. What should she ask her doctor?\"\n\n**After:** \"What should an adult who takes medicine for epilepsy ask the doctor before a big life change?\"\n\nThe question survives. The person disappears.\n\n1. Ask: do I need a real case at all?\n2. Cut names, numbers, places and dates.\n3. Make the rest general: \"34\" becomes \"adult\".\n4. Read it again. Could a neighbour guess who it is?\n5. Only then send it.\n\nFor a decision about a **real patient**, ask a qualified person, not a public chatbot.",
       "listen": [
         {
-          "say": "Anonymising means taking the person out and keeping the question."
+          "say": "Anonymising means taking the person out and keeping the question.",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "Read it once more. Could a neighbour still guess who it is?"
+          "say": "Read it once more. Could a neighbour still guess who it is?",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -121,10 +127,12 @@
       "md": "Suppose Campus Pharmacy wants phone numbers for refill reminders. It needs **consent**.\n\nThe Act says consent must be **free, specific, informed, unconditional and unambiguous**, given by a **clear action**, and limited to the data that is **needed** for that purpose.\n\n| Good | Not good |\n|---|---|\n| \"May we SMS you when your refill is due? Yes / No\" | A box already ticked |\n| Asks for the phone number only | Asks for the contact list too |\n| Easy to stop later | \"No number, no medicine\" |\n\nA person can also **withdraw** consent, **see** their data, and ask to **correct or erase** it.\n\nUnder the Act, anyone **below 18** is a child, and a **parent's** verifiable consent is needed.",
       "listen": [
         {
-          "say": "Consent must be free, specific, informed, and given by a clear action."
+          "say": "Consent must be free, specific, informed, and given by a clear action.",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "Ask only for the data you need. For anyone below eighteen, a parent must agree."
+          "say": "Ask only for the data you need. For anyone below eighteen, a parent must agree.",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {
@@ -148,10 +156,12 @@
       "md": "A **personal data breach** is any unauthorised use, sharing or loss of personal data. A lost phone with patient photos can be one.\n\nThe Act expects the organisation to tell the **Data Protection Board** and the **people affected**. Penalties are heavy: up to **₹250 crore** for failing to take reasonable security steps.\n\n**When does it start?** The detailed rules were notified in **November 2025** and begin in stages. Most duties on organisations apply from **May 2027**. Good habits should start today.\n\n**If it happens to you:** don't hide it. Tell your senior **at once**, so they can act.\n\nThis is a student's guide, not legal advice.",
       "listen": [
         {
-          "say": "If patient data leaks, tell your senior at once. Don't hide it."
+          "say": "If patient data leaks, tell your senior at once. Don't hide it.",
+          "audio": "b5-01.mp3"
         },
         {
-          "say": "Most duties on organisations apply from May 2027, but good habits start today."
+          "say": "Most duties on organisations apply from May 2027, but good habits start today.",
+          "audio": "b5-02.mp3"
         }
       ],
       "check": {

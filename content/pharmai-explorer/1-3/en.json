@@ -28,10 +28,12 @@
       "md": "Many medicines work by fitting onto a **protein**, like a key in a lock. To design the key, it helps to know the shape of the lock.\n\nFinding one protein's shape in a lab can take **months or years**. In 2021 a machine learning system called **AlphaFold** showed it could predict many protein shapes from their amino acid sequence, with accuracy close to lab results in most test cases.\n\nHalf of the **2024 Nobel Prize in Chemistry** went to Demis Hassabis and John Jumper for this work.\n\nA predicted shape is a **starting point**. It is not a medicine.",
       "listen": [
         {
-          "say": "AlphaFold predicts the shape of a protein from its amino acid sequence."
+          "say": "AlphaFold predicts the shape of a protein from its amino acid sequence.",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "A predicted shape helps design a medicine. It is a starting point, not a medicine."
+          "say": "A predicted shape helps design a medicine. It is a starting point, not a medicine.",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -53,10 +55,12 @@
       "md": "**Rentosertib** is a molecule designed with generative AI for a serious lung disease called **idiopathic pulmonary fibrosis**. In 2025 its phase 2a trial was published.\n\n- 71 patients took part, for 12 weeks\n- unwanted effects were seen about equally often in all groups\n- the highest dose group showed a small improvement in a lung test\n- the authors said **larger and longer trials are needed**\n\nSo AI helped at the **start**. After that, the molecule had to pass the same road as any other: lab tests, then trials in people, then a regulator's decision. AI can shorten the search. It can't skip the proof.",
       "listen": [
         {
-          "say": "One medicine designed with AI has reached phase two trials. Its authors still ask for larger and longer trials."
+          "say": "One medicine designed with AI has reached phase two trials. Its authors still ask for larger and longer trials.",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "AI can shorten the search. It can't skip the proof."
+          "say": "AI can shorten the search. It can't skip the proof.",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -93,10 +97,12 @@
       "md": "The United States regulator, the **FDA**, says it has seen a significant increase in drug applications that use AI. It names four stages:\n\n| Stage | What it covers | Example of a job for AI |\n|---|---|---|\n| **Nonclinical** | Lab and animal work | Sort thousands of molecules |\n| **Clinical** | Trials in people | Find gaps in trial data |\n| **Manufacturing** | Making the medicine | Spot a tablet with a crack |\n| **Postmarketing** | After it is sold | Group similar side-effect reports |\n\nThe examples in the last column are ours, to help you picture each stage.\n\n**Pharmacovigilance**, watching a medicine's safety after sale, belongs to the last stage.",
       "listen": [
         {
-          "say": "AI is used in lab work, in trials, in manufacturing and after the medicine is sold."
+          "say": "AI is used in lab work, in trials, in manufacturing and after the medicine is sold.",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "Watching the safety of a medicine after sale is called pharmacovigilance."
+          "say": "Watching the safety of a medicine after sale is called pharmacovigilance.",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -122,10 +128,12 @@
       "md": "AI news is often louder than the facts. Ask three questions:\n\n1. **Which stage?** A computer prediction, a lab result, or a trial in people?\n2. **How many people, and for how long?** 71 patients for 12 weeks is an early step.\n3. **Who says so?** A published paper and a regulator, or only an advertisement?\n\nWords that should slow you down: \"cures\", \"100% accurate\", \"replaces doctors\", \"approved\" with no regulator named.\n\nThis skill helps in interviews, seminars and at the pharmacy counter.",
       "listen": [
         {
-          "say": "Ask which stage, how many people, and who says so."
+          "say": "Ask which stage, how many people, and who says so.",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "Slow down when you see words like cures, or one hundred percent accurate."
+          "say": "Slow down when you see words like cures, or one hundred percent accurate.",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {

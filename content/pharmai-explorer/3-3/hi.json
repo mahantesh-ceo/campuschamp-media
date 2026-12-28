@@ -25,10 +25,12 @@
       "md": "February 2020 में Government of India ने notify किया कि medical devices **Drugs and Cosmetics Act** के तहत आएँगे। इस definition में **software भी शामिल है**। यह **1 April 2020** से लागू है।\n\nदेखना यह है कि **बनाने वाले ने उसे किस काम के लिए** बनाया। बीमारी के **diagnosis, prevention, monitoring या treatment** के लिए बना software medical device हो सकता है।\n\n| Software | Medical काम? |\n|---|---|\n| आँख की photo से बीमारी ढूँढना | हाँ |\n| Heart rhythm देखकर बीमारी की warning देना | हाँ |\n| Stock की strips गिनना | नहीं |\n| Bill print करना | नहीं |\n\nDevices **risk** के हिसाब से classes में आते हैं: **A** low, **B** low से moderate, **C** moderate से high, **D** high। Risk ज़्यादा, तो नियम भी सख्त।",
       "listen": [
         {
-          "say": "बीमारी के diagnosis, prevention, monitoring या treatment के लिए बना software medical device हो सकता है।"
+          "say": "बीमारी के diagnosis, prevention, monitoring या treatment के लिए बना software medical device हो सकता है।",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "फैसला काम से होता है, app नाम से नहीं।"
+          "say": "फैसला काम से होता है, app नाम से नहीं।",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -50,10 +52,12 @@
       "md": "**ICMR की 2023 की ethical guidelines** में healthcare AI के लिए दस principles हैं। आसान शब्दों में:\n\n| Principle | खुद से पूछें |\n|---|---|\n| Autonomy | क्या patient को पता है, और वह सहमत है? |\n| Safety and risk minimisation | गलत हुआ, तो क्या होगा? |\n| Trustworthiness | क्या इसे समझाया जा सकता है? |\n| Data privacy | क्या patient data सुरक्षित है? |\n| Accountability and liability | जवाब कौन देगा? |\n| Data quality | क्या यह अच्छे data पर trained है? |\n| Accessibility, equity, inclusiveness | क्या सबको फायदा मिलेगा? |\n| Collaboration | क्या अलग-अलग fields के experts ने मिलकर बनाया? |\n| Non-discrimination and fairness | क्या यह सब groups के लिए fair है? |\n| Validity | क्या असली care में test हुआ? |\n\nList रटें नहीं। **सवाल** याद रखें।",
       "listen": [
         {
-          "say": "ICMR guidelines में दस principles हैं, जैसे safety, privacy, accountability, fairness और validity।"
+          "say": "ICMR guidelines में दस principles हैं, जैसे safety, privacy, accountability, fairness और validity।",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "List नहीं, सवाल याद रखें।"
+          "say": "List नहीं, सवाल याद रखें।",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -81,10 +85,12 @@
       "md": "लोग इन्हें मिला देते हैं। ये एक नहीं हैं।\n\n| क्या है | Example | क्या करता है |\n|---|---|---|\n| **Law और rules** | Drugs and Cosmetics Act, Medical Devices Rules 2017, DPDP Act 2023 | मानना ज़रूरी है; तोड़ने पर सज़ा या जुर्माना |\n| **Guideline** | ICMR 2023 | बताती है कि क्या ethical है और क्या उम्मीद है |\n| **Strategy** | SAHI 2026 | देश के लिए दिशा दिखाती है |\n\n**SAHI** healthcare में AI के लिए India की national strategy है। यह **February 2026** में **BODH** के साथ launch हुई, जो बड़े इस्तेमाल से पहले **health AI को test** करने का platform है। BODH को IIT Kanpur ने National Health Authority के साथ बनाया है।\n\nइस क्षेत्र के नियम तेज़ी से बदल रहे हैं। कोई नियम बताने से पहले official page की **date** देखें।",
       "listen": [
         {
-          "say": "Law मानना ज़रूरी है। Guideline बताती है कि क्या उम्मीद है। Strategy दिशा दिखाती है।"
+          "say": "Law मानना ज़रूरी है। Guideline बताती है कि क्या उम्मीद है। Strategy दिशा दिखाती है।",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "नियम तेज़ी से बदलते हैं, इसलिए official page की date देखें।"
+          "say": "नियम तेज़ी से बदलते हैं, इसलिए official page की date देखें।",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -106,10 +112,12 @@
       "md": "वापस counter पर। Campus Pharmacy आँख वाला app इस्तेमाल करे, उससे पहले ये पूछना ज़रूरी है:\n\n1. **Purpose:** यह ठीक-ठीक किस काम के लिए बना है?\n2. **Permission:** medical device है, तो क्या इस काम के लिए licence है?\n3. **Proof:** कहाँ test हुआ, और किन लोगों पर?\n4. **Privacy:** photos कहाँ जाती हैं, और सहमति किसने दी?\n5. **Person:** result कौन सा qualified इंसान check करेगा?\n\nकोई भी जवाब न मिले, तो **रुकें**।\n\n\"सब इस्तेमाल करते हैं\" और \"इसमें AI है\", ये जवाब नहीं हैं।",
       "listen": [
         {
-          "say": "पूछें: purpose, permission, proof, privacy और check करने वाला person।"
+          "say": "पूछें: purpose, permission, proof, privacy और check करने वाला person।",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "जवाब न मिले, तो रुकें।"
+          "say": "जवाब न मिले, तो रुकें।",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {
@@ -135,10 +143,12 @@
       "md": "मान लीजिए पाँचों जवाब अच्छे हैं। Safe इस्तेमाल का भी एक क्रम है:\n\n1. पाँचों जवाब **check** करें और papers सँभालकर रखें।\n2. इस्तेमाल करने वाले staff को **training** दें।\n3. Patient को **बताएँ** कि AI इस्तेमाल हो रहा है, और consent लें।\n4. **इस्तेमाल करें**, और qualified इंसान हर result check करे।\n5. गलतियाँ **report** करें और समय-समय पर review करें।\n\nTraining पहले patient से पहले होती है, बाद में नहीं। शुरू होने के **बाद** भी tool पर नज़र रखनी है, क्योंकि लोग, data और software version बदलते रहते हैं।\n\nहो सकता है उस counter पर ये steps सिर्फ आपको पता हों। यह अच्छी पहचान है।",
       "listen": [
         {
-          "say": "Check, training, patient को बताना, निगरानी में इस्तेमाल, फिर report और review।"
+          "say": "Check, training, patient को बताना, निगरानी में इस्तेमाल, फिर report और review।",
+          "audio": "b5-01.mp3"
         },
         {
-          "say": "Training पहले patient से पहले होती है, बाद में नहीं।"
+          "say": "Training पहले patient से पहले होती है, बाद में नहीं।",
+          "audio": "b5-02.mp3"
         }
       ],
       "check": {

@@ -25,10 +25,12 @@
       "md": "**PubMed** US National Library of Medicine की free search site है, जिसमें medicine और life science के **4 करोड़ से ज़्यादा** records हैं। इसमें **abstract** दिखता है, यानी authors की लिखी छोटी summary, और अक्सर पूरे paper का link भी।\n\nAI से search की **तैयारी** करवाएँ, search खुद करें:\n\n- पूछें: `Suggest search keywords and synonyms for: metformin and vitamin B12`\n- दो ideas को **AND** से जोड़ें: `metformin AND vitamin B12`\n- एक ही चीज़ के दो नाम **OR** से जोड़ें: `paracetamol OR acetaminophen`\n\nफिर PubMed पर search खुद चलाएँ। Papers PubMed से आते हैं, **chatbot की याददाश्त से नहीं**।",
       "listen": [
         {
-          "say": "AI से keywords suggest करवाएँ। फिर PubMed पर search खुद चलाएँ।"
+          "say": "AI से keywords suggest करवाएँ। फिर PubMed पर search खुद चलाएँ।",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "दो ideas जोड़ने के लिए AND। एक ही चीज़ के दो नामों के लिए OR।"
+          "say": "दो ideas जोड़ने के लिए AND। एक ही चीज़ के दो नामों के लिए OR।",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -51,10 +53,12 @@
       "md": "आजकल के ज़्यादातर papers का **DOI** होता है, एक permanent number, जैसे `10.1000/182`। इसे `https://doi.org/` के बाद लिखें, तो असली page खुलता है।\n\n**Check करने का तरीका:**\n\n1. Reference से DOI copy करें।\n2. `https://doi.org/` + DOI खोलें।\n3. Page का **title**, **authors** और **year** अपने reference से मिलाएँ।\n4. **Abstract** पढ़ें। क्या paper सच में वही कहता है, जो आप लिख रहे हैं?\n\nDOI नहीं है? पूरा title quotation marks में PubMed पर search करें।\n\nStep 4 सबसे ज़रूरी है। Paper **असली** होकर भी आपकी बात को **support न करे**, ऐसा हो सकता है।",
       "listen": [
         {
-          "say": "DOI खोलें, title, authors और year मिलाएँ, फिर abstract पढ़ें।"
+          "say": "DOI खोलें, title, authors और year मिलाएँ, फिर abstract पढ़ें।",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "Paper असली होकर भी आपकी बात को support न करे, ऐसा हो सकता है।"
+          "say": "Paper असली होकर भी आपकी बात को support न करे, ऐसा हो सकता है।",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -91,10 +95,12 @@
       "md": "Raj ने chatbot के चार references check किए और जो दिखा, लिख लिया। References अलग-अलग तरह से fail होते हैं:\n\n- **है ही नहीं**: DOI page नहीं, PubMed में title नहीं\n- **mix हो गया**: DOI असली है, पर दूसरा paper खुलता है\n- **support नहीं करता**: paper असली है, पर कुछ और कहता है\n\nतीनों को हटाना है। गलत reference न होने से भी बुरा है, क्योंकि पढ़ने वाला उस पर भरोसा करता है।\n\nUnit 1 वाली study में GPT-4 के **असली** papers में भी लगभग **4 में से 1** की details में बड़ी गलती थी।",
       "listen": [
         {
-          "say": "Reference तीन तरह से fail होता है: वह है ही नहीं, दूसरा paper खुलता है, या आपकी बात को support नहीं करता।"
+          "say": "Reference तीन तरह से fail होता है: वह है ही नहीं, दूसरा paper खुलता है, या आपकी बात को support नहीं करता।",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "गलत reference, कोई reference न होने से भी बुरा है।"
+          "say": "गलत reference, कोई reference न होने से भी बुरा है।",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -119,10 +125,12 @@
       "md": "AI summary समय बचाती है। पर वह अच्छी खबर को **बढ़ा-चढ़ाकर** भी बता सकती है। Abstract paste करें, summary माँगें, फिर चार चीज़ें मिलाएँ:\n\n1. **कौन और कितने?** 71 patients, या सिर्फ \"patients\"?\n2. **कितने समय तक?**\n3. **दावा कितना बड़ा है?** \"May help\" और \"cures\" एक नहीं हैं।\n4. **Authors ने कौन सी सीमाएँ बताईं?**\n\nयह rentosertib trial के असली abstract का सार है: 71 patients, 12 हफ्ते, सबसे ज़्यादा dose पर एक lung test में थोड़ी बढ़त, और authors कहते हैं कि इसके लिए बड़े और लंबे trials में और जाँच चाहिए।\n\nअब नीचे की summary को परखिए।",
       "listen": [
         {
-          "say": "मिलाएँ: कौन, कितने समय, दावा कितना बड़ा, और सीमाएँ क्या।"
+          "say": "मिलाएँ: कौन, कितने समय, दावा कितना बड़ा, और सीमाएँ क्या।",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "May help और cures एक ही बात नहीं है।"
+          "say": "May help और cures एक ही बात नहीं है।",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {

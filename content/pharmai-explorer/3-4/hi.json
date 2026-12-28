@@ -25,10 +25,12 @@
       "md": "Chatbot से 200 bills जोड़ने को कहें, तो वह अंदाज़ा लगा सकता है। **Program** उन्हें **हर बार** एक ही तरीके से जोड़ता है।\n\n| Chatbot | Program |\n|---|---|\n| अगले शब्दों का अंदाज़ा लगाता है | आपके steps ठीक वैसे ही करता है |\n| जवाब बदल सकता है | Input वही, तो output भी वही |\n| Draft और ideas के लिए अच्छा | गिनने और check करने के लिए अच्छा |\n\nAI आपके लिए code लिख सकता है। पर आप उसे **पढ़** नहीं सकते, तो गलती भी नहीं पकड़ सकते। दवा की जानकारी वाला नियम यहाँ भी है: **भरोसे से पहले check**।\n\nशुरुआत के लिए **Python** लोकप्रिय है, क्योंकि यह लगभग English जैसी पढ़ी जाती है।",
       "listen": [
         {
-          "say": "Chatbot अंदाज़ा लगाता है। Program आपके steps हर बार ठीक वैसे ही करता है।"
+          "say": "Chatbot अंदाज़ा लगाता है। Program आपके steps हर बार ठीक वैसे ही करता है।",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "Code पढ़ना आता है, तो AI की गलती पकड़ सकते हैं।"
+          "say": "Code पढ़ना आता है, तो AI की गलती पकड़ सकते हैं।",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -50,10 +52,12 @@
       "md": "इसे recipe की तरह ऊपर से नीचे पढ़ें:\n\n```python\nname = \"Raj\"\nmessage = \"Hello \" + name\nprint(message)\n```\n\n- Line 1 `Raj` text को `name` नाम के डिब्बे में रखती है। ऐसे डिब्बे को **variable** कहते हैं।\n- Line 2 `Hello ` और नाम को जोड़कर `message` में रखती है।\n- Line 3, `print()`, उसे screen पर **दिखाती** है: `Hello Raj`।\n\nText **quotation marks** में लिखा जाता है। Python **ऊपर से, एक-एक line** चलाता है, इसलिए डिब्बा इस्तेमाल से पहले भरा होना चाहिए।",
       "listen": [
         {
-          "say": "Variable एक नाम वाला डिब्बा है, जिसमें value रहती है।"
+          "say": "Variable एक नाम वाला डिब्बा है, जिसमें value रहती है।",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "Print value को screen पर दिखाता है। Python ऊपर से एक-एक line चलाता है।"
+          "say": "Print value को screen पर दिखाता है। Python ऊपर से एक-एक line चलाता है।",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -85,10 +89,12 @@
       "md": "Python calculate भी करता है। Numbers पर quotation marks **नहीं** लगते।\n\n```python\nstrips = 12\ntablets_per_strip = 10\ntotal = strips * tablets_per_strip\nprint(total)\n```\n\nयह `120` print करता है।\n\n- `*` का मतलब गुणा\n- `+` numbers जोड़ता है, और दो text को भी जोड़ता है\n- variable के नाम में space नहीं होता, इसलिए `tablets_per_strip` लिखते हैं\n\n12 को 20 कर दें, तो program नया total खुद देगा। Variable की यही ताकत है: एक जगह बदलें, बाकी अपने आप।",
       "listen": [
         {
-          "say": "Numbers बिना quotation marks के लिखते हैं। Star का मतलब गुणा है।"
+          "say": "Numbers बिना quotation marks के लिखते हैं। Star का मतलब गुणा है।",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "Number एक जगह बदलें, total अपने आप बदल जाता है।"
+          "say": "Number एक जगह बदलें, total अपने आप बदल जाता है।",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -113,10 +119,12 @@
       "md": "अब आपकी बारी। Campus Pharmacy में masks के **8** boxes हैं, हर box में **25** masks।\n\nTotal निकालकर print करने वाला program लिखें। पिछले bite की तरह variables इस्तेमाल करें।\n\nफिर **Run** दबाएँ। लाल error आए, तो घबराएँ नहीं। Code लिखने वाला हर इंसान रोज़ errors देखता है। Message की **आखिरी line** पहले पढ़ें, वही बताती है कि क्या गलत हुआ।\n\nआम कारण:\n\n- दो जगह नाम की spelling अलग\n- bracket छूट गया\n- `Print` में बड़ा P",
       "listen": [
         {
-          "say": "Program लिखें, run दबाएँ, और error की आखिरी line पहले पढ़ें।"
+          "say": "Program लिखें, run दबाएँ, और error की आखिरी line पहले पढ़ें।",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "Error आना आम बात है। Code लिखने वाला हर इंसान रोज़ देखता है।"
+          "say": "Error आना आम बात है। Code लिखने वाला हर इंसान रोज़ देखता है।",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {
@@ -141,10 +149,12 @@
       "md": "यह **AI in Pharmacy** यानी पहले level का आखिरी bite है। Pathway में चार levels हैं:\n\n| Level | नाम | आप क्या करेंगे |\n|---|---|---|\n| 1 | **AI in Pharmacy** | बिना code के AI को safe तरीके से इस्तेमाल करना |\n| 2 | **Python Foundations for Pharmacy** | पहली line से Python सीखना |\n| 3 | **Applied Pharma Data** | Statistics, clinical data, आसान machine learning |\n| 4 | **Industry & Research Capstone** | QSAR, drug safety signals और एक portfolio project |\n\nआज कौन से levels खुले हैं, यह Pathway page पर दिखता है।\n\n**अब:** इस level का free assessment दें। **70% या ज़्यादा** score करें, और आपका certificate तैयार।",
       "listen": [
         {
-          "say": "अगला level है Python Foundations for Pharmacy, बिल्कुल पहली line से।"
+          "say": "अगला level है Python Foundations for Pharmacy, बिल्कुल पहली line से।",
+          "audio": "b5-01.mp3"
         },
         {
-          "say": "Free assessment दें, और certificate के लिए seventy percent या ज़्यादा score करें।"
+          "say": "Free assessment दें, और certificate के लिए seventy percent या ज़्यादा score करें।",
+          "audio": "b5-02.mp3"
         }
       ],
       "check": {

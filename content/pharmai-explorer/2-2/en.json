@@ -28,10 +28,12 @@
       "md": "| Your question | Go to |\n|---|---|\n| How should this medicine be used? | **National Formulary of India (NFI)**, latest edition |\n| What quality standard must it meet? | **Indian Pharmacopoeia (IP)** |\n| What does this exact product say? | The **pack insert** and label |\n| Is there research behind it? | **PubMed** (next lesson) |\n\nBoth the NFI and the IP come from the **Indian Pharmacopoeia Commission**, under the Ministry of Health.\n\nEasy to remember: the **formulary** guides the **use** of a medicine. The **pharmacopoeia** sets the **standard** for its identity, purity and strength.\n\nAn AI answer is none of these. It is a **claim to be checked**.",
       "listen": [
         {
-          "say": "The formulary guides how a medicine is used. The pharmacopoeia sets its quality standard."
+          "say": "The formulary guides how a medicine is used. The pharmacopoeia sets its quality standard.",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "An AI answer is a claim to be checked, not a source."
+          "say": "An AI answer is a claim to be checked, not a source.",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -53,10 +55,12 @@
       "md": "Never check \"the answer\". Check its **details**, one by one:\n\n1. **Drug**: is the name spelled right? Similar names can be different medicines.\n2. **Strength**: 250 mg or 500 mg?\n3. **Dose**: how much each time?\n4. **Frequency**: how many times a day, with what gap?\n5. **Route**: by mouth, on the skin, by injection?\n6. **Patient**: adult or child? Pregnant? Other illness?\n\nRead your trusted source for each point and mark it **same** or **different**.\n\nOne \"different\" is enough to stop. A dose that is right for an adult can be dangerous for a child.",
       "listen": [
         {
-          "say": "Check six details: drug, strength, dose, frequency, route and patient."
+          "say": "Check six details: drug, strength, dose, frequency, route and patient.",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "One mismatch is enough to stop."
+          "say": "One mismatch is enough to stop.",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -82,10 +86,12 @@
       "md": "Let's practise with a medicine you know. For **adults** taking paracetamol **500 mg tablets**, the UK's National Health Service says:\n\n- take **1 or 2 tablets** at a time\n- leave **at least 4 hours** between doses\n- take **no more than 8 tablets in 24 hours**\n\n8 tablets of 500 mg is 4,000 mg, or **4 g a day**.\n\nThis is for learning. For a real patient, use the product label, the latest NFI and the advice of a doctor or the person in charge of the pharmacy. Many cold and flu products also contain paracetamol, so it is easy to take it twice.",
       "listen": [
         {
-          "say": "For adults, no more than eight tablets of five hundred milligrams in twenty-four hours. That is four grams."
+          "say": "For adults, no more than eight tablets of five hundred milligrams in twenty-four hours. That is four grams.",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "For a real patient, always use the label, the latest formulary and professional advice."
+          "say": "For a real patient, always use the label, the latest formulary and professional advice.",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -110,10 +116,12 @@
       "md": "Turn checking into a routine, so you don't skip it on a busy day.\n\n1. **Underline** each fact in the AI answer that could hurt someone.\n2. **Open** the right trusted source.\n3. **Compare** each fact with it.\n4. **Correct or drop** anything that does not match.\n5. **Write down** the source and its edition or date.\n\nIf you can't find a fact in any trusted source, **treat it as false** until you can.\n\nIf it still feels unclear, ask a senior. In healthcare, \"I will check and tell you\" is a strong answer, not a weak one.",
       "listen": [
         {
-          "say": "Underline the risky facts, open a trusted source, compare, correct, and note the source."
+          "say": "Underline the risky facts, open a trusted source, compare, correct, and note the source.",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "If you can't find it in a trusted source, treat it as false."
+          "say": "If you can't find it in a trusted source, treat it as false.",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {
@@ -153,10 +161,12 @@
       "md": "If someone may have had a bad reaction to a medicine, a chatbot can't help them. First get **medical help** if it is serious. Then report it.\n\nIndia has a national system: the **Pharmacovigilance Programme of India (PvPI)**, run by the Indian Pharmacopoeia Commission.\n\n- **Helpline: 1800-180-3024** (toll-free), Monday to Friday, 9:00 AM to 5:30 PM\n- the **ADR PvPI** mobile app\n- the **Suspected ADR Reporting Form**, sent to an ADR Monitoring Centre\n\n**ADR** means adverse drug reaction. You don't have to prove the medicine caused it. A **suspicion** is enough to report.",
       "listen": [
         {
-          "say": "Get medical help first if the reaction is serious. Then report it to the national programme."
+          "say": "Get medical help first if the reaction is serious. Then report it to the national programme.",
+          "audio": "b5-01.mp3"
         },
         {
-          "say": "You don't need proof. A suspicion is enough to report."
+          "say": "You don't need proof. A suspicion is enough to report.",
+          "audio": "b5-02.mp3"
         }
       ],
       "check": {

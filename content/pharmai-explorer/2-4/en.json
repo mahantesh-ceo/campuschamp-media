@@ -28,10 +28,12 @@
       "md": "Nearly **1,000 high school students** practised maths in a field study published in 2025.\n\n| Group | During practice, with AI | Later test, AI taken away |\n|---|---|---|\n| Plain chatbot | Grades up **48%** | Grades **17% lower** than students who never had it |\n| Tutor version, with safeguards | Grades up **127%** | The harm was largely gone |\n\nWhy? With the plain chatbot, students used it as a **crutch**: it did the thinking for them.\n\nSo AI is not the problem. **How** you use it decides whether you learn. Marks during practice can fool you, because they may be the chatbot's marks.",
       "listen": [
         {
-          "say": "In one study, students with a plain chatbot did better in practice, but seventeen percent worse when it was taken away."
+          "say": "In one study, students with a plain chatbot did better in practice, but seventeen percent worse when it was taken away.",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "AI is not the problem. How you use it decides whether you learn."
+          "say": "AI is not the problem. How you use it decides whether you learn.",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -53,10 +55,12 @@
       "md": "Rereading feels good. But in a well-known 2006 study, students who **tested themselves** remembered far more after two days and after a week than students who only reread. The rereaders felt **more confident**, and were wrong.\n\nThis is called **retrieval practice**: pulling an answer out of your own memory.\n\nAI is good at making tests for you:\n\n```text\nMake 5 questions from the notes below. Ask me one at a time.\nWait for my answer. Then tell me if I am right, using only the notes.\n```\n\nAnswer **before** you look. A wrong guess followed by the right answer teaches more than reading the answer straight away.",
       "listen": [
         {
-          "say": "Students who tested themselves remembered more after a week than students who only reread."
+          "say": "Students who tested themselves remembered more after a week than students who only reread.",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "Ask AI to quiz you from your notes, and answer before you look."
+          "say": "Ask AI to quiz you from your notes, and answer before you look.",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -76,10 +80,12 @@
       "md": "Use this loop for any hard topic or problem.\n\n1. **Try** it alone for ten minutes. Write something, even if it is wrong.\n2. **Ask for a hint**, not the answer: `Give me only a hint for the next step`.\n3. **Try again** with the hint.\n4. **Explain it back** in your own words, and ask what is missing.\n5. **Close the chatbot** and solve a similar problem alone.\n\nStep 5 is the honest test. If you can't do it alone, you have not learned it yet. That's fine: go round again.\n\nAnd check important facts in your **textbook**. The tutor can be wrong too.",
       "listen": [
         {
-          "say": "Try first, ask for a hint, try again, explain it back, then do one alone."
+          "say": "Try first, ask for a hint, try again, explain it back, then do one alone.",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "If you can't do it alone, you have not learned it yet."
+          "say": "If you can't do it alone, you have not learned it yet.",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -119,10 +125,12 @@
       "md": "Colleges have different rules on AI. So the first step is always the same: **ask your teacher what is allowed**.\n\n| Usually fine | Usually not fine |\n|---|---|\n| Asking for an explanation | Handing in AI text as your own |\n| Making practice questions | Making up lab readings |\n| Fixing your grammar, if allowed | Hiding AI use when asked |\n\nIf you used AI, say so in one line: *\"I used a chatbot to make practice questions and to correct grammar.\"*\n\n**Made-up lab data is never fine**, whoever makes it up. In pharmacy, somebody may one day trust that number.",
       "listen": [
         {
-          "say": "Ask your teacher what is allowed, and say so when you used AI."
+          "say": "Ask your teacher what is allowed, and say so when you used AI.",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "Made-up lab data is never fine."
+          "say": "Made-up lab data is never fine.",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {

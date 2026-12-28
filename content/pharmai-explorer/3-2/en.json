@@ -28,10 +28,12 @@
       "md": "**Bias** in AI means the system is wrong more often, or more harshly, for **some groups of people**.\n\nIt rarely comes from a bad person. It usually comes from the data:\n\n- **Who is missing?** A skin app trained mostly on light skin may miss a rash on dark skin.\n- **What was recorded?** Old records carry old habits.\n- **What is being measured?** Measuring the wrong thing gives the wrong answer, very neatly.\n\nThe World Health Organization warns that health AI may be trained on data that is poor or biased by race, ethnicity, sex, gender identity or age.\n\nA good question for any tool: **\"Was it tested on people like my patients?\"**",
       "listen": [
         {
-          "say": "Bias means the system is wrong more often for some groups of people."
+          "say": "Bias means the system is wrong more often for some groups of people.",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "Always ask: was it tested on people like my patients?"
+          "say": "Always ask: was it tested on people like my patients?",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -53,10 +55,12 @@
       "md": "This is the story from the start of the lesson. A 2019 study in the journal *Science* looked at a widely used health algorithm.\n\n- The goal was to find the **sickest** patients.\n- The algorithm predicted **future cost** instead, as a stand-in for illness.\n- Less money was being spent on Black patients, because their access to care was unequal.\n- So the algorithm scored them as less in need than they really were.\n\nCorrecting this would raise the share of Black patients getting extra help from **17.7% to 46.5%**.\n\n**Lesson:** cost is not illness. When you see a score, ask **what it really measures**.",
       "listen": [
         {
-          "say": "The algorithm measured cost, not illness, so it missed people who were very sick."
+          "say": "The algorithm measured cost, not illness, so it missed people who were very sick.",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "When you see a score, ask what it really measures."
+          "say": "When you see a score, ask what it really measures.",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -80,10 +84,12 @@
       "md": "A tool is right 19 times. On the 20th you click \"OK\" without reading. That is **automation bias**: we miss errors we would normally catch, because a machine said it.\n\nIt grows when we are tired, busy or new to the job.\n\n**Three guards:**\n\n1. **Think first.** Form your own answer before you look at the tool's.\n2. **Read, don't skim,** when the tool agrees with you too.\n3. **Speak up** when something looks odd, even if the screen is green.\n\nThe WHO names automation bias as a real risk for both health workers and patients. Careful people fall into it, so build the guards into your routine.",
       "listen": [
         {
-          "say": "Automation bias means trusting a machine so much that we stop checking."
+          "say": "Automation bias means trusting a machine so much that we stop checking.",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "Form your own answer first, then look at the tool."
+          "say": "Form your own answer first, then look at the tool.",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -108,10 +114,12 @@
       "md": "A chatbot can't lose a licence, say sorry or be questioned. So **people** are accountable.\n\nIndia's medical research council, the **ICMR**, published ethical guidelines for AI in healthcare in 2023. It says people should have **complete control** of AI-based healthcare and medical decisions. It calls this **human in the loop**: a person supervises, and can say no.\n\nWho answers for what?\n\n- the **makers**: testing, and honest limits\n- the **organisation**: choosing, training and monitoring\n- **you**: how you used it, and what you checked\n\nIf your judgement and the AI disagree, **stop and check**. Don't average the two, and don't just follow the screen.",
       "listen": [
         {
-          "say": "A chatbot can't be held accountable. People can."
+          "say": "A chatbot can't be held accountable. People can.",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "Human in the loop means a person supervises and can say no."
+          "say": "Human in the loop means a person supervises and can say no.",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {

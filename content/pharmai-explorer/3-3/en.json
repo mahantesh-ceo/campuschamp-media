@@ -28,10 +28,12 @@
       "md": "In February 2020 the Government of India notified that medical devices are regulated under the **Drugs and Cosmetics Act**. The definition **includes software**. It has applied since **1 April 2020**.\n\nWhat matters is the purpose the **maker intends**. Software intended for **diagnosis, prevention, monitoring or treatment** of a disease can be a medical device.\n\n| Software | Medical purpose? |\n|---|---|\n| Reads an eye photo to find a disease | Yes |\n| Watches heart rhythm and warns of a disease | Yes |\n| Counts strips in stock | No |\n| Prints bills | No |\n\nDevices are placed in classes by **risk**: **A** low, **B** low to moderate, **C** moderate to high, **D** high. Higher risk means stricter control.",
       "listen": [
         {
-          "say": "Software made to diagnose, prevent, monitor or treat a disease can be a medical device."
+          "say": "Software made to diagnose, prevent, monitor or treat a disease can be a medical device.",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "The purpose decides, not the word app."
+          "say": "The purpose decides, not the word app.",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -53,10 +55,12 @@
       "md": "The **ICMR ethical guidelines of 2023** list ten principles for AI in healthcare. In simple words:\n\n| Principle | Ask yourself |\n|---|---|\n| Autonomy | Does the patient know, and agree? |\n| Safety and risk minimisation | What if it is wrong? |\n| Trustworthiness | Can it be explained? |\n| Data privacy | Is patient data protected? |\n| Accountability and liability | Who answers for it? |\n| Data quality | Was it trained on good data? |\n| Accessibility, equity, inclusiveness | Can everyone benefit? |\n| Collaboration | Did experts from different fields build it? |\n| Non-discrimination and fairness | Is it fair to all groups? |\n| Validity | Was it tested in real care? |\n\nDon't learn the list by heart. Learn the **questions**.",
       "listen": [
         {
-          "say": "The ICMR guidelines list ten principles, including safety, privacy, accountability, fairness and validity."
+          "say": "The ICMR guidelines list ten principles, including safety, privacy, accountability, fairness and validity.",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "Remember the questions, not the list."
+          "say": "Remember the questions, not the list.",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -84,10 +88,12 @@
       "md": "People mix these up. They are not the same.\n\n| Kind | Example | What it does |\n|---|---|---|\n| **Law and rules** | Drugs and Cosmetics Act, Medical Devices Rules 2017, DPDP Act 2023 | Must be followed; breaking them has penalties |\n| **Guideline** | ICMR 2023 | Says what is ethical and expected |\n| **Strategy** | SAHI 2026 | Shows the direction for the country |\n\n**SAHI** is India's national strategy for AI in healthcare. It was launched in **February 2026** with **BODH**, a platform for **testing health AI** before it is used widely. BODH was built by IIT Kanpur with the National Health Authority.\n\nRules in this area are changing fast. Before you quote one, check the **date** on the official page.",
       "listen": [
         {
-          "say": "A law must be followed. A guideline says what is expected. A strategy shows the direction."
+          "say": "A law must be followed. A guideline says what is expected. A strategy shows the direction.",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "Rules change fast, so check the date on the official page."
+          "say": "Rules change fast, so check the date on the official page.",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -109,10 +115,12 @@
       "md": "Back to the counter. Before Campus Pharmacy uses the eye-photo app, somebody must ask:\n\n1. **Purpose:** what exactly is it made to do?\n2. **Permission:** if it is a medical device, is it licensed for this use?\n3. **Proof:** where was it tested, and on whom?\n4. **Privacy:** where do the photos go, and who agreed?\n5. **Person:** which qualified person checks the result?\n\nEach missing answer is a reason to **wait**.\n\n\"Everybody uses it\" and \"it uses AI\" are not answers.",
       "listen": [
         {
-          "say": "Ask about purpose, permission, proof, privacy and the person who checks."
+          "say": "Ask about purpose, permission, proof, privacy and the person who checks.",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "A missing answer is a reason to wait."
+          "say": "A missing answer is a reason to wait.",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {
@@ -138,10 +146,12 @@
       "md": "Suppose all five answers are good. Safe use still has an order:\n\n1. **Check** the five answers and keep the papers.\n2. **Train** the staff who will use it.\n3. **Tell** the patient that AI is used, and take consent.\n4. **Use** it, with a qualified person checking each result.\n5. **Report** errors and review it regularly.\n\nTraining comes before the first patient, never after. The tool also has to be watched **after** it starts, because people, data and software versions change.\n\nYou may be the only person at that counter who knows these steps. That is a useful thing to be known for.",
       "listen": [
         {
-          "say": "Check, train, tell the patient, use with supervision, then report and review."
+          "say": "Check, train, tell the patient, use with supervision, then report and review.",
+          "audio": "b5-01.mp3"
         },
         {
-          "say": "Training comes before the first patient, never after."
+          "say": "Training comes before the first patient, never after.",
+          "audio": "b5-02.mp3"
         }
       ],
       "check": {

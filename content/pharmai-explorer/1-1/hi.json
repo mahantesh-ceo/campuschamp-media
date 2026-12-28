@@ -25,10 +25,12 @@
       "md": "**Artificial intelligence (AI)** एक computer system है, जो लोगों के तय किए goal के लिए काम करता है और **prediction, recommendation या decision** देता है।\n\nआप इससे रोज़ मिलते हैं:\n\n- phone अगला शब्द suggest करता है\n- map बताता है कि सफर में कितना समय लगेगा\n- email app junk mail को अलग कर देता है\n\nसाधारण calculator AI नहीं है। वह एक fixed calculation करता है, कुछ predict नहीं करता।\n\n**छोटा test:** पूछिए, \"क्या यह कुछ predict, recommend या decide कर रहा है?\" अगर हाँ, तो यह AI हो सकता है।",
       "listen": [
         {
-          "say": "AI एक computer system है, जो लोगों के तय किए goal के लिए कुछ predict, recommend या decide करता है।"
+          "say": "AI एक computer system है, जो लोगों के तय किए goal के लिए कुछ predict, recommend या decide करता है।",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "Phone का अगला शब्द suggest करना AI है। साधारण calculator AI नहीं है।"
+          "say": "Phone का अगला शब्द suggest करना AI है। साधारण calculator AI नहीं है।",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -50,10 +52,12 @@
       "md": "Computer से smart काम कराने के दो तरीके हैं।\n\n| Fixed rules | Machine learning (ML) |\n|---|---|\n| इंसान हर rule लिखता है | Computer examples में pattern ढूँढता है |\n| \"Stock 20 से कम हो तो warning दो\" | \"यह दो साल की sales है, pattern सीखो\" |\n| समझाना आसान | समझाना मुश्किल |\n\n**Machine learning** ऐसी techniques हैं, जो **data से** system को काम बेहतर करना सिखाती हैं। Training के बाद जो बनता है, उसे **model** कहते हैं।\n\nगलत examples गलत pattern सिखाते हैं। इसलिए पहले अच्छा data चाहिए, और इस्तेमाल से पहले **नए** examples पर test।",
       "listen": [
         {
-          "say": "Fixed rules में इंसान हर rule लिखता है। Machine learning में computer examples से pattern ढूँढता है।"
+          "say": "Fixed rules में इंसान हर rule लिखता है। Machine learning में computer examples से pattern ढूँढता है।",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "गलत examples गलत pattern सिखाते हैं, इसलिए पहले नए examples पर test करें।"
+          "say": "गलत examples गलत pattern सिखाते हैं, इसलिए पहले नए examples पर test करें।",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -90,10 +94,12 @@
       "md": "तीन steel के डिब्बे सोचिए, एक के अंदर एक।\n\n1. **AI** सबसे बड़ा डिब्बा है: हर system, जो predict, recommend या decide करता है।\n2. **Machine learning** उसके अंदर है: वह AI, जो data से सीखता है।\n3. **Large language models (LLMs)** उसके भी अंदर हैं: बहुत सारे **text** पर trained machine learning।\n\n**Chatbot**, जैसे ChatGPT या Gemini, एक app है जिसमें आप type करते हैं। जवाब लिखने वाला हिस्सा large language model है।\n\nयानी हर LLM AI है, लेकिन **हर AI chatbot नहीं है**। X-ray पढ़ने वाला या stock predict करने वाला model आपसे chat नहीं करता।",
       "listen": [
         {
-          "say": "AI बड़ा डिब्बा है। Machine learning उसके अंदर है। Large language models machine learning के अंदर हैं।"
+          "say": "AI बड़ा डिब्बा है। Machine learning उसके अंदर है। Large language models machine learning के अंदर हैं।",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "Chatbot एक app है। जवाब लिखने वाला हिस्सा large language model है।"
+          "say": "Chatbot एक app है। जवाब लिखने वाला हिस्सा large language model है।",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -119,10 +125,12 @@
       "md": "फिल्मों में AI सोचने वाला robot होता है। आज का AI अलग है।\n\n- उसमें **feelings नहीं** हैं और patient के लिए कोई ज़िम्मेदारी नहीं है।\n- उसे **पता नहीं** होता कि जवाब सच है या नहीं। वह अपने data से मेल खाता output देता है।\n- एक काम में बहुत अच्छा, दूसरे में बेकार हो सकता है।\n- वह **गलत होकर भी पक्का** लग सकता है।\n\nइसीलिए World Health Organization health पर false, inaccurate, biased या incomplete बातें बताने वाले AI से सावधान करता है।\n\n**याद रखें:** AI एक tool है। ज़िम्मेदारी इस्तेमाल करने वाले इंसान की रहती है।",
       "listen": [
         {
-          "say": "AI को पता नहीं होता कि उसका जवाब सच है या नहीं। वह गलत होकर भी पक्का लग सकता है।"
+          "say": "AI को पता नहीं होता कि उसका जवाब सच है या नहीं। वह गलत होकर भी पक्का लग सकता है।",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "AI एक tool है। ज़िम्मेदारी इस्तेमाल करने वाले की रहती है।"
+          "say": "AI एक tool है। ज़िम्मेदारी इस्तेमाल करने वाले की रहती है।",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {

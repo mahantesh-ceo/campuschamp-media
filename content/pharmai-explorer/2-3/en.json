@@ -28,10 +28,12 @@
       "md": "**PubMed** is a free search site from the US National Library of Medicine, with **more than 40 million** records on medicine and life science. It shows an **abstract**, the short summary written by the authors, and often a link to the full paper.\n\nUse AI to **prepare** the search, not to replace it:\n\n- ask: `Suggest search keywords and synonyms for: metformin and vitamin B12`\n- join ideas with **AND**: `metformin AND vitamin B12`\n- join synonyms with **OR**: `paracetamol OR acetaminophen`\n\nThen run the search yourself on PubMed. The papers come from PubMed, **not from the chatbot's memory**.",
       "listen": [
         {
-          "say": "Use AI to suggest keywords. Then run the search yourself on PubMed."
+          "say": "Use AI to suggest keywords. Then run the search yourself on PubMed.",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "Use AND to join two ideas. Use OR for two names of the same thing."
+          "say": "Use AND to join two ideas. Use OR for two names of the same thing.",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -54,10 +56,12 @@
       "md": "Most modern papers have a **DOI**, a permanent number such as `10.1000/182`. Type it after `https://doi.org/` and the real page opens.\n\n**The check:**\n\n1. Copy the DOI from the reference.\n2. Open `https://doi.org/` + the DOI.\n3. Compare the **title**, **authors** and **year** on the page with your reference.\n4. Read the **abstract**. Does the paper really say what you claim?\n\nNo DOI? Search the exact title in PubMed, inside quotation marks.\n\nStep 4 matters most. A paper can be **real** and still **not support** your sentence.",
       "listen": [
         {
-          "say": "Open the DOI, compare the title, authors and year, then read the abstract."
+          "say": "Open the DOI, compare the title, authors and year, then read the abstract.",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "A real paper may still not support your sentence."
+          "say": "A real paper may still not support your sentence.",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -94,10 +98,12 @@
       "md": "Raj checked four references from a chatbot and wrote what he saw. Real papers fail in different ways:\n\n- **does not exist**: no DOI page, no title in PubMed\n- **mixed up**: the DOI is real but opens another paper\n- **does not support**: the paper is real but says something else\n\nAll three must go. A wrong reference is worse than no reference, because your reader trusts it.\n\nIn the study from Unit 1, even among the **real** papers GPT-4 gave, about **1 in 4** had a serious mistake in the details.",
       "listen": [
         {
-          "say": "A reference can fail in three ways: it does not exist, it opens another paper, or it does not support your point."
+          "say": "A reference can fail in three ways: it does not exist, it opens another paper, or it does not support your point.",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "A wrong reference is worse than no reference."
+          "say": "A wrong reference is worse than no reference.",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -122,10 +128,12 @@
       "md": "AI summaries save time. They also **round up** the good news. Paste the abstract, ask for a summary, then compare four things:\n\n1. **Who and how many?** 71 patients, or \"patients\"?\n2. **How long?**\n3. **How strong is the claim?** \"May help\" is not \"cures\".\n4. **What limits did the authors admit?**\n\nHere is part of a real abstract, from the rentosertib trial: 71 patients, 12 weeks, a small rise in a lung test at the highest dose, and results that \"warrant further investigation in larger-scale clinical trials of longer duration\".\n\nNow judge the summary below.",
       "listen": [
         {
-          "say": "Compare who, how long, how strong the claim is, and the limits."
+          "say": "Compare who, how long, how strong the claim is, and the limits.",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "May help is not the same as cures."
+          "say": "May help is not the same as cures.",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {

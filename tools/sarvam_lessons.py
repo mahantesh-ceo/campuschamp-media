@@ -6,6 +6,7 @@ Voices match the video lessons: Ritu (English, Hindi) and Chaitra (Kannada).
 
 Usage: SARVAM_KEY_FROM_NETWORK=1 python3 tools/sarvam_lessons.py [lesson ids...]   (default: every script)
        add --missing to only fill files that don't exist yet.
+       add --course <id> for another course, e.g. pharmai-explorer (default: bp101t).
 """
 import glob
 import json
@@ -35,9 +36,14 @@ def jobs_for(script, missing_only):
 
 
 if __name__ == "__main__":
-    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    course, argv = "bp101t", sys.argv[1:]
+    if "--course" in argv:
+        at = argv.index("--course")
+        course = argv[at + 1]
+        argv = argv[:at] + argv[at + 2:]
+    args = [a for a in argv if not a.startswith("--")]
     missing_only = "--missing" in sys.argv
-    files = sorted(glob.glob(os.path.join(ROOT, "scripts", "bp101t", "*.json")))
+    files = sorted(glob.glob(os.path.join(ROOT, "scripts", course, "*.json")))
     if args:
         files = [f for f in files if os.path.basename(f)[:-5] in args]
     c = client()

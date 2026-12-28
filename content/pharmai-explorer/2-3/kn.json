@@ -25,10 +25,12 @@
       "md": "**PubMed** US National Library of Medicine ನ free search site. Medicine ಮತ್ತು life science ನ **4 ಕೋಟಿಗೂ ಹೆಚ್ಚು** records ಇವೆ. ಇದರಲ್ಲಿ **abstract**, ಅಂದ್ರೆ authors ಬರೆದ ಚಿಕ್ಕ summary ಕಾಣುತ್ತೆ, ಪೂರ್ತಿ paper ನ link ಕೂಡ ಸಾಮಾನ್ಯವಾಗಿ ಇರುತ್ತೆ.\n\nSearch ಗೆ **ತಯಾರಿ** ಮಾಡೋಕೆ AI ಬಳಸಿ, search ನೀವೇ ಮಾಡಿ:\n\n- ಕೇಳಿ: `Suggest search keywords and synonyms for: metformin and vitamin B12`\n- ಎರಡು ideas ಅನ್ನ **AND** ಇಂದ ಸೇರಿಸಿ: `metformin AND vitamin B12`\n- ಒಂದೇ ವಸ್ತುವಿನ ಎರಡು ಹೆಸರು **OR** ಇಂದ ಸೇರಿಸಿ: `paracetamol OR acetaminophen`\n\nಆಮೇಲೆ PubMed ನಲ್ಲಿ ನೀವೇ search ಮಾಡಿ. Papers PubMed ಇಂದ ಬರ್ತವೆ, **chatbot ನೆನಪಿಂದ ಅಲ್ಲ**.",
       "listen": [
         {
-          "say": "Keywords suggest ಮಾಡೋಕೆ AI ಬಳಸಿ. ಆಮೇಲೆ PubMed ನಲ್ಲಿ ನೀವೇ search ಮಾಡಿ."
+          "say": "Keywords suggest ಮಾಡೋಕೆ AI ಬಳಸಿ. ಆಮೇಲೆ PubMed ನಲ್ಲಿ ನೀವೇ search ಮಾಡಿ.",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "ಎರಡು ideas ಸೇರಿಸೋಕೆ AND. ಒಂದೇ ವಸ್ತುವಿನ ಎರಡು ಹೆಸರಿಗೆ OR."
+          "say": "ಎರಡು ideas ಸೇರಿಸೋಕೆ AND. ಒಂದೇ ವಸ್ತುವಿನ ಎರಡು ಹೆಸರಿಗೆ OR.",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -51,10 +53,12 @@
       "md": "ಈಗಿನ ಹೆಚ್ಚಿನ papers ಗೆ **DOI** ಇರುತ್ತೆ, `10.1000/182` ತರಹದ permanent number. ಅದನ್ನ `https://doi.org/` ಆದ್ಮೇಲೆ type ಮಾಡಿದ್ರೆ ನಿಜವಾದ page ತೆರೆಯುತ್ತೆ.\n\n**Check ಮಾಡೋ ವಿಧಾನ:**\n\n1. Reference ನಿಂದ DOI copy ಮಾಡಿ.\n2. `https://doi.org/` + DOI ತೆರೆಯಿರಿ.\n3. Page ನ **title**, **authors** ಮತ್ತು **year** ಅನ್ನ ನಿಮ್ಮ reference ಜೊತೆ ಹೋಲಿಸಿ.\n4. **Abstract** ಓದಿ. ನೀವು ಹೇಳೋದನ್ನೇ paper ನಿಜವಾಗಿ ಹೇಳುತ್ತಾ?\n\nDOI ಇಲ್ಲವಾ? ಪೂರ್ತಿ title ಅನ್ನ quotation marks ಒಳಗೆ ಇಟ್ಟು PubMed ನಲ್ಲಿ search ಮಾಡಿ.\n\nStep 4 ಅತಿ ಮುಖ್ಯ. Paper **ನಿಜವಾಗಿದ್ರೂ** ನಿಮ್ಮ ಮಾತನ್ನ **support ಮಾಡದಿರಬಹುದು**.",
       "listen": [
         {
-          "say": "DOI ತೆರೆಯಿರಿ, title, authors, year ಹೋಲಿಸಿ, ಆಮೇಲೆ abstract ಓದಿ."
+          "say": "DOI ತೆರೆಯಿರಿ, title, authors, year ಹೋಲಿಸಿ, ಆಮೇಲೆ abstract ಓದಿ.",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "Paper ನಿಜವಾಗಿದ್ರೂ ನಿಮ್ಮ ಮಾತನ್ನ support ಮಾಡದಿರಬಹುದು."
+          "say": "Paper ನಿಜವಾಗಿದ್ರೂ ನಿಮ್ಮ ಮಾತನ್ನ support ಮಾಡದಿರಬಹುದು.",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -91,10 +95,12 @@
       "md": "Raj chatbot ಕೊಟ್ಟ ನಾಲ್ಕು references check ಮಾಡಿ ಕಂಡಿದ್ದನ್ನ ಬರೆದ. References ಬೇರೆ ಬೇರೆ ರೀತಿ fail ಆಗ್ತವೆ:\n\n- **ಇಲ್ಲವೇ ಇಲ್ಲ**: DOI page ಇಲ್ಲ, PubMed ನಲ್ಲಿ title ಇಲ್ಲ\n- **ಬೆರೆತುಹೋಗಿದೆ**: DOI ನಿಜ, ಆದ್ರೆ ಬೇರೆ paper ತೆರೆಯುತ್ತೆ\n- **support ಮಾಡಲ್ಲ**: paper ನಿಜ, ಆದ್ರೆ ಬೇರೆ ಏನೋ ಹೇಳುತ್ತೆ\n\nಮೂರನ್ನೂ ತೆಗೆಯಬೇಕು. ತಪ್ಪು reference ಇರೋದಕ್ಕಿಂತ ಇಲ್ಲದಿರೋದೇ ಮೇಲು, ಯಾಕಂದ್ರೆ ಓದುಗರು ಅದನ್ನ ನಂಬ್ತಾರೆ.\n\nUnit 1 ರ study ಯಲ್ಲಿ GPT-4 ಕೊಟ್ಟ **ನಿಜವಾದ** papers ನಲ್ಲೂ ಸುಮಾರು **4 ರಲ್ಲಿ 1** ರ details ನಲ್ಲಿ ದೊಡ್ಡ ತಪ್ಪು ಇತ್ತು.",
       "listen": [
         {
-          "say": "Reference ಮೂರು ರೀತಿ fail ಆಗುತ್ತೆ: ಇಲ್ಲವೇ ಇಲ್ಲ, ಬೇರೆ paper ತೆರೆಯುತ್ತೆ, ಅಥವಾ ನಿಮ್ಮ ಮಾತನ್ನ support ಮಾಡಲ್ಲ."
+          "say": "Reference ಮೂರು ರೀತಿ fail ಆಗುತ್ತೆ: ಇಲ್ಲವೇ ಇಲ್ಲ, ಬೇರೆ paper ತೆರೆಯುತ್ತೆ, ಅಥವಾ ನಿಮ್ಮ ಮಾತನ್ನ support ಮಾಡಲ್ಲ.",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "ತಪ್ಪು reference ಗಿಂತ reference ಇಲ್ಲದಿರೋದೇ ಮೇಲು."
+          "say": "ತಪ್ಪು reference ಗಿಂತ reference ಇಲ್ಲದಿರೋದೇ ಮೇಲು.",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -119,10 +125,12 @@
       "md": "AI summary ಸಮಯ ಉಳಿಸುತ್ತೆ. ಆದ್ರೆ ಒಳ್ಳೆ ಸುದ್ದಿಯನ್ನ **ದೊಡ್ಡದು ಮಾಡಿ** ಹೇಳಬಹುದು. Abstract paste ಮಾಡಿ, summary ಕೇಳಿ, ಆಮೇಲೆ ನಾಲ್ಕು ವಿಷಯ ಹೋಲಿಸಿ:\n\n1. **ಯಾರು, ಎಷ್ಟು ಜನ?** 71 patients, ಅಥವಾ ಬರೀ \"patients\"?\n2. **ಎಷ್ಟು ಸಮಯ?**\n3. **ಮಾತು ಎಷ್ಟು ಗಟ್ಟಿ?** \"May help\" ಮತ್ತು \"cures\" ಒಂದೇ ಅಲ್ಲ.\n4. **Authors ಯಾವ ಮಿತಿ ಒಪ್ಪಿಕೊಂಡ್ರು?**\n\nಇದು rentosertib trial ನ ನಿಜವಾದ abstract ಸಾರ: 71 patients, 12 ವಾರ, ಅತಿ ಹೆಚ್ಚು dose ನಲ್ಲಿ ಒಂದು lung test ನಲ್ಲಿ ಸ್ವಲ್ಪ ಏರಿಕೆ, ಮತ್ತು ದೊಡ್ಡ, ಉದ್ದ trials ನಲ್ಲಿ ಇನ್ನಷ್ಟು ಪರೀಕ್ಷೆ ಬೇಕು ಅಂತ authors ಹೇಳ್ತಾರೆ.\n\nಈಗ ಕೆಳಗಿನ summary ಪರೀಕ್ಷಿಸಿ.",
       "listen": [
         {
-          "say": "ಹೋಲಿಸಿ: ಯಾರು, ಎಷ್ಟು ಸಮಯ, ಮಾತು ಎಷ್ಟು ಗಟ್ಟಿ, ಮಿತಿಗಳು ಏನು."
+          "say": "ಹೋಲಿಸಿ: ಯಾರು, ಎಷ್ಟು ಸಮಯ, ಮಾತು ಎಷ್ಟು ಗಟ್ಟಿ, ಮಿತಿಗಳು ಏನು.",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "May help ಮತ್ತು cures ಒಂದೇ ಅಲ್ಲ."
+          "say": "May help ಮತ್ತು cures ಒಂದೇ ಅಲ್ಲ.",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {

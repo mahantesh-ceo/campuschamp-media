@@ -28,10 +28,12 @@
       "md": "Your phone suggests the next word while you type. A chatbot works on the same idea, with far more training.\n\nIt splits text into small pieces called **tokens**: a word, or part of a word. Then it repeats one move:\n\n1. look at all the text so far\n2. work out which pieces are likely to come next\n3. pick one and add it\n4. do it again\n\nFor \"Take the tablet after…\" the next piece is likely to be \"food\".\n\nNotice what is missing. By itself, the model never opens a book to **check** the answer. It writes what is **likely**.",
       "listen": [
         {
-          "say": "A chatbot writes one small piece at a time, called a token. Each time it picks a piece that is likely to come next."
+          "say": "A chatbot writes one small piece at a time, called a token. Each time it picks a piece that is likely to come next.",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "It writes what is likely. That is not the same as what is true."
+          "say": "It writes what is likely. That is not the same as what is true.",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -71,10 +73,12 @@
       "md": "When a chatbot states something false as if it were a fact, we call it a **hallucination**.\n\nIt happens because a likely sentence and a true sentence can look the same. A reference has a familiar shape: names, a year, a title, a journal. The model can fill that shape smoothly **even when no such paper exists**.\n\nThree places where it is dangerous in pharmacy:\n\n- **numbers**: doses, strengths, half-lives\n- **references**: papers, page numbers, links\n- **rare topics**: new medicines, local brand names\n\nSome chatbots can now search the web. That helps, but they can still misread what they find.",
       "listen": [
         {
-          "say": "A false statement that sounds like a fact is called a hallucination."
+          "say": "A false statement that sounds like a fact is called a hallucination.",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "Be extra careful with numbers, references and rare topics."
+          "say": "Be extra careful with numbers, references and rare topics.",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -95,10 +99,12 @@
       "md": "Researchers have tested this, instead of guessing.\n\n**Study 1 (2023), references.** ChatGPT wrote 84 short papers with 636 references. With the older version (GPT-3.5), **55%** of the references were made up. With GPT-4 it was **18%**: better, but still about one in six.\n\n**Study 2, medicine questions.** ChatGPT answered 39 real questions sent to a drug information service. Only **10 of 39** answers were satisfactory. Eight answers gave references, and **all eight** included made-up ones.\n\nNewer versions keep changing, so these numbers will change too. The habit they teach will not: **check before you use.**",
       "listen": [
         {
-          "say": "In one study, eighteen percent of GPT-4 references were made up. In the older version it was fifty-five percent."
+          "say": "In one study, eighteen percent of GPT-4 references were made up. In the older version it was fifty-five percent.",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "Versions will change. The habit stays the same: check before you use."
+          "say": "Versions will change. The habit stays the same: check before you use.",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -120,10 +126,12 @@
       "md": "You can't tell from the **tone** whether an answer is true. You can tell **which lines need checking**.\n\n| Usually lower risk | Always check |\n|---|---|\n| Rewriting your own notes | Any dose or strength |\n| Ideas for a poster | Any reference or link |\n| Making a quiz from your textbook | Any claim about a law or approval |\n\nA good question for each line: **\"If this is wrong, could someone be hurt or misled?\"** If yes, check it in a trusted source first.",
       "listen": [
         {
-          "say": "Tone tells you nothing. Look for the lines that could hurt or mislead someone if they are wrong."
+          "say": "Tone tells you nothing. Look for the lines that could hurt or mislead someone if they are wrong.",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "Doses, references and legal claims must always be checked."
+          "say": "Doses, references and legal claims must always be checked.",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {

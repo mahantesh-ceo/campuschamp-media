@@ -25,10 +25,12 @@
       "md": "India ದ privacy ಕಾನೂನು **Digital Personal Data Protection Act, 2023**, ಅಂದ್ರೆ **DPDP Act**.\n\nಅದರ ಪ್ರಕಾರ, ಯಾವ data ಇಂದ ಒಬ್ಬ ವ್ಯಕ್ತಿಯನ್ನ **ಗುರುತಿಸಬಹುದೋ** ಅದು **personal data**.\n\n| ಸ್ಪಷ್ಟವಾಗಿ personal | ಸೇರಿಸಿದಾಗ personal |\n|---|---|\n| ಹೆಸರು, phone number, photo | ವಯಸ್ಸು + ಚಿಕ್ಕ ಊರು + rare ಕಾಯಿಲೆ |\n| ವಿಳಾಸ, ಹೆಸರಿರೋ prescription | Bed number + date + hospital |\n\nಎರಡನೇ column ಆಶ್ಚರ್ಯ ಮಾಡುತ್ತೆ. ಹೆಸರಿಲ್ಲ, ಆದ್ರೂ ಅಕ್ಕಪಕ್ಕದವರು ಊಹಿಸಬಹುದು.\n\nAct **digital** data ಗೆ ಅನ್ವಯ, ನಂತರ **digital** ಮಾಡಿದ paper ಗೂ ಅನ್ವಯ. Prescription photo ತೆಗೆಯೋದು ಅಂದ್ರೆ ಅದನ್ನ digital ಮಾಡಿದ ಹಾಗೆ.",
       "listen": [
         {
-          "say": "ಒಬ್ಬ ವ್ಯಕ್ತಿಯನ್ನ ಗುರುತಿಸಬಹುದಾದ ಯಾವುದೇ data, personal data."
+          "say": "ಒಬ್ಬ ವ್ಯಕ್ತಿಯನ್ನ ಗುರುತಿಸಬಹುದಾದ ಯಾವುದೇ data, personal data.",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "ಚಿಕ್ಕ ಚಿಕ್ಕ ವಿವರಗಳು ಸೇರಿದ್ರೂ ಒಬ್ಬ ವ್ಯಕ್ತಿಯನ್ನ ತೋರಿಸಬಹುದು."
+          "say": "ಚಿಕ್ಕ ಚಿಕ್ಕ ವಿವರಗಳು ಸೇರಿದ್ರೂ ಒಬ್ಬ ವ್ಯಕ್ತಿಯನ್ನ ತೋರಿಸಬಹುದು.",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -50,10 +52,12 @@
       "md": "Public chatbot ನಲ್ಲಿ type ಮಾಡಿದ ತಕ್ಷಣ text **ನಿಮ್ಮ phone ಬಿಟ್ಟು** ಒಂದು company ಯ computers ಗೆ ಹೋಗುತ್ತೆ. ಅಲ್ಲಿ ಎಷ್ಟು ದಿನ ಇರುತ್ತೆ ಅಂತ ಖಚಿತವಾಗಿ ಹೇಳೋಕಾಗಲ್ಲ.\n\nಹಾಗಾಗಿ ಇವನ್ನ ಎಂದೂ ಹಾಕಬೇಡಿ:\n\n- ಹೆಸರು, phone number, ವಿಳಾಸ, ID number\n- prescription, report ಅಥವಾ patient photo\n- ಸರಿಯಾದ ಹುಟ್ಟಿದ ದಿನಾಂಕ, hospital number\n- ನೀವು ಕೆಲಸ ಮಾಡೋ ಜಾಗದ private files\n\nಏನು ಹಾಕಬಹುದು? ಒಂದು **general ಪ್ರಶ್ನೆ**: `What should a leaflet about eye drops explain?`\n\n**Counter test:** ಈ text ಅನ್ನ ತುಂಬಿದ ಅಂಗಡಿಯಲ್ಲಿ ಜೋರಾಗಿ ಓದ್ತೀರಾ? ಇಲ್ಲ ಅಂದ್ರೆ paste ಮಾಡಬೇಡಿ.",
       "listen": [
         {
-          "say": "Patient ಹೆಸರು, number, photo ಅಥವಾ report ಎಂದೂ paste ಮಾಡಬೇಡಿ."
+          "say": "Patient ಹೆಸರು, number, photo ಅಥವಾ report ಎಂದೂ paste ಮಾಡಬೇಡಿ.",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "ತುಂಬಿದ ಅಂಗಡಿಯಲ್ಲಿ ಜೋರಾಗಿ ಓದಲ್ಲ ಅಂದ್ರೆ paste ಮಾಡಬೇಡಿ."
+          "say": "ತುಂಬಿದ ಅಂಗಡಿಯಲ್ಲಿ ಜೋರಾಗಿ ಓದಲ್ಲ ಅಂದ್ರೆ paste ಮಾಡಬೇಡಿ.",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -78,10 +82,12 @@
       "md": "ವ್ಯಕ್ತಿಯನ್ನ ತೋರಿಸೋ ವಿವರಗಳನ್ನ ತೆಗೆಯೋದನ್ನ **anonymise** ಮಾಡೋದು ಅಂತಾರೆ.\n\n**ಮೊದಲು:** \"Sunita Rao, 34, Vidyanagar, epilepsy ಗೆ tablet X ತಗೊಳ್ತಾರೆ, 5 March ಗೆ ಮದುವೆ. ಅವರು doctor ಅನ್ನ ಏನು ಕೇಳಬೇಕು?\"\n\n**ಆಮೇಲೆ:** \"Epilepsy ಔಷಧಿ ತಗೊಳ್ಳೋ adult, ಜೀವನದ ದೊಡ್ಡ ಬದಲಾವಣೆಗೆ ಮುಂಚೆ doctor ಅನ್ನ ಏನು ಕೇಳಬೇಕು?\"\n\nಪ್ರಶ್ನೆ ಉಳಿಯಿತು. ವ್ಯಕ್ತಿ ಮಾಯ ಆದ್ರು.\n\n1. ಕೇಳಿಕೊಳ್ಳಿ: ನಿಜವಾದ case ಬೇಕೇ ಬೇಕಾ?\n2. ಹೆಸರು, numbers, ಜಾಗ, dates ತೆಗೆಯಿರಿ.\n3. ಉಳಿದದ್ದನ್ನ general ಮಾಡಿ: \"34\" ಬದಲು \"adult\".\n4. ಮತ್ತೆ ಓದಿ. ಅಕ್ಕಪಕ್ಕದವರು ಊಹಿಸಬಹುದಾ?\n5. ಆಮೇಲೆ ಮಾತ್ರ ಕಳಿಸಿ.\n\n**ನಿಜವಾದ patient** ಬಗ್ಗೆ ತೀರ್ಮಾನಕ್ಕೆ qualified ವ್ಯಕ್ತಿಯನ್ನ ಕೇಳಿ, public chatbot ಅನ್ನ ಅಲ್ಲ.",
       "listen": [
         {
-          "say": "Anonymise ಅಂದ್ರೆ ವ್ಯಕ್ತಿಯನ್ನ ತೆಗೆದು ಪ್ರಶ್ನೆ ಇಡೋದು."
+          "say": "Anonymise ಅಂದ್ರೆ ವ್ಯಕ್ತಿಯನ್ನ ತೆಗೆದು ಪ್ರಶ್ನೆ ಇಡೋದು.",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "ಇನ್ನೊಮ್ಮೆ ಓದಿ. ಅಕ್ಕಪಕ್ಕದವರು ಇನ್ನೂ ಊಹಿಸಬಹುದಾ?"
+          "say": "ಇನ್ನೊಮ್ಮೆ ಓದಿ. ಅಕ್ಕಪಕ್ಕದವರು ಇನ್ನೂ ಊಹಿಸಬಹುದಾ?",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -118,10 +124,12 @@
       "md": "Campus Pharmacy ಗೆ refill reminder ಗಾಗಿ phone numbers ಬೇಕು ಅಂದುಕೊಳ್ಳಿ. ಅದಕ್ಕೆ **consent** ಬೇಕು.\n\nConsent **free, specific, informed, unconditional ಮತ್ತು unambiguous** ಆಗಿರಬೇಕು, **ಸ್ಪಷ್ಟ action** ಇಂದ ಕೊಟ್ಟಿರಬೇಕು, ಆ ಕೆಲಸಕ್ಕೆ **ಬೇಕಾದಷ್ಟು** data ಗೆ ಮಾತ್ರ ಇರಬೇಕು ಅಂತ Act ಹೇಳುತ್ತೆ.\n\n| ಒಳ್ಳೇದು | ಸರಿಯಲ್ಲ |\n|---|---|\n| \"Refill ಸಮಯ ಬಂದಾಗ SMS ಕಳಿಸಬಹುದಾ? ಹೌದು / ಇಲ್ಲ\" | ಮೊದಲೇ tick ಆಗಿರೋ box |\n| ಬರೀ phone number ಕೇಳೋದು | Contact list ಕೂಡ ಕೇಳೋದು |\n| ಆಮೇಲೆ ನಿಲ್ಲಿಸೋದು ಸುಲಭ | \"Number ಇಲ್ಲ ಅಂದ್ರೆ ಔಷಧಿ ಇಲ್ಲ\" |\n\nವ್ಯಕ್ತಿ consent **ವಾಪಸ್ ತಗೊಳ್ಳಬಹುದು**, ತನ್ನ data **ನೋಡಬಹುದು**, ಅದನ್ನ **ಸರಿಮಾಡಿ ಅಥವಾ ಅಳಿಸಿ** ಅಂತ ಕೇಳಬಹುದು.\n\nAct ಪ್ರಕಾರ **18 ಕ್ಕಿಂತ ಕಡಿಮೆ** ವಯಸ್ಸಿನವರು ಮಕ್ಕಳು, ಅವರಿಗೆ **parent** ನ verifiable consent ಬೇಕು.",
       "listen": [
         {
-          "say": "Consent free, specific, informed ಆಗಿರಬೇಕು, ಸ್ಪಷ್ಟ action ಇಂದ ಕೊಟ್ಟಿರಬೇಕು."
+          "say": "Consent free, specific, informed ಆಗಿರಬೇಕು, ಸ್ಪಷ್ಟ action ಇಂದ ಕೊಟ್ಟಿರಬೇಕು.",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "ಬೇಕಾದ data ಮಾತ್ರ ಕೇಳಿ. Eighteen ಕ್ಕಿಂತ ಕಡಿಮೆ ವಯಸ್ಸಿಗೆ parent ಒಪ್ಪಿಗೆ ಬೇಕು."
+          "say": "ಬೇಕಾದ data ಮಾತ್ರ ಕೇಳಿ. Eighteen ಕ್ಕಿಂತ ಕಡಿಮೆ ವಯಸ್ಸಿಗೆ parent ಒಪ್ಪಿಗೆ ಬೇಕು.",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {
@@ -145,10 +153,12 @@
       "md": "**Personal data breach** ಅಂದ್ರೆ ಅನುಮತಿ ಇಲ್ಲದೆ personal data ಬಳಕೆ, share ಅಥವಾ ಕಳೆದುಹೋಗೋದು. Patient photos ಇರೋ phone ಕಳೆದ್ರೂ breach ಆಗಬಹುದು.\n\nOrganisation **Data Protection Board** ಗೂ, **ತೊಂದರೆ ಆದ ಜನರಿಗೂ** ತಿಳಿಸಬೇಕು ಅಂತ Act ಹೇಳುತ್ತೆ. ದಂಡ ದೊಡ್ಡದು: ಸರಿಯಾದ security ಇಡದಿದ್ರೆ **₹250 ಕೋಟಿ** ವರೆಗೆ.\n\n**ಯಾವಾಗಿಂದ?** Detailed rules **November 2025** ರಲ್ಲಿ notify ಆದವು, stages ನಲ್ಲಿ ಜಾರಿ ಆಗ್ತಿವೆ. Organisations ನ ಹೆಚ್ಚಿನ duties **May 2027** ರಿಂದ. ಒಳ್ಳೆ ಅಭ್ಯಾಸ ಇವತ್ತೇ ಶುರು ಮಾಡಿ.\n\n**ನಿಮ್ಮಿಂದ ಆದ್ರೆ:** ಮುಚ್ಚಿಡಬೇಡಿ. **ತಕ್ಷಣ** senior ಗೆ ಹೇಳಿ, ಅವರು ಕ್ರಮ ತಗೊಳ್ಳಬಹುದು.\n\nಇದು student guide, legal advice ಅಲ್ಲ.",
       "listen": [
         {
-          "say": "Patient data leak ಆದ್ರೆ ತಕ್ಷಣ senior ಗೆ ಹೇಳಿ. ಮುಚ್ಚಿಡಬೇಡಿ."
+          "say": "Patient data leak ಆದ್ರೆ ತಕ್ಷಣ senior ಗೆ ಹೇಳಿ. ಮುಚ್ಚಿಡಬೇಡಿ.",
+          "audio": "b5-01.mp3"
         },
         {
-          "say": "Organisations ನ ಹೆಚ್ಚಿನ duties May 2027 ರಿಂದ, ಆದ್ರೆ ಒಳ್ಳೆ ಅಭ್ಯಾಸ ಇವತ್ತಿಂದಲೇ."
+          "say": "Organisations ನ ಹೆಚ್ಚಿನ duties May 2027 ರಿಂದ, ಆದ್ರೆ ಒಳ್ಳೆ ಅಭ್ಯಾಸ ಇವತ್ತಿಂದಲೇ.",
+          "audio": "b5-02.mp3"
         }
       ],
       "check": {

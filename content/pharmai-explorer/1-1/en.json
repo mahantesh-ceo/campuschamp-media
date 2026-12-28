@@ -28,10 +28,12 @@
       "md": "**Artificial intelligence (AI)** is a computer system that works towards a goal set by people and gives a **prediction, a recommendation or a decision**.\n\nYou already meet it every day:\n\n- your phone suggests the next word\n- a map predicts how long a trip will take\n- an email app moves junk mail away\n\nA simple calculator is not AI. It follows one fixed calculation and never predicts anything.\n\n**Quick test:** ask \"Is it predicting, recommending or deciding something?\" If yes, it may be AI.",
       "listen": [
         {
-          "say": "AI is a computer system that predicts, recommends or decides something, for a goal set by people."
+          "say": "AI is a computer system that predicts, recommends or decides something, for a goal set by people.",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "Your phone suggesting the next word is AI. A simple calculator is not."
+          "say": "Your phone suggesting the next word is AI. A simple calculator is not.",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -53,10 +55,12 @@
       "md": "There are two ways to make a computer act smart.\n\n| Fixed rules | Machine learning (ML) |\n|---|---|\n| A person writes every rule | The computer finds patterns in examples |\n| \"If stock is below 20, warn me\" | \"Here are two years of sales. Learn the pattern\" |\n| Easy to explain | Harder to explain |\n\n**Machine learning** is a set of techniques that trains a system to do a task better **using data**. The trained result is called a **model**.\n\nBad examples teach bad patterns. So good data comes first, and testing on **new** examples comes before use.",
       "listen": [
         {
-          "say": "With fixed rules, a person writes every rule. With machine learning, the computer finds the pattern in examples."
+          "say": "With fixed rules, a person writes every rule. With machine learning, the computer finds the pattern in examples.",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "Bad examples teach bad patterns, so always test on new examples first."
+          "say": "Bad examples teach bad patterns, so always test on new examples first.",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -93,10 +97,12 @@
       "md": "Think of three steel dabbas, one inside the other.\n\n1. **AI** is the biggest one: every system that predicts, recommends or decides.\n2. **Machine learning** sits inside it: AI that learns from data.\n3. **Large language models (LLMs)** sit inside that: machine learning trained on a huge amount of **text**.\n\nA **chatbot** such as ChatGPT or Gemini is an app you type into. The part that writes the answer is a large language model.\n\nSo every LLM is AI, but **not every AI is a chatbot**. A model that reads an X-ray or predicts stock never chats with you.",
       "listen": [
         {
-          "say": "AI is the big box. Machine learning sits inside it. Large language models sit inside machine learning."
+          "say": "AI is the big box. Machine learning sits inside it. Large language models sit inside machine learning.",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "A chatbot is an app. The part that writes the answer is a large language model."
+          "say": "A chatbot is an app. The part that writes the answer is a large language model.",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -122,10 +128,12 @@
       "md": "Films show AI as a thinking robot. The AI you use today is different.\n\n- It has **no feelings** and no duty towards a patient.\n- It does **not know** that an answer is true. It gives an output that fits its data.\n- It can be excellent at one job and useless at the next.\n- It can be **wrong and still sound sure**.\n\nThis is why the World Health Organization warns about AI that gives false, inaccurate, biased or incomplete statements on health.\n\n**Remember:** AI is a tool. The person using it stays responsible.",
       "listen": [
         {
-          "say": "AI does not know whether its answer is true. It can be wrong and still sound sure."
+          "say": "AI does not know whether its answer is true. It can be wrong and still sound sure.",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "AI is a tool. The person using it stays responsible."
+          "say": "AI is a tool. The person using it stays responsible.",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {

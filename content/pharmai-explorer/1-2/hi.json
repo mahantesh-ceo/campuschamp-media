@@ -25,10 +25,12 @@
       "md": "Type करते समय phone अगला शब्द suggest करता है। Chatbot भी इसी idea पर चलता है, बस training बहुत ज़्यादा होती है।\n\nवह text को छोटे टुकड़ों में बाँटता है, जिन्हें **tokens** कहते हैं: एक शब्द, या शब्द का हिस्सा। फिर वह एक ही काम दोहराता है:\n\n1. अब तक का सारा text देखो\n2. सोचो कि आगे कौन से टुकड़े आने की संभावना है\n3. एक चुनकर जोड़ो\n4. फिर से वही करो\n\n\"Take the tablet after…\" के बाद \"food\" आने की संभावना ज़्यादा है।\n\nध्यान दीजिए, क्या नहीं हो रहा। Model अपने आप कोई किताब खोलकर जवाब **check** नहीं करता। वह वही लिखता है, जो **likely** है।",
       "listen": [
         {
-          "say": "Chatbot एक बार में एक छोटा टुकड़ा लिखता है, जिसे token कहते हैं। हर बार वह ऐसा टुकड़ा चुनता है, जिसके आगे आने की संभावना हो।"
+          "say": "Chatbot एक बार में एक छोटा टुकड़ा लिखता है, जिसे token कहते हैं। हर बार वह ऐसा टुकड़ा चुनता है, जिसके आगे आने की संभावना हो।",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "वह वही लिखता है जो likely है। Likely होना और सच होना एक बात नहीं है।"
+          "say": "वह वही लिखता है जो likely है। Likely होना और सच होना एक बात नहीं है।",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -68,10 +70,12 @@
       "md": "जब chatbot कोई गलत बात fact की तरह बोल दे, तो उसे **hallucination** कहते हैं।\n\nऐसा इसलिए होता है, क्योंकि likely वाक्य और सच्चा वाक्य एक जैसे दिख सकते हैं। Reference का एक जाना-पहचाना रूप होता है: नाम, year, title, journal। Model उस रूप को आराम से भर सकता है, **चाहे ऐसा paper हो ही नहीं**।\n\nPharmacy में तीन जगह यह खतरनाक है:\n\n- **numbers**: dose, strength, half-life\n- **references**: papers, page numbers, links\n- **rare topics**: नई दवाएँ, local brand names\n\nकुछ chatbots अब web search भी करते हैं। इससे मदद मिलती है, पर वे जो पढ़ते हैं उसे गलत भी समझ सकते हैं।",
       "listen": [
         {
-          "say": "Fact जैसी लगने वाली गलत बात को hallucination कहते हैं।"
+          "say": "Fact जैसी लगने वाली गलत बात को hallucination कहते हैं।",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "Numbers, references और rare topics में ज़्यादा सावधान रहें।"
+          "say": "Numbers, references और rare topics में ज़्यादा सावधान रहें।",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -92,10 +96,12 @@
       "md": "Researchers ने अंदाज़ा नहीं लगाया, test किया।\n\n**Study 1 (2023), references.** ChatGPT ने 636 references के साथ 84 छोटे papers लिखे। पुराने version (GPT-3.5) में **55%** references बनाए हुए थे। GPT-4 में **18%**: बेहतर, पर फिर भी लगभग छह में से एक।\n\n**Study 2, दवा के सवाल।** एक drug information service के 39 असली सवाल ChatGPT से पूछे गए। **39 में से सिर्फ 10** जवाब संतोषजनक थे। आठ जवाबों में references थे, और **आठों** में बनाए हुए references मिले।\n\nनए versions बदलते रहते हैं, तो ये numbers भी बदलेंगे। पर आदत नहीं बदलेगी: **इस्तेमाल से पहले check करें।**",
       "listen": [
         {
-          "say": "एक study में GPT-4 के अठारह percent references बनाए हुए थे। पुराने version में पचपन percent।"
+          "say": "एक study में GPT-4 के अठारह percent references बनाए हुए थे। पुराने version में पचपन percent।",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "Versions बदलेंगे। आदत वही रहेगी: इस्तेमाल से पहले check करें।"
+          "say": "Versions बदलेंगे। आदत वही रहेगी: इस्तेमाल से पहले check करें।",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -117,10 +123,12 @@
       "md": "जवाब की **tone** से पता नहीं चलता कि वह सच है। पर यह पता चल सकता है कि **कौन सी lines check करनी हैं**।\n\n| आमतौर पर कम risk | हमेशा check करें |\n|---|---|\n| अपने notes दोबारा लिखवाना | कोई भी dose या strength |\n| Poster के ideas | कोई भी reference या link |\n| Textbook से quiz बनवाना | कानून या approval की कोई भी बात |\n\nहर line पर एक सवाल पूछें: **\"अगर यह गलत हुई, तो क्या किसी को नुकसान या धोखा हो सकता है?\"** अगर हाँ, तो पहले भरोसेमंद source में check करें।",
       "listen": [
         {
-          "say": "Tone से कुछ पता नहीं चलता। वे lines ढूँढें, जो गलत हों तो किसी को नुकसान या धोखा हो सकता है।"
+          "say": "Tone से कुछ पता नहीं चलता। वे lines ढूँढें, जो गलत हों तो किसी को नुकसान या धोखा हो सकता है।",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "Dose, references और कानून की बातें हमेशा check करें।"
+          "say": "Dose, references और कानून की बातें हमेशा check करें।",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {

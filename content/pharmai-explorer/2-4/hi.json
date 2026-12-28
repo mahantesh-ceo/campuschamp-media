@@ -25,10 +25,12 @@
       "md": "2025 में छपी एक field study में लगभग **1,000 high school students** ने maths की practice की।\n\n| Group | Practice में, AI के साथ | बाद का test, AI हटाकर |\n|---|---|---|\n| सादा chatbot | Grades **48%** ऊपर | जिन्हें AI कभी नहीं मिला, उनसे **17% कम** |\n| Safeguards वाला tutor version | Grades **127%** ऊपर | नुकसान लगभग खत्म |\n\nक्यों? सादे chatbot को students ने **बैसाखी (crutch)** बना लिया: सोचने का काम वही कर रहा था।\n\nयानी problem AI नहीं है। आप उसे **कैसे** इस्तेमाल करते हैं, उससे तय होता है कि सीखेंगे या नहीं। Practice के marks धोखा दे सकते हैं, क्योंकि वे chatbot के marks हो सकते हैं।",
       "listen": [
         {
-          "say": "एक study में सादे chatbot वाले students ने practice में अच्छा किया, पर AI हटने पर seventeen percent कम।"
+          "say": "एक study में सादे chatbot वाले students ने practice में अच्छा किया, पर AI हटने पर seventeen percent कम।",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "Problem AI नहीं है। आप कैसे इस्तेमाल करते हैं, उससे तय होता है कि सीखेंगे या नहीं।"
+          "say": "Problem AI नहीं है। आप कैसे इस्तेमाल करते हैं, उससे तय होता है कि सीखेंगे या नहीं।",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -50,10 +52,12 @@
       "md": "बार-बार पढ़ना अच्छा लगता है। पर 2006 की एक मशहूर study में, जिन students ने **खुद को test किया**, उन्हें दो दिन और एक हफ्ते बाद उन students से कहीं ज़्यादा याद रहा, जिन्होंने सिर्फ दोबारा पढ़ा। दोबारा पढ़ने वालों को **ज़्यादा confidence** था, पर वे गलत थे।\n\nइसे **retrieval practice** कहते हैं: जवाब अपनी याददाश्त से निकालना।\n\nAI आपके लिए test अच्छे बनाता है:\n\n```text\nMake 5 questions from the notes below. Ask me one at a time.\nWait for my answer. Then tell me if I am right, using only the notes.\n```\n\nदेखने से **पहले** जवाब दें। गलत guess के बाद सही जवाब मिलना, सीधे जवाब पढ़ने से ज़्यादा सिखाता है।",
       "listen": [
         {
-          "say": "खुद को test करने वाले students को एक हफ्ते बाद ज़्यादा याद रहा।"
+          "say": "खुद को test करने वाले students को एक हफ्ते बाद ज़्यादा याद रहा।",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "AI से कहें कि notes से quiz ले, और देखने से पहले जवाब दें।"
+          "say": "AI से कहें कि notes से quiz ले, और देखने से पहले जवाब दें।",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -73,10 +77,12 @@
       "md": "किसी भी मुश्किल topic या सवाल के लिए यह तरीका अपनाएँ।\n\n1. दस मिनट खुद **कोशिश** करें। गलत ही सही, कुछ लिखें।\n2. जवाब नहीं, **hint माँगें**: `Give me only a hint for the next step`।\n3. Hint के साथ **फिर कोशिश** करें।\n4. अपने शब्दों में **समझाएँ**, और पूछें कि क्या छूटा।\n5. **Chatbot बंद करें** और वैसा ही एक सवाल अकेले हल करें।\n\nStep 5 असली test है। अकेले न हो पाए, तो अभी सीखा नहीं है। कोई बात नहीं: एक round और।\n\nज़रूरी facts **textbook** में check करें। Tutor भी गलत हो सकता है।",
       "listen": [
         {
-          "say": "पहले कोशिश, फिर hint, फिर कोशिश, अपने शब्दों में समझाना, फिर एक सवाल अकेले।"
+          "say": "पहले कोशिश, फिर hint, फिर कोशिश, अपने शब्दों में समझाना, फिर एक सवाल अकेले।",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "अकेले न हो पाए, तो अभी सीखा नहीं है।"
+          "say": "अकेले न हो पाए, तो अभी सीखा नहीं है।",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -116,10 +122,12 @@
       "md": "AI पर हर college के नियम अलग हैं। इसलिए पहला step हमेशा वही है: **teacher से पूछें कि क्या allowed है**।\n\n| आमतौर पर ठीक | आमतौर पर ठीक नहीं |\n|---|---|\n| समझाने के लिए कहना | AI का text अपना बताकर जमा करना |\n| Practice questions बनवाना | Lab readings बना लेना |\n| Allowed हो, तो grammar ठीक करवाना | पूछने पर AI का इस्तेमाल छिपाना |\n\nAI इस्तेमाल किया हो, तो एक line में बता दें: *\"I used a chatbot to make practice questions and to correct grammar.\"*\n\n**बनाया हुआ lab data कभी ठीक नहीं है**, चाहे कोई भी बनाए। Pharmacy में एक दिन कोई उस number पर भरोसा कर सकता है।",
       "listen": [
         {
-          "say": "Teacher से पूछें कि क्या allowed है, और AI इस्तेमाल किया हो तो बताएँ।"
+          "say": "Teacher से पूछें कि क्या allowed है, और AI इस्तेमाल किया हो तो बताएँ।",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "बनाया हुआ lab data कभी ठीक नहीं है।"
+          "say": "बनाया हुआ lab data कभी ठीक नहीं है।",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {

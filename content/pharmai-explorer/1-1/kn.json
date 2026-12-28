@@ -25,10 +25,12 @@
       "md": "**Artificial intelligence (AI)** ಅಂದ್ರೆ ಜನರು ಇಟ್ಟ goal ಗಾಗಿ ಕೆಲಸ ಮಾಡಿ **prediction, recommendation ಅಥವಾ decision** ಕೊಡೋ computer system.\n\nನೀವು ಇದನ್ನ ದಿನಾ ನೋಡ್ತೀರಿ:\n\n- phone ಮುಂದಿನ ಪದವನ್ನ suggest ಮಾಡುತ್ತೆ\n- ಪ್ರಯಾಣಕ್ಕೆ ಎಷ್ಟು ಸಮಯ ಬೇಕು ಅಂತ map ಹೇಳುತ್ತೆ\n- email app junk mail ಅನ್ನ ಬೇರೆ ಇಡುತ್ತೆ\n\nಸಾಮಾನ್ಯ calculator AI ಅಲ್ಲ. ಅದು ಒಂದು fixed ಲೆಕ್ಕ ಮಾಡುತ್ತೆ, ಏನನ್ನೂ predict ಮಾಡಲ್ಲ.\n\n**ಚಿಕ್ಕ test:** \"ಇದು ಏನನ್ನಾದ್ರೂ predict, recommend ಅಥವಾ decide ಮಾಡ್ತಿದೆಯಾ?\" ಅಂತ ಕೇಳಿ. ಹೌದಾದ್ರೆ ಅದು AI ಇರಬಹುದು.",
       "listen": [
         {
-          "say": "AI ಅಂದ್ರೆ ಜನರು ಇಟ್ಟ goal ಗಾಗಿ ಏನನ್ನಾದ್ರೂ predict, recommend ಅಥವಾ decide ಮಾಡೋ computer system."
+          "say": "AI ಅಂದ್ರೆ ಜನರು ಇಟ್ಟ goal ಗಾಗಿ ಏನನ್ನಾದ್ರೂ predict, recommend ಅಥವಾ decide ಮಾಡೋ computer system.",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "Phone ಮುಂದಿನ ಪದ suggest ಮಾಡೋದು AI. ಸಾಮಾನ್ಯ calculator AI ಅಲ್ಲ."
+          "say": "Phone ಮುಂದಿನ ಪದ suggest ಮಾಡೋದು AI. ಸಾಮಾನ್ಯ calculator AI ಅಲ್ಲ.",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -50,10 +52,12 @@
       "md": "Computer ನಿಂದ smart ಕೆಲಸ ಮಾಡಿಸೋಕೆ ಎರಡು ದಾರಿ ಇವೆ.\n\n| Fixed rules | Machine learning (ML) |\n|---|---|\n| ಪ್ರತಿ rule ಅನ್ನ ಮನುಷ್ಯ ಬರೀತಾನೆ | Computer examples ನಲ್ಲಿ pattern ಹುಡುಕುತ್ತೆ |\n| \"Stock 20 ಕ್ಕಿಂತ ಕಡಿಮೆ ಆದ್ರೆ ಎಚ್ಚರಿಸು\" | \"ಇದು ಎರಡು ವರ್ಷದ sales, pattern ಕಲಿ\" |\n| ವಿವರಿಸೋದು ಸುಲಭ | ವಿವರಿಸೋದು ಕಷ್ಟ |\n\n**Machine learning** ಅಂದ್ರೆ **data ಬಳಸಿ** ಒಂದು ಕೆಲಸವನ್ನ ಚೆನ್ನಾಗಿ ಮಾಡೋಕೆ system ಗೆ ಕಲಿಸೋ techniques. Training ಆದ್ಮೇಲೆ ಸಿಗೋದನ್ನ **model** ಅಂತಾರೆ.\n\nತಪ್ಪು examples ತಪ್ಪು pattern ಕಲಿಸ್ತವೆ. ಹಾಗಾಗಿ ಮೊದಲು ಒಳ್ಳೆ data ಬೇಕು, ಬಳಸೋ ಮುಂಚೆ **ಹೊಸ** examples ಮೇಲೆ test ಮಾಡಬೇಕು.",
       "listen": [
         {
-          "say": "Fixed rules ನಲ್ಲಿ ಪ್ರತಿ rule ಅನ್ನ ಮನುಷ್ಯ ಬರೀತಾನೆ. Machine learning ನಲ್ಲಿ computer examples ನಿಂದ pattern ಹುಡುಕುತ್ತೆ."
+          "say": "Fixed rules ನಲ್ಲಿ ಪ್ರತಿ rule ಅನ್ನ ಮನುಷ್ಯ ಬರೀತಾನೆ. Machine learning ನಲ್ಲಿ computer examples ನಿಂದ pattern ಹುಡುಕುತ್ತೆ.",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "ತಪ್ಪು examples ತಪ್ಪು pattern ಕಲಿಸ್ತವೆ, ಅದಕ್ಕೆ ಮೊದಲು ಹೊಸ examples ಮೇಲೆ test ಮಾಡಿ."
+          "say": "ತಪ್ಪು examples ತಪ್ಪು pattern ಕಲಿಸ್ತವೆ, ಅದಕ್ಕೆ ಮೊದಲು ಹೊಸ examples ಮೇಲೆ test ಮಾಡಿ.",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -90,10 +94,12 @@
       "md": "ಒಂದರೊಳಗೆ ಒಂದು ಇರೋ ಮೂರು steel ಡಬ್ಬಿ ಊಹಿಸಿಕೊಳ್ಳಿ.\n\n1. **AI** ಅತಿ ದೊಡ್ಡ ಡಬ್ಬಿ: predict, recommend ಅಥವಾ decide ಮಾಡೋ ಎಲ್ಲಾ systems.\n2. **Machine learning** ಅದರೊಳಗೆ: data ದಿಂದ ಕಲಿಯೋ AI.\n3. **Large language models (LLMs)** ಅದರೊಳಗೆ: ತುಂಬಾ **text** ಮೇಲೆ train ಆದ machine learning.\n\nChatGPT ಅಥವಾ Gemini ತರಹದ **chatbot** ಅಂದ್ರೆ ನೀವು type ಮಾಡೋ app. ಉತ್ತರ ಬರೆಯೋ ಭಾಗ large language model.\n\nಅಂದ್ರೆ ಪ್ರತಿ LLM ಕೂಡ AI, ಆದ್ರೆ **ಪ್ರತಿ AI chatbot ಅಲ್ಲ**. X-ray ಓದೋ ಅಥವಾ stock predict ಮಾಡೋ model ನಿಮ್ಮ ಜೊತೆ chat ಮಾಡಲ್ಲ.",
       "listen": [
         {
-          "say": "AI ದೊಡ್ಡ ಡಬ್ಬಿ. Machine learning ಅದರೊಳಗೆ ಇದೆ. Large language models, machine learning ಒಳಗೆ ಇವೆ."
+          "say": "AI ದೊಡ್ಡ ಡಬ್ಬಿ. Machine learning ಅದರೊಳಗೆ ಇದೆ. Large language models, machine learning ಒಳಗೆ ಇವೆ.",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "Chatbot ಒಂದು app. ಉತ್ತರ ಬರೆಯೋ ಭಾಗ large language model."
+          "say": "Chatbot ಒಂದು app. ಉತ್ತರ ಬರೆಯೋ ಭಾಗ large language model.",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -119,10 +125,12 @@
       "md": "ಸಿನಿಮಾಗಳಲ್ಲಿ AI ಅಂದ್ರೆ ಯೋಚಿಸೋ robot. ಇವತ್ತು ನಾವು ಬಳಸೋ AI ಬೇರೆ.\n\n- ಅದಕ್ಕೆ **ಭಾವನೆ ಇಲ್ಲ**, patient ಬಗ್ಗೆ ಜವಾಬ್ದಾರಿಯೂ ಇಲ್ಲ.\n- ಉತ್ತರ ನಿಜವೋ ಅಲ್ಲವೋ ಅಂತ ಅದಕ್ಕೆ **ಗೊತ್ತಿರಲ್ಲ**. ತನ್ನ data ಗೆ ಹೊಂದೋ output ಕೊಡುತ್ತೆ.\n- ಒಂದು ಕೆಲಸದಲ್ಲಿ ತುಂಬಾ ಚೆನ್ನಾಗಿ, ಇನ್ನೊಂದರಲ್ಲಿ ಪ್ರಯೋಜನವಿಲ್ಲದೆ ಇರಬಹುದು.\n- **ತಪ್ಪಾಗಿದ್ದರೂ ಖಚಿತವಾಗಿ** ಹೇಳಬಹುದು.\n\nಅದಕ್ಕೇ health ಬಗ್ಗೆ false, inaccurate, biased ಅಥವಾ incomplete ಮಾಹಿತಿ ಕೊಡೋ AI ಬಗ್ಗೆ World Health Organization ಎಚ್ಚರಿಸುತ್ತೆ.\n\n**ನೆನಪಿಡಿ:** AI ಒಂದು tool. ಜವಾಬ್ದಾರಿ ಬಳಸೋ ಮನುಷ್ಯನದ್ದೇ.",
       "listen": [
         {
-          "say": "ತನ್ನ ಉತ್ತರ ನಿಜವೋ ಅಲ್ಲವೋ ಅಂತ AI ಗೆ ಗೊತ್ತಿರಲ್ಲ. ತಪ್ಪಾಗಿದ್ದರೂ ಖಚಿತವಾಗಿ ಹೇಳಬಹುದು."
+          "say": "ತನ್ನ ಉತ್ತರ ನಿಜವೋ ಅಲ್ಲವೋ ಅಂತ AI ಗೆ ಗೊತ್ತಿರಲ್ಲ. ತಪ್ಪಾಗಿದ್ದರೂ ಖಚಿತವಾಗಿ ಹೇಳಬಹುದು.",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "AI ಒಂದು tool. ಜವಾಬ್ದಾರಿ ಬಳಸೋರದ್ದೇ."
+          "say": "AI ಒಂದು tool. ಜವಾಬ್ದಾರಿ ಬಳಸೋರದ್ದೇ.",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {

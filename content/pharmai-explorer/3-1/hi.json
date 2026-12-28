@@ -25,10 +25,12 @@
       "md": "India का privacy कानून है **Digital Personal Data Protection Act, 2023**, यानी **DPDP Act**।\n\nइसके हिसाब से **personal data** वह data है, जिससे किसी इंसान की **पहचान** हो सके।\n\n| साफ तौर पर personal | जोड़ने पर personal |\n|---|---|\n| नाम, phone number, photo | उम्र + छोटा शहर + rare बीमारी |\n| पता, नाम वाली prescription | Bed number + date + hospital |\n\nदूसरा column लोगों को चौंकाता है। नाम नहीं है, फिर भी पड़ोसी अंदाज़ा लगा सकते हैं।\n\nAct **digital** data पर लागू है, और उस paper पर भी जिसे बाद में **digital** किया जाए। Prescription की photo लेना उसे digital बनाना है।",
       "listen": [
         {
-          "say": "Personal data वह data है, जिससे किसी की पहचान हो सके।"
+          "say": "Personal data वह data है, जिससे किसी की पहचान हो सके।",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "छोटी-छोटी details जुड़कर भी एक इंसान की पहचान बता सकती हैं।"
+          "say": "छोटी-छोटी details जुड़कर भी एक इंसान की पहचान बता सकती हैं।",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -50,10 +52,12 @@
       "md": "Public chatbot में type करते ही text **आपके phone से बाहर** किसी company के computers पर चला जाता है। वह वहाँ कब तक रहेगा, आप पक्का नहीं कह सकते।\n\nइसलिए ये कभी न डालें:\n\n- नाम, phone number, पता, ID number\n- prescription, report या patient की photo\n- सही जन्मतिथि और hospital number\n- जहाँ काम करते हैं, वहाँ की private files\n\nक्या डाल सकते हैं? एक **general सवाल**: `What should a leaflet about eye drops explain?`\n\n**Counter test:** क्या आप यह text भरी दुकान में ज़ोर से पढ़ेंगे? नहीं, तो paste न करें।",
       "listen": [
         {
-          "say": "Patient का नाम, number, photo या report कभी paste न करें।"
+          "say": "Patient का नाम, number, photo या report कभी paste न करें।",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "भरी दुकान में ज़ोर से नहीं पढ़ेंगे, तो paste भी न करें।"
+          "say": "भरी दुकान में ज़ोर से नहीं पढ़ेंगे, तो paste भी न करें।",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -78,10 +82,12 @@
       "md": "इंसान की पहचान बताने वाली details हटाने को **anonymise** करना कहते हैं।\n\n**पहले:** \"Sunita Rao, 34, Vidyanagar से, epilepsy के लिए tablet X लेती हैं और 5 March को शादी है। वह doctor से क्या पूछें?\"\n\n**बाद में:** \"Epilepsy की दवा लेने वाला adult, ज़िंदगी के बड़े बदलाव से पहले doctor से क्या पूछे?\"\n\nसवाल बच गया। इंसान गायब हो गया।\n\n1. पूछें: क्या असली case की ज़रूरत है भी?\n2. नाम, numbers, जगह और dates हटाएँ।\n3. बाकी को general बनाएँ: \"34\" की जगह \"adult\"।\n4. दोबारा पढ़ें। क्या पड़ोसी अंदाज़ा लगा सकता है?\n5. तभी भेजें।\n\n**असली patient** के फैसले के लिए qualified इंसान से पूछें, public chatbot से नहीं।",
       "listen": [
         {
-          "say": "Anonymise करना यानी इंसान को हटाना और सवाल रखना।"
+          "say": "Anonymise करना यानी इंसान को हटाना और सवाल रखना।",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "एक बार फिर पढ़ें। क्या पड़ोसी अब भी अंदाज़ा लगा सकता है?"
+          "say": "एक बार फिर पढ़ें। क्या पड़ोसी अब भी अंदाज़ा लगा सकता है?",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -118,10 +124,12 @@
       "md": "मान लीजिए Campus Pharmacy refill reminder के लिए phone numbers चाहती है। इसके लिए **consent** चाहिए।\n\nAct कहता है कि consent **free, specific, informed, unconditional और unambiguous** हो, किसी **साफ action** से दी जाए, और सिर्फ उतने data के लिए हो, जितना उस काम के लिए **ज़रूरी** है।\n\n| अच्छा | ठीक नहीं |\n|---|---|\n| \"Refill का समय आने पर SMS भेजें? हाँ / नहीं\" | पहले से tick किया हुआ box |\n| सिर्फ phone number माँगना | Contact list भी माँगना |\n| बाद में रोकना आसान | \"Number नहीं, तो दवा नहीं\" |\n\nइंसान consent **वापस ले** सकता है, अपना data **देख** सकता है, और उसे **ठीक करने या मिटाने** को कह सकता है।\n\nAct में **18 से कम** उम्र वाला बच्चा है, और उसके लिए **parent** की verifiable consent चाहिए।",
       "listen": [
         {
-          "say": "Consent free, specific और informed हो, और साफ action से दी जाए।"
+          "say": "Consent free, specific और informed हो, और साफ action से दी जाए।",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "सिर्फ ज़रूरी data माँगें। Eighteen से कम उम्र के लिए parent की सहमति चाहिए।"
+          "say": "सिर्फ ज़रूरी data माँगें। Eighteen से कम उम्र के लिए parent की सहमति चाहिए।",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {
@@ -145,10 +153,12 @@
       "md": "**Personal data breach** यानी बिना इजाज़त personal data का इस्तेमाल, share होना या खो जाना। Patient photos वाला phone खोना भी breach हो सकता है।\n\nAct के हिसाब से organisation को **Data Protection Board** और **जिन लोगों पर असर पड़ा**, दोनों को बताना है। जुर्माना भारी है: सही security न रखने पर **₹250 करोड़** तक।\n\n**यह कब से?** Detailed rules **November 2025** में notify हुए और stages में लागू हो रहे हैं। Organisations की ज़्यादातर duties **May 2027** से हैं। अच्छी आदतें आज से शुरू करें।\n\n**आपसे हो जाए, तो:** छिपाएँ नहीं। **तुरंत** senior को बताएँ, ताकि वे कदम उठा सकें।\n\nयह student guide है, legal advice नहीं।",
       "listen": [
         {
-          "say": "Patient data leak हो, तो तुरंत senior को बताएँ। छिपाएँ नहीं।"
+          "say": "Patient data leak हो, तो तुरंत senior को बताएँ। छिपाएँ नहीं।",
+          "audio": "b5-01.mp3"
         },
         {
-          "say": "Organisations की ज़्यादातर duties May 2027 से हैं, पर अच्छी आदतें आज से।"
+          "say": "Organisations की ज़्यादातर duties May 2027 से हैं, पर अच्छी आदतें आज से।",
+          "audio": "b5-02.mp3"
         }
       ],
       "check": {

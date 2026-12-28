@@ -28,10 +28,12 @@
       "md": "A **prompt** is what you type into an AI tool. **Prompt engineering** just means writing it carefully.\n\n| Part | It answers | Example |\n|---|---|---|\n| **Role** | Who should it act as? | \"Act as a pharmacy teacher\" |\n| **Task** | What should it do? | \"Write a card on how to mix ORS\" |\n| **Context** | For whom, and where? | \"For parents at a shop counter\" |\n| **Format** | What should it look like? | \"5 short points, simple words\" |\n| **Limits** | What must it avoid? | \"No doses. Use only the label text I paste\" |\n\nYou don't need all five every time. But when an answer disappoints you, one of them is usually missing.",
       "listen": [
         {
-          "say": "A good prompt has up to five parts: role, task, context, format and limits."
+          "say": "A good prompt has up to five parts: role, task, context, format and limits.",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "When an answer disappoints you, look for the missing part."
+          "say": "When an answer disappoints you, look for the missing part.",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -58,10 +60,12 @@
       "md": "**Weak:** `Explain antacids`\n\nThe model has to guess the reader, the length and the purpose.\n\n**Strong:** `Act as a pharmacology teacher. Explain how antacids work to a first-year B.Pharm student. Use one everyday comparison and 4 short points. If you are unsure of something, say so.`\n\nWhat changed?\n\n- the reader is named, so the level fits\n- the length is fixed, so there is no essay\n- it is told to **admit doubt**\n\nAsking it to admit doubt helps, but it does **not** guarantee truth. You still check the facts.",
       "listen": [
         {
-          "say": "Name the reader, fix the length, and ask the tool to admit doubt."
+          "say": "Name the reader, fix the length, and ask the tool to admit doubt.",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "A better prompt gives a better answer, but you still check the facts."
+          "say": "A better prompt gives a better answer, but you still check the facts.",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -83,10 +87,12 @@
       "md": "The safest trick in this lesson: **bring your own text**.\n\nInstead of asking \"What are the storage rules?\", paste the exact label or textbook passage and say:\n\n`Use only the text below. If the answer is not in the text, reply \"Not in the text\".`\n\nNow the tool is **rewriting** something you trust, not remembering something you can't see. Rewriting is where chatbots are strongest.\n\nIt can still drop a line or change a number. So compare the result with your original, line by line.\n\n**Never paste patient details.** We cover that in Unit 3.",
       "listen": [
         {
-          "say": "Paste a trusted text and tell the tool to use only that text."
+          "say": "Paste a trusted text and tell the tool to use only that text.",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "Then compare the result with your original, line by line."
+          "say": "Then compare the result with your original, line by line.",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -110,10 +116,12 @@
       "md": "Your first answer is a draft. Good users **iterate**: they read, then ask for one change at a time.\n\n- \"Make it half as long.\"\n- \"Use words a 12-year-old knows.\"\n- \"Point 3 repeats point 1. Remove it.\"\n- \"Now write it in Kannada.\"\n\nAsk for **one change at a time**, so you can see what each change did.\n\nWhen the topic changes, start a **new chat**. Old messages can confuse the new answer.\n\nStop when it does the job. Then do your fact check on the **final** version, because every round can bring in a new mistake.",
       "listen": [
         {
-          "say": "Treat the first answer as a draft, and ask for one change at a time."
+          "say": "Treat the first answer as a draft, and ask for one change at a time.",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "Check the facts on the final version, not the first one."
+          "say": "Check the facts on the final version, not the first one.",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {
@@ -154,10 +162,12 @@
       "md": "Here is a full prompt you can reuse. Change the parts in brackets.\n\n```text\nAct as a pharmacy teacher.\nMake 5 multiple-choice questions from the text below.\nThey are for [first-year students] revising [dosage forms].\nGive 4 options each, then the answers in a separate list.\nUse only the text below. Do not add outside facts.\n[paste your notes here]\n```\n\nThe five lines above your notes are **role, task, context, format, limits**, in that order.\n\nSave prompts that work in your notes. A small library of tested prompts saves you time all year.",
       "listen": [
         {
-          "say": "The order is role, task, context, format, limits."
+          "say": "The order is role, task, context, format, limits.",
+          "audio": "b5-01.mp3"
         },
         {
-          "say": "Save the prompts that work, and reuse them."
+          "say": "Save the prompts that work, and reuse them.",
+          "audio": "b5-02.mp3"
         }
       ],
       "check": {

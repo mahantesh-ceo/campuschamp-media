@@ -25,10 +25,12 @@
       "md": "AI tool में आप जो type करते हैं, वह **prompt** है। **Prompt engineering** का मतलब बस उसे ध्यान से लिखना है।\n\n| हिस्सा | यह क्या बताता है | Example |\n|---|---|---|\n| **Role** | वह कौन बनकर जवाब दे? | \"Act as a pharmacy teacher\" |\n| **Task** | क्या करना है? | \"Write a card on how to mix ORS\" |\n| **Context** | किसके लिए, कहाँ? | \"For parents at a shop counter\" |\n| **Format** | कैसा दिखे? | \"5 short points, simple words\" |\n| **Limits** | क्या नहीं करना? | \"No doses. Use only the label text I paste\" |\n\nहर बार पाँचों ज़रूरी नहीं हैं। पर जवाब अच्छा न लगे, तो आमतौर पर इनमें से एक छूटा होता है।",
       "listen": [
         {
-          "say": "अच्छे prompt के पाँच हिस्से होते हैं: role, task, context, format और limits।"
+          "say": "अच्छे prompt के पाँच हिस्से होते हैं: role, task, context, format और limits।",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "जवाब अच्छा न लगे, तो छूटा हुआ हिस्सा ढूँढें।"
+          "say": "जवाब अच्छा न लगे, तो छूटा हुआ हिस्सा ढूँढें।",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -55,10 +57,12 @@
       "md": "**कमज़ोर:** `Explain antacids`\n\nModel को अंदाज़ा लगाना पड़ता है कि पढ़ने वाला कौन है, कितना लंबा चाहिए और किसलिए।\n\n**मज़बूत:** `Act as a pharmacology teacher. Explain how antacids work to a first-year B.Pharm student. Use one everyday comparison and 4 short points. If you are unsure of something, say so.`\n\nक्या बदला?\n\n- पढ़ने वाला बताया, तो level सही हुआ\n- लंबाई तय की, तो essay नहीं मिला\n- कहा कि **शक हो तो बताए**\n\nशक बताने को कहना मदद करता है, पर सच की guarantee **नहीं** है। Facts आपको check करने ही हैं।",
       "listen": [
         {
-          "say": "पढ़ने वाला बताएँ, लंबाई तय करें, और कहें कि शक हो तो बताए।"
+          "say": "पढ़ने वाला बताएँ, लंबाई तय करें, और कहें कि शक हो तो बताए।",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "बेहतर prompt से बेहतर जवाब मिलता है, पर facts फिर भी check करें।"
+          "say": "बेहतर prompt से बेहतर जवाब मिलता है, पर facts फिर भी check करें।",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -80,10 +84,12 @@
       "md": "इस lesson की सबसे safe trick: **अपना text खुद दीजिए**।\n\n\"Storage rules क्या हैं?\" पूछने की जगह label या textbook का सही हिस्सा paste करें और कहें:\n\n`Use only the text below. If the answer is not in the text, reply \"Not in the text\".`\n\nअब tool उस text को **rewrite** कर रहा है, जिस पर आपको भरोसा है। वह कुछ याद करके नहीं बता रहा। Rewrite करने में chatbot सबसे अच्छे होते हैं।\n\nफिर भी वह कोई line छोड़ सकता है या number बदल सकता है। इसलिए result को original से line by line मिलाएँ।\n\n**Patient की details कभी paste न करें।** यह हम Unit 3 में देखेंगे।",
       "listen": [
         {
-          "say": "भरोसेमंद text paste करें और कहें कि सिर्फ उसी से जवाब दे।"
+          "say": "भरोसेमंद text paste करें और कहें कि सिर्फ उसी से जवाब दे।",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "फिर result को original से line by line मिलाएँ।"
+          "say": "फिर result को original से line by line मिलाएँ।",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -107,10 +113,12 @@
       "md": "पहला जवाब एक draft है। अच्छे users **iterate** करते हैं: पढ़ते हैं, फिर एक बार में एक बदलाव माँगते हैं।\n\n- \"Make it half as long.\"\n- \"Use words a 12-year-old knows.\"\n- \"Point 3 repeats point 1. Remove it.\"\n- \"Now write it in Hindi.\"\n\n**एक बार में एक बदलाव** माँगें, ताकि दिखे कि किससे क्या बदला।\n\nTopic बदले, तो **नई chat** शुरू करें। पुराने messages नए जवाब को उलझा सकते हैं।\n\nकाम हो जाए, तो रुक जाएँ। Fact check **final** version पर करें, क्योंकि हर round में नई गलती आ सकती है।",
       "listen": [
         {
-          "say": "पहले जवाब को draft समझें, और एक बार में एक बदलाव माँगें।"
+          "say": "पहले जवाब को draft समझें, और एक बार में एक बदलाव माँगें।",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "Facts final version पर check करें, पहले पर नहीं।"
+          "say": "Facts final version पर check करें, पहले पर नहीं।",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {
@@ -151,10 +159,12 @@
       "md": "यह पूरा prompt है, जिसे आप बार-बार इस्तेमाल कर सकते हैं। Brackets वाले हिस्से बदल लें।\n\n```text\nAct as a pharmacy teacher.\nMake 5 multiple-choice questions from the text below.\nThey are for [first-year students] revising [dosage forms].\nGive 4 options each, then the answers in a separate list.\nUse only the text below. Do not add outside facts.\n[paste your notes here]\n```\n\nNotes के ऊपर की पाँच lines इसी क्रम में हैं: **role, task, context, format, limits**।\n\nजो prompts काम करें, उन्हें notes में save करें। ऐसी छोटी library साल भर समय बचाती है।",
       "listen": [
         {
-          "say": "क्रम है: role, task, context, format, limits।"
+          "say": "क्रम है: role, task, context, format, limits।",
+          "audio": "b5-01.mp3"
         },
         {
-          "say": "जो prompts काम करें, उन्हें save करके फिर इस्तेमाल करें।"
+          "say": "जो prompts काम करें, उन्हें save करके फिर इस्तेमाल करें।",
+          "audio": "b5-02.mp3"
         }
       ],
       "check": {

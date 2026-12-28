@@ -25,10 +25,12 @@
       "md": "कई दवाएँ किसी **protein** पर ऐसे बैठती हैं, जैसे ताले में चाबी। चाबी design करने के लिए ताले का shape पता होना अच्छा है।\n\nLab में एक protein का shape ढूँढने में **महीने या साल** लग सकते हैं। 2021 में **AlphaFold** नाम के machine learning system ने दिखाया कि वह amino acid sequence से कई proteins का shape predict कर सकता है, और ज़्यादातर test cases में lab results के करीब।\n\nइस काम के लिए **2024 के Chemistry Nobel Prize** का आधा हिस्सा Demis Hassabis और John Jumper को मिला।\n\nPredicted shape एक **शुरुआत** है। वह दवा नहीं है।",
       "listen": [
         {
-          "say": "AlphaFold amino acid sequence से protein का shape predict करता है।"
+          "say": "AlphaFold amino acid sequence से protein का shape predict करता है।",
+          "audio": "b1-01.mp3"
         },
         {
-          "say": "Predicted shape दवा design करने में मदद करता है। वह शुरुआत है, दवा नहीं।"
+          "say": "Predicted shape दवा design करने में मदद करता है। वह शुरुआत है, दवा नहीं।",
+          "audio": "b1-02.mp3"
         }
       ],
       "check": {
@@ -50,10 +52,12 @@
       "md": "**Rentosertib** एक molecule है, जिसे generative AI से **idiopathic pulmonary fibrosis** नाम की गंभीर lung बीमारी के लिए design किया गया। 2025 में इसका phase 2a trial publish हुआ।\n\n- 71 patients, 12 हफ्ते\n- unwanted effects सभी groups में लगभग बराबर दिखे\n- सबसे ज़्यादा dose वाले group में एक lung test में थोड़ा सुधार दिखा\n- authors ने कहा कि **बड़े और लंबे trials चाहिए**\n\nयानी AI ने **शुरुआत** में मदद की। उसके बाद molecule को वही रास्ता तय करना है, जो हर दवा का है: lab tests, फिर लोगों में trials, फिर regulator का फैसला। AI ढूँढना तेज़ कर सकता है, सबूत को skip नहीं कर सकता।",
       "listen": [
         {
-          "say": "AI से design हुई एक दवा phase two trials तक पहुँची है। उसके authors अब भी बड़े और लंबे trials माँगते हैं।"
+          "say": "AI से design हुई एक दवा phase two trials तक पहुँची है। उसके authors अब भी बड़े और लंबे trials माँगते हैं।",
+          "audio": "b2-01.mp3"
         },
         {
-          "say": "AI ढूँढना तेज़ कर सकता है, पर सबूत को skip नहीं कर सकता।"
+          "say": "AI ढूँढना तेज़ कर सकता है, पर सबूत को skip नहीं कर सकता।",
+          "audio": "b2-02.mp3"
         }
       ],
       "check": {
@@ -90,10 +94,12 @@
       "md": "America का regulator **FDA** कहता है कि AI इस्तेमाल करने वाले drug applications काफी बढ़े हैं। वह चार stages बताता है:\n\n| Stage | इसमें क्या आता है | AI के काम का example |\n|---|---|---|\n| **Nonclinical** | Lab और animal का काम | हज़ारों molecules छाँटना |\n| **Clinical** | लोगों में trials | Trial data में gap ढूँढना |\n| **Manufacturing** | दवा बनाना | टूटी tablet पहचानना |\n| **Postmarketing** | बिकने के बाद | मिलती-जुलती side-effect reports को group करना |\n\nआखिरी column के examples हमारे हैं, ताकि आप हर stage को समझ सकें।\n\nबिकने के बाद दवा की safety पर नज़र रखना, यानी **pharmacovigilance**, आखिरी stage में आता है।",
       "listen": [
         {
-          "say": "AI lab के काम में, trials में, manufacturing में और दवा बिकने के बाद भी इस्तेमाल होता है।"
+          "say": "AI lab के काम में, trials में, manufacturing में और दवा बिकने के बाद भी इस्तेमाल होता है।",
+          "audio": "b3-01.mp3"
         },
         {
-          "say": "बिकने के बाद दवा की safety पर नज़र रखने को pharmacovigilance कहते हैं।"
+          "say": "बिकने के बाद दवा की safety पर नज़र रखने को pharmacovigilance कहते हैं।",
+          "audio": "b3-02.mp3"
         }
       ],
       "check": {
@@ -119,10 +125,12 @@
       "md": "AI की news अक्सर facts से ज़्यादा शोर करती है। तीन सवाल पूछें:\n\n1. **कौन सी stage?** Computer prediction, lab result, या लोगों में trial?\n2. **कितने लोग, कितने समय?** 12 हफ्ते, 71 patients एक शुरुआती कदम है।\n3. **कौन कह रहा है?** Published paper और regulator, या सिर्फ advertisement?\n\nये शब्द दिखें तो रुकिए: \"cures\", \"100% accurate\", \"doctors की जगह लेगा\", और \"approved\", जब regulator का नाम न हो।\n\nयह skill interview, seminar और pharmacy counter, तीनों में काम आती है।",
       "listen": [
         {
-          "say": "पूछें: कौन सी stage, कितने लोग, और कौन कह रहा है।"
+          "say": "पूछें: कौन सी stage, कितने लोग, और कौन कह रहा है।",
+          "audio": "b4-01.mp3"
         },
         {
-          "say": "Cures या one hundred percent accurate जैसे शब्द दिखें, तो रुकिए।"
+          "say": "Cures या one hundred percent accurate जैसे शब्द दिखें, तो रुकिए।",
+          "audio": "b4-02.mp3"
         }
       ],
       "check": {
