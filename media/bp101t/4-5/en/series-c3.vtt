@@ -1,0 +1,262 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:03.380
+<v Narrator>Raj checks the shelf at Campus Pharmacy.
+
+2
+00:00:03.430 --> 00:00:05.501
+<v Narrator>Some products are running out.
+
+3
+00:00:05.551 --> 00:00:07.513
+<v Narrator>And some will expire soon.
+
+4
+00:00:07.563 --> 00:00:11.188
+<v Narrator>He wants to find both,
+before a customer does.
+
+5
+00:00:12.538 --> 00:00:14.127
+<v Narrator>Here is his table.
+
+6
+00:00:14.177 --> 00:00:16.794
+<v Narrator>For every product, it shows the stock.
+
+7
+00:00:16.844 --> 00:00:20.920
+<v Narrator>And it shows how many months
+are left until it expires.
+
+8
+00:00:22.471 --> 00:00:23.918
+<v Narrator>The first question.
+
+9
+00:00:23.968 --> 00:00:25.740
+<v Narrator>Is the stock less than ten?
+
+10
+00:00:25.790 --> 00:00:29.788
+<v Narrator>Pandas answers for every
+row, True or False.
+
+11
+00:00:29.838 --> 00:00:32.427
+<v Narrator>You know this from the vaccine fridge.
+
+12
+00:00:32.477 --> 00:00:33.763
+<v Narrator>It is a mask.
+
+13
+00:00:35.312 --> 00:00:36.746
+<v Narrator>The next question.
+
+14
+00:00:36.797 --> 00:00:39.433
+<v Narrator>Will it expire in less than three months?
+
+15
+00:00:39.483 --> 00:00:42.194
+<v Narrator>Again, an answer for every row.
+
+16
+00:00:42.244 --> 00:00:44.521
+<v Narrator>Now we have a pair of masks.
+
+17
+00:00:44.571 --> 00:00:47.013
+<v Narrator>We call them low, and soon.
+
+18
+00:00:48.663 --> 00:00:53.447
+<v Narrator>Raj must look at a product if it
+is low, or if it expires soon.
+
+19
+00:00:53.497 --> 00:00:56.833
+<v Narrator>In pandas, or is a thin standing line.
+
+20
+00:00:56.883 --> 00:00:58.363
+<v Narrator>It is called the bar.
+
+21
+00:01:00.013 --> 00:01:01.960
+<v Narrator>Python goes row by row.
+
+22
+00:01:02.011 --> 00:01:05.476
+<v Narrator>If any answer is True, the row stays.
+
+23
+00:01:05.526 --> 00:01:07.996
+<v Narrator>If both are False, the row goes.
+
+24
+00:01:08.046 --> 00:01:09.828
+<v Narrator>How many rows will stay?
+
+25
+00:01:09.878 --> 00:01:11.165
+<v Narrator>Make a guess.
+
+26
+00:01:13.515 --> 00:01:14.936
+<v Narrator>Three of the rows stay.
+
+27
+00:01:14.987 --> 00:01:16.433
+<v Narrator>ORS is low.
+
+28
+00:01:16.483 --> 00:01:18.491
+<v Narrator>The syrup will expire soon.
+
+29
+00:01:18.542 --> 00:01:20.127
+<v Narrator>And the cream is both.
+
+30
+00:01:20.177 --> 00:01:22.949
+<v Narrator>Soap and cotton are
+fine, so they are gone.
+
+31
+00:01:24.600 --> 00:01:26.218
+<v Narrator>Now a different question.
+
+32
+00:01:26.268 --> 00:01:29.706
+<v Narrator>Which product is low,
+and also expires soon?
+
+33
+00:01:29.756 --> 00:01:32.472
+<v Narrator>For and, we use this sign.
+
+34
+00:01:32.522 --> 00:01:34.445
+<v Narrator>It is called the ampersand.
+
+35
+00:01:35.995 --> 00:01:39.019
+<v Narrator>This time, both answers must be True.
+
+36
+00:01:39.069 --> 00:01:41.074
+<v Narrator>Go through the rows yourself.
+
+37
+00:01:41.124 --> 00:01:42.617
+<v Narrator>Which rows will stay?
+
+38
+00:01:42.667 --> 00:01:43.775
+<v Narrator>Make a guess.
+
+39
+00:01:46.125 --> 00:01:47.468
+<v Narrator>Only the cream.
+
+40
+00:01:47.518 --> 00:01:50.543
+<v Narrator>It is low, and it expires soon.
+
+41
+00:01:50.593 --> 00:01:55.469
+<v Narrator>Every other row has a False somewhere,
+and that is enough to send it away.
+
+42
+00:01:57.019 --> 00:02:00.015
+<v Narrator>But why not simply write the word or?
+
+43
+00:02:00.065 --> 00:02:03.558
+<v Narrator>Try it, and Python stops
+with an error message.
+
+44
+00:02:03.608 --> 00:02:07.000
+<v Narrator>The word or needs a single True or False.
+
+45
+00:02:07.050 --> 00:02:09.824
+<v Narrator>Here, it gets a whole column of them.
+
+46
+00:02:09.874 --> 00:02:11.493
+<v Narrator>So use the signs.
+
+47
+00:02:13.143 --> 00:02:16.251
+<v Narrator>You can also write both
+questions in a single line.
+
+48
+00:02:16.301 --> 00:02:19.823
+<v Narrator>Then put each question in
+its own round brackets.
+
+49
+00:02:19.873 --> 00:02:23.460
+<v Narrator>Without them, Python joins
+the wrong things first.
+
+50
+00:02:25.110 --> 00:02:26.796
+<v Narrator>Here is a way to remember.
+
+51
+00:02:26.846 --> 00:02:30.819
+<v Narrator>Or opens the door wide,
+so more rows come in.
+
+52
+00:02:30.869 --> 00:02:34.482
+<v Narrator>And makes the door narrow,
+so fewer rows come in.
+
+53
+00:02:36.132 --> 00:02:38.468
+<v Narrator>For the exam, remember this.
+
+54
+00:02:38.518 --> 00:02:41.989
+<v Narrator>The bar means or, any answer is True.
+
+55
+00:02:42.039 --> 00:02:45.493
+<v Narrator>The ampersand means
+and, both must be True.
+
+56
+00:02:45.543 --> 00:02:48.668
+<v Narrator>And every condition gets round brackets.
+
+57
+00:02:50.418 --> 00:02:51.412
+<v Narrator>Your turn.
+
+58
+00:02:51.462 --> 00:02:55.453
+<v Narrator>You will see a pair of
+masks, joined by a sign.
+
+59
+00:02:55.503 --> 00:02:57.580
+<v Narrator>First, which sign is it?
+
+60
+00:02:57.630 --> 00:03:01.711
+<v Narrator>Then go row by row, and
+write True or False.
+
+61
+00:03:01.761 --> 00:03:03.174
+<v Narrator>How many are True?
+

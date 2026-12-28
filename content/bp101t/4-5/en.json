@@ -815,6 +815,13 @@
       "id": "c3",
       "title": "Two conditions: & and |",
       "md": "Assay has two limits, so failing it means below 95 **or** above 105. Python's `and` and `or` cannot combine whole columns; pandas uses `|` for or and `&` for and.\n\n```python\nimport pandas as pd\n\n# Cleaned QC results for ten batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,79,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,106.2,91,6.0\nB109,Paracetamol,100.9,87,6.4\nB110,Amoxicillin,96.4,84,5.9\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\n# Assay too low OR too high\nprint(qc[(qc[\"assay\"] < 95) | (qc[\"assay\"] > 105)])\n\n# Metformin AND dissolution at least 80\nprint(qc[(qc[\"drug\"] == \"Metformin\") & (qc[\"dissolution\"] >= 80)])\n```\n```\n  batch         drug  assay  dissolution  hardness\n1  B102  Paracetamol   94.1           88       5.8\n7  B108  Amoxicillin  106.2           91       6.0\n  batch       drug  assay  dissolution  hardness\n3  B104  Metformin  100.3           85       7.0\n6  B107  Metformin   97.9           83       7.2\n```\n\n`|` keeps a row if **either** condition is True: B102 is too low, B108 too high. `&` keeps a row only if **both** are True: the Metformin batches that also passed dissolution — B103 is Metformin, but its 76% fails.\n\nEvery condition needs its own **round brackets**. `&` and `|` are worked out before `<` and `==`, so without brackets Python tries `95 | qc[\"assay\"]` first and fails with a confusing TypeError.\n\n> **& and |, in brackets.** Write `(qc[\"assay\"] < 95) | (qc[\"assay\"] > 105)`: `|` and `&`, never `or` and `and`, and each condition in its own brackets. These two rules cover nearly every error you will meet in filtering.",
+      "film": {
+        "mp4": "media/bp101t/4-5/en/series-c3.mp4",
+        "poster": "media/bp101t/4-5/en/series-c3.jpg",
+        "captions": "media/bp101t/4-5/en/series-c3.vtt",
+        "seconds": 186,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "What does this print?",

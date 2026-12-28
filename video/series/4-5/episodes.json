@@ -1,0 +1,166 @@
+[
+ {
+  "bite": "c3",
+  "episode": 1,
+  "title": "Two conditions: or, and",
+  "idea": "Each condition gives a column of True and False. The bar | keeps a row if at least one answer is True; the sign & keeps it only if both are True. The words or and and do not work on whole columns, and each condition needs its own round brackets.",
+  "check": "MCQ: \"What does this print?\"",
+  "covers": "explanation: two masks, | and &, row by row; why or fails (ValueError); round brackets around each condition (c3); links to the mask film of 3.4; exam note.",
+  "setting": "Raj checks the shelf at Campus Pharmacy: what is running out, what expires soon? Narrator only.",
+  "words": 406,
+  "seconds": 219,
+  "beats": [
+   {
+    "id": "c3-01",
+    "speaker": "host",
+    "say": "Raj checks the shelf at Campus Pharmacy. Some products are running out. And some will expire soon. He wants to find both, before a customer does.",
+    "screen": "Indigo sky, small planet. A shelf with five products; one nearly empty, one with a clock.",
+    "part": "The shelf",
+    "start": 0.0,
+    "seconds": 14.0
+   },
+   {
+    "id": "c3-02",
+    "speaker": "host",
+    "say": "Here is his table. For every product, it shows the stock. And it shows how many months are left until it expires.",
+    "screen": "The table: name, stock, months.",
+    "part": "The shelf",
+    "start": 14.0,
+    "seconds": 12.0
+   },
+   {
+    "id": "c3-03",
+    "speaker": "host",
+    "say": "The first question. Is the stock less than ten? Pandas answers for every row, True or False. You know this from the vaccine fridge. It is a mask.",
+    "screen": "low = df[\"stock\"] < 10; a column of True/False chips.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"shelf.csv\")\nlow = df[\"stock\"] < 10\nsoon = df[\"months\"] < 3\n",
+    "highlight": 4,
+    "part": "Two questions",
+    "start": 26.0,
+    "seconds": 15.0
+   },
+   {
+    "id": "c3-04",
+    "speaker": "host",
+    "say": "The next question. Will it expire in less than three months? Again, an answer for every row. Now we have a pair of masks. We call them low, and soon.",
+    "screen": "soon = df[\"months\"] < 3; another column of chips.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"shelf.csv\")\nlow = df[\"stock\"] < 10\nsoon = df[\"months\"] < 3\n",
+    "highlight": 5,
+    "part": "Two questions",
+    "start": 41.0,
+    "seconds": 16.0
+   },
+   {
+    "id": "c3-05",
+    "speaker": "host",
+    "say": "Raj must look at a product if it is low, or if it expires soon. In pandas, or is a thin standing line. It is called the bar.",
+    "screen": "A big | between low and soon: or.",
+    "part": "Or",
+    "start": 57.0,
+    "seconds": 15.0
+   },
+   {
+    "id": "c3-06",
+    "speaker": "host",
+    "say": "Python goes row by row. If any answer is True, the row stays. If both are False, the row goes. How many rows will stay? Make a guess.",
+    "screen": "Chips join row by row into a result column with question marks. A held pause.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"shelf.csv\")\nlow = df[\"stock\"] < 10\nsoon = df[\"months\"] < 3\nprint(df[low | soon])",
+    "highlight": 6,
+    "part": "Or",
+    "start": 72.0,
+    "seconds": 15.0
+   },
+   {
+    "id": "c3-07",
+    "speaker": "host",
+    "say": "Three of the rows stay. ORS is low. The syrup will expire soon. And the cream is both. Soap and cotton are fine, so they are gone.",
+    "screen": "The result column fills; three rows glow; the output appears.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"shelf.csv\")\nlow = df[\"stock\"] < 10\nsoon = df[\"months\"] < 3\nprint(df[low | soon])",
+    "highlight": 6,
+    "output": "    name  stock  months\n0    ORS      4      20\n2  Syrup     40       2\n3  Cream      6       1",
+    "part": "Or",
+    "start": 87.0,
+    "seconds": 14.5
+   },
+   {
+    "id": "c3-08",
+    "speaker": "host",
+    "say": "Now a different question. Which product is low, and also expires soon? For and, we use this sign. It is called the ampersand.",
+    "screen": "The | turns into &: and.",
+    "part": "And",
+    "start": 101.5,
+    "seconds": 12.5
+   },
+   {
+    "id": "c3-09",
+    "speaker": "host",
+    "say": "This time, both answers must be True. Go through the rows yourself. Which rows will stay? Make a guess.",
+    "screen": "Result column with question marks. A held pause.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"shelf.csv\")\nlow = df[\"stock\"] < 10\nsoon = df[\"months\"] < 3\nprint(df[low & soon])",
+    "highlight": 6,
+    "part": "And",
+    "start": 114.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c3-10",
+    "speaker": "host",
+    "say": "Only the cream. It is low, and it expires soon. Every other row has a False somewhere, and that is enough to send it away.",
+    "screen": "Only Cream stays.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"shelf.csv\")\nlow = df[\"stock\"] < 10\nsoon = df[\"months\"] < 3\nprint(df[low & soon])",
+    "highlight": 6,
+    "output": "    name  stock  months\n3  Cream      6       1",
+    "part": "And",
+    "start": 124.5,
+    "seconds": 13.5
+   },
+   {
+    "id": "c3-11",
+    "speaker": "host",
+    "say": "But why not simply write the word or? Try it, and Python stops with an error message. The word or needs a single True or False. Here, it gets a whole column of them. So use the signs.",
+    "screen": "low or soon → ValueError: The truth value of a Series is ambiguous.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"shelf.csv\")\nlow = df[\"stock\"] < 10\nsoon = df[\"months\"] < 3\nprint(df[low or soon])",
+    "highlight": 6,
+    "part": "Why not the word?",
+    "start": 138.0,
+    "seconds": 20.0
+   },
+   {
+    "id": "c3-12",
+    "speaker": "host",
+    "say": "You can also write both questions in a single line. Then put each question in its own round brackets. Without them, Python joins the wrong things first.",
+    "screen": "(df[\"stock\"] < 10) | (df[\"months\"] < 3); the round brackets glow.",
+    "part": "Round brackets",
+    "start": 158.0,
+    "seconds": 14.5
+   },
+   {
+    "id": "c3-13",
+    "speaker": "host",
+    "say": "Here is a way to remember. Or opens the door wide, so more rows come in. And makes the door narrow, so fewer rows come in.",
+    "screen": "Two doors: or, wide; and, narrow.",
+    "part": "Remember",
+    "start": 172.5,
+    "seconds": 14.0
+   },
+   {
+    "id": "c3-14",
+    "speaker": "host",
+    "say": "For the exam, remember this. The bar means or, any answer is True. The ampersand means and, both must be True. And every condition gets round brackets.",
+    "screen": "EXAM NOTE sticky: |, &, ( ).",
+    "part": "Exam note",
+    "start": 186.5,
+    "seconds": 14.5
+   },
+   {
+    "id": "c3-15",
+    "speaker": "host",
+    "say": "Your turn. You will see a pair of masks, joined by a sign. First, which sign is it? Then go row by row, and write True or False. How many are True?",
+    "screen": "Two columns of question marks and a sign. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 201.0,
+    "seconds": 18.4
+   }
+  ]
+ }
+]
