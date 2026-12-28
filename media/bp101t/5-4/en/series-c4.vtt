@@ -1,0 +1,272 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:03.465
+<v Narrator>Here are two tablets
+with the same medicine.
+
+2
+00:00:03.515 --> 00:00:06.998
+<v Narrator>After swallowing, we measure
+how much is in the blood.
+
+3
+00:00:07.048 --> 00:00:09.499
+<v Narrator>Both tablets reach the same peak.
+
+4
+00:00:09.549 --> 00:00:11.871
+<v Narrator>So, are they equally good?
+
+5
+00:00:13.321 --> 00:00:14.364
+<v Narrator>Look again.
+
+6
+00:00:14.414 --> 00:00:16.682
+<v Narrator>The first curve comes down slowly.
+
+7
+00:00:16.732 --> 00:00:19.389
+<v Narrator>The second curve falls fast.
+
+8
+00:00:19.439 --> 00:00:23.044
+<v Narrator>So the body gets much more
+from the first tablet.
+
+9
+00:00:23.094 --> 00:00:25.790
+<v Narrator>The peak alone does not tell you that.
+
+10
+00:00:27.441 --> 00:00:29.861
+<v Narrator>The area under the curve does.
+
+11
+00:00:29.911 --> 00:00:33.376
+<v Narrator>It counts how strong, and also how long.
+
+12
+00:00:33.426 --> 00:00:37.780
+<v Narrator>In pharmacy it is called A
+U C, area under the curve.
+
+13
+00:00:39.530 --> 00:00:42.611
+<v Narrator>But how do you measure
+such a crooked area?
+
+14
+00:00:42.661 --> 00:00:44.509
+<v Narrator>You cut it into strips.
+
+15
+00:00:44.559 --> 00:00:48.160
+<v Narrator>From every blood sample,
+cut straight down.
+
+16
+00:00:48.210 --> 00:00:50.956
+<v Narrator>Between the samples, you get a strip.
+
+17
+00:00:52.606 --> 00:00:53.854
+<v Narrator>Take the middle strip.
+
+18
+00:00:53.904 --> 00:00:55.945
+<v Narrator>Its left side is six high.
+
+19
+00:00:55.996 --> 00:00:58.156
+<v Narrator>Its right side is eight high.
+
+20
+00:00:58.206 --> 00:01:00.016
+<v Narrator>The top is slanted.
+
+21
+00:01:00.066 --> 00:01:01.851
+<v Narrator>So which height do we take?
+
+22
+00:01:03.402 --> 00:01:05.608
+<v Narrator>We take the middle of both sides.
+
+23
+00:01:05.658 --> 00:01:08.251
+<v Narrator>Add the sides, and divide by two.
+
+24
+00:01:08.301 --> 00:01:09.663
+<v Narrator>That gives seven.
+
+25
+00:01:09.714 --> 00:01:12.829
+<v Narrator>The piece on top fits
+exactly into the gap.
+
+26
+00:01:14.578 --> 00:01:16.069
+<v Narrator>Then times the width.
+
+27
+00:01:16.119 --> 00:01:19.842
+<v Narrator>The width is a single
+hour, so the area is seven.
+
+28
+00:01:19.892 --> 00:01:21.665
+<v Narrator>The last strip is wider.
+
+29
+00:01:21.715 --> 00:01:25.851
+<v Narrator>It begins at hour two, and
+it is three hours wide.
+
+30
+00:01:25.901 --> 00:01:27.363
+<v Narrator>Make a guess.
+
+31
+00:01:27.413 --> 00:01:29.013
+<v Narrator>How big is its area?
+
+32
+00:01:31.363 --> 00:01:33.197
+<v Narrator>The sides are eight and four.
+
+33
+00:01:33.248 --> 00:01:35.510
+<v Narrator>Their middle is six.
+
+34
+00:01:35.560 --> 00:01:38.606
+<v Narrator>Times three hours, that is eighteen.
+
+35
+00:01:38.656 --> 00:01:41.056
+<v Narrator>Every strip needs its own width.
+
+36
+00:01:42.806 --> 00:01:44.501
+<v Narrator>Now in Python.
+
+37
+00:01:44.551 --> 00:01:47.923
+<v Narrator>The times and the
+concentrations are two lists.
+
+38
+00:01:47.973 --> 00:01:50.264
+<v Narrator>The loop goes from strip to strip.
+
+39
+00:01:51.814 --> 00:01:55.007
+<v Narrator>The width is the next
+time minus this time.
+
+40
+00:01:55.057 --> 00:01:57.752
+<v Narrator>Next, we add both sides together.
+
+41
+00:01:57.802 --> 00:02:00.910
+<v Narrator>Width times sides, divided by two.
+
+42
+00:02:00.960 --> 00:02:03.464
+<v Narrator>And that goes on top of the sum.
+
+43
+00:02:05.115 --> 00:02:07.102
+<v Narrator>The first strip gives three.
+
+44
+00:02:07.152 --> 00:02:10.160
+<v Narrator>Then we add the seven,
+and then the eighteen.
+
+45
+00:02:10.210 --> 00:02:12.565
+<v Narrator>The whole area is twenty-eight.
+
+46
+00:02:14.315 --> 00:02:17.421
+<v Narrator>NumPy can do all this in a single line.
+
+47
+00:02:17.472 --> 00:02:19.864
+<v Narrator>The command is called trapezoid.
+
+48
+00:02:19.914 --> 00:02:22.678
+<v Narrator>First the heights, then the times.
+
+49
+00:02:22.729 --> 00:02:26.668
+<v Narrator>In old programs you will find
+another name for it, trapz.
+
+50
+00:02:26.718 --> 00:02:30.190
+<v Narrator>The newest NumPy does not
+know that name any more.
+
+51
+00:02:31.839 --> 00:02:33.700
+<v Narrator>Why is this so important?
+
+52
+00:02:33.750 --> 00:02:38.708
+<v Narrator>A cheaper copy of a medicine must
+give the body as much as the original.
+
+53
+00:02:38.758 --> 00:02:43.361
+<v Narrator>So in the study, the area and
+the peak of both are compared.
+
+54
+00:02:45.011 --> 00:02:47.430
+<v Narrator>For the exam, remember this.
+
+55
+00:02:47.480 --> 00:02:50.404
+<v Narrator>A U C is the area under the curve.
+
+56
+00:02:50.454 --> 00:02:55.197
+<v Narrator>A strip is its width, times both
+sides added, divided by two.
+
+57
+00:02:55.247 --> 00:02:58.378
+<v Narrator>And in the end you add up all the strips.
+
+58
+00:03:00.128 --> 00:03:01.050
+<v Narrator>Your turn.
+
+59
+00:03:01.100 --> 00:03:04.324
+<v Narrator>You will see a little
+program with a single strip.
+
+60
+00:03:04.374 --> 00:03:05.540
+<v Narrator>Find the width.
+
+61
+00:03:05.591 --> 00:03:07.193
+<v Narrator>Find both sides.
+
+62
+00:03:07.243 --> 00:03:09.673
+<v Narrator>Then work out the area on paper.
+
+63
+00:03:09.723 --> 00:03:11.086
+<v Narrator>What does it print?
+

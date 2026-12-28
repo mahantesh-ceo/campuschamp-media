@@ -1,0 +1,160 @@
+[
+ {
+  "bite": "c4",
+  "episode": 1,
+  "title": "AUC: how much medicine did the body get?",
+  "idea": "The area under the concentration curve tells how much drug the body was exposed to over time. Cut the area into strips between the samples; each strip is width times the sum of both sides, divided by 2; add the strips up.",
+  "check": "MCQ: \"This is the area of one strip, from 2 h to 4 h. What does it print?\"",
+  "covers": "explanation: why the peak alone is not enough, AUC, the trapezoidal rule, strips of unequal width, the loop, np.trapezoid(), the unit, fill_between (c4); exam note.",
+  "setting": "Two tablets with the same peak, but a different time in the blood. Then one curve with four samples. Narrator only.",
+  "words": 433,
+  "seconds": 233,
+  "beats": [
+   {
+    "id": "c4-01",
+    "speaker": "host",
+    "say": "Here are two tablets with the same medicine. After swallowing, we measure how much is in the blood. Both tablets reach the same peak. So, are they equally good?",
+    "screen": "Two concentration curves with the same highest point; the second one falls much faster.",
+    "part": "Two tablets",
+    "start": 0.0,
+    "seconds": 15.5
+   },
+   {
+    "id": "c4-02",
+    "speaker": "host",
+    "say": "Look again. The first curve comes down slowly. The second curve falls fast. So the body gets much more from the first tablet. The peak alone does not tell you that.",
+    "screen": "The areas under both curves fill with colour: a large area and a small one.",
+    "part": "Two tablets",
+    "start": 15.5,
+    "seconds": 16.5
+   },
+   {
+    "id": "c4-03",
+    "speaker": "host",
+    "say": "The area under the curve does. It counts how strong, and also how long. In pharmacy it is called A U C, area under the curve.",
+    "screen": "The area glows. Up: how strong. Along: how long. NEW WORD: AUC.",
+    "part": "The area",
+    "start": 32.0,
+    "seconds": 14.0
+   },
+   {
+    "id": "c4-04",
+    "speaker": "host",
+    "say": "But how do you measure such a crooked area? You cut it into strips. From every blood sample, cut straight down. Between the samples, you get a strip.",
+    "screen": "Samples at 0, 1, 2 and 5 hours. Vertical cuts; three strips slide apart.",
+    "part": "Strips",
+    "start": 46.0,
+    "seconds": 15.0
+   },
+   {
+    "id": "c4-05",
+    "speaker": "host",
+    "say": "Take the middle strip. Its left side is six high. Its right side is eight high. The top is slanted. So which height do we take?",
+    "screen": "The strip from 1 h to 2 h large: 6 on the left, 8 on the right.",
+    "part": "Strips",
+    "start": 61.0,
+    "seconds": 14.0
+   },
+   {
+    "id": "c4-06",
+    "speaker": "host",
+    "say": "We take the middle of both sides. Add the sides, and divide by two. That gives seven. The piece on top fits exactly into the gap.",
+    "screen": "The corner above 7 is cut off and turns into the gap: a rectangle, 7 high.",
+    "part": "Strips",
+    "start": 75.0,
+    "seconds": 14.0
+   },
+   {
+    "id": "c4-07",
+    "speaker": "host",
+    "say": "Then times the width. The width is a single hour, so the area is seven. The last strip is wider. It begins at hour two, and it is three hours wide. Make a guess. How big is its area?",
+    "screen": "Strip 2 done: 7. The last strip glows, 3 hours wide, sides 8 and 4. A held pause.",
+    "part": "Strips",
+    "start": 89.0,
+    "seconds": 20.5
+   },
+   {
+    "id": "c4-08",
+    "speaker": "host",
+    "say": "The sides are eight and four. Their middle is six. Times three hours, that is eighteen. Every strip needs its own width.",
+    "screen": "(8 + 4) / 2 = 6; 6 x 3 = 18.",
+    "part": "Strips",
+    "start": 109.5,
+    "seconds": 12.0
+   },
+   {
+    "id": "c4-09",
+    "speaker": "host",
+    "say": "Now in Python. The times and the concentrations are two lists. The loop goes from strip to strip.",
+    "screen": "times, conc, auc = 0 and the for line type in.",
+    "code": "times = [0, 1, 2, 5]\nconc = [0, 6, 8, 4]\nauc = 0\nfor i in range(3):\n    w = times[i+1] - times[i]",
+    "highlight": 4,
+    "part": "In Python",
+    "start": 121.5,
+    "seconds": 10.0
+   },
+   {
+    "id": "c4-10",
+    "speaker": "host",
+    "say": "The width is the next time minus this time. Next, we add both sides together. Width times sides, divided by two. And that goes on top of the sum.",
+    "screen": "width, sides and auc lines glow in turn.",
+    "code": "times = [0, 1, 2, 5]\nconc = [0, 6, 8, 4]\nauc = 0\nfor i in range(3):\n    w = times[i+1] - times[i]\n    sides = conc[i] + conc[i+1]\n    area = w * sides / 2\n    auc = auc + area\n",
+    "highlight": 7,
+    "part": "In Python",
+    "start": 131.5,
+    "seconds": 15.5
+   },
+   {
+    "id": "c4-11",
+    "speaker": "host",
+    "say": "The first strip gives three. Then we add the seven, and then the eighteen. The whole area is twenty-eight.",
+    "screen": "The strips fill one after another: 3, 10, 28. Output: 28.0.",
+    "code": "times = [0, 1, 2, 5]\nconc = [0, 6, 8, 4]\nauc = 0\nfor i in range(3):\n    w = times[i+1] - times[i]\n    sides = conc[i] + conc[i+1]\n    area = w * sides / 2\n    auc = auc + area\nprint(auc)",
+    "highlight": 9,
+    "output": "28.0",
+    "part": "In Python",
+    "start": 147.0,
+    "seconds": 11.0
+   },
+   {
+    "id": "c4-12",
+    "speaker": "host",
+    "say": "NumPy can do all this in a single line. The command is called trapezoid. First the heights, then the times. In old programs you will find another name for it, trapz. The newest NumPy does not know that name any more.",
+    "screen": "np.trapezoid(conc, times) prints 28.0; np.trapz is crossed out.",
+    "code": "import numpy as np\n\ntimes = [0, 1, 2, 5]\nconc = [0, 6, 8, 4]\nprint(np.trapezoid(conc, times))",
+    "highlight": 5,
+    "output": "28.0",
+    "part": "In Python",
+    "start": 158.0,
+    "seconds": 21.5
+   },
+   {
+    "id": "c4-13",
+    "speaker": "host",
+    "say": "Why is this so important? A cheaper copy of a medicine must give the body as much as the original. So in the study, the area and the peak of both are compared.",
+    "screen": "Original and generic tablet; peak and area side by side.",
+    "part": "Why it matters",
+    "start": 179.5,
+    "seconds": 17.5
+   },
+   {
+    "id": "c4-14",
+    "speaker": "host",
+    "say": "For the exam, remember this. A U C is the area under the curve. A strip is its width, times both sides added, divided by two. And in the end you add up all the strips.",
+    "screen": "EXAM NOTE sticky: AUC, a strip, the sum.",
+    "part": "Exam note",
+    "start": 197.0,
+    "seconds": 19.0
+   },
+   {
+    "id": "c4-15",
+    "speaker": "host",
+    "say": "Your turn. You will see a little program with a single strip. Find the width. Find both sides. Then work out the area on paper. What does it print?",
+    "screen": "A strip with question marks at width and sides. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 216.0,
+    "seconds": 16.9
+   }
+  ]
+ }
+]

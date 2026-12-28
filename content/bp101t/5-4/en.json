@@ -851,6 +851,13 @@
       "id": "c4",
       "title": "AUC: the area under the curve",
       "md": "The **AUC** (area under the curve) measures the total amount of drug the body was exposed to over time. Its unit is concentration × time: µg·h/mL.\n\nThe usual way to work it out from samples is the **trapezoidal rule**. Join each pair of neighbouring samples with a straight line, and the strip under it is a trapezium: its area is *width × (left height + right height) / 2*. Add up all the strips.\n\n```python\nimport matplotlib.pyplot as plt\nimport numpy as np\n\n# Volunteer V-03: plasma concentration after one 500 mg tablet (illustrative data)\ntimes = [0, 0.5, 1, 1.5, 2, 3, 4, 6, 8, 12, 24]\nconc = [0.0, 4.9, 6.8, 7.2, 7.1, 6.7, 6.0, 4.2, 3.0, 1.5, 0.2]\n\nauc = 0\nfor i in range(len(times) - 1):\n    width = times[i + 1] - times[i]\n    auc = auc + width * (conc[i] + conc[i + 1]) / 2\n\nplt.plot(times, conc, marker=\"o\")\nplt.fill_between(times, conc, alpha=0.3)\nplt.xlabel(\"Time after dose (h)\")\nplt.ylabel(\"Plasma concentration (µg/mL)\")\nplt.show()\n\nprint(\"AUC (0-24 h):\", round(auc, 1), \"µg·h/mL\")\nprint(\"np.trapezoid:\", round(np.trapezoid(conc, times), 1))\n```\n```\nAUC (0-24 h): 61.1 µg·h/mL\nnp.trapezoid: 61.1\n```\n![The curve with the area under it shaded blue from 0 to 24 hours](media/bp101t/5-4/charts/s4.png)\n\n- `range(len(times) - 1)` gives 0 to 9: ten strips between eleven samples.\n- `width` is the time between two samples. It changes, 0.5 h at the start and 12 h at the end, so each strip uses its own width.\n- `plt.fill_between(times, conc, alpha=0.3)` shades the area between the curve and 0: the AUC you can see.\n- `np.trapezoid(conc, times)` from NumPy does the same sum in one line, and agrees: 61.1. (Older programs call it `np.trapz`. The newest NumPy no longer has that name.)\n\n> **Generics are approved on these numbers.** A generic is approved as equal to the original brand mainly through a **bioequivalence** study: volunteers take both products, and their AUC and Cmax are compared. Those numbers go to the regulator, so they must be exactly what was measured. Dropping an awkward sample, or changing a value to make the products match, is data fabrication: it can put an unsafe medicine on the market, and regulators reject studies and products when they find it.",
+      "film": {
+        "mp4": "media/bp101t/5-4/en/series-c4.mp4",
+        "poster": "media/bp101t/5-4/en/series-c4.jpg",
+        "captions": "media/bp101t/5-4/en/series-c4.vtt",
+        "seconds": 194,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "This is the area of one strip, from 2 h to 4 h. What does it print?",
