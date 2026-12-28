@@ -839,6 +839,13 @@
       "id": "c3",
       "title": "Correlation is not causation",
       "md": "A scatter plot (5.2) shows whether two things rise together. The **correlation coefficient**, **r**, puts a number on it: +1 is a perfect rising line, −1 a perfect falling one, and 0 means no straight-line relation.\n\n```python\nimport matplotlib.pyplot as plt\nimport numpy as np\n\n# 8 districts, one monsoon month (illustrative data)\nparacetamol = [120, 180, 260, 310, 150, 400, 220, 350]   # strips sold (hundreds)\ndengue = [14, 25, 30, 44, 15, 52, 31, 40]                # dengue cases reported\n\nplt.scatter(paracetamol, dengue)\nplt.title(\"Paracetamol sales and dengue cases\")\nplt.xlabel(\"Paracetamol strips sold (hundreds)\")\nplt.ylabel(\"Dengue cases\")\nplt.show()\n\nr = np.corrcoef(paracetamol, dengue)[0, 1]\nprint(\"r:\", round(r, 2))\n```\n```\nr: 0.97\n```\n![Eight districts as dots rising from bottom left to top right: more paracetamol sold where there are more dengue cases](media/bp101t/5-7/charts/s3.png)\n\n- `np.corrcoef(x, y)` returns a 2 × 2 table of correlations; `[0, 1]` picks the one between x and y.\n- An r of 0.97 is a very strong correlation.\n\nDoes paracetamol cause dengue? Of course not. The arrow runs the other way: dengue causes fever, and fever sends people to buy paracetamol. A strong r says only that two things move together. It can't tell you which causes which, or whether a third thing drives both.\n\n> **Look for the confounder.** Suppose patients taking a sleeping pill have more falls. The pill may cause them, but sleeping pills are also given more often to older patients, who fall more anyway. Age is a **confounder**: a third factor linked to both. This is why new treatments are tested in **randomised** trials, where chance, not a doctor's choice, decides who gets the drug.",
+      "film": {
+        "mp4": "media/bp101t/5-7/en/series-c3.mp4",
+        "poster": "media/bp101t/5-7/en/series-c3.jpg",
+        "captions": "media/bp101t/5-7/en/series-c3.vtt",
+        "seconds": 179,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "Each dot is a hospital ward. What does this chart show?",

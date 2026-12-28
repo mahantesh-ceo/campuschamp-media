@@ -1,0 +1,240 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:03.450
+<v Narrator>Raj looks at the sales of five weeks.
+
+2
+00:00:03.500 --> 00:00:08.893
+<v Narrator>In the weeks when he sold many umbrellas,
+he also sold many cough syrups.
+
+3
+00:00:08.943 --> 00:00:10.696
+<v Narrator>Is that a coincidence?
+
+4
+00:00:12.047 --> 00:00:13.299
+<v Narrator>Let us draw it.
+
+5
+00:00:13.349 --> 00:00:15.292
+<v Narrator>Every dot is a week.
+
+6
+00:00:15.342 --> 00:00:17.784
+<v Narrator>The umbrellas go along the bottom.
+
+7
+00:00:17.834 --> 00:00:20.296
+<v Narrator>The cough syrups go up the side.
+
+8
+00:00:21.847 --> 00:00:24.340
+<v Narrator>In Python, the command is scatter.
+
+9
+00:00:24.390 --> 00:00:28.181
+<v Narrator>It draws only the dots,
+with no line between them.
+
+10
+00:00:28.231 --> 00:00:29.257
+<v Narrator>And look.
+
+11
+00:00:29.307 --> 00:00:32.236
+<v Narrator>The dots climb, from left to right.
+
+12
+00:00:33.986 --> 00:00:37.692
+<v Narrator>When two things move together,
+we call it a correlation.
+
+13
+00:00:37.742 --> 00:00:41.555
+<v Narrator>How strongly they move together
+is told by a single number.
+
+14
+00:00:41.605 --> 00:00:43.595
+<v Narrator>Its name is r.
+
+15
+00:00:45.145 --> 00:00:49.189
+<v Narrator>If r is plus one, the
+dots lie on a rising line.
+
+16
+00:00:49.239 --> 00:00:52.546
+<v Narrator>If r is minus one, the line falls.
+
+17
+00:00:52.596 --> 00:00:56.291
+<v Narrator>And if r is near zero,
+there is no line to see.
+
+18
+00:00:58.041 --> 00:01:01.753
+<v Narrator>NumPy works it out for us, with corrcoef.
+
+19
+00:01:01.803 --> 00:01:04.166
+<v Narrator>It gives back a small table.
+
+20
+00:01:04.216 --> 00:01:07.902
+<v Narrator>The number we need stands
+in row zero, column one.
+
+21
+00:01:09.453 --> 00:01:12.246
+<v Narrator>The answer is almost plus one.
+
+22
+00:01:12.296 --> 00:01:14.632
+<v Narrator>That is a very strong correlation.
+
+23
+00:01:16.182 --> 00:01:19.422
+<v Narrator>So, does the umbrella make people cough?
+
+24
+00:01:19.472 --> 00:01:21.971
+<v Narrator>Should Raj stop selling umbrellas?
+
+25
+00:01:22.021 --> 00:01:23.217
+<v Narrator>Make a guess.
+
+26
+00:01:25.767 --> 00:01:27.665
+<v Narrator>The umbrella is not to blame.
+
+27
+00:01:27.715 --> 00:01:29.295
+<v Narrator>There is something else.
+
+28
+00:01:29.345 --> 00:01:30.468
+<v Narrator>The rain!
+
+29
+00:01:30.518 --> 00:01:33.401
+<v Narrator>When it rains, people buy umbrellas.
+
+30
+00:01:33.451 --> 00:01:37.001
+<v Narrator>And in the rainy season,
+many people catch a cold.
+
+31
+00:01:38.751 --> 00:01:42.201
+<v Narrator>A hidden thing that moves
+both is called a confounder.
+
+32
+00:01:42.251 --> 00:01:44.478
+<v Narrator>Python cannot warn you about it.
+
+33
+00:01:44.528 --> 00:01:47.799
+<v Narrator>Python knows only the
+numbers in your lists.
+
+34
+00:01:49.349 --> 00:01:53.401
+<v Narrator>So when you see a strong r, stop and ask.
+
+35
+00:01:53.451 --> 00:01:55.522
+<v Narrator>Does A cause B?
+
+36
+00:01:55.572 --> 00:01:57.304
+<v Narrator>Or does B cause A?
+
+37
+00:01:57.354 --> 00:02:00.187
+<v Narrator>Or is there something else, behind both?
+
+38
+00:02:02.137 --> 00:02:04.271
+<v Narrator>This happened in medicine, too.
+
+39
+00:02:04.321 --> 00:02:07.122
+<v Narrator>Coffee drinkers had more lung cancer.
+
+40
+00:02:07.172 --> 00:02:08.725
+<v Narrator>Was the coffee to blame?
+
+41
+00:02:08.775 --> 00:02:09.403
+<v Narrator>No.
+
+42
+00:02:09.454 --> 00:02:12.025
+<v Narrator>Many coffee drinkers also smoked.
+
+43
+00:02:12.075 --> 00:02:14.101
+<v Narrator>The smoke was the cause.
+
+44
+00:02:15.851 --> 00:02:19.122
+<v Narrator>That is why a new medicine
+is tested in a trial.
+
+45
+00:02:19.172 --> 00:02:22.761
+<v Narrator>Chance decides who gets
+it, like tossing a coin.
+
+46
+00:02:22.811 --> 00:02:26.458
+<v Narrator>So smokers and old people
+land in both groups.
+
+47
+00:02:26.508 --> 00:02:28.701
+<v Narrator>Then the comparison is fair.
+
+48
+00:02:30.451 --> 00:02:32.977
+<v Narrator>For the exam, remember this.
+
+49
+00:02:33.027 --> 00:02:36.835
+<v Narrator>A correlation says that
+two things move together.
+
+50
+00:02:36.886 --> 00:02:40.387
+<v Narrator>The number r says how strongly.
+
+51
+00:02:40.437 --> 00:02:43.981
+<v Narrator>And a strong r does not prove a cause.
+
+52
+00:02:45.731 --> 00:02:46.687
+<v Narrator>Your turn.
+
+53
+00:02:46.737 --> 00:02:49.025
+<v Narrator>You will see a chart from a hospital.
+
+54
+00:02:49.075 --> 00:02:51.569
+<v Narrator>Each dot is a hospital ward.
+
+55
+00:02:51.619 --> 00:02:54.753
+<v Narrator>Read both axes, and look at the dots.
+
+56
+00:02:54.803 --> 00:02:56.444
+<v Narrator>What does this chart show?
+
