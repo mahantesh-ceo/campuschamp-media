@@ -1,0 +1,157 @@
+[
+ {
+  "bite": "c1",
+  "episode": 1,
+  "title": "Your first line plot: from two lists to a picture",
+  "idea": "plt.plot(x, y) takes two lists of the same length. It makes a point from each pair and joins the points in the order of the lists. A line shows a change that is hard to see in a row of numbers.",
+  "check": "MCQ: \"Which points does this line join?\"",
+  "covers": "explanation: import matplotlib.pyplot as plt, plt.plot(x, y), x and y, pairs become points, plt.show(), the y axis does not start at zero (c1), a marker for the real measurements; exam note.",
+  "setting": "A child has a fever; the nurse measures the temperature every four hours. Narrator only.",
+  "words": 372,
+  "seconds": 201,
+  "beats": [
+   {
+    "id": "c1-01",
+    "speaker": "host",
+    "say": "A child has a fever. Every four hours, a nurse measures the temperature. After a day, she has some numbers on a sheet.",
+    "screen": "Indigo sky, small planet. A child in bed; five readings appear with their times.",
+    "part": "A fever",
+    "start": 0.0,
+    "seconds": 12.5
+   },
+   {
+    "id": "c1-02",
+    "speaker": "host",
+    "say": "Is the child getting better? You have to read number after number, and think. A picture would show it in a second.",
+    "screen": "A magnifying look over the numbers; then a dashed empty chart with a question mark.",
+    "part": "A fever",
+    "start": 12.5,
+    "seconds": 12.0
+   },
+   {
+    "id": "c1-03",
+    "speaker": "host",
+    "say": "Python has a library for pictures of data. Its name is matplotlib. We import the part that we need, and give it the short name p l t.",
+    "screen": "import matplotlib.pyplot as plt types in; NEW WORD: matplotlib.",
+    "code": "import matplotlib.pyplot as plt",
+    "highlight": 1,
+    "part": "The tool",
+    "start": 24.5,
+    "seconds": 15.0
+   },
+   {
+    "id": "c1-04",
+    "speaker": "host",
+    "say": "Now we write a pair of lists. The hours. And the temperature at each hour. Both lists must have the same length.",
+    "screen": "hours and temp type in; the values stand in pairs.",
+    "code": "import matplotlib.pyplot as plt\n\nhours = [0, 4, 8, 12, 16]\ntemp = [103, 102, 100, 101, 99]\n",
+    "highlight": 3,
+    "part": "Two lists",
+    "start": 39.5,
+    "seconds": 12.0
+   },
+   {
+    "id": "c1-05",
+    "speaker": "host",
+    "say": "The command is called plot. The first list goes along the bottom. We call it x. The next list goes up the side. We call it y.",
+    "screen": "plt.plot(hours, temp); the x axis and the y axis appear.",
+    "code": "import matplotlib.pyplot as plt\n\nhours = [0, 4, 8, 12, 16]\ntemp = [103, 102, 100, 101, 99]\nplt.plot(hours, temp)",
+    "highlight": 5,
+    "part": "plot",
+    "start": 51.5,
+    "seconds": 14.5
+   },
+   {
+    "id": "c1-06",
+    "speaker": "host",
+    "say": "Python takes the first value from each list. That makes a pair, and the pair is a point. Then the next pair, and the next.",
+    "screen": "Pair by pair, guide lines meet in a point.",
+    "code": "import matplotlib.pyplot as plt\n\nhours = [0, 4, 8, 12, 16]\ntemp = [103, 102, 100, 101, 99]\nplt.plot(hours, temp)",
+    "highlight": 5,
+    "part": "plot",
+    "start": 66.0,
+    "seconds": 13.5
+   },
+   {
+    "id": "c1-07",
+    "speaker": "host",
+    "say": "Then it joins the points with straight lines, in the order of the lists. And with show, the picture is finished, and comes to the screen.",
+    "screen": "The line is drawn from point to point; plt.show() types in.",
+    "code": "import matplotlib.pyplot as plt\n\nhours = [0, 4, 8, 12, 16]\ntemp = [103, 102, 100, 101, 99]\nplt.plot(hours, temp)\nplt.show()",
+    "highlight": 6,
+    "part": "plot",
+    "start": 79.5,
+    "seconds": 14.0
+   },
+   {
+    "id": "c1-08",
+    "speaker": "host",
+    "say": "Now look at the line. At some point, the fever came back a little. At which hour? Make a guess.",
+    "screen": "The finished chart. A held pause.",
+    "code": "import matplotlib.pyplot as plt\n\nhours = [0, 4, 8, 12, 16]\ntemp = [103, 102, 100, 101, 99]\nplt.plot(hours, temp)\nplt.show()",
+    "highlight": 6,
+    "part": "Read it",
+    "start": 93.5,
+    "seconds": 11.0
+   },
+   {
+    "id": "c1-09",
+    "speaker": "host",
+    "say": "The answer is, hour twelve. The line goes down, then up, then down again. Your eye finds it at once. In the row of numbers, you could easily miss it.",
+    "screen": "The point at hour 12 glows; the 101 in the list glows.",
+    "part": "Read it",
+    "start": 104.5,
+    "seconds": 16.0
+   },
+   {
+    "id": "c1-10",
+    "speaker": "host",
+    "say": "A small extra makes this chart more honest. With marker, every real measurement gets a circle. Between the circles, nobody measured. There, the line is only a help for the eye.",
+    "screen": "marker=\"o\"; circles on the five points; the pieces between turn pale.",
+    "code": "import matplotlib.pyplot as plt\n\nhours = [0, 4, 8, 12, 16]\ntemp = [103, 102, 100, 101, 99]\nplt.plot(hours, temp,\n         marker=\"o\")\nplt.show()",
+    "highlight": 6,
+    "part": "The real points",
+    "start": 120.5,
+    "seconds": 16.5
+   },
+   {
+    "id": "c1-11",
+    "speaker": "host",
+    "say": "And always read the numbers on the axis. This axis does not start at zero. Matplotlib zooms in on the data, so a small change can look big.",
+    "screen": "The y axis glows: 99 to 103; beside it, the same data from zero is almost flat.",
+    "part": "Read the axis",
+    "start": 137.0,
+    "seconds": 15.0
+   },
+   {
+    "id": "c1-12",
+    "speaker": "host",
+    "say": "What if you swap the lists? You get no error message. But the hours now go up the side, and the picture makes no sense. So, x first, then y.",
+    "screen": "plt.plot(temp, hours): a strange zigzag.",
+    "code": "import matplotlib.pyplot as plt\n\nhours = [0, 4, 8, 12, 16]\ntemp = [103, 102, 100, 101, 99]\nplt.plot(temp, hours)\nplt.show()",
+    "highlight": 5,
+    "part": "The order",
+    "start": 152.0,
+    "seconds": 16.0
+   },
+   {
+    "id": "c1-13",
+    "speaker": "host",
+    "say": "For the exam, remember this. Import the library as p l t. Plot takes x first, and then y. And show brings the picture to the screen.",
+    "screen": "EXAM NOTE sticky: import, plt.plot(x, y), plt.show().",
+    "part": "Exam note",
+    "start": 168.0,
+    "seconds": 14.5
+   },
+   {
+    "id": "c1-14",
+    "speaker": "host",
+    "say": "Your turn. You will see a small program with a pair of lists. Take the first value from each. That is the first point. Then go on. Which points does the line join?",
+    "screen": "Two lists with question marks; dashed lines join them in pairs. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 182.5,
+    "seconds": 18.9
+   }
+  ]
+ }
+]

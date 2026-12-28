@@ -1,0 +1,227 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:02.458
+<v Narrator>A child has a fever.
+
+2
+00:00:02.508 --> 00:00:05.664
+<v Narrator>Every four hours, a nurse
+measures the temperature.
+
+3
+00:00:05.714 --> 00:00:08.818
+<v Narrator>After a day, she has
+some numbers on a sheet.
+
+4
+00:00:10.168 --> 00:00:11.747
+<v Narrator>Is the child getting better?
+
+5
+00:00:11.797 --> 00:00:15.336
+<v Narrator>You have to read number
+after number, and think.
+
+6
+00:00:15.386 --> 00:00:17.981
+<v Narrator>A picture would show it in a second.
+
+7
+00:00:19.531 --> 00:00:22.720
+<v Narrator>Python has a library for pictures of data.
+
+8
+00:00:22.770 --> 00:00:24.889
+<v Narrator>Its name is matplotlib.
+
+9
+00:00:24.939 --> 00:00:30.049
+<v Narrator>We import the part that we need,
+and give it the short name p l t.
+
+10
+00:00:31.699 --> 00:00:34.045
+<v Narrator>Now we write a pair of lists.
+
+11
+00:00:34.095 --> 00:00:35.334
+<v Narrator>The hours.
+
+12
+00:00:35.384 --> 00:00:37.660
+<v Narrator>And the temperature at each hour.
+
+13
+00:00:37.710 --> 00:00:40.092
+<v Narrator>Both lists must have the same length.
+
+14
+00:00:41.642 --> 00:00:43.837
+<v Narrator>The command is called plot.
+
+15
+00:00:43.887 --> 00:00:46.243
+<v Narrator>The first list goes along the bottom.
+
+16
+00:00:46.293 --> 00:00:47.841
+<v Narrator>We call it x.
+
+17
+00:00:47.892 --> 00:00:50.213
+<v Narrator>The next list goes up the side.
+
+18
+00:00:50.263 --> 00:00:51.849
+<v Narrator>We call it y.
+
+19
+00:00:53.499 --> 00:00:56.756
+<v Narrator>Python takes the first
+value from each list.
+
+20
+00:00:56.806 --> 00:01:00.238
+<v Narrator>That makes a pair, and
+the pair is a point.
+
+21
+00:01:00.288 --> 00:01:03.070
+<v Narrator>Then the next pair, and the next.
+
+22
+00:01:04.620 --> 00:01:09.516
+<v Narrator>Then it joins the points with straight
+lines, in the order of the lists.
+
+23
+00:01:09.566 --> 00:01:14.426
+<v Narrator>And with show, the picture is
+finished, and comes to the screen.
+
+24
+00:01:16.076 --> 00:01:17.505
+<v Narrator>Now look at the line.
+
+25
+00:01:17.555 --> 00:01:20.344
+<v Narrator>At some point, the fever
+came back a little.
+
+26
+00:01:20.394 --> 00:01:21.463
+<v Narrator>At which hour?
+
+27
+00:01:21.513 --> 00:01:22.735
+<v Narrator>Make a guess.
+
+28
+00:01:25.085 --> 00:01:27.892
+<v Narrator>The answer is, hour twelve.
+
+29
+00:01:27.942 --> 00:01:31.682
+<v Narrator>The line goes down, then
+up, then down again.
+
+30
+00:01:31.732 --> 00:01:34.291
+<v Narrator>Your eye finds it at once.
+
+31
+00:01:34.341 --> 00:01:37.722
+<v Narrator>In the row of numbers,
+you could easily miss it.
+
+32
+00:01:39.372 --> 00:01:42.725
+<v Narrator>A small extra makes
+this chart more honest.
+
+33
+00:01:42.775 --> 00:01:46.698
+<v Narrator>With marker, every real
+measurement gets a circle.
+
+34
+00:01:46.748 --> 00:01:49.468
+<v Narrator>Between the circles, nobody measured.
+
+35
+00:01:49.518 --> 00:01:52.889
+<v Narrator>There, the line is only
+a help for the eye.
+
+36
+00:01:54.539 --> 00:01:57.928
+<v Narrator>And always read the numbers on the axis.
+
+37
+00:01:57.978 --> 00:02:00.632
+<v Narrator>This axis does not start at zero.
+
+38
+00:02:00.682 --> 00:02:05.520
+<v Narrator>Matplotlib zooms in on the data,
+so a small change can look big.
+
+39
+00:02:07.171 --> 00:02:09.086
+<v Narrator>What if you swap the lists?
+
+40
+00:02:09.136 --> 00:02:11.303
+<v Narrator>You get no error message.
+
+41
+00:02:11.353 --> 00:02:16.338
+<v Narrator>But the hours now go up the side,
+and the picture makes no sense.
+
+42
+00:02:16.388 --> 00:02:18.939
+<v Narrator>So, x first, then y.
+
+43
+00:02:20.589 --> 00:02:22.939
+<v Narrator>For the exam, remember this.
+
+44
+00:02:22.989 --> 00:02:25.807
+<v Narrator>Import the library as p l t.
+
+45
+00:02:25.857 --> 00:02:28.708
+<v Narrator>Plot takes x first, and then y.
+
+46
+00:02:28.758 --> 00:02:31.654
+<v Narrator>And show brings the picture to the screen.
+
+47
+00:02:33.404 --> 00:02:34.275
+<v Narrator>Your turn.
+
+48
+00:02:34.325 --> 00:02:37.643
+<v Narrator>You will see a small program
+with a pair of lists.
+
+49
+00:02:37.693 --> 00:02:40.200
+<v Narrator>Take the first value from each.
+
+50
+00:02:40.250 --> 00:02:41.810
+<v Narrator>That is the first point.
+
+51
+00:02:41.860 --> 00:02:42.968
+<v Narrator>Then go on.
+
+52
+00:02:43.018 --> 00:02:45.015
+<v Narrator>Which points does the line join?
+
