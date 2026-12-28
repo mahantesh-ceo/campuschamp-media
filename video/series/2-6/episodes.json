@@ -1,0 +1,209 @@
+[
+ {
+  "bite": "c4",
+  "episode": 1,
+  "title": "Safety checks inside a function",
+  "idea": "A correct sum can still be a wrong answer. Check the input first, then calculate, then check the result, all inside the function.",
+  "check": "MCQ: \"Someone typed a weight of -5 kg. What does this print?\"",
+  "covers": "explanation: a function that refuses impossible input and keeps to a limit (c4); return inside an if ends the function; exam note.",
+  "setting": "A dose calculator for an example medicine at Campus Pharmacy; two guards stand inside it. Narrator only.",
+  "words": 353,
+  "seconds": 196,
+  "beats": [
+   {
+    "id": "c4-01",
+    "speaker": "host",
+    "say": "Campus Pharmacy builds a small dose calculator. Our example medicine needs ten milligrams for every kilogram of the child.",
+    "screen": "Indigo sky, small planet. A child on a scale; a rule card: 10 mg for every kg; a tag: example medicine.",
+    "part": "The calculator",
+    "start": 0.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c4-02",
+    "speaker": "host",
+    "say": "The function is short. It takes the weight, and returns the weight times ten.",
+    "screen": "def find_dose(kg): return kg * 10 types in; a road from weight to dose.",
+    "code": "def find_dose(kg):\n    return kg * 10\n\nprint(find_dose(20))",
+    "highlight": 2,
+    "part": "The calculator",
+    "start": 10.5,
+    "seconds": 8.0
+   },
+   {
+    "id": "c4-03",
+    "speaker": "host",
+    "say": "A child weighs twenty kilograms. Run it. It prints two hundred milligrams. That is right.",
+    "screen": "20 travels through; output 200; a tick.",
+    "code": "def find_dose(kg):\n    return kg * 10\n\nprint(find_dose(20))",
+    "highlight": 4,
+    "output": "200",
+    "part": "The calculator",
+    "start": 18.5,
+    "seconds": 8.5
+   },
+   {
+    "id": "c4-04",
+    "speaker": "host",
+    "say": "Then somebody is in a hurry, and types a minus sign by mistake. Make a guess. What will it print?",
+    "screen": "find_dose(-20). A held pause.",
+    "code": "def find_dose(kg):\n    return kg * 10\n\nprint(find_dose(-20))",
+    "highlight": 4,
+    "part": "Two bad answers",
+    "start": 27.0,
+    "seconds": 11.0
+   },
+   {
+    "id": "c4-05",
+    "speaker": "host",
+    "say": "Minus two hundred! No dose can be less than zero. But Python gives no error. It only does the sum.",
+    "screen": "Output -200; a cross.",
+    "code": "def find_dose(kg):\n    return kg * 10\n\nprint(find_dose(-20))",
+    "highlight": 4,
+    "output": "-200",
+    "part": "Two bad answers",
+    "start": 38.0,
+    "seconds": 11.0
+   },
+   {
+    "id": "c4-06",
+    "speaker": "host",
+    "say": "Next comes a teenager of sixty kilograms. It prints six hundred. But the leaflet of this medicine says, never more than four hundred.",
+    "screen": "find_dose(60); output 600; the leaflet: never more than 400 mg; a cross.",
+    "code": "def find_dose(kg):\n    return kg * 10\n\nprint(find_dose(60))",
+    "highlight": 4,
+    "output": "600",
+    "part": "Two bad answers",
+    "start": 49.0,
+    "seconds": 12.5
+   },
+   {
+    "id": "c4-07",
+    "speaker": "host",
+    "say": "The sum is correct. But the answer is not safe. So we put two guards inside the function.",
+    "screen": "Two guards appear on the road, before and after the sum.",
+    "part": "Two guards",
+    "start": 61.5,
+    "seconds": 10.0
+   },
+   {
+    "id": "c4-08",
+    "speaker": "host",
+    "say": "The first guard stands at the door. It checks what comes in. If the weight is zero or less, it stops there. It returns zero.",
+    "screen": "if kg <= 0: return 0 types in; guard 1 lights up.",
+    "code": "def find_dose(kg):\n    if kg <= 0:\n        return 0\n    dose = kg * 10\n    if dose > 400:\n        dose = 400\n    return dose",
+    "highlight": 2,
+    "part": "Two guards",
+    "start": 71.5,
+    "seconds": 13.5
+   },
+   {
+    "id": "c4-09",
+    "speaker": "host",
+    "say": "Return also ends the function. So the lines below will not run.",
+    "screen": "The lines below are dimmed.",
+    "code": "def find_dose(kg):\n    if kg <= 0:\n        return 0\n    dose = kg * 10\n    if dose > 400:\n        dose = 400\n    return dose",
+    "highlight": 3,
+    "part": "Two guards",
+    "start": 85.0,
+    "seconds": 7.0
+   },
+   {
+    "id": "c4-10",
+    "speaker": "host",
+    "say": "Next comes the sum. We give the answer a name, dose.",
+    "screen": "dose = kg * 10 types in.",
+    "code": "def find_dose(kg):\n    if kg <= 0:\n        return 0\n    dose = kg * 10\n    if dose > 400:\n        dose = 400\n    return dose",
+    "highlight": 4,
+    "part": "Two guards",
+    "start": 92.0,
+    "seconds": 6.5
+   },
+   {
+    "id": "c4-11",
+    "speaker": "host",
+    "say": "The second guard stands at the exit. It checks the answer. If the dose is above the limit, it brings the dose down to the limit. Then we return the dose.",
+    "screen": "if dose > 400: dose = 400 and return dose type in; guard 2 lights up.",
+    "code": "def find_dose(kg):\n    if kg <= 0:\n        return 0\n    dose = kg * 10\n    if dose > 400:\n        dose = 400\n    return dose",
+    "highlight": 5,
+    "part": "Two guards",
+    "start": 98.5,
+    "seconds": 16.5
+   },
+   {
+    "id": "c4-12",
+    "speaker": "host",
+    "say": "Now try the mistake again. The first guard stops it at the door. The answer is zero.",
+    "screen": "-20 is stopped at guard 1; output 0.",
+    "code": "def find_dose(kg):\n    if kg <= 0:\n        return 0\n    dose = kg * 10\n    if dose > 400:\n        dose = 400\n    return dose\n\nprint(find_dose(-20))",
+    "highlight": 3,
+    "output": "0",
+    "part": "Try again",
+    "start": 115.0,
+    "seconds": 9.5
+   },
+   {
+    "id": "c4-13",
+    "speaker": "host",
+    "say": "Now the teenager comes back, with sixty kilograms. The first guard lets it pass. The sum gives six hundred. What will come out? Make a guess.",
+    "screen": "60 passes guard 1, becomes 600, and waits at guard 2.",
+    "code": "def find_dose(kg):\n    if kg <= 0:\n        return 0\n    dose = kg * 10\n    if dose > 400:\n        dose = 400\n    return dose\n\nprint(find_dose(60))",
+    "highlight": 5,
+    "part": "Try again",
+    "start": 124.5,
+    "seconds": 14.0
+   },
+   {
+    "id": "c4-14",
+    "speaker": "host",
+    "say": "Four hundred. The second guard brought it down to the limit.",
+    "screen": "600 becomes 400; output 400.",
+    "code": "def find_dose(kg):\n    if kg <= 0:\n        return 0\n    dose = kg * 10\n    if dose > 400:\n        dose = 400\n    return dose\n\nprint(find_dose(60))",
+    "highlight": 6,
+    "output": "400",
+    "part": "Try again",
+    "start": 138.5,
+    "seconds": 6.5
+   },
+   {
+    "id": "c4-15",
+    "speaker": "host",
+    "say": "And the child of twenty kilograms? Both guards let it pass. The answer is still two hundred.",
+    "screen": "20 passes both guards; output 200.",
+    "code": "def find_dose(kg):\n    if kg <= 0:\n        return 0\n    dose = kg * 10\n    if dose > 400:\n        dose = 400\n    return dose\n\nprint(find_dose(20))",
+    "highlight": 7,
+    "output": "200",
+    "part": "Try again",
+    "start": 145.0,
+    "seconds": 9.5
+   },
+   {
+    "id": "c4-16",
+    "speaker": "host",
+    "say": "The guards live inside the function. So every program that calls it is safe. Nobody has to remember the checks.",
+    "screen": "A label printer, a phone and a ward list all call the same function.",
+    "part": "Why inside?",
+    "start": 154.5,
+    "seconds": 11.0
+   },
+   {
+    "id": "c4-17",
+    "speaker": "host",
+    "say": "For the exam, remember the order. First check the input. Then calculate. Then check the result. And remember, a return inside an if ends the function early.",
+    "screen": "EXAM NOTE sticky: Input, Result, return in an if.",
+    "part": "Exam note",
+    "start": 165.5,
+    "seconds": 14.5
+   },
+   {
+    "id": "c4-18",
+    "speaker": "host",
+    "say": "Your turn. You will see a weight going into a function like this. Follow it from guard to guard. Where does it stop, and what comes back?",
+    "screen": "A road with two guards and a question mark. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 180.0,
+    "seconds": 15.9
+   }
+  ]
+ }
+]

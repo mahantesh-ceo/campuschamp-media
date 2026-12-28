@@ -798,6 +798,13 @@
       "id": "c4",
       "title": "Adding safety checks",
       "md": "A calculator used for doses must refuse nonsense and respect limits. Put the checks **inside** the function, so every caller gets them for free:\n\n```python\ndef safe_dose(weight_kg, mg_per_kg, max_mg):\n    if weight_kg <= 0:\n        return 0\n    dose = weight_kg * mg_per_kg\n    if dose > max_mg:\n        dose = max_mg\n    return dose\n```\n\nThe function returns 0 for a weight that makes no sense, works out the mg-per-kg dose, and caps it at the maximum. A `return` inside an `if` ends the function early, so the lines below it don't run.",
+      "film": {
+        "mp4": "media/bp101t/2-6/en/series-c4.mp4",
+        "poster": "media/bp101t/2-6/en/series-c4.jpg",
+        "captions": "media/bp101t/2-6/en/series-c4.vtt",
+        "seconds": 166,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "Someone typed a weight of -5 kg. What does this print?",

@@ -1,0 +1,245 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:04.262
+<v Narrator>Campus Pharmacy builds
+a small dose calculator.
+
+2
+00:00:04.312 --> 00:00:09.197
+<v Narrator>Our example medicine needs ten milligrams
+for every kilogram of the child.
+
+3
+00:00:10.348 --> 00:00:11.915
+<v Narrator>The function is short.
+
+4
+00:00:11.965 --> 00:00:15.329
+<v Narrator>It takes the weight, and
+returns the weight times ten.
+
+5
+00:00:16.479 --> 00:00:18.883
+<v Narrator>A child weighs twenty kilograms.
+
+6
+00:00:18.933 --> 00:00:19.731
+<v Narrator>Run it.
+
+7
+00:00:19.782 --> 00:00:21.982
+<v Narrator>It prints two hundred milligrams.
+
+8
+00:00:22.032 --> 00:00:23.204
+<v Narrator>That is right.
+
+9
+00:00:24.554 --> 00:00:29.071
+<v Narrator>Then somebody is in a hurry, and
+types a minus sign by mistake.
+
+10
+00:00:29.121 --> 00:00:30.292
+<v Narrator>Make a guess.
+
+11
+00:00:30.342 --> 00:00:31.738
+<v Narrator>What will it print?
+
+12
+00:00:34.087 --> 00:00:35.623
+<v Narrator>Minus two hundred!
+
+13
+00:00:35.673 --> 00:00:38.039
+<v Narrator>No dose can be less than zero.
+
+14
+00:00:38.089 --> 00:00:40.275
+<v Narrator>But Python gives no error.
+
+15
+00:00:40.326 --> 00:00:41.991
+<v Narrator>It only does the sum.
+
+16
+00:00:43.440 --> 00:00:47.089
+<v Narrator>Next comes a teenager of sixty kilograms.
+
+17
+00:00:47.140 --> 00:00:48.787
+<v Narrator>It prints six hundred.
+
+18
+00:00:48.837 --> 00:00:53.159
+<v Narrator>But the leaflet of this medicine
+says, never more than four hundred.
+
+19
+00:00:54.610 --> 00:00:56.008
+<v Narrator>The sum is correct.
+
+20
+00:00:56.058 --> 00:00:58.006
+<v Narrator>But the answer is not safe.
+
+21
+00:00:58.056 --> 00:01:00.893
+<v Narrator>So we put two guards inside the function.
+
+22
+00:01:02.243 --> 00:01:04.493
+<v Narrator>The first guard stands at the door.
+
+23
+00:01:04.543 --> 00:01:06.436
+<v Narrator>It checks what comes in.
+
+24
+00:01:06.486 --> 00:01:09.910
+<v Narrator>If the weight is zero
+or less, it stops there.
+
+25
+00:01:09.960 --> 00:01:11.542
+<v Narrator>It returns zero.
+
+26
+00:01:12.892 --> 00:01:15.215
+<v Narrator>Return also ends the function.
+
+27
+00:01:15.265 --> 00:01:17.784
+<v Narrator>So the lines below will not run.
+
+28
+00:01:19.134 --> 00:01:20.810
+<v Narrator>Next comes the sum.
+
+29
+00:01:20.861 --> 00:01:23.657
+<v Narrator>We give the answer a name, dose.
+
+30
+00:01:24.807 --> 00:01:27.228
+<v Narrator>The second guard stands at the exit.
+
+31
+00:01:27.278 --> 00:01:28.762
+<v Narrator>It checks the answer.
+
+32
+00:01:28.812 --> 00:01:32.657
+<v Narrator>If the dose is above the limit, it
+brings the dose down to the limit.
+
+33
+00:01:32.707 --> 00:01:34.627
+<v Narrator>Then we return the dose.
+
+34
+00:01:36.077 --> 00:01:38.022
+<v Narrator>Now try the mistake again.
+
+35
+00:01:38.072 --> 00:01:40.500
+<v Narrator>The first guard stops it at the door.
+
+36
+00:01:40.550 --> 00:01:42.143
+<v Narrator>The answer is zero.
+
+37
+00:01:43.593 --> 00:01:47.377
+<v Narrator>Now the teenager comes
+back, with sixty kilograms.
+
+38
+00:01:47.427 --> 00:01:49.816
+<v Narrator>The first guard lets it pass.
+
+39
+00:01:49.866 --> 00:01:51.832
+<v Narrator>The sum gives six hundred.
+
+40
+00:01:51.882 --> 00:01:53.325
+<v Narrator>What will come out?
+
+41
+00:01:53.375 --> 00:01:54.516
+<v Narrator>Make a guess.
+
+42
+00:01:56.867 --> 00:01:58.155
+<v Narrator>Four hundred.
+
+43
+00:01:58.205 --> 00:02:00.793
+<v Narrator>The second guard brought
+it down to the limit.
+
+44
+00:02:02.242 --> 00:02:04.583
+<v Narrator>And the child of twenty kilograms?
+
+45
+00:02:04.634 --> 00:02:06.640
+<v Narrator>Both guards let it pass.
+
+46
+00:02:06.690 --> 00:02:09.116
+<v Narrator>The answer is still two hundred.
+
+47
+00:02:10.566 --> 00:02:12.973
+<v Narrator>The guards live inside the function.
+
+48
+00:02:13.024 --> 00:02:16.153
+<v Narrator>So every program that calls it is safe.
+
+49
+00:02:16.203 --> 00:02:18.628
+<v Narrator>Nobody has to remember the checks.
+
+50
+00:02:19.978 --> 00:02:22.523
+<v Narrator>For the exam, remember the order.
+
+51
+00:02:22.573 --> 00:02:24.117
+<v Narrator>First check the input.
+
+52
+00:02:24.167 --> 00:02:25.900
+<v Narrator>Then calculate.
+
+53
+00:02:25.950 --> 00:02:27.407
+<v Narrator>Then check the result.
+
+54
+00:02:27.457 --> 00:02:31.847
+<v Narrator>And remember, a return inside
+an if ends the function early.
+
+55
+00:02:33.597 --> 00:02:34.525
+<v Narrator>Your turn.
+
+56
+00:02:34.575 --> 00:02:38.041
+<v Narrator>You will see a weight going
+into a function like this.
+
+57
+00:02:38.092 --> 00:02:40.156
+<v Narrator>Follow it from guard to guard.
+
+58
+00:02:40.206 --> 00:02:42.966
+<v Narrator>Where does it stop, and what comes back?
+
