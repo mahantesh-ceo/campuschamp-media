@@ -805,6 +805,13 @@
         "kind": "animation",
         "ref": "rates"
       },
+      "film": {
+        "mp4": "media/bp101t/5-5/en/series-c3.mp4",
+        "poster": "media/bp101t/5-5/en/series-c3.jpg",
+        "captions": "media/bp101t/5-5/en/series-c3.vtt",
+        "seconds": 172,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "Drug X has 90 reports from 30,000 prescriptions. Drug Y has 40 reports from 5,000. Which one should be looked at first?",

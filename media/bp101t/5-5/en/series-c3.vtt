@@ -1,0 +1,242 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:04.077
+<v Narrator>A college has a big canteen
+and a small canteen.
+
+2
+00:00:04.127 --> 00:00:06.938
+<v Narrator>Students can write a
+complaint about the food.
+
+3
+00:00:06.989 --> 00:00:09.889
+<v Narrator>The big canteen has thirty complaints.
+
+4
+00:00:09.939 --> 00:00:12.615
+<v Narrator>The small canteen has only twelve.
+
+5
+00:00:14.165 --> 00:00:16.242
+<v Narrator>We draw this as a bar chart.
+
+6
+00:00:16.292 --> 00:00:18.390
+<v Narrator>For every name you get a bar.
+
+7
+00:00:18.440 --> 00:00:20.813
+<v Narrator>And the height of the bar is the value.
+
+8
+00:00:22.463 --> 00:00:25.211
+<v Narrator>The next day it is in
+the college newspaper.
+
+9
+00:00:25.261 --> 00:00:27.375
+<v Narrator>Worst food in the big canteen!
+
+10
+00:00:27.426 --> 00:00:28.540
+<v Narrator>Is that fair?
+
+11
+00:00:28.590 --> 00:00:29.787
+<v Narrator>Make a guess.
+
+12
+00:00:32.137 --> 00:00:33.757
+<v Narrator>A question is missing.
+
+13
+00:00:33.808 --> 00:00:35.598
+<v Narrator>How many meals were sold?
+
+14
+00:00:35.648 --> 00:00:38.311
+<v Narrator>The big canteen sold three thousand.
+
+15
+00:00:38.361 --> 00:00:41.160
+<v Narrator>The small canteen sold only three hundred.
+
+16
+00:00:42.810 --> 00:00:46.531
+<v Narrator>Where many people eat, many
+people write a complaint.
+
+17
+00:00:46.581 --> 00:00:48.259
+<v Narrator>Even if the food is good.
+
+18
+00:00:48.310 --> 00:00:52.800
+<v Narrator>So the count alone tells you
+mostly how big the canteen is.
+
+19
+00:00:54.450 --> 00:00:58.844
+<v Narrator>To compare fairly, we share the
+complaints out over the meals.
+
+20
+00:00:58.894 --> 00:01:01.281
+<v Narrator>Complaints divided by meals.
+
+21
+00:01:01.331 --> 00:01:02.846
+<v Narrator>That is called a rate.
+
+22
+00:01:04.497 --> 00:01:06.829
+<v Narrator>Thirty divided by three thousand.
+
+23
+00:01:06.879 --> 00:01:09.701
+<v Narrator>That is a tiny number, and hard to read.
+
+24
+00:01:09.751 --> 00:01:12.275
+<v Narrator>So we multiply by a thousand.
+
+25
+00:01:12.325 --> 00:01:17.021
+<v Narrator>Now it says, out of a thousand
+meals, ten had a complaint.
+
+26
+00:01:18.771 --> 00:01:20.437
+<v Narrator>Now the small canteen.
+
+27
+00:01:20.487 --> 00:01:23.281
+<v Narrator>Twelve complaints from
+three hundred meals.
+
+28
+00:01:23.331 --> 00:01:25.617
+<v Narrator>How many is that, out of a thousand?
+
+29
+00:01:25.667 --> 00:01:26.879
+<v Narrator>Make a guess.
+
+30
+00:01:29.229 --> 00:01:30.615
+<v Narrator>It is forty.
+
+31
+00:01:30.665 --> 00:01:32.826
+<v Narrator>The small canteen is worse.
+
+32
+00:01:32.876 --> 00:01:34.476
+<v Narrator>And not just a little.
+
+33
+00:01:34.526 --> 00:01:35.980
+<v Narrator>Four times worse.
+
+34
+00:01:37.730 --> 00:01:42.874
+<v Narrator>In Python, we add the list of meals,
+and an empty list for the rates.
+
+35
+00:01:42.924 --> 00:01:47.443
+<v Narrator>In the loop, we divide, then
+multiply by a thousand, and append.
+
+36
+00:01:49.093 --> 00:01:51.258
+<v Narrator>And here are both rates.
+
+37
+00:01:51.308 --> 00:01:53.613
+<v Narrator>Draw them as bars, too.
+
+38
+00:01:53.663 --> 00:01:55.784
+<v Narrator>Look at both charts side by side.
+
+39
+00:01:55.834 --> 00:01:58.823
+<v Narrator>The same canteens, and the opposite story.
+
+40
+00:02:00.574 --> 00:02:02.413
+<v Narrator>With medicines it is the same.
+
+41
+00:02:02.463 --> 00:02:07.422
+<v Narrator>A medicine that many people take will
+collect many reports of side effects.
+
+42
+00:02:07.472 --> 00:02:10.363
+<v Narrator>So we divide the reports
+by the prescriptions.
+
+43
+00:02:10.413 --> 00:02:13.593
+<v Narrator>Then we see which
+medicine to look at first.
+
+44
+00:02:15.243 --> 00:02:16.606
+<v Narrator>But be careful.
+
+45
+00:02:16.656 --> 00:02:20.134
+<v Narrator>Not everybody who feels
+sick writes a report.
+
+46
+00:02:20.185 --> 00:02:22.917
+<v Narrator>So a high rate is not a proof.
+
+47
+00:02:22.967 --> 00:02:24.106
+<v Narrator>It is a sign.
+
+48
+00:02:24.156 --> 00:02:25.528
+<v Narrator>Look here first.
+
+49
+00:02:27.178 --> 00:02:29.895
+<v Narrator>For the exam, remember this.
+
+50
+00:02:29.945 --> 00:02:32.203
+<v Narrator>The count tells you how many.
+
+51
+00:02:32.253 --> 00:02:35.778
+<v Narrator>The rate tells you how many,
+out of the same number.
+
+52
+00:02:35.828 --> 00:02:38.935
+<v Narrator>To compare fairly, compare the rates.
+
+53
+00:02:40.686 --> 00:02:41.664
+<v Narrator>Your turn.
+
+54
+00:02:41.714 --> 00:02:45.567
+<v Narrator>You will see two drugs, with their
+reports and their prescriptions.
+
+55
+00:02:45.617 --> 00:02:47.518
+<v Narrator>Work out the rate for both.
+
+56
+00:02:47.568 --> 00:02:49.816
+<v Narrator>Which drug should be looked at first?
+

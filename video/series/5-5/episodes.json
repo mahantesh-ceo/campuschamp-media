@@ -1,0 +1,157 @@
+[
+ {
+  "bite": "c3",
+  "episode": 1,
+  "title": "Counts or rates? The canteen with the most complaints",
+  "idea": "A bigger place collects more complaints even if it is not worse. To compare fairly, divide by how often something was used: the rate. Medicines are compared in the same way: reports per 1000 prescriptions.",
+  "check": "MCQ: \"Drug X has 90 reports from 30,000 prescriptions. Drug Y has 40 reports from 5,000. Which one should be looked at first?\"",
+  "covers": "explanation: bar chart of counts, why counts mislead, the reporting rate, why times 1000, the loop, plt.bar() for both, a rate is a hint and not a proof (c3); exam note.",
+  "setting": "A college with two canteens. The big one has more complaints. Is it really worse? Then the same idea for medicines. Narrator only.",
+  "words": 379,
+  "seconds": 206,
+  "beats": [
+   {
+    "id": "c3-01",
+    "speaker": "host",
+    "say": "A college has a big canteen and a small canteen. Students can write a complaint about the food. The big canteen has thirty complaints. The small canteen has only twelve.",
+    "screen": "Two canteens, a big and a small house; complaint slips fly into their boxes: 30 and 12.",
+    "part": "Two canteens",
+    "start": 0.0,
+    "seconds": 16.0
+   },
+   {
+    "id": "c3-02",
+    "speaker": "host",
+    "say": "We draw this as a bar chart. For every name you get a bar. And the height of the bar is the value.",
+    "screen": "names, complaints and plt.bar() type in; two bars, 30 and 12.",
+    "code": "import matplotlib.pyplot as plt\n\nnames = [\"Big\", \"Small\"]\ncomplaints = [30, 12]\nplt.bar(names, complaints)\nplt.show()",
+    "highlight": 5,
+    "part": "Two canteens",
+    "start": 16.0,
+    "seconds": 12.5
+   },
+   {
+    "id": "c3-03",
+    "speaker": "host",
+    "say": "The next day it is in the college newspaper. Worst food in the big canteen! Is that fair? Make a guess.",
+    "screen": "A newspaper: Worst food in the big canteen! A held pause.",
+    "part": "Two canteens",
+    "start": 28.5,
+    "seconds": 11.5
+   },
+   {
+    "id": "c3-04",
+    "speaker": "host",
+    "say": "A question is missing. How many meals were sold? The big canteen sold three thousand. The small canteen sold only three hundred.",
+    "screen": "Plates pile up: a huge pile, 3000, and a small one, 300.",
+    "part": "A question is missing",
+    "start": 40.0,
+    "seconds": 12.0
+   },
+   {
+    "id": "c3-05",
+    "speaker": "host",
+    "say": "Where many people eat, many people write a complaint. Even if the food is good. So the count alone tells you mostly how big the canteen is.",
+    "screen": "A crowd in front of the big house, a few people in front of the small one.",
+    "part": "A question is missing",
+    "start": 52.0,
+    "seconds": 14.5
+   },
+   {
+    "id": "c3-06",
+    "speaker": "host",
+    "say": "To compare fairly, we share the complaints out over the meals. Complaints divided by meals. That is called a rate.",
+    "screen": "NEW WORD: rate. complaints / meals.",
+    "part": "The rate",
+    "start": 66.5,
+    "seconds": 11.0
+   },
+   {
+    "id": "c3-07",
+    "speaker": "host",
+    "say": "Thirty divided by three thousand. That is a tiny number, and hard to read. So we multiply by a thousand. Now it says, out of a thousand meals, ten had a complaint.",
+    "screen": "30 / 3000 = 0.01; x 1000 = 10 per 1000 meals. A tray of plates, a few marked red.",
+    "part": "The rate",
+    "start": 77.5,
+    "seconds": 17.0
+   },
+   {
+    "id": "c3-08",
+    "speaker": "host",
+    "say": "Now the small canteen. Twelve complaints from three hundred meals. How many is that, out of a thousand? Make a guess.",
+    "screen": "12 / 300 x 1000 = ? A held pause.",
+    "part": "The rate",
+    "start": 94.5,
+    "seconds": 11.5
+   },
+   {
+    "id": "c3-09",
+    "speaker": "host",
+    "say": "It is forty. The small canteen is worse. And not just a little. Four times worse.",
+    "screen": "A thousand dots for each canteen: 10 red ones against 40 red ones.",
+    "part": "The rate",
+    "start": 106.0,
+    "seconds": 9.0
+   },
+   {
+    "id": "c3-10",
+    "speaker": "host",
+    "say": "In Python, we add the list of meals, and an empty list for the rates. In the loop, we divide, then multiply by a thousand, and append.",
+    "screen": "meals, rates = [] and the loop type in.",
+    "code": "names = [\"Big\", \"Small\"]\ncomplaints = [30, 12]\nmeals = [3000, 300]\nrates = []\nfor i in range(2):\n    r = complaints[i]/meals[i]\n    rates.append(r * 1000)\n",
+    "highlight": 7,
+    "part": "In Python",
+    "start": 115.0,
+    "seconds": 14.5
+   },
+   {
+    "id": "c3-11",
+    "speaker": "host",
+    "say": "And here are both rates. Draw them as bars, too. Look at both charts side by side. The same canteens, and the opposite story.",
+    "screen": "Output [10.0, 40.0]. Two charts: complaints 30 and 12; rates 10 and 40.",
+    "code": "names = [\"Big\", \"Small\"]\ncomplaints = [30, 12]\nmeals = [3000, 300]\nrates = []\nfor i in range(2):\n    r = complaints[i]/meals[i]\n    rates.append(r * 1000)\nprint(rates)",
+    "highlight": 8,
+    "output": "[10.0, 40.0]",
+    "part": "In Python",
+    "start": 129.5,
+    "seconds": 13.0
+   },
+   {
+    "id": "c3-12",
+    "speaker": "host",
+    "say": "With medicines it is the same. A medicine that many people take will collect many reports of side effects. So we divide the reports by the prescriptions. Then we see which medicine to look at first.",
+    "screen": "Two medicine boxes with report slips; reports / prescriptions x 1000.",
+    "part": "Medicines",
+    "start": 142.5,
+    "seconds": 19.0
+   },
+   {
+    "id": "c3-13",
+    "speaker": "host",
+    "say": "But be careful. Not everybody who feels sick writes a report. So a high rate is not a proof. It is a sign. Look here first.",
+    "screen": "Only a few of many patients hold a report slip. A magnifying glass: look here first.",
+    "part": "Medicines",
+    "start": 161.5,
+    "seconds": 14.0
+   },
+   {
+    "id": "c3-14",
+    "speaker": "host",
+    "say": "For the exam, remember this. The count tells you how many. The rate tells you how many, out of the same number. To compare fairly, compare the rates.",
+    "screen": "EXAM NOTE sticky: count, rate, compare.",
+    "part": "Exam note",
+    "start": 175.5,
+    "seconds": 15.0
+   },
+   {
+    "id": "c3-15",
+    "speaker": "host",
+    "say": "Your turn. You will see two drugs, with their reports and their prescriptions. Work out the rate for both. Which drug should be looked at first?",
+    "screen": "Drug X and drug Y with question marks. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 190.5,
+    "seconds": 15.4
+   }
+  ]
+ }
+]
