@@ -1,0 +1,157 @@
+[
+ {
+  "bite": "c4",
+  "episode": 1,
+  "title": "describe(): what the average hides",
+  "idea": "describe() gives a summary of every number column. The count shows missing values, the mean is the average, min and max show the extremes, and 50% is the median. An average alone can hide the most important value.",
+  "check": "MCQ: \"`describe()` shows an assay mean of 99.7 and a min of 94.1. The limit is 95 to 105. What do you conclude?\"",
+  "covers": "explanation: describe(), count, mean, std, min, quartiles, median, max (c4); a count below the number of rows means a missing value (c3); looks back to 2.1 style limits and ahead to 5.3; exam note.",
+  "setting": "The health centre of a college on a busy morning: how long did the patients wait? Narrator only.",
+  "words": 377,
+  "seconds": 205,
+  "beats": [
+   {
+    "id": "c4-01",
+    "speaker": "host",
+    "say": "This is a health centre at a college. Six patients came this morning. For every patient, the nurse writes down how long they waited, in minutes.",
+    "screen": "Indigo sky, small planet. Six patients on chairs, a clock; waiting times appear on small cards; the last card is empty.",
+    "part": "A busy morning",
+    "start": 0.0,
+    "seconds": 14.0
+   },
+   {
+    "id": "c4-02",
+    "speaker": "host",
+    "say": "The doctor has a simple question. Do our patients wait too long?",
+    "screen": "A speech bubble: Do our patients wait too long?",
+    "part": "A busy morning",
+    "start": 14.0,
+    "seconds": 7.0
+   },
+   {
+    "id": "c4-03",
+    "speaker": "host",
+    "say": "We read the file with pandas. With six rows, we could just look at them. But think of a whole year. Nobody reads thousands of rows.",
+    "screen": "read_csv types in; six bars, then a very long list scrolls by.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"visits.csv\")",
+    "highlight": 3,
+    "part": "Too much to read",
+    "start": 21.0,
+    "seconds": 14.0
+   },
+   {
+    "id": "c4-04",
+    "speaker": "host",
+    "say": "So we ask pandas for a summary. The word is describe. It looks at every column of numbers, and tells us the most important facts.",
+    "screen": "print(df.describe().round(1)) types in.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"visits.csv\")\nprint(df.describe().round(1))",
+    "highlight": 4,
+    "part": "describe",
+    "start": 35.0,
+    "seconds": 13.5
+   },
+   {
+    "id": "c4-05",
+    "speaker": "host",
+    "say": "We run it. That is a lot of numbers. Do not worry. We read them slowly, from the top.",
+    "screen": "Run: the summary, eight lines.",
+    "code": "import pandas as pd\n\ndf = pd.read_csv(\"visits.csv\")\nprint(df.describe().round(1))",
+    "highlight": 4,
+    "output": "       wait\ncount   5.0\nmean   24.0\nstd    37.0\nmin     5.0\n25%     5.0\n50%    10.0\n75%    10.0\nmax    90.0",
+    "part": "describe",
+    "start": 48.5,
+    "seconds": 10.5
+   },
+   {
+    "id": "c4-06",
+    "speaker": "host",
+    "say": "The first line is the count. Pandas counted five values. But six patients came. So a value is missing. The nurse forgot to write it down.",
+    "screen": "count lights up; John's bar is an empty dashed box.",
+    "part": "count",
+    "start": 59.0,
+    "seconds": 14.0
+   },
+   {
+    "id": "c4-07",
+    "speaker": "host",
+    "say": "The second line is the mean. That is the average. It sounds fine. But now a question for you. Did most patients wait about that long?",
+    "screen": "mean lights up; a line at 24 across the bars; question. A held pause.",
+    "part": "mean",
+    "start": 73.0,
+    "seconds": 14.0
+   },
+   {
+    "id": "c4-08",
+    "speaker": "host",
+    "say": "Look at the smallest value, and at the largest value. Min, and max. The longest wait was ninety minutes.",
+    "screen": "min and max light up; the shortest and the longest bar glow.",
+    "part": "min and max",
+    "start": 87.0,
+    "seconds": 10.5
+   },
+   {
+    "id": "c4-09",
+    "speaker": "host",
+    "say": "A single patient waited an hour and a half. He pulls the average up. And nobody else waited anything like the average.",
+    "screen": "Imran's bar pulls the line to the right; the other bars are far from it.",
+    "part": "min and max",
+    "start": 97.5,
+    "seconds": 12.0
+   },
+   {
+    "id": "c4-10",
+    "speaker": "host",
+    "say": "So pandas gives us another number. Look at the line with fifty percent. Put all the values in order, and take the middle value. It is called the median. Here it is ten minutes.",
+    "screen": "The bars sort by length; the middle bar glows: 10.",
+    "part": "the middle",
+    "start": 109.5,
+    "seconds": 18.0
+   },
+   {
+    "id": "c4-11",
+    "speaker": "host",
+    "say": "A single long wait cannot pull the median. Imagine he waited a whole day. The mean would jump. The median would not move.",
+    "screen": "Imran's bar grows and grows; the mean line runs away, the median line stays.",
+    "part": "the middle",
+    "start": 127.5,
+    "seconds": 12.5
+   },
+   {
+    "id": "c4-12",
+    "speaker": "host",
+    "say": "Now we have a real answer for the doctor. Most patients wait only a short time. But somebody waited far too long, and we should find out why.",
+    "screen": "Doctor card: most: about 10 minutes; one: 90 minutes, why?",
+    "part": "The answer",
+    "start": 140.0,
+    "seconds": 15.0
+   },
+   {
+    "id": "c4-13",
+    "speaker": "host",
+    "say": "What about the other lines? The standard deviation tells us how far the values are spread. And the lines above and below the median cut the ordered values into quarters.",
+    "screen": "std, 25%, 75% light up in turn.",
+    "part": "The rest",
+    "start": 155.0,
+    "seconds": 16.0
+   },
+   {
+    "id": "c4-14",
+    "speaker": "host",
+    "say": "For the exam, remember this. The count shows if values are missing. The mean is the average, and fifty percent is the median. Min and max show the extremes. Never trust the mean alone.",
+    "screen": "EXAM NOTE sticky: count, mean and 50%, min and max.",
+    "part": "Exam note",
+    "start": 171.0,
+    "seconds": 18.0
+   },
+   {
+    "id": "c4-15",
+    "speaker": "host",
+    "say": "Your turn. You will see a few numbers from describe, and a limit. Look at the mean. Then look at the smallest value. What do you conclude?",
+    "screen": "Mean and min with question marks, and a limit band. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 189.0,
+    "seconds": 15.9
+   }
+  ]
+ }
+]

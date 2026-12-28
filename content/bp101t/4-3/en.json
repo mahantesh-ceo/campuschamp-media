@@ -844,6 +844,13 @@
       "id": "c4",
       "title": "Numbers at a glance: describe()",
       "md": "`describe()` summarises every number column at once: the statistics you calculated one by one with NumPy in Unit III.\n\n```python\nimport pandas as pd\n\n# The QC lab's results for eight batches\ndata = \"\"\"batch,drug,assay,dissolution,hardness\nB101,Paracetamol,99.2,92,6.1\nB102,Paracetamol,94.1,88,5.8\nB103,Metformin,101.5,76,7.4\nB104,Metformin,100.3,85,7.0\nB105,Paracetamol,103.8,90,6.3\nB106,Amoxicillin,98.7,,5.5\nB107,Metformin,97.9,83,7.2\nB108,Amoxicillin,102.2,91,\n\"\"\"\nwith open(\"qc_batches.csv\", \"w\") as f:\n    f.write(data)\n\nqc = pd.read_csv(\"qc_batches.csv\")\n\nprint(qc.describe().round(2))\n```\n```\n        assay  dissolution  hardness\ncount    8.00         7.00      7.00\nmean    99.71        86.43      6.47\nstd      2.99         5.62      0.73\nmin     94.10        76.00      5.50\n25%     98.50        84.00      5.95\n50%     99.75        88.00      6.30\n75%    101.68        90.50      7.10\nmax    103.80        92.00      7.40\n```\n\nThe rows are the **count** of filled values, the **mean**, the **standard deviation**, the **min**, the 25th, 50th (median) and 75th percentiles, and the **max**. `.round(2)` only keeps the printout readable.\n\nNow read it as a QC pharmacist. The assay mean, 99.71%, looks healthy. But the **min** is 94.10, below the 95% limit: at least one batch fails, hiding behind a good average. Dissolution's min, 76, is under 80: another failure. And the counts of 7 repeat what `info()` said: one result missing in each of those columns.\n\n> **describe().** `df.describe()` gives count, mean, std, min, quartiles and max for every number column. Read **count** against the number of rows, and **min** and **max** against your limits.",
+      "film": {
+        "mp4": "media/bp101t/4-3/en/series-c4.mp4",
+        "poster": "media/bp101t/4-3/en/series-c4.jpg",
+        "captions": "media/bp101t/4-3/en/series-c4.vtt",
+        "seconds": 171,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "`describe()` shows an assay mean of 99.7 and a min of 94.1. The limit is 95 to 105. What do you conclude?",
