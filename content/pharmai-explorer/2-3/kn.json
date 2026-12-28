@@ -1,0 +1,259 @@
+{
+  "translatedSections": [
+    "hook",
+    "learn",
+    "bites",
+    "glossary",
+    "mistakes",
+    "quiz",
+    "mindmap",
+    "summary"
+  ],
+  "hook": {
+    "title": "Guide ಕೇಳ್ತಾರೆ: \"ಇದನ್ನ ಎಲ್ಲಿ ಓದಿದ್ರಿ?\"",
+    "md": "ನಿಮ್ಮ project report ನಲ್ಲಿ chatbot ಕೊಟ್ಟ ಹತ್ತು references ಇವೆ. Guide ಒಂದನ್ನ ಆರಿಸಿ ಅದರ DOI type ಮಾಡ್ತಾರೆ. ಕೃಷಿ ಬಗ್ಗೆ ಬೇರೆ paper ತೆರೆಯುತ್ತೆ. ಈ lesson ನಲ್ಲಿ ನಿಜವಾದ papers ಹುಡುಕೋದು, ಒಂದು ನಿಮಿಷದಲ್ಲಿ reference check ಮಾಡೋದು, AI summary ಪರೀಕ್ಷಿಸೋದು ಕಲಿಯೋಣ."
+  },
+  "learn": [
+    "ಒಳ್ಳೆ keywords ಇಂದ PubMed ನಲ್ಲಿ search ಮಾಡೋದು",
+    "DOI ಇಂದ ಯಾವುದೇ reference check ಮಾಡೋದು",
+    "AI summary ಅನ್ನ abstract ಜೊತೆ ಹೋಲಿಸೋದು"
+  ],
+  "bites": [
+    {
+      "id": "b1",
+      "title": "ನಿಜವಾದ papers ಎಲ್ಲಿ ಸಿಗ್ತವೆ",
+      "md": "**PubMed** US National Library of Medicine ನ free search site. Medicine ಮತ್ತು life science ನ **4 ಕೋಟಿಗೂ ಹೆಚ್ಚು** records ಇವೆ. ಇದರಲ್ಲಿ **abstract**, ಅಂದ್ರೆ authors ಬರೆದ ಚಿಕ್ಕ summary ಕಾಣುತ್ತೆ, ಪೂರ್ತಿ paper ನ link ಕೂಡ ಸಾಮಾನ್ಯವಾಗಿ ಇರುತ್ತೆ.\n\nSearch ಗೆ **ತಯಾರಿ** ಮಾಡೋಕೆ AI ಬಳಸಿ, search ನೀವೇ ಮಾಡಿ:\n\n- ಕೇಳಿ: `Suggest search keywords and synonyms for: metformin and vitamin B12`\n- ಎರಡು ideas ಅನ್ನ **AND** ಇಂದ ಸೇರಿಸಿ: `metformin AND vitamin B12`\n- ಒಂದೇ ವಸ್ತುವಿನ ಎರಡು ಹೆಸರು **OR** ಇಂದ ಸೇರಿಸಿ: `paracetamol OR acetaminophen`\n\nಆಮೇಲೆ PubMed ನಲ್ಲಿ ನೀವೇ search ಮಾಡಿ. Papers PubMed ಇಂದ ಬರ್ತವೆ, **chatbot ನೆನಪಿಂದ ಅಲ್ಲ**.",
+      "listen": [
+        {
+          "say": "Keywords suggest ಮಾಡೋಕೆ AI ಬಳಸಿ. ಆಮೇಲೆ PubMed ನಲ್ಲಿ ನೀವೇ search ಮಾಡಿ."
+        },
+        {
+          "say": "ಎರಡು ideas ಸೇರಿಸೋಕೆ AND. ಒಂದೇ ವಸ್ತುವಿನ ಎರಡು ಹೆಸರಿಗೆ OR."
+        }
+      ],
+      "check": {
+        "type": "fill",
+        "prompt": "AND ಅಥವಾ OR ಬರೆಯಿರಿ.",
+        "template": "Aspirin ಮತ್ತು stroke ಎರಡರ ಬಗ್ಗೆ papers: aspirin ___ stroke\nಒಂದೇ ಔಷಧಿಯ ಯಾವುದಾದ್ರೂ ಹೆಸರಿರೋ papers: salbutamol ___ albuterol",
+        "blanks": [
+          [
+            "AND"
+          ],
+          [
+            "OR"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b2",
+      "title": "ಒಂದು ನಿಮಿಷದ reference check",
+      "md": "ಈಗಿನ ಹೆಚ್ಚಿನ papers ಗೆ **DOI** ಇರುತ್ತೆ, `10.1000/182` ತರಹದ permanent number. ಅದನ್ನ `https://doi.org/` ಆದ್ಮೇಲೆ type ಮಾಡಿದ್ರೆ ನಿಜವಾದ page ತೆರೆಯುತ್ತೆ.\n\n**Check ಮಾಡೋ ವಿಧಾನ:**\n\n1. Reference ನಿಂದ DOI copy ಮಾಡಿ.\n2. `https://doi.org/` + DOI ತೆರೆಯಿರಿ.\n3. Page ನ **title**, **authors** ಮತ್ತು **year** ಅನ್ನ ನಿಮ್ಮ reference ಜೊತೆ ಹೋಲಿಸಿ.\n4. **Abstract** ಓದಿ. ನೀವು ಹೇಳೋದನ್ನೇ paper ನಿಜವಾಗಿ ಹೇಳುತ್ತಾ?\n\nDOI ಇಲ್ಲವಾ? ಪೂರ್ತಿ title ಅನ್ನ quotation marks ಒಳಗೆ ಇಟ್ಟು PubMed ನಲ್ಲಿ search ಮಾಡಿ.\n\nStep 4 ಅತಿ ಮುಖ್ಯ. Paper **ನಿಜವಾಗಿದ್ರೂ** ನಿಮ್ಮ ಮಾತನ್ನ **support ಮಾಡದಿರಬಹುದು**.",
+      "listen": [
+        {
+          "say": "DOI ತೆರೆಯಿರಿ, title, authors, year ಹೋಲಿಸಿ, ಆಮೇಲೆ abstract ಓದಿ."
+        },
+        {
+          "say": "Paper ನಿಜವಾಗಿದ್ರೂ ನಿಮ್ಮ ಮಾತನ್ನ support ಮಾಡದಿರಬಹುದು."
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "Reference check steps ಅನ್ನ ಸರಿಯಾದ ಕ್ರಮದಲ್ಲಿ ಇಡಿ.",
+        "lines": [
+          {
+            "text": "Reference ನಿಂದ DOI copy ಮಾಡಿ",
+            "indent": 0
+          },
+          {
+            "text": "DOI link ತೆರೆಯಿರಿ",
+            "indent": 0
+          },
+          {
+            "text": "Page ನಲ್ಲಿ title, authors, year ಹೋಲಿಸಿ",
+            "indent": 0
+          },
+          {
+            "text": "ಹೊಂದಿದ paper ನ abstract ಓದಿ",
+            "indent": 0
+          },
+          {
+            "text": "ನಿಮ್ಮ ಮಾತನ್ನ support ಮಾಡಿದ್ರೆ ಮಾತ್ರ reference ಇಡಿ",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "b3",
+      "title": "ಯಾವ references fail?",
+      "md": "Raj chatbot ಕೊಟ್ಟ ನಾಲ್ಕು references check ಮಾಡಿ ಕಂಡಿದ್ದನ್ನ ಬರೆದ. References ಬೇರೆ ಬೇರೆ ರೀತಿ fail ಆಗ್ತವೆ:\n\n- **ಇಲ್ಲವೇ ಇಲ್ಲ**: DOI page ಇಲ್ಲ, PubMed ನಲ್ಲಿ title ಇಲ್ಲ\n- **ಬೆರೆತುಹೋಗಿದೆ**: DOI ನಿಜ, ಆದ್ರೆ ಬೇರೆ paper ತೆರೆಯುತ್ತೆ\n- **support ಮಾಡಲ್ಲ**: paper ನಿಜ, ಆದ್ರೆ ಬೇರೆ ಏನೋ ಹೇಳುತ್ತೆ\n\nಮೂರನ್ನೂ ತೆಗೆಯಬೇಕು. ತಪ್ಪು reference ಇರೋದಕ್ಕಿಂತ ಇಲ್ಲದಿರೋದೇ ಮೇಲು, ಯಾಕಂದ್ರೆ ಓದುಗರು ಅದನ್ನ ನಂಬ್ತಾರೆ.\n\nUnit 1 ರ study ಯಲ್ಲಿ GPT-4 ಕೊಟ್ಟ **ನಿಜವಾದ** papers ನಲ್ಲೂ ಸುಮಾರು **4 ರಲ್ಲಿ 1** ರ details ನಲ್ಲಿ ದೊಡ್ಡ ತಪ್ಪು ಇತ್ತು.",
+      "listen": [
+        {
+          "say": "Reference ಮೂರು ರೀತಿ fail ಆಗುತ್ತೆ: ಇಲ್ಲವೇ ಇಲ್ಲ, ಬೇರೆ paper ತೆರೆಯುತ್ತೆ, ಅಥವಾ ನಿಮ್ಮ ಮಾತನ್ನ support ಮಾಡಲ್ಲ."
+        },
+        {
+          "say": "ತಪ್ಪು reference ಗಿಂತ reference ಇಲ್ಲದಿರೋದೇ ಮೇಲು."
+        }
+      ],
+      "check": {
+        "type": "spot",
+        "prompt": "ಕೆಳಗೆ Raj ನ check notes ಇವೆ. ತೆಗೆಯಬೇಕಾದ ಎಲ್ಲಾ references ಮೇಲೆ tap ಮಾಡಿ.",
+        "lines": [
+          "Ref 1: DOI ನಲ್ಲಿ ಅದೇ title, authors, year. Abstract ನನ್ನ ಮಾತನ್ನ support ಮಾಡುತ್ತೆ.",
+          "Ref 2: DOI ನಲ್ಲಿ ಕೃಷಿ ಬಗ್ಗೆ paper ತೆರೆಯುತ್ತೆ.",
+          "Ref 3: DOI ಇಲ್ಲ, ಆದ್ರೆ PubMed ನಲ್ಲಿ ಅದೇ title, authors, year ಇವೆ. Abstract ನನ್ನ ಮಾತನ್ನ support ಮಾಡುತ್ತೆ.",
+          "Ref 4: paper ನಿಜ, ಆದ್ರೆ abstract ನನ್ನ ಮಾತಿಗೆ ವಿರುದ್ಧ ಹೇಳುತ್ತೆ."
+        ],
+        "wrong": [
+          1,
+          3
+        ],
+        "why": "Ref 2 ಬೆರೆತುಹೋಗಿದೆ, Ref 4 ಮಾತನ್ನ support ಮಾಡಲ್ಲ. Ref 3 ಸರಿಯಿದೆ: ಹಳೆ papers ಗೆ DOI ಇಲ್ಲದಿರಬಹುದು."
+      }
+    },
+    {
+      "id": "b4",
+      "title": "AI summary ಪರೀಕ್ಷಿಸಿ",
+      "md": "AI summary ಸಮಯ ಉಳಿಸುತ್ತೆ. ಆದ್ರೆ ಒಳ್ಳೆ ಸುದ್ದಿಯನ್ನ **ದೊಡ್ಡದು ಮಾಡಿ** ಹೇಳಬಹುದು. Abstract paste ಮಾಡಿ, summary ಕೇಳಿ, ಆಮೇಲೆ ನಾಲ್ಕು ವಿಷಯ ಹೋಲಿಸಿ:\n\n1. **ಯಾರು, ಎಷ್ಟು ಜನ?** 71 patients, ಅಥವಾ ಬರೀ \"patients\"?\n2. **ಎಷ್ಟು ಸಮಯ?**\n3. **ಮಾತು ಎಷ್ಟು ಗಟ್ಟಿ?** \"May help\" ಮತ್ತು \"cures\" ಒಂದೇ ಅಲ್ಲ.\n4. **Authors ಯಾವ ಮಿತಿ ಒಪ್ಪಿಕೊಂಡ್ರು?**\n\nಇದು rentosertib trial ನ ನಿಜವಾದ abstract ಸಾರ: 71 patients, 12 ವಾರ, ಅತಿ ಹೆಚ್ಚು dose ನಲ್ಲಿ ಒಂದು lung test ನಲ್ಲಿ ಸ್ವಲ್ಪ ಏರಿಕೆ, ಮತ್ತು ದೊಡ್ಡ, ಉದ್ದ trials ನಲ್ಲಿ ಇನ್ನಷ್ಟು ಪರೀಕ್ಷೆ ಬೇಕು ಅಂತ authors ಹೇಳ್ತಾರೆ.\n\nಈಗ ಕೆಳಗಿನ summary ಪರೀಕ್ಷಿಸಿ.",
+      "listen": [
+        {
+          "say": "ಹೋಲಿಸಿ: ಯಾರು, ಎಷ್ಟು ಸಮಯ, ಮಾತು ಎಷ್ಟು ಗಟ್ಟಿ, ಮಿತಿಗಳು ಏನು."
+        },
+        {
+          "say": "May help ಮತ್ತು cures ಒಂದೇ ಅಲ್ಲ."
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "ಯಾವ summary ಆ abstract ಗೆ ನಿಷ್ಠವಾಗಿದೆ?",
+        "options": [
+          "AI lung disease ಗುಣ ಮಾಡಿದೆ",
+          "ಔಷಧಿ ಪೂರ್ತಿ fail ಆಯ್ತು",
+          "ಚಿಕ್ಕ, 12 ವಾರದ trial ನಲ್ಲಿ ಆರಂಭದ ಭರವಸೆ ಕಂಡಿತು; ದೊಡ್ಡ trials ಬೇಕು",
+          "12 ವಾರದಲ್ಲಿ ಸಾವಿರಾರು patients ಗುಣ ಆದ್ರು"
+        ],
+        "answer": 2,
+        "why": "ಇದರಲ್ಲಿ size, ಸಮಯ, ಮಿತಿ ಮೂರೂ ಇವೆ."
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "PubMed",
+      "meaning": "Medical ಮತ್ತು life-science papers ನ free database"
+    },
+    {
+      "term": "Abstract",
+      "meaning": "Paper ಆರಂಭದಲ್ಲಿ authors ಬರೆದ ಚಿಕ್ಕ summary"
+    },
+    {
+      "term": "DOI",
+      "meaning": "Digital Object Identifier: ಒಂದು paper ಗೆ ಕರೆದೊಯ್ಯೋ permanent number"
+    },
+    {
+      "term": "Keyword",
+      "meaning": "Search ಮಾಡೋ ಪದ"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Chatbot ಅನ್ನ \"10 references\" ಕೇಳೋದು",
+      "see": "ಕೆಲವು papers ಇಲ್ಲದೇ ಇರಬಹುದು",
+      "fix": "Keywords ಕೇಳಿ, ಆಮೇಲೆ PubMed ನಲ್ಲಿ search ಮಾಡಿ"
+    },
+    {
+      "mistake": "DOI ತೆರೆದ ತಕ್ಷಣ ನಿಲ್ಲಿಸೋದು",
+      "see": "ಅದು ಬೇರೆ paper ಇರಬಹುದು",
+      "fix": "Title, authors, year ಹೋಲಿಸಿ"
+    },
+    {
+      "mistake": "ತೆರೆಯದ paper ಅನ್ನ cite ಮಾಡೋದು",
+      "see": "ಅದು ವಿರುದ್ಧ ಹೇಳಬಹುದು",
+      "fix": "ಕನಿಷ್ಠ abstract ಓದಿ"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Literature search ನಲ್ಲಿ chatbot ನ ಉತ್ತಮ ಬಳಕೆ?",
+      "options": [
+        "Keywords ಮತ್ತು synonyms suggest ಮಾಡೋದು",
+        "ನೆನಪಿಂದ reference list ಬರೆಯೋದು",
+        "PubMed ಬದಲು ಬಳಸೋದು",
+        "Results ಕಟ್ಟೋದು"
+      ],
+      "answer": 0,
+      "why": "Keywords ಅನ್ನ ತಕ್ಷಣ PubMed ನಲ್ಲಿ ಪ್ರಯತ್ನಿಸಬಹುದು. ಕಟ್ಟಿದ list ಆಗಲ್ಲ."
+    },
+    {
+      "q": "DOI ನಿಂದ ಬೇರೆ title ಇರೋ paper ತೆರೆಯುತ್ತೆ. ಅಂದ್ರೆ?",
+      "options": [
+        "ಒಳ್ಳೆ reference",
+        "ನಿಧಾನ website",
+        "ತಪ್ಪು reference: ತೆಗೆಯಿರಿ ಅಥವಾ ಸರಿಮಾಡಿ",
+        "ಹೊಸ edition"
+      ],
+      "answer": 2,
+      "why": "DOI ಮತ್ತು title ಒಂದೇ paper ಗೆ ಸೇರಿರಬೇಕು."
+    },
+    {
+      "q": "AI summary ಯಲ್ಲಿ ಯಾವ phrase ಗೆ ಹೆಚ್ಚು ಗಮನ ಬೇಕು?",
+      "options": [
+        "\"Authors 71 patients ಮೇಲೆ study ಮಾಡಿದ್ರು\"",
+        "\"Trial 12 ವಾರ ನಡೆಯಿತು\"",
+        "\"ಇನ್ನಷ್ಟು trials ಬೇಕು\"",
+        "\"ಇದು ಕಾಯಿಲೆ ಗುಣ ಮಾಡುತ್ತೆ ಅಂತ ಸಾಬೀತಾಗಿದೆ\""
+      ],
+      "answer": 3,
+      "why": "\"Proves\" ಮತ್ತು \"cures\" ದೊಡ್ಡ ಮಾತುಗಳು. Abstract ನಲ್ಲಿ check ಮಾಡಿ."
+    }
+  ],
+  "mindmap": {
+    "label": "ಪ್ರಾಮಾಣಿಕ literature work",
+    "children": [
+      {
+        "label": "Search",
+        "children": [
+          {
+            "label": "AI keywords suggest ಮಾಡುತ್ತೆ"
+          },
+          {
+            "label": "PubMed papers ಹುಡುಕುತ್ತೆ"
+          },
+          {
+            "label": "AND / OR"
+          }
+        ]
+      },
+      {
+        "label": "Check",
+        "children": [
+          {
+            "label": "DOI ತೆರೆಯಿರಿ"
+          },
+          {
+            "label": "Title, authors, year ಹೋಲಿಸಿ"
+          },
+          {
+            "label": "Abstract ಓದಿ"
+          }
+        ]
+      },
+      {
+        "label": "Summary",
+        "children": [
+          {
+            "label": "ಯಾರು, ಎಷ್ಟು ಸಮಯ, ಎಷ್ಟು ಗಟ್ಟಿ, ಮಿತಿಗಳು"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "AI ಇಂದ keywords ತಗೊಳ್ಳಿ. Papers ಅನ್ನ PubMed ನಲ್ಲಿ ಹುಡುಕಿ.",
+    "ಪ್ರತಿ DOI ತೆರೆದು title, authors, year ಹೋಲಿಸಿ.",
+    "ನಿಜವಾದ paper ನಿಮ್ಮ ಮಾತನ್ನ support ಕೂಡ ಮಾಡಬೇಕು.",
+    "AI summary ಅನ್ನ abstract ಜೊತೆ ಹೋಲಿಸಿ."
+  ]
+}

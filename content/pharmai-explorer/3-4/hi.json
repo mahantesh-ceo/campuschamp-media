@@ -1,0 +1,287 @@
+{
+  "translatedSections": [
+    "hook",
+    "learn",
+    "bites",
+    "glossary",
+    "mistakes",
+    "quiz",
+    "mindmap",
+    "summary"
+  ],
+  "hook": {
+    "title": "तीन lines, और computer hello बोलता है",
+    "md": "अब तक आपने AI से चीज़ें माँगीं। अब आप computer को ठीक-ठीक बताएँगे कि क्या करना है। कुछ install नहीं करना, maths भी नहीं, बस तीन lines। ये इसी page में चलती हैं।"
+  },
+  "learn": [
+    "पहली Python lines लिखना और चलाना",
+    "Program और chatbot का फर्क बताना",
+    "Pathway पर अगला step चुनना"
+  ],
+  "bites": [
+    {
+      "id": "b1",
+      "title": "AI code लिख देता है, तो सीखें क्यों?",
+      "md": "Chatbot से 200 bills जोड़ने को कहें, तो वह अंदाज़ा लगा सकता है। **Program** उन्हें **हर बार** एक ही तरीके से जोड़ता है।\n\n| Chatbot | Program |\n|---|---|\n| अगले शब्दों का अंदाज़ा लगाता है | आपके steps ठीक वैसे ही करता है |\n| जवाब बदल सकता है | Input वही, तो output भी वही |\n| Draft और ideas के लिए अच्छा | गिनने और check करने के लिए अच्छा |\n\nAI आपके लिए code लिख सकता है। पर आप उसे **पढ़** नहीं सकते, तो गलती भी नहीं पकड़ सकते। दवा की जानकारी वाला नियम यहाँ भी है: **भरोसे से पहले check**।\n\nशुरुआत के लिए **Python** लोकप्रिय है, क्योंकि यह लगभग English जैसी पढ़ी जाती है।",
+      "listen": [
+        {
+          "say": "Chatbot अंदाज़ा लगाता है। Program आपके steps हर बार ठीक वैसे ही करता है।"
+        },
+        {
+          "say": "Code पढ़ना आता है, तो AI की गलती पकड़ सकते हैं।"
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "Campus Pharmacy को हर शाम 200 bills एक ही तरीके से जोड़ने हैं। सबसे सही क्या है?",
+        "options": [
+          "एक छोटा program",
+          "अंदाज़ा लगाने वाला chatbot",
+          "एक poster",
+          "Clerk का अंदाज़ा"
+        ],
+        "answer": 0,
+        "why": "वही steps, वही result, हर शाम।"
+      }
+    },
+    {
+      "id": "b2",
+      "title": "नाम, message और print",
+      "md": "इसे recipe की तरह ऊपर से नीचे पढ़ें:\n\n```python\nname = \"Raj\"\nmessage = \"Hello \" + name\nprint(message)\n```\n\n- Line 1 `Raj` text को `name` नाम के डिब्बे में रखती है। ऐसे डिब्बे को **variable** कहते हैं।\n- Line 2 `Hello ` और नाम को जोड़कर `message` में रखती है।\n- Line 3, `print()`, उसे screen पर **दिखाती** है: `Hello Raj`।\n\nText **quotation marks** में लिखा जाता है। Python **ऊपर से, एक-एक line** चलाता है, इसलिए डिब्बा इस्तेमाल से पहले भरा होना चाहिए।",
+      "listen": [
+        {
+          "say": "Variable एक नाम वाला डिब्बा है, जिसमें value रहती है।"
+        },
+        {
+          "say": "Print value को screen पर दिखाता है। Python ऊपर से एक-एक line चलाता है।"
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "Hello Raj print करने वाला program बनाइए। एक line की ज़रूरत नहीं है।",
+        "lines": [
+          {
+            "text": "name = \"Raj\"",
+            "indent": 0
+          },
+          {
+            "text": "message = \"Hello \" + name",
+            "indent": 0
+          },
+          {
+            "text": "print(message)",
+            "indent": 0
+          }
+        ],
+        "distractors": [
+          "print(mesage)"
+        ]
+      }
+    },
+    {
+      "id": "b3",
+      "title": "छूटा हुआ हिस्सा भरें",
+      "md": "Python calculate भी करता है। Numbers पर quotation marks **नहीं** लगते।\n\n```python\nstrips = 12\ntablets_per_strip = 10\ntotal = strips * tablets_per_strip\nprint(total)\n```\n\nयह `120` print करता है।\n\n- `*` का मतलब गुणा\n- `+` numbers जोड़ता है, और दो text को भी जोड़ता है\n- variable के नाम में space नहीं होता, इसलिए `tablets_per_strip` लिखते हैं\n\n12 को 20 कर दें, तो program नया total खुद देगा। Variable की यही ताकत है: एक जगह बदलें, बाकी अपने आप।",
+      "listen": [
+        {
+          "say": "Numbers बिना quotation marks के लिखते हैं। Star का मतलब गुणा है।"
+        },
+        {
+          "say": "Number एक जगह बदलें, total अपने आप बदल जाता है।"
+        }
+      ],
+      "check": {
+        "type": "fill",
+        "prompt": "Program पूरा करें, ताकि 50 दिखे। आखिरी खाली जगह में पूरी line लिखें।",
+        "template": "strips = 5\ntotal = strips ___ 10\n___",
+        "blanks": [
+          [
+            "*"
+          ],
+          [
+            "print(total)",
+            "print( total )",
+            "print (total)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b4",
+      "title": "अब खुद लिखें",
+      "md": "अब आपकी बारी। Campus Pharmacy में masks के **8** boxes हैं, हर box में **25** masks।\n\nTotal निकालकर print करने वाला program लिखें। पिछले bite की तरह variables इस्तेमाल करें।\n\nफिर **Run** दबाएँ। लाल error आए, तो घबराएँ नहीं। Code लिखने वाला हर इंसान रोज़ errors देखता है। Message की **आखिरी line** पहले पढ़ें, वही बताती है कि क्या गलत हुआ।\n\nआम कारण:\n\n- दो जगह नाम की spelling अलग\n- bracket छूट गया\n- `Print` में बड़ा P",
+      "listen": [
+        {
+          "say": "Program लिखें, run दबाएँ, और error की आखिरी line पहले पढ़ें।"
+        },
+        {
+          "say": "Error आना आम बात है। Code लिखने वाला हर इंसान रोज़ देखता है।"
+        }
+      ],
+      "check": {
+        "type": "write",
+        "prompt": "कुल masks निकालें (25 वाले 8 boxes) और सिर्फ total print करें।",
+        "starterCode": "boxes = 8\nmasks_per_box = 25\n",
+        "expectedOutput": "200",
+        "hints": [
+          "total नाम का तीसरा variable बनाएँ।",
+          "* से गुणा करें: total = boxes * masks_per_box",
+          "आखिर में print(total) लिखें।"
+        ],
+        "mustContain": [
+          "*",
+          "print"
+        ]
+      }
+    },
+    {
+      "id": "b5",
+      "title": "Pathway आगे कहाँ जाता है",
+      "md": "यह **AI in Pharmacy** यानी पहले level का आखिरी bite है। Pathway में चार levels हैं:\n\n| Level | नाम | आप क्या करेंगे |\n|---|---|---|\n| 1 | **AI in Pharmacy** | बिना code के AI को safe तरीके से इस्तेमाल करना |\n| 2 | **Python Foundations for Pharmacy** | पहली line से Python सीखना |\n| 3 | **Applied Pharma Data** | Statistics, clinical data, आसान machine learning |\n| 4 | **Industry & Research Capstone** | QSAR, drug safety signals और एक portfolio project |\n\nआज कौन से levels खुले हैं, यह Pathway page पर दिखता है।\n\n**अब:** इस level का free assessment दें। **70% या ज़्यादा** score करें, और आपका certificate तैयार।",
+      "listen": [
+        {
+          "say": "अगला level है Python Foundations for Pharmacy, बिल्कुल पहली line से।"
+        },
+        {
+          "say": "Free assessment दें, और certificate के लिए seventy percent या ज़्यादा score करें।"
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "यह level पूरा हुआ, और अब code पढ़ना-लिखना सीखना है। अगला level?",
+        "options": [
+          "Applied Pharma Data",
+          "Industry & Research Capstone",
+          "AI in Pharmacy",
+          "Python Foundations for Pharmacy"
+        ],
+        "answer": 3,
+        "why": "यह पहली line से शुरू होता है, और आगे के levels इसी पर बने हैं।"
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Program",
+      "meaning": "Computer के लिए ठीक-ठीक steps, ऐसी भाषा में जिसे वह चला सके"
+    },
+    {
+      "term": "Python",
+      "meaning": "पढ़ने में आसान, लोकप्रिय programming language"
+    },
+    {
+      "term": "Variable",
+      "meaning": "नाम वाला डिब्बा, जिसमें value रहती है"
+    },
+    {
+      "term": "print()",
+      "meaning": "Value को screen पर दिखाने वाला instruction"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Print में बड़ा P",
+      "see": "NameError: name 'Print' is not defined",
+      "fix": "print छोटे अक्षरों में लिखें"
+    },
+    {
+      "mistake": "Number को quotation marks में लिखना",
+      "see": "\"5\" * 3 से 555 मिलता है, 15 नहीं",
+      "fix": "5 को बिना quotation marks लिखें"
+    },
+    {
+      "mistake": "डिब्बा भरने से पहले इस्तेमाल करना",
+      "see": "NameError, क्योंकि नाम अभी पता नहीं",
+      "fix": "पहले variable बनाएँ"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "print(\"Hello\") क्या करता है?",
+      "options": [
+        "कागज़ पर छापता है",
+        "Screen पर Hello दिखाता है",
+        "Hello मिटा देता है",
+        "Chatbot से पूछता है"
+      ],
+      "answer": 1,
+      "why": "print() value को screen पर दिखाता है।"
+    },
+    {
+      "q": "strips = 3 और total = strips * 10। total कितना है?",
+      "options": [
+        "13",
+        "310",
+        "30",
+        "3"
+      ],
+      "answer": 2,
+      "why": "Star गुणा करता है: 3 गुणा 10 यानी 30।"
+    },
+    {
+      "q": "AI code लिख सकता है, तो पढ़ना क्यों सीखें?",
+      "options": [
+        "ताकि उसकी गलती पकड़ सकें",
+        "AI code नहीं लिख सकता",
+        "Code हमेशा सही होता है",
+        "तेज़ type करने के लिए"
+      ],
+      "answer": 0,
+      "why": "जो पढ़ सकते हैं, वही check कर सकते हैं।"
+    }
+  ],
+  "mindmap": {
+    "label": "पहला Python",
+    "children": [
+      {
+        "label": "Program",
+        "children": [
+          {
+            "label": "हर बार वही steps"
+          },
+          {
+            "label": "ऊपर से चलता है"
+          }
+        ]
+      },
+      {
+        "label": "हिस्से",
+        "children": [
+          {
+            "label": "Variable: नाम वाला डिब्बा"
+          },
+          {
+            "label": "Text quotation marks में"
+          },
+          {
+            "label": "print()"
+          }
+        ]
+      },
+      {
+        "label": "Pathway",
+        "children": [
+          {
+            "label": "AI in Pharmacy"
+          },
+          {
+            "label": "Python Foundations for Pharmacy"
+          },
+          {
+            "label": "Applied Pharma Data"
+          },
+          {
+            "label": "Industry & Research Capstone"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "Program ठीक-ठीक steps करता है और हर बार वही result देता है।",
+    "Variable value रखता है, और print() उसे दिखाता है।",
+    "Error की आखिरी line पहले पढ़ें।",
+    "अगला level: Python Foundations for Pharmacy।"
+  ]
+}

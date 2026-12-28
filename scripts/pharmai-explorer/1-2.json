@@ -1,0 +1,167 @@
+{
+  "course": "pharmai-explorer",
+  "lesson": "1-2",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "en",
+      "tts": [
+        "A chatbot writes one small piece at a time, called a token. Each time it picks a piece that is likely to come next.",
+        "It writes what is likely. That is not the same as what is true."
+      ],
+      "display": [
+        "A chatbot writes one small piece at a time, called a token. Each time it picks a piece that is likely to come next.",
+        "It writes what is likely. That is not the same as what is true."
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "en",
+      "tts": [
+        "A false statement that sounds like a fact is called a hallucination.",
+        "Be extra careful with numbers, references and rare topics."
+      ],
+      "display": [
+        "A false statement that sounds like a fact is called a hallucination.",
+        "Be extra careful with numbers, references and rare topics."
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "en",
+      "tts": [
+        "In one study, eighteen percent of GPT-4 references were made up. In the older version it was fifty-five percent.",
+        "Versions will change. The habit stays the same: check before you use."
+      ],
+      "display": [
+        "In one study, eighteen percent of GPT-4 references were made up. In the older version it was fifty-five percent.",
+        "Versions will change. The habit stays the same: check before you use."
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "en",
+      "tts": [
+        "Tone tells you nothing. Look for the lines that could hurt or mislead someone if they are wrong.",
+        "Doses, references and legal claims must always be checked."
+      ],
+      "display": [
+        "Tone tells you nothing. Look for the lines that could hurt or mislead someone if they are wrong.",
+        "Doses, references and legal claims must always be checked."
+      ]
+    },
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "hi",
+      "tts": [
+        "Chatbot एक बार में एक छोटा टुकड़ा लिखता है, जिसे token कहते हैं। हर बार वह ऐसा टुकड़ा चुनता है, जिसके आगे आने की संभावना हो।",
+        "वह वही लिखता है जो likely है। Likely होना और सच होना एक बात नहीं है।"
+      ],
+      "display": [
+        "Chatbot एक बार में एक छोटा टुकड़ा लिखता है, जिसे token कहते हैं। हर बार वह ऐसा टुकड़ा चुनता है, जिसके आगे आने की संभावना हो।",
+        "वह वही लिखता है जो likely है। Likely होना और सच होना एक बात नहीं है।"
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "hi",
+      "tts": [
+        "Fact जैसी लगने वाली गलत बात को hallucination कहते हैं।",
+        "Numbers, references और rare topics में ज़्यादा सावधान रहें।"
+      ],
+      "display": [
+        "Fact जैसी लगने वाली गलत बात को hallucination कहते हैं।",
+        "Numbers, references और rare topics में ज़्यादा सावधान रहें।"
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "hi",
+      "tts": [
+        "एक study में GPT-4 के अठारह percent references बनाए हुए थे। पुराने version में पचपन percent।",
+        "Versions बदलेंगे। आदत वही रहेगी: इस्तेमाल से पहले check करें।"
+      ],
+      "display": [
+        "एक study में GPT-4 के अठारह percent references बनाए हुए थे। पुराने version में पचपन percent।",
+        "Versions बदलेंगे। आदत वही रहेगी: इस्तेमाल से पहले check करें।"
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "hi",
+      "tts": [
+        "Tone से कुछ पता नहीं चलता। वे lines ढूँढें, जो गलत हों तो किसी को नुकसान या धोखा हो सकता है।",
+        "Dose, references और कानून की बातें हमेशा check करें।"
+      ],
+      "display": [
+        "Tone से कुछ पता नहीं चलता। वे lines ढूँढें, जो गलत हों तो किसी को नुकसान या धोखा हो सकता है।",
+        "Dose, references और कानून की बातें हमेशा check करें।"
+      ]
+    },
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "kn",
+      "tts": [
+        "Chatbot ಒಂದು ಸಲಕ್ಕೆ ಒಂದು ಚಿಕ್ಕ ತುಂಡು ಬರೆಯುತ್ತೆ, ಅದನ್ನ token ಅಂತಾರೆ. ಪ್ರತಿ ಸಲ ಮುಂದೆ ಬರೋ ಸಾಧ್ಯತೆ ಇರೋ ತುಂಡನ್ನ ಆರಿಸುತ್ತೆ.",
+        "ಯಾವುದು likely ಅದನ್ನ ಬರೆಯುತ್ತೆ. Likely ಅಂದ್ರೆ ನಿಜ ಅಂತ ಅಲ್ಲ."
+      ],
+      "display": [
+        "Chatbot ಒಂದು ಸಲಕ್ಕೆ ಒಂದು ಚಿಕ್ಕ ತುಂಡು ಬರೆಯುತ್ತೆ, ಅದನ್ನ token ಅಂತಾರೆ. ಪ್ರತಿ ಸಲ ಮುಂದೆ ಬರೋ ಸಾಧ್ಯತೆ ಇರೋ ತುಂಡನ್ನ ಆರಿಸುತ್ತೆ.",
+        "ಯಾವುದು likely ಅದನ್ನ ಬರೆಯುತ್ತೆ. Likely ಅಂದ್ರೆ ನಿಜ ಅಂತ ಅಲ್ಲ."
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "kn",
+      "tts": [
+        "Fact ತರಹ ಕೇಳಿಸೋ ತಪ್ಪು ಮಾತನ್ನ hallucination ಅಂತಾರೆ.",
+        "Numbers, references ಮತ್ತು rare topics ಬಗ್ಗೆ ಹೆಚ್ಚು ಎಚ್ಚರ ಇರಲಿ."
+      ],
+      "display": [
+        "Fact ತರಹ ಕೇಳಿಸೋ ತಪ್ಪು ಮಾತನ್ನ hallucination ಅಂತಾರೆ.",
+        "Numbers, references ಮತ್ತು rare topics ಬಗ್ಗೆ ಹೆಚ್ಚು ಎಚ್ಚರ ಇರಲಿ."
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "kn",
+      "tts": [
+        "ಒಂದು study ನಲ್ಲಿ GPT-4 ನ ಹದಿನೆಂಟು percent references ಕಟ್ಟಿದ್ದು. ಹಳೆಯ version ನಲ್ಲಿ ಐವತ್ತೈದು percent.",
+        "Versions ಬದಲಾಗ್ತವೆ. ಅಭ್ಯಾಸ ಅದೇ ಇರಲಿ: ಬಳಸೋ ಮುಂಚೆ check ಮಾಡಿ."
+      ],
+      "display": [
+        "ಒಂದು study ನಲ್ಲಿ GPT-4 ನ ಹದಿನೆಂಟು percent references ಕಟ್ಟಿದ್ದು. ಹಳೆಯ version ನಲ್ಲಿ ಐವತ್ತೈದು percent.",
+        "Versions ಬದಲಾಗ್ತವೆ. ಅಭ್ಯಾಸ ಅದೇ ಇರಲಿ: ಬಳಸೋ ಮುಂಚೆ check ಮಾಡಿ."
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "kn",
+      "tts": [
+        "Tone ನಿಂದ ಏನೂ ಗೊತ್ತಾಗಲ್ಲ. ತಪ್ಪಾದ್ರೆ ಯಾರಿಗಾದ್ರೂ ಹಾನಿ ಅಥವಾ ಮೋಸ ಆಗೋ lines ಹುಡುಕಿ.",
+        "Dose, references ಮತ್ತು ಕಾನೂನಿನ ಮಾತುಗಳನ್ನ ಯಾವಾಗಲೂ check ಮಾಡಿ."
+      ],
+      "display": [
+        "Tone ನಿಂದ ಏನೂ ಗೊತ್ತಾಗಲ್ಲ. ತಪ್ಪಾದ್ರೆ ಯಾರಿಗಾದ್ರೂ ಹಾನಿ ಅಥವಾ ಮೋಸ ಆಗೋ lines ಹುಡುಕಿ.",
+        "Dose, references ಮತ್ತು ಕಾನೂನಿನ ಮಾತುಗಳನ್ನ ಯಾವಾಗಲೂ check ಮಾಡಿ."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "course": "pharmai-explorer",
+  "lesson": "1-3",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "en",
+      "tts": [
+        "AlphaFold predicts the shape of a protein from its amino acid sequence.",
+        "A predicted shape helps design a medicine. It is a starting point, not a medicine."
+      ],
+      "display": [
+        "AlphaFold predicts the shape of a protein from its amino acid sequence.",
+        "A predicted shape helps design a medicine. It is a starting point, not a medicine."
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "en",
+      "tts": [
+        "One medicine designed with AI has reached phase two trials. Its authors still ask for larger and longer trials.",
+        "AI can shorten the search. It can't skip the proof."
+      ],
+      "display": [
+        "One medicine designed with AI has reached phase two trials. Its authors still ask for larger and longer trials.",
+        "AI can shorten the search. It can't skip the proof."
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "en",
+      "tts": [
+        "AI is used in lab work, in trials, in manufacturing and after the medicine is sold.",
+        "Watching the safety of a medicine after sale is called pharmacovigilance."
+      ],
+      "display": [
+        "AI is used in lab work, in trials, in manufacturing and after the medicine is sold.",
+        "Watching the safety of a medicine after sale is called pharmacovigilance."
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "en",
+      "tts": [
+        "Ask which stage, how many people, and who says so.",
+        "Slow down when you see words like cures, or one hundred percent accurate."
+      ],
+      "display": [
+        "Ask which stage, how many people, and who says so.",
+        "Slow down when you see words like cures, or one hundred percent accurate."
+      ]
+    },
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "hi",
+      "tts": [
+        "AlphaFold amino acid sequence से protein का shape predict करता है।",
+        "Predicted shape दवा design करने में मदद करता है। वह शुरुआत है, दवा नहीं।"
+      ],
+      "display": [
+        "AlphaFold amino acid sequence से protein का shape predict करता है।",
+        "Predicted shape दवा design करने में मदद करता है। वह शुरुआत है, दवा नहीं।"
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "hi",
+      "tts": [
+        "AI से design हुई एक दवा phase two trials तक पहुँची है। उसके authors अब भी बड़े और लंबे trials माँगते हैं।",
+        "AI ढूँढना तेज़ कर सकता है, पर सबूत को skip नहीं कर सकता।"
+      ],
+      "display": [
+        "AI से design हुई एक दवा phase two trials तक पहुँची है। उसके authors अब भी बड़े और लंबे trials माँगते हैं।",
+        "AI ढूँढना तेज़ कर सकता है, पर सबूत को skip नहीं कर सकता।"
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "hi",
+      "tts": [
+        "AI lab के काम में, trials में, manufacturing में और दवा बिकने के बाद भी इस्तेमाल होता है।",
+        "बिकने के बाद दवा की safety पर नज़र रखने को pharmacovigilance कहते हैं।"
+      ],
+      "display": [
+        "AI lab के काम में, trials में, manufacturing में और दवा बिकने के बाद भी इस्तेमाल होता है।",
+        "बिकने के बाद दवा की safety पर नज़र रखने को pharmacovigilance कहते हैं।"
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "hi",
+      "tts": [
+        "पूछें: कौन सी stage, कितने लोग, और कौन कह रहा है।",
+        "Cures या one hundred percent accurate जैसे शब्द दिखें, तो रुकिए।"
+      ],
+      "display": [
+        "पूछें: कौन सी stage, कितने लोग, और कौन कह रहा है।",
+        "Cures या one hundred percent accurate जैसे शब्द दिखें, तो रुकिए।"
+      ]
+    },
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "kn",
+      "tts": [
+        "AlphaFold amino acid sequence ನಿಂದ protein ಆಕಾರ predict ಮಾಡುತ್ತೆ.",
+        "Predict ಮಾಡಿದ ಆಕಾರ ಔಷಧಿ design ಮಾಡೋಕೆ ಸಹಾಯ ಮಾಡುತ್ತೆ. ಅದು ಆರಂಭ, ಔಷಧಿ ಅಲ್ಲ."
+      ],
+      "display": [
+        "AlphaFold amino acid sequence ನಿಂದ protein ಆಕಾರ predict ಮಾಡುತ್ತೆ.",
+        "Predict ಮಾಡಿದ ಆಕಾರ ಔಷಧಿ design ಮಾಡೋಕೆ ಸಹಾಯ ಮಾಡುತ್ತೆ. ಅದು ಆರಂಭ, ಔಷಧಿ ಅಲ್ಲ."
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "kn",
+      "tts": [
+        "AI design ಮಾಡಿದ ಒಂದು ಔಷಧಿ phase two trials ತಲುಪಿದೆ. ಅದರ authors ಇನ್ನೂ ದೊಡ್ಡ, ಉದ್ದ trials ಬೇಕು ಅಂತಾರೆ.",
+        "AI ಹುಡುಕಾಟ ಬೇಗ ಮಾಡಬಹುದು, ಆದ್ರೆ ಪುರಾವೆ ಬಿಡೋಕಾಗಲ್ಲ."
+      ],
+      "display": [
+        "AI design ಮಾಡಿದ ಒಂದು ಔಷಧಿ phase two trials ತಲುಪಿದೆ. ಅದರ authors ಇನ್ನೂ ದೊಡ್ಡ, ಉದ್ದ trials ಬೇಕು ಅಂತಾರೆ.",
+        "AI ಹುಡುಕಾಟ ಬೇಗ ಮಾಡಬಹುದು, ಆದ್ರೆ ಪುರಾವೆ ಬಿಡೋಕಾಗಲ್ಲ."
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "kn",
+      "tts": [
+        "AI lab ಕೆಲಸದಲ್ಲಿ, trials ನಲ್ಲಿ, manufacturing ನಲ್ಲಿ ಮತ್ತು ಔಷಧಿ ಮಾರಾಟ ಆದ್ಮೇಲೂ ಬಳಕೆ ಆಗುತ್ತೆ.",
+        "ಮಾರಾಟ ಆದ್ಮೇಲೆ ಔಷಧಿಯ safety ಗಮನಿಸೋದನ್ನ pharmacovigilance ಅಂತಾರೆ."
+      ],
+      "display": [
+        "AI lab ಕೆಲಸದಲ್ಲಿ, trials ನಲ್ಲಿ, manufacturing ನಲ್ಲಿ ಮತ್ತು ಔಷಧಿ ಮಾರಾಟ ಆದ್ಮೇಲೂ ಬಳಕೆ ಆಗುತ್ತೆ.",
+        "ಮಾರಾಟ ಆದ್ಮೇಲೆ ಔಷಧಿಯ safety ಗಮನಿಸೋದನ್ನ pharmacovigilance ಅಂತಾರೆ."
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "kn",
+      "tts": [
+        "ಕೇಳಿ: ಯಾವ stage, ಎಷ್ಟು ಜನ, ಯಾರು ಹೇಳ್ತಿದ್ದಾರೆ.",
+        "Cures ಅಥವಾ one hundred percent accurate ತರಹದ ಪದ ಕಂಡ್ರೆ ನಿಧಾನಿಸಿ."
+      ],
+      "display": [
+        "ಕೇಳಿ: ಯಾವ stage, ಎಷ್ಟು ಜನ, ಯಾರು ಹೇಳ್ತಿದ್ದಾರೆ.",
+        "Cures ಅಥವಾ one hundred percent accurate ತರಹದ ಪದ ಕಂಡ್ರೆ ನಿಧಾನಿಸಿ."
+      ]
+    }
+  ]
+}

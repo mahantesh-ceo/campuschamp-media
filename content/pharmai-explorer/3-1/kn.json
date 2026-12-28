@@ -1,0 +1,294 @@
+{
+  "translatedSections": [
+    "hook",
+    "learn",
+    "bites",
+    "glossary",
+    "mistakes",
+    "quiz",
+    "mindmap",
+    "summary"
+  ],
+  "hook": {
+    "title": "ಒಂದು paste, ಅಷ್ಟೇ, ಕೈ ತಪ್ಪಿತು",
+    "md": "Raj ಗೆ ಒಂದು ಕಷ್ಟದ prescription ಬಗ್ಗೆ ಸಹಾಯ ಬೇಕು. ಅದರ photo ತೆಗೆದು chatbot ಗೆ upload ಮಾಡ್ತಾನೆ. Photo ನಲ್ಲಿ ಹೆಸರು, phone number, ಕಾಯಿಲೆ ಇದೆ. ಉತ್ತರ ಸಿಕ್ಕಿತು, ಆದ್ರೆ photo ವಾಪಸ್ ತಗೊಳ್ಳೋಕಾಗಲ್ಲ. ಕಾನೂನು ಯಾವುದನ್ನ personal data ಅನ್ನುತ್ತೆ, ಅದನ್ನ share **ಮಾಡದೆ** ಹೇಗೆ ಸಹಾಯ ಪಡೆಯೋದು ಅಂತ ಈ lesson ನಲ್ಲಿ ಕಲಿಯೋಣ."
+  },
+  "learn": [
+    "Personal data ಗುರುತಿಸೋದು",
+    "AI ಕೇಳೋ ಮುಂಚೆ ಗುರುತು ತೆಗೆಯೋದು",
+    "ಒಳ್ಳೆ consent ಹೇಗಿರುತ್ತೆ ಅಂತ ಹೇಳೋದು"
+  ],
+  "bites": [
+    {
+      "id": "b1",
+      "title": "Personal data ಅಂದ್ರೆ ಯಾವುದು",
+      "md": "India ದ privacy ಕಾನೂನು **Digital Personal Data Protection Act, 2023**, ಅಂದ್ರೆ **DPDP Act**.\n\nಅದರ ಪ್ರಕಾರ, ಯಾವ data ಇಂದ ಒಬ್ಬ ವ್ಯಕ್ತಿಯನ್ನ **ಗುರುತಿಸಬಹುದೋ** ಅದು **personal data**.\n\n| ಸ್ಪಷ್ಟವಾಗಿ personal | ಸೇರಿಸಿದಾಗ personal |\n|---|---|\n| ಹೆಸರು, phone number, photo | ವಯಸ್ಸು + ಚಿಕ್ಕ ಊರು + rare ಕಾಯಿಲೆ |\n| ವಿಳಾಸ, ಹೆಸರಿರೋ prescription | Bed number + date + hospital |\n\nಎರಡನೇ column ಆಶ್ಚರ್ಯ ಮಾಡುತ್ತೆ. ಹೆಸರಿಲ್ಲ, ಆದ್ರೂ ಅಕ್ಕಪಕ್ಕದವರು ಊಹಿಸಬಹುದು.\n\nAct **digital** data ಗೆ ಅನ್ವಯ, ನಂತರ **digital** ಮಾಡಿದ paper ಗೂ ಅನ್ವಯ. Prescription photo ತೆಗೆಯೋದು ಅಂದ್ರೆ ಅದನ್ನ digital ಮಾಡಿದ ಹಾಗೆ.",
+      "listen": [
+        {
+          "say": "ಒಬ್ಬ ವ್ಯಕ್ತಿಯನ್ನ ಗುರುತಿಸಬಹುದಾದ ಯಾವುದೇ data, personal data."
+        },
+        {
+          "say": "ಚಿಕ್ಕ ಚಿಕ್ಕ ವಿವರಗಳು ಸೇರಿದ್ರೂ ಒಬ್ಬ ವ್ಯಕ್ತಿಯನ್ನ ತೋರಿಸಬಹುದು."
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "ಇವುಗಳಲ್ಲಿ ಯಾವುದು personal data ಅಲ್ಲ?",
+        "options": [
+          "ಹೆಸರಿರೋ prescription photo",
+          "May ನಲ್ಲಿ ಮಾರಿದ paracetamol ಒಟ್ಟು strips",
+          "Customer ನ phone number",
+          "\"Ward 3 ರಲ್ಲಿ ಈ rare ಕಾಯಿಲೆ ಇರೋ ಒಬ್ಬರೇ patient\""
+        ],
+        "answer": 1,
+        "why": "ಪೂರ್ತಿ ಅಂಗಡಿಯ total ಯಾರನ್ನೂ ತೋರಿಸಲ್ಲ. ಉಳಿದ ಮೂರು ಒಬ್ಬ ವ್ಯಕ್ತಿಗೆ ತಲುಪಿಸಬಹುದು."
+      }
+    },
+    {
+      "id": "b2",
+      "title": "Chatbot ಗೆ ಏನನ್ನ ಎಂದೂ ಹಾಕಬಾರದು",
+      "md": "Public chatbot ನಲ್ಲಿ type ಮಾಡಿದ ತಕ್ಷಣ text **ನಿಮ್ಮ phone ಬಿಟ್ಟು** ಒಂದು company ಯ computers ಗೆ ಹೋಗುತ್ತೆ. ಅಲ್ಲಿ ಎಷ್ಟು ದಿನ ಇರುತ್ತೆ ಅಂತ ಖಚಿತವಾಗಿ ಹೇಳೋಕಾಗಲ್ಲ.\n\nಹಾಗಾಗಿ ಇವನ್ನ ಎಂದೂ ಹಾಕಬೇಡಿ:\n\n- ಹೆಸರು, phone number, ವಿಳಾಸ, ID number\n- prescription, report ಅಥವಾ patient photo\n- ಸರಿಯಾದ ಹುಟ್ಟಿದ ದಿನಾಂಕ, hospital number\n- ನೀವು ಕೆಲಸ ಮಾಡೋ ಜಾಗದ private files\n\nಏನು ಹಾಕಬಹುದು? ಒಂದು **general ಪ್ರಶ್ನೆ**: `What should a leaflet about eye drops explain?`\n\n**Counter test:** ಈ text ಅನ್ನ ತುಂಬಿದ ಅಂಗಡಿಯಲ್ಲಿ ಜೋರಾಗಿ ಓದ್ತೀರಾ? ಇಲ್ಲ ಅಂದ್ರೆ paste ಮಾಡಬೇಡಿ.",
+      "listen": [
+        {
+          "say": "Patient ಹೆಸರು, number, photo ಅಥವಾ report ಎಂದೂ paste ಮಾಡಬೇಡಿ."
+        },
+        {
+          "say": "ತುಂಬಿದ ಅಂಗಡಿಯಲ್ಲಿ ಜೋರಾಗಿ ಓದಲ್ಲ ಅಂದ್ರೆ paste ಮಾಡಬೇಡಿ."
+        }
+      ],
+      "check": {
+        "type": "spot",
+        "prompt": "Raj ಇದನ್ನ chatbot ಗೆ ಕಳಿಸೋನಿದ್ದಾನೆ. Patient privacy leak ಮಾಡೋ ಎಲ್ಲಾ lines ಮೇಲೆ tap ಮಾಡಿ.",
+        "lines": [
+          "Act as a pharmacy teacher.",
+          "ನನ್ನ customer Sunita Rao, Vidyanagar, phone 98xxxxxx10, ಅವರಿಗೆ epilepsy ಇದೆ.",
+          "Dose ಯಾಕೆ ತಪ್ಪಿಸಬಾರದು ಅಂತ ಸರಳವಾಗಿ ವಿವರಿಸು.",
+          "ಇದು ಅವರ prescription photo."
+        ],
+        "wrong": [
+          1,
+          3
+        ],
+        "why": "ಹೆಸರು, ಏರಿಯಾ, phone, ಕಾಯಿಲೆ, photo ಎಲ್ಲಾ personal data. ಒಳ್ಳೆ ಉತ್ತರಕ್ಕೆ ಉಳಿದ ಎರಡು lines ಸಾಕು."
+      }
+    },
+    {
+      "id": "b3",
+      "title": "ವ್ಯಕ್ತಿಯನ್ನ ತೆಗೆಯಿರಿ, ಪ್ರಶ್ನೆ ಇಡಿ",
+      "md": "ವ್ಯಕ್ತಿಯನ್ನ ತೋರಿಸೋ ವಿವರಗಳನ್ನ ತೆಗೆಯೋದನ್ನ **anonymise** ಮಾಡೋದು ಅಂತಾರೆ.\n\n**ಮೊದಲು:** \"Sunita Rao, 34, Vidyanagar, epilepsy ಗೆ tablet X ತಗೊಳ್ತಾರೆ, 5 March ಗೆ ಮದುವೆ. ಅವರು doctor ಅನ್ನ ಏನು ಕೇಳಬೇಕು?\"\n\n**ಆಮೇಲೆ:** \"Epilepsy ಔಷಧಿ ತಗೊಳ್ಳೋ adult, ಜೀವನದ ದೊಡ್ಡ ಬದಲಾವಣೆಗೆ ಮುಂಚೆ doctor ಅನ್ನ ಏನು ಕೇಳಬೇಕು?\"\n\nಪ್ರಶ್ನೆ ಉಳಿಯಿತು. ವ್ಯಕ್ತಿ ಮಾಯ ಆದ್ರು.\n\n1. ಕೇಳಿಕೊಳ್ಳಿ: ನಿಜವಾದ case ಬೇಕೇ ಬೇಕಾ?\n2. ಹೆಸರು, numbers, ಜಾಗ, dates ತೆಗೆಯಿರಿ.\n3. ಉಳಿದದ್ದನ್ನ general ಮಾಡಿ: \"34\" ಬದಲು \"adult\".\n4. ಮತ್ತೆ ಓದಿ. ಅಕ್ಕಪಕ್ಕದವರು ಊಹಿಸಬಹುದಾ?\n5. ಆಮೇಲೆ ಮಾತ್ರ ಕಳಿಸಿ.\n\n**ನಿಜವಾದ patient** ಬಗ್ಗೆ ತೀರ್ಮಾನಕ್ಕೆ qualified ವ್ಯಕ್ತಿಯನ್ನ ಕೇಳಿ, public chatbot ಅನ್ನ ಅಲ್ಲ.",
+      "listen": [
+        {
+          "say": "Anonymise ಅಂದ್ರೆ ವ್ಯಕ್ತಿಯನ್ನ ತೆಗೆದು ಪ್ರಶ್ನೆ ಇಡೋದು."
+        },
+        {
+          "say": "ಇನ್ನೊಮ್ಮೆ ಓದಿ. ಅಕ್ಕಪಕ್ಕದವರು ಇನ್ನೂ ಊಹಿಸಬಹುದಾ?"
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "ಒಂದು case ಬಗ್ಗೆ chatbot ಕೇಳೋ ಮುಂಚಿನ steps ಅನ್ನ ಸರಿಯಾದ ಕ್ರಮದಲ್ಲಿ ಇಡಿ.",
+        "lines": [
+          {
+            "text": "ನಿಜವಾದ case ಬೇಕಾ ಅಂತ ಯೋಚಿಸಿ",
+            "indent": 0
+          },
+          {
+            "text": "ಹೆಸರು, numbers, ಜಾಗ, dates ತೆಗೆಯಿರಿ",
+            "indent": 0
+          },
+          {
+            "text": "ಉಳಿದ ವಿವರಗಳನ್ನ general ಮಾಡಿ",
+            "indent": 0
+          },
+          {
+            "text": "ಮತ್ತೆ ಓದಿ: ಯಾರಾದ್ರೂ ವ್ಯಕ್ತಿಯನ್ನ ಊಹಿಸಬಹುದಾ?",
+            "indent": 0
+          },
+          {
+            "text": "General ಪ್ರಶ್ನೆ ಕಳಿಸಿ",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "b4",
+      "title": "ಒಳ್ಳೆ consent ಹೇಗಿರುತ್ತೆ",
+      "md": "Campus Pharmacy ಗೆ refill reminder ಗಾಗಿ phone numbers ಬೇಕು ಅಂದುಕೊಳ್ಳಿ. ಅದಕ್ಕೆ **consent** ಬೇಕು.\n\nConsent **free, specific, informed, unconditional ಮತ್ತು unambiguous** ಆಗಿರಬೇಕು, **ಸ್ಪಷ್ಟ action** ಇಂದ ಕೊಟ್ಟಿರಬೇಕು, ಆ ಕೆಲಸಕ್ಕೆ **ಬೇಕಾದಷ್ಟು** data ಗೆ ಮಾತ್ರ ಇರಬೇಕು ಅಂತ Act ಹೇಳುತ್ತೆ.\n\n| ಒಳ್ಳೇದು | ಸರಿಯಲ್ಲ |\n|---|---|\n| \"Refill ಸಮಯ ಬಂದಾಗ SMS ಕಳಿಸಬಹುದಾ? ಹೌದು / ಇಲ್ಲ\" | ಮೊದಲೇ tick ಆಗಿರೋ box |\n| ಬರೀ phone number ಕೇಳೋದು | Contact list ಕೂಡ ಕೇಳೋದು |\n| ಆಮೇಲೆ ನಿಲ್ಲಿಸೋದು ಸುಲಭ | \"Number ಇಲ್ಲ ಅಂದ್ರೆ ಔಷಧಿ ಇಲ್ಲ\" |\n\nವ್ಯಕ್ತಿ consent **ವಾಪಸ್ ತಗೊಳ್ಳಬಹುದು**, ತನ್ನ data **ನೋಡಬಹುದು**, ಅದನ್ನ **ಸರಿಮಾಡಿ ಅಥವಾ ಅಳಿಸಿ** ಅಂತ ಕೇಳಬಹುದು.\n\nAct ಪ್ರಕಾರ **18 ಕ್ಕಿಂತ ಕಡಿಮೆ** ವಯಸ್ಸಿನವರು ಮಕ್ಕಳು, ಅವರಿಗೆ **parent** ನ verifiable consent ಬೇಕು.",
+      "listen": [
+        {
+          "say": "Consent free, specific, informed ಆಗಿರಬೇಕು, ಸ್ಪಷ್ಟ action ಇಂದ ಕೊಟ್ಟಿರಬೇಕು."
+        },
+        {
+          "say": "ಬೇಕಾದ data ಮಾತ್ರ ಕೇಳಿ. Eighteen ಕ್ಕಿಂತ ಕಡಿಮೆ ವಯಸ್ಸಿಗೆ parent ಒಪ್ಪಿಗೆ ಬೇಕು."
+        }
+      ],
+      "check": {
+        "type": "fill",
+        "prompt": "English ಪದ ಅಥವಾ number ಬರೆಯಿರಿ.",
+        "template": "ನಿಮ್ಮ data ದ ಒಂದು specific ಬಳಕೆಗೆ ಸ್ಪಷ್ಟ action ಇಂದ ಒಪ್ಪೋದನ್ನ ___ ಅಂತಾರೆ.\nDPDP Act ಪ್ರಕಾರ ___ ವರ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ ವಯಸ್ಸಿನವರು ಮಕ್ಕಳು.",
+        "blanks": [
+          [
+            "consent"
+          ],
+          [
+            "18",
+            "eighteen"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b5",
+      "title": "Data leak ಆದ್ರೆ",
+      "md": "**Personal data breach** ಅಂದ್ರೆ ಅನುಮತಿ ಇಲ್ಲದೆ personal data ಬಳಕೆ, share ಅಥವಾ ಕಳೆದುಹೋಗೋದು. Patient photos ಇರೋ phone ಕಳೆದ್ರೂ breach ಆಗಬಹುದು.\n\nOrganisation **Data Protection Board** ಗೂ, **ತೊಂದರೆ ಆದ ಜನರಿಗೂ** ತಿಳಿಸಬೇಕು ಅಂತ Act ಹೇಳುತ್ತೆ. ದಂಡ ದೊಡ್ಡದು: ಸರಿಯಾದ security ಇಡದಿದ್ರೆ **₹250 ಕೋಟಿ** ವರೆಗೆ.\n\n**ಯಾವಾಗಿಂದ?** Detailed rules **November 2025** ರಲ್ಲಿ notify ಆದವು, stages ನಲ್ಲಿ ಜಾರಿ ಆಗ್ತಿವೆ. Organisations ನ ಹೆಚ್ಚಿನ duties **May 2027** ರಿಂದ. ಒಳ್ಳೆ ಅಭ್ಯಾಸ ಇವತ್ತೇ ಶುರು ಮಾಡಿ.\n\n**ನಿಮ್ಮಿಂದ ಆದ್ರೆ:** ಮುಚ್ಚಿಡಬೇಡಿ. **ತಕ್ಷಣ** senior ಗೆ ಹೇಳಿ, ಅವರು ಕ್ರಮ ತಗೊಳ್ಳಬಹುದು.\n\nಇದು student guide, legal advice ಅಲ್ಲ.",
+      "listen": [
+        {
+          "say": "Patient data leak ಆದ್ರೆ ತಕ್ಷಣ senior ಗೆ ಹೇಳಿ. ಮುಚ್ಚಿಡಬೇಡಿ."
+        },
+        {
+          "say": "Organisations ನ ಹೆಚ್ಚಿನ duties May 2027 ರಿಂದ, ಆದ್ರೆ ಒಳ್ಳೆ ಅಭ್ಯಾಸ ಇವತ್ತಿಂದಲೇ."
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "Prescriptions photos ಇದ್ದ phone ಅನ್ನ Raj ಕಳೆದುಕೊಂಡ. ಮೊದಲು ಏನು ಮಾಡಬೇಕು?",
+        "options": [
+          "ಹೊಸ phone ತಗೊಂಡು ಸುಮ್ಮನಿರೋದು",
+          "Online post ಮಾಡೋದು",
+          "Incharge ಗೆ ತಕ್ಷಣ ಹೇಳೋದು",
+          "ಒಂದು ತಿಂಗಳು ಕಾಯೋದು"
+        ],
+        "answer": 2,
+        "why": "ಬೇಗ ಹೇಳಿದ್ರೆ pharmacy phone lock ಮಾಡಿ, ಜನರಿಗೆ ತಿಳಿಸಿ, breach report ಮಾಡಬಹುದು."
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "DPDP Act",
+      "meaning": "Digital Personal Data Protection Act, 2023: digital personal data ಬಗ್ಗೆ India ದ ಕಾನೂನು"
+    },
+    {
+      "term": "Personal data",
+      "meaning": "ಒಬ್ಬ ವ್ಯಕ್ತಿಯನ್ನ ಗುರುತಿಸಬಹುದಾದ data"
+    },
+    {
+      "term": "Consent",
+      "meaning": "ನಿಮ್ಮ data ದ ಒಂದು specific ಬಳಕೆಗೆ ಸ್ಪಷ್ಟ, ಸ್ವಂತ ಇಚ್ಛೆಯ ಒಪ್ಪಿಗೆ"
+    },
+    {
+      "term": "Anonymise",
+      "meaning": "ವ್ಯಕ್ತಿಯನ್ನ ತೋರಿಸೋ ಎಲ್ಲವನ್ನೂ ತೆಗೆಯೋದು"
+    },
+    {
+      "term": "Personal data breach",
+      "meaning": "ಅನುಮತಿ ಇಲ್ಲದೆ personal data ಬಳಕೆ, share ಅಥವಾ ಕಳೆದುಹೋಗೋದು"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "ಬರೀ ಹೆಸರು ತೆಗೆಯೋದು",
+      "see": "ವಯಸ್ಸು, ಊರು, ಕಾಯಿಲೆ ಇನ್ನೂ ವ್ಯಕ್ತಿಯನ್ನ ತೋರಿಸ್ತವೆ",
+      "fix": "ಪ್ರತಿ ವಿವರ general ಮಾಡಿ"
+    },
+    {
+      "mistake": "\"Handwriting ಓದಿಸೋಕೆ\" prescription photo upload ಮಾಡೋದು",
+      "see": "Privacy leak, ಬಹುಶಃ ತಪ್ಪು drug name ಕೂಡ",
+      "fix": "Prescriber ಗೆ call ಮಾಡಿ ಅಥವಾ senior ಅನ್ನ ಕೇಳಿ"
+    },
+    {
+      "mistake": "\"ಬೇಕಾಗಬಹುದು\" ಅಂತ extra data ತಗೊಳ್ಳೋದು",
+      "see": "ಕಾಪಾಡೋದು ಜಾಸ್ತಿ, ಕಳೆಯೋದೂ ಜಾಸ್ತಿ",
+      "fix": "ಕೆಲಸಕ್ಕೆ ಬೇಕಾದಷ್ಟು ಮಾತ್ರ ತಗೊಳ್ಳಿ"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "ಯಾವ prompt ಕಳಿಸೋದು safe?",
+      "options": [
+        "Explain how to use an inhaler to an adult",
+        "Read this photo of Mr Naik's report",
+        "Priya, Room 12, takes warfarin. Is that fine?",
+        "Here is our full customer list"
+      ],
+      "answer": 0,
+      "why": "ಇದು general ಪ್ರಶ್ನೆ, ಯಾರೊಬ್ಬರ ಬಗ್ಗೆಯೂ ಅಲ್ಲ."
+    },
+    {
+      "q": "ಒಳ್ಳೆ consent ಯಾವುದು?",
+      "options": [
+        "ಮೊದಲೇ tick ಆಗಿರೋ box",
+        "\"ಅಂಗಡಿಗೆ ಬಂದ್ರೆ ಒಪ್ಪಿದ ಹಾಗೆ\"",
+        "ಸುಮ್ಮನಿರೋದು",
+        "ಯಾಕೆ ಅಂತ ಓದಿ refill SMS ಗೆ ಹೌದು ಅನ್ನೋದು"
+      ],
+      "answer": 3,
+      "why": "ಇದು informed, specific, ಸ್ಪಷ್ಟ action ಇಂದ ಕೊಟ್ಟಿದ್ದು."
+    },
+    {
+      "q": "\"ವಯಸ್ಸು 71, Gadag ಹತ್ತಿರದ ಹಳ್ಳಿ, ಅಲ್ಲಿ ಈ ಹೊಸ injection ತಗೊಳ್ಳೋ ಒಬ್ಬರೇ patient.\" ಸಮಸ್ಯೆ ಏನು?",
+      "options": [
+        "ಏನಿಲ್ಲ, ಹೆಸರಿಲ್ಲ",
+        "ವಿವರಗಳು ಸೇರಿ ವ್ಯಕ್ತಿಯನ್ನ ಗುರುತಿಸಬಹುದು",
+        "ವಾಕ್ಯ ತುಂಬಾ ಚಿಕ್ಕದು",
+        "Prompt ನಲ್ಲಿ ಹಳ್ಳಿ ಬರೆಯಬಾರದು"
+      ],
+      "answer": 1,
+      "why": "Personal data ಆಗೋಕೆ ಹೆಸರು ಬೇಕಿಲ್ಲ."
+    }
+  ],
+  "mindmap": {
+    "label": "Patient privacy",
+    "children": [
+      {
+        "label": "DPDP Act 2023",
+        "children": [
+          {
+            "label": "ವ್ಯಕ್ತಿಯನ್ನ ಗುರುತಿಸೋ data"
+          },
+          {
+            "label": "ಹೆಚ್ಚಿನ duties May 2027 ರಿಂದ"
+          }
+        ]
+      },
+      {
+        "label": "Paste ಗೆ ಮುಂಚೆ",
+        "children": [
+          {
+            "label": "ಹೆಸರು, ಜಾಗ, dates ತೆಗೆಯಿರಿ"
+          },
+          {
+            "label": "ಅಕ್ಕಪಕ್ಕದವರ test"
+          }
+        ]
+      },
+      {
+        "label": "Consent",
+        "children": [
+          {
+            "label": "ಸ್ಪಷ್ಟ, specific, ನಿಲ್ಲಿಸೋದು ಸುಲಭ"
+          },
+          {
+            "label": "18 ಕ್ಕಿಂತ ಕಡಿಮೆ: parent ಒಪ್ಪಿಗೆ"
+          }
+        ]
+      },
+      {
+        "label": "Leak",
+        "children": [
+          {
+            "label": "ತಕ್ಷಣ senior ಗೆ ಹೇಳಿ"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "ಹೆಸರಿದ್ರೂ ಇಲ್ಲದಿದ್ರೂ, ವ್ಯಕ್ತಿಯನ್ನ ಗುರುತಿಸಬಹುದಾದ ಎಲ್ಲವೂ personal data.",
+    "Public chatbot ಗೆ patient ವಿವರ ಅಥವಾ photo ಎಂದೂ paste ಮಾಡಬೇಡಿ.",
+    "Consent free, specific, informed ಮತ್ತು ಸ್ಪಷ್ಟವಾಗಿರಬೇಕು.",
+    "Data leak ಆದ್ರೆ ತಕ್ಷಣ senior ಗೆ ಹೇಳಿ."
+  ]
+}

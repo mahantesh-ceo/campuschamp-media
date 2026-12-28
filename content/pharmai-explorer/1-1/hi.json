@@ -1,0 +1,277 @@
+{
+  "translatedSections": [
+    "hook",
+    "learn",
+    "bites",
+    "glossary",
+    "mistakes",
+    "quiz",
+    "mindmap",
+    "summary"
+  ],
+  "hook": {
+    "title": "तीन शब्द, जिन्हें सब mix कर देते हैं",
+    "md": "Campus Pharmacy में Raj एक ही सुबह तीन शब्द सुनता है: **AI**, **machine learning** और **chatbot**। एक sales वाला कहता है कि तीनों का मतलब एक ही है। ऐसा नहीं है। चार छोटे bites में आप इनका फर्क समझ जाएँगे, और दोस्त को समझा भी पाएँगे।"
+  },
+  "learn": [
+    "AI क्या है, एक वाक्य में बताना",
+    "Fixed rules और machine learning में फर्क करना",
+    "AI family में chatbot की जगह पहचानना"
+  ],
+  "bites": [
+    {
+      "id": "b1",
+      "title": "AI का मतलब",
+      "md": "**Artificial intelligence (AI)** एक computer system है, जो लोगों के तय किए goal के लिए काम करता है और **prediction, recommendation या decision** देता है।\n\nआप इससे रोज़ मिलते हैं:\n\n- phone अगला शब्द suggest करता है\n- map बताता है कि सफर में कितना समय लगेगा\n- email app junk mail को अलग कर देता है\n\nसाधारण calculator AI नहीं है। वह एक fixed calculation करता है, कुछ predict नहीं करता।\n\n**छोटा test:** पूछिए, \"क्या यह कुछ predict, recommend या decide कर रहा है?\" अगर हाँ, तो यह AI हो सकता है।",
+      "listen": [
+        {
+          "say": "AI एक computer system है, जो लोगों के तय किए goal के लिए कुछ predict, recommend या decide करता है।"
+        },
+        {
+          "say": "Phone का अगला शब्द suggest करना AI है। साधारण calculator AI नहीं है।"
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "इनमें AI का सबसे अच्छा example कौन सा है?",
+        "options": [
+          "Calculator, जो दो bills जोड़ता है",
+          "दवाओं के दाम की printed list",
+          "App, जो अगले महीने की stock ज़रूरत predict करता है",
+          "Pharmacy की दीवार पर लगी घड़ी"
+        ],
+        "answer": 2,
+        "why": "अगले महीने की ज़रूरत बताना prediction है। बाकी तीन सिर्फ जोड़ते, लिखते या दिखाते हैं।"
+      }
+    },
+    {
+      "id": "b2",
+      "title": "Examples से सीखना",
+      "md": "Computer से smart काम कराने के दो तरीके हैं।\n\n| Fixed rules | Machine learning (ML) |\n|---|---|\n| इंसान हर rule लिखता है | Computer examples में pattern ढूँढता है |\n| \"Stock 20 से कम हो तो warning दो\" | \"यह दो साल की sales है, pattern सीखो\" |\n| समझाना आसान | समझाना मुश्किल |\n\n**Machine learning** ऐसी techniques हैं, जो **data से** system को काम बेहतर करना सिखाती हैं। Training के बाद जो बनता है, उसे **model** कहते हैं।\n\nगलत examples गलत pattern सिखाते हैं। इसलिए पहले अच्छा data चाहिए, और इस्तेमाल से पहले **नए** examples पर test।",
+      "listen": [
+        {
+          "say": "Fixed rules में इंसान हर rule लिखता है। Machine learning में computer examples से pattern ढूँढता है।"
+        },
+        {
+          "say": "गलत examples गलत pattern सिखाते हैं, इसलिए पहले नए examples पर test करें।"
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "Raj को cough syrup की sales predict करने वाला model चाहिए। Steps सही क्रम में रखिए।",
+        "lines": [
+          {
+            "text": "तय करें कि क्या predict करना है: अगले महीने की syrup sales",
+            "indent": 0
+          },
+          {
+            "text": "पुरानी sales को examples की तरह इकट्ठा करें",
+            "indent": 0
+          },
+          {
+            "text": "उन examples पर model को train करें",
+            "indent": 0
+          },
+          {
+            "text": "Trained model को उन महीनों पर test करें, जो उसने नहीं देखे",
+            "indent": 0
+          },
+          {
+            "text": "Test में pass होने के बाद ही इस्तेमाल करें",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "b3",
+      "title": "Chatbot कहाँ आता है",
+      "md": "तीन steel के डिब्बे सोचिए, एक के अंदर एक।\n\n1. **AI** सबसे बड़ा डिब्बा है: हर system, जो predict, recommend या decide करता है।\n2. **Machine learning** उसके अंदर है: वह AI, जो data से सीखता है।\n3. **Large language models (LLMs)** उसके भी अंदर हैं: बहुत सारे **text** पर trained machine learning।\n\n**Chatbot**, जैसे ChatGPT या Gemini, एक app है जिसमें आप type करते हैं। जवाब लिखने वाला हिस्सा large language model है।\n\nयानी हर LLM AI है, लेकिन **हर AI chatbot नहीं है**। X-ray पढ़ने वाला या stock predict करने वाला model आपसे chat नहीं करता।",
+      "listen": [
+        {
+          "say": "AI बड़ा डिब्बा है। Machine learning उसके अंदर है। Large language models machine learning के अंदर हैं।"
+        },
+        {
+          "say": "Chatbot एक app है। जवाब लिखने वाला हिस्सा large language model है।"
+        }
+      ],
+      "check": {
+        "type": "fill",
+        "prompt": "वाक्य पूरा करें। पहले दो English शब्द, फिर एक short form लिखें।",
+        "template": "Data से सीखने वाले AI को ___ कहते हैं।\nChatbot में जवाब लिखने वाला हिस्सा large language model है, short में ___।",
+        "blanks": [
+          [
+            "machine learning",
+            "machine-learning",
+            "ML"
+          ],
+          [
+            "LLM",
+            "LLMs"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b4",
+      "title": "AI क्या नहीं है",
+      "md": "फिल्मों में AI सोचने वाला robot होता है। आज का AI अलग है।\n\n- उसमें **feelings नहीं** हैं और patient के लिए कोई ज़िम्मेदारी नहीं है।\n- उसे **पता नहीं** होता कि जवाब सच है या नहीं। वह अपने data से मेल खाता output देता है।\n- एक काम में बहुत अच्छा, दूसरे में बेकार हो सकता है।\n- वह **गलत होकर भी पक्का** लग सकता है।\n\nइसीलिए World Health Organization health पर false, inaccurate, biased या incomplete बातें बताने वाले AI से सावधान करता है।\n\n**याद रखें:** AI एक tool है। ज़िम्मेदारी इस्तेमाल करने वाले इंसान की रहती है।",
+      "listen": [
+        {
+          "say": "AI को पता नहीं होता कि उसका जवाब सच है या नहीं। वह गलत होकर भी पक्का लग सकता है।"
+        },
+        {
+          "say": "AI एक tool है। ज़िम्मेदारी इस्तेमाल करने वाले की रहती है।"
+        }
+      ],
+      "check": {
+        "type": "spot",
+        "prompt": "Raj ने AI पर चार notes लिखे। जो दो notes गलत हैं, उन पर tap करें।",
+        "lines": [
+          "AI गलत होकर भी पक्का लग सकता है।",
+          "जवाब polite और लंबा है, तो सही है।",
+          "हर AI chatbot नहीं है।",
+          "AI से गलती हो, तो कोई ज़िम्मेदार नहीं है।"
+        ],
+        "wrong": [
+          1,
+          3
+        ],
+        "why": "लंबाई और polite शब्द कुछ साबित नहीं करते। और AI इस्तेमाल करने वाले लोग अपने काम के ज़िम्मेदार रहते हैं।"
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Artificial intelligence (AI)",
+      "meaning": "Computer system, जो लोगों के तय किए goal के लिए कुछ predict, recommend या decide करता है"
+    },
+    {
+      "term": "Machine learning (ML)",
+      "meaning": "AI, जो data से pattern सीखता है"
+    },
+    {
+      "term": "Model",
+      "meaning": "Training का नतीजा: input लेता है, output देता है"
+    },
+    {
+      "term": "Large language model (LLM)",
+      "meaning": "बहुत सारे text पर trained model, जो text लिखता है"
+    },
+    {
+      "term": "Chatbot",
+      "meaning": "App, जिसमें आप type करते हैं और वह वाक्यों में जवाब देता है"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "हर computer program को AI कहना",
+      "see": "\"हमारा billing software AI है\"",
+      "fix": "पूछिए: क्या यह predict, recommend या decide कर रहा है?"
+    },
+    {
+      "mistake": "AI का मतलब सिर्फ chatbot समझना",
+      "see": "\"यह X-ray tool AI नहीं हो सकता, यह chat नहीं करता\"",
+      "fix": "Chatbot AI का एक छोटा हिस्सा है"
+    },
+    {
+      "mistake": "जवाब पक्का लगता है, इसलिए मान लेना",
+      "see": "पक्का दिखने वाला, पर गलत जवाब",
+      "fix": "भरोसेमंद source में check करें"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Machine learning, fixed rules से कैसे अलग है?",
+      "options": [
+        "यह data में pattern ढूँढता है",
+        "इसे data नहीं चाहिए",
+        "यह कभी गलत नहीं होता",
+        "इंसान हर rule लिखता है"
+      ],
+      "answer": 0,
+      "why": "Machine learning हाथ से लिखे rules की जगह data से सीखता है।"
+    },
+    {
+      "q": "कौन सी बात सही है?",
+      "options": [
+        "सभी AI systems chatbot हैं",
+        "Chatbot AI इस्तेमाल नहीं करते",
+        "Machine learning एक calculator है",
+        "Large language model, machine learning का एक प्रकार है"
+      ],
+      "answer": 3,
+      "why": "LLM machine learning के अंदर है, और वह AI के अंदर।"
+    },
+    {
+      "q": "Model को नए examples पर test क्यों करते हैं?",
+      "options": [
+        "उसे धीमा करने के लिए",
+        "यह देखने के लिए कि training के बाहर भी काम करता है",
+        "पुराना data मिटाने के लिए",
+        "उसे chatbot बनाने के लिए"
+      ],
+      "answer": 1,
+      "why": "देखे हुए examples पर अच्छा करना आसान है। नए examples असली क्षमता दिखाते हैं।"
+    }
+  ],
+  "mindmap": {
+    "label": "AI आसान शब्दों में",
+    "children": [
+      {
+        "label": "AI",
+        "children": [
+          {
+            "label": "Predict करता है"
+          },
+          {
+            "label": "Recommend करता है"
+          },
+          {
+            "label": "Decide करता है"
+          }
+        ]
+      },
+      {
+        "label": "Machine learning",
+        "children": [
+          {
+            "label": "Data से सीखता है"
+          },
+          {
+            "label": "नए examples पर test"
+          }
+        ]
+      },
+      {
+        "label": "LLM और chatbot",
+        "children": [
+          {
+            "label": "Text पर trained"
+          },
+          {
+            "label": "जवाब लिखता है"
+          }
+        ]
+      },
+      {
+        "label": "सीमाएँ",
+        "children": [
+          {
+            "label": "गलत हो सकता है"
+          },
+          {
+            "label": "ज़िम्मेदारी इंसान की"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "AI लोगों के तय किए goal के लिए predict, recommend या decide करता है।",
+    "Machine learning वह AI है, जो data से pattern सीखता है।",
+    "Chatbot large language model इस्तेमाल करते हैं, जो text पर trained हैं।",
+    "AI पक्का लगकर भी गलत हो सकता है, इसलिए ज़िम्मेदारी इंसान की है।"
+  ]
+}

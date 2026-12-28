@@ -1,0 +1,280 @@
+{
+  "id": "2-3",
+  "unit": "Unit II",
+  "unitTitle": "Using AI well",
+  "number": "2.3",
+  "title": "Literature search, summaries and checking citations",
+  "minutes": 12,
+  "free": true,
+  "course": "pharmai-explorer",
+  "audioLanguages": [
+    "en",
+    "hi",
+    "kn"
+  ],
+  "hook": {
+    "title": "Your guide asks: \"Where did you read this?\"",
+    "md": "Your project report has ten references from a chatbot. Your guide picks one and types its DOI. A different paper opens, about farming. In this lesson you learn to find real papers, check a reference in one minute and test an AI summary."
+  },
+  "learn": [
+    "Search PubMed with good keywords",
+    "Check any reference with its DOI",
+    "Test an AI summary against the abstract"
+  ],
+  "bites": [
+    {
+      "id": "b1",
+      "title": "Where real papers live",
+      "md": "**PubMed** is a free search site from the US National Library of Medicine, with **more than 40 million** records on medicine and life science. It shows an **abstract**, the short summary written by the authors, and often a link to the full paper.\n\nUse AI to **prepare** the search, not to replace it:\n\n- ask: `Suggest search keywords and synonyms for: metformin and vitamin B12`\n- join ideas with **AND**: `metformin AND vitamin B12`\n- join synonyms with **OR**: `paracetamol OR acetaminophen`\n\nThen run the search yourself on PubMed. The papers come from PubMed, **not from the chatbot's memory**.",
+      "listen": [
+        {
+          "say": "Use AI to suggest keywords. Then run the search yourself on PubMed."
+        },
+        {
+          "say": "Use AND to join two ideas. Use OR for two names of the same thing."
+        }
+      ],
+      "check": {
+        "type": "fill",
+        "prompt": "Type AND or OR.",
+        "template": "Papers about both aspirin and stroke: aspirin ___ stroke\nPapers that use either name of one medicine: salbutamol ___ albuterol",
+        "blanks": [
+          [
+            "AND"
+          ],
+          [
+            "OR"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b2",
+      "title": "The one-minute reference check",
+      "md": "Most modern papers have a **DOI**, a permanent number such as `10.1000/182`. Type it after `https://doi.org/` and the real page opens.\n\n**The check:**\n\n1. Copy the DOI from the reference.\n2. Open `https://doi.org/` + the DOI.\n3. Compare the **title**, **authors** and **year** on the page with your reference.\n4. Read the **abstract**. Does the paper really say what you claim?\n\nNo DOI? Search the exact title in PubMed, inside quotation marks.\n\nStep 4 matters most. A paper can be **real** and still **not support** your sentence.",
+      "listen": [
+        {
+          "say": "Open the DOI, compare the title, authors and year, then read the abstract."
+        },
+        {
+          "say": "A real paper may still not support your sentence."
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "Put the reference check in order.",
+        "lines": [
+          {
+            "text": "Copy the DOI from the reference",
+            "indent": 0
+          },
+          {
+            "text": "Open the DOI link",
+            "indent": 0
+          },
+          {
+            "text": "Match the title, authors and year on the page",
+            "indent": 0
+          },
+          {
+            "text": "Read the abstract of the matching paper",
+            "indent": 0
+          },
+          {
+            "text": "Keep the reference only if it supports your sentence",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "b3",
+      "title": "Which references fail?",
+      "md": "Raj checked four references from a chatbot and wrote what he saw. Real papers fail in different ways:\n\n- **does not exist**: no DOI page, no title in PubMed\n- **mixed up**: the DOI is real but opens another paper\n- **does not support**: the paper is real but says something else\n\nAll three must go. A wrong reference is worse than no reference, because your reader trusts it.\n\nIn the study from Unit 1, even among the **real** papers GPT-4 gave, about **1 in 4** had a serious mistake in the details.",
+      "listen": [
+        {
+          "say": "A reference can fail in three ways: it does not exist, it opens another paper, or it does not support your point."
+        },
+        {
+          "say": "A wrong reference is worse than no reference."
+        }
+      ],
+      "check": {
+        "type": "spot",
+        "prompt": "Raj's check notes are below. Tap every reference he must remove.",
+        "lines": [
+          "Ref 1: the DOI opens the same title, authors and year. The abstract supports my point.",
+          "Ref 2: the DOI opens a paper about crop farming.",
+          "Ref 3: no DOI, but PubMed shows the same title, authors and year. The abstract supports my point.",
+          "Ref 4: the paper is real, but its abstract says the opposite of my sentence."
+        ],
+        "wrong": [
+          1,
+          3
+        ],
+        "why": "Ref 2 is mixed up and Ref 4 does not support the sentence. Ref 3 is fine: older papers may have no DOI."
+      }
+    },
+    {
+      "id": "b4",
+      "title": "Test an AI summary",
+      "md": "AI summaries save time. They also **round up** the good news. Paste the abstract, ask for a summary, then compare four things:\n\n1. **Who and how many?** 71 patients, or \"patients\"?\n2. **How long?**\n3. **How strong is the claim?** \"May help\" is not \"cures\".\n4. **What limits did the authors admit?**\n\nHere is part of a real abstract, from the rentosertib trial: 71 patients, 12 weeks, a small rise in a lung test at the highest dose, and results that \"warrant further investigation in larger-scale clinical trials of longer duration\".\n\nNow judge the summary below.",
+      "listen": [
+        {
+          "say": "Compare who, how long, how strong the claim is, and the limits."
+        },
+        {
+          "say": "May help is not the same as cures."
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "Which summary is faithful to that abstract?",
+        "options": [
+          "AI has cured lung disease",
+          "The drug failed completely",
+          "A small 12-week trial showed early promise; larger trials are needed",
+          "Thousands of patients recovered in 12 weeks"
+        ],
+        "answer": 2,
+        "why": "It keeps the size, the length and the limits."
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "PubMed",
+      "meaning": "A free database of medical and life-science papers"
+    },
+    {
+      "term": "Abstract",
+      "meaning": "A short summary at the start of a paper, written by its authors"
+    },
+    {
+      "term": "DOI",
+      "meaning": "Digital Object Identifier: a permanent number that leads to one paper"
+    },
+    {
+      "term": "Keyword",
+      "meaning": "A search word"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Asking a chatbot for \"10 references\"",
+      "see": "Some may not exist",
+      "fix": "Ask for keywords, then search PubMed"
+    },
+    {
+      "mistake": "Stopping when the DOI opens",
+      "see": "It may be another paper",
+      "fix": "Match the title, authors and year"
+    },
+    {
+      "mistake": "Citing a paper you never opened",
+      "see": "It may say the opposite",
+      "fix": "Read at least the abstract"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Best use of a chatbot in a literature search?",
+      "options": [
+        "Suggesting keywords and synonyms",
+        "Writing the reference list from memory",
+        "Replacing PubMed",
+        "Inventing results"
+      ],
+      "answer": 0,
+      "why": "Keywords can be tried on PubMed at once. A made-up list can't."
+    },
+    {
+      "q": "A DOI opens a paper with a different title. What is it?",
+      "options": [
+        "A good reference",
+        "A slow website",
+        "A wrong reference: remove or correct it",
+        "A new edition"
+      ],
+      "answer": 2,
+      "why": "The DOI and the title must point to the same paper."
+    },
+    {
+      "q": "Which phrase in an AI summary needs the most care?",
+      "options": [
+        "\"The authors studied 71 patients\"",
+        "\"The trial lasted 12 weeks\"",
+        "\"More trials are needed\"",
+        "\"This proves it cures the disease\""
+      ],
+      "answer": 3,
+      "why": "\"Proves\" and \"cures\" are big claims. Check them in the abstract."
+    }
+  ],
+  "mindmap": {
+    "label": "Honest literature work",
+    "children": [
+      {
+        "label": "Search",
+        "children": [
+          {
+            "label": "AI suggests keywords"
+          },
+          {
+            "label": "PubMed finds papers"
+          },
+          {
+            "label": "AND / OR"
+          }
+        ]
+      },
+      {
+        "label": "Check",
+        "children": [
+          {
+            "label": "Open the DOI"
+          },
+          {
+            "label": "Match the title, authors and year"
+          },
+          {
+            "label": "Read the abstract"
+          }
+        ]
+      },
+      {
+        "label": "Summarise",
+        "children": [
+          {
+            "label": "Who, how long, how strong, limits"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "Let AI suggest keywords. Let PubMed find the papers.",
+    "Open every DOI and match the title, authors and year.",
+    "A real paper must also support your sentence.",
+    "Compare AI summaries with the abstract."
+  ],
+  "sources": [
+    {
+      "title": "About PubMed, US National Library of Medicine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/about/"
+    },
+    {
+      "title": "DOI Foundation: What is a DOI?",
+      "url": "https://www.doi.org/the-identifier/what-is-a-doi/"
+    },
+    {
+      "title": "Walters and Wilder, Scientific Reports, 2023: Fabrication and errors in the bibliographic citations generated by ChatGPT",
+      "url": "https://doi.org/10.1038/s41598-023-41032-5"
+    },
+    {
+      "title": "Nature Medicine, 2025: rentosertib phase 2a trial",
+      "url": "https://doi.org/10.1038/s41591-025-03743-2"
+    }
+  ]
+}

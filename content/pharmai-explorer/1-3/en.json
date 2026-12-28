@@ -1,0 +1,298 @@
+{
+  "id": "1-3",
+  "unit": "Unit I",
+  "unitTitle": "What AI is",
+  "number": "1.3",
+  "title": "Where AI is used in pharma today",
+  "minutes": 12,
+  "free": true,
+  "course": "pharmai-explorer",
+  "audioLanguages": [
+    "en",
+    "hi",
+    "kn"
+  ],
+  "hook": {
+    "title": "From a protein's shape to a real trial",
+    "md": "Raj reads a headline: \"AI makes a new medicine in days.\" Is it true? Partly. AI is really used in pharma, and one AI-designed medicine has been tested in patients. But no headline can skip the years of testing. Let's look at what is real today."
+  },
+  "learn": [
+    "Explain what AlphaFold does",
+    "Put the steps from idea to medicine in order",
+    "Name where companies use AI today"
+  ],
+  "bites": [
+    {
+      "id": "b1",
+      "title": "Predicting protein shapes",
+      "md": "Many medicines work by fitting onto a **protein**, like a key in a lock. To design the key, it helps to know the shape of the lock.\n\nFinding one protein's shape in a lab can take **months or years**. In 2021 a machine learning system called **AlphaFold** showed it could predict many protein shapes from their amino acid sequence, with accuracy close to lab results in most test cases.\n\nHalf of the **2024 Nobel Prize in Chemistry** went to Demis Hassabis and John Jumper for this work.\n\nA predicted shape is a **starting point**. It is not a medicine.",
+      "listen": [
+        {
+          "say": "AlphaFold predicts the shape of a protein from its amino acid sequence."
+        },
+        {
+          "say": "A predicted shape helps design a medicine. It is a starting point, not a medicine."
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "What does AlphaFold predict?",
+        "options": [
+          "The price of a medicine",
+          "The shape of a protein",
+          "Which patient will recover",
+          "The expiry date of a tablet"
+        ],
+        "answer": 1,
+        "why": "It predicts the three-dimensional shape of a protein from its amino acid sequence."
+      }
+    },
+    {
+      "id": "b2",
+      "title": "From AI design to real patients",
+      "md": "**Rentosertib** is a molecule designed with generative AI for a serious lung disease called **idiopathic pulmonary fibrosis**. In 2025 its phase 2a trial was published.\n\n- 71 patients took part, for 12 weeks\n- unwanted effects were seen about equally often in all groups\n- the highest dose group showed a small improvement in a lung test\n- the authors said **larger and longer trials are needed**\n\nSo AI helped at the **start**. After that, the molecule had to pass the same road as any other: lab tests, then trials in people, then a regulator's decision. AI can shorten the search. It can't skip the proof.",
+      "listen": [
+        {
+          "say": "One medicine designed with AI has reached phase two trials. Its authors still ask for larger and longer trials."
+        },
+        {
+          "say": "AI can shorten the search. It can't skip the proof."
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "Put the road from idea to medicine in order.",
+        "lines": [
+          {
+            "text": "Find a target protein linked to the disease",
+            "indent": 0
+          },
+          {
+            "text": "Design a molecule for that target, with or without AI",
+            "indent": 0
+          },
+          {
+            "text": "Test the molecule in the lab and in animals",
+            "indent": 0
+          },
+          {
+            "text": "Test it in people, in clinical trials",
+            "indent": 0
+          },
+          {
+            "text": "The regulator reviews the trial results and decides",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "b3",
+      "title": "AI across the life of a medicine",
+      "md": "The United States regulator, the **FDA**, says it has seen a significant increase in drug applications that use AI. It names four stages:\n\n| Stage | What it covers | Example of a job for AI |\n|---|---|---|\n| **Nonclinical** | Lab and animal work | Sort thousands of molecules |\n| **Clinical** | Trials in people | Find gaps in trial data |\n| **Manufacturing** | Making the medicine | Spot a tablet with a crack |\n| **Postmarketing** | After it is sold | Group similar side-effect reports |\n\nThe examples in the last column are ours, to help you picture each stage.\n\n**Pharmacovigilance**, watching a medicine's safety after sale, belongs to the last stage.",
+      "listen": [
+        {
+          "say": "AI is used in lab work, in trials, in manufacturing and after the medicine is sold."
+        },
+        {
+          "say": "Watching the safety of a medicine after sale is called pharmacovigilance."
+        }
+      ],
+      "check": {
+        "type": "fill",
+        "prompt": "Name the stage in English.",
+        "template": "Finding a cracked tablet on the production line: ___\nGrouping side-effect reports after the medicine is sold: ___",
+        "blanks": [
+          [
+            "manufacturing"
+          ],
+          [
+            "postmarketing",
+            "post-marketing",
+            "post marketing",
+            "pharmacovigilance"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b4",
+      "title": "Read an AI headline like an expert",
+      "md": "AI news is often louder than the facts. Ask three questions:\n\n1. **Which stage?** A computer prediction, a lab result, or a trial in people?\n2. **How many people, and for how long?** 71 patients for 12 weeks is an early step.\n3. **Who says so?** A published paper and a regulator, or only an advertisement?\n\nWords that should slow you down: \"cures\", \"100% accurate\", \"replaces doctors\", \"approved\" with no regulator named.\n\nThis skill helps in interviews, seminars and at the pharmacy counter.",
+      "listen": [
+        {
+          "say": "Ask which stage, how many people, and who says so."
+        },
+        {
+          "say": "Slow down when you see words like cures, or one hundred percent accurate."
+        }
+      ],
+      "check": {
+        "type": "spot",
+        "prompt": "A chatbot wrote this about rentosertib. Tap the two false lines.",
+        "lines": [
+          "It was designed with the help of generative AI.",
+          "The phase 2a trial proved that it cures the disease.",
+          "The trial had 71 patients and ran for 12 weeks.",
+          "No more trials are needed."
+        ],
+        "wrong": [
+          1,
+          3
+        ],
+        "why": "It was a small, early trial with promising signs. The authors asked for larger, longer trials."
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Protein",
+      "meaning": "A working part of the body; many medicines act by fitting onto one"
+    },
+    {
+      "term": "Target",
+      "meaning": "The protein a medicine is designed to act on"
+    },
+    {
+      "term": "Clinical trial",
+      "meaning": "A planned test of a medicine in people"
+    },
+    {
+      "term": "Regulator",
+      "meaning": "The government body that decides whether a medicine may be sold; in India, CDSCO"
+    },
+    {
+      "term": "Pharmacovigilance",
+      "meaning": "Watching the safety of medicines after they are in use"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Thinking a predicted molecule is a medicine",
+      "see": "\"AI made a medicine in days\"",
+      "fix": "Ask which stage of testing it has reached"
+    },
+    {
+      "mistake": "Reading only the headline",
+      "see": "You miss that the trial was small",
+      "fix": "Look for the number of patients and the length"
+    },
+    {
+      "mistake": "Thinking AI is only for drug discovery",
+      "see": "You miss jobs in manufacturing and safety",
+      "fix": "Remember all four stages"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "AI helped design rentosertib. What came after the design?",
+      "options": [
+        "It was sold the next day",
+        "AI approved it",
+        "Testing was skipped",
+        "It still had to be tested in trials"
+      ],
+      "answer": 3,
+      "why": "Every molecule needs testing, whoever designed it."
+    },
+    {
+      "q": "Watching a medicine's safety after sale is called…",
+      "options": [
+        "Protein folding",
+        "Manufacturing",
+        "Pharmacovigilance",
+        "Token"
+      ],
+      "answer": 2,
+      "why": "Pharmacovigilance belongs to the postmarketing stage."
+    },
+    {
+      "q": "Which question best tests an AI medicine headline?",
+      "options": [
+        "How many patients were tested, and for how long?",
+        "Is the headline in big letters?",
+        "Did many people share it?",
+        "Is the company famous?"
+      ],
+      "answer": 0,
+      "why": "Numbers and duration show how strong the evidence is."
+    }
+  ],
+  "mindmap": {
+    "label": "AI in pharma",
+    "children": [
+      {
+        "label": "Discovery",
+        "children": [
+          {
+            "label": "AlphaFold: protein shapes"
+          },
+          {
+            "label": "AI-designed molecules"
+          }
+        ]
+      },
+      {
+        "label": "Trials",
+        "children": [
+          {
+            "label": "Rentosertib: 71 patients"
+          },
+          {
+            "label": "More trials needed"
+          }
+        ]
+      },
+      {
+        "label": "Later stages",
+        "children": [
+          {
+            "label": "Manufacturing"
+          },
+          {
+            "label": "Pharmacovigilance"
+          }
+        ]
+      },
+      {
+        "label": "Test a headline",
+        "children": [
+          {
+            "label": "Which stage?"
+          },
+          {
+            "label": "How many people?"
+          },
+          {
+            "label": "Who says so?"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "AlphaFold predicts protein shapes from amino acid sequences.",
+    "An AI-designed medicine still needs lab tests, trials and a regulator's decision.",
+    "AI is used in nonclinical, clinical, manufacturing and postmarketing work.",
+    "For every headline ask: which stage, how many people, who says so?"
+  ],
+  "sources": [
+    {
+      "title": "Jumper et al., Nature, 2021: Highly accurate protein structure prediction with AlphaFold",
+      "url": "https://doi.org/10.1038/s41586-021-03819-2"
+    },
+    {
+      "title": "Nobel Prize in Chemistry 2024, press release",
+      "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+    },
+    {
+      "title": "Nature Medicine, 2025: A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis, phase 2a trial",
+      "url": "https://doi.org/10.1038/s41591-025-03743-2"
+    },
+    {
+      "title": "US FDA: Artificial Intelligence for Drug Development",
+      "url": "https://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/artificial-intelligence-drug-development"
+    }
+  ]
+}

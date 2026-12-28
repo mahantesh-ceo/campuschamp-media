@@ -1,0 +1,167 @@
+{
+  "course": "pharmai-explorer",
+  "lesson": "2-4",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "en",
+      "tts": [
+        "In one study, students with a plain chatbot did better in practice, but seventeen percent worse when it was taken away.",
+        "AI is not the problem. How you use it decides whether you learn."
+      ],
+      "display": [
+        "In one study, students with a plain chatbot did better in practice, but seventeen percent worse when it was taken away.",
+        "AI is not the problem. How you use it decides whether you learn."
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "en",
+      "tts": [
+        "Students who tested themselves remembered more after a week than students who only reread.",
+        "Ask AI to quiz you from your notes, and answer before you look."
+      ],
+      "display": [
+        "Students who tested themselves remembered more after a week than students who only reread.",
+        "Ask AI to quiz you from your notes, and answer before you look."
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "en",
+      "tts": [
+        "Try first, ask for a hint, try again, explain it back, then do one alone.",
+        "If you can't do it alone, you have not learned it yet."
+      ],
+      "display": [
+        "Try first, ask for a hint, try again, explain it back, then do one alone.",
+        "If you can't do it alone, you have not learned it yet."
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "en",
+      "tts": [
+        "Ask your teacher what is allowed, and say so when you used AI.",
+        "Made-up lab data is never fine."
+      ],
+      "display": [
+        "Ask your teacher what is allowed, and say so when you used AI.",
+        "Made-up lab data is never fine."
+      ]
+    },
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "hi",
+      "tts": [
+        "एक study में सादे chatbot वाले students ने practice में अच्छा किया, पर AI हटने पर seventeen percent कम।",
+        "Problem AI नहीं है। आप कैसे इस्तेमाल करते हैं, उससे तय होता है कि सीखेंगे या नहीं।"
+      ],
+      "display": [
+        "एक study में सादे chatbot वाले students ने practice में अच्छा किया, पर AI हटने पर seventeen percent कम।",
+        "Problem AI नहीं है। आप कैसे इस्तेमाल करते हैं, उससे तय होता है कि सीखेंगे या नहीं।"
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "hi",
+      "tts": [
+        "खुद को test करने वाले students को एक हफ्ते बाद ज़्यादा याद रहा।",
+        "AI से कहें कि notes से quiz ले, और देखने से पहले जवाब दें।"
+      ],
+      "display": [
+        "खुद को test करने वाले students को एक हफ्ते बाद ज़्यादा याद रहा।",
+        "AI से कहें कि notes से quiz ले, और देखने से पहले जवाब दें।"
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "hi",
+      "tts": [
+        "पहले कोशिश, फिर hint, फिर कोशिश, अपने शब्दों में समझाना, फिर एक सवाल अकेले।",
+        "अकेले न हो पाए, तो अभी सीखा नहीं है।"
+      ],
+      "display": [
+        "पहले कोशिश, फिर hint, फिर कोशिश, अपने शब्दों में समझाना, फिर एक सवाल अकेले।",
+        "अकेले न हो पाए, तो अभी सीखा नहीं है।"
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "hi",
+      "tts": [
+        "Teacher से पूछें कि क्या allowed है, और AI इस्तेमाल किया हो तो बताएँ।",
+        "बनाया हुआ lab data कभी ठीक नहीं है।"
+      ],
+      "display": [
+        "Teacher से पूछें कि क्या allowed है, और AI इस्तेमाल किया हो तो बताएँ।",
+        "बनाया हुआ lab data कभी ठीक नहीं है।"
+      ]
+    },
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "kn",
+      "tts": [
+        "ಒಂದು study ಯಲ್ಲಿ ಸಾದಾ chatbot ಇದ್ದ students practice ನಲ್ಲಿ ಚೆನ್ನಾಗಿ ಮಾಡಿದ್ರು, ಆದ್ರೆ AI ತೆಗೆದಾಗ seventeen percent ಕಡಿಮೆ.",
+        "ಸಮಸ್ಯೆ AI ಅಲ್ಲ. ನೀವು ಹೇಗೆ ಬಳಸ್ತೀರಿ ಅನ್ನೋದು ಕಲಿಕೆಯನ್ನ ತೀರ್ಮಾನಿಸುತ್ತೆ."
+      ],
+      "display": [
+        "ಒಂದು study ಯಲ್ಲಿ ಸಾದಾ chatbot ಇದ್ದ students practice ನಲ್ಲಿ ಚೆನ್ನಾಗಿ ಮಾಡಿದ್ರು, ಆದ್ರೆ AI ತೆಗೆದಾಗ seventeen percent ಕಡಿಮೆ.",
+        "ಸಮಸ್ಯೆ AI ಅಲ್ಲ. ನೀವು ಹೇಗೆ ಬಳಸ್ತೀರಿ ಅನ್ನೋದು ಕಲಿಕೆಯನ್ನ ತೀರ್ಮಾನಿಸುತ್ತೆ."
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "kn",
+      "tts": [
+        "ತಮ್ಮನ್ನ test ಮಾಡಿಕೊಂಡ students ಗೆ ಒಂದು ವಾರ ಆದ್ಮೇಲೆ ಹೆಚ್ಚು ನೆನಪಿತ್ತು.",
+        "Notes ಇಂದ quiz ಮಾಡು ಅಂತ AI ಗೆ ಹೇಳಿ, ನೋಡೋ ಮುಂಚೆ ಉತ್ತರಿಸಿ."
+      ],
+      "display": [
+        "ತಮ್ಮನ್ನ test ಮಾಡಿಕೊಂಡ students ಗೆ ಒಂದು ವಾರ ಆದ್ಮೇಲೆ ಹೆಚ್ಚು ನೆನಪಿತ್ತು.",
+        "Notes ಇಂದ quiz ಮಾಡು ಅಂತ AI ಗೆ ಹೇಳಿ, ನೋಡೋ ಮುಂಚೆ ಉತ್ತರಿಸಿ."
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "kn",
+      "tts": [
+        "ಮೊದಲು ಪ್ರಯತ್ನ, ಆಮೇಲೆ hint, ಮತ್ತೆ ಪ್ರಯತ್ನ, ನಿಮ್ಮ ಪದಗಳಲ್ಲಿ ವಿವರಣೆ, ಆಮೇಲೆ ಒಂದು ಪ್ರಶ್ನೆ ಒಬ್ಬರೇ.",
+        "ಒಬ್ಬರೇ ಮಾಡೋಕಾಗದಿದ್ರೆ ಇನ್ನೂ ಕಲಿತಿಲ್ಲ."
+      ],
+      "display": [
+        "ಮೊದಲು ಪ್ರಯತ್ನ, ಆಮೇಲೆ hint, ಮತ್ತೆ ಪ್ರಯತ್ನ, ನಿಮ್ಮ ಪದಗಳಲ್ಲಿ ವಿವರಣೆ, ಆಮೇಲೆ ಒಂದು ಪ್ರಶ್ನೆ ಒಬ್ಬರೇ.",
+        "ಒಬ್ಬರೇ ಮಾಡೋಕಾಗದಿದ್ರೆ ಇನ್ನೂ ಕಲಿತಿಲ್ಲ."
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "kn",
+      "tts": [
+        "ಏನು allowed ಅಂತ teacher ಅನ್ನ ಕೇಳಿ, AI ಬಳಸಿದ್ರೆ ಹೇಳಿ.",
+        "ಕಟ್ಟಿದ lab data ಎಂದೂ ಸರಿಯಲ್ಲ."
+      ],
+      "display": [
+        "ಏನು allowed ಅಂತ teacher ಅನ್ನ ಕೇಳಿ, AI ಬಳಸಿದ್ರೆ ಹೇಳಿ.",
+        "ಕಟ್ಟಿದ lab data ಎಂದೂ ಸರಿಯಲ್ಲ."
+      ]
+    }
+  ]
+}

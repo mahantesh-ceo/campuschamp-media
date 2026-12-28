@@ -1,0 +1,259 @@
+{
+  "translatedSections": [
+    "hook",
+    "learn",
+    "bites",
+    "glossary",
+    "mistakes",
+    "quiz",
+    "mindmap",
+    "summary"
+  ],
+  "hook": {
+    "title": "Guide पूछते हैं: \"यह कहाँ पढ़ा?\"",
+    "md": "आपकी project report में chatbot से लिए दस references हैं। Guide एक चुनकर उसका DOI type करते हैं। खेती पर कोई दूसरा paper खुल जाता है। इस lesson में असली papers ढूँढना, एक मिनट में reference check करना और AI summary को परखना सीखेंगे।"
+  },
+  "learn": [
+    "अच्छे keywords से PubMed में search करना",
+    "DOI से कोई भी reference check करना",
+    "AI summary को abstract से मिलाना"
+  ],
+  "bites": [
+    {
+      "id": "b1",
+      "title": "असली papers कहाँ मिलते हैं",
+      "md": "**PubMed** US National Library of Medicine की free search site है, जिसमें medicine और life science के **4 करोड़ से ज़्यादा** records हैं। इसमें **abstract** दिखता है, यानी authors की लिखी छोटी summary, और अक्सर पूरे paper का link भी।\n\nAI से search की **तैयारी** करवाएँ, search खुद करें:\n\n- पूछें: `Suggest search keywords and synonyms for: metformin and vitamin B12`\n- दो ideas को **AND** से जोड़ें: `metformin AND vitamin B12`\n- एक ही चीज़ के दो नाम **OR** से जोड़ें: `paracetamol OR acetaminophen`\n\nफिर PubMed पर search खुद चलाएँ। Papers PubMed से आते हैं, **chatbot की याददाश्त से नहीं**।",
+      "listen": [
+        {
+          "say": "AI से keywords suggest करवाएँ। फिर PubMed पर search खुद चलाएँ।"
+        },
+        {
+          "say": "दो ideas जोड़ने के लिए AND। एक ही चीज़ के दो नामों के लिए OR।"
+        }
+      ],
+      "check": {
+        "type": "fill",
+        "prompt": "AND या OR लिखें।",
+        "template": "Aspirin और stroke, दोनों पर papers: aspirin ___ stroke\nएक ही दवा के किसी भी नाम वाले papers: salbutamol ___ albuterol",
+        "blanks": [
+          [
+            "AND"
+          ],
+          [
+            "OR"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b2",
+      "title": "एक मिनट का reference check",
+      "md": "आजकल के ज़्यादातर papers का **DOI** होता है, एक permanent number, जैसे `10.1000/182`। इसे `https://doi.org/` के बाद लिखें, तो असली page खुलता है।\n\n**Check करने का तरीका:**\n\n1. Reference से DOI copy करें।\n2. `https://doi.org/` + DOI खोलें।\n3. Page का **title**, **authors** और **year** अपने reference से मिलाएँ।\n4. **Abstract** पढ़ें। क्या paper सच में वही कहता है, जो आप लिख रहे हैं?\n\nDOI नहीं है? पूरा title quotation marks में PubMed पर search करें।\n\nStep 4 सबसे ज़रूरी है। Paper **असली** होकर भी आपकी बात को **support न करे**, ऐसा हो सकता है।",
+      "listen": [
+        {
+          "say": "DOI खोलें, title, authors और year मिलाएँ, फिर abstract पढ़ें।"
+        },
+        {
+          "say": "Paper असली होकर भी आपकी बात को support न करे, ऐसा हो सकता है।"
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "Reference check के steps सही क्रम में रखिए।",
+        "lines": [
+          {
+            "text": "Reference से DOI copy करें",
+            "indent": 0
+          },
+          {
+            "text": "DOI link खोलें",
+            "indent": 0
+          },
+          {
+            "text": "Page पर title, authors और year मिलाएँ",
+            "indent": 0
+          },
+          {
+            "text": "मिलने वाले paper का abstract पढ़ें",
+            "indent": 0
+          },
+          {
+            "text": "आपकी बात को support करे, तभी reference रखें",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "b3",
+      "title": "कौन से references fail हैं?",
+      "md": "Raj ने chatbot के चार references check किए और जो दिखा, लिख लिया। References अलग-अलग तरह से fail होते हैं:\n\n- **है ही नहीं**: DOI page नहीं, PubMed में title नहीं\n- **mix हो गया**: DOI असली है, पर दूसरा paper खुलता है\n- **support नहीं करता**: paper असली है, पर कुछ और कहता है\n\nतीनों को हटाना है। गलत reference न होने से भी बुरा है, क्योंकि पढ़ने वाला उस पर भरोसा करता है।\n\nUnit 1 वाली study में GPT-4 के **असली** papers में भी लगभग **4 में से 1** की details में बड़ी गलती थी।",
+      "listen": [
+        {
+          "say": "Reference तीन तरह से fail होता है: वह है ही नहीं, दूसरा paper खुलता है, या आपकी बात को support नहीं करता।"
+        },
+        {
+          "say": "गलत reference, कोई reference न होने से भी बुरा है।"
+        }
+      ],
+      "check": {
+        "type": "spot",
+        "prompt": "नीचे Raj के check notes हैं। जो references हटाने हैं, उन सब पर tap करें।",
+        "lines": [
+          "Ref 1: DOI पर वही title, authors और year। Abstract मेरी बात को support करता है।",
+          "Ref 2: DOI पर खेती का paper खुलता है।",
+          "Ref 3: DOI नहीं, पर PubMed में वही title, authors और year हैं। Abstract मेरी बात को support करता है।",
+          "Ref 4: paper असली है, पर abstract मेरी बात का उल्टा कहता है।"
+        ],
+        "wrong": [
+          1,
+          3
+        ],
+        "why": "Ref 2 mix हो गया है और Ref 4 बात को support नहीं करता। Ref 3 ठीक है: पुराने papers में DOI नहीं भी होता।"
+      }
+    },
+    {
+      "id": "b4",
+      "title": "AI summary को परखें",
+      "md": "AI summary समय बचाती है। पर वह अच्छी खबर को **बढ़ा-चढ़ाकर** भी बता सकती है। Abstract paste करें, summary माँगें, फिर चार चीज़ें मिलाएँ:\n\n1. **कौन और कितने?** 71 patients, या सिर्फ \"patients\"?\n2. **कितने समय तक?**\n3. **दावा कितना बड़ा है?** \"May help\" और \"cures\" एक नहीं हैं।\n4. **Authors ने कौन सी सीमाएँ बताईं?**\n\nयह rentosertib trial के असली abstract का सार है: 71 patients, 12 हफ्ते, सबसे ज़्यादा dose पर एक lung test में थोड़ी बढ़त, और authors कहते हैं कि इसके लिए बड़े और लंबे trials में और जाँच चाहिए।\n\nअब नीचे की summary को परखिए।",
+      "listen": [
+        {
+          "say": "मिलाएँ: कौन, कितने समय, दावा कितना बड़ा, और सीमाएँ क्या।"
+        },
+        {
+          "say": "May help और cures एक ही बात नहीं है।"
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "कौन सी summary उस abstract के हिसाब से सही है?",
+        "options": [
+          "AI ने lung disease ठीक कर दी",
+          "दवा पूरी तरह fail हो गई",
+          "छोटे, 12 हफ्ते के trial में शुरुआती उम्मीद दिखी; बड़े trials चाहिए",
+          "12 हफ्ते में हज़ारों patients ठीक हुए"
+        ],
+        "answer": 2,
+        "why": "इसमें size, समय और सीमाएँ, तीनों हैं।"
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "PubMed",
+      "meaning": "Medical और life-science papers का free database"
+    },
+    {
+      "term": "Abstract",
+      "meaning": "Paper की शुरुआत में authors की लिखी छोटी summary"
+    },
+    {
+      "term": "DOI",
+      "meaning": "Digital Object Identifier: permanent number, जो एक paper तक ले जाता है"
+    },
+    {
+      "term": "Keyword",
+      "meaning": "Search करने का शब्द"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Chatbot से \"10 references\" माँगना",
+      "see": "कुछ papers हो सकता है हों ही नहीं",
+      "fix": "Keywords माँगें, फिर PubMed में search करें"
+    },
+    {
+      "mistake": "DOI खुलते ही रुक जाना",
+      "see": "वह दूसरा paper हो सकता है",
+      "fix": "Title, authors और year मिलाएँ"
+    },
+    {
+      "mistake": "बिना खोले paper cite करना",
+      "see": "वह उल्टी बात कह सकता है",
+      "fix": "कम से कम abstract पढ़ें"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Literature search में chatbot का सबसे अच्छा इस्तेमाल?",
+      "options": [
+        "Keywords और synonyms suggest करना",
+        "याददाश्त से reference list लिखना",
+        "PubMed की जगह लेना",
+        "Results बनाना"
+      ],
+      "answer": 0,
+      "why": "Keywords तुरंत PubMed पर आज़मा सकते हैं। बनाई हुई list नहीं।"
+    },
+    {
+      "q": "DOI से अलग title वाला paper खुलता है। इसका मतलब?",
+      "options": [
+        "अच्छा reference",
+        "धीमी website",
+        "गलत reference: हटाएँ या सुधारें",
+        "नया edition"
+      ],
+      "answer": 2,
+      "why": "DOI और title एक ही paper के होने चाहिए।"
+    },
+    {
+      "q": "AI summary में किस phrase पर सबसे ज़्यादा ध्यान दें?",
+      "options": [
+        "\"Authors ने 71 patients पर study की\"",
+        "\"Trial 12 हफ्ते चला\"",
+        "\"और trials चाहिए\"",
+        "\"इससे साबित होता है कि यह बीमारी ठीक करता है\""
+      ],
+      "answer": 3,
+      "why": "\"Proves\" और \"cures\" बड़े दावे हैं। Abstract में check करें।"
+    }
+  ],
+  "mindmap": {
+    "label": "ईमानदार literature work",
+    "children": [
+      {
+        "label": "Search",
+        "children": [
+          {
+            "label": "AI keywords suggest करे"
+          },
+          {
+            "label": "PubMed papers ढूँढे"
+          },
+          {
+            "label": "AND / OR"
+          }
+        ]
+      },
+      {
+        "label": "Check",
+        "children": [
+          {
+            "label": "DOI खोलें"
+          },
+          {
+            "label": "Title, authors और year मिलाएँ"
+          },
+          {
+            "label": "Abstract पढ़ें"
+          }
+        ]
+      },
+      {
+        "label": "Summary",
+        "children": [
+          {
+            "label": "कौन, कितने समय, कितना बड़ा दावा, सीमाएँ"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "AI से keywords लें। Papers PubMed से ढूँढें।",
+    "हर DOI खोलें और title, authors, year मिलाएँ।",
+    "असली paper को आपकी बात support भी करनी चाहिए।",
+    "AI summary को abstract से मिलाएँ।"
+  ]
+}

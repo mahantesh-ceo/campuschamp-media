@@ -1,0 +1,277 @@
+{
+  "translatedSections": [
+    "hook",
+    "learn",
+    "bites",
+    "glossary",
+    "mistakes",
+    "quiz",
+    "mindmap",
+    "summary"
+  ],
+  "hook": {
+    "title": "Protein ಆಕಾರದಿಂದ ನಿಜವಾದ trial ವರೆಗೆ",
+    "md": "Raj ಒಂದು headline ಓದ್ತಾನೆ: \"AI ಕೆಲವೇ ದಿನಗಳಲ್ಲಿ ಹೊಸ ಔಷಧಿ ಮಾಡಿತು.\" ಇದು ನಿಜವಾ? ಸ್ವಲ್ಪ ಮಾತ್ರ. Pharma ದಲ್ಲಿ AI ನಿಜವಾಗಿ ಬಳಕೆಯಲ್ಲಿದೆ, AI design ಮಾಡಿದ ಒಂದು ಔಷಧಿ patients ಮೇಲೆ test ಆಗಿದೆ. ಆದ್ರೆ ವರ್ಷಗಳ testing ಅನ್ನ ಯಾವ headline ಕೂಡ ಬಿಡಿಸೋಕಾಗಲ್ಲ. ಇವತ್ತು ನಿಜವಾಗಿ ಏನಿದೆ ಅಂತ ನೋಡೋಣ."
+  },
+  "learn": [
+    "AlphaFold ಏನು ಮಾಡುತ್ತೆ ಅಂತ ವಿವರಿಸೋದು",
+    "Idea ಇಂದ ಔಷಧಿವರೆಗಿನ steps ಕ್ರಮದಲ್ಲಿ ಇಡೋದು",
+    "Companies ಇವತ್ತು AI ಎಲ್ಲಿ ಬಳಸ್ತವೆ ಅಂತ ಹೇಳೋದು"
+  ],
+  "bites": [
+    {
+      "id": "b1",
+      "title": "Protein ಆಕಾರ predict ಮಾಡೋದು",
+      "md": "ತುಂಬಾ ಔಷಧಿಗಳು ಒಂದು **protein** ಮೇಲೆ ಬೀಗಕ್ಕೆ ಕೀಲಿ ತರಹ ಕೂತು ಕೆಲಸ ಮಾಡ್ತವೆ. ಕೀಲಿ design ಮಾಡೋಕೆ ಬೀಗದ ಆಕಾರ ಗೊತ್ತಿದ್ರೆ ಒಳ್ಳೇದು.\n\nLab ನಲ್ಲಿ ಒಂದು protein ಆಕಾರ ಹುಡುಕೋಕೆ **ತಿಂಗಳು ಅಥವಾ ವರ್ಷ** ಬೇಕಾಗಬಹುದು. 2021 ರಲ್ಲಿ **AlphaFold** ಅನ್ನೋ machine learning system, amino acid sequence ನಿಂದ ತುಂಬಾ proteins ಆಕಾರ predict ಮಾಡಬಹುದು ಅಂತ ತೋರಿಸಿತು. ಹೆಚ್ಚಿನ test cases ನಲ್ಲಿ lab results ಗೆ ಹತ್ತಿರ ಇತ್ತು.\n\nಈ ಕೆಲಸಕ್ಕೆ **2024 ರ Chemistry Nobel Prize** ನ ಅರ್ಧ ಭಾಗ Demis Hassabis ಮತ್ತು John Jumper ಗೆ ಸಿಕ್ಕಿತು.\n\nPredict ಮಾಡಿದ ಆಕಾರ ಒಂದು **ಆರಂಭ**. ಅದು ಔಷಧಿ ಅಲ್ಲ.",
+      "listen": [
+        {
+          "say": "AlphaFold amino acid sequence ನಿಂದ protein ಆಕಾರ predict ಮಾಡುತ್ತೆ."
+        },
+        {
+          "say": "Predict ಮಾಡಿದ ಆಕಾರ ಔಷಧಿ design ಮಾಡೋಕೆ ಸಹಾಯ ಮಾಡುತ್ತೆ. ಅದು ಆರಂಭ, ಔಷಧಿ ಅಲ್ಲ."
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "AlphaFold ಏನು predict ಮಾಡುತ್ತೆ?",
+        "options": [
+          "ಔಷಧಿ ಬೆಲೆ",
+          "Protein ಆಕಾರ",
+          "ಯಾವ patient ಗುಣ ಆಗ್ತಾರೆ",
+          "Tablet ನ expiry date"
+        ],
+        "answer": 1,
+        "why": "ಅದು amino acid sequence ನಿಂದ protein ನ three-dimensional ಆಕಾರ predict ಮಾಡುತ್ತೆ."
+      }
+    },
+    {
+      "id": "b2",
+      "title": "AI design ಇಂದ ನಿಜವಾದ patients ವರೆಗೆ",
+      "md": "**Rentosertib** ಅನ್ನೋ molecule ಅನ್ನ generative AI ಬಳಸಿ **idiopathic pulmonary fibrosis** ಅನ್ನೋ ಗಂಭೀರ lung ಕಾಯಿಲೆಗೆ design ಮಾಡಿದ್ರು. 2025 ರಲ್ಲಿ ಅದರ phase 2a trial publish ಆಯ್ತು.\n\n- 71 patients, 12 ವಾರ\n- unwanted effects ಎಲ್ಲಾ groups ನಲ್ಲೂ ಸುಮಾರು ಸಮ ಇದ್ದವು\n- ಅತಿ ಹೆಚ್ಚು dose group ನಲ್ಲಿ ಒಂದು lung test ನಲ್ಲಿ ಸ್ವಲ್ಪ ಸುಧಾರಣೆ ಕಂಡಿತು\n- **ದೊಡ್ಡ, ಉದ್ದ trials ಬೇಕು** ಅಂತ authors ಹೇಳಿದ್ರು\n\nಅಂದ್ರೆ AI **ಆರಂಭದಲ್ಲಿ** ಸಹಾಯ ಮಾಡಿತು. ಆಮೇಲೆ ಪ್ರತಿ ಔಷಧಿಯ ದಾರಿಯೇ ಇದಕ್ಕೂ: lab tests, ಆಮೇಲೆ ಜನರಲ್ಲಿ trials, ಆಮೇಲೆ regulator ತೀರ್ಮಾನ. AI ಹುಡುಕಾಟ ಬೇಗ ಮಾಡಬಹುದು, ಪುರಾವೆ ಬಿಡೋಕಾಗಲ್ಲ.",
+      "listen": [
+        {
+          "say": "AI design ಮಾಡಿದ ಒಂದು ಔಷಧಿ phase two trials ತಲುಪಿದೆ. ಅದರ authors ಇನ್ನೂ ದೊಡ್ಡ, ಉದ್ದ trials ಬೇಕು ಅಂತಾರೆ."
+        },
+        {
+          "say": "AI ಹುಡುಕಾಟ ಬೇಗ ಮಾಡಬಹುದು, ಆದ್ರೆ ಪುರಾವೆ ಬಿಡೋಕಾಗಲ್ಲ."
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "Idea ಇಂದ ಔಷಧಿವರೆಗಿನ ದಾರಿಯನ್ನ ಸರಿಯಾದ ಕ್ರಮದಲ್ಲಿ ಇಡಿ.",
+        "lines": [
+          {
+            "text": "ಕಾಯಿಲೆಗೆ ಸಂಬಂಧಿಸಿದ target protein ಹುಡುಕಿ",
+            "indent": 0
+          },
+          {
+            "text": "ಆ target ಗೆ molecule design ಮಾಡಿ, AI ಜೊತೆ ಅಥವಾ ಇಲ್ಲದೆ",
+            "indent": 0
+          },
+          {
+            "text": "Molecule ಅನ್ನ lab ಮತ್ತು animals ನಲ್ಲಿ test ಮಾಡಿ",
+            "indent": 0
+          },
+          {
+            "text": "Clinical trials ನಲ್ಲಿ ಜನರ ಮೇಲೆ test ಮಾಡಿ",
+            "indent": 0
+          },
+          {
+            "text": "Regulator trial results ನೋಡಿ ತೀರ್ಮಾನಿಸುತ್ತೆ",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "b3",
+      "title": "ಔಷಧಿಯ ಪೂರ್ತಿ ಪಯಣದಲ್ಲಿ AI",
+      "md": "AI ಬಳಸೋ drug applications ತುಂಬಾ ಹೆಚ್ಚಾಗಿವೆ ಅಂತ America ದ regulator **FDA** ಹೇಳುತ್ತೆ. ಅದು ನಾಲ್ಕು stages ಹೇಳುತ್ತೆ:\n\n| Stage | ಇದರಲ್ಲಿ ಏನಿದೆ | AI ಕೆಲಸದ example |\n|---|---|---|\n| **Nonclinical** | Lab ಮತ್ತು animal ಕೆಲಸ | ಸಾವಿರಾರು molecules ವಿಂಗಡಿಸೋದು |\n| **Clinical** | ಜನರಲ್ಲಿ trials | Trial data ದಲ್ಲಿ gap ಹುಡುಕೋದು |\n| **Manufacturing** | ಔಷಧಿ ತಯಾರಿ | ಬಿರುಕು ಬಿಟ್ಟ tablet ಗುರುತಿಸೋದು |\n| **Postmarketing** | ಮಾರಾಟ ಆದ್ಮೇಲೆ | ಒಂದೇ ತರಹದ side-effect reports ಗುಂಪು ಮಾಡೋದು |\n\nಕೊನೆಯ column ನ examples ನಮ್ಮವು, ಪ್ರತಿ stage ಊಹಿಸಿಕೊಳ್ಳೋಕೆ.\n\nಮಾರಾಟ ಆದ್ಮೇಲೆ ಔಷಧಿಯ safety ಗಮನಿಸೋದು, ಅಂದ್ರೆ **pharmacovigilance**, ಕೊನೆಯ stage ಗೆ ಸೇರುತ್ತೆ.",
+      "listen": [
+        {
+          "say": "AI lab ಕೆಲಸದಲ್ಲಿ, trials ನಲ್ಲಿ, manufacturing ನಲ್ಲಿ ಮತ್ತು ಔಷಧಿ ಮಾರಾಟ ಆದ್ಮೇಲೂ ಬಳಕೆ ಆಗುತ್ತೆ."
+        },
+        {
+          "say": "ಮಾರಾಟ ಆದ್ಮೇಲೆ ಔಷಧಿಯ safety ಗಮನಿಸೋದನ್ನ pharmacovigilance ಅಂತಾರೆ."
+        }
+      ],
+      "check": {
+        "type": "fill",
+        "prompt": "Stage ನ English ಹೆಸರು ಬರೆಯಿರಿ.",
+        "template": "Production line ಮೇಲೆ ಬಿರುಕು tablet ಹಿಡಿಯೋದು: ___\nಔಷಧಿ ಮಾರಾಟ ಆದ್ಮೇಲೆ side-effect reports ಗುಂಪು ಮಾಡೋದು: ___",
+        "blanks": [
+          [
+            "manufacturing"
+          ],
+          [
+            "postmarketing",
+            "post-marketing",
+            "post marketing",
+            "pharmacovigilance"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b4",
+      "title": "AI headline ಅನ್ನ ತಜ್ಞರ ತರಹ ಓದಿ",
+      "md": "AI news ಸಾಮಾನ್ಯವಾಗಿ facts ಗಿಂತ ಜಾಸ್ತಿ ಸದ್ದು ಮಾಡುತ್ತೆ. ಮೂರು ಪ್ರಶ್ನೆ ಕೇಳಿ:\n\n1. **ಯಾವ stage?** Computer prediction, lab result, ಅಥವಾ ಜನರಲ್ಲಿ trial?\n2. **ಎಷ್ಟು ಜನ, ಎಷ್ಟು ಸಮಯ?** 12 ವಾರ, 71 patients ಒಂದು ಆರಂಭದ ಹೆಜ್ಜೆ.\n3. **ಯಾರು ಹೇಳ್ತಿದ್ದಾರೆ?** Published paper ಮತ್ತು regulator, ಅಥವಾ ಬರೀ advertisement?\n\nಈ ಪದಗಳು ಕಂಡ್ರೆ ನಿಧಾನಿಸಿ: \"cures\", \"100% accurate\", \"doctors ಬೇಕಿಲ್ಲ\", ಮತ್ತು regulator ಹೆಸರಿಲ್ಲದ \"approved\".\n\nಈ skill interview, seminar ಮತ್ತು pharmacy counter ನಲ್ಲಿ ಸಹಾಯ ಆಗುತ್ತೆ.",
+      "listen": [
+        {
+          "say": "ಕೇಳಿ: ಯಾವ stage, ಎಷ್ಟು ಜನ, ಯಾರು ಹೇಳ್ತಿದ್ದಾರೆ."
+        },
+        {
+          "say": "Cures ಅಥವಾ one hundred percent accurate ತರಹದ ಪದ ಕಂಡ್ರೆ ನಿಧಾನಿಸಿ."
+        }
+      ],
+      "check": {
+        "type": "spot",
+        "prompt": "Chatbot rentosertib ಬಗ್ಗೆ ಇದನ್ನ ಬರೆಯಿತು. ಎರಡು ತಪ್ಪು lines ಮೇಲೆ tap ಮಾಡಿ.",
+        "lines": [
+          "ಇದನ್ನ generative AI ಸಹಾಯದಿಂದ design ಮಾಡಿದ್ರು.",
+          "ಇದು ಕಾಯಿಲೆ ಗುಣ ಮಾಡುತ್ತೆ ಅಂತ phase 2a trial ಸಾಬೀತು ಮಾಡಿತು.",
+          "Trial ನಲ್ಲಿ 71 patients ಇದ್ರು, 12 ವಾರ ನಡೆಯಿತು.",
+          "ಇನ್ನು ಮುಂದೆ trials ಬೇಕಿಲ್ಲ."
+        ],
+        "wrong": [
+          1,
+          3
+        ],
+        "why": "ಇದು ಚಿಕ್ಕ, ಆರಂಭದ trial, ಒಳ್ಳೆಯ ಸೂಚನೆಗಳು ಕಂಡವು. Authors ದೊಡ್ಡ, ಉದ್ದ trials ಬೇಕು ಅಂದ್ರು."
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Protein",
+      "meaning": "ದೇಹದಲ್ಲಿ ಕೆಲಸ ಮಾಡೋ ಭಾಗ; ತುಂಬಾ ಔಷಧಿಗಳು ಇದರ ಮೇಲೆ ಕೂತು ಕೆಲಸ ಮಾಡ್ತವೆ"
+    },
+    {
+      "term": "Target",
+      "meaning": "ಔಷಧಿ ಕೆಲಸ ಮಾಡಬೇಕಾದ protein"
+    },
+    {
+      "term": "Clinical trial",
+      "meaning": "ಜನರಲ್ಲಿ ಔಷಧಿಯ planned test"
+    },
+    {
+      "term": "Regulator",
+      "meaning": "ಔಷಧಿ ಮಾರಬಹುದಾ ಅಂತ ತೀರ್ಮಾನಿಸೋ ಸರ್ಕಾರಿ ಸಂಸ್ಥೆ; India ದಲ್ಲಿ CDSCO"
+    },
+    {
+      "term": "Pharmacovigilance",
+      "meaning": "ಬಳಕೆಗೆ ಬಂದ ಮೇಲೆ ಔಷಧಿಗಳ safety ಗಮನಿಸೋದು"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Predict ಮಾಡಿದ molecule ಅನ್ನ ಔಷಧಿ ಅಂದುಕೊಳ್ಳೋದು",
+      "see": "\"AI ಕೆಲವೇ ದಿನದಲ್ಲಿ ಔಷಧಿ ಮಾಡಿತು\"",
+      "fix": "Testing ನ ಯಾವ stage ನಲ್ಲಿದೆ ಅಂತ ಕೇಳಿ"
+    },
+    {
+      "mistake": "ಬರೀ headline ಓದೋದು",
+      "see": "Trial ಚಿಕ್ಕದು ಅನ್ನೋದು ತಪ್ಪಿಹೋಗುತ್ತೆ",
+      "fix": "Patients ಸಂಖ್ಯೆ ಮತ್ತು ಸಮಯ ನೋಡಿ"
+    },
+    {
+      "mistake": "AI ಬರೀ drug discovery ಗೆ ಅಂದುಕೊಳ್ಳೋದು",
+      "see": "Manufacturing ಮತ್ತು safety ಕೆಲಸಗಳು ತಪ್ಪಿಹೋಗ್ತವೆ",
+      "fix": "ನಾಲ್ಕೂ stages ನೆನಪಿಡಿ"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Rentosertib design ಮಾಡೋಕೆ AI ಸಹಾಯ ಮಾಡಿತು. Design ಆದ್ಮೇಲೆ ಏನಾಯ್ತು?",
+      "options": [
+        "ಮರುದಿನವೇ ಮಾರಾಟ ಆಯ್ತು",
+        "AI ಅದನ್ನ approve ಮಾಡಿತು",
+        "Testing ಬಿಟ್ಟುಬಿಟ್ರು",
+        "ಅದನ್ನ trials ನಲ್ಲಿ test ಮಾಡಲೇಬೇಕಿತ್ತು"
+      ],
+      "answer": 3,
+      "why": "ಯಾರೇ design ಮಾಡಿದ್ರೂ ಪ್ರತಿ molecule ಗೆ testing ಬೇಕು."
+    },
+    {
+      "q": "ಮಾರಾಟ ಆದ್ಮೇಲೆ ಔಷಧಿ safety ಗಮನಿಸೋದನ್ನ ಏನಂತಾರೆ?",
+      "options": [
+        "Protein folding",
+        "Manufacturing",
+        "Pharmacovigilance",
+        "Token"
+      ],
+      "answer": 2,
+      "why": "Pharmacovigilance postmarketing stage ಗೆ ಸೇರುತ್ತೆ."
+    },
+    {
+      "q": "AI ಔಷಧಿ headline ಪರೀಕ್ಷಿಸೋಕೆ ಒಳ್ಳೆ ಪ್ರಶ್ನೆ ಯಾವುದು?",
+      "options": [
+        "ಎಷ್ಟು patients ಮೇಲೆ, ಎಷ್ಟು ಸಮಯ test ಆಯ್ತು?",
+        "Headline ದೊಡ್ಡ ಅಕ್ಷರದಲ್ಲಿದೆಯಾ?",
+        "ತುಂಬಾ ಜನ share ಮಾಡಿದ್ದಾರಾ?",
+        "Company ಪ್ರಸಿದ್ಧವಾ?"
+      ],
+      "answer": 0,
+      "why": "ಸಂಖ್ಯೆ ಮತ್ತು ಸಮಯ ಪುರಾವೆ ಎಷ್ಟು ಗಟ್ಟಿ ಅಂತ ತೋರಿಸ್ತವೆ."
+    }
+  ],
+  "mindmap": {
+    "label": "Pharma ದಲ್ಲಿ AI",
+    "children": [
+      {
+        "label": "Discovery",
+        "children": [
+          {
+            "label": "AlphaFold: protein ಆಕಾರಗಳು"
+          },
+          {
+            "label": "AI design ಮಾಡಿದ molecules"
+          }
+        ]
+      },
+      {
+        "label": "Trials",
+        "children": [
+          {
+            "label": "Rentosertib: 71 patients"
+          },
+          {
+            "label": "ಇನ್ನಷ್ಟು trials ಬೇಕು"
+          }
+        ]
+      },
+      {
+        "label": "ನಂತರದ stages",
+        "children": [
+          {
+            "label": "Manufacturing"
+          },
+          {
+            "label": "Pharmacovigilance"
+          }
+        ]
+      },
+      {
+        "label": "Headline ಪರೀಕ್ಷಿಸಿ",
+        "children": [
+          {
+            "label": "ಯಾವ stage?"
+          },
+          {
+            "label": "ಎಷ್ಟು ಜನ?"
+          },
+          {
+            "label": "ಯಾರು ಹೇಳ್ತಾರೆ?"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "AlphaFold amino acid sequence ನಿಂದ protein ಆಕಾರ predict ಮಾಡುತ್ತೆ.",
+    "AI design ಮಾಡಿದ ಔಷಧಿಗೂ lab tests, trials ಮತ್ತು regulator ತೀರ್ಮಾನ ಬೇಕು.",
+    "AI nonclinical, clinical, manufacturing ಮತ್ತು postmarketing ಕೆಲಸಗಳಲ್ಲಿ ಬಳಕೆ ಆಗುತ್ತೆ.",
+    "ಪ್ರತಿ headline ಗೂ ಕೇಳಿ: ಯಾವ stage, ಎಷ್ಟು ಜನ, ಯಾರು ಹೇಳ್ತಾರೆ?"
+  ]
+}

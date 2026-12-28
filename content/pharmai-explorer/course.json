@@ -1,0 +1,168 @@
+{
+  "code": "Explorer",
+  "title": "PharmAI Explorer: AI in Pharmacy",
+  "semester": "",
+  "credits": 0,
+  "hours": 3,
+  "readLanguages": [
+    {
+      "code": "en",
+      "label": "English"
+    },
+    {
+      "code": "hi",
+      "label": "हिन्दी"
+    },
+    {
+      "code": "kn",
+      "label": "ಕನ್ನಡ"
+    }
+  ],
+  "listenLanguages": [
+    {
+      "code": "en",
+      "label": "English"
+    },
+    {
+      "code": "hi",
+      "label": "हिन्दी"
+    },
+    {
+      "code": "kn",
+      "label": "ಕನ್ನಡ"
+    }
+  ],
+  "units": [
+    {
+      "unit": "Unit I",
+      "title": "What AI is",
+      "hours": 1,
+      "lessons": [
+        {
+          "id": "1-1",
+          "title": "AI, machine learning and chatbots in plain words",
+          "minutes": 12,
+          "available": true,
+          "translations": [
+            "hi",
+            "kn"
+          ]
+        },
+        {
+          "id": "1-2",
+          "title": "How a chatbot writes an answer, and why it makes things up",
+          "minutes": 12,
+          "available": true,
+          "translations": [
+            "hi",
+            "kn"
+          ]
+        },
+        {
+          "id": "1-3",
+          "title": "Where AI is used in pharma today",
+          "minutes": 12,
+          "available": true,
+          "translations": [
+            "hi",
+            "kn"
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "Unit II",
+      "title": "Using AI well",
+      "hours": 1,
+      "lessons": [
+        {
+          "id": "2-1",
+          "title": "Prompt engineering for pharmacy tasks",
+          "minutes": 15,
+          "available": true,
+          "translations": [
+            "hi",
+            "kn"
+          ]
+        },
+        {
+          "id": "2-2",
+          "title": "Checking AI drug information against trusted sources",
+          "minutes": 15,
+          "available": true,
+          "translations": [
+            "hi",
+            "kn"
+          ]
+        },
+        {
+          "id": "2-3",
+          "title": "Literature search, summaries and checking citations",
+          "minutes": 12,
+          "available": true,
+          "translations": [
+            "hi",
+            "kn"
+          ]
+        },
+        {
+          "id": "2-4",
+          "title": "Studying with AI without cheating yourself",
+          "minutes": 12,
+          "available": true,
+          "translations": [
+            "hi",
+            "kn"
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "Unit III",
+      "title": "Safe AI and next steps",
+      "hours": 1,
+      "lessons": [
+        {
+          "id": "3-1",
+          "title": "Patient privacy and the DPDP Act 2023",
+          "minutes": 15,
+          "available": true,
+          "translations": [
+            "hi",
+            "kn"
+          ]
+        },
+        {
+          "id": "3-2",
+          "title": "Bias, errors and who is accountable",
+          "minutes": 12,
+          "available": true,
+          "translations": [
+            "hi",
+            "kn"
+          ]
+        },
+        {
+          "id": "3-3",
+          "title": "Rules for AI in healthcare in India",
+          "minutes": 12,
+          "available": true,
+          "translations": [
+            "hi",
+            "kn"
+          ]
+        },
+        {
+          "id": "3-4",
+          "title": "Your first Python program, and where the Pathway goes next",
+          "minutes": 12,
+          "available": true,
+          "translations": [
+            "hi",
+            "kn"
+          ]
+        }
+      ]
+    }
+  ]
+}

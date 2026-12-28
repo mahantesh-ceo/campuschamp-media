@@ -1,0 +1,272 @@
+{
+  "id": "2-4",
+  "unit": "Unit II",
+  "unitTitle": "Using AI well",
+  "number": "2.4",
+  "title": "Studying with AI without cheating yourself",
+  "minutes": 12,
+  "free": true,
+  "course": "pharmai-explorer",
+  "audioLanguages": [
+    "en",
+    "hi",
+    "kn"
+  ],
+  "hook": {
+    "title": "Great practice marks, poor exam",
+    "md": "Two friends study the same chapter. One lets a chatbot solve every problem and finishes fast. The other tries first and asks only for hints. On exam day there is no chatbot. Who does better? There is a real study on this, and the answer is worth knowing before your next exam."
+  },
+  "learn": [
+    "Explain the \"crutch\" effect",
+    "Use AI as a tutor, not an answer machine",
+    "Stay honest in college work"
+  ],
+  "bites": [
+    {
+      "id": "b1",
+      "title": "The crutch effect",
+      "md": "Nearly **1,000 high school students** practised maths in a field study published in 2025.\n\n| Group | During practice, with AI | Later test, AI taken away |\n|---|---|---|\n| Plain chatbot | Grades up **48%** | Grades **17% lower** than students who never had it |\n| Tutor version, with safeguards | Grades up **127%** | The harm was largely gone |\n\nWhy? With the plain chatbot, students used it as a **crutch**: it did the thinking for them.\n\nSo AI is not the problem. **How** you use it decides whether you learn. Marks during practice can fool you, because they may be the chatbot's marks.",
+      "listen": [
+        {
+          "say": "In one study, students with a plain chatbot did better in practice, but seventeen percent worse when it was taken away."
+        },
+        {
+          "say": "AI is not the problem. How you use it decides whether you learn."
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "What happened to the plain-chatbot group when AI was taken away?",
+        "options": [
+          "They scored 48% higher",
+          "Nothing changed",
+          "They refused the test",
+          "They scored lower than students who never had it"
+        ],
+        "answer": 3,
+        "why": "Their grades were 17% lower. The chatbot had been doing the thinking."
+      }
+    },
+    {
+      "id": "b2",
+      "title": "Test yourself, don't just reread",
+      "md": "Rereading feels good. But in a well-known 2006 study, students who **tested themselves** remembered far more after two days and after a week than students who only reread. The rereaders felt **more confident**, and were wrong.\n\nThis is called **retrieval practice**: pulling an answer out of your own memory.\n\nAI is good at making tests for you:\n\n```text\nMake 5 questions from the notes below. Ask me one at a time.\nWait for my answer. Then tell me if I am right, using only the notes.\n```\n\nAnswer **before** you look. A wrong guess followed by the right answer teaches more than reading the answer straight away.",
+      "listen": [
+        {
+          "say": "Students who tested themselves remembered more after a week than students who only reread."
+        },
+        {
+          "say": "Ask AI to quiz you from your notes, and answer before you look."
+        }
+      ],
+      "check": {
+        "type": "fill",
+        "prompt": "Type the missing English word from this bite.",
+        "template": "Pulling an answer out of your own memory is called ___ practice.",
+        "blanks": [
+          [
+            "retrieval"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b3",
+      "title": "Try first, then ask",
+      "md": "Use this loop for any hard topic or problem.\n\n1. **Try** it alone for ten minutes. Write something, even if it is wrong.\n2. **Ask for a hint**, not the answer: `Give me only a hint for the next step`.\n3. **Try again** with the hint.\n4. **Explain it back** in your own words, and ask what is missing.\n5. **Close the chatbot** and solve a similar problem alone.\n\nStep 5 is the honest test. If you can't do it alone, you have not learned it yet. That's fine: go round again.\n\nAnd check important facts in your **textbook**. The tutor can be wrong too.",
+      "listen": [
+        {
+          "say": "Try first, ask for a hint, try again, explain it back, then do one alone."
+        },
+        {
+          "say": "If you can't do it alone, you have not learned it yet."
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "Put the study loop in order. One line does not belong.",
+        "lines": [
+          {
+            "text": "Try the problem alone",
+            "indent": 0
+          },
+          {
+            "text": "Ask the AI for one hint",
+            "indent": 0
+          },
+          {
+            "text": "Try again with the hint",
+            "indent": 0
+          },
+          {
+            "text": "Explain your solution in your own words",
+            "indent": 0
+          },
+          {
+            "text": "Close the chatbot and solve a similar problem",
+            "indent": 0
+          }
+        ],
+        "distractors": [
+          "Copy the full answer into your notes"
+        ]
+      }
+    },
+    {
+      "id": "b4",
+      "title": "Honest work",
+      "md": "Colleges have different rules on AI. So the first step is always the same: **ask your teacher what is allowed**.\n\n| Usually fine | Usually not fine |\n|---|---|\n| Asking for an explanation | Handing in AI text as your own |\n| Making practice questions | Making up lab readings |\n| Fixing your grammar, if allowed | Hiding AI use when asked |\n\nIf you used AI, say so in one line: *\"I used a chatbot to make practice questions and to correct grammar.\"*\n\n**Made-up lab data is never fine**, whoever makes it up. In pharmacy, somebody may one day trust that number.",
+      "listen": [
+        {
+          "say": "Ask your teacher what is allowed, and say so when you used AI."
+        },
+        {
+          "say": "Made-up lab data is never fine."
+        }
+      ],
+      "check": {
+        "type": "spot",
+        "prompt": "The college allows AI for explanations and practice, if you mention it. Tap the two uses that are not honest.",
+        "lines": [
+          "Meera asks AI to explain Beer's law with an example.",
+          "Raj missed the practical and asks AI to make five absorbance readings.",
+          "Asha gets ten practice questions from her notes and mentions it.",
+          "Kiran submits an AI-written assignment as his own."
+        ],
+        "wrong": [
+          1,
+          3
+        ],
+        "why": "Invented readings are false data, and handing in AI text as your own is dishonest. The other two help you learn."
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Crutch effect",
+      "meaning": "Doing well only while the help is there"
+    },
+    {
+      "term": "Retrieval practice",
+      "meaning": "Learning by pulling answers out of memory"
+    },
+    {
+      "term": "Hint",
+      "meaning": "A small push towards the next step, not the answer"
+    },
+    {
+      "term": "Academic honesty",
+      "meaning": "Showing clearly which work is yours"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Asking for the answer first",
+      "see": "It feels clear, then you forget",
+      "fix": "Try alone for ten minutes first"
+    },
+    {
+      "mistake": "Only rereading AI notes",
+      "see": "High confidence, low marks",
+      "fix": "Turn the notes into questions"
+    },
+    {
+      "mistake": "Guessing what your college allows",
+      "see": "Trouble you could have avoided",
+      "fix": "Ask your teacher first"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which prompt helps you learn most?",
+      "options": [
+        "Write my assignment",
+        "Solve all ten problems",
+        "Give me the final answers only",
+        "I tried this and got stuck at step 2. Give me one hint."
+      ],
+      "answer": 3,
+      "why": "You tried first and asked for a hint. The thinking stays with you."
+    },
+    {
+      "q": "What works better for remembering after a week?",
+      "options": [
+        "Reading the notes many times",
+        "Testing yourself",
+        "Highlighting every line",
+        "Saving the chat"
+      ],
+      "answer": 1,
+      "why": "Self-testing won after two days and after a week."
+    },
+    {
+      "q": "You used AI to correct grammar, and it is allowed. What next?",
+      "options": [
+        "Mention it in one line",
+        "Hide it",
+        "Delete the assignment",
+        "Say a friend did it"
+      ],
+      "answer": 0,
+      "why": "One honest line protects you."
+    }
+  ],
+  "mindmap": {
+    "label": "Study with AI",
+    "children": [
+      {
+        "label": "The risk",
+        "children": [
+          {
+            "label": "Crutch effect: 17% lower"
+          },
+          {
+            "label": "False confidence"
+          }
+        ]
+      },
+      {
+        "label": "The loop",
+        "children": [
+          {
+            "label": "Try, hint, try again"
+          },
+          {
+            "label": "Explain, then alone"
+          }
+        ]
+      },
+      {
+        "label": "Honesty",
+        "children": [
+          {
+            "label": "Ask what is allowed"
+          },
+          {
+            "label": "Say you used AI"
+          },
+          {
+            "label": "Never invent data"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "A chatbot that does the thinking can leave you weaker in the exam.",
+    "Test yourself instead of only rereading.",
+    "Try, hint, try again, explain, then do it alone.",
+    "Follow your college's rules and never invent data."
+  ],
+  "sources": [
+    {
+      "title": "Bastani et al., PNAS, 2025: Generative AI without guardrails can harm learning",
+      "url": "https://doi.org/10.1073/pnas.2422633122"
+    },
+    {
+      "title": "Roediger and Karpicke, Psychological Science, 2006: Test-enhanced learning",
+      "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x"
+    }
+  ]
+}

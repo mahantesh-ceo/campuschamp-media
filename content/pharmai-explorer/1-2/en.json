@@ -1,0 +1,282 @@
+{
+  "id": "1-2",
+  "unit": "Unit I",
+  "unitTitle": "What AI is",
+  "number": "1.2",
+  "title": "How a chatbot writes an answer, and why it makes things up",
+  "minutes": 12,
+  "free": true,
+  "course": "pharmai-explorer",
+  "audioLanguages": [
+    "en",
+    "hi",
+    "kn"
+  ],
+  "hook": {
+    "title": "A perfect answer that was never true",
+    "md": "Raj asks a chatbot for research papers on a medicine. It gives five neat references with authors, years and journals. He searches for them. Two do not exist. Nobody lied to him, so what happened?"
+  },
+  "learn": [
+    "Describe how a chatbot builds a reply",
+    "Explain what a hallucination is",
+    "Know what studies found when they checked chatbots"
+  ],
+  "bites": [
+    {
+      "id": "b1",
+      "title": "One small piece at a time",
+      "md": "Your phone suggests the next word while you type. A chatbot works on the same idea, with far more training.\n\nIt splits text into small pieces called **tokens**: a word, or part of a word. Then it repeats one move:\n\n1. look at all the text so far\n2. work out which pieces are likely to come next\n3. pick one and add it\n4. do it again\n\nFor \"Take the tablet after…\" the next piece is likely to be \"food\".\n\nNotice what is missing. By itself, the model never opens a book to **check** the answer. It writes what is **likely**.",
+      "listen": [
+        {
+          "say": "A chatbot writes one small piece at a time, called a token. Each time it picks a piece that is likely to come next."
+        },
+        {
+          "say": "It writes what is likely. That is not the same as what is true."
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "Put the chatbot's steps in order.",
+        "lines": [
+          {
+            "text": "You type a question",
+            "indent": 0
+          },
+          {
+            "text": "The question is split into tokens",
+            "indent": 0
+          },
+          {
+            "text": "The model works out likely next tokens",
+            "indent": 0
+          },
+          {
+            "text": "It picks one token and adds it, again and again",
+            "indent": 0
+          },
+          {
+            "text": "You read the finished answer",
+            "indent": 0
+          }
+        ],
+        "distractors": [
+          "It asks a doctor whether the answer is true"
+        ]
+      }
+    },
+    {
+      "id": "b2",
+      "title": "Hallucination: made up, but fluent",
+      "md": "When a chatbot states something false as if it were a fact, we call it a **hallucination**.\n\nIt happens because a likely sentence and a true sentence can look the same. A reference has a familiar shape: names, a year, a title, a journal. The model can fill that shape smoothly **even when no such paper exists**.\n\nThree places where it is dangerous in pharmacy:\n\n- **numbers**: doses, strengths, half-lives\n- **references**: papers, page numbers, links\n- **rare topics**: new medicines, local brand names\n\nSome chatbots can now search the web. That helps, but they can still misread what they find.",
+      "listen": [
+        {
+          "say": "A false statement that sounds like a fact is called a hallucination."
+        },
+        {
+          "say": "Be extra careful with numbers, references and rare topics."
+        }
+      ],
+      "check": {
+        "type": "fill",
+        "prompt": "Type the missing word from this bite.",
+        "template": "A chatbot gives a journal paper that does not exist.\nThis is called a ___.",
+        "blanks": [
+          [
+            "hallucination",
+            "hallucinations"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b3",
+      "title": "What happened when people checked",
+      "md": "Researchers have tested this, instead of guessing.\n\n**Study 1 (2023), references.** ChatGPT wrote 84 short papers with 636 references. With the older version (GPT-3.5), **55%** of the references were made up. With GPT-4 it was **18%**: better, but still about one in six.\n\n**Study 2, medicine questions.** ChatGPT answered 39 real questions sent to a drug information service. Only **10 of 39** answers were satisfactory. Eight answers gave references, and **all eight** included made-up ones.\n\nNewer versions keep changing, so these numbers will change too. The habit they teach will not: **check before you use.**",
+      "listen": [
+        {
+          "say": "In one study, eighteen percent of GPT-4 references were made up. In the older version it was fifty-five percent."
+        },
+        {
+          "say": "Versions will change. The habit stays the same: check before you use."
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "In the medicine study, how many of the 39 answers were satisfactory?",
+        "options": [
+          "10",
+          "20",
+          "29",
+          "39"
+        ],
+        "answer": 0,
+        "why": "Only 10 of 39, about one in four. The other 29 were incomplete, inaccurate or did not answer directly."
+      }
+    },
+    {
+      "id": "b4",
+      "title": "Find the risky lines",
+      "md": "You can't tell from the **tone** whether an answer is true. You can tell **which lines need checking**.\n\n| Usually lower risk | Always check |\n|---|---|\n| Rewriting your own notes | Any dose or strength |\n| Ideas for a poster | Any reference or link |\n| Making a quiz from your textbook | Any claim about a law or approval |\n\nA good question for each line: **\"If this is wrong, could someone be hurt or misled?\"** If yes, check it in a trusted source first.",
+      "listen": [
+        {
+          "say": "Tone tells you nothing. Look for the lines that could hurt or mislead someone if they are wrong."
+        },
+        {
+          "say": "Doses, references and legal claims must always be checked."
+        }
+      ],
+      "check": {
+        "type": "spot",
+        "prompt": "Raj asked for help with a poster on hand washing. Tap the two lines he must check before printing.",
+        "lines": [
+          "Use a big, friendly heading.",
+          "A 2021 study proved that this soap prevents 99% of infections.",
+          "Put a picture of clean hands in the middle.",
+          "The law says every shop must display this poster."
+        ],
+        "wrong": [
+          1,
+          3
+        ],
+        "why": "A study with a number and a claim about the law both need a real source. Layout ideas do not."
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Token",
+      "meaning": "A small piece of text: a word or part of a word"
+    },
+    {
+      "term": "Hallucination",
+      "meaning": "Something false that AI states as a fact"
+    },
+    {
+      "term": "Reference (citation)",
+      "meaning": "The details that let a reader find the original paper"
+    },
+    {
+      "term": "Trusted source",
+      "meaning": "A place experts maintain and stand behind, such as an official formulary"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Copying references straight from a chatbot",
+      "see": "Your guide can't find the paper",
+      "fix": "Search for each one before you use it"
+    },
+    {
+      "mistake": "Asking the same chatbot \"Are you sure?\"",
+      "see": "It agrees, or invents a new answer",
+      "fix": "Check outside the chatbot"
+    },
+    {
+      "mistake": "Believing the newest version never makes things up",
+      "see": "Fewer errors, but still some",
+      "fix": "Keep the checking habit"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What does a chatbot's model mainly do when it writes?",
+      "options": [
+        "Copies one page from a textbook",
+        "Checks every fact with an expert",
+        "Picks likely next pieces of text",
+        "Phones the author of a paper"
+      ],
+      "answer": 2,
+      "why": "It writes likely text, token by token."
+    },
+    {
+      "q": "In the 2023 study, what share of GPT-4's references were made up?",
+      "options": [
+        "0%",
+        "18%",
+        "55%",
+        "90%"
+      ],
+      "answer": 1,
+      "why": "18% for GPT-4, and 55% for GPT-3.5."
+    },
+    {
+      "q": "Which request has the lowest risk?",
+      "options": [
+        "\"Give the child's dose of this syrup\"",
+        "\"Is this medicine approved in India?\"",
+        "\"List five papers with page numbers\"",
+        "\"Suggest a heading for my poster\""
+      ],
+      "answer": 3,
+      "why": "A weak heading hurts nobody. The others need a trusted source."
+    }
+  ],
+  "mindmap": {
+    "label": "How a chatbot answers",
+    "children": [
+      {
+        "label": "Writes",
+        "children": [
+          {
+            "label": "Token by token"
+          },
+          {
+            "label": "Likely, not checked"
+          }
+        ]
+      },
+      {
+        "label": "Hallucination",
+        "children": [
+          {
+            "label": "False but fluent"
+          },
+          {
+            "label": "Numbers, references, rare topics"
+          }
+        ]
+      },
+      {
+        "label": "Evidence",
+        "children": [
+          {
+            "label": "18% to 55% made-up references"
+          },
+          {
+            "label": "10 of 39 answers satisfactory"
+          }
+        ]
+      },
+      {
+        "label": "Your habit",
+        "children": [
+          {
+            "label": "Check risky lines outside the chatbot"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "A chatbot writes likely text, one token at a time.",
+    "A hallucination is a false statement given as a fact.",
+    "Studies found many made-up references and weak medicine answers.",
+    "Always check doses, references and legal claims."
+  ],
+  "sources": [
+    {
+      "title": "Walters and Wilder, Scientific Reports, 2023: Fabrication and errors in the bibliographic citations generated by ChatGPT",
+      "url": "https://doi.org/10.1038/s41598-023-41032-5"
+    },
+    {
+      "title": "Appropriateness of ChatGPT as a resource for medication-related questions (British Journal of Clinical Pharmacology)",
+      "url": "https://doi.org/10.1111/bcp.16212"
+    },
+    {
+      "title": "Detecting hallucinations in large language models using semantic entropy, Nature, 2024",
+      "url": "https://doi.org/10.1038/s41586-024-07421-0"
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "id": "1-1",
+  "unit": "Unit I",
+  "unitTitle": "What AI is",
+  "number": "1.1",
+  "title": "AI, machine learning and chatbots in plain words",
+  "minutes": 12,
+  "free": true,
+  "course": "pharmai-explorer",
+  "audioLanguages": [
+    "en",
+    "hi",
+    "kn"
+  ],
+  "hook": {
+    "title": "Three words everyone mixes up",
+    "md": "At Campus Pharmacy, Raj hears three words in one morning: **AI**, **machine learning** and **chatbot**. A sales person says all three mean the same thing. They don't. In four short bites you will be able to tell them apart, and explain them to a friend."
+  },
+  "learn": [
+    "Say what AI is in one sentence",
+    "Tell fixed rules apart from machine learning",
+    "Place chatbots inside the AI family"
+  ],
+  "bites": [
+    {
+      "id": "b1",
+      "title": "What AI means",
+      "md": "**Artificial intelligence (AI)** is a computer system that works towards a goal set by people and gives a **prediction, a recommendation or a decision**.\n\nYou already meet it every day:\n\n- your phone suggests the next word\n- a map predicts how long a trip will take\n- an email app moves junk mail away\n\nA simple calculator is not AI. It follows one fixed calculation and never predicts anything.\n\n**Quick test:** ask \"Is it predicting, recommending or deciding something?\" If yes, it may be AI.",
+      "listen": [
+        {
+          "say": "AI is a computer system that predicts, recommends or decides something, for a goal set by people."
+        },
+        {
+          "say": "Your phone suggesting the next word is AI. A simple calculator is not."
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "Which of these is the best example of AI?",
+        "options": [
+          "A calculator that adds two bills",
+          "A printed list of medicine prices",
+          "An app that predicts next month's stock need",
+          "A clock on the pharmacy wall"
+        ],
+        "answer": 2,
+        "why": "Predicting next month's need is a prediction. The other three only calculate, list or show."
+      }
+    },
+    {
+      "id": "b2",
+      "title": "Learning from examples",
+      "md": "There are two ways to make a computer act smart.\n\n| Fixed rules | Machine learning (ML) |\n|---|---|\n| A person writes every rule | The computer finds patterns in examples |\n| \"If stock is below 20, warn me\" | \"Here are two years of sales. Learn the pattern\" |\n| Easy to explain | Harder to explain |\n\n**Machine learning** is a set of techniques that trains a system to do a task better **using data**. The trained result is called a **model**.\n\nBad examples teach bad patterns. So good data comes first, and testing on **new** examples comes before use.",
+      "listen": [
+        {
+          "say": "With fixed rules, a person writes every rule. With machine learning, the computer finds the pattern in examples."
+        },
+        {
+          "say": "Bad examples teach bad patterns, so always test on new examples first."
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "Raj wants a model that predicts cough syrup sales. Put the steps in order.",
+        "lines": [
+          {
+            "text": "Decide what to predict: syrup sales for next month",
+            "indent": 0
+          },
+          {
+            "text": "Collect past sales as examples",
+            "indent": 0
+          },
+          {
+            "text": "Train the model on those examples",
+            "indent": 0
+          },
+          {
+            "text": "Test the trained model on months it has not seen",
+            "indent": 0
+          },
+          {
+            "text": "Use it only after it passes the test",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "b3",
+      "title": "Where chatbots fit",
+      "md": "Think of three steel dabbas, one inside the other.\n\n1. **AI** is the biggest one: every system that predicts, recommends or decides.\n2. **Machine learning** sits inside it: AI that learns from data.\n3. **Large language models (LLMs)** sit inside that: machine learning trained on a huge amount of **text**.\n\nA **chatbot** such as ChatGPT or Gemini is an app you type into. The part that writes the answer is a large language model.\n\nSo every LLM is AI, but **not every AI is a chatbot**. A model that reads an X-ray or predicts stock never chats with you.",
+      "listen": [
+        {
+          "say": "AI is the big box. Machine learning sits inside it. Large language models sit inside machine learning."
+        },
+        {
+          "say": "A chatbot is an app. The part that writes the answer is a large language model."
+        }
+      ],
+      "check": {
+        "type": "fill",
+        "prompt": "Complete the sentence. Type two words, then a short form.",
+        "template": "AI that learns from data is called ___.\nThe part of a chatbot that writes the answer is a large language model, in short an ___.",
+        "blanks": [
+          [
+            "machine learning",
+            "machine-learning",
+            "ML"
+          ],
+          [
+            "LLM",
+            "LLMs"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b4",
+      "title": "What AI is not",
+      "md": "Films show AI as a thinking robot. The AI you use today is different.\n\n- It has **no feelings** and no duty towards a patient.\n- It does **not know** that an answer is true. It gives an output that fits its data.\n- It can be excellent at one job and useless at the next.\n- It can be **wrong and still sound sure**.\n\nThis is why the World Health Organization warns about AI that gives false, inaccurate, biased or incomplete statements on health.\n\n**Remember:** AI is a tool. The person using it stays responsible.",
+      "listen": [
+        {
+          "say": "AI does not know whether its answer is true. It can be wrong and still sound sure."
+        },
+        {
+          "say": "AI is a tool. The person using it stays responsible."
+        }
+      ],
+      "check": {
+        "type": "spot",
+        "prompt": "Raj wrote four notes about AI. Tap the two notes that are wrong.",
+        "lines": [
+          "AI can be wrong and still sound sure.",
+          "If the answer is polite and long, it is correct.",
+          "Not every AI is a chatbot.",
+          "If AI makes a mistake, nobody is responsible."
+        ],
+        "wrong": [
+          1,
+          3
+        ],
+        "why": "Length and polite words prove nothing. And the people who use AI remain responsible for what they do with it."
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Artificial intelligence (AI)",
+      "meaning": "A computer system that predicts, recommends or decides something for a goal set by people"
+    },
+    {
+      "term": "Machine learning (ML)",
+      "meaning": "AI that learns patterns from data"
+    },
+    {
+      "term": "Model",
+      "meaning": "The result of training: it takes an input and gives an output"
+    },
+    {
+      "term": "Large language model (LLM)",
+      "meaning": "A model trained on a huge amount of text, used to write text"
+    },
+    {
+      "term": "Chatbot",
+      "meaning": "An app you type into, which answers in sentences"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Calling every computer program AI",
+      "see": "\"Our billing software is AI\"",
+      "fix": "Ask: is it predicting, recommending or deciding?"
+    },
+    {
+      "mistake": "Thinking AI means chatbot",
+      "see": "\"This X-ray tool can't be AI, it doesn't chat\"",
+      "fix": "Chatbots are one small part of AI"
+    },
+    {
+      "mistake": "Trusting an answer because it sounds sure",
+      "see": "A confident but wrong answer",
+      "fix": "Check it in a trusted source"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "How does machine learning differ from fixed rules?",
+      "options": [
+        "It finds patterns in data",
+        "It needs no data",
+        "It is never wrong",
+        "A person writes every rule"
+      ],
+      "answer": 0,
+      "why": "Machine learning learns from data instead of hand-written rules."
+    },
+    {
+      "q": "Which statement is true?",
+      "options": [
+        "All AI systems are chatbots",
+        "Chatbots do not use AI",
+        "Machine learning is a kind of calculator",
+        "A large language model is one kind of machine learning"
+      ],
+      "answer": 3,
+      "why": "LLMs sit inside machine learning, which sits inside AI."
+    },
+    {
+      "q": "Why test a model on examples it has not seen?",
+      "options": [
+        "To make it slower",
+        "To check that it works beyond its training examples",
+        "To delete the old data",
+        "To turn it into a chatbot"
+      ],
+      "answer": 1,
+      "why": "Doing well on known examples is easy. New examples show real ability."
+    }
+  ],
+  "mindmap": {
+    "label": "AI in plain words",
+    "children": [
+      {
+        "label": "AI",
+        "children": [
+          {
+            "label": "Predicts"
+          },
+          {
+            "label": "Recommends"
+          },
+          {
+            "label": "Decides"
+          }
+        ]
+      },
+      {
+        "label": "Machine learning",
+        "children": [
+          {
+            "label": "Learns from data"
+          },
+          {
+            "label": "Tested on new examples"
+          }
+        ]
+      },
+      {
+        "label": "LLM and chatbot",
+        "children": [
+          {
+            "label": "Trained on text"
+          },
+          {
+            "label": "Writes answers"
+          }
+        ]
+      },
+      {
+        "label": "Limits",
+        "children": [
+          {
+            "label": "Can be wrong"
+          },
+          {
+            "label": "People stay responsible"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "AI predicts, recommends or decides for a goal set by people.",
+    "Machine learning is AI that learns patterns from data.",
+    "Chatbots use large language models, which are trained on text.",
+    "AI can sound sure and be wrong, so people stay responsible."
+  ],
+  "sources": [
+    {
+      "title": "US FDA: Artificial Intelligence for Drug Development (definitions of AI and machine learning)",
+      "url": "https://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/artificial-intelligence-drug-development"
+    },
+    {
+      "title": "World Health Organization, 18 January 2024: AI ethics and governance guidance for large multi-modal models",
+      "url": "https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models"
+    }
+  ]
+}

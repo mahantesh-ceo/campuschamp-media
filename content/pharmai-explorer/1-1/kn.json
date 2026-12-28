@@ -1,0 +1,277 @@
+{
+  "translatedSections": [
+    "hook",
+    "learn",
+    "bites",
+    "glossary",
+    "mistakes",
+    "quiz",
+    "mindmap",
+    "summary"
+  ],
+  "hook": {
+    "title": "ಎಲ್ಲರೂ ಗೊಂದಲ ಮಾಡಿಕೊಳ್ಳೋ ಮೂರು ಪದಗಳು",
+    "md": "Campus Pharmacy ಯಲ್ಲಿ Raj ಒಂದೇ ಬೆಳಿಗ್ಗೆ ಮೂರು ಪದ ಕೇಳ್ತಾನೆ: **AI**, **machine learning** ಮತ್ತು **chatbot**. ಮೂರೂ ಒಂದೇ ಅಂತ ಒಬ್ಬ sales ವ್ಯಕ್ತಿ ಹೇಳ್ತಾನೆ. ಹಾಗಲ್ಲ. ನಾಲ್ಕು ಚಿಕ್ಕ bites ನಲ್ಲಿ ನಿಮಗೆ ವ್ಯತ್ಯಾಸ ಗೊತ್ತಾಗುತ್ತೆ, ಸ್ನೇಹಿತರಿಗೂ ವಿವರಿಸಬಹುದು."
+  },
+  "learn": [
+    "AI ಅಂದ್ರೆ ಏನು ಅಂತ ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಹೇಳೋದು",
+    "Fixed rules ಮತ್ತು machine learning ನಡುವಿನ ವ್ಯತ್ಯಾಸ ಗುರುತಿಸೋದು",
+    "AI ಕುಟುಂಬದಲ್ಲಿ chatbot ಎಲ್ಲಿದೆ ಅಂತ ಗುರುತಿಸೋದು"
+  ],
+  "bites": [
+    {
+      "id": "b1",
+      "title": "AI ಅಂದ್ರೆ ಏನು",
+      "md": "**Artificial intelligence (AI)** ಅಂದ್ರೆ ಜನರು ಇಟ್ಟ goal ಗಾಗಿ ಕೆಲಸ ಮಾಡಿ **prediction, recommendation ಅಥವಾ decision** ಕೊಡೋ computer system.\n\nನೀವು ಇದನ್ನ ದಿನಾ ನೋಡ್ತೀರಿ:\n\n- phone ಮುಂದಿನ ಪದವನ್ನ suggest ಮಾಡುತ್ತೆ\n- ಪ್ರಯಾಣಕ್ಕೆ ಎಷ್ಟು ಸಮಯ ಬೇಕು ಅಂತ map ಹೇಳುತ್ತೆ\n- email app junk mail ಅನ್ನ ಬೇರೆ ಇಡುತ್ತೆ\n\nಸಾಮಾನ್ಯ calculator AI ಅಲ್ಲ. ಅದು ಒಂದು fixed ಲೆಕ್ಕ ಮಾಡುತ್ತೆ, ಏನನ್ನೂ predict ಮಾಡಲ್ಲ.\n\n**ಚಿಕ್ಕ test:** \"ಇದು ಏನನ್ನಾದ್ರೂ predict, recommend ಅಥವಾ decide ಮಾಡ್ತಿದೆಯಾ?\" ಅಂತ ಕೇಳಿ. ಹೌದಾದ್ರೆ ಅದು AI ಇರಬಹುದು.",
+      "listen": [
+        {
+          "say": "AI ಅಂದ್ರೆ ಜನರು ಇಟ್ಟ goal ಗಾಗಿ ಏನನ್ನಾದ್ರೂ predict, recommend ಅಥವಾ decide ಮಾಡೋ computer system."
+        },
+        {
+          "say": "Phone ಮುಂದಿನ ಪದ suggest ಮಾಡೋದು AI. ಸಾಮಾನ್ಯ calculator AI ಅಲ್ಲ."
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "ಇವುಗಳಲ್ಲಿ AI ಗೆ ಒಳ್ಳೆಯ example ಯಾವುದು?",
+        "options": [
+          "ಎರಡು bill ಕೂಡಿಸೋ calculator",
+          "ಔಷಧಿ ಬೆಲೆಗಳ printed list",
+          "ಮುಂದಿನ ತಿಂಗಳ stock ಎಷ್ಟು ಬೇಕು ಅಂತ predict ಮಾಡೋ app",
+          "Pharmacy ಗೋಡೆ ಮೇಲಿನ ಗಡಿಯಾರ"
+        ],
+        "answer": 2,
+        "why": "ಮುಂದಿನ ತಿಂಗಳ ಅಗತ್ಯ ಹೇಳೋದು prediction. ಉಳಿದ ಮೂರು ಬರೀ ಕೂಡಿಸ್ತವೆ, ಪಟ್ಟಿ ಮಾಡ್ತವೆ ಅಥವಾ ತೋರಿಸ್ತವೆ."
+      }
+    },
+    {
+      "id": "b2",
+      "title": "Examples ನಿಂದ ಕಲಿಯೋದು",
+      "md": "Computer ನಿಂದ smart ಕೆಲಸ ಮಾಡಿಸೋಕೆ ಎರಡು ದಾರಿ ಇವೆ.\n\n| Fixed rules | Machine learning (ML) |\n|---|---|\n| ಪ್ರತಿ rule ಅನ್ನ ಮನುಷ್ಯ ಬರೀತಾನೆ | Computer examples ನಲ್ಲಿ pattern ಹುಡುಕುತ್ತೆ |\n| \"Stock 20 ಕ್ಕಿಂತ ಕಡಿಮೆ ಆದ್ರೆ ಎಚ್ಚರಿಸು\" | \"ಇದು ಎರಡು ವರ್ಷದ sales, pattern ಕಲಿ\" |\n| ವಿವರಿಸೋದು ಸುಲಭ | ವಿವರಿಸೋದು ಕಷ್ಟ |\n\n**Machine learning** ಅಂದ್ರೆ **data ಬಳಸಿ** ಒಂದು ಕೆಲಸವನ್ನ ಚೆನ್ನಾಗಿ ಮಾಡೋಕೆ system ಗೆ ಕಲಿಸೋ techniques. Training ಆದ್ಮೇಲೆ ಸಿಗೋದನ್ನ **model** ಅಂತಾರೆ.\n\nತಪ್ಪು examples ತಪ್ಪು pattern ಕಲಿಸ್ತವೆ. ಹಾಗಾಗಿ ಮೊದಲು ಒಳ್ಳೆ data ಬೇಕು, ಬಳಸೋ ಮುಂಚೆ **ಹೊಸ** examples ಮೇಲೆ test ಮಾಡಬೇಕು.",
+      "listen": [
+        {
+          "say": "Fixed rules ನಲ್ಲಿ ಪ್ರತಿ rule ಅನ್ನ ಮನುಷ್ಯ ಬರೀತಾನೆ. Machine learning ನಲ್ಲಿ computer examples ನಿಂದ pattern ಹುಡುಕುತ್ತೆ."
+        },
+        {
+          "say": "ತಪ್ಪು examples ತಪ್ಪು pattern ಕಲಿಸ್ತವೆ, ಅದಕ್ಕೆ ಮೊದಲು ಹೊಸ examples ಮೇಲೆ test ಮಾಡಿ."
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "Raj ಗೆ cough syrup sales predict ಮಾಡೋ model ಬೇಕು. Steps ಅನ್ನ ಸರಿಯಾದ ಕ್ರಮದಲ್ಲಿ ಇಡಿ.",
+        "lines": [
+          {
+            "text": "ಏನು predict ಮಾಡಬೇಕು ಅಂತ ತೀರ್ಮಾನಿಸಿ: ಮುಂದಿನ ತಿಂಗಳ syrup sales",
+            "indent": 0
+          },
+          {
+            "text": "ಹಳೆಯ sales ಅನ್ನ examples ಆಗಿ ಸಂಗ್ರಹಿಸಿ",
+            "indent": 0
+          },
+          {
+            "text": "ಆ examples ಮೇಲೆ model ಅನ್ನ train ಮಾಡಿ",
+            "indent": 0
+          },
+          {
+            "text": "Train ಆದ model ಅನ್ನ ಅದು ನೋಡಿಲ್ಲದ ತಿಂಗಳುಗಳ ಮೇಲೆ test ಮಾಡಿ",
+            "indent": 0
+          },
+          {
+            "text": "Test ನಲ್ಲಿ pass ಆದ್ಮೇಲೆ ಮಾತ್ರ ಬಳಸಿ",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "b3",
+      "title": "Chatbot ಎಲ್ಲಿ ಬರುತ್ತೆ",
+      "md": "ಒಂದರೊಳಗೆ ಒಂದು ಇರೋ ಮೂರು steel ಡಬ್ಬಿ ಊಹಿಸಿಕೊಳ್ಳಿ.\n\n1. **AI** ಅತಿ ದೊಡ್ಡ ಡಬ್ಬಿ: predict, recommend ಅಥವಾ decide ಮಾಡೋ ಎಲ್ಲಾ systems.\n2. **Machine learning** ಅದರೊಳಗೆ: data ದಿಂದ ಕಲಿಯೋ AI.\n3. **Large language models (LLMs)** ಅದರೊಳಗೆ: ತುಂಬಾ **text** ಮೇಲೆ train ಆದ machine learning.\n\nChatGPT ಅಥವಾ Gemini ತರಹದ **chatbot** ಅಂದ್ರೆ ನೀವು type ಮಾಡೋ app. ಉತ್ತರ ಬರೆಯೋ ಭಾಗ large language model.\n\nಅಂದ್ರೆ ಪ್ರತಿ LLM ಕೂಡ AI, ಆದ್ರೆ **ಪ್ರತಿ AI chatbot ಅಲ್ಲ**. X-ray ಓದೋ ಅಥವಾ stock predict ಮಾಡೋ model ನಿಮ್ಮ ಜೊತೆ chat ಮಾಡಲ್ಲ.",
+      "listen": [
+        {
+          "say": "AI ದೊಡ್ಡ ಡಬ್ಬಿ. Machine learning ಅದರೊಳಗೆ ಇದೆ. Large language models, machine learning ಒಳಗೆ ಇವೆ."
+        },
+        {
+          "say": "Chatbot ಒಂದು app. ಉತ್ತರ ಬರೆಯೋ ಭಾಗ large language model."
+        }
+      ],
+      "check": {
+        "type": "fill",
+        "prompt": "ವಾಕ್ಯ ಪೂರ್ತಿ ಮಾಡಿ. ಮೊದಲು ಎರಡು English ಪದ, ನಂತರ ಒಂದು short form ಬರೆಯಿರಿ.",
+        "template": "Data ದಿಂದ ಕಲಿಯೋ AI ಅನ್ನ ___ ಅಂತಾರೆ.\nChatbot ನಲ್ಲಿ ಉತ್ತರ ಬರೆಯೋ ಭಾಗ large language model, short ಆಗಿ ___.",
+        "blanks": [
+          [
+            "machine learning",
+            "machine-learning",
+            "ML"
+          ],
+          [
+            "LLM",
+            "LLMs"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b4",
+      "title": "AI ಏನಲ್ಲ",
+      "md": "ಸಿನಿಮಾಗಳಲ್ಲಿ AI ಅಂದ್ರೆ ಯೋಚಿಸೋ robot. ಇವತ್ತು ನಾವು ಬಳಸೋ AI ಬೇರೆ.\n\n- ಅದಕ್ಕೆ **ಭಾವನೆ ಇಲ್ಲ**, patient ಬಗ್ಗೆ ಜವಾಬ್ದಾರಿಯೂ ಇಲ್ಲ.\n- ಉತ್ತರ ನಿಜವೋ ಅಲ್ಲವೋ ಅಂತ ಅದಕ್ಕೆ **ಗೊತ್ತಿರಲ್ಲ**. ತನ್ನ data ಗೆ ಹೊಂದೋ output ಕೊಡುತ್ತೆ.\n- ಒಂದು ಕೆಲಸದಲ್ಲಿ ತುಂಬಾ ಚೆನ್ನಾಗಿ, ಇನ್ನೊಂದರಲ್ಲಿ ಪ್ರಯೋಜನವಿಲ್ಲದೆ ಇರಬಹುದು.\n- **ತಪ್ಪಾಗಿದ್ದರೂ ಖಚಿತವಾಗಿ** ಹೇಳಬಹುದು.\n\nಅದಕ್ಕೇ health ಬಗ್ಗೆ false, inaccurate, biased ಅಥವಾ incomplete ಮಾಹಿತಿ ಕೊಡೋ AI ಬಗ್ಗೆ World Health Organization ಎಚ್ಚರಿಸುತ್ತೆ.\n\n**ನೆನಪಿಡಿ:** AI ಒಂದು tool. ಜವಾಬ್ದಾರಿ ಬಳಸೋ ಮನುಷ್ಯನದ್ದೇ.",
+      "listen": [
+        {
+          "say": "ತನ್ನ ಉತ್ತರ ನಿಜವೋ ಅಲ್ಲವೋ ಅಂತ AI ಗೆ ಗೊತ್ತಿರಲ್ಲ. ತಪ್ಪಾಗಿದ್ದರೂ ಖಚಿತವಾಗಿ ಹೇಳಬಹುದು."
+        },
+        {
+          "say": "AI ಒಂದು tool. ಜವಾಬ್ದಾರಿ ಬಳಸೋರದ್ದೇ."
+        }
+      ],
+      "check": {
+        "type": "spot",
+        "prompt": "Raj AI ಬಗ್ಗೆ ನಾಲ್ಕು notes ಬರೆದ. ತಪ್ಪಾಗಿರೋ ಎರಡು notes ಮೇಲೆ tap ಮಾಡಿ.",
+        "lines": [
+          "AI ತಪ್ಪಾಗಿದ್ದರೂ ಖಚಿತವಾಗಿ ಹೇಳಬಹುದು.",
+          "ಉತ್ತರ polite ಮತ್ತು ಉದ್ದ ಇದ್ರೆ ಅದು ಸರಿ.",
+          "ಪ್ರತಿ AI chatbot ಅಲ್ಲ.",
+          "AI ತಪ್ಪು ಮಾಡಿದ್ರೆ ಯಾರೂ ಜವಾಬ್ದಾರರಲ್ಲ."
+        ],
+        "wrong": [
+          1,
+          3
+        ],
+        "why": "ಉದ್ದ ಮತ್ತು polite ಪದಗಳು ಏನನ್ನೂ ಸಾಬೀತು ಮಾಡಲ್ಲ. AI ಬಳಸೋ ಜನರು ತಮ್ಮ ಕೆಲಸಕ್ಕೆ ಜವಾಬ್ದಾರರಾಗಿಯೇ ಇರ್ತಾರೆ."
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Artificial intelligence (AI)",
+      "meaning": "ಜನರು ಇಟ್ಟ goal ಗಾಗಿ predict, recommend ಅಥವಾ decide ಮಾಡೋ computer system"
+    },
+    {
+      "term": "Machine learning (ML)",
+      "meaning": "Data ದಿಂದ pattern ಕಲಿಯೋ AI"
+    },
+    {
+      "term": "Model",
+      "meaning": "Training ನ ಫಲಿತಾಂಶ: input ತಗೊಂಡು output ಕೊಡುತ್ತೆ"
+    },
+    {
+      "term": "Large language model (LLM)",
+      "meaning": "ತುಂಬಾ text ಮೇಲೆ train ಆದ, text ಬರೆಯೋ model"
+    },
+    {
+      "term": "Chatbot",
+      "meaning": "ನೀವು type ಮಾಡಿದ್ರೆ ವಾಕ್ಯಗಳಲ್ಲಿ ಉತ್ತರ ಕೊಡೋ app"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "ಪ್ರತಿ computer program ಅನ್ನ AI ಅನ್ನೋದು",
+      "see": "\"ನಮ್ಮ billing software AI\"",
+      "fix": "ಕೇಳಿ: ಇದು predict, recommend ಅಥವಾ decide ಮಾಡ್ತಿದೆಯಾ?"
+    },
+    {
+      "mistake": "AI ಅಂದ್ರೆ ಬರೀ chatbot ಅಂದುಕೊಳ್ಳೋದು",
+      "see": "\"ಈ X-ray tool AI ಆಗಿರಲ್ಲ, ಅದು chat ಮಾಡಲ್ಲ\"",
+      "fix": "Chatbot AI ನ ಒಂದು ಚಿಕ್ಕ ಭಾಗ"
+    },
+    {
+      "mistake": "ಖಚಿತವಾಗಿ ಹೇಳಿದೆ ಅಂತ ನಂಬೋದು",
+      "see": "ಖಚಿತವಾಗಿ ಕಾಣೋ, ಆದ್ರೆ ತಪ್ಪಾದ ಉತ್ತರ",
+      "fix": "ನಂಬಬಹುದಾದ source ನಲ್ಲಿ check ಮಾಡಿ"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Machine learning, fixed rules ಗಿಂತ ಹೇಗೆ ಬೇರೆ?",
+      "options": [
+        "ಇದು data ದಲ್ಲಿ pattern ಹುಡುಕುತ್ತೆ",
+        "ಇದಕ್ಕೆ data ಬೇಡ",
+        "ಇದು ಎಂದೂ ತಪ್ಪಾಗಲ್ಲ",
+        "ಪ್ರತಿ rule ಮನುಷ್ಯ ಬರೀತಾನೆ"
+      ],
+      "answer": 0,
+      "why": "Machine learning ಕೈಯಿಂದ ಬರೆದ rules ಬದಲು data ದಿಂದ ಕಲಿಯುತ್ತೆ."
+    },
+    {
+      "q": "ಯಾವ ಹೇಳಿಕೆ ಸರಿ?",
+      "options": [
+        "ಎಲ್ಲಾ AI systems chatbot ಗಳು",
+        "Chatbot ಗಳು AI ಬಳಸಲ್ಲ",
+        "Machine learning ಒಂದು ತರಹದ calculator",
+        "Large language model, machine learning ನ ಒಂದು ವಿಧ"
+      ],
+      "answer": 3,
+      "why": "LLM machine learning ಒಳಗೆ, ಅದು AI ಒಳಗೆ ಇದೆ."
+    },
+    {
+      "q": "Model ಅನ್ನ ಅದು ನೋಡಿಲ್ಲದ examples ಮೇಲೆ ಯಾಕೆ test ಮಾಡ್ತಾರೆ?",
+      "options": [
+        "ಅದನ್ನ ನಿಧಾನ ಮಾಡೋಕೆ",
+        "Training examples ಹೊರಗೂ ಕೆಲಸ ಮಾಡುತ್ತಾ ಅಂತ ನೋಡೋಕೆ",
+        "ಹಳೆ data ಅಳಿಸೋಕೆ",
+        "ಅದನ್ನ chatbot ಮಾಡೋಕೆ"
+      ],
+      "answer": 1,
+      "why": "ನೋಡಿದ examples ಮೇಲೆ ಚೆನ್ನಾಗಿ ಮಾಡೋದು ಸುಲಭ. ಹೊಸ examples ನಿಜವಾದ ಸಾಮರ್ಥ್ಯ ತೋರಿಸ್ತವೆ."
+    }
+  ],
+  "mindmap": {
+    "label": "AI ಸರಳ ಪದಗಳಲ್ಲಿ",
+    "children": [
+      {
+        "label": "AI",
+        "children": [
+          {
+            "label": "Predict ಮಾಡುತ್ತೆ"
+          },
+          {
+            "label": "Recommend ಮಾಡುತ್ತೆ"
+          },
+          {
+            "label": "Decide ಮಾಡುತ್ತೆ"
+          }
+        ]
+      },
+      {
+        "label": "Machine learning",
+        "children": [
+          {
+            "label": "Data ದಿಂದ ಕಲಿಯುತ್ತೆ"
+          },
+          {
+            "label": "ಹೊಸ examples ಮೇಲೆ test"
+          }
+        ]
+      },
+      {
+        "label": "LLM ಮತ್ತು chatbot",
+        "children": [
+          {
+            "label": "Text ಮೇಲೆ train ಆಗಿದೆ"
+          },
+          {
+            "label": "ಉತ್ತರ ಬರೆಯುತ್ತೆ"
+          }
+        ]
+      },
+      {
+        "label": "ಮಿತಿಗಳು",
+        "children": [
+          {
+            "label": "ತಪ್ಪಾಗಬಹುದು"
+          },
+          {
+            "label": "ಜವಾಬ್ದಾರಿ ಮನುಷ್ಯನದ್ದು"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "ಜನರು ಇಟ್ಟ goal ಗಾಗಿ AI predict, recommend ಅಥವಾ decide ಮಾಡುತ್ತೆ.",
+    "Machine learning ಅಂದ್ರೆ data ದಿಂದ pattern ಕಲಿಯೋ AI.",
+    "Chatbot ಗಳು text ಮೇಲೆ train ಆದ large language model ಬಳಸ್ತವೆ.",
+    "AI ಖಚಿತವಾಗಿ ಹೇಳಿ ತಪ್ಪಾಗಬಹುದು, ಹಾಗಾಗಿ ಜವಾಬ್ದಾರಿ ಮನುಷ್ಯನದ್ದು."
+  ]
+}

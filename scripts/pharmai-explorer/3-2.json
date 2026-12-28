@@ -1,0 +1,167 @@
+{
+  "course": "pharmai-explorer",
+  "lesson": "3-2",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "en",
+      "tts": [
+        "Bias means the system is wrong more often for some groups of people.",
+        "Always ask: was it tested on people like my patients?"
+      ],
+      "display": [
+        "Bias means the system is wrong more often for some groups of people.",
+        "Always ask: was it tested on people like my patients?"
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "en",
+      "tts": [
+        "The algorithm measured cost, not illness, so it missed people who were very sick.",
+        "When you see a score, ask what it really measures."
+      ],
+      "display": [
+        "The algorithm measured cost, not illness, so it missed people who were very sick.",
+        "When you see a score, ask what it really measures."
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "en",
+      "tts": [
+        "Automation bias means trusting a machine so much that we stop checking.",
+        "Form your own answer first, then look at the tool."
+      ],
+      "display": [
+        "Automation bias means trusting a machine so much that we stop checking.",
+        "Form your own answer first, then look at the tool."
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "en",
+      "tts": [
+        "A chatbot can't be held accountable. People can.",
+        "Human in the loop means a person supervises and can say no."
+      ],
+      "display": [
+        "A chatbot can't be held accountable. People can.",
+        "Human in the loop means a person supervises and can say no."
+      ]
+    },
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "hi",
+      "tts": [
+        "Bias यानी system कुछ groups के लोगों के लिए ज़्यादा बार गलत हो।",
+        "हमेशा पूछें: क्या इसे मेरे patients जैसे लोगों पर test किया गया?"
+      ],
+      "display": [
+        "Bias यानी system कुछ groups के लोगों के लिए ज़्यादा बार गलत हो।",
+        "हमेशा पूछें: क्या इसे मेरे patients जैसे लोगों पर test किया गया?"
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "hi",
+      "tts": [
+        "Algorithm ने बीमारी नहीं, खर्च नापा, इसलिए बहुत बीमार लोग छूट गए।",
+        "कोई score दिखे, तो पूछें कि वह असल में क्या नापता है।"
+      ],
+      "display": [
+        "Algorithm ने बीमारी नहीं, खर्च नापा, इसलिए बहुत बीमार लोग छूट गए।",
+        "कोई score दिखे, तो पूछें कि वह असल में क्या नापता है।"
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "hi",
+      "tts": [
+        "Automation bias यानी मशीन पर इतना भरोसा कि check करना छोड़ दें।",
+        "पहले अपना जवाब सोचें, फिर tool देखें।"
+      ],
+      "display": [
+        "Automation bias यानी मशीन पर इतना भरोसा कि check करना छोड़ दें।",
+        "पहले अपना जवाब सोचें, फिर tool देखें।"
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "hi",
+      "tts": [
+        "Chatbot को जवाबदेह नहीं ठहराया जा सकता। इंसान को ठहराया जा सकता है।",
+        "Human in the loop यानी इंसान निगरानी करता है और मना कर सकता है।"
+      ],
+      "display": [
+        "Chatbot को जवाबदेह नहीं ठहराया जा सकता। इंसान को ठहराया जा सकता है।",
+        "Human in the loop यानी इंसान निगरानी करता है और मना कर सकता है।"
+      ]
+    },
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "kn",
+      "tts": [
+        "Bias ಅಂದ್ರೆ ಕೆಲವು groups ಜನರಿಗೆ system ಹೆಚ್ಚು ಸಲ ತಪ್ಪಾಗೋದು.",
+        "ಯಾವಾಗಲೂ ಕೇಳಿ: ಇದನ್ನ ನನ್ನ patients ತರಹದ ಜನರ ಮೇಲೆ test ಮಾಡಿದ್ದಾರಾ?"
+      ],
+      "display": [
+        "Bias ಅಂದ್ರೆ ಕೆಲವು groups ಜನರಿಗೆ system ಹೆಚ್ಚು ಸಲ ತಪ್ಪಾಗೋದು.",
+        "ಯಾವಾಗಲೂ ಕೇಳಿ: ಇದನ್ನ ನನ್ನ patients ತರಹದ ಜನರ ಮೇಲೆ test ಮಾಡಿದ್ದಾರಾ?"
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "kn",
+      "tts": [
+        "Algorithm ಕಾಯಿಲೆ ಅಲ್ಲ, ಖರ್ಚು ಅಳೆಯಿತು, ಅದಕ್ಕೆ ತುಂಬಾ ಕಾಯಿಲೆ ಇದ್ದವರು ಬಿಟ್ಟುಹೋದ್ರು.",
+        "Score ಕಂಡ್ರೆ ಅದು ನಿಜವಾಗಿ ಏನು ಅಳೆಯುತ್ತೆ ಅಂತ ಕೇಳಿ."
+      ],
+      "display": [
+        "Algorithm ಕಾಯಿಲೆ ಅಲ್ಲ, ಖರ್ಚು ಅಳೆಯಿತು, ಅದಕ್ಕೆ ತುಂಬಾ ಕಾಯಿಲೆ ಇದ್ದವರು ಬಿಟ್ಟುಹೋದ್ರು.",
+        "Score ಕಂಡ್ರೆ ಅದು ನಿಜವಾಗಿ ಏನು ಅಳೆಯುತ್ತೆ ಅಂತ ಕೇಳಿ."
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "kn",
+      "tts": [
+        "Automation bias ಅಂದ್ರೆ check ಮಾಡೋದನ್ನೇ ನಿಲ್ಲಿಸೋಷ್ಟು ಯಂತ್ರವನ್ನ ನಂಬೋದು.",
+        "ಮೊದಲು ನಿಮ್ಮ ಉತ್ತರ ಯೋಚಿಸಿ, ಆಮೇಲೆ tool ನೋಡಿ."
+      ],
+      "display": [
+        "Automation bias ಅಂದ್ರೆ check ಮಾಡೋದನ್ನೇ ನಿಲ್ಲಿಸೋಷ್ಟು ಯಂತ್ರವನ್ನ ನಂಬೋದು.",
+        "ಮೊದಲು ನಿಮ್ಮ ಉತ್ತರ ಯೋಚಿಸಿ, ಆಮೇಲೆ tool ನೋಡಿ."
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "kn",
+      "tts": [
+        "Chatbot ಅನ್ನ ಜವಾಬ್ದಾರ ಮಾಡೋಕಾಗಲ್ಲ. ಮನುಷ್ಯರನ್ನ ಮಾಡಬಹುದು.",
+        "Human in the loop ಅಂದ್ರೆ ಮನುಷ್ಯ ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡ್ತಾನೆ, ಬೇಡ ಅನ್ನಬಹುದು."
+      ],
+      "display": [
+        "Chatbot ಅನ್ನ ಜವಾಬ್ದಾರ ಮಾಡೋಕಾಗಲ್ಲ. ಮನುಷ್ಯರನ್ನ ಮಾಡಬಹುದು.",
+        "Human in the loop ಅಂದ್ರೆ ಮನುಷ್ಯ ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡ್ತಾನೆ, ಬೇಡ ಅನ್ನಬಹುದು."
+      ]
+    }
+  ]
+}

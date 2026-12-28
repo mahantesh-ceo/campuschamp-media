@@ -1,0 +1,206 @@
+{
+  "course": "pharmai-explorer",
+  "lesson": "3-4",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "en",
+      "tts": [
+        "A chatbot predicts. A program follows your exact steps, the same way every time.",
+        "If you can read code, you can tell when AI writes it wrong."
+      ],
+      "display": [
+        "A chatbot predicts. A program follows your exact steps, the same way every time.",
+        "If you can read code, you can tell when AI writes it wrong."
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "en",
+      "tts": [
+        "A variable is a named box that keeps a value.",
+        "Print shows a value on the screen. Python runs one line at a time, from the top."
+      ],
+      "display": [
+        "A variable is a named box that keeps a value.",
+        "Print shows a value on the screen. Python runs one line at a time, from the top."
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "en",
+      "tts": [
+        "Numbers go without quotation marks. The star means multiply.",
+        "Change the number in one place, and the total changes by itself."
+      ],
+      "display": [
+        "Numbers go without quotation marks. The star means multiply.",
+        "Change the number in one place, and the total changes by itself."
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "en",
+      "tts": [
+        "Write the program, press run, and read the last line of any error first.",
+        "Errors are normal. Everybody who codes sees them every day."
+      ],
+      "display": [
+        "Write the program, press run, and read the last line of any error first.",
+        "Errors are normal. Everybody who codes sees them every day."
+      ]
+    },
+    {
+      "id": "b5",
+      "prefix": "b5-",
+      "lang": "en",
+      "tts": [
+        "The next level is Python Foundations for Pharmacy, from the very first line.",
+        "Take the free assessment, and score seventy percent or more for your certificate."
+      ],
+      "display": [
+        "The next level is Python Foundations for Pharmacy, from the very first line.",
+        "Take the free assessment, and score seventy percent or more for your certificate."
+      ]
+    },
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "hi",
+      "tts": [
+        "Chatbot अंदाज़ा लगाता है। Program आपके steps हर बार ठीक वैसे ही करता है।",
+        "Code पढ़ना आता है, तो AI की गलती पकड़ सकते हैं।"
+      ],
+      "display": [
+        "Chatbot अंदाज़ा लगाता है। Program आपके steps हर बार ठीक वैसे ही करता है।",
+        "Code पढ़ना आता है, तो AI की गलती पकड़ सकते हैं।"
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "hi",
+      "tts": [
+        "Variable एक नाम वाला डिब्बा है, जिसमें value रहती है।",
+        "Print value को screen पर दिखाता है। पाइथन ऊपर से एक-एक line चलाता है।"
+      ],
+      "display": [
+        "Variable एक नाम वाला डिब्बा है, जिसमें value रहती है।",
+        "Print value को screen पर दिखाता है। Python ऊपर से एक-एक line चलाता है।"
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "hi",
+      "tts": [
+        "Numbers बिना quotation marks के लिखते हैं। Star का मतलब गुणा है।",
+        "Number एक जगह बदलें, total अपने आप बदल जाता है।"
+      ],
+      "display": [
+        "Numbers बिना quotation marks के लिखते हैं। Star का मतलब गुणा है।",
+        "Number एक जगह बदलें, total अपने आप बदल जाता है।"
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "hi",
+      "tts": [
+        "Program लिखें, run दबाएँ, और error की आखिरी line पहले पढ़ें।",
+        "Error आना आम बात है। Code लिखने वाला हर इंसान रोज़ देखता है।"
+      ],
+      "display": [
+        "Program लिखें, run दबाएँ, और error की आखिरी line पहले पढ़ें।",
+        "Error आना आम बात है। Code लिखने वाला हर इंसान रोज़ देखता है।"
+      ]
+    },
+    {
+      "id": "b5",
+      "prefix": "b5-",
+      "lang": "hi",
+      "tts": [
+        "अगला level है पाइथन Foundations for Pharmacy, बिल्कुल पहली line से।",
+        "Free assessment दें, और certificate के लिए seventy percent या ज़्यादा score करें।"
+      ],
+      "display": [
+        "अगला level है Python Foundations for Pharmacy, बिल्कुल पहली line से।",
+        "Free assessment दें, और certificate के लिए seventy percent या ज़्यादा score करें।"
+      ]
+    },
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "kn",
+      "tts": [
+        "Chatbot ಊಹಿಸುತ್ತೆ. Program ನಿಮ್ಮ steps ಅನ್ನ ಪ್ರತಿ ಸಲ ಹಾಗೇ ಮಾಡುತ್ತೆ.",
+        "Code ಓದೋಕೆ ಬಂದ್ರೆ AI ತಪ್ಪು ಬರೆದಾಗ ಗೊತ್ತಾಗುತ್ತೆ."
+      ],
+      "display": [
+        "Chatbot ಊಹಿಸುತ್ತೆ. Program ನಿಮ್ಮ steps ಅನ್ನ ಪ್ರತಿ ಸಲ ಹಾಗೇ ಮಾಡುತ್ತೆ.",
+        "Code ಓದೋಕೆ ಬಂದ್ರೆ AI ತಪ್ಪು ಬರೆದಾಗ ಗೊತ್ತಾಗುತ್ತೆ."
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "kn",
+      "tts": [
+        "Variable ಅಂದ್ರೆ value ಇಡೋ, ಹೆಸರಿರೋ ಡಬ್ಬ.",
+        "Print value ಅನ್ನ screen ಮೇಲೆ ತೋರಿಸುತ್ತೆ. ಪೈಥಾನ್ ಮೇಲಿಂದ ಒಂದೊಂದೇ line run ಮಾಡುತ್ತೆ."
+      ],
+      "display": [
+        "Variable ಅಂದ್ರೆ value ಇಡೋ, ಹೆಸರಿರೋ ಡಬ್ಬ.",
+        "Print value ಅನ್ನ screen ಮೇಲೆ ತೋರಿಸುತ್ತೆ. Python ಮೇಲಿಂದ ಒಂದೊಂದೇ line run ಮಾಡುತ್ತೆ."
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "kn",
+      "tts": [
+        "Numbers ಅನ್ನ quotation marks ಇಲ್ಲದೆ ಬರೀತೀವಿ. Star ಅಂದ್ರೆ ಗುಣಾಕಾರ.",
+        "Number ಅನ್ನ ಒಂದು ಕಡೆ ಬದಲಿಸಿ, total ತಾನೇ ಬದಲಾಗುತ್ತೆ."
+      ],
+      "display": [
+        "Numbers ಅನ್ನ quotation marks ಇಲ್ಲದೆ ಬರೀತೀವಿ. Star ಅಂದ್ರೆ ಗುಣಾಕಾರ.",
+        "Number ಅನ್ನ ಒಂದು ಕಡೆ ಬದಲಿಸಿ, total ತಾನೇ ಬದಲಾಗುತ್ತೆ."
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "kn",
+      "tts": [
+        "Program ಬರೆದು run ಒತ್ತಿ, error ನ ಕೊನೆ line ಮೊದಲು ಓದಿ.",
+        "Errors ಸಾಮಾನ್ಯ. Code ಬರೆಯೋ ಎಲ್ಲರೂ ದಿನಾ ನೋಡ್ತಾರೆ."
+      ],
+      "display": [
+        "Program ಬರೆದು run ಒತ್ತಿ, error ನ ಕೊನೆ line ಮೊದಲು ಓದಿ.",
+        "Errors ಸಾಮಾನ್ಯ. Code ಬರೆಯೋ ಎಲ್ಲರೂ ದಿನಾ ನೋಡ್ತಾರೆ."
+      ]
+    },
+    {
+      "id": "b5",
+      "prefix": "b5-",
+      "lang": "kn",
+      "tts": [
+        "ಮುಂದಿನ level ಪೈಥಾನ್ Foundations for Pharmacy, ಮೊದಲ line ಇಂದಲೇ.",
+        "Free assessment ಬರೆಯಿರಿ, certificate ಗೆ seventy percent ಅಥವಾ ಹೆಚ್ಚು score ಮಾಡಿ."
+      ],
+      "display": [
+        "ಮುಂದಿನ level Python Foundations for Pharmacy, ಮೊದಲ line ಇಂದಲೇ.",
+        "Free assessment ಬರೆಯಿರಿ, certificate ಗೆ seventy percent ಅಥವಾ ಹೆಚ್ಚು score ಮಾಡಿ."
+      ]
+    }
+  ]
+}

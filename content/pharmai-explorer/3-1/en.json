@@ -1,0 +1,311 @@
+{
+  "id": "3-1",
+  "unit": "Unit III",
+  "unitTitle": "Safe AI and next steps",
+  "number": "3.1",
+  "title": "Patient privacy and the DPDP Act 2023",
+  "minutes": 15,
+  "free": true,
+  "course": "pharmai-explorer",
+  "audioLanguages": [
+    "en",
+    "hi",
+    "kn"
+  ],
+  "hook": {
+    "title": "One paste, and it's gone",
+    "md": "Raj wants help with a tricky prescription. He photographs it and uploads it to a chatbot. The photo shows a name, a phone number and an illness. He got his answer, but he can't take the photo back. In this lesson you learn what the law calls personal data, and how to get help **without** sharing it."
+  },
+  "learn": [
+    "Recognise personal data",
+    "Remove identity before asking AI",
+    "Say what good consent looks like"
+  ],
+  "bites": [
+    {
+      "id": "b1",
+      "title": "What counts as personal data",
+      "md": "India's privacy law is the **Digital Personal Data Protection Act, 2023**, or **DPDP Act**.\n\nIt says **personal data** is any data about a person who can be **identified** by it, or in relation to it.\n\n| Clearly personal | Personal when joined together |\n|---|---|\n| Name, phone number, photo | Age + small town + rare illness |\n| Address, prescription with a name | Bed number + date + hospital |\n\nThe second column surprises people. No name is there, yet neighbours could guess who it is.\n\nThe Act covers data in **digital** form, and paper that is later **digitised**. Photographing a prescription makes it digital.",
+      "listen": [
+        {
+          "say": "Personal data is any data that can identify a person."
+        },
+        {
+          "say": "Small details joined together can also point to one person."
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "Which one is NOT personal data?",
+        "options": [
+          "A prescription photo with a name",
+          "The total strips of paracetamol sold in May",
+          "A customer's phone number",
+          "\"The only patient in Ward 3 with this rare illness\""
+        ],
+        "answer": 1,
+        "why": "A total for the whole shop points to nobody. The other three can lead to one person."
+      }
+    },
+    {
+      "id": "b2",
+      "title": "What never goes into a chatbot",
+      "md": "When you type into a public chatbot, the text **leaves your phone** and goes to a company's computers. You can't be sure how long it stays there.\n\nSo keep these out:\n\n- names, phone numbers, addresses, ID numbers\n- photos of prescriptions, reports or patients\n- exact dates of birth and hospital numbers\n- your employer's private files\n\nWhat can go in? A **general question**: `What should a leaflet about eye drops explain?`\n\n**Counter test:** would you read this text aloud in a full shop? If not, don't paste it.",
+      "listen": [
+        {
+          "say": "Never paste names, numbers, photos or reports of a patient."
+        },
+        {
+          "say": "If you would not read it aloud in a full shop, don't paste it."
+        }
+      ],
+      "check": {
+        "type": "spot",
+        "prompt": "Raj is about to send this to a chatbot. Tap every line that leaks a patient's privacy.",
+        "lines": [
+          "Act as a pharmacy teacher.",
+          "My customer Sunita Rao from Vidyanagar, phone 98xxxxxx10, has epilepsy.",
+          "Explain in simple words why doses should not be missed.",
+          "Here is a photo of her prescription."
+        ],
+        "wrong": [
+          1,
+          3
+        ],
+        "why": "The name, area, phone, illness and photo are all personal data. The other two lines are enough for a good answer."
+      }
+    },
+    {
+      "id": "b3",
+      "title": "Take the person out, keep the question",
+      "md": "Removing details that point to a person is called **anonymising**.\n\n**Before:** \"Sunita Rao, 34, from Vidyanagar, takes tablet X for epilepsy and is getting married on 5 March. What should she ask her doctor?\"\n\n**After:** \"What should an adult who takes medicine for epilepsy ask the doctor before a big life change?\"\n\nThe question survives. The person disappears.\n\n1. Ask: do I need a real case at all?\n2. Cut names, numbers, places and dates.\n3. Make the rest general: \"34\" becomes \"adult\".\n4. Read it again. Could a neighbour guess who it is?\n5. Only then send it.\n\nFor a decision about a **real patient**, ask a qualified person, not a public chatbot.",
+      "listen": [
+        {
+          "say": "Anonymising means taking the person out and keeping the question."
+        },
+        {
+          "say": "Read it once more. Could a neighbour still guess who it is?"
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "Put the steps in order before asking a chatbot about a case.",
+        "lines": [
+          {
+            "text": "Ask whether you need a real case at all",
+            "indent": 0
+          },
+          {
+            "text": "Cut names, numbers, places and dates",
+            "indent": 0
+          },
+          {
+            "text": "Make the remaining details general",
+            "indent": 0
+          },
+          {
+            "text": "Read it again: could anyone guess the person?",
+            "indent": 0
+          },
+          {
+            "text": "Send the general question",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "b4",
+      "title": "What good consent looks like",
+      "md": "Suppose Campus Pharmacy wants phone numbers for refill reminders. It needs **consent**.\n\nThe Act says consent must be **free, specific, informed, unconditional and unambiguous**, given by a **clear action**, and limited to the data that is **needed** for that purpose.\n\n| Good | Not good |\n|---|---|\n| \"May we SMS you when your refill is due? Yes / No\" | A box already ticked |\n| Asks for the phone number only | Asks for the contact list too |\n| Easy to stop later | \"No number, no medicine\" |\n\nA person can also **withdraw** consent, **see** their data, and ask to **correct or erase** it.\n\nUnder the Act, anyone **below 18** is a child, and a **parent's** verifiable consent is needed.",
+      "listen": [
+        {
+          "say": "Consent must be free, specific, informed, and given by a clear action."
+        },
+        {
+          "say": "Ask only for the data you need. For anyone below eighteen, a parent must agree."
+        }
+      ],
+      "check": {
+        "type": "fill",
+        "prompt": "Type the English word or the number.",
+        "template": "Agreeing by a clear action to a specific use of your data is called ___.\nUnder the DPDP Act, a child is anyone below ___ years.",
+        "blanks": [
+          [
+            "consent"
+          ],
+          [
+            "18",
+            "eighteen"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b5",
+      "title": "If data leaks",
+      "md": "A **personal data breach** is any unauthorised use, sharing or loss of personal data. A lost phone with patient photos can be one.\n\nThe Act expects the organisation to tell the **Data Protection Board** and the **people affected**. Penalties are heavy: up to **₹250 crore** for failing to take reasonable security steps.\n\n**When does it start?** The detailed rules were notified in **November 2025** and begin in stages. Most duties on organisations apply from **May 2027**. Good habits should start today.\n\n**If it happens to you:** don't hide it. Tell your senior **at once**, so they can act.\n\nThis is a student's guide, not legal advice.",
+      "listen": [
+        {
+          "say": "If patient data leaks, tell your senior at once. Don't hide it."
+        },
+        {
+          "say": "Most duties on organisations apply from May 2027, but good habits start today."
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "Raj loses a phone with photos of prescriptions. What should he do first?",
+        "options": [
+          "Buy a new phone and stay quiet",
+          "Post about it online",
+          "Tell the person in charge at once",
+          "Wait a month"
+        ],
+        "answer": 2,
+        "why": "Quick news lets the pharmacy lock the phone, warn people and report the breach."
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "DPDP Act",
+      "meaning": "Digital Personal Data Protection Act, 2023: India's law on digital personal data"
+    },
+    {
+      "term": "Personal data",
+      "meaning": "Any data that can identify a person"
+    },
+    {
+      "term": "Consent",
+      "meaning": "A clear, free yes to one specific use of your data"
+    },
+    {
+      "term": "Anonymise",
+      "meaning": "Remove everything that points to a person"
+    },
+    {
+      "term": "Personal data breach",
+      "meaning": "Unauthorised use, sharing or loss of personal data"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Removing only the name",
+      "see": "Age, town and illness still point to one person",
+      "fix": "Make every detail general"
+    },
+    {
+      "mistake": "Uploading a prescription photo to \"read the handwriting\"",
+      "see": "A privacy leak, and possibly a wrong drug name",
+      "fix": "Call the prescriber or ask your senior"
+    },
+    {
+      "mistake": "Collecting extra data \"in case it is useful\"",
+      "see": "More to protect, more to lose",
+      "fix": "Take only what the purpose needs"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which prompt is safe to send?",
+      "options": [
+        "Explain how to use an inhaler to an adult",
+        "Read this photo of Mr Naik's report",
+        "Priya, Room 12, takes warfarin. Is that fine?",
+        "Here is our full customer list"
+      ],
+      "answer": 0,
+      "why": "It is a general question about nobody in particular."
+    },
+    {
+      "q": "Which is good consent?",
+      "options": [
+        "A box that is already ticked",
+        "\"By entering the shop you agree\"",
+        "Silence",
+        "The person says yes to refill SMS after reading why"
+      ],
+      "answer": 3,
+      "why": "It is informed, specific and given by a clear action."
+    },
+    {
+      "q": "\"Age 71, from a village near Gadag, the only patient there on this new injection.\" What is the problem?",
+      "options": [
+        "Nothing, there is no name",
+        "The details together can identify the person",
+        "The sentence is too short",
+        "Villages are not allowed in prompts"
+      ],
+      "answer": 1,
+      "why": "Personal data does not need a name."
+    }
+  ],
+  "mindmap": {
+    "label": "Patient privacy",
+    "children": [
+      {
+        "label": "DPDP Act 2023",
+        "children": [
+          {
+            "label": "Data that identifies a person"
+          },
+          {
+            "label": "Most duties from May 2027"
+          }
+        ]
+      },
+      {
+        "label": "Before you paste",
+        "children": [
+          {
+            "label": "Cut names, places, dates"
+          },
+          {
+            "label": "Neighbour test"
+          }
+        ]
+      },
+      {
+        "label": "Consent",
+        "children": [
+          {
+            "label": "Clear, specific, easy to stop"
+          },
+          {
+            "label": "Below 18: a parent agrees"
+          }
+        ]
+      },
+      {
+        "label": "Leak",
+        "children": [
+          {
+            "label": "Tell your senior at once"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "Personal data is anything that can identify a person, with or without a name.",
+    "Never paste patient details or photos into a public chatbot.",
+    "Consent must be free, specific, informed and clear.",
+    "If data leaks, tell your senior at once."
+  ],
+  "sources": [
+    {
+      "title": "Digital Personal Data Protection Act, 2023 (Ministry of Electronics and IT)",
+      "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf"
+    },
+    {
+      "title": "Press Information Bureau: DPDP Rules, 2025 explained (November 2025)",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf"
+    },
+    {
+      "title": "Government of Delhi: when each DPDP rule comes into force",
+      "url": "https://it.delhi.gov.in/sites/default/files/IT/generic_multiple_files/annexure-i.pdf"
+    }
+  ]
+}

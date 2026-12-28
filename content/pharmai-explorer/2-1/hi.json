@@ -1,0 +1,315 @@
+{
+  "translatedSections": [
+    "hook",
+    "learn",
+    "bites",
+    "glossary",
+    "mistakes",
+    "quiz",
+    "mindmap",
+    "summary"
+  ],
+  "hook": {
+    "title": "वही chatbot, दो बिल्कुल अलग जवाब",
+    "md": "Raj type करता है \"tell me about ORS\" और उसे लंबा essay मिलता है, जो counter पर कोई नहीं पढ़ेगा। Meera पाँच साफ lines लिखती है और उसे छोटा card मिलता है, जिसे check करके वह आज ही इस्तेमाल कर सकती है। Chatbot वही है। फर्क **prompt** का है।"
+  },
+  "learn": [
+    "पाँच हिस्सों वाला prompt लिखना",
+    "कमज़ोर prompt को बेहतर बनाना",
+    "जवाब को step by step सुधारना"
+  ],
+  "bites": [
+    {
+      "id": "b1",
+      "title": "अच्छे prompt के पाँच हिस्से",
+      "md": "AI tool में आप जो type करते हैं, वह **prompt** है। **Prompt engineering** का मतलब बस उसे ध्यान से लिखना है।\n\n| हिस्सा | यह क्या बताता है | Example |\n|---|---|---|\n| **Role** | वह कौन बनकर जवाब दे? | \"Act as a pharmacy teacher\" |\n| **Task** | क्या करना है? | \"Write a card on how to mix ORS\" |\n| **Context** | किसके लिए, कहाँ? | \"For parents at a shop counter\" |\n| **Format** | कैसा दिखे? | \"5 short points, simple words\" |\n| **Limits** | क्या नहीं करना? | \"No doses. Use only the label text I paste\" |\n\nहर बार पाँचों ज़रूरी नहीं हैं। पर जवाब अच्छा न लगे, तो आमतौर पर इनमें से एक छूटा होता है।",
+      "listen": [
+        {
+          "say": "अच्छे prompt के पाँच हिस्से होते हैं: role, task, context, format और limits।"
+        },
+        {
+          "say": "जवाब अच्छा न लगे, तो छूटा हुआ हिस्सा ढूँढें।"
+        }
+      ],
+      "check": {
+        "type": "fill",
+        "prompt": "Prompt का हिस्सा English में लिखें: task, context, format या limits।",
+        "template": "\"Answer in a table with 3 columns\" → ___\n\"Do not mention any brand names\" → ___\n\"My readers are first-year students\" → ___",
+        "blanks": [
+          [
+            "format"
+          ],
+          [
+            "limits",
+            "limit"
+          ],
+          [
+            "context"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b2",
+      "title": "कमज़ोर prompt, मज़बूत prompt",
+      "md": "**कमज़ोर:** `Explain antacids`\n\nModel को अंदाज़ा लगाना पड़ता है कि पढ़ने वाला कौन है, कितना लंबा चाहिए और किसलिए।\n\n**मज़बूत:** `Act as a pharmacology teacher. Explain how antacids work to a first-year B.Pharm student. Use one everyday comparison and 4 short points. If you are unsure of something, say so.`\n\nक्या बदला?\n\n- पढ़ने वाला बताया, तो level सही हुआ\n- लंबाई तय की, तो essay नहीं मिला\n- कहा कि **शक हो तो बताए**\n\nशक बताने को कहना मदद करता है, पर सच की guarantee **नहीं** है। Facts आपको check करने ही हैं।",
+      "listen": [
+        {
+          "say": "पढ़ने वाला बताएँ, लंबाई तय करें, और कहें कि शक हो तो बताए।"
+        },
+        {
+          "say": "बेहतर prompt से बेहतर जवाब मिलता है, पर facts फिर भी check करें।"
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "Raj को shop staff के लिए insulin storage notice चाहिए। सबसे अच्छा prompt कौन सा है?",
+        "options": [
+          "Insulin storage",
+          "Write everything about insulin",
+          "Make it nice and professional",
+          "Turn the label text below into 4 short storage points for shop staff. Do not add anything that is not in the text."
+        ],
+        "answer": 3,
+        "why": "इसमें task, पढ़ने वाला, format और limit, सब है, और यह असली label text से काम करता है।"
+      }
+    },
+    {
+      "id": "b3",
+      "title": "Facts खुद दीजिए",
+      "md": "इस lesson की सबसे safe trick: **अपना text खुद दीजिए**।\n\n\"Storage rules क्या हैं?\" पूछने की जगह label या textbook का सही हिस्सा paste करें और कहें:\n\n`Use only the text below. If the answer is not in the text, reply \"Not in the text\".`\n\nअब tool उस text को **rewrite** कर रहा है, जिस पर आपको भरोसा है। वह कुछ याद करके नहीं बता रहा। Rewrite करने में chatbot सबसे अच्छे होते हैं।\n\nफिर भी वह कोई line छोड़ सकता है या number बदल सकता है। इसलिए result को original से line by line मिलाएँ।\n\n**Patient की details कभी paste न करें।** यह हम Unit 3 में देखेंगे।",
+      "listen": [
+        {
+          "say": "भरोसेमंद text paste करें और कहें कि सिर्फ उसी से जवाब दे।"
+        },
+        {
+          "say": "फिर result को original से line by line मिलाएँ।"
+        }
+      ],
+      "check": {
+        "type": "spot",
+        "prompt": "Label पर लिखा है: \"Store below 25°C. Keep away from light. Shake well before use.\" नीचे chatbot का version है। जिस line में fact बदल गया, उस पर tap करें।",
+        "lines": [
+          "Shake the bottle well before each use.",
+          "Keep it away from light.",
+          "Store it below 35°C.",
+          "Follow the label."
+        ],
+        "wrong": [
+          2
+        ],
+        "why": "Label पर 25°C है, 35°C नहीं। एक बदला हुआ digit दवा खराब कर सकता है, इसलिए हमेशा मिलाएँ।"
+      }
+    },
+    {
+      "id": "b4",
+      "title": "Rounds में सुधारें",
+      "md": "पहला जवाब एक draft है। अच्छे users **iterate** करते हैं: पढ़ते हैं, फिर एक बार में एक बदलाव माँगते हैं।\n\n- \"Make it half as long.\"\n- \"Use words a 12-year-old knows.\"\n- \"Point 3 repeats point 1. Remove it.\"\n- \"Now write it in Hindi.\"\n\n**एक बार में एक बदलाव** माँगें, ताकि दिखे कि किससे क्या बदला।\n\nTopic बदले, तो **नई chat** शुरू करें। पुराने messages नए जवाब को उलझा सकते हैं।\n\nकाम हो जाए, तो रुक जाएँ। Fact check **final** version पर करें, क्योंकि हर round में नई गलती आ सकती है।",
+      "listen": [
+        {
+          "say": "पहले जवाब को draft समझें, और एक बार में एक बदलाव माँगें।"
+        },
+        {
+          "say": "Facts final version पर check करें, पहले पर नहीं।"
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "Raj packet के text से ORS card बनाता है। उसके steps सही क्रम में रखिए।",
+        "lines": [
+          {
+            "text": "ORS packet से सही text copy करें",
+            "indent": 0
+          },
+          {
+            "text": "उस text, reader और format के साथ prompt लिखें",
+            "indent": 0
+          },
+          {
+            "text": "पहला draft पढ़ें",
+            "indent": 0
+          },
+          {
+            "text": "Draft सही होने तक बदलाव माँगें",
+            "indent": 0
+          },
+          {
+            "text": "Final version को packet से मिलाएँ",
+            "indent": 0
+          },
+          {
+            "text": "Card print करें",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "b5",
+      "title": "आपका prompt, line by line",
+      "md": "यह पूरा prompt है, जिसे आप बार-बार इस्तेमाल कर सकते हैं। Brackets वाले हिस्से बदल लें।\n\n```text\nAct as a pharmacy teacher.\nMake 5 multiple-choice questions from the text below.\nThey are for [first-year students] revising [dosage forms].\nGive 4 options each, then the answers in a separate list.\nUse only the text below. Do not add outside facts.\n[paste your notes here]\n```\n\nNotes के ऊपर की पाँच lines इसी क्रम में हैं: **role, task, context, format, limits**।\n\nजो prompts काम करें, उन्हें notes में save करें। ऐसी छोटी library साल भर समय बचाती है।",
+      "listen": [
+        {
+          "say": "क्रम है: role, task, context, format, limits।"
+        },
+        {
+          "say": "जो prompts काम करें, उन्हें save करके फिर इस्तेमाल करें।"
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "Prompt को इस क्रम में बनाइए: role, task, context, format, limits। एक line फालतू है, उसे छोड़ दें।",
+        "lines": [
+          {
+            "text": "Act as a community pharmacy trainer.",
+            "indent": 0
+          },
+          {
+            "text": "Write a hand-washing notice from the text below.",
+            "indent": 0
+          },
+          {
+            "text": "It is for customers waiting at the counter.",
+            "indent": 0
+          },
+          {
+            "text": "Use 4 short lines in simple words.",
+            "indent": 0
+          },
+          {
+            "text": "Do not add anything that is not in the text.",
+            "indent": 0
+          }
+        ],
+        "distractors": [
+          "Make it perfect."
+        ]
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Prompt",
+      "meaning": "AI tool में type किया गया instruction"
+    },
+    {
+      "term": "Prompt engineering",
+      "meaning": "Prompt को ध्यान से लिखना, ताकि जवाब काम का हो"
+    },
+    {
+      "term": "Context",
+      "meaning": "जवाब किसके लिए है और कहाँ इस्तेमाल होगा"
+    },
+    {
+      "term": "Iterate",
+      "meaning": "छोटे-छोटे rounds में सुधारना"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "एक शब्द का prompt",
+      "see": "लंबा, general essay",
+      "fix": "Reader और format जोड़ें"
+    },
+    {
+      "mistake": "एक साथ पाँच बदलाव माँगना",
+      "see": "पता नहीं चलता कि गड़बड़ कहाँ हुई",
+      "fix": "हर round में एक बदलाव"
+    },
+    {
+      "mistake": "सिर्फ पहला draft check करना",
+      "see": "बाद के round में number बदल जाता है",
+      "fix": "Final version check करें"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "क्या छूटा है? \"Act as a teacher. Explain emulsions in 5 points.\"",
+      "options": [
+        "Role",
+        "Context: किसके लिए है",
+        "Task",
+        "Format"
+      ],
+      "answer": 1,
+      "why": "पता नहीं कि यह बच्चे के लिए है या M.Pharm student के लिए।"
+    },
+    {
+      "q": "अपना भरोसेमंद text paste करना ज़्यादा safe क्यों है?",
+      "options": [
+        "Tool facts याद करने की जगह उसे rewrite करता है",
+        "फिर tool कभी गलत नहीं होता",
+        "फिर check करना ज़रूरी नहीं",
+        "जवाब लंबा हो जाता है"
+      ],
+      "answer": 0,
+      "why": "वह भरोसे वाले text से काम करता है। Result फिर भी मिलाना है।"
+    },
+    {
+      "q": "नई chat कब शुरू करनी चाहिए?",
+      "options": [
+        "हर वाक्य के बाद",
+        "कभी नहीं",
+        "जब topic बदले",
+        "सिर्फ रात में"
+      ],
+      "answer": 2,
+      "why": "पुराने messages नए जवाब में मिल सकते हैं।"
+    }
+  ],
+  "mindmap": {
+    "label": "अच्छा prompt",
+    "children": [
+      {
+        "label": "पाँच हिस्से",
+        "children": [
+          {
+            "label": "Role"
+          },
+          {
+            "label": "Task"
+          },
+          {
+            "label": "Context"
+          },
+          {
+            "label": "Format"
+          },
+          {
+            "label": "Limits"
+          }
+        ]
+      },
+      {
+        "label": "ज़्यादा safe जवाब",
+        "children": [
+          {
+            "label": "भरोसेमंद text paste करें"
+          },
+          {
+            "label": "शक हो तो बताने को कहें"
+          }
+        ]
+      },
+      {
+        "label": "Rounds",
+        "children": [
+          {
+            "label": "एक बार में एक बदलाव"
+          },
+          {
+            "label": "Final version check करें"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "अच्छे prompt में role, task, context, format और limits होते हैं।",
+    "भरोसेमंद text paste करें और सिर्फ उसी से काम करवाएँ।",
+    "Draft को एक-एक बदलाव से सुधारें।",
+    "Final version को source से मिलाएँ।"
+  ]
+}

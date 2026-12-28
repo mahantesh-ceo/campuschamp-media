@@ -1,0 +1,326 @@
+{
+  "id": "2-2",
+  "unit": "Unit II",
+  "unitTitle": "Using AI well",
+  "number": "2.2",
+  "title": "Checking AI drug information against trusted sources",
+  "minutes": 15,
+  "free": true,
+  "course": "pharmai-explorer",
+  "audioLanguages": [
+    "en",
+    "hi",
+    "kn"
+  ],
+  "hook": {
+    "title": "The answer looked right. The dose was double.",
+    "md": "A customer shows Raj an AI answer on her phone. It is neat, polite and has bullet points. One line doubles the daily maximum of a common tablet. Would you have caught it? In this lesson you learn where to look and what to compare."
+  },
+  "learn": [
+    "Pick the right trusted source",
+    "Check six details of any drug answer",
+    "Know how to report a side effect in India"
+  ],
+  "bites": [
+    {
+      "id": "b1",
+      "title": "Which source for which question",
+      "md": "| Your question | Go to |\n|---|---|\n| How should this medicine be used? | **National Formulary of India (NFI)**, latest edition |\n| What quality standard must it meet? | **Indian Pharmacopoeia (IP)** |\n| What does this exact product say? | The **pack insert** and label |\n| Is there research behind it? | **PubMed** (next lesson) |\n\nBoth the NFI and the IP come from the **Indian Pharmacopoeia Commission**, under the Ministry of Health.\n\nEasy to remember: the **formulary** guides the **use** of a medicine. The **pharmacopoeia** sets the **standard** for its identity, purity and strength.\n\nAn AI answer is none of these. It is a **claim to be checked**.",
+      "listen": [
+        {
+          "say": "The formulary guides how a medicine is used. The pharmacopoeia sets its quality standard."
+        },
+        {
+          "say": "An AI answer is a claim to be checked, not a source."
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "You want to check how a medicine should be used in adults. Where do you look first?",
+        "options": [
+          "National Formulary of India",
+          "Another chatbot",
+          "A social media post",
+          "The Indian Pharmacopoeia"
+        ],
+        "answer": 0,
+        "why": "The formulary guides use. The pharmacopoeia is about quality standards, and a second chatbot is one more claim."
+      }
+    },
+    {
+      "id": "b2",
+      "title": "The six-point check",
+      "md": "Never check \"the answer\". Check its **details**, one by one:\n\n1. **Drug**: is the name spelled right? Similar names can be different medicines.\n2. **Strength**: 250 mg or 500 mg?\n3. **Dose**: how much each time?\n4. **Frequency**: how many times a day, with what gap?\n5. **Route**: by mouth, on the skin, by injection?\n6. **Patient**: adult or child? Pregnant? Other illness?\n\nRead your trusted source for each point and mark it **same** or **different**.\n\nOne \"different\" is enough to stop. A dose that is right for an adult can be dangerous for a child.",
+      "listen": [
+        {
+          "say": "Check six details: drug, strength, dose, frequency, route and patient."
+        },
+        {
+          "say": "One mismatch is enough to stop."
+        }
+      ],
+      "check": {
+        "type": "fill",
+        "prompt": "Name the detail in English: strength, frequency or route.",
+        "template": "\"Three times a day\" → ___\n\"500 mg tablet\" → ___\n\"Apply on the skin\" → ___",
+        "blanks": [
+          [
+            "frequency"
+          ],
+          [
+            "strength"
+          ],
+          [
+            "route"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b3",
+      "title": "Catch the made-up dose",
+      "md": "Let's practise with a medicine you know. For **adults** taking paracetamol **500 mg tablets**, the UK's National Health Service says:\n\n- take **1 or 2 tablets** at a time\n- leave **at least 4 hours** between doses\n- take **no more than 8 tablets in 24 hours**\n\n8 tablets of 500 mg is 4,000 mg, or **4 g a day**.\n\nThis is for learning. For a real patient, use the product label, the latest NFI and the advice of a doctor or the person in charge of the pharmacy. Many cold and flu products also contain paracetamol, so it is easy to take it twice.",
+      "listen": [
+        {
+          "say": "For adults, no more than eight tablets of five hundred milligrams in twenty-four hours. That is four grams."
+        },
+        {
+          "say": "For a real patient, always use the label, the latest formulary and professional advice."
+        }
+      ],
+      "check": {
+        "type": "spot",
+        "prompt": "A chatbot wrote this for an adult. Compare it with the NHS advice above. Tap the two wrong lines.",
+        "lines": [
+          "Take 1 or 2 tablets of 500 mg at a time.",
+          "Wait at least 1 hour before the next dose.",
+          "The maximum is 16 tablets in 24 hours.",
+          "Check whether your cold medicine also contains paracetamol."
+        ],
+        "wrong": [
+          1,
+          2
+        ],
+        "why": "The gap is at least 4 hours, and the maximum is 8 tablets. The chatbot doubled it to a dangerous amount."
+      }
+    },
+    {
+      "id": "b4",
+      "title": "A checking routine you can repeat",
+      "md": "Turn checking into a routine, so you don't skip it on a busy day.\n\n1. **Underline** each fact in the AI answer that could hurt someone.\n2. **Open** the right trusted source.\n3. **Compare** each fact with it.\n4. **Correct or drop** anything that does not match.\n5. **Write down** the source and its edition or date.\n\nIf you can't find a fact in any trusted source, **treat it as false** until you can.\n\nIf it still feels unclear, ask a senior. In healthcare, \"I will check and tell you\" is a strong answer, not a weak one.",
+      "listen": [
+        {
+          "say": "Underline the risky facts, open a trusted source, compare, correct, and note the source."
+        },
+        {
+          "say": "If you can't find it in a trusted source, treat it as false."
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "Put the checking routine in order.",
+        "lines": [
+          {
+            "text": "Underline the risky facts in the AI answer",
+            "indent": 0
+          },
+          {
+            "text": "Open the right trusted source",
+            "indent": 0
+          },
+          {
+            "text": "Compare each underlined fact with the source",
+            "indent": 0
+          },
+          {
+            "text": "Correct or drop what does not match",
+            "indent": 0
+          },
+          {
+            "text": "Note the source under the corrected answer",
+            "indent": 0
+          }
+        ],
+        "distractors": [
+          "Ask the chatbot to promise it is right"
+        ]
+      }
+    },
+    {
+      "id": "b5",
+      "title": "Report side effects to people, not to a chatbot",
+      "md": "If someone may have had a bad reaction to a medicine, a chatbot can't help them. First get **medical help** if it is serious. Then report it.\n\nIndia has a national system: the **Pharmacovigilance Programme of India (PvPI)**, run by the Indian Pharmacopoeia Commission.\n\n- **Helpline: 1800-180-3024** (toll-free), Monday to Friday, 9:00 AM to 5:30 PM\n- the **ADR PvPI** mobile app\n- the **Suspected ADR Reporting Form**, sent to an ADR Monitoring Centre\n\n**ADR** means adverse drug reaction. You don't have to prove the medicine caused it. A **suspicion** is enough to report.",
+      "listen": [
+        {
+          "say": "Get medical help first if the reaction is serious. Then report it to the national programme."
+        },
+        {
+          "say": "You don't need proof. A suspicion is enough to report."
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "A customer gets a rash after a new tablet and is breathing normally. What should Raj do about reporting?",
+        "options": [
+          "Wait until it is proved",
+          "Ask a chatbot to record it",
+          "Tell a senior, send her to a doctor and report it to PvPI",
+          "Say nothing, rashes are common"
+        ],
+        "answer": 2,
+        "why": "Care comes first, then a report. A suspicion is enough."
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "National Formulary of India (NFI)",
+      "meaning": "India's official guide to using medicines"
+    },
+    {
+      "term": "Indian Pharmacopoeia (IP)",
+      "meaning": "The official book of standards for identity, purity and strength"
+    },
+    {
+      "term": "Pack insert",
+      "meaning": "The information sheet inside a medicine pack"
+    },
+    {
+      "term": "ADR",
+      "meaning": "Adverse drug reaction: a harmful, unwanted effect of a medicine"
+    },
+    {
+      "term": "PvPI",
+      "meaning": "Pharmacovigilance Programme of India, which collects ADR reports"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Checking one chatbot with another",
+      "see": "Both may repeat the same mistake",
+      "fix": "Use the formulary or the pack insert"
+    },
+    {
+      "mistake": "Checking the drug name but not the patient",
+      "see": "An adult dose given for a child",
+      "fix": "Always finish all six points"
+    },
+    {
+      "mistake": "Using an old edition",
+      "see": "Advice that has since changed",
+      "fix": "Look for the latest edition and note it"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "The Indian Pharmacopoeia mainly gives…",
+      "options": [
+        "Medicine prices",
+        "Shop licences",
+        "Chatbot prompts",
+        "Standards for identity, purity and strength"
+      ],
+      "answer": 3,
+      "why": "The pharmacopoeia is about quality. The formulary is about use."
+    },
+    {
+      "q": "An AI answer gives a fact you can't find in any trusted source. What do you do?",
+      "options": [
+        "Use it, AI knows more",
+        "Treat it as false until you find proof",
+        "Use it with a smile",
+        "Ask for it in another language"
+      ],
+      "answer": 1,
+      "why": "No source means no use."
+    },
+    {
+      "q": "What does PvPI collect?",
+      "options": [
+        "Reports of suspected adverse drug reactions",
+        "Exam marks",
+        "Tablet samples for sale",
+        "Chatbot conversations"
+      ],
+      "answer": 0,
+      "why": "A suspicion is enough to send a report."
+    }
+  ],
+  "mindmap": {
+    "label": "Check AI drug answers",
+    "children": [
+      {
+        "label": "Sources",
+        "children": [
+          {
+            "label": "NFI: use"
+          },
+          {
+            "label": "IP: quality"
+          },
+          {
+            "label": "Pack insert: this product"
+          }
+        ]
+      },
+      {
+        "label": "Six points",
+        "children": [
+          {
+            "label": "Drug, strength, dose"
+          },
+          {
+            "label": "Frequency, route, patient"
+          }
+        ]
+      },
+      {
+        "label": "Routine",
+        "children": [
+          {
+            "label": "Underline, open, compare"
+          },
+          {
+            "label": "Correct, note the source"
+          }
+        ]
+      },
+      {
+        "label": "Side effects",
+        "children": [
+          {
+            "label": "PvPI: 1800-180-3024"
+          },
+          {
+            "label": "Suspicion is enough"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "Use the NFI for how to use a medicine and the IP for its quality standard.",
+    "Check drug, strength, dose, frequency, route and patient.",
+    "If a fact is in no trusted source, treat it as false.",
+    "Report suspected side effects to PvPI: 1800-180-3024."
+  ],
+  "sources": [
+    {
+      "title": "NHS: How and when to take paracetamol for adults",
+      "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/how-and-when-to-take-paracetamol-for-adults/"
+    },
+    {
+      "title": "Indian Pharmacopoeia Commission: National Formulary of India",
+      "url": "https://ipc.gov.in/mandates/nfi/about-nfi.html"
+    },
+    {
+      "title": "Indian Pharmacopoeia Commission: About IPC",
+      "url": "https://www.ipc.gov.in/about-us/about-ipc.html"
+    },
+    {
+      "title": "PvPI: Frequently asked questions (helpline, app and form)",
+      "url": "https://ipc.gov.in/PvPI/faq.html"
+    }
+  ]
+}

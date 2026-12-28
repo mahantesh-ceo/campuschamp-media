@@ -1,0 +1,305 @@
+{
+  "translatedSections": [
+    "hook",
+    "learn",
+    "bites",
+    "glossary",
+    "mistakes",
+    "quiz",
+    "mindmap",
+    "summary"
+  ],
+  "hook": {
+    "title": "ಉತ್ತರ ಸರಿ ಅನ್ನಿಸಿತು. Dose ಎರಡು ಪಟ್ಟು ಇತ್ತು.",
+    "md": "ಒಬ್ಬ customer ತನ್ನ phone ನಲ್ಲಿ AI ಉತ್ತರ ತೋರಿಸ್ತಾರೆ. ಅಚ್ಚುಕಟ್ಟು, polite, bullet points ಜೊತೆ. ಒಂದು line ನಲ್ಲಿ ಸಾಮಾನ್ಯ tablet ನ ದಿನದ maximum dose ಎರಡು ಪಟ್ಟು ಬರೆದಿದೆ. ನೀವು ಅದನ್ನ ಹಿಡೀತಿದ್ರಾ? ಎಲ್ಲಿ ನೋಡಬೇಕು, ಏನು ಹೋಲಿಸಬೇಕು ಅಂತ ಈ lesson ನಲ್ಲಿ ಕಲಿಯೋಣ."
+  },
+  "learn": [
+    "ಸರಿಯಾದ ನಂಬಬಹುದಾದ source ಆರಿಸೋದು",
+    "ಔಷಧಿ ಉತ್ತರದ ಆರು ವಿವರ check ಮಾಡೋದು",
+    "India ದಲ್ಲಿ side effect report ಮಾಡೋದು ಹೇಗೆ ಅಂತ ತಿಳಿಯೋದು"
+  ],
+  "bites": [
+    {
+      "id": "b1",
+      "title": "ಯಾವ ಪ್ರಶ್ನೆಗೆ ಯಾವ source",
+      "md": "| ನಿಮ್ಮ ಪ್ರಶ್ನೆ | ಇಲ್ಲಿ ನೋಡಿ |\n|---|---|\n| ಈ ಔಷಧಿ ಹೇಗೆ ಬಳಸಬೇಕು? | **National Formulary of India (NFI)**, latest edition |\n| ಇದರ quality standard ಏನು? | **Indian Pharmacopoeia (IP)** |\n| ಇದೇ product ಮೇಲೆ ಏನು ಬರೆದಿದೆ? | **Pack insert** ಮತ್ತು label |\n| ಇದರ ಹಿಂದೆ research ಇದೆಯಾ? | **PubMed** (ಮುಂದಿನ lesson) |\n\nNFI ಮತ್ತು IP ಎರಡೂ **Indian Pharmacopoeia Commission** ನವು, ಅದು Ministry of Health ಅಡಿಯಲ್ಲಿದೆ.\n\nನೆನಪಿಡೋಕೆ ಸುಲಭ: **formulary** ಔಷಧಿಯ **ಬಳಕೆಗೆ** guide. **Pharmacopoeia** ಅದರ identity, purity ಮತ್ತು strength ಗೆ **standard** ಇಡುತ್ತೆ.\n\nAI ಉತ್ತರ ಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಅಲ್ಲ. ಅದು **check ಮಾಡಬೇಕಾದ claim**.",
+      "listen": [
+        {
+          "say": "ಔಷಧಿ ಹೇಗೆ ಬಳಸಬೇಕು ಅಂತ formulary ಹೇಳುತ್ತೆ. Pharmacopoeia ಅದರ quality standard ಇಡುತ್ತೆ."
+        },
+        {
+          "say": "AI ಉತ್ತರ source ಅಲ್ಲ, check ಮಾಡಬೇಕಾದ claim."
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "Adults ನಲ್ಲಿ ಔಷಧಿ ಹೇಗೆ ಬಳಸಬೇಕು ಅಂತ check ಮಾಡಬೇಕು. ಮೊದಲು ಎಲ್ಲಿ ನೋಡ್ತೀರಿ?",
+        "options": [
+          "National Formulary of India",
+          "ಇನ್ನೊಂದು chatbot",
+          "Social media post",
+          "Indian Pharmacopoeia"
+        ],
+        "answer": 0,
+        "why": "Formulary ಬಳಕೆಗೆ guide. Pharmacopoeia quality standards ಗೆ, ಇನ್ನೊಂದು chatbot ಅಂದ್ರೆ ಇನ್ನೊಂದು claim ಅಷ್ಟೇ."
+      }
+    },
+    {
+      "id": "b2",
+      "title": "Six-point check",
+      "md": "\"ಉತ್ತರ\" ಅನ್ನ check ಮಾಡಬೇಡಿ. ಅದರ **details** ಅನ್ನ ಒಂದೊಂದಾಗಿ check ಮಾಡಿ:\n\n1. **Drug**: ಹೆಸರಿನ spelling ಸರಿಯಾ? ಒಂದೇ ತರಹ ಕೇಳಿಸೋ ಹೆಸರುಗಳು ಬೇರೆ ಔಷಧಿ ಇರಬಹುದು.\n2. **Strength**: 250 mg ಅಥವಾ 500 mg?\n3. **Dose**: ಒಂದು ಸಲಕ್ಕೆ ಎಷ್ಟು?\n4. **Frequency**: ದಿನಕ್ಕೆ ಎಷ್ಟು ಸಲ, ಎಷ್ಟು gap?\n5. **Route**: ಬಾಯಿಂದ, skin ಮೇಲೆ, ಅಥವಾ injection?\n6. **Patient**: adult ಅಥವಾ ಮಗು? Pregnant? ಬೇರೆ ಕಾಯಿಲೆ?\n\nಪ್ರತಿ point ಗೂ trusted source ನೋಡಿ **same** ಅಥವಾ **different** ಅಂತ ಬರೆಯಿರಿ.\n\nಒಂದು \"different\" ಸಿಕ್ಕರೂ ನಿಲ್ಲಿಸಿ. Adult ಗೆ ಸರಿಯಾದ dose ಮಗುವಿಗೆ ಅಪಾಯ ಆಗಬಹುದು.",
+      "listen": [
+        {
+          "say": "ಆರು ವಿವರ check ಮಾಡಿ: drug, strength, dose, frequency, route ಮತ್ತು patient."
+        },
+        {
+          "say": "ಒಂದು ವ್ಯತ್ಯಾಸ ಸಿಕ್ಕರೂ ನಿಲ್ಲಿಸಿ."
+        }
+      ],
+      "check": {
+        "type": "fill",
+        "prompt": "Detail ನ English ಹೆಸರು ಬರೆಯಿರಿ: strength, frequency ಅಥವಾ route.",
+        "template": "\"Three times a day\" → ___\n\"500 mg tablet\" → ___\n\"Apply on the skin\" → ___",
+        "blanks": [
+          [
+            "frequency"
+          ],
+          [
+            "strength"
+          ],
+          [
+            "route"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b3",
+      "title": "ಕಟ್ಟಿದ dose ಹಿಡಿಯಿರಿ",
+      "md": "ನಿಮಗೆ ಗೊತ್ತಿರೋ ಔಷಧಿ ಜೊತೆ practice ಮಾಡೋಣ. Paracetamol **500 mg tablets** ತಗೊಳ್ಳೋ **adults** ಗೆ UK ಯ National Health Service ಹೀಗೆ ಹೇಳುತ್ತೆ:\n\n- ಒಂದು ಸಲಕ್ಕೆ **1 ಅಥವಾ 2 tablets**\n- ಎರಡು doses ನಡುವೆ **ಕನಿಷ್ಠ 4 ಗಂಟೆ** gap\n- **24 ಗಂಟೆಯಲ್ಲಿ 8 tablets ಗಿಂತ ಹೆಚ್ಚು ಬೇಡ**\n\n500 mg ನ 8 tablets ಅಂದ್ರೆ 4,000 mg, ಅಂದ್ರೆ **ದಿನಕ್ಕೆ 4 g**.\n\nಇದು ಕಲಿಯೋಕೆ ಮಾತ್ರ. ನಿಜವಾದ patient ಗೆ product label, latest NFI ಮತ್ತು doctor ಅಥವಾ pharmacy incharge ಸಲಹೆ ಬಳಸಿ. ಶೀತ, ಜ್ವರದ ತುಂಬಾ ಔಷಧಿಗಳಲ್ಲೂ paracetamol ಇರುತ್ತೆ, ಹಾಗಾಗಿ ತಿಳಿಯದೆ ಎರಡು ಸಲ ತಗೊಳ್ಳೋದು ಸುಲಭ.",
+      "listen": [
+        {
+          "say": "Adults ಗೆ twenty-four ಗಂಟೆಯಲ್ಲಿ five hundred milligram ನ ಎಂಟು tablets ಗಿಂತ ಹೆಚ್ಚು ಬೇಡ. ಅಂದ್ರೆ ನಾಲ್ಕು gram."
+        },
+        {
+          "say": "ನಿಜವಾದ patient ಗೆ ಯಾವಾಗಲೂ label, latest formulary ಮತ್ತು professional ಸಲಹೆ ಬಳಸಿ."
+        }
+      ],
+      "check": {
+        "type": "spot",
+        "prompt": "Chatbot ಒಬ್ಬ adult ಗೆ ಇದನ್ನ ಬರೆಯಿತು. ಮೇಲಿನ NHS ಸಲಹೆ ಜೊತೆ ಹೋಲಿಸಿ. ಎರಡು ತಪ್ಪು lines ಮೇಲೆ tap ಮಾಡಿ.",
+        "lines": [
+          "ಒಂದು ಸಲಕ್ಕೆ 500 mg ನ 1 ಅಥವಾ 2 tablets ತಗೊಳ್ಳಿ.",
+          "ಮುಂದಿನ dose ಗೆ ಮುಂಚೆ ಕನಿಷ್ಠ 1 ಗಂಟೆ ಕಾಯಿರಿ.",
+          "24 ಗಂಟೆಯಲ್ಲಿ maximum 16 tablets.",
+          "ನಿಮ್ಮ ಶೀತದ ಔಷಧಿಯಲ್ಲೂ paracetamol ಇದೆಯಾ ಅಂತ ನೋಡಿ."
+        ],
+        "wrong": [
+          1,
+          2
+        ],
+        "why": "Gap ಕನಿಷ್ಠ 4 ಗಂಟೆ, maximum 8 tablets. Chatbot ಅದನ್ನ ಎರಡು ಪಟ್ಟು ಮಾಡಿ ಅಪಾಯ ಮಾಡಿತು."
+      }
+    },
+    {
+      "id": "b4",
+      "title": "ಮತ್ತೆ ಮತ್ತೆ ಮಾಡಬಹುದಾದ check ಕ್ರಮ",
+      "md": "Check ಮಾಡೋದನ್ನ ಅಭ್ಯಾಸ ಮಾಡಿಕೊಳ್ಳಿ, busy ದಿನದಲ್ಲೂ ಬಿಟ್ಟುಹೋಗಲ್ಲ.\n\n1. AI ಉತ್ತರದಲ್ಲಿ ಯಾರಿಗಾದ್ರೂ ಹಾನಿ ಮಾಡಬಹುದಾದ ಪ್ರತಿ fact ಅನ್ನ **underline** ಮಾಡಿ.\n2. ಸರಿಯಾದ trusted source **ತೆರೆಯಿರಿ**.\n3. ಪ್ರತಿ fact ಅನ್ನ ಅದರ ಜೊತೆ **ಹೋಲಿಸಿ**.\n4. ಹೊಂದದೇ ಇರೋದನ್ನ **ಸರಿಮಾಡಿ ಅಥವಾ ತೆಗೆಯಿರಿ**.\n5. Source ಮತ್ತು ಅದರ edition ಅಥವಾ date **ಬರೆದಿಡಿ**.\n\nಯಾವ trusted source ನಲ್ಲೂ ಸಿಗದ fact ಅನ್ನ ಸಿಗೋವರೆಗೂ **ತಪ್ಪು ಅಂತ ತಿಳಿಯಿರಿ**.\n\nಆದ್ರೂ ಸ್ಪಷ್ಟ ಇಲ್ಲದಿದ್ರೆ senior ಅನ್ನ ಕೇಳಿ. Healthcare ನಲ್ಲಿ \"check ಮಾಡಿ ಹೇಳ್ತೀನಿ\" ಅನ್ನೋದು ಗಟ್ಟಿ ಉತ್ತರ, ದುರ್ಬಲ ಅಲ್ಲ.",
+      "listen": [
+        {
+          "say": "Risky facts underline ಮಾಡಿ, trusted source ತೆರೆಯಿರಿ, ಹೋಲಿಸಿ, ಸರಿಮಾಡಿ, source ಬರೆದಿಡಿ."
+        },
+        {
+          "say": "Trusted source ನಲ್ಲಿ ಸಿಗದಿದ್ರೆ ತಪ್ಪು ಅಂತ ತಿಳಿಯಿರಿ."
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "Check ಮಾಡೋ steps ಅನ್ನ ಸರಿಯಾದ ಕ್ರಮದಲ್ಲಿ ಇಡಿ.",
+        "lines": [
+          {
+            "text": "AI ಉತ್ತರದಲ್ಲಿ risky facts underline ಮಾಡಿ",
+            "indent": 0
+          },
+          {
+            "text": "ಸರಿಯಾದ trusted source ತೆರೆಯಿರಿ",
+            "indent": 0
+          },
+          {
+            "text": "ಪ್ರತಿ underlined fact ಅನ್ನ source ಜೊತೆ ಹೋಲಿಸಿ",
+            "indent": 0
+          },
+          {
+            "text": "ಹೊಂದದೇ ಇರೋದನ್ನ ಸರಿಮಾಡಿ ಅಥವಾ ತೆಗೆಯಿರಿ",
+            "indent": 0
+          },
+          {
+            "text": "ಸರಿಮಾಡಿದ ಉತ್ತರದ ಕೆಳಗೆ source ಬರೆಯಿರಿ",
+            "indent": 0
+          }
+        ],
+        "distractors": [
+          "ಸರಿ ಅಂತ chatbot ನಿಂದ ಮಾತು ತಗೊಳ್ಳಿ"
+        ]
+      }
+    },
+    {
+      "id": "b5",
+      "title": "Side effect ಅನ್ನ ಜನರಿಗೆ report ಮಾಡಿ, chatbot ಗೆ ಅಲ್ಲ",
+      "md": "ಯಾರಿಗಾದ್ರೂ ಔಷಧಿಯಿಂದ reaction ಆಗಿರಬಹುದು ಅಂದ್ರೆ chatbot ಸಹಾಯ ಮಾಡೋಕಾಗಲ್ಲ. ಗಂಭೀರ ಆಗಿದ್ರೆ ಮೊದಲು **medical help** ಪಡೆಯಿರಿ. ಆಮೇಲೆ report ಮಾಡಿ.\n\nIndia ದಲ್ಲಿ ಒಂದು national system ಇದೆ: **Pharmacovigilance Programme of India (PvPI)**. ಇದನ್ನ Indian Pharmacopoeia Commission ನಡೆಸುತ್ತೆ.\n\n- **Helpline: 1800-180-3024** (toll-free), Monday ಇಂದ Friday, ಬೆಳಿಗ್ಗೆ 9:00 ರಿಂದ ಸಂಜೆ 5:30\n- **ADR PvPI** mobile app\n- **Suspected ADR Reporting Form**, ಇದನ್ನ ADR Monitoring Centre ಗೆ ಕಳಿಸಬೇಕು\n\n**ADR** ಅಂದ್ರೆ adverse drug reaction. ಔಷಧಿಯಿಂದಲೇ ಆಯ್ತು ಅಂತ ಸಾಬೀತು ಮಾಡಬೇಕಿಲ್ಲ. Report ಮಾಡೋಕೆ **ಸಂದೇಹ** ಸಾಕು.",
+      "listen": [
+        {
+          "say": "Reaction ಗಂಭೀರ ಆಗಿದ್ರೆ ಮೊದಲು medical help ಪಡೆಯಿರಿ. ಆಮೇಲೆ national programme ಗೆ report ಮಾಡಿ."
+        },
+        {
+          "say": "ಪುರಾವೆ ಬೇಕಿಲ್ಲ. Report ಮಾಡೋಕೆ ಸಂದೇಹ ಸಾಕು."
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "ಹೊಸ tablet ಆದ್ಮೇಲೆ ಒಬ್ಬ customer ಗೆ rash ಬಂದಿದೆ, ಉಸಿರಾಟ ಸರಿಯಿದೆ. Report ಬಗ್ಗೆ Raj ಏನು ಮಾಡಬೇಕು?",
+        "options": [
+          "ಸಾಬೀತಾಗೋವರೆಗೂ ಕಾಯೋದು",
+          "Chatbot ಗೆ record ಮಾಡು ಅನ್ನೋದು",
+          "Senior ಗೆ ಹೇಳಿ, ಅವರನ್ನ doctor ಹತ್ತಿರ ಕಳಿಸಿ, PvPI ಗೆ report ಮಾಡೋದು",
+          "ಏನೂ ಹೇಳದಿರೋದು, rash ಸಾಮಾನ್ಯ"
+        ],
+        "answer": 2,
+        "why": "ಮೊದಲು ಚಿಕಿತ್ಸೆ, ಆಮೇಲೆ report. ಸಂದೇಹ ಸಾಕು."
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "National Formulary of India (NFI)",
+      "meaning": "ಔಷಧಿ ಬಳಕೆಗೆ India ದ official guide"
+    },
+    {
+      "term": "Indian Pharmacopoeia (IP)",
+      "meaning": "Identity, purity ಮತ್ತು strength ನ standards ಇರೋ official book"
+    },
+    {
+      "term": "Pack insert",
+      "meaning": "ಔಷಧಿ pack ಒಳಗಿರೋ information paper"
+    },
+    {
+      "term": "ADR",
+      "meaning": "Adverse drug reaction: ಔಷಧಿಯ ಹಾನಿಕಾರಕ, ಬೇಡದ ಪರಿಣಾಮ"
+    },
+    {
+      "term": "PvPI",
+      "meaning": "Pharmacovigilance Programme of India, ADR reports ಸಂಗ್ರಹಿಸುತ್ತೆ"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "ಒಂದು chatbot ಅನ್ನ ಇನ್ನೊಂದರಿಂದ check ಮಾಡೋದು",
+      "see": "ಎರಡೂ ಅದೇ ತಪ್ಪು ಹೇಳಬಹುದು",
+      "fix": "Formulary ಅಥವಾ pack insert ನೋಡಿ"
+    },
+    {
+      "mistake": "Drug ಹೆಸರು check ಮಾಡಿ patient ಅನ್ನ ಮರೆಯೋದು",
+      "see": "ಮಗುವಿಗೆ adult dose",
+      "fix": "ಆರೂ points ಮುಗಿಸಿ"
+    },
+    {
+      "mistake": "ಹಳೆ edition ಬಳಸೋದು",
+      "see": "ಈಗ ಬದಲಾಗಿರೋ ಸಲಹೆ",
+      "fix": "Latest edition ನೋಡಿ, ಬರೆದಿಡಿ"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Indian Pharmacopoeia ಮುಖ್ಯವಾಗಿ ಏನು ಕೊಡುತ್ತೆ?",
+      "options": [
+        "ಔಷಧಿ ಬೆಲೆಗಳು",
+        "ಅಂಗಡಿ licence",
+        "Chatbot prompts",
+        "Identity, purity ಮತ್ತು strength ಗೆ standards"
+      ],
+      "answer": 3,
+      "why": "Pharmacopoeia quality ಗೆ. Formulary ಬಳಕೆಗೆ."
+    },
+    {
+      "q": "AI ಕೊಟ್ಟ fact ಯಾವ trusted source ನಲ್ಲೂ ಸಿಗ್ತಿಲ್ಲ. ಏನು ಮಾಡ್ತೀರಿ?",
+      "options": [
+        "ಬಳಸ್ತೀವಿ, AI ಗೆ ಹೆಚ್ಚು ಗೊತ್ತು",
+        "ಪುರಾವೆ ಸಿಗೋವರೆಗೂ ತಪ್ಪು ಅಂತ ತಿಳೀತೀವಿ",
+        "ನಗುತ್ತಾ ಬಳಸ್ತೀವಿ",
+        "ಬೇರೆ ಭಾಷೆಯಲ್ಲಿ ಕೇಳ್ತೀವಿ"
+      ],
+      "answer": 1,
+      "why": "Source ಇಲ್ಲ ಅಂದ್ರೆ ಬಳಕೆ ಇಲ್ಲ."
+    },
+    {
+      "q": "PvPI ಏನು ಸಂಗ್ರಹಿಸುತ್ತೆ?",
+      "options": [
+        "Suspected adverse drug reactions ನ reports",
+        "Exam marks",
+        "ಮಾರೋಕೆ tablet samples",
+        "Chatbot ಮಾತುಕತೆ"
+      ],
+      "answer": 0,
+      "why": "Report ಕಳಿಸೋಕೆ ಸಂದೇಹ ಸಾಕು."
+    }
+  ],
+  "mindmap": {
+    "label": "AI ಔಷಧಿ ಉತ್ತರ check ಮಾಡಿ",
+    "children": [
+      {
+        "label": "Sources",
+        "children": [
+          {
+            "label": "NFI: ಬಳಕೆ"
+          },
+          {
+            "label": "IP: quality"
+          },
+          {
+            "label": "Pack insert: ಇದೇ product"
+          }
+        ]
+      },
+      {
+        "label": "ಆರು points",
+        "children": [
+          {
+            "label": "Drug, strength, dose"
+          },
+          {
+            "label": "Frequency, route, patient"
+          }
+        ]
+      },
+      {
+        "label": "Routine",
+        "children": [
+          {
+            "label": "Underline, open, compare"
+          },
+          {
+            "label": "ಸರಿಮಾಡಿ, source ಬರೆಯಿರಿ"
+          }
+        ]
+      },
+      {
+        "label": "Side effects",
+        "children": [
+          {
+            "label": "PvPI: 1800-180-3024"
+          },
+          {
+            "label": "ಸಂದೇಹ ಸಾಕು"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "ಔಷಧಿ ಬಳಕೆಗೆ NFI, quality standard ಗೆ IP ನೋಡಿ.",
+    "Drug, strength, dose, frequency, route ಮತ್ತು patient check ಮಾಡಿ.",
+    "Trusted source ನಲ್ಲಿ ಇಲ್ಲದ fact ಅನ್ನ ತಪ್ಪು ಅಂತ ತಿಳಿಯಿರಿ.",
+    "Side effect ಸಂದೇಹ ಇದ್ರೆ PvPI ಗೆ report ಮಾಡಿ: 1800-180-3024."
+  ]
+}

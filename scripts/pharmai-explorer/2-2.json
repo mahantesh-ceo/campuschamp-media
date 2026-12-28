@@ -1,0 +1,206 @@
+{
+  "course": "pharmai-explorer",
+  "lesson": "2-2",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "en",
+      "tts": [
+        "The formulary guides how a medicine is used. The pharmacopoeia sets its quality standard.",
+        "An AI answer is a claim to be checked, not a source."
+      ],
+      "display": [
+        "The formulary guides how a medicine is used. The pharmacopoeia sets its quality standard.",
+        "An AI answer is a claim to be checked, not a source."
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "en",
+      "tts": [
+        "Check six details: drug, strength, dose, frequency, route and patient.",
+        "One mismatch is enough to stop."
+      ],
+      "display": [
+        "Check six details: drug, strength, dose, frequency, route and patient.",
+        "One mismatch is enough to stop."
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "en",
+      "tts": [
+        "For adults, no more than eight tablets of five hundred milligrams in twenty-four hours. That is four grams.",
+        "For a real patient, always use the label, the latest formulary and professional advice."
+      ],
+      "display": [
+        "For adults, no more than eight tablets of five hundred milligrams in twenty-four hours. That is four grams.",
+        "For a real patient, always use the label, the latest formulary and professional advice."
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "en",
+      "tts": [
+        "Underline the risky facts, open a trusted source, compare, correct, and note the source.",
+        "If you can't find it in a trusted source, treat it as false."
+      ],
+      "display": [
+        "Underline the risky facts, open a trusted source, compare, correct, and note the source.",
+        "If you can't find it in a trusted source, treat it as false."
+      ]
+    },
+    {
+      "id": "b5",
+      "prefix": "b5-",
+      "lang": "en",
+      "tts": [
+        "Get medical help first if the reaction is serious. Then report it to the national programme.",
+        "You don't need proof. A suspicion is enough to report."
+      ],
+      "display": [
+        "Get medical help first if the reaction is serious. Then report it to the national programme.",
+        "You don't need proof. A suspicion is enough to report."
+      ]
+    },
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "hi",
+      "tts": [
+        "Formulary बताती है कि दवा कैसे इस्तेमाल करें। Pharmacopoeia उसका quality standard तय करती है।",
+        "AI का जवाब source नहीं, एक claim है, जिसे check करना है।"
+      ],
+      "display": [
+        "Formulary बताती है कि दवा कैसे इस्तेमाल करें। Pharmacopoeia उसका quality standard तय करती है।",
+        "AI का जवाब source नहीं, एक claim है, जिसे check करना है।"
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "hi",
+      "tts": [
+        "छह बातें check करें: drug, strength, dose, frequency, route और patient।",
+        "एक भी फर्क मिले, तो रुक जाएँ।"
+      ],
+      "display": [
+        "छह बातें check करें: drug, strength, dose, frequency, route और patient।",
+        "एक भी फर्क मिले, तो रुक जाएँ।"
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "hi",
+      "tts": [
+        "Adults के लिए twenty-four घंटे में five hundred milligram की आठ tablets से ज़्यादा नहीं। यानी चार gram।",
+        "असली patient के लिए हमेशा label, latest formulary और professional सलाह लें।"
+      ],
+      "display": [
+        "Adults के लिए twenty-four घंटे में five hundred milligram की आठ tablets से ज़्यादा नहीं। यानी चार gram।",
+        "असली patient के लिए हमेशा label, latest formulary और professional सलाह लें।"
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "hi",
+      "tts": [
+        "Risky facts underline करें, trusted source खोलें, मिलाएँ, सुधारें, और source लिख लें।",
+        "Trusted source में न मिले, तो उसे गलत मानें।"
+      ],
+      "display": [
+        "Risky facts underline करें, trusted source खोलें, मिलाएँ, सुधारें, और source लिख लें।",
+        "Trusted source में न मिले, तो उसे गलत मानें।"
+      ]
+    },
+    {
+      "id": "b5",
+      "prefix": "b5-",
+      "lang": "hi",
+      "tts": [
+        "Reaction गंभीर हो, तो पहले medical help लें। फिर national programme को report करें।",
+        "सबूत ज़रूरी नहीं है। Report के लिए शक काफी है।"
+      ],
+      "display": [
+        "Reaction गंभीर हो, तो पहले medical help लें। फिर national programme को report करें।",
+        "सबूत ज़रूरी नहीं है। Report के लिए शक काफी है।"
+      ]
+    },
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "kn",
+      "tts": [
+        "ಔಷಧಿ ಹೇಗೆ ಬಳಸಬೇಕು ಅಂತ formulary ಹೇಳುತ್ತೆ. Pharmacopoeia ಅದರ quality standard ಇಡುತ್ತೆ.",
+        "AI ಉತ್ತರ source ಅಲ್ಲ, check ಮಾಡಬೇಕಾದ claim."
+      ],
+      "display": [
+        "ಔಷಧಿ ಹೇಗೆ ಬಳಸಬೇಕು ಅಂತ formulary ಹೇಳುತ್ತೆ. Pharmacopoeia ಅದರ quality standard ಇಡುತ್ತೆ.",
+        "AI ಉತ್ತರ source ಅಲ್ಲ, check ಮಾಡಬೇಕಾದ claim."
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "kn",
+      "tts": [
+        "ಆರು ವಿವರ check ಮಾಡಿ: drug, strength, dose, frequency, route ಮತ್ತು patient.",
+        "ಒಂದು ವ್ಯತ್ಯಾಸ ಸಿಕ್ಕರೂ ನಿಲ್ಲಿಸಿ."
+      ],
+      "display": [
+        "ಆರು ವಿವರ check ಮಾಡಿ: drug, strength, dose, frequency, route ಮತ್ತು patient.",
+        "ಒಂದು ವ್ಯತ್ಯಾಸ ಸಿಕ್ಕರೂ ನಿಲ್ಲಿಸಿ."
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "kn",
+      "tts": [
+        "Adults ಗೆ twenty-four ಗಂಟೆಯಲ್ಲಿ five hundred milligram ನ ಎಂಟು tablets ಗಿಂತ ಹೆಚ್ಚು ಬೇಡ. ಅಂದ್ರೆ ನಾಲ್ಕು gram.",
+        "ನಿಜವಾದ patient ಗೆ ಯಾವಾಗಲೂ label, latest formulary ಮತ್ತು professional ಸಲಹೆ ಬಳಸಿ."
+      ],
+      "display": [
+        "Adults ಗೆ twenty-four ಗಂಟೆಯಲ್ಲಿ five hundred milligram ನ ಎಂಟು tablets ಗಿಂತ ಹೆಚ್ಚು ಬೇಡ. ಅಂದ್ರೆ ನಾಲ್ಕು gram.",
+        "ನಿಜವಾದ patient ಗೆ ಯಾವಾಗಲೂ label, latest formulary ಮತ್ತು professional ಸಲಹೆ ಬಳಸಿ."
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "kn",
+      "tts": [
+        "Risky facts underline ಮಾಡಿ, trusted source ತೆರೆಯಿರಿ, ಹೋಲಿಸಿ, ಸರಿಮಾಡಿ, source ಬರೆದಿಡಿ.",
+        "Trusted source ನಲ್ಲಿ ಸಿಗದಿದ್ರೆ ತಪ್ಪು ಅಂತ ತಿಳಿಯಿರಿ."
+      ],
+      "display": [
+        "Risky facts underline ಮಾಡಿ, trusted source ತೆರೆಯಿರಿ, ಹೋಲಿಸಿ, ಸರಿಮಾಡಿ, source ಬರೆದಿಡಿ.",
+        "Trusted source ನಲ್ಲಿ ಸಿಗದಿದ್ರೆ ತಪ್ಪು ಅಂತ ತಿಳಿಯಿರಿ."
+      ]
+    },
+    {
+      "id": "b5",
+      "prefix": "b5-",
+      "lang": "kn",
+      "tts": [
+        "Reaction ಗಂಭೀರ ಆಗಿದ್ರೆ ಮೊದಲು medical help ಪಡೆಯಿರಿ. ಆಮೇಲೆ national programme ಗೆ report ಮಾಡಿ.",
+        "ಪುರಾವೆ ಬೇಕಿಲ್ಲ. Report ಮಾಡೋಕೆ ಸಂದೇಹ ಸಾಕು."
+      ],
+      "display": [
+        "Reaction ಗಂಭೀರ ಆಗಿದ್ರೆ ಮೊದಲು medical help ಪಡೆಯಿರಿ. ಆಮೇಲೆ national programme ಗೆ report ಮಾಡಿ.",
+        "ಪುರಾವೆ ಬೇಕಿಲ್ಲ. Report ಮಾಡೋಕೆ ಸಂದೇಹ ಸಾಕು."
+      ]
+    }
+  ]
+}

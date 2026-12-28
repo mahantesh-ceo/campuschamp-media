@@ -1,0 +1,287 @@
+{
+  "translatedSections": [
+    "hook",
+    "learn",
+    "bites",
+    "glossary",
+    "mistakes",
+    "quiz",
+    "mindmap",
+    "summary"
+  ],
+  "hook": {
+    "title": "ಮೂರು lines, computer hello ಅನ್ನುತ್ತೆ",
+    "md": "ಇಲ್ಲಿವರೆಗೆ AI ಅನ್ನ ಕೇಳ್ತಿದ್ರಿ. ಈಗ computer ಗೆ ಏನು ಮಾಡಬೇಕು ಅಂತ ನೀವೇ ನಿಖರವಾಗಿ ಹೇಳ್ತೀರಿ. Install ಬೇಡ, maths ಬೇಡ, ಬರೀ ಮೂರು lines. ಇದೇ page ಒಳಗೆ run ಆಗ್ತವೆ."
+  },
+  "learn": [
+    "ಮೊದಲ Python lines ಬರೆದು run ಮಾಡೋದು",
+    "Program ಮತ್ತು chatbot ನ ವ್ಯತ್ಯಾಸ ಹೇಳೋದು",
+    "Pathway ನಲ್ಲಿ ಮುಂದಿನ step ಆರಿಸೋದು"
+  ],
+  "bites": [
+    {
+      "id": "b1",
+      "title": "AI code ಬರೆಯುತ್ತೆ ಅಂದ್ರೆ ಯಾಕೆ ಕಲೀಬೇಕು?",
+      "md": "200 bills ಕೂಡಿಸು ಅಂತ chatbot ಗೆ ಹೇಳಿದ್ರೆ ಅದು ಊಹಿಸಬಹುದು. **Program** ಅವನ್ನ **ಪ್ರತಿ ಸಲ** ಒಂದೇ ರೀತಿ ಕೂಡಿಸುತ್ತೆ.\n\n| Chatbot | Program |\n|---|---|\n| ಮುಂದಿನ ಪದಗಳನ್ನ ಊಹಿಸುತ್ತೆ | ನಿಮ್ಮ steps ಅನ್ನ ಹಾಗೇ ಮಾಡುತ್ತೆ |\n| ಉತ್ತರ ಬದಲಾಗಬಹುದು | ಅದೇ input ಗೆ ಅದೇ output |\n| Draft, ideas ಗೆ ಒಳ್ಳೇದು | ಎಣಿಸೋಕೆ, check ಮಾಡೋಕೆ ಒಳ್ಳೇದು |\n\nAI ನಿಮಗೆ code ಬರೆದುಕೊಡಬಹುದು. ಆದ್ರೆ ಅದನ್ನ **ಓದೋಕೆ** ಬರದಿದ್ರೆ ತಪ್ಪು ಹಿಡಿಯೋಕಾಗಲ್ಲ. ಔಷಧಿ ಮಾಹಿತಿಗೆ ಕಲಿತ ನಿಯಮವೇ ಇಲ್ಲೂ: **ನಂಬೋ ಮುಂಚೆ check**.\n\nಶುರು ಮಾಡೋಕೆ **Python** ಜನಪ್ರಿಯ, ಯಾಕಂದ್ರೆ ಅದು ಬಹುತೇಕ English ತರಹ ಓದಬಹುದು.",
+      "listen": [
+        {
+          "say": "Chatbot ಊಹಿಸುತ್ತೆ. Program ನಿಮ್ಮ steps ಅನ್ನ ಪ್ರತಿ ಸಲ ಹಾಗೇ ಮಾಡುತ್ತೆ."
+        },
+        {
+          "say": "Code ಓದೋಕೆ ಬಂದ್ರೆ AI ತಪ್ಪು ಬರೆದಾಗ ಗೊತ್ತಾಗುತ್ತೆ."
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "Campus Pharmacy ಪ್ರತಿ ಸಂಜೆ 200 bills ಅನ್ನ ಒಂದೇ ರೀತಿ ಕೂಡಿಸಬೇಕು. ಯಾವುದು ಸರಿಹೊಂದುತ್ತೆ?",
+        "options": [
+          "ಒಂದು ಚಿಕ್ಕ program",
+          "ಅಂದಾಜು ಮಾಡೋ chatbot",
+          "ಒಂದು poster",
+          "Clerk ಊಹೆ"
+        ],
+        "answer": 0,
+        "why": "ಅದೇ steps, ಅದೇ result, ಪ್ರತಿ ಸಂಜೆ."
+      }
+    },
+    {
+      "id": "b2",
+      "title": "ಹೆಸರು, message ಮತ್ತು print",
+      "md": "ಇದನ್ನ recipe ತರಹ ಮೇಲಿಂದ ಕೆಳಗೆ ಓದಿ:\n\n```python\nname = \"Raj\"\nmessage = \"Hello \" + name\nprint(message)\n```\n\n- Line 1 `Raj` text ಅನ್ನ `name` ಅನ್ನೋ ಡಬ್ಬದಲ್ಲಿ ಇಡುತ್ತೆ. ಇಂತಹ ಡಬ್ಬವೇ **variable**.\n- Line 2 `Hello ` ಮತ್ತು ಹೆಸರನ್ನ ಸೇರಿಸಿ `message` ನಲ್ಲಿ ಇಡುತ್ತೆ.\n- Line 3, `print()`, ಅದನ್ನ screen ಮೇಲೆ **ತೋರಿಸುತ್ತೆ**: `Hello Raj`.\n\nText ಅನ್ನ **quotation marks** ಒಳಗೆ ಬರೀಬೇಕು. Python **ಮೇಲಿಂದ ಒಂದೊಂದೇ line** run ಮಾಡುತ್ತೆ, ಹಾಗಾಗಿ ಬಳಸೋ ಮುಂಚೆ ಡಬ್ಬ ತುಂಬಿರಬೇಕು.",
+      "listen": [
+        {
+          "say": "Variable ಅಂದ್ರೆ value ಇಡೋ, ಹೆಸರಿರೋ ಡಬ್ಬ."
+        },
+        {
+          "say": "Print value ಅನ್ನ screen ಮೇಲೆ ತೋರಿಸುತ್ತೆ. Python ಮೇಲಿಂದ ಒಂದೊಂದೇ line run ಮಾಡುತ್ತೆ."
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "Hello Raj print ಮಾಡೋ program ಕಟ್ಟಿ. ಒಂದು line ಬೇಡ.",
+        "lines": [
+          {
+            "text": "name = \"Raj\"",
+            "indent": 0
+          },
+          {
+            "text": "message = \"Hello \" + name",
+            "indent": 0
+          },
+          {
+            "text": "print(message)",
+            "indent": 0
+          }
+        ],
+        "distractors": [
+          "print(mesage)"
+        ]
+      }
+    },
+    {
+      "id": "b3",
+      "title": "ಬಿಟ್ಟಿರೋ ಭಾಗ ತುಂಬಿ",
+      "md": "Python ಲೆಕ್ಕ ಕೂಡ ಮಾಡುತ್ತೆ. Numbers ಗೆ quotation marks **ಬೇಡ**.\n\n```python\nstrips = 12\ntablets_per_strip = 10\ntotal = strips * tablets_per_strip\nprint(total)\n```\n\nಇದು `120` print ಮಾಡುತ್ತೆ.\n\n- `*` ಅಂದ್ರೆ ಗುಣಾಕಾರ\n- `+` numbers ಕೂಡಿಸುತ್ತೆ, ಎರಡು text ಅನ್ನೂ ಸೇರಿಸುತ್ತೆ\n- variable ಹೆಸರಲ್ಲಿ space ಇರಲ್ಲ, ಅದಕ್ಕೆ `tablets_per_strip` ಅಂತ ಬರೀತೀವಿ\n\n12 ಅನ್ನ 20 ಮಾಡಿದ್ರೆ program ತಾನೇ ಹೊಸ total ಕೊಡುತ್ತೆ. ಇದೇ variable ನ ಶಕ್ತಿ: ಒಂದು ಕಡೆ ಬದಲಿಸಿ, ಉಳಿದದ್ದು ತಾನೇ ಆಗುತ್ತೆ.",
+      "listen": [
+        {
+          "say": "Numbers ಅನ್ನ quotation marks ಇಲ್ಲದೆ ಬರೀತೀವಿ. Star ಅಂದ್ರೆ ಗುಣಾಕಾರ."
+        },
+        {
+          "say": "Number ಅನ್ನ ಒಂದು ಕಡೆ ಬದಲಿಸಿ, total ತಾನೇ ಬದಲಾಗುತ್ತೆ."
+        }
+      ],
+      "check": {
+        "type": "fill",
+        "prompt": "50 ಕಾಣೋ ಹಾಗೆ program ಪೂರ್ತಿ ಮಾಡಿ. ಕೊನೆ ಖಾಲಿ ಜಾಗದಲ್ಲಿ ಪೂರ್ತಿ line ಬರೆಯಿರಿ.",
+        "template": "strips = 5\ntotal = strips ___ 10\n___",
+        "blanks": [
+          [
+            "*"
+          ],
+          [
+            "print(total)",
+            "print( total )",
+            "print (total)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b4",
+      "title": "ಈಗ ನೀವೇ ಬರೆಯಿರಿ",
+      "md": "ಈಗ ನಿಮ್ಮ ಸರದಿ. Campus Pharmacy ಯಲ್ಲಿ masks ನ **8** boxes ಇವೆ, ಪ್ರತಿ box ನಲ್ಲಿ **25** masks.\n\nTotal ಲೆಕ್ಕ ಮಾಡಿ print ಮಾಡೋ program ಬರೆಯಿರಿ. ಹಿಂದಿನ bite ತರಹ variables ಬಳಸಿ.\n\nಆಮೇಲೆ **Run** ಒತ್ತಿ. ಕೆಂಪು error ಬಂದ್ರೆ ಹೆದರಬೇಡಿ. Code ಬರೆಯೋ ಎಲ್ಲರೂ ದಿನಾ errors ನೋಡ್ತಾರೆ. Message ನ **ಕೊನೆ line** ಮೊದಲು ಓದಿ, ಏನು ತಪ್ಪಾಯ್ತು ಅಂತ ಅದೇ ಹೇಳುತ್ತೆ.\n\nಸಾಮಾನ್ಯ ಕಾರಣಗಳು:\n\n- ಎರಡು ಕಡೆ ಹೆಸರಿನ spelling ಬೇರೆ\n- bracket ಬಿಟ್ಟುಹೋಗಿದೆ\n- `Print` ನಲ್ಲಿ ದೊಡ್ಡ P",
+      "listen": [
+        {
+          "say": "Program ಬರೆದು run ಒತ್ತಿ, error ನ ಕೊನೆ line ಮೊದಲು ಓದಿ."
+        },
+        {
+          "say": "Errors ಸಾಮಾನ್ಯ. Code ಬರೆಯೋ ಎಲ್ಲರೂ ದಿನಾ ನೋಡ್ತಾರೆ."
+        }
+      ],
+      "check": {
+        "type": "write",
+        "prompt": "ಒಟ್ಟು masks ಲೆಕ್ಕ ಮಾಡಿ (25 ಇರೋ 8 boxes), ಬರೀ total print ಮಾಡಿ.",
+        "starterCode": "boxes = 8\nmasks_per_box = 25\n",
+        "expectedOutput": "200",
+        "hints": [
+          "total ಅನ್ನೋ ಮೂರನೇ variable ಮಾಡಿ.",
+          "* ಇಂದ ಗುಣಿಸಿ: total = boxes * masks_per_box",
+          "ಕೊನೆಯಲ್ಲಿ print(total) ಬರೆಯಿರಿ."
+        ],
+        "mustContain": [
+          "*",
+          "print"
+        ]
+      }
+    },
+    {
+      "id": "b5",
+      "title": "Pathway ಮುಂದೆ ಎಲ್ಲಿ ಹೋಗುತ್ತೆ",
+      "md": "ಇದು **AI in Pharmacy**, ಅಂದ್ರೆ ಮೊದಲ level ನ ಕೊನೆ bite. Pathway ನಲ್ಲಿ ನಾಲ್ಕು levels ಇವೆ:\n\n| Level | ಹೆಸರು | ನೀವು ಏನು ಮಾಡ್ತೀರಿ |\n|---|---|---|\n| 1 | **AI in Pharmacy** | Code ಇಲ್ಲದೆ AI ಅನ್ನ safe ಆಗಿ ಬಳಸೋದು |\n| 2 | **Python Foundations for Pharmacy** | ಮೊದಲ line ಇಂದ Python ಕಲಿಯೋದು |\n| 3 | **Applied Pharma Data** | Statistics, clinical data, ಸರಳ machine learning |\n| 4 | **Industry & Research Capstone** | QSAR, drug safety signals ಮತ್ತು ಒಂದು portfolio project |\n\nಇವತ್ತು ಯಾವ levels ತೆರೆದಿವೆ ಅಂತ Pathway page ನಲ್ಲಿ ಕಾಣುತ್ತೆ.\n\n**ಈಗ:** ಈ level ನ free assessment ಬರೆಯಿರಿ. **70% ಅಥವಾ ಹೆಚ್ಚು** score ಮಾಡಿದ್ರೆ ನಿಮ್ಮ certificate ಸಿದ್ಧ.",
+      "listen": [
+        {
+          "say": "ಮುಂದಿನ level Python Foundations for Pharmacy, ಮೊದಲ line ಇಂದಲೇ."
+        },
+        {
+          "say": "Free assessment ಬರೆಯಿರಿ, certificate ಗೆ seventy percent ಅಥವಾ ಹೆಚ್ಚು score ಮಾಡಿ."
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "ಈ level ಮುಗೀತು, ಈಗ code ಓದೋದು, ಬರೆಯೋದು ಕಲೀಬೇಕು. ಮುಂದಿನ level?",
+        "options": [
+          "Applied Pharma Data",
+          "Industry & Research Capstone",
+          "AI in Pharmacy",
+          "Python Foundations for Pharmacy"
+        ],
+        "answer": 3,
+        "why": "ಇದು ಮೊದಲ line ಇಂದ ಶುರು, ಮುಂದಿನ levels ಇದರ ಮೇಲೆ ನಿಂತಿವೆ."
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Program",
+      "meaning": "Computer run ಮಾಡಬಹುದಾದ ಭಾಷೆಯಲ್ಲಿ ಬರೆದ ನಿಖರ steps"
+    },
+    {
+      "term": "Python",
+      "meaning": "ಓದೋಕೆ ಸುಲಭವಾದ, ಜನಪ್ರಿಯ programming language"
+    },
+    {
+      "term": "Variable",
+      "meaning": "Value ಇಡೋ, ಹೆಸರಿರೋ ಡಬ್ಬ"
+    },
+    {
+      "term": "print()",
+      "meaning": "Value ಅನ್ನ screen ಮೇಲೆ ತೋರಿಸೋ instruction"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Print ನಲ್ಲಿ ದೊಡ್ಡ P",
+      "see": "NameError: name 'Print' is not defined",
+      "fix": "print ಅನ್ನ ಚಿಕ್ಕ ಅಕ್ಷರದಲ್ಲಿ ಬರೆಯಿರಿ"
+    },
+    {
+      "mistake": "Number ಅನ್ನ quotation marks ಒಳಗೆ ಬರೆಯೋದು",
+      "see": "\"5\" * 3 ಇಂದ 555 ಬರುತ್ತೆ, 15 ಅಲ್ಲ",
+      "fix": "5 ಅನ್ನ quotation marks ಇಲ್ಲದೆ ಬರೆಯಿರಿ"
+    },
+    {
+      "mistake": "ತುಂಬೋ ಮುಂಚೆ ಡಬ್ಬ ಬಳಸೋದು",
+      "see": "NameError, ಯಾಕಂದ್ರೆ ಹೆಸರು ಇನ್ನೂ ಗೊತ್ತಿಲ್ಲ",
+      "fix": "ಮೊದಲು variable ಮಾಡಿ"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "print(\"Hello\") ಏನು ಮಾಡುತ್ತೆ?",
+      "options": [
+        "ಕಾಗದದ ಮೇಲೆ print ಮಾಡುತ್ತೆ",
+        "Screen ಮೇಲೆ Hello ತೋರಿಸುತ್ತೆ",
+        "Hello ಅಳಿಸುತ್ತೆ",
+        "Chatbot ಅನ್ನ ಕೇಳುತ್ತೆ"
+      ],
+      "answer": 1,
+      "why": "print() value ಅನ್ನ screen ಮೇಲೆ ತೋರಿಸುತ್ತೆ."
+    },
+    {
+      "q": "strips = 3 ಮತ್ತು total = strips * 10. total ಎಷ್ಟು?",
+      "options": [
+        "13",
+        "310",
+        "30",
+        "3"
+      ],
+      "answer": 2,
+      "why": "Star ಗುಣಿಸುತ್ತೆ: 3 ಗುಣಿಸು 10 ಅಂದ್ರೆ 30."
+    },
+    {
+      "q": "AI code ಬರೆಯುತ್ತೆ ಅಂದ್ರೆ ಓದೋದು ಯಾಕೆ ಕಲೀಬೇಕು?",
+      "options": [
+        "ಅದು ತಪ್ಪಾದಾಗ ಗೊತ್ತಾಗೋಕೆ",
+        "AI code ಬರೆಯೋಕಾಗಲ್ಲ",
+        "Code ಯಾವಾಗಲೂ ಸರಿ",
+        "ಬೇಗ type ಮಾಡೋಕೆ"
+      ],
+      "answer": 0,
+      "why": "ಓದೋಕೆ ಬಂದ್ರೆ ಮಾತ್ರ check ಮಾಡಬಹುದು."
+    }
+  ],
+  "mindmap": {
+    "label": "ಮೊದಲ Python",
+    "children": [
+      {
+        "label": "Program",
+        "children": [
+          {
+            "label": "ಪ್ರತಿ ಸಲ ಅದೇ steps"
+          },
+          {
+            "label": "ಮೇಲಿಂದ run ಆಗುತ್ತೆ"
+          }
+        ]
+      },
+      {
+        "label": "ಭಾಗಗಳು",
+        "children": [
+          {
+            "label": "Variable: ಹೆಸರಿರೋ ಡಬ್ಬ"
+          },
+          {
+            "label": "Text quotation marks ಒಳಗೆ"
+          },
+          {
+            "label": "print()"
+          }
+        ]
+      },
+      {
+        "label": "Pathway",
+        "children": [
+          {
+            "label": "AI in Pharmacy"
+          },
+          {
+            "label": "Python Foundations for Pharmacy"
+          },
+          {
+            "label": "Applied Pharma Data"
+          },
+          {
+            "label": "Industry & Research Capstone"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "Program ನಿಖರ steps ಮಾಡಿ ಪ್ರತಿ ಸಲ ಅದೇ result ಕೊಡುತ್ತೆ.",
+    "Variable value ಇಡುತ್ತೆ, print() ಅದನ್ನ ತೋರಿಸುತ್ತೆ.",
+    "Error ನ ಕೊನೆ line ಮೊದಲು ಓದಿ.",
+    "ಮುಂದಿನ level: Python Foundations for Pharmacy."
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "course": "pharmai-explorer",
+  "lesson": "3-1",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "en",
+      "tts": [
+        "Personal data is any data that can identify a person.",
+        "Small details joined together can also point to one person."
+      ],
+      "display": [
+        "Personal data is any data that can identify a person.",
+        "Small details joined together can also point to one person."
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "en",
+      "tts": [
+        "Never paste names, numbers, photos or reports of a patient.",
+        "If you would not read it aloud in a full shop, don't paste it."
+      ],
+      "display": [
+        "Never paste names, numbers, photos or reports of a patient.",
+        "If you would not read it aloud in a full shop, don't paste it."
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "en",
+      "tts": [
+        "Anonymising means taking the person out and keeping the question.",
+        "Read it once more. Could a neighbour still guess who it is?"
+      ],
+      "display": [
+        "Anonymising means taking the person out and keeping the question.",
+        "Read it once more. Could a neighbour still guess who it is?"
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "en",
+      "tts": [
+        "Consent must be free, specific, informed, and given by a clear action.",
+        "Ask only for the data you need. For anyone below eighteen, a parent must agree."
+      ],
+      "display": [
+        "Consent must be free, specific, informed, and given by a clear action.",
+        "Ask only for the data you need. For anyone below eighteen, a parent must agree."
+      ]
+    },
+    {
+      "id": "b5",
+      "prefix": "b5-",
+      "lang": "en",
+      "tts": [
+        "If patient data leaks, tell your senior at once. Don't hide it.",
+        "Most duties on organisations apply from May 2027, but good habits start today."
+      ],
+      "display": [
+        "If patient data leaks, tell your senior at once. Don't hide it.",
+        "Most duties on organisations apply from May 2027, but good habits start today."
+      ]
+    },
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "hi",
+      "tts": [
+        "Personal data वह data है, जिससे किसी की पहचान हो सके।",
+        "छोटी-छोटी details जुड़कर भी एक इंसान की पहचान बता सकती हैं।"
+      ],
+      "display": [
+        "Personal data वह data है, जिससे किसी की पहचान हो सके।",
+        "छोटी-छोटी details जुड़कर भी एक इंसान की पहचान बता सकती हैं।"
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "hi",
+      "tts": [
+        "Patient का नाम, number, photo या report कभी paste न करें।",
+        "भरी दुकान में ज़ोर से नहीं पढ़ेंगे, तो paste भी न करें।"
+      ],
+      "display": [
+        "Patient का नाम, number, photo या report कभी paste न करें।",
+        "भरी दुकान में ज़ोर से नहीं पढ़ेंगे, तो paste भी न करें।"
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "hi",
+      "tts": [
+        "Anonymise करना यानी इंसान को हटाना और सवाल रखना।",
+        "एक बार फिर पढ़ें। क्या पड़ोसी अब भी अंदाज़ा लगा सकता है?"
+      ],
+      "display": [
+        "Anonymise करना यानी इंसान को हटाना और सवाल रखना।",
+        "एक बार फिर पढ़ें। क्या पड़ोसी अब भी अंदाज़ा लगा सकता है?"
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "hi",
+      "tts": [
+        "Consent free, specific और informed हो, और साफ action से दी जाए।",
+        "सिर्फ ज़रूरी data माँगें। Eighteen से कम उम्र के लिए parent की सहमति चाहिए।"
+      ],
+      "display": [
+        "Consent free, specific और informed हो, और साफ action से दी जाए।",
+        "सिर्फ ज़रूरी data माँगें। Eighteen से कम उम्र के लिए parent की सहमति चाहिए।"
+      ]
+    },
+    {
+      "id": "b5",
+      "prefix": "b5-",
+      "lang": "hi",
+      "tts": [
+        "Patient data leak हो, तो तुरंत senior को बताएँ। छिपाएँ नहीं।",
+        "Organisations की ज़्यादातर duties May 2027 से हैं, पर अच्छी आदतें आज से।"
+      ],
+      "display": [
+        "Patient data leak हो, तो तुरंत senior को बताएँ। छिपाएँ नहीं।",
+        "Organisations की ज़्यादातर duties May 2027 से हैं, पर अच्छी आदतें आज से।"
+      ]
+    },
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "kn",
+      "tts": [
+        "ಒಬ್ಬ ವ್ಯಕ್ತಿಯನ್ನ ಗುರುತಿಸಬಹುದಾದ ಯಾವುದೇ data, personal data.",
+        "ಚಿಕ್ಕ ಚಿಕ್ಕ ವಿವರಗಳು ಸೇರಿದ್ರೂ ಒಬ್ಬ ವ್ಯಕ್ತಿಯನ್ನ ತೋರಿಸಬಹುದು."
+      ],
+      "display": [
+        "ಒಬ್ಬ ವ್ಯಕ್ತಿಯನ್ನ ಗುರುತಿಸಬಹುದಾದ ಯಾವುದೇ data, personal data.",
+        "ಚಿಕ್ಕ ಚಿಕ್ಕ ವಿವರಗಳು ಸೇರಿದ್ರೂ ಒಬ್ಬ ವ್ಯಕ್ತಿಯನ್ನ ತೋರಿಸಬಹುದು."
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "kn",
+      "tts": [
+        "Patient ಹೆಸರು, number, photo ಅಥವಾ report ಎಂದೂ paste ಮಾಡಬೇಡಿ.",
+        "ತುಂಬಿದ ಅಂಗಡಿಯಲ್ಲಿ ಜೋರಾಗಿ ಓದಲ್ಲ ಅಂದ್ರೆ paste ಮಾಡಬೇಡಿ."
+      ],
+      "display": [
+        "Patient ಹೆಸರು, number, photo ಅಥವಾ report ಎಂದೂ paste ಮಾಡಬೇಡಿ.",
+        "ತುಂಬಿದ ಅಂಗಡಿಯಲ್ಲಿ ಜೋರಾಗಿ ಓದಲ್ಲ ಅಂದ್ರೆ paste ಮಾಡಬೇಡಿ."
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "kn",
+      "tts": [
+        "Anonymise ಅಂದ್ರೆ ವ್ಯಕ್ತಿಯನ್ನ ತೆಗೆದು ಪ್ರಶ್ನೆ ಇಡೋದು.",
+        "ಇನ್ನೊಮ್ಮೆ ಓದಿ. ಅಕ್ಕಪಕ್ಕದವರು ಇನ್ನೂ ಊಹಿಸಬಹುದಾ?"
+      ],
+      "display": [
+        "Anonymise ಅಂದ್ರೆ ವ್ಯಕ್ತಿಯನ್ನ ತೆಗೆದು ಪ್ರಶ್ನೆ ಇಡೋದು.",
+        "ಇನ್ನೊಮ್ಮೆ ಓದಿ. ಅಕ್ಕಪಕ್ಕದವರು ಇನ್ನೂ ಊಹಿಸಬಹುದಾ?"
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "kn",
+      "tts": [
+        "Consent free, specific, informed ಆಗಿರಬೇಕು, ಸ್ಪಷ್ಟ action ಇಂದ ಕೊಟ್ಟಿರಬೇಕು.",
+        "ಬೇಕಾದ data ಮಾತ್ರ ಕೇಳಿ. Eighteen ಕ್ಕಿಂತ ಕಡಿಮೆ ವಯಸ್ಸಿಗೆ parent ಒಪ್ಪಿಗೆ ಬೇಕು."
+      ],
+      "display": [
+        "Consent free, specific, informed ಆಗಿರಬೇಕು, ಸ್ಪಷ್ಟ action ಇಂದ ಕೊಟ್ಟಿರಬೇಕು.",
+        "ಬೇಕಾದ data ಮಾತ್ರ ಕೇಳಿ. Eighteen ಕ್ಕಿಂತ ಕಡಿಮೆ ವಯಸ್ಸಿಗೆ parent ಒಪ್ಪಿಗೆ ಬೇಕು."
+      ]
+    },
+    {
+      "id": "b5",
+      "prefix": "b5-",
+      "lang": "kn",
+      "tts": [
+        "Patient data leak ಆದ್ರೆ ತಕ್ಷಣ senior ಗೆ ಹೇಳಿ. ಮುಚ್ಚಿಡಬೇಡಿ.",
+        "Organisations ನ ಹೆಚ್ಚಿನ duties May 2027 ರಿಂದ, ಆದ್ರೆ ಒಳ್ಳೆ ಅಭ್ಯಾಸ ಇವತ್ತಿಂದಲೇ."
+      ],
+      "display": [
+        "Patient data leak ಆದ್ರೆ ತಕ್ಷಣ senior ಗೆ ಹೇಳಿ. ಮುಚ್ಚಿಡಬೇಡಿ.",
+        "Organisations ನ ಹೆಚ್ಚಿನ duties May 2027 ರಿಂದ, ಆದ್ರೆ ಒಳ್ಳೆ ಅಭ್ಯಾಸ ಇವತ್ತಿಂದಲೇ."
+      ]
+    }
+  ]
+}

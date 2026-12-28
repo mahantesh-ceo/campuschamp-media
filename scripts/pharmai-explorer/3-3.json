@@ -1,0 +1,206 @@
+{
+  "course": "pharmai-explorer",
+  "lesson": "3-3",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "en",
+      "tts": [
+        "Software made to diagnose, prevent, monitor or treat a disease can be a medical device.",
+        "The purpose decides, not the word app."
+      ],
+      "display": [
+        "Software made to diagnose, prevent, monitor or treat a disease can be a medical device.",
+        "The purpose decides, not the word app."
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "en",
+      "tts": [
+        "The ICMR guidelines list ten principles, including safety, privacy, accountability, fairness and validity.",
+        "Remember the questions, not the list."
+      ],
+      "display": [
+        "The ICMR guidelines list ten principles, including safety, privacy, accountability, fairness and validity.",
+        "Remember the questions, not the list."
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "en",
+      "tts": [
+        "A law must be followed. A guideline says what is expected. A strategy shows the direction.",
+        "Rules change fast, so check the date on the official page."
+      ],
+      "display": [
+        "A law must be followed. A guideline says what is expected. A strategy shows the direction.",
+        "Rules change fast, so check the date on the official page."
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "en",
+      "tts": [
+        "Ask about purpose, permission, proof, privacy and the person who checks.",
+        "A missing answer is a reason to wait."
+      ],
+      "display": [
+        "Ask about purpose, permission, proof, privacy and the person who checks.",
+        "A missing answer is a reason to wait."
+      ]
+    },
+    {
+      "id": "b5",
+      "prefix": "b5-",
+      "lang": "en",
+      "tts": [
+        "Check, train, tell the patient, use with supervision, then report and review.",
+        "Training comes before the first patient, never after."
+      ],
+      "display": [
+        "Check, train, tell the patient, use with supervision, then report and review.",
+        "Training comes before the first patient, never after."
+      ]
+    },
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "hi",
+      "tts": [
+        "बीमारी के diagnosis, prevention, monitoring या treatment के लिए बना software medical device हो सकता है।",
+        "फैसला काम से होता है, app नाम से नहीं।"
+      ],
+      "display": [
+        "बीमारी के diagnosis, prevention, monitoring या treatment के लिए बना software medical device हो सकता है।",
+        "फैसला काम से होता है, app नाम से नहीं।"
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "hi",
+      "tts": [
+        "ICMR guidelines में दस principles हैं, जैसे safety, privacy, accountability, fairness और validity।",
+        "List नहीं, सवाल याद रखें।"
+      ],
+      "display": [
+        "ICMR guidelines में दस principles हैं, जैसे safety, privacy, accountability, fairness और validity।",
+        "List नहीं, सवाल याद रखें।"
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "hi",
+      "tts": [
+        "Law मानना ज़रूरी है। Guideline बताती है कि क्या उम्मीद है। Strategy दिशा दिखाती है।",
+        "नियम तेज़ी से बदलते हैं, इसलिए official page की date देखें।"
+      ],
+      "display": [
+        "Law मानना ज़रूरी है। Guideline बताती है कि क्या उम्मीद है। Strategy दिशा दिखाती है।",
+        "नियम तेज़ी से बदलते हैं, इसलिए official page की date देखें।"
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "hi",
+      "tts": [
+        "पूछें: purpose, permission, proof, privacy और check करने वाला person।",
+        "जवाब न मिले, तो रुकें।"
+      ],
+      "display": [
+        "पूछें: purpose, permission, proof, privacy और check करने वाला person।",
+        "जवाब न मिले, तो रुकें।"
+      ]
+    },
+    {
+      "id": "b5",
+      "prefix": "b5-",
+      "lang": "hi",
+      "tts": [
+        "Check, training, patient को बताना, निगरानी में इस्तेमाल, फिर report और review।",
+        "Training पहले patient से पहले होती है, बाद में नहीं।"
+      ],
+      "display": [
+        "Check, training, patient को बताना, निगरानी में इस्तेमाल, फिर report और review।",
+        "Training पहले patient से पहले होती है, बाद में नहीं।"
+      ]
+    },
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "kn",
+      "tts": [
+        "ಕಾಯಿಲೆಯ diagnosis, prevention, monitoring ಅಥವಾ treatment ಗಾಗಿ ಮಾಡಿದ software medical device ಆಗಬಹುದು.",
+        "ಉದ್ದೇಶ ತೀರ್ಮಾನಿಸುತ್ತೆ, app ಅನ್ನೋ ಹೆಸರಲ್ಲ."
+      ],
+      "display": [
+        "ಕಾಯಿಲೆಯ diagnosis, prevention, monitoring ಅಥವಾ treatment ಗಾಗಿ ಮಾಡಿದ software medical device ಆಗಬಹುದು.",
+        "ಉದ್ದೇಶ ತೀರ್ಮಾನಿಸುತ್ತೆ, app ಅನ್ನೋ ಹೆಸರಲ್ಲ."
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "kn",
+      "tts": [
+        "ICMR guidelines ನಲ್ಲಿ ಹತ್ತು principles ಇವೆ: safety, privacy, accountability, fairness, validity ಮತ್ತು ಇನ್ನಷ್ಟು.",
+        "List ಅಲ್ಲ, ಪ್ರಶ್ನೆಗಳನ್ನ ನೆನಪಿಡಿ."
+      ],
+      "display": [
+        "ICMR guidelines ನಲ್ಲಿ ಹತ್ತು principles ಇವೆ: safety, privacy, accountability, fairness, validity ಮತ್ತು ಇನ್ನಷ್ಟು.",
+        "List ಅಲ್ಲ, ಪ್ರಶ್ನೆಗಳನ್ನ ನೆನಪಿಡಿ."
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "kn",
+      "tts": [
+        "Law ಪಾಲಿಸಲೇಬೇಕು. Guideline ಏನು ನಿರೀಕ್ಷೆ ಅಂತ ಹೇಳುತ್ತೆ. Strategy ದಿಕ್ಕು ತೋರಿಸುತ್ತೆ.",
+        "ನಿಯಮಗಳು ಬೇಗ ಬದಲಾಗ್ತವೆ, ಹಾಗಾಗಿ official page ನ date ನೋಡಿ."
+      ],
+      "display": [
+        "Law ಪಾಲಿಸಲೇಬೇಕು. Guideline ಏನು ನಿರೀಕ್ಷೆ ಅಂತ ಹೇಳುತ್ತೆ. Strategy ದಿಕ್ಕು ತೋರಿಸುತ್ತೆ.",
+        "ನಿಯಮಗಳು ಬೇಗ ಬದಲಾಗ್ತವೆ, ಹಾಗಾಗಿ official page ನ date ನೋಡಿ."
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "kn",
+      "tts": [
+        "ಕೇಳಿ: purpose, permission, proof, privacy ಮತ್ತು check ಮಾಡೋ person.",
+        "ಉತ್ತರ ಸಿಗದಿದ್ರೆ ನಿಲ್ಲಿ."
+      ],
+      "display": [
+        "ಕೇಳಿ: purpose, permission, proof, privacy ಮತ್ತು check ಮಾಡೋ person.",
+        "ಉತ್ತರ ಸಿಗದಿದ್ರೆ ನಿಲ್ಲಿ."
+      ]
+    },
+    {
+      "id": "b5",
+      "prefix": "b5-",
+      "lang": "kn",
+      "tts": [
+        "Check, training, patient ಗೆ ಹೇಳೋದು, ಮೇಲ್ವಿಚಾರಣೆಯಲ್ಲಿ ಬಳಕೆ, ಆಮೇಲೆ report ಮತ್ತು review.",
+        "Training ಮೊದಲ patient ಗೆ ಮುಂಚೆ ಆಗಬೇಕು, ಆಮೇಲೆ ಅಲ್ಲ."
+      ],
+      "display": [
+        "Check, training, patient ಗೆ ಹೇಳೋದು, ಮೇಲ್ವಿಚಾರಣೆಯಲ್ಲಿ ಬಳಕೆ, ಆಮೇಲೆ report ಮತ್ತು review.",
+        "Training ಮೊದಲ patient ಗೆ ಮುಂಚೆ ಆಗಬೇಕು, ಆಮೇಲೆ ಅಲ್ಲ."
+      ]
+    }
+  ]
+}

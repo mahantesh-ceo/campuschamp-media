@@ -1,0 +1,320 @@
+{
+  "id": "3-3",
+  "unit": "Unit III",
+  "unitTitle": "Safe AI and next steps",
+  "number": "3.3",
+  "title": "Rules for AI in healthcare in India",
+  "minutes": 12,
+  "free": true,
+  "course": "pharmai-explorer",
+  "audioLanguages": [
+    "en",
+    "hi",
+    "kn"
+  ],
+  "hook": {
+    "title": "Can an app be a medical device?",
+    "md": "A salesman offers Campus Pharmacy two apps. One counts tablets in stock. The other looks at a photo of the eye and says which disease it is. The second one is not \"just an app\". In this lesson you learn which rules apply, and which questions to ask before anybody uses such a tool."
+  },
+  "learn": [
+    "Tell when software counts as a medical device",
+    "Name what ICMR expects from health AI",
+    "Ask the right questions before using a tool"
+  ],
+  "bites": [
+    {
+      "id": "b1",
+      "title": "When software is a medical device",
+      "md": "In February 2020 the Government of India notified that medical devices are regulated under the **Drugs and Cosmetics Act**. The definition **includes software**. It has applied since **1 April 2020**.\n\nWhat matters is the purpose the **maker intends**. Software intended for **diagnosis, prevention, monitoring or treatment** of a disease can be a medical device.\n\n| Software | Medical purpose? |\n|---|---|\n| Reads an eye photo to find a disease | Yes |\n| Watches heart rhythm and warns of a disease | Yes |\n| Counts strips in stock | No |\n| Prints bills | No |\n\nDevices are placed in classes by **risk**: **A** low, **B** low to moderate, **C** moderate to high, **D** high. Higher risk means stricter control.",
+      "listen": [
+        {
+          "say": "Software made to diagnose, prevent, monitor or treat a disease can be a medical device."
+        },
+        {
+          "say": "The purpose decides, not the word app."
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "Which app most likely counts as a medical device?",
+        "options": [
+          "One that prints bills",
+          "One that finds the nearest pharmacy",
+          "One that detects lung disease from an X-ray",
+          "One that makes staff timetables"
+        ],
+        "answer": 2,
+        "why": "Its intended purpose is diagnosis. The others have no medical purpose."
+      }
+    },
+    {
+      "id": "b2",
+      "title": "What the ICMR asks for",
+      "md": "The **ICMR ethical guidelines of 2023** list ten principles for AI in healthcare. In simple words:\n\n| Principle | Ask yourself |\n|---|---|\n| Autonomy | Does the patient know, and agree? |\n| Safety and risk minimisation | What if it is wrong? |\n| Trustworthiness | Can it be explained? |\n| Data privacy | Is patient data protected? |\n| Accountability and liability | Who answers for it? |\n| Data quality | Was it trained on good data? |\n| Accessibility, equity, inclusiveness | Can everyone benefit? |\n| Collaboration | Did experts from different fields build it? |\n| Non-discrimination and fairness | Is it fair to all groups? |\n| Validity | Was it tested in real care? |\n\nDon't learn the list by heart. Learn the **questions**.",
+      "listen": [
+        {
+          "say": "The ICMR guidelines list ten principles, including safety, privacy, accountability, fairness and validity."
+        },
+        {
+          "say": "Remember the questions, not the list."
+        }
+      ],
+      "check": {
+        "type": "fill",
+        "prompt": "Type the principle in English: privacy, validity or accountability.",
+        "template": "\"Was it tested in real care?\" → ___\n\"Who answers for it?\" → ___\n\"Is patient data protected?\" → ___",
+        "blanks": [
+          [
+            "validity"
+          ],
+          [
+            "accountability",
+            "accountability and liability"
+          ],
+          [
+            "privacy",
+            "data privacy"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b3",
+      "title": "Law, guideline or strategy?",
+      "md": "People mix these up. They are not the same.\n\n| Kind | Example | What it does |\n|---|---|---|\n| **Law and rules** | Drugs and Cosmetics Act, Medical Devices Rules 2017, DPDP Act 2023 | Must be followed; breaking them has penalties |\n| **Guideline** | ICMR 2023 | Says what is ethical and expected |\n| **Strategy** | SAHI 2026 | Shows the direction for the country |\n\n**SAHI** is India's national strategy for AI in healthcare. It was launched in **February 2026** with **BODH**, a platform for **testing health AI** before it is used widely. BODH was built by IIT Kanpur with the National Health Authority.\n\nRules in this area are changing fast. Before you quote one, check the **date** on the official page.",
+      "listen": [
+        {
+          "say": "A law must be followed. A guideline says what is expected. A strategy shows the direction."
+        },
+        {
+          "say": "Rules change fast, so check the date on the official page."
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "Which of these is a strategy, not a law?",
+        "options": [
+          "SAHI",
+          "DPDP Act, 2023",
+          "Drugs and Cosmetics Act",
+          "Medical Devices Rules, 2017"
+        ],
+        "answer": 0,
+        "why": "SAHI gives direction. The other three are laws or rules."
+      }
+    },
+    {
+      "id": "b4",
+      "title": "Five questions for the salesman",
+      "md": "Back to the counter. Before Campus Pharmacy uses the eye-photo app, somebody must ask:\n\n1. **Purpose:** what exactly is it made to do?\n2. **Permission:** if it is a medical device, is it licensed for this use?\n3. **Proof:** where was it tested, and on whom?\n4. **Privacy:** where do the photos go, and who agreed?\n5. **Person:** which qualified person checks the result?\n\nEach missing answer is a reason to **wait**.\n\n\"Everybody uses it\" and \"it uses AI\" are not answers.",
+      "listen": [
+        {
+          "say": "Ask about purpose, permission, proof, privacy and the person who checks."
+        },
+        {
+          "say": "A missing answer is a reason to wait."
+        }
+      ],
+      "check": {
+        "type": "spot",
+        "prompt": "The salesman answers. Tap every answer that should make you wait.",
+        "lines": [
+          "Purpose: \"It screens for one eye disease, in adults.\"",
+          "Permission: \"It's only software, so no licence is ever needed.\"",
+          "Proof: \"Here is the published study, done in Indian hospitals.\"",
+          "Privacy: \"The photos go somewhere online. Don't worry.\"",
+          "Person: \"An eye doctor checks every result.\""
+        ],
+        "wrong": [
+          1,
+          3
+        ],
+        "why": "Software can be a medical device, and \"somewhere online\" is not a privacy answer."
+      }
+    },
+    {
+      "id": "b5",
+      "title": "From salesman to safe use",
+      "md": "Suppose all five answers are good. Safe use still has an order:\n\n1. **Check** the five answers and keep the papers.\n2. **Train** the staff who will use it.\n3. **Tell** the patient that AI is used, and take consent.\n4. **Use** it, with a qualified person checking each result.\n5. **Report** errors and review it regularly.\n\nTraining comes before the first patient, never after. The tool also has to be watched **after** it starts, because people, data and software versions change.\n\nYou may be the only person at that counter who knows these steps. That is a useful thing to be known for.",
+      "listen": [
+        {
+          "say": "Check, train, tell the patient, use with supervision, then report and review."
+        },
+        {
+          "say": "Training comes before the first patient, never after."
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "Put the steps for bringing in a health AI tool in order.",
+        "lines": [
+          {
+            "text": "Check the maker's five answers and papers",
+            "indent": 0
+          },
+          {
+            "text": "Train the staff on the checked tool",
+            "indent": 0
+          },
+          {
+            "text": "The trained staff tell the patient and take consent",
+            "indent": 0
+          },
+          {
+            "text": "Use the tool after consent, with a qualified person checking",
+            "indent": 0
+          },
+          {
+            "text": "Report the errors found during use",
+            "indent": 0
+          }
+        ]
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Medical device",
+      "meaning": "A product, including software, meant for diagnosis, prevention, monitoring or treatment"
+    },
+    {
+      "term": "ICMR",
+      "meaning": "Indian Council of Medical Research"
+    },
+    {
+      "term": "Guideline",
+      "meaning": "Advice on what is right and expected; not itself a law"
+    },
+    {
+      "term": "SAHI",
+      "meaning": "India's national strategy for AI in healthcare, launched in February 2026"
+    },
+    {
+      "term": "BODH",
+      "meaning": "A platform for testing health AI before wide use"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Thinking \"it's only an app\"",
+      "see": "An unlicensed diagnosis tool at the counter",
+      "fix": "Look at the intended purpose"
+    },
+    {
+      "mistake": "Calling a guideline or a strategy a law",
+      "see": "A wrong answer in an interview or a viva",
+      "fix": "Ask: is there a penalty for breaking it?"
+    },
+    {
+      "mistake": "Quoting an old rule",
+      "see": "The rule has changed",
+      "fix": "Check the date on the official page"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What decides if software is a medical device?",
+      "options": [
+        "Its price",
+        "Its intended medical purpose",
+        "The size of the phone",
+        "The number of downloads"
+      ],
+      "answer": 1,
+      "why": "Diagnosis, prevention, monitoring and treatment are medical purposes."
+    },
+    {
+      "q": "What is BODH for?",
+      "options": [
+        "Selling medicines",
+        "Booking doctors",
+        "Writing prescriptions",
+        "Testing health AI before wide use"
+      ],
+      "answer": 3,
+      "why": "It is a benchmarking platform, launched in February 2026."
+    },
+    {
+      "q": "A maker says, \"Everybody uses it.\" Which question is still open?",
+      "options": [
+        "Proof: where and on whom was it tested?",
+        "None, popularity is proof",
+        "The colour of the app",
+        "The salesman's name"
+      ],
+      "answer": 0,
+      "why": "Popularity is not evidence."
+    }
+  ],
+  "mindmap": {
+    "label": "AI rules in India",
+    "children": [
+      {
+        "label": "Law",
+        "children": [
+          {
+            "label": "Software can be a medical device"
+          },
+          {
+            "label": "Risk classes A to D"
+          },
+          {
+            "label": "DPDP Act"
+          }
+        ]
+      },
+      {
+        "label": "Guideline",
+        "children": [
+          {
+            "label": "ICMR: ten principles"
+          }
+        ]
+      },
+      {
+        "label": "Strategy",
+        "children": [
+          {
+            "label": "SAHI"
+          },
+          {
+            "label": "BODH: testing"
+          }
+        ]
+      },
+      {
+        "label": "Five questions",
+        "children": [
+          {
+            "label": "Purpose, permission, proof, privacy, person"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "Software with a medical purpose can be a medical device in India.",
+    "ICMR's 2023 guidelines list ten principles for health AI.",
+    "Laws, guidelines and strategies are different things.",
+    "Ask about purpose, permission, proof, privacy and the person who checks."
+  ],
+  "sources": [
+    {
+      "title": "ICMR, 2023: Ethical Guidelines for Application of Artificial Intelligence in Biomedical Research and Healthcare",
+      "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/Ethical-guidelines/Ethical_Guidelines_AI_Healthcare_2023.pdf"
+    },
+    {
+      "title": "Gazette of India, S.O. 648(E), 11 February 2020: medical devices, including software (copy)",
+      "url": "https://thehealthmaster.com/wp-content/uploads/2020/02/S.O.-648E-dt-11-02-2020-Medical-Device-Definition-Instruments-apparatus-etc-are-drugs.pdf"
+    },
+    {
+      "title": "CDSCO: Medical Devices Rules, 2017",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Acts-and-rules/Medical-Devices-Rules/"
+    },
+    {
+      "title": "Press Information Bureau: launch of SAHI and BODH, February 2026",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2229226"
+    }
+  ]
+}

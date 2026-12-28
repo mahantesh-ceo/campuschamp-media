@@ -1,0 +1,265 @@
+{
+  "translatedSections": [
+    "hook",
+    "learn",
+    "bites",
+    "glossary",
+    "mistakes",
+    "quiz",
+    "mindmap",
+    "summary"
+  ],
+  "hook": {
+    "title": "ನಿಜವೇ ಅಲ್ಲದ ಒಂದು perfect ಉತ್ತರ",
+    "md": "Raj ಒಂದು ಔಷಧಿ ಬಗ್ಗೆ research papers ಬೇಕು ಅಂತ chatbot ಅನ್ನ ಕೇಳ್ತಾನೆ. ಅದು authors, years, journals ಜೊತೆ ಐದು ಅಚ್ಚುಕಟ್ಟಾದ references ಕೊಡುತ್ತೆ. Raj ಹುಡುಕ್ತಾನೆ. ಎರಡು papers ಇಲ್ಲವೇ ಇಲ್ಲ. ಯಾರೂ ಸುಳ್ಳು ಹೇಳಿಲ್ಲ, ಹಾಗಾದ್ರೆ ಏನಾಯ್ತು?"
+  },
+  "learn": [
+    "Chatbot ಉತ್ತರ ಹೇಗೆ ಕಟ್ಟುತ್ತೆ ಅಂತ ವಿವರಿಸೋದು",
+    "Hallucination ಅಂದ್ರೆ ಏನು ಅಂತ ವಿವರಿಸೋದು",
+    "Chatbot ಗಳನ್ನ check ಮಾಡಿದ studies ಏನು ಕಂಡುಕೊಂಡವು ಅಂತ ತಿಳಿಯೋದು"
+  ],
+  "bites": [
+    {
+      "id": "b1",
+      "title": "ಒಂದು ಸಲಕ್ಕೆ ಒಂದು ಚಿಕ್ಕ ತುಂಡು",
+      "md": "ನೀವು type ಮಾಡುವಾಗ phone ಮುಂದಿನ ಪದ suggest ಮಾಡುತ್ತೆ. Chatbot ಕೂಡ ಅದೇ idea ಮೇಲೆ ಕೆಲಸ ಮಾಡುತ್ತೆ, training ಮಾತ್ರ ತುಂಬಾ ಹೆಚ್ಚು.\n\nಅದು text ಅನ್ನ ಚಿಕ್ಕ ತುಂಡುಗಳಾಗಿ ಮಾಡುತ್ತೆ, ಅವುಗಳನ್ನ **tokens** ಅಂತಾರೆ: ಒಂದು ಪದ, ಅಥವಾ ಪದದ ಭಾಗ. ಆಮೇಲೆ ಒಂದೇ ಕೆಲಸ ಮತ್ತೆ ಮತ್ತೆ ಮಾಡುತ್ತೆ:\n\n1. ಇಲ್ಲಿವರೆಗಿನ ಎಲ್ಲಾ text ನೋಡು\n2. ಮುಂದೆ ಯಾವ ತುಂಡು ಬರೋ ಸಾಧ್ಯತೆ ಇದೆ ಅಂತ ಲೆಕ್ಕ ಹಾಕು\n3. ಒಂದನ್ನ ಆರಿಸಿ ಸೇರಿಸು\n4. ಮತ್ತೆ ಅದನ್ನೇ ಮಾಡು\n\n\"Take the tablet after…\" ಆದ್ಮೇಲೆ \"food\" ಬರೋ ಸಾಧ್ಯತೆ ಹೆಚ್ಚು.\n\nಇಲ್ಲಿ ಏನು ಇಲ್ಲ ಅಂತ ಗಮನಿಸಿ. Model ತಾನಾಗೇ ಪುಸ್ತಕ ತೆಗೆದು ಉತ್ತರ **check** ಮಾಡಲ್ಲ. ಯಾವುದು **likely** ಅದನ್ನ ಬರೆಯುತ್ತೆ.",
+      "listen": [
+        {
+          "say": "Chatbot ಒಂದು ಸಲಕ್ಕೆ ಒಂದು ಚಿಕ್ಕ ತುಂಡು ಬರೆಯುತ್ತೆ, ಅದನ್ನ token ಅಂತಾರೆ. ಪ್ರತಿ ಸಲ ಮುಂದೆ ಬರೋ ಸಾಧ್ಯತೆ ಇರೋ ತುಂಡನ್ನ ಆರಿಸುತ್ತೆ."
+        },
+        {
+          "say": "ಯಾವುದು likely ಅದನ್ನ ಬರೆಯುತ್ತೆ. Likely ಅಂದ್ರೆ ನಿಜ ಅಂತ ಅಲ್ಲ."
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "Chatbot ನ steps ಅನ್ನ ಸರಿಯಾದ ಕ್ರಮದಲ್ಲಿ ಇಡಿ.",
+        "lines": [
+          {
+            "text": "ನೀವು ಪ್ರಶ್ನೆ type ಮಾಡ್ತೀರಿ",
+            "indent": 0
+          },
+          {
+            "text": "ಪ್ರಶ್ನೆ tokens ಆಗಿ ಒಡೆಯುತ್ತೆ",
+            "indent": 0
+          },
+          {
+            "text": "Model ಮುಂದಿನ likely tokens ಲೆಕ್ಕ ಹಾಕುತ್ತೆ",
+            "indent": 0
+          },
+          {
+            "text": "ಒಂದು token ಆರಿಸಿ ಸೇರಿಸುತ್ತೆ, ಮತ್ತೆ ಮತ್ತೆ",
+            "indent": 0
+          },
+          {
+            "text": "ನೀವು ಪೂರ್ತಿ ಉತ್ತರ ಓದ್ತೀರಿ",
+            "indent": 0
+          }
+        ],
+        "distractors": [
+          "ಉತ್ತರ ನಿಜವೇ ಅಂತ doctor ಅನ್ನ ಕೇಳುತ್ತೆ"
+        ]
+      }
+    },
+    {
+      "id": "b2",
+      "title": "Hallucination: ಕಟ್ಟಿದ್ದು, ಆದ್ರೆ fluent",
+      "md": "Chatbot ತಪ್ಪು ವಿಷಯವನ್ನ fact ತರಹ ಹೇಳಿದ್ರೆ ಅದನ್ನ **hallucination** ಅಂತಾರೆ.\n\nLikely ವಾಕ್ಯ ಮತ್ತು ನಿಜವಾದ ವಾಕ್ಯ ಒಂದೇ ತರಹ ಕಾಣಬಹುದು, ಅದಕ್ಕೇ ಹೀಗಾಗುತ್ತೆ. Reference ಗೆ ಒಂದು ಪರಿಚಿತ ರೂಪ ಇದೆ: ಹೆಸರುಗಳು, year, title, journal. **ಅಂತಹ paper ಇಲ್ಲದಿದ್ರೂ** model ಆ ರೂಪವನ್ನ ಸಲೀಸಾಗಿ ತುಂಬಬಹುದು.\n\nPharmacy ಯಲ್ಲಿ ಮೂರು ಕಡೆ ಇದು ಅಪಾಯ:\n\n- **numbers**: dose, strength, half-life\n- **references**: papers, page numbers, links\n- **rare topics**: ಹೊಸ ಔಷಧಿಗಳು, local brand names\n\nಕೆಲವು chatbots ಈಗ web search ಮಾಡ್ತವೆ. ಸಹಾಯ ಆಗುತ್ತೆ, ಆದ್ರೆ ಓದಿದ್ದನ್ನ ತಪ್ಪಾಗಿ ಅರ್ಥ ಮಾಡಿಕೊಳ್ಳಬಹುದು.",
+      "listen": [
+        {
+          "say": "Fact ತರಹ ಕೇಳಿಸೋ ತಪ್ಪು ಮಾತನ್ನ hallucination ಅಂತಾರೆ."
+        },
+        {
+          "say": "Numbers, references ಮತ್ತು rare topics ಬಗ್ಗೆ ಹೆಚ್ಚು ಎಚ್ಚರ ಇರಲಿ."
+        }
+      ],
+      "check": {
+        "type": "fill",
+        "prompt": "ಈ bite ನ ಸರಿಯಾದ English ಪದ ಬರೆಯಿರಿ.",
+        "template": "ಇಲ್ಲವೇ ಇಲ್ಲದ journal paper ಅನ್ನ chatbot ಕೊಡುತ್ತೆ.\nಇದನ್ನ ___ ಅಂತಾರೆ.",
+        "blanks": [
+          [
+            "hallucination",
+            "hallucinations"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b3",
+      "title": "ಜನರು check ಮಾಡಿದಾಗ ಏನಾಯ್ತು",
+      "md": "Researchers ಊಹೆ ಮಾಡಲಿಲ್ಲ, test ಮಾಡಿದ್ರು.\n\n**Study 1 (2023), references.** ChatGPT 636 references ಜೊತೆ 84 ಚಿಕ್ಕ papers ಬರೆಯಿತು. ಹಳೆಯ version (GPT-3.5) ನಲ್ಲಿ **55%** references ಕಟ್ಟಿದ್ದು. GPT-4 ನಲ್ಲಿ **18%**: ಉತ್ತಮ, ಆದ್ರೂ ಸುಮಾರು ಆರರಲ್ಲಿ ಒಂದು.\n\n**Study 2, ಔಷಧಿ ಪ್ರಶ್ನೆಗಳು.** ಒಂದು drug information service ಗೆ ಬಂದ 39 ನಿಜವಾದ ಪ್ರಶ್ನೆಗಳನ್ನ ChatGPT ಗೆ ಕೇಳಿದ್ರು. **39 ರಲ್ಲಿ 10** ಉತ್ತರ ಮಾತ್ರ ತೃಪ್ತಿಕರ. ಎಂಟು ಉತ್ತರಗಳಲ್ಲಿ references ಇದ್ದವು, **ಎಂಟರಲ್ಲೂ** ಕಟ್ಟಿದ references ಸಿಕ್ಕವು.\n\nಹೊಸ versions ಬದಲಾಗ್ತಾ ಇರ್ತವೆ, ಈ numbers ಕೂಡ ಬದಲಾಗ್ತವೆ. ಅಭ್ಯಾಸ ಬದಲಾಗಲ್ಲ: **ಬಳಸೋ ಮುಂಚೆ check ಮಾಡಿ.**",
+      "listen": [
+        {
+          "say": "ಒಂದು study ನಲ್ಲಿ GPT-4 ನ ಹದಿನೆಂಟು percent references ಕಟ್ಟಿದ್ದು. ಹಳೆಯ version ನಲ್ಲಿ ಐವತ್ತೈದು percent."
+        },
+        {
+          "say": "Versions ಬದಲಾಗ್ತವೆ. ಅಭ್ಯಾಸ ಅದೇ ಇರಲಿ: ಬಳಸೋ ಮುಂಚೆ check ಮಾಡಿ."
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "ಔಷಧಿ study ಯಲ್ಲಿ 39 ರಲ್ಲಿ ಎಷ್ಟು ಉತ್ತರ ತೃಪ್ತಿಕರವಾಗಿದ್ದವು?",
+        "options": [
+          "10",
+          "20",
+          "29",
+          "39"
+        ],
+        "answer": 0,
+        "why": "39 ರಲ್ಲಿ 10 ಮಾತ್ರ, ಅಂದ್ರೆ ಸುಮಾರು ನಾಲ್ಕರಲ್ಲಿ ಒಂದು. ಉಳಿದ 29 ಅಪೂರ್ಣ, ತಪ್ಪು ಅಥವಾ ನೇರ ಉತ್ತರ ಅಲ್ಲ."
+      }
+    },
+    {
+      "id": "b4",
+      "title": "Risky lines ಹುಡುಕಿ",
+      "md": "ಉತ್ತರದ **tone** ನೋಡಿ ಅದು ನಿಜವೇ ಅಂತ ಹೇಳೋಕಾಗಲ್ಲ. ಆದ್ರೆ **ಯಾವ lines check ಮಾಡಬೇಕು** ಅಂತ ಹೇಳಬಹುದು.\n\n| ಸಾಮಾನ್ಯವಾಗಿ ಕಡಿಮೆ risk | ಯಾವಾಗಲೂ check ಮಾಡಿ |\n|---|---|\n| ನಿಮ್ಮ notes ಮತ್ತೆ ಬರೆಸೋದು | ಯಾವುದೇ dose ಅಥವಾ strength |\n| Poster ಗೆ ideas | ಯಾವುದೇ reference ಅಥವಾ link |\n| Textbook ನಿಂದ quiz ಮಾಡಿಸೋದು | ಕಾನೂನು ಅಥವಾ approval ಬಗ್ಗೆ ಯಾವುದೇ ಮಾತು |\n\nಪ್ರತಿ line ಗೂ ಒಂದು ಪ್ರಶ್ನೆ ಕೇಳಿ: **\"ಇದು ತಪ್ಪಾದ್ರೆ ಯಾರಿಗಾದ್ರೂ ಹಾನಿ ಅಥವಾ ಮೋಸ ಆಗಬಹುದಾ?\"** ಹೌದಾದ್ರೆ ಮೊದಲು ನಂಬಬಹುದಾದ source ನಲ್ಲಿ check ಮಾಡಿ.",
+      "listen": [
+        {
+          "say": "Tone ನಿಂದ ಏನೂ ಗೊತ್ತಾಗಲ್ಲ. ತಪ್ಪಾದ್ರೆ ಯಾರಿಗಾದ್ರೂ ಹಾನಿ ಅಥವಾ ಮೋಸ ಆಗೋ lines ಹುಡುಕಿ."
+        },
+        {
+          "say": "Dose, references ಮತ್ತು ಕಾನೂನಿನ ಮಾತುಗಳನ್ನ ಯಾವಾಗಲೂ check ಮಾಡಿ."
+        }
+      ],
+      "check": {
+        "type": "spot",
+        "prompt": "Raj ಕೈ ತೊಳೆಯೋ ಬಗ್ಗೆ poster ಗೆ ಸಹಾಯ ಕೇಳಿದ. Print ಮಾಡೋ ಮುಂಚೆ check ಮಾಡಲೇಬೇಕಾದ ಎರಡು lines ಮೇಲೆ tap ಮಾಡಿ.",
+        "lines": [
+          "ದೊಡ್ಡ, friendly heading ಇಡಿ.",
+          "ಈ soap 99% infections ತಡೆಯುತ್ತೆ ಅಂತ 2021 ರ ಒಂದು study ಸಾಬೀತು ಮಾಡಿದೆ.",
+          "ಮಧ್ಯದಲ್ಲಿ ಸ್ವಚ್ಛ ಕೈಗಳ ಚಿತ್ರ ಹಾಕಿ.",
+          "ಪ್ರತಿ ಅಂಗಡಿಯಲ್ಲೂ ಈ poster ಹಾಕಲೇಬೇಕು ಅಂತ ಕಾನೂನು ಹೇಳುತ್ತೆ."
+        ],
+        "wrong": [
+          1,
+          3
+        ],
+        "why": "Number ಇರೋ study ಮತ್ತು ಕಾನೂನಿನ ಮಾತು, ಎರಡಕ್ಕೂ ನಿಜವಾದ source ಬೇಕು. Layout ideas ಗೆ ಬೇಡ."
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Token",
+      "meaning": "Text ನ ಚಿಕ್ಕ ತುಂಡು: ಒಂದು ಪದ ಅಥವಾ ಪದದ ಭಾಗ"
+    },
+    {
+      "term": "Hallucination",
+      "meaning": "AI fact ತರಹ ಹೇಳೋ ತಪ್ಪು ಮಾತು"
+    },
+    {
+      "term": "Reference (citation)",
+      "meaning": "ಓದುಗರು ಮೂಲ paper ಹುಡುಕೋಕೆ ಬೇಕಾದ ವಿವರ"
+    },
+    {
+      "term": "Trusted source",
+      "meaning": "ತಜ್ಞರು ನೋಡಿಕೊಳ್ಳೋ ಮೂಲ, ಉದಾಹರಣೆಗೆ official formulary"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Chatbot ನಿಂದ references ನೇರವಾಗಿ copy ಮಾಡೋದು",
+      "see": "ನಿಮ್ಮ guide ಗೆ paper ಸಿಗೋದೇ ಇಲ್ಲ",
+      "fix": "ಬಳಸೋ ಮುಂಚೆ ಪ್ರತಿಯೊಂದನ್ನೂ search ಮಾಡಿ"
+    },
+    {
+      "mistake": "ಅದೇ chatbot ಅನ್ನ \"Are you sure?\" ಅಂತ ಕೇಳೋದು",
+      "see": "ಅದು ಹೌದು ಅನ್ನುತ್ತೆ, ಅಥವಾ ಹೊಸ ಉತ್ತರ ಕಟ್ಟುತ್ತೆ",
+      "fix": "Chatbot ಹೊರಗೆ check ಮಾಡಿ"
+    },
+    {
+      "mistake": "ಹೊಸ version ಏನೂ ಕಟ್ಟಲ್ಲ ಅಂತ ನಂಬೋದು",
+      "see": "ತಪ್ಪುಗಳು ಕಡಿಮೆ, ಆದ್ರೂ ಇವೆ",
+      "fix": "Check ಮಾಡೋ ಅಭ್ಯಾಸ ಇರಲಿ"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "ಬರೆಯುವಾಗ chatbot ನ model ಮುಖ್ಯವಾಗಿ ಏನು ಮಾಡುತ್ತೆ?",
+      "options": [
+        "Textbook ನ ಒಂದು page copy ಮಾಡುತ್ತೆ",
+        "ಪ್ರತಿ fact ಅನ್ನ ತಜ್ಞರ ಹತ್ತಿರ check ಮಾಡುತ್ತೆ",
+        "Text ನ ಮುಂದಿನ likely ತುಂಡುಗಳನ್ನ ಆರಿಸುತ್ತೆ",
+        "Paper ನ author ಗೆ phone ಮಾಡುತ್ತೆ"
+      ],
+      "answer": 2,
+      "why": "ಅದು token ಆದ್ಮೇಲೆ token, likely text ಬರೆಯುತ್ತೆ."
+    },
+    {
+      "q": "2023 ರ study ಯಲ್ಲಿ GPT-4 ನ ಎಷ್ಟು references ಕಟ್ಟಿದ್ದು?",
+      "options": [
+        "0%",
+        "18%",
+        "55%",
+        "90%"
+      ],
+      "answer": 1,
+      "why": "GPT-4 ಗೆ 18%, GPT-3.5 ಗೆ 55%."
+    },
+    {
+      "q": "ಯಾವ request ನಲ್ಲಿ ಅತಿ ಕಡಿಮೆ risk ಇದೆ?",
+      "options": [
+        "\"ಈ syrup ನ ಮಗುವಿನ dose ಹೇಳು\"",
+        "\"ಈ ಔಷಧಿ India ದಲ್ಲಿ approved ಆಗಿದೆಯಾ?\"",
+        "\"Page numbers ಜೊತೆ ಐದು papers ಹೇಳು\"",
+        "\"ನನ್ನ poster ಗೆ heading suggest ಮಾಡು\""
+      ],
+      "answer": 3,
+      "why": "Heading ಚೆನ್ನಾಗಿಲ್ಲದಿದ್ರೆ ಯಾರಿಗೂ ಹಾನಿ ಇಲ್ಲ. ಉಳಿದವಕ್ಕೆ ನಂಬಬಹುದಾದ source ಬೇಕು."
+    }
+  ],
+  "mindmap": {
+    "label": "Chatbot ಹೇಗೆ ಉತ್ತರಿಸುತ್ತೆ",
+    "children": [
+      {
+        "label": "ಬರೆಯುತ್ತೆ",
+        "children": [
+          {
+            "label": "Token ಆದ್ಮೇಲೆ token"
+          },
+          {
+            "label": "Likely, checked ಅಲ್ಲ"
+          }
+        ]
+      },
+      {
+        "label": "Hallucination",
+        "children": [
+          {
+            "label": "ತಪ್ಪು, ಆದ್ರೆ fluent"
+          },
+          {
+            "label": "Numbers, references, rare topics"
+          }
+        ]
+      },
+      {
+        "label": "ಪುರಾವೆ",
+        "children": [
+          {
+            "label": "18% ರಿಂದ 55% ಕಟ್ಟಿದ references"
+          },
+          {
+            "label": "39 ರಲ್ಲಿ 10 ಉತ್ತರ ಸರಿ"
+          }
+        ]
+      },
+      {
+        "label": "ನಿಮ್ಮ ಅಭ್ಯಾಸ",
+        "children": [
+          {
+            "label": "Risky lines ಅನ್ನ chatbot ಹೊರಗೆ check ಮಾಡಿ"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "Chatbot ಒಂದೊಂದೇ token ಆಗಿ likely text ಬರೆಯುತ್ತೆ.",
+    "Hallucination ಅಂದ್ರೆ fact ತರಹ ಹೇಳಿದ ತಪ್ಪು ಮಾತು.",
+    "Studies ನಲ್ಲಿ ತುಂಬಾ ಕಟ್ಟಿದ references ಮತ್ತು ದುರ್ಬಲ ಔಷಧಿ ಉತ್ತರಗಳು ಸಿಕ್ಕವು.",
+    "Dose, references ಮತ್ತು ಕಾನೂನಿನ ಮಾತುಗಳನ್ನ ಯಾವಾಗಲೂ check ಮಾಡಿ."
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "course": "pharmai-explorer",
+  "lesson": "1-1",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "en",
+      "tts": [
+        "AI is a computer system that predicts, recommends or decides something, for a goal set by people.",
+        "Your phone suggesting the next word is AI. A simple calculator is not."
+      ],
+      "display": [
+        "AI is a computer system that predicts, recommends or decides something, for a goal set by people.",
+        "Your phone suggesting the next word is AI. A simple calculator is not."
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "en",
+      "tts": [
+        "With fixed rules, a person writes every rule. With machine learning, the computer finds the pattern in examples.",
+        "Bad examples teach bad patterns, so always test on new examples first."
+      ],
+      "display": [
+        "With fixed rules, a person writes every rule. With machine learning, the computer finds the pattern in examples.",
+        "Bad examples teach bad patterns, so always test on new examples first."
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "en",
+      "tts": [
+        "AI is the big box. Machine learning sits inside it. Large language models sit inside machine learning.",
+        "A chatbot is an app. The part that writes the answer is a large language model."
+      ],
+      "display": [
+        "AI is the big box. Machine learning sits inside it. Large language models sit inside machine learning.",
+        "A chatbot is an app. The part that writes the answer is a large language model."
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "en",
+      "tts": [
+        "AI does not know whether its answer is true. It can be wrong and still sound sure.",
+        "AI is a tool. The person using it stays responsible."
+      ],
+      "display": [
+        "AI does not know whether its answer is true. It can be wrong and still sound sure.",
+        "AI is a tool. The person using it stays responsible."
+      ]
+    },
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "hi",
+      "tts": [
+        "AI एक computer system है, जो लोगों के तय किए goal के लिए कुछ predict, recommend या decide करता है।",
+        "Phone का अगला शब्द suggest करना AI है। साधारण calculator AI नहीं है।"
+      ],
+      "display": [
+        "AI एक computer system है, जो लोगों के तय किए goal के लिए कुछ predict, recommend या decide करता है।",
+        "Phone का अगला शब्द suggest करना AI है। साधारण calculator AI नहीं है।"
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "hi",
+      "tts": [
+        "Fixed rules में इंसान हर rule लिखता है। Machine learning में computer examples से pattern ढूँढता है।",
+        "गलत examples गलत pattern सिखाते हैं, इसलिए पहले नए examples पर test करें।"
+      ],
+      "display": [
+        "Fixed rules में इंसान हर rule लिखता है। Machine learning में computer examples से pattern ढूँढता है।",
+        "गलत examples गलत pattern सिखाते हैं, इसलिए पहले नए examples पर test करें।"
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "hi",
+      "tts": [
+        "AI बड़ा डिब्बा है। Machine learning उसके अंदर है। Large language models machine learning के अंदर हैं।",
+        "Chatbot एक app है। जवाब लिखने वाला हिस्सा large language model है।"
+      ],
+      "display": [
+        "AI बड़ा डिब्बा है। Machine learning उसके अंदर है। Large language models machine learning के अंदर हैं।",
+        "Chatbot एक app है। जवाब लिखने वाला हिस्सा large language model है।"
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "hi",
+      "tts": [
+        "AI को पता नहीं होता कि उसका जवाब सच है या नहीं। वह गलत होकर भी पक्का लग सकता है।",
+        "AI एक tool है। ज़िम्मेदारी इस्तेमाल करने वाले की रहती है।"
+      ],
+      "display": [
+        "AI को पता नहीं होता कि उसका जवाब सच है या नहीं। वह गलत होकर भी पक्का लग सकता है।",
+        "AI एक tool है। ज़िम्मेदारी इस्तेमाल करने वाले की रहती है।"
+      ]
+    },
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "kn",
+      "tts": [
+        "AI ಅಂದ್ರೆ ಜನರು ಇಟ್ಟ goal ಗಾಗಿ ಏನನ್ನಾದ್ರೂ predict, recommend ಅಥವಾ decide ಮಾಡೋ computer system.",
+        "Phone ಮುಂದಿನ ಪದ suggest ಮಾಡೋದು AI. ಸಾಮಾನ್ಯ calculator AI ಅಲ್ಲ."
+      ],
+      "display": [
+        "AI ಅಂದ್ರೆ ಜನರು ಇಟ್ಟ goal ಗಾಗಿ ಏನನ್ನಾದ್ರೂ predict, recommend ಅಥವಾ decide ಮಾಡೋ computer system.",
+        "Phone ಮುಂದಿನ ಪದ suggest ಮಾಡೋದು AI. ಸಾಮಾನ್ಯ calculator AI ಅಲ್ಲ."
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "kn",
+      "tts": [
+        "Fixed rules ನಲ್ಲಿ ಪ್ರತಿ rule ಅನ್ನ ಮನುಷ್ಯ ಬರೀತಾನೆ. Machine learning ನಲ್ಲಿ computer examples ನಿಂದ pattern ಹುಡುಕುತ್ತೆ.",
+        "ತಪ್ಪು examples ತಪ್ಪು pattern ಕಲಿಸ್ತವೆ, ಅದಕ್ಕೆ ಮೊದಲು ಹೊಸ examples ಮೇಲೆ test ಮಾಡಿ."
+      ],
+      "display": [
+        "Fixed rules ನಲ್ಲಿ ಪ್ರತಿ rule ಅನ್ನ ಮನುಷ್ಯ ಬರೀತಾನೆ. Machine learning ನಲ್ಲಿ computer examples ನಿಂದ pattern ಹುಡುಕುತ್ತೆ.",
+        "ತಪ್ಪು examples ತಪ್ಪು pattern ಕಲಿಸ್ತವೆ, ಅದಕ್ಕೆ ಮೊದಲು ಹೊಸ examples ಮೇಲೆ test ಮಾಡಿ."
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "kn",
+      "tts": [
+        "AI ದೊಡ್ಡ ಡಬ್ಬಿ. Machine learning ಅದರೊಳಗೆ ಇದೆ. Large language models, machine learning ಒಳಗೆ ಇವೆ.",
+        "Chatbot ಒಂದು app. ಉತ್ತರ ಬರೆಯೋ ಭಾಗ large language model."
+      ],
+      "display": [
+        "AI ದೊಡ್ಡ ಡಬ್ಬಿ. Machine learning ಅದರೊಳಗೆ ಇದೆ. Large language models, machine learning ಒಳಗೆ ಇವೆ.",
+        "Chatbot ಒಂದು app. ಉತ್ತರ ಬರೆಯೋ ಭಾಗ large language model."
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "kn",
+      "tts": [
+        "ತನ್ನ ಉತ್ತರ ನಿಜವೋ ಅಲ್ಲವೋ ಅಂತ AI ಗೆ ಗೊತ್ತಿರಲ್ಲ. ತಪ್ಪಾಗಿದ್ದರೂ ಖಚಿತವಾಗಿ ಹೇಳಬಹುದು.",
+        "AI ಒಂದು tool. ಜವಾಬ್ದಾರಿ ಬಳಸೋರದ್ದೇ."
+      ],
+      "display": [
+        "ತನ್ನ ಉತ್ತರ ನಿಜವೋ ಅಲ್ಲವೋ ಅಂತ AI ಗೆ ಗೊತ್ತಿರಲ್ಲ. ತಪ್ಪಾಗಿದ್ದರೂ ಖಚಿತವಾಗಿ ಹೇಳಬಹುದು.",
+        "AI ಒಂದು tool. ಜವಾಬ್ದಾರಿ ಬಳಸೋರದ್ದೇ."
+      ]
+    }
+  ]
+}

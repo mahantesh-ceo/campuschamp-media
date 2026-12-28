@@ -1,0 +1,206 @@
+{
+  "course": "pharmai-explorer",
+  "lesson": "2-1",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "en",
+      "tts": [
+        "A good prompt has up to five parts: role, task, context, format and limits.",
+        "When an answer disappoints you, look for the missing part."
+      ],
+      "display": [
+        "A good prompt has up to five parts: role, task, context, format and limits.",
+        "When an answer disappoints you, look for the missing part."
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "en",
+      "tts": [
+        "Name the reader, fix the length, and ask the tool to admit doubt.",
+        "A better prompt gives a better answer, but you still check the facts."
+      ],
+      "display": [
+        "Name the reader, fix the length, and ask the tool to admit doubt.",
+        "A better prompt gives a better answer, but you still check the facts."
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "en",
+      "tts": [
+        "Paste a trusted text and tell the tool to use only that text.",
+        "Then compare the result with your original, line by line."
+      ],
+      "display": [
+        "Paste a trusted text and tell the tool to use only that text.",
+        "Then compare the result with your original, line by line."
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "en",
+      "tts": [
+        "Treat the first answer as a draft, and ask for one change at a time.",
+        "Check the facts on the final version, not the first one."
+      ],
+      "display": [
+        "Treat the first answer as a draft, and ask for one change at a time.",
+        "Check the facts on the final version, not the first one."
+      ]
+    },
+    {
+      "id": "b5",
+      "prefix": "b5-",
+      "lang": "en",
+      "tts": [
+        "The order is role, task, context, format, limits.",
+        "Save the prompts that work, and reuse them."
+      ],
+      "display": [
+        "The order is role, task, context, format, limits.",
+        "Save the prompts that work, and reuse them."
+      ]
+    },
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "hi",
+      "tts": [
+        "अच्छे prompt के पाँच हिस्से होते हैं: role, task, context, format और limits।",
+        "जवाब अच्छा न लगे, तो छूटा हुआ हिस्सा ढूँढें।"
+      ],
+      "display": [
+        "अच्छे prompt के पाँच हिस्से होते हैं: role, task, context, format और limits।",
+        "जवाब अच्छा न लगे, तो छूटा हुआ हिस्सा ढूँढें।"
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "hi",
+      "tts": [
+        "पढ़ने वाला बताएँ, लंबाई तय करें, और कहें कि शक हो तो बताए।",
+        "बेहतर prompt से बेहतर जवाब मिलता है, पर facts फिर भी check करें।"
+      ],
+      "display": [
+        "पढ़ने वाला बताएँ, लंबाई तय करें, और कहें कि शक हो तो बताए।",
+        "बेहतर prompt से बेहतर जवाब मिलता है, पर facts फिर भी check करें।"
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "hi",
+      "tts": [
+        "भरोसेमंद text paste करें और कहें कि सिर्फ उसी से जवाब दे।",
+        "फिर result को original से line by line मिलाएँ।"
+      ],
+      "display": [
+        "भरोसेमंद text paste करें और कहें कि सिर्फ उसी से जवाब दे।",
+        "फिर result को original से line by line मिलाएँ।"
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "hi",
+      "tts": [
+        "पहले जवाब को draft समझें, और एक बार में एक बदलाव माँगें।",
+        "Facts final version पर check करें, पहले पर नहीं।"
+      ],
+      "display": [
+        "पहले जवाब को draft समझें, और एक बार में एक बदलाव माँगें।",
+        "Facts final version पर check करें, पहले पर नहीं।"
+      ]
+    },
+    {
+      "id": "b5",
+      "prefix": "b5-",
+      "lang": "hi",
+      "tts": [
+        "क्रम है: role, task, context, format, limits।",
+        "जो prompts काम करें, उन्हें save करके फिर इस्तेमाल करें।"
+      ],
+      "display": [
+        "क्रम है: role, task, context, format, limits।",
+        "जो prompts काम करें, उन्हें save करके फिर इस्तेमाल करें।"
+      ]
+    },
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "kn",
+      "tts": [
+        "ಒಳ್ಳೆ prompt ಗೆ ಐದು ಭಾಗ: role, task, context, format ಮತ್ತು limits.",
+        "ಉತ್ತರ ಇಷ್ಟ ಆಗದಿದ್ರೆ ಬಿಟ್ಟುಹೋದ ಭಾಗ ಹುಡುಕಿ."
+      ],
+      "display": [
+        "ಒಳ್ಳೆ prompt ಗೆ ಐದು ಭಾಗ: role, task, context, format ಮತ್ತು limits.",
+        "ಉತ್ತರ ಇಷ್ಟ ಆಗದಿದ್ರೆ ಬಿಟ್ಟುಹೋದ ಭಾಗ ಹುಡುಕಿ."
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "kn",
+      "tts": [
+        "ಓದೋರು ಯಾರು ಅಂತ ಹೇಳಿ, ಉದ್ದ ನಿಗದಿ ಮಾಡಿ, ಸಂದೇಹ ಇದ್ರೆ ಹೇಳು ಅಂತ ಕೇಳಿ.",
+        "ಒಳ್ಳೆ prompt ನಿಂದ ಒಳ್ಳೆ ಉತ್ತರ ಸಿಗುತ್ತೆ, ಆದ್ರೂ facts check ಮಾಡಿ."
+      ],
+      "display": [
+        "ಓದೋರು ಯಾರು ಅಂತ ಹೇಳಿ, ಉದ್ದ ನಿಗದಿ ಮಾಡಿ, ಸಂದೇಹ ಇದ್ರೆ ಹೇಳು ಅಂತ ಕೇಳಿ.",
+        "ಒಳ್ಳೆ prompt ನಿಂದ ಒಳ್ಳೆ ಉತ್ತರ ಸಿಗುತ್ತೆ, ಆದ್ರೂ facts check ಮಾಡಿ."
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "kn",
+      "tts": [
+        "ನಂಬೋ text paste ಮಾಡಿ, ಅದನ್ನ ಮಾತ್ರ ಬಳಸು ಅಂತ ಹೇಳಿ.",
+        "ಆಮೇಲೆ result ಅನ್ನ original ಜೊತೆ line by line ಹೋಲಿಸಿ."
+      ],
+      "display": [
+        "ನಂಬೋ text paste ಮಾಡಿ, ಅದನ್ನ ಮಾತ್ರ ಬಳಸು ಅಂತ ಹೇಳಿ.",
+        "ಆಮೇಲೆ result ಅನ್ನ original ಜೊತೆ line by line ಹೋಲಿಸಿ."
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "kn",
+      "tts": [
+        "ಮೊದಲ ಉತ್ತರವನ್ನ draft ಅಂತ ತಿಳಿಯಿರಿ, ಒಂದು ಸಲಕ್ಕೆ ಒಂದು ಬದಲಾವಣೆ ಕೇಳಿ.",
+        "Facts ಅನ್ನ final version ಮೇಲೆ check ಮಾಡಿ, ಮೊದಲನೆಯದರ ಮೇಲೆ ಅಲ್ಲ."
+      ],
+      "display": [
+        "ಮೊದಲ ಉತ್ತರವನ್ನ draft ಅಂತ ತಿಳಿಯಿರಿ, ಒಂದು ಸಲಕ್ಕೆ ಒಂದು ಬದಲಾವಣೆ ಕೇಳಿ.",
+        "Facts ಅನ್ನ final version ಮೇಲೆ check ಮಾಡಿ, ಮೊದಲನೆಯದರ ಮೇಲೆ ಅಲ್ಲ."
+      ]
+    },
+    {
+      "id": "b5",
+      "prefix": "b5-",
+      "lang": "kn",
+      "tts": [
+        "ಕ್ರಮ ಹೀಗಿದೆ: role, task, context, format, limits.",
+        "ಕೆಲಸ ಮಾಡೋ prompts ಅನ್ನ save ಮಾಡಿ, ಮತ್ತೆ ಬಳಸಿ."
+      ],
+      "display": [
+        "ಕ್ರಮ ಹೀಗಿದೆ: role, task, context, format, limits.",
+        "ಕೆಲಸ ಮಾಡೋ prompts ಅನ್ನ save ಮಾಡಿ, ಮತ್ತೆ ಬಳಸಿ."
+      ]
+    }
+  ]
+}

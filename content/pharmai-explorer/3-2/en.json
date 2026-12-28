@@ -1,0 +1,274 @@
+{
+  "id": "3-2",
+  "unit": "Unit III",
+  "unitTitle": "Safe AI and next steps",
+  "number": "3.2",
+  "title": "Bias, errors and who is accountable",
+  "minutes": 12,
+  "free": true,
+  "course": "pharmai-explorer",
+  "audioLanguages": [
+    "en",
+    "hi",
+    "kn"
+  ],
+  "hook": {
+    "title": "The computer was fair to everyone. Or was it?",
+    "md": "A hospital system in the United States used software to choose who should get extra care. It never looked at race. Still, it kept passing over sicker Black patients. Nobody planned it. How can that happen, and who has to answer for it?"
+  },
+  "learn": [
+    "Explain how bias enters AI",
+    "Notice when you trust a machine too much",
+    "Say who is accountable"
+  ],
+  "bites": [
+    {
+      "id": "b1",
+      "title": "How bias gets in",
+      "md": "**Bias** in AI means the system is wrong more often, or more harshly, for **some groups of people**.\n\nIt rarely comes from a bad person. It usually comes from the data:\n\n- **Who is missing?** A skin app trained mostly on light skin may miss a rash on dark skin.\n- **What was recorded?** Old records carry old habits.\n- **What is being measured?** Measuring the wrong thing gives the wrong answer, very neatly.\n\nThe World Health Organization warns that health AI may be trained on data that is poor or biased by race, ethnicity, sex, gender identity or age.\n\nA good question for any tool: **\"Was it tested on people like my patients?\"**",
+      "listen": [
+        {
+          "say": "Bias means the system is wrong more often for some groups of people."
+        },
+        {
+          "say": "Always ask: was it tested on people like my patients?"
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "An app that finds skin rashes was trained mostly on light skin. What is the main worry in India?",
+        "options": [
+          "It will use too much battery",
+          "It may miss rashes on darker skin",
+          "It will be too accurate",
+          "Nothing, skin is skin"
+        ],
+        "answer": 1,
+        "why": "It has seen few examples of darker skin, so it can fail there without anyone noticing."
+      }
+    },
+    {
+      "id": "b2",
+      "title": "A real case: measuring the wrong thing",
+      "md": "This is the story from the start of the lesson. A 2019 study in the journal *Science* looked at a widely used health algorithm.\n\n- The goal was to find the **sickest** patients.\n- The algorithm predicted **future cost** instead, as a stand-in for illness.\n- Less money was being spent on Black patients, because their access to care was unequal.\n- So the algorithm scored them as less in need than they really were.\n\nCorrecting this would raise the share of Black patients getting extra help from **17.7% to 46.5%**.\n\n**Lesson:** cost is not illness. When you see a score, ask **what it really measures**.",
+      "listen": [
+        {
+          "say": "The algorithm measured cost, not illness, so it missed people who were very sick."
+        },
+        {
+          "say": "When you see a score, ask what it really measures."
+        }
+      ],
+      "check": {
+        "type": "fill",
+        "prompt": "Type the English word: cost or illness.",
+        "template": "People wanted the software to find: ___\nThe software actually predicted: ___",
+        "blanks": [
+          [
+            "illness"
+          ],
+          [
+            "cost",
+            "costs"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b3",
+      "title": "When we stop checking",
+      "md": "A tool is right 19 times. On the 20th you click \"OK\" without reading. That is **automation bias**: we miss errors we would normally catch, because a machine said it.\n\nIt grows when we are tired, busy or new to the job.\n\n**Three guards:**\n\n1. **Think first.** Form your own answer before you look at the tool's.\n2. **Read, don't skim,** when the tool agrees with you too.\n3. **Speak up** when something looks odd, even if the screen is green.\n\nThe WHO names automation bias as a real risk for both health workers and patients. Careful people fall into it, so build the guards into your routine.",
+      "listen": [
+        {
+          "say": "Automation bias means trusting a machine so much that we stop checking."
+        },
+        {
+          "say": "Form your own answer first, then look at the tool."
+        }
+      ],
+      "check": {
+        "type": "spot",
+        "prompt": "Four people used a dose-checking tool. Tap the two who fell into automation bias.",
+        "lines": [
+          "Asha works out the dose herself, then compares.",
+          "Kiran sees a green tick and doesn't read the dose.",
+          "Meera thinks the dose looks high and asks her senior.",
+          "Raj thinks the dose is odd, but says \"the computer must know\"."
+        ],
+        "wrong": [
+          1,
+          3
+        ],
+        "why": "Both let the machine decide. Asha and Meera kept thinking."
+      }
+    },
+    {
+      "id": "b4",
+      "title": "Who has to answer for it",
+      "md": "A chatbot can't lose a licence, say sorry or be questioned. So **people** are accountable.\n\nIndia's medical research council, the **ICMR**, published ethical guidelines for AI in healthcare in 2023. It says people should have **complete control** of AI-based healthcare and medical decisions. It calls this **human in the loop**: a person supervises, and can say no.\n\nWho answers for what?\n\n- the **makers**: testing, and honest limits\n- the **organisation**: choosing, training and monitoring\n- **you**: how you used it, and what you checked\n\nIf your judgement and the AI disagree, **stop and check**. Don't average the two, and don't just follow the screen.",
+      "listen": [
+        {
+          "say": "A chatbot can't be held accountable. People can."
+        },
+        {
+          "say": "Human in the loop means a person supervises and can say no."
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "The AI says one dose, and you think it is wrong. Put your actions in order.",
+        "lines": [
+          {
+            "text": "Stop: don't act on the AI's dose",
+            "indent": 0
+          },
+          {
+            "text": "Look up the dose in a trusted source",
+            "indent": 0
+          },
+          {
+            "text": "Show your senior the AI's dose and the source",
+            "indent": 0
+          },
+          {
+            "text": "Act on the decision your senior makes",
+            "indent": 0
+          },
+          {
+            "text": "Report the tool's mistake so it can be fixed",
+            "indent": 0
+          }
+        ]
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Bias",
+      "meaning": "Being wrong more often for some groups than others"
+    },
+    {
+      "term": "Automation bias",
+      "meaning": "Trusting a machine so much that we stop checking"
+    },
+    {
+      "term": "Human in the loop",
+      "meaning": "A person supervises the AI and can overrule it"
+    },
+    {
+      "term": "Accountable",
+      "meaning": "Having to explain and answer for a decision"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Thinking \"computers can't be unfair\"",
+      "see": "Some patients are missed quietly",
+      "fix": "Ask who was in the training data"
+    },
+    {
+      "mistake": "Looking at the tool before thinking",
+      "see": "Its answer pulls yours along",
+      "fix": "Form your own answer first"
+    },
+    {
+      "mistake": "Saying \"the AI told me\"",
+      "see": "Nobody accepts it as a reason",
+      "fix": "Say what you checked, and where"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In the 2019 study, why did the algorithm miss sick Black patients?",
+      "options": [
+        "It was switched off",
+        "A person typed the wrong names",
+        "It used cost as a stand-in for illness",
+        "It was a chatbot"
+      ],
+      "answer": 2,
+      "why": "Unequal access meant lower spending, not less illness."
+    },
+    {
+      "q": "What does \"human in the loop\" mean?",
+      "options": [
+        "A person supervises and can overrule the AI",
+        "The AI supervises the people",
+        "Nobody is responsible",
+        "A robot in a hospital"
+      ],
+      "answer": 0,
+      "why": "The ICMR asks for human control of medical decisions."
+    },
+    {
+      "q": "Which habit best fights automation bias?",
+      "options": [
+        "Clicking OK faster",
+        "Trusting green ticks",
+        "Switching off every tool",
+        "Forming your own answer first"
+      ],
+      "answer": 3,
+      "why": "Then a difference stands out, and you check it."
+    }
+  ],
+  "mindmap": {
+    "label": "Fair and accountable AI",
+    "children": [
+      {
+        "label": "Bias",
+        "children": [
+          {
+            "label": "Who is missing from the data?"
+          },
+          {
+            "label": "What is really measured?"
+          }
+        ]
+      },
+      {
+        "label": "Automation bias",
+        "children": [
+          {
+            "label": "Think first"
+          },
+          {
+            "label": "Speak up"
+          }
+        ]
+      },
+      {
+        "label": "Accountability",
+        "children": [
+          {
+            "label": "Makers, organisation, you"
+          },
+          {
+            "label": "Human in the loop"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "Bias often comes from missing people or from measuring the wrong thing.",
+    "Automation bias makes us miss errors we would normally catch.",
+    "People stay in control and stay accountable.",
+    "If you and the AI disagree, stop and check."
+  ],
+  "sources": [
+    {
+      "title": "Obermeyer et al., Science, 2019: Dissecting racial bias in an algorithm used to manage the health of populations",
+      "url": "https://doi.org/10.1126/science.aax2342"
+    },
+    {
+      "title": "ICMR, 2023: Ethical Guidelines for Application of Artificial Intelligence in Biomedical Research and Healthcare",
+      "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/Ethical-guidelines/Ethical_Guidelines_AI_Healthcare_2023.pdf"
+    },
+    {
+      "title": "World Health Organization, 18 January 2024: AI ethics and governance guidance for large multi-modal models",
+      "url": "https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models"
+    }
+  ]
+}

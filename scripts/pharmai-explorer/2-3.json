@@ -1,0 +1,167 @@
+{
+  "course": "pharmai-explorer",
+  "lesson": "2-3",
+  "voices": {
+    "en": "Ritu",
+    "hi": "Ritu",
+    "kn": "Chaitra"
+  },
+  "tracks": [
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "en",
+      "tts": [
+        "Use AI to suggest keywords. Then run the search yourself on PubMed.",
+        "Use AND to join two ideas. Use OR for two names of the same thing."
+      ],
+      "display": [
+        "Use AI to suggest keywords. Then run the search yourself on PubMed.",
+        "Use AND to join two ideas. Use OR for two names of the same thing."
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "en",
+      "tts": [
+        "Open the DOI, compare the title, authors and year, then read the abstract.",
+        "A real paper may still not support your sentence."
+      ],
+      "display": [
+        "Open the DOI, compare the title, authors and year, then read the abstract.",
+        "A real paper may still not support your sentence."
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "en",
+      "tts": [
+        "A reference can fail in three ways: it does not exist, it opens another paper, or it does not support your point.",
+        "A wrong reference is worse than no reference."
+      ],
+      "display": [
+        "A reference can fail in three ways: it does not exist, it opens another paper, or it does not support your point.",
+        "A wrong reference is worse than no reference."
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "en",
+      "tts": [
+        "Compare who, how long, how strong the claim is, and the limits.",
+        "May help is not the same as cures."
+      ],
+      "display": [
+        "Compare who, how long, how strong the claim is, and the limits.",
+        "May help is not the same as cures."
+      ]
+    },
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "hi",
+      "tts": [
+        "AI से keywords suggest करवाएँ। फिर PubMed पर search खुद चलाएँ।",
+        "दो ideas जोड़ने के लिए AND। एक ही चीज़ के दो नामों के लिए OR।"
+      ],
+      "display": [
+        "AI से keywords suggest करवाएँ। फिर PubMed पर search खुद चलाएँ।",
+        "दो ideas जोड़ने के लिए AND। एक ही चीज़ के दो नामों के लिए OR।"
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "hi",
+      "tts": [
+        "DOI खोलें, title, authors और year मिलाएँ, फिर abstract पढ़ें।",
+        "Paper असली होकर भी आपकी बात को support न करे, ऐसा हो सकता है।"
+      ],
+      "display": [
+        "DOI खोलें, title, authors और year मिलाएँ, फिर abstract पढ़ें।",
+        "Paper असली होकर भी आपकी बात को support न करे, ऐसा हो सकता है।"
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "hi",
+      "tts": [
+        "Reference तीन तरह से fail होता है: वह है ही नहीं, दूसरा paper खुलता है, या आपकी बात को support नहीं करता।",
+        "गलत reference, कोई reference न होने से भी बुरा है।"
+      ],
+      "display": [
+        "Reference तीन तरह से fail होता है: वह है ही नहीं, दूसरा paper खुलता है, या आपकी बात को support नहीं करता।",
+        "गलत reference, कोई reference न होने से भी बुरा है।"
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "hi",
+      "tts": [
+        "मिलाएँ: कौन, कितने समय, दावा कितना बड़ा, और सीमाएँ क्या।",
+        "May help और cures एक ही बात नहीं है।"
+      ],
+      "display": [
+        "मिलाएँ: कौन, कितने समय, दावा कितना बड़ा, और सीमाएँ क्या।",
+        "May help और cures एक ही बात नहीं है।"
+      ]
+    },
+    {
+      "id": "b1",
+      "prefix": "b1-",
+      "lang": "kn",
+      "tts": [
+        "Keywords suggest ಮಾಡೋಕೆ AI ಬಳಸಿ. ಆಮೇಲೆ PubMed ನಲ್ಲಿ ನೀವೇ search ಮಾಡಿ.",
+        "ಎರಡು ideas ಸೇರಿಸೋಕೆ AND. ಒಂದೇ ವಸ್ತುವಿನ ಎರಡು ಹೆಸರಿಗೆ OR."
+      ],
+      "display": [
+        "Keywords suggest ಮಾಡೋಕೆ AI ಬಳಸಿ. ಆಮೇಲೆ PubMed ನಲ್ಲಿ ನೀವೇ search ಮಾಡಿ.",
+        "ಎರಡು ideas ಸೇರಿಸೋಕೆ AND. ಒಂದೇ ವಸ್ತುವಿನ ಎರಡು ಹೆಸರಿಗೆ OR."
+      ]
+    },
+    {
+      "id": "b2",
+      "prefix": "b2-",
+      "lang": "kn",
+      "tts": [
+        "DOI ತೆರೆಯಿರಿ, title, authors, year ಹೋಲಿಸಿ, ಆಮೇಲೆ abstract ಓದಿ.",
+        "Paper ನಿಜವಾಗಿದ್ರೂ ನಿಮ್ಮ ಮಾತನ್ನ support ಮಾಡದಿರಬಹುದು."
+      ],
+      "display": [
+        "DOI ತೆರೆಯಿರಿ, title, authors, year ಹೋಲಿಸಿ, ಆಮೇಲೆ abstract ಓದಿ.",
+        "Paper ನಿಜವಾಗಿದ್ರೂ ನಿಮ್ಮ ಮಾತನ್ನ support ಮಾಡದಿರಬಹುದು."
+      ]
+    },
+    {
+      "id": "b3",
+      "prefix": "b3-",
+      "lang": "kn",
+      "tts": [
+        "Reference ಮೂರು ರೀತಿ fail ಆಗುತ್ತೆ: ಇಲ್ಲವೇ ಇಲ್ಲ, ಬೇರೆ paper ತೆರೆಯುತ್ತೆ, ಅಥವಾ ನಿಮ್ಮ ಮಾತನ್ನ support ಮಾಡಲ್ಲ.",
+        "ತಪ್ಪು reference ಗಿಂತ reference ಇಲ್ಲದಿರೋದೇ ಮೇಲು."
+      ],
+      "display": [
+        "Reference ಮೂರು ರೀತಿ fail ಆಗುತ್ತೆ: ಇಲ್ಲವೇ ಇಲ್ಲ, ಬೇರೆ paper ತೆರೆಯುತ್ತೆ, ಅಥವಾ ನಿಮ್ಮ ಮಾತನ್ನ support ಮಾಡಲ್ಲ.",
+        "ತಪ್ಪು reference ಗಿಂತ reference ಇಲ್ಲದಿರೋದೇ ಮೇಲು."
+      ]
+    },
+    {
+      "id": "b4",
+      "prefix": "b4-",
+      "lang": "kn",
+      "tts": [
+        "ಹೋಲಿಸಿ: ಯಾರು, ಎಷ್ಟು ಸಮಯ, ಮಾತು ಎಷ್ಟು ಗಟ್ಟಿ, ಮಿತಿಗಳು ಏನು.",
+        "May help ಮತ್ತು cures ಒಂದೇ ಅಲ್ಲ."
+      ],
+      "display": [
+        "ಹೋಲಿಸಿ: ಯಾರು, ಎಷ್ಟು ಸಮಯ, ಮಾತು ಎಷ್ಟು ಗಟ್ಟಿ, ಮಿತಿಗಳು ಏನು.",
+        "May help ಮತ್ತು cures ಒಂದೇ ಅಲ್ಲ."
+      ]
+    }
+  ]
+}

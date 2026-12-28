@@ -1,0 +1,328 @@
+{
+  "id": "2-1",
+  "unit": "Unit II",
+  "unitTitle": "Using AI well",
+  "number": "2.1",
+  "title": "Prompt engineering for pharmacy tasks",
+  "minutes": 15,
+  "free": true,
+  "course": "pharmai-explorer",
+  "audioLanguages": [
+    "en",
+    "hi",
+    "kn"
+  ],
+  "hook": {
+    "title": "Same chatbot, two very different answers",
+    "md": "Raj types \"tell me about ORS\" and gets a long essay nobody at the counter will read. Meera types five clear lines and gets a short card she can use today, after checking it. Same chatbot. The difference is the **prompt**."
+  },
+  "learn": [
+    "Write a prompt with five parts",
+    "Improve a weak prompt",
+    "Improve an answer step by step"
+  ],
+  "bites": [
+    {
+      "id": "b1",
+      "title": "The five parts of a good prompt",
+      "md": "A **prompt** is what you type into an AI tool. **Prompt engineering** just means writing it carefully.\n\n| Part | It answers | Example |\n|---|---|---|\n| **Role** | Who should it act as? | \"Act as a pharmacy teacher\" |\n| **Task** | What should it do? | \"Write a card on how to mix ORS\" |\n| **Context** | For whom, and where? | \"For parents at a shop counter\" |\n| **Format** | What should it look like? | \"5 short points, simple words\" |\n| **Limits** | What must it avoid? | \"No doses. Use only the label text I paste\" |\n\nYou don't need all five every time. But when an answer disappoints you, one of them is usually missing.",
+      "listen": [
+        {
+          "say": "A good prompt has up to five parts: role, task, context, format and limits."
+        },
+        {
+          "say": "When an answer disappoints you, look for the missing part."
+        }
+      ],
+      "check": {
+        "type": "fill",
+        "prompt": "Name the part of the prompt: task, context, format or limits.",
+        "template": "\"Answer in a table with 3 columns\" → ___\n\"Do not mention any brand names\" → ___\n\"My readers are first-year students\" → ___",
+        "blanks": [
+          [
+            "format"
+          ],
+          [
+            "limits",
+            "limit"
+          ],
+          [
+            "context"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b2",
+      "title": "Weak prompt, strong prompt",
+      "md": "**Weak:** `Explain antacids`\n\nThe model has to guess the reader, the length and the purpose.\n\n**Strong:** `Act as a pharmacology teacher. Explain how antacids work to a first-year B.Pharm student. Use one everyday comparison and 4 short points. If you are unsure of something, say so.`\n\nWhat changed?\n\n- the reader is named, so the level fits\n- the length is fixed, so there is no essay\n- it is told to **admit doubt**\n\nAsking it to admit doubt helps, but it does **not** guarantee truth. You still check the facts.",
+      "listen": [
+        {
+          "say": "Name the reader, fix the length, and ask the tool to admit doubt."
+        },
+        {
+          "say": "A better prompt gives a better answer, but you still check the facts."
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "Raj needs a storage notice for insulin for shop staff. Which prompt is best?",
+        "options": [
+          "Insulin storage",
+          "Write everything about insulin",
+          "Make it nice and professional",
+          "Turn the label text below into 4 short storage points for shop staff. Do not add anything that is not in the text."
+        ],
+        "answer": 3,
+        "why": "It names the task, the reader, the format and a limit, and it works from real label text."
+      }
+    },
+    {
+      "id": "b3",
+      "title": "Give it the facts yourself",
+      "md": "The safest trick in this lesson: **bring your own text**.\n\nInstead of asking \"What are the storage rules?\", paste the exact label or textbook passage and say:\n\n`Use only the text below. If the answer is not in the text, reply \"Not in the text\".`\n\nNow the tool is **rewriting** something you trust, not remembering something you can't see. Rewriting is where chatbots are strongest.\n\nIt can still drop a line or change a number. So compare the result with your original, line by line.\n\n**Never paste patient details.** We cover that in Unit 3.",
+      "listen": [
+        {
+          "say": "Paste a trusted text and tell the tool to use only that text."
+        },
+        {
+          "say": "Then compare the result with your original, line by line."
+        }
+      ],
+      "check": {
+        "type": "spot",
+        "prompt": "Label text: \"Store below 25°C. Keep away from light. Shake well before use.\" The chatbot's version is below. Tap the line that changed the facts.",
+        "lines": [
+          "Shake the bottle well before each use.",
+          "Keep it away from light.",
+          "Store it below 35°C.",
+          "Follow the label."
+        ],
+        "wrong": [
+          2
+        ],
+        "why": "The label says 25°C, not 35°C. One changed digit can spoil a medicine, so always compare."
+      }
+    },
+    {
+      "id": "b4",
+      "title": "Improve it in rounds",
+      "md": "Your first answer is a draft. Good users **iterate**: they read, then ask for one change at a time.\n\n- \"Make it half as long.\"\n- \"Use words a 12-year-old knows.\"\n- \"Point 3 repeats point 1. Remove it.\"\n- \"Now write it in Kannada.\"\n\nAsk for **one change at a time**, so you can see what each change did.\n\nWhen the topic changes, start a **new chat**. Old messages can confuse the new answer.\n\nStop when it does the job. Then do your fact check on the **final** version, because every round can bring in a new mistake.",
+      "listen": [
+        {
+          "say": "Treat the first answer as a draft, and ask for one change at a time."
+        },
+        {
+          "say": "Check the facts on the final version, not the first one."
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "Raj makes an ORS card from the packet text. Put his steps in order.",
+        "lines": [
+          {
+            "text": "Copy the exact text from the ORS packet",
+            "indent": 0
+          },
+          {
+            "text": "Write a prompt with that text, the reader and the format",
+            "indent": 0
+          },
+          {
+            "text": "Read the first draft",
+            "indent": 0
+          },
+          {
+            "text": "Ask for changes until the draft fits",
+            "indent": 0
+          },
+          {
+            "text": "Compare the final version with the packet",
+            "indent": 0
+          },
+          {
+            "text": "Print the card",
+            "indent": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "b5",
+      "title": "Your prompt, line by line",
+      "md": "Here is a full prompt you can reuse. Change the parts in brackets.\n\n```text\nAct as a pharmacy teacher.\nMake 5 multiple-choice questions from the text below.\nThey are for [first-year students] revising [dosage forms].\nGive 4 options each, then the answers in a separate list.\nUse only the text below. Do not add outside facts.\n[paste your notes here]\n```\n\nThe five lines above your notes are **role, task, context, format, limits**, in that order.\n\nSave prompts that work in your notes. A small library of tested prompts saves you time all year.",
+      "listen": [
+        {
+          "say": "The order is role, task, context, format, limits."
+        },
+        {
+          "say": "Save the prompts that work, and reuse them."
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "Build the prompt in this order: role, task, context, format, limits. Leave out the extra line.",
+        "lines": [
+          {
+            "text": "Act as a community pharmacy trainer.",
+            "indent": 0
+          },
+          {
+            "text": "Write a hand-washing notice from the text below.",
+            "indent": 0
+          },
+          {
+            "text": "It is for customers waiting at the counter.",
+            "indent": 0
+          },
+          {
+            "text": "Use 4 short lines in simple words.",
+            "indent": 0
+          },
+          {
+            "text": "Do not add anything that is not in the text.",
+            "indent": 0
+          }
+        ],
+        "distractors": [
+          "Make it perfect."
+        ]
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Prompt",
+      "meaning": "The instruction you type into an AI tool"
+    },
+    {
+      "term": "Prompt engineering",
+      "meaning": "Writing prompts carefully so the answer is useful"
+    },
+    {
+      "term": "Context",
+      "meaning": "Who the answer is for, and where it will be used"
+    },
+    {
+      "term": "Iterate",
+      "meaning": "Improve something in small rounds"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "One-word prompts",
+      "see": "A long, general essay",
+      "fix": "Add the reader and the format"
+    },
+    {
+      "mistake": "Asking for five changes at once",
+      "see": "You can't tell what went wrong",
+      "fix": "One change per round"
+    },
+    {
+      "mistake": "Checking only the first draft",
+      "see": "A later round changes a number",
+      "fix": "Check the final version"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which part is missing? \"Act as a teacher. Explain emulsions in 5 points.\"",
+      "options": [
+        "Role",
+        "Context: who it is for",
+        "Task",
+        "Format"
+      ],
+      "answer": 1,
+      "why": "Nobody knows if it is for a child or an M.Pharm student."
+    },
+    {
+      "q": "Why is pasting your own trusted text safer?",
+      "options": [
+        "The tool rewrites it instead of recalling facts",
+        "The tool can then never be wrong",
+        "You can skip checking",
+        "The answer becomes longer"
+      ],
+      "answer": 0,
+      "why": "It works from text you trust. You still compare the result."
+    },
+    {
+      "q": "When should you start a new chat?",
+      "options": [
+        "After every sentence",
+        "Never",
+        "When the topic changes",
+        "Only at night"
+      ],
+      "answer": 2,
+      "why": "Old messages can mix into the new answer."
+    }
+  ],
+  "mindmap": {
+    "label": "A good prompt",
+    "children": [
+      {
+        "label": "Five parts",
+        "children": [
+          {
+            "label": "Role"
+          },
+          {
+            "label": "Task"
+          },
+          {
+            "label": "Context"
+          },
+          {
+            "label": "Format"
+          },
+          {
+            "label": "Limits"
+          }
+        ]
+      },
+      {
+        "label": "Safer answers",
+        "children": [
+          {
+            "label": "Paste trusted text"
+          },
+          {
+            "label": "Ask it to admit doubt"
+          }
+        ]
+      },
+      {
+        "label": "Rounds",
+        "children": [
+          {
+            "label": "One change at a time"
+          },
+          {
+            "label": "Check the final version"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "A good prompt has role, task, context, format and limits.",
+    "Paste trusted text and ask the tool to use only that.",
+    "Improve the draft one change at a time.",
+    "Check the final version against your source."
+  ],
+  "sources": [
+    {
+      "title": "Appropriateness of ChatGPT as a resource for medication-related questions (why answers need checking)",
+      "url": "https://doi.org/10.1111/bcp.16212"
+    },
+    {
+      "title": "World Health Organization: Ethics and governance of AI for health, guidance on large multi-modal models",
+      "url": "https://www.who.int/publications/i/item/9789240084759"
+    }
+  ]
+}

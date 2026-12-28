@@ -1,0 +1,259 @@
+{
+  "translatedSections": [
+    "hook",
+    "learn",
+    "bites",
+    "glossary",
+    "mistakes",
+    "quiz",
+    "mindmap",
+    "summary"
+  ],
+  "hook": {
+    "title": "Practice ನಲ್ಲಿ ಒಳ್ಳೆ marks, exam ನಲ್ಲಿ ಕಡಿಮೆ",
+    "md": "ಇಬ್ಬರು ಸ್ನೇಹಿತರು ಒಂದೇ chapter ಓದ್ತಾರೆ. ಒಬ್ಬ ಪ್ರತಿ ಪ್ರಶ್ನೆಯನ್ನ chatbot ಇಂದ ಮಾಡಿಸಿ ಬೇಗ ಮುಗಿಸ್ತಾನೆ. ಇನ್ನೊಬ್ಬ ಮೊದಲು ತಾನೇ ಪ್ರಯತ್ನಿಸಿ ಬರೀ hint ಕೇಳ್ತಾನೆ. Exam ದಿನ chatbot ಇಲ್ಲ. ಯಾರು ಚೆನ್ನಾಗಿ ಮಾಡ್ತಾರೆ? ಇದರ ಬಗ್ಗೆ ನಿಜವಾದ study ಇದೆ. ಮುಂದಿನ exam ಗೆ ಮುಂಚೆ ಅದರ ಉತ್ತರ ತಿಳಿಯೋದು ಒಳ್ಳೇದು."
+  },
+  "learn": [
+    "\"Crutch\" effect ವಿವರಿಸೋದು",
+    "AI ಅನ್ನ answer machine ಅಲ್ಲ, tutor ತರಹ ಬಳಸೋದು",
+    "College ಕೆಲಸದಲ್ಲಿ ಪ್ರಾಮಾಣಿಕವಾಗಿರೋದು"
+  ],
+  "bites": [
+    {
+      "id": "b1",
+      "title": "Crutch effect",
+      "md": "2025 ರಲ್ಲಿ ಪ್ರಕಟವಾದ ಒಂದು field study ಯಲ್ಲಿ ಸುಮಾರು **1,000 high school students** maths practice ಮಾಡಿದ್ರು.\n\n| Group | Practice ನಲ್ಲಿ, AI ಜೊತೆ | ನಂತರದ test, AI ಇಲ್ಲದೆ |\n|---|---|---|\n| ಸಾದಾ chatbot | Grades **48%** ಮೇಲೆ | AI ಸಿಗದೇ ಇದ್ದವರಿಗಿಂತ **17% ಕಡಿಮೆ** |\n| Safeguards ಇರೋ tutor version | Grades **127%** ಮೇಲೆ | ಹಾನಿ ಬಹುತೇಕ ಹೋಯ್ತು |\n\nಯಾಕೆ? ಸಾದಾ chatbot ಅನ್ನ students **ಊರುಗೋಲು (crutch)** ತರಹ ಬಳಸಿದ್ರು: ಯೋಚನೆ ಮಾಡೋ ಕೆಲಸ ಅದೇ ಮಾಡ್ತಿತ್ತು.\n\nಅಂದ್ರೆ ಸಮಸ್ಯೆ AI ಅಲ್ಲ. ನೀವು ಅದನ್ನ **ಹೇಗೆ** ಬಳಸ್ತೀರಿ ಅನ್ನೋದು ಕಲಿಕೆಯನ್ನ ತೀರ್ಮಾನಿಸುತ್ತೆ. Practice marks ಮೋಸ ಮಾಡಬಹುದು, ಅವು chatbot ನ marks ಆಗಿರಬಹುದು.",
+      "listen": [
+        {
+          "say": "ಒಂದು study ಯಲ್ಲಿ ಸಾದಾ chatbot ಇದ್ದ students practice ನಲ್ಲಿ ಚೆನ್ನಾಗಿ ಮಾಡಿದ್ರು, ಆದ್ರೆ AI ತೆಗೆದಾಗ seventeen percent ಕಡಿಮೆ."
+        },
+        {
+          "say": "ಸಮಸ್ಯೆ AI ಅಲ್ಲ. ನೀವು ಹೇಗೆ ಬಳಸ್ತೀರಿ ಅನ್ನೋದು ಕಲಿಕೆಯನ್ನ ತೀರ್ಮಾನಿಸುತ್ತೆ."
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "AI ತೆಗೆದಾಗ ಸಾದಾ chatbot group ಗೆ ಏನಾಯ್ತು?",
+        "options": [
+          "48% ಹೆಚ್ಚು score ಮಾಡಿದ್ರು",
+          "ಏನೂ ಬದಲಾಗಲಿಲ್ಲ",
+          "Test ಬರೆಯಲ್ಲ ಅಂದ್ರು",
+          "AI ಸಿಗದೇ ಇದ್ದವರಿಗಿಂತ ಕಡಿಮೆ score ಮಾಡಿದ್ರು"
+        ],
+        "answer": 3,
+        "why": "ಅವರ grades 17% ಕಡಿಮೆ. ಯೋಚನೆ chatbot ಮಾಡ್ತಿತ್ತು."
+      }
+    },
+    {
+      "id": "b2",
+      "title": "ಮತ್ತೆ ಮತ್ತೆ ಓದಬೇಡಿ, ನಿಮ್ಮನ್ನ test ಮಾಡಿಕೊಳ್ಳಿ",
+      "md": "ಮತ್ತೆ ಮತ್ತೆ ಓದೋದು ಚೆನ್ನಾಗಿ ಅನ್ನಿಸುತ್ತೆ. ಆದ್ರೆ 2006 ರ ಪ್ರಸಿದ್ಧ study ಯಲ್ಲಿ, **ತಮ್ಮನ್ನ ತಾವೇ test ಮಾಡಿಕೊಂಡ** students ಗೆ ಎರಡು ದಿನ ಮತ್ತು ಒಂದು ವಾರ ಆದ್ಮೇಲೆ, ಬರೀ ಮತ್ತೆ ಓದಿದವರಿಗಿಂತ ತುಂಬಾ ಹೆಚ್ಚು ನೆನಪಿತ್ತು. ಮತ್ತೆ ಓದಿದವರಿಗೆ **ಹೆಚ್ಚು confidence** ಇತ್ತು, ಆದ್ರೆ ಅದು ತಪ್ಪು.\n\nಇದನ್ನ **retrieval practice** ಅಂತಾರೆ: ಉತ್ತರವನ್ನ ನಿಮ್ಮ ನೆನಪಿಂದ ತೆಗೆಯೋದು.\n\nನಿಮಗೆ test ಮಾಡಿಕೊಡೋದ್ರಲ್ಲಿ AI ಚೆನ್ನಾಗಿದೆ:\n\n```text\nMake 5 questions from the notes below. Ask me one at a time.\nWait for my answer. Then tell me if I am right, using only the notes.\n```\n\nನೋಡೋ **ಮುಂಚೆ** ಉತ್ತರಿಸಿ. ತಪ್ಪು guess ಆದ್ಮೇಲೆ ಸರಿ ಉತ್ತರ ನೋಡೋದು, ನೇರವಾಗಿ ಉತ್ತರ ಓದೋದಕ್ಕಿಂತ ಹೆಚ್ಚು ಕಲಿಸುತ್ತೆ.",
+      "listen": [
+        {
+          "say": "ತಮ್ಮನ್ನ test ಮಾಡಿಕೊಂಡ students ಗೆ ಒಂದು ವಾರ ಆದ್ಮೇಲೆ ಹೆಚ್ಚು ನೆನಪಿತ್ತು."
+        },
+        {
+          "say": "Notes ಇಂದ quiz ಮಾಡು ಅಂತ AI ಗೆ ಹೇಳಿ, ನೋಡೋ ಮುಂಚೆ ಉತ್ತರಿಸಿ."
+        }
+      ],
+      "check": {
+        "type": "fill",
+        "prompt": "ಈ bite ನ ಸರಿಯಾದ English ಪದ ಬರೆಯಿರಿ.",
+        "template": "ಉತ್ತರವನ್ನ ನಿಮ್ಮ ನೆನಪಿಂದ ತೆಗೆಯೋದನ್ನ ___ practice ಅಂತಾರೆ.",
+        "blanks": [
+          [
+            "retrieval"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b3",
+      "title": "ಮೊದಲು ಪ್ರಯತ್ನ, ಆಮೇಲೆ ಪ್ರಶ್ನೆ",
+      "md": "ಯಾವುದೇ ಕಷ್ಟದ topic ಅಥವಾ ಪ್ರಶ್ನೆಗೆ ಈ ಕ್ರಮ ಬಳಸಿ.\n\n1. ಹತ್ತು ನಿಮಿಷ ನೀವೇ **ಪ್ರಯತ್ನಿಸಿ**. ತಪ್ಪಾದ್ರೂ ಸರಿ, ಏನಾದ್ರೂ ಬರೆಯಿರಿ.\n2. ಉತ್ತರ ಅಲ್ಲ, **hint ಕೇಳಿ**: `Give me only a hint for the next step`.\n3. Hint ಜೊತೆ **ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ**.\n4. ನಿಮ್ಮದೇ ಪದಗಳಲ್ಲಿ **ವಿವರಿಸಿ**, ಏನು ಬಿಟ್ಟುಹೋಗಿದೆ ಅಂತ ಕೇಳಿ.\n5. **Chatbot ಮುಚ್ಚಿ**, ಅದೇ ತರಹದ ಒಂದು ಪ್ರಶ್ನೆ ಒಬ್ಬರೇ ಮಾಡಿ.\n\nStep 5 ನಿಜವಾದ test. ಒಬ್ಬರೇ ಮಾಡೋಕಾಗದಿದ್ರೆ ಇನ್ನೂ ಕಲಿತಿಲ್ಲ. ಪರವಾಗಿಲ್ಲ: ಇನ್ನೊಂದು round.\n\nಮುಖ್ಯ facts ಅನ್ನ **textbook** ನಲ್ಲಿ check ಮಾಡಿ. Tutor ಕೂಡ ತಪ್ಪಾಗಬಹುದು.",
+      "listen": [
+        {
+          "say": "ಮೊದಲು ಪ್ರಯತ್ನ, ಆಮೇಲೆ hint, ಮತ್ತೆ ಪ್ರಯತ್ನ, ನಿಮ್ಮ ಪದಗಳಲ್ಲಿ ವಿವರಣೆ, ಆಮೇಲೆ ಒಂದು ಪ್ರಶ್ನೆ ಒಬ್ಬರೇ."
+        },
+        {
+          "say": "ಒಬ್ಬರೇ ಮಾಡೋಕಾಗದಿದ್ರೆ ಇನ್ನೂ ಕಲಿತಿಲ್ಲ."
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "Study loop ಅನ್ನ ಸರಿಯಾದ ಕ್ರಮದಲ್ಲಿ ಇಡಿ. ಒಂದು line ಬೇಡದ್ದು.",
+        "lines": [
+          {
+            "text": "ಪ್ರಶ್ನೆಯನ್ನ ನೀವೇ ಪ್ರಯತ್ನಿಸಿ",
+            "indent": 0
+          },
+          {
+            "text": "AI ಇಂದ ಒಂದು hint ಕೇಳಿ",
+            "indent": 0
+          },
+          {
+            "text": "Hint ಜೊತೆ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+            "indent": 0
+          },
+          {
+            "text": "ನಿಮ್ಮ ಪರಿಹಾರವನ್ನ ನಿಮ್ಮ ಪದಗಳಲ್ಲಿ ವಿವರಿಸಿ",
+            "indent": 0
+          },
+          {
+            "text": "Chatbot ಮುಚ್ಚಿ ಅದೇ ತರಹದ ಪ್ರಶ್ನೆ ಮಾಡಿ",
+            "indent": 0
+          }
+        ],
+        "distractors": [
+          "ಪೂರ್ತಿ ಉತ್ತರವನ್ನ notes ಗೆ copy ಮಾಡಿ"
+        ]
+      }
+    },
+    {
+      "id": "b4",
+      "title": "ಪ್ರಾಮಾಣಿಕ ಕೆಲಸ",
+      "md": "AI ಬಗ್ಗೆ ಪ್ರತಿ college ನಿಯಮ ಬೇರೆ. ಹಾಗಾಗಿ ಮೊದಲ ಹೆಜ್ಜೆ ಯಾವಾಗಲೂ ಒಂದೇ: **ಏನು allowed ಅಂತ teacher ಅನ್ನ ಕೇಳಿ**.\n\n| ಸಾಮಾನ್ಯವಾಗಿ ಸರಿ | ಸಾಮಾನ್ಯವಾಗಿ ಸರಿಯಲ್ಲ |\n|---|---|\n| ವಿವರಣೆ ಕೇಳೋದು | AI text ಅನ್ನ ನಿಮ್ಮದು ಅಂತ ಕೊಡೋದು |\n| Practice questions ಮಾಡಿಸೋದು | Lab readings ಕಟ್ಟೋದು |\n| Allowed ಇದ್ರೆ grammar ಸರಿಮಾಡಿಸೋದು | ಕೇಳಿದಾಗ AI ಬಳಕೆ ಮುಚ್ಚಿಡೋದು |\n\nAI ಬಳಸಿದ್ರೆ ಒಂದು line ನಲ್ಲಿ ಹೇಳಿ: *\"I used a chatbot to make practice questions and to correct grammar.\"*\n\n**ಕಟ್ಟಿದ lab data ಎಂದೂ ಸರಿಯಲ್ಲ**, ಯಾರೇ ಕಟ್ಟಿದ್ರೂ. Pharmacy ಯಲ್ಲಿ ಮುಂದೊಂದು ದಿನ ಯಾರಾದ್ರೂ ಆ number ನಂಬಬಹುದು.",
+      "listen": [
+        {
+          "say": "ಏನು allowed ಅಂತ teacher ಅನ್ನ ಕೇಳಿ, AI ಬಳಸಿದ್ರೆ ಹೇಳಿ."
+        },
+        {
+          "say": "ಕಟ್ಟಿದ lab data ಎಂದೂ ಸರಿಯಲ್ಲ."
+        }
+      ],
+      "check": {
+        "type": "spot",
+        "prompt": "ವಿವರಣೆ ಮತ್ತು practice ಗೆ AI ಬಳಸಬಹುದು, ಆದ್ರೆ ಹೇಳಬೇಕು ಅಂತ college ನಿಯಮ. ಪ್ರಾಮಾಣಿಕವಲ್ಲದ ಎರಡು ಬಳಕೆ ಮೇಲೆ tap ಮಾಡಿ.",
+        "lines": [
+          "Beer's law ಅನ್ನ example ಜೊತೆ ವಿವರಿಸು ಅಂತ Meera AI ಅನ್ನ ಕೇಳ್ತಾಳೆ.",
+          "Raj practical ಗೆ ಹೋಗಿರಲಿಲ್ಲ, AI ಇಂದ ಐದು absorbance readings ಮಾಡಿಸ್ತಾನೆ.",
+          "Asha ತನ್ನ notes ಇಂದ ಹತ್ತು practice questions ಮಾಡಿಸಿ, ಅದನ್ನ ಹೇಳ್ತಾಳೆ.",
+          "Kiran AI ಬರೆದ assignment ಅನ್ನ ತನ್ನದು ಅಂತ ಕೊಡ್ತಾನೆ."
+        ],
+        "wrong": [
+          1,
+          3
+        ],
+        "why": "ಕಟ್ಟಿದ readings ಸುಳ್ಳು data, AI text ಅನ್ನ ನಿಮ್ಮದು ಅನ್ನೋದು ಅಪ್ರಾಮಾಣಿಕ. ಉಳಿದ ಎರಡು ಕಲಿಯೋಕೆ ಸಹಾಯ ಮಾಡ್ತವೆ."
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Crutch effect",
+      "meaning": "ಸಹಾಯ ಇರೋವರೆಗೆ ಮಾತ್ರ ಚೆನ್ನಾಗಿ ಮಾಡೋದು"
+    },
+    {
+      "term": "Retrieval practice",
+      "meaning": "ನೆನಪಿಂದ ಉತ್ತರ ತೆಗೆದು ಕಲಿಯೋದು"
+    },
+    {
+      "term": "Hint",
+      "meaning": "ಮುಂದಿನ step ಗೆ ಚಿಕ್ಕ ಸುಳಿವು, ಉತ್ತರ ಅಲ್ಲ"
+    },
+    {
+      "term": "Academic honesty",
+      "meaning": "ಯಾವ ಕೆಲಸ ನಿಮ್ಮದು ಅಂತ ಸ್ಪಷ್ಟವಾಗಿ ಹೇಳೋದು"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "ಮೊದಲೇ ಉತ್ತರ ಕೇಳೋದು",
+      "see": "ಅರ್ಥ ಆಯ್ತು ಅನ್ನಿಸುತ್ತೆ, ಆಮೇಲೆ ಮರೆತುಹೋಗುತ್ತೆ",
+      "fix": "ಮೊದಲು ಹತ್ತು ನಿಮಿಷ ನೀವೇ ಪ್ರಯತ್ನಿಸಿ"
+    },
+    {
+      "mistake": "AI notes ಅನ್ನ ಬರೀ ಮತ್ತೆ ಮತ್ತೆ ಓದೋದು",
+      "see": "Confidence ಹೆಚ್ಚು, marks ಕಡಿಮೆ",
+      "fix": "Notes ಅನ್ನ questions ಮಾಡಿ"
+    },
+    {
+      "mistake": "College ನಲ್ಲಿ ಏನು allowed ಅಂತ ಊಹಿಸೋದು",
+      "see": "ತಪ್ಪಿಸಬಹುದಾಗಿದ್ದ ತೊಂದರೆ",
+      "fix": "ಮೊದಲು teacher ಅನ್ನ ಕೇಳಿ"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "ಯಾವ prompt ಇಂದ ಹೆಚ್ಚು ಕಲೀತೀರಿ?",
+      "options": [
+        "Write my assignment",
+        "Solve all ten problems",
+        "Give me the final answers only",
+        "I tried this and got stuck at step 2. Give me one hint."
+      ],
+      "answer": 3,
+      "why": "ನೀವು ಮೊದಲು ಪ್ರಯತ್ನಿಸಿ hint ಕೇಳಿದ್ರಿ. ಯೋಚನೆ ನಿಮ್ಮದೇ ಆಯ್ತು."
+    },
+    {
+      "q": "ಒಂದು ವಾರ ಆದ್ಮೇಲೂ ನೆನಪಿರೋಕೆ ಯಾವುದು ಉತ್ತಮ?",
+      "options": [
+        "Notes ತುಂಬಾ ಸಲ ಓದೋದು",
+        "ನಿಮ್ಮನ್ನ test ಮಾಡಿಕೊಳ್ಳೋದು",
+        "ಪ್ರತಿ line highlight ಮಾಡೋದು",
+        "Chat save ಮಾಡೋದು"
+      ],
+      "answer": 1,
+      "why": "ಎರಡು ದಿನ ಮತ್ತು ಒಂದು ವಾರ ಆದ್ಮೇಲೆ self-testing ಮುಂದಿತ್ತು."
+    },
+    {
+      "q": "Grammar ಸರಿಮಾಡೋಕೆ AI ಬಳಸಿದ್ರಿ, ಅದು allowed. ಮುಂದೆ?",
+      "options": [
+        "ಒಂದು line ನಲ್ಲಿ ಹೇಳಿ",
+        "ಮುಚ್ಚಿಡಿ",
+        "Assignment delete ಮಾಡಿ",
+        "ಸ್ನೇಹಿತ ಮಾಡಿದ ಅನ್ನಿ"
+      ],
+      "answer": 0,
+      "why": "ಒಂದು ಪ್ರಾಮಾಣಿಕ line ನಿಮ್ಮನ್ನ ಕಾಪಾಡುತ್ತೆ."
+    }
+  ],
+  "mindmap": {
+    "label": "AI ಜೊತೆ ಓದು",
+    "children": [
+      {
+        "label": "ಅಪಾಯ",
+        "children": [
+          {
+            "label": "Crutch effect: 17% ಕಡಿಮೆ"
+          },
+          {
+            "label": "ಸುಳ್ಳು confidence"
+          }
+        ]
+      },
+      {
+        "label": "ಕ್ರಮ",
+        "children": [
+          {
+            "label": "ಪ್ರಯತ್ನ, hint, ಮತ್ತೆ ಪ್ರಯತ್ನ"
+          },
+          {
+            "label": "ವಿವರಿಸಿ, ಆಮೇಲೆ ಒಬ್ಬರೇ"
+          }
+        ]
+      },
+      {
+        "label": "ಪ್ರಾಮಾಣಿಕತೆ",
+        "children": [
+          {
+            "label": "ಏನು allowed ಅಂತ ಕೇಳಿ"
+          },
+          {
+            "label": "AI ಬಳಸಿದ್ದು ಹೇಳಿ"
+          },
+          {
+            "label": "Data ಎಂದೂ ಕಟ್ಟಬೇಡಿ"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "ಯೋಚನೆ chatbot ಮಾಡಿದ್ರೆ exam ನಲ್ಲಿ ನೀವು ದುರ್ಬಲ ಆಗಬಹುದು.",
+    "ಬರೀ ಮತ್ತೆ ಓದೋ ಬದಲು ನಿಮ್ಮನ್ನ test ಮಾಡಿಕೊಳ್ಳಿ.",
+    "ಪ್ರಯತ್ನ, hint, ಮತ್ತೆ ಪ್ರಯತ್ನ, ವಿವರಣೆ, ಆಮೇಲೆ ಒಬ್ಬರೇ.",
+    "College ನಿಯಮ ಪಾಲಿಸಿ, data ಎಂದೂ ಕಟ್ಟಬೇಡಿ."
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "translatedSections": [
+    "hook",
+    "learn",
+    "bites",
+    "glossary",
+    "mistakes",
+    "quiz",
+    "mindmap",
+    "summary"
+  ],
+  "hook": {
+    "title": "Practice में बढ़िया marks, exam में कम",
+    "md": "दो दोस्त एक ही chapter पढ़ते हैं। एक हर सवाल chatbot से हल करवाकर जल्दी निपटा देता है। दूसरा पहले खुद कोशिश करता है और सिर्फ hint माँगता है। Exam में chatbot नहीं है। कौन बेहतर करेगा? इस पर एक असली study है, और अगले exam से पहले उसका जवाब जानना अच्छा रहेगा।"
+  },
+  "learn": [
+    "\"Crutch\" effect समझाना",
+    "AI को answer machine नहीं, tutor बनाना",
+    "College के काम में ईमानदार रहना"
+  ],
+  "bites": [
+    {
+      "id": "b1",
+      "title": "Crutch effect",
+      "md": "2025 में छपी एक field study में लगभग **1,000 high school students** ने maths की practice की।\n\n| Group | Practice में, AI के साथ | बाद का test, AI हटाकर |\n|---|---|---|\n| सादा chatbot | Grades **48%** ऊपर | जिन्हें AI कभी नहीं मिला, उनसे **17% कम** |\n| Safeguards वाला tutor version | Grades **127%** ऊपर | नुकसान लगभग खत्म |\n\nक्यों? सादे chatbot को students ने **बैसाखी (crutch)** बना लिया: सोचने का काम वही कर रहा था।\n\nयानी problem AI नहीं है। आप उसे **कैसे** इस्तेमाल करते हैं, उससे तय होता है कि सीखेंगे या नहीं। Practice के marks धोखा दे सकते हैं, क्योंकि वे chatbot के marks हो सकते हैं।",
+      "listen": [
+        {
+          "say": "एक study में सादे chatbot वाले students ने practice में अच्छा किया, पर AI हटने पर seventeen percent कम।"
+        },
+        {
+          "say": "Problem AI नहीं है। आप कैसे इस्तेमाल करते हैं, उससे तय होता है कि सीखेंगे या नहीं।"
+        }
+      ],
+      "check": {
+        "type": "mcq",
+        "q": "AI हटने पर सादे chatbot वाले group का क्या हुआ?",
+        "options": [
+          "48% ज़्यादा score किया",
+          "कुछ नहीं बदला",
+          "Test देने से मना किया",
+          "जिन्हें AI कभी नहीं मिला, उनसे कम score किया"
+        ],
+        "answer": 3,
+        "why": "उनके grades 17% कम थे। सोचने का काम chatbot कर रहा था।"
+      }
+    },
+    {
+      "id": "b2",
+      "title": "बार-बार पढ़ें नहीं, खुद को test करें",
+      "md": "बार-बार पढ़ना अच्छा लगता है। पर 2006 की एक मशहूर study में, जिन students ने **खुद को test किया**, उन्हें दो दिन और एक हफ्ते बाद उन students से कहीं ज़्यादा याद रहा, जिन्होंने सिर्फ दोबारा पढ़ा। दोबारा पढ़ने वालों को **ज़्यादा confidence** था, पर वे गलत थे।\n\nइसे **retrieval practice** कहते हैं: जवाब अपनी याददाश्त से निकालना।\n\nAI आपके लिए test अच्छे बनाता है:\n\n```text\nMake 5 questions from the notes below. Ask me one at a time.\nWait for my answer. Then tell me if I am right, using only the notes.\n```\n\nदेखने से **पहले** जवाब दें। गलत guess के बाद सही जवाब मिलना, सीधे जवाब पढ़ने से ज़्यादा सिखाता है।",
+      "listen": [
+        {
+          "say": "खुद को test करने वाले students को एक हफ्ते बाद ज़्यादा याद रहा।"
+        },
+        {
+          "say": "AI से कहें कि notes से quiz ले, और देखने से पहले जवाब दें।"
+        }
+      ],
+      "check": {
+        "type": "fill",
+        "prompt": "इस bite का सही English शब्द लिखें।",
+        "template": "जवाब अपनी याददाश्त से निकालने को ___ practice कहते हैं।",
+        "blanks": [
+          [
+            "retrieval"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "b3",
+      "title": "पहले कोशिश, फिर सवाल",
+      "md": "किसी भी मुश्किल topic या सवाल के लिए यह तरीका अपनाएँ।\n\n1. दस मिनट खुद **कोशिश** करें। गलत ही सही, कुछ लिखें।\n2. जवाब नहीं, **hint माँगें**: `Give me only a hint for the next step`।\n3. Hint के साथ **फिर कोशिश** करें।\n4. अपने शब्दों में **समझाएँ**, और पूछें कि क्या छूटा।\n5. **Chatbot बंद करें** और वैसा ही एक सवाल अकेले हल करें।\n\nStep 5 असली test है। अकेले न हो पाए, तो अभी सीखा नहीं है। कोई बात नहीं: एक round और।\n\nज़रूरी facts **textbook** में check करें। Tutor भी गलत हो सकता है।",
+      "listen": [
+        {
+          "say": "पहले कोशिश, फिर hint, फिर कोशिश, अपने शब्दों में समझाना, फिर एक सवाल अकेले।"
+        },
+        {
+          "say": "अकेले न हो पाए, तो अभी सीखा नहीं है।"
+        }
+      ],
+      "check": {
+        "type": "parsons",
+        "mode": "steps",
+        "prompt": "Study loop को सही क्रम में रखिए। एक line फालतू है।",
+        "lines": [
+          {
+            "text": "सवाल खुद हल करने की कोशिश करें",
+            "indent": 0
+          },
+          {
+            "text": "AI से एक hint माँगें",
+            "indent": 0
+          },
+          {
+            "text": "Hint के साथ फिर कोशिश करें",
+            "indent": 0
+          },
+          {
+            "text": "अपना हल अपने शब्दों में समझाएँ",
+            "indent": 0
+          },
+          {
+            "text": "Chatbot बंद करके वैसा ही सवाल हल करें",
+            "indent": 0
+          }
+        ],
+        "distractors": [
+          "पूरा जवाब notes में copy करें"
+        ]
+      }
+    },
+    {
+      "id": "b4",
+      "title": "ईमानदार काम",
+      "md": "AI पर हर college के नियम अलग हैं। इसलिए पहला step हमेशा वही है: **teacher से पूछें कि क्या allowed है**।\n\n| आमतौर पर ठीक | आमतौर पर ठीक नहीं |\n|---|---|\n| समझाने के लिए कहना | AI का text अपना बताकर जमा करना |\n| Practice questions बनवाना | Lab readings बना लेना |\n| Allowed हो, तो grammar ठीक करवाना | पूछने पर AI का इस्तेमाल छिपाना |\n\nAI इस्तेमाल किया हो, तो एक line में बता दें: *\"I used a chatbot to make practice questions and to correct grammar.\"*\n\n**बनाया हुआ lab data कभी ठीक नहीं है**, चाहे कोई भी बनाए। Pharmacy में एक दिन कोई उस number पर भरोसा कर सकता है।",
+      "listen": [
+        {
+          "say": "Teacher से पूछें कि क्या allowed है, और AI इस्तेमाल किया हो तो बताएँ।"
+        },
+        {
+          "say": "बनाया हुआ lab data कभी ठीक नहीं है।"
+        }
+      ],
+      "check": {
+        "type": "spot",
+        "prompt": "College ने समझने और practice के लिए AI allow किया है, बस बताना ज़रूरी है। दो बेईमान इस्तेमाल पर tap करें।",
+        "lines": [
+          "Meera AI से Beer's law example के साथ समझाने को कहती है।",
+          "Raj practical में नहीं था और AI से पाँच absorbance readings बनवाता है।",
+          "Asha अपने notes से दस practice questions बनवाती है और बताती भी है।",
+          "Kiran AI का लिखा assignment अपना बताकर जमा करता है।"
+        ],
+        "wrong": [
+          1,
+          3
+        ],
+        "why": "बनाई हुई readings झूठा data हैं, और AI के text को अपना बताना बेईमानी है। बाकी दो सीखने में मदद करते हैं।"
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Crutch effect",
+      "meaning": "मदद रहने तक ही अच्छा करना"
+    },
+    {
+      "term": "Retrieval practice",
+      "meaning": "याददाश्त से जवाब निकालकर सीखना"
+    },
+    {
+      "term": "Hint",
+      "meaning": "अगले step की ओर छोटा इशारा, जवाब नहीं"
+    },
+    {
+      "term": "Academic honesty",
+      "meaning": "साफ बताना कि कौन सा काम आपका है"
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "सबसे पहले जवाब माँगना",
+      "see": "समझ आ गया लगता है, फिर भूल जाते हैं",
+      "fix": "पहले दस मिनट खुद कोशिश करें"
+    },
+    {
+      "mistake": "AI के notes बस बार-बार पढ़ना",
+      "see": "Confidence ज़्यादा, marks कम",
+      "fix": "Notes को questions में बदलें"
+    },
+    {
+      "mistake": "College में क्या allowed है, इसका अंदाज़ा लगाना",
+      "see": "ऐसी परेशानी, जिससे बच सकते थे",
+      "fix": "पहले teacher से पूछें"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "किस prompt से सबसे ज़्यादा सीखेंगे?",
+      "options": [
+        "Write my assignment",
+        "Solve all ten problems",
+        "Give me the final answers only",
+        "I tried this and got stuck at step 2. Give me one hint."
+      ],
+      "answer": 3,
+      "why": "आपने पहले कोशिश की और hint माँगा। सोचने का काम आपका रहा।"
+    },
+    {
+      "q": "एक हफ्ते बाद याद रखने के लिए क्या बेहतर है?",
+      "options": [
+        "Notes कई बार पढ़ना",
+        "खुद को test करना",
+        "हर line highlight करना",
+        "Chat save करना"
+      ],
+      "answer": 1,
+      "why": "दो दिन और एक हफ्ते बाद self-testing आगे रही।"
+    },
+    {
+      "q": "Grammar ठीक करने के लिए AI इस्तेमाल किया, और यह allowed है। अब?",
+      "options": [
+        "एक line में बता दें",
+        "छिपा लें",
+        "Assignment delete करें",
+        "कहें कि दोस्त ने किया"
+      ],
+      "answer": 0,
+      "why": "एक ईमानदार line आपको बचाती है।"
+    }
+  ],
+  "mindmap": {
+    "label": "AI के साथ पढ़ाई",
+    "children": [
+      {
+        "label": "खतरा",
+        "children": [
+          {
+            "label": "Crutch effect: 17% कम"
+          },
+          {
+            "label": "झूठा confidence"
+          }
+        ]
+      },
+      {
+        "label": "तरीका",
+        "children": [
+          {
+            "label": "कोशिश, hint, फिर कोशिश"
+          },
+          {
+            "label": "समझाएँ, फिर अकेले"
+          }
+        ]
+      },
+      {
+        "label": "ईमानदारी",
+        "children": [
+          {
+            "label": "पूछें कि क्या allowed है"
+          },
+          {
+            "label": "बताएँ कि AI इस्तेमाल किया"
+          },
+          {
+            "label": "Data कभी न बनाएँ"
+          }
+        ]
+      }
+    ]
+  },
+  "summary": [
+    "सोचने का काम chatbot करे, तो exam में आप कमज़ोर पड़ सकते हैं।",
+    "सिर्फ दोबारा पढ़ने की जगह खुद को test करें।",
+    "कोशिश, hint, फिर कोशिश, समझाना, फिर अकेले।",
+    "College के नियम मानें और data कभी न बनाएँ।"
+  ]
+}
