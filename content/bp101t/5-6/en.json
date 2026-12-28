@@ -850,6 +850,13 @@
       "id": "c3",
       "title": "Does the batch pass? Q and stage S1",
       "md": "A specification such as **Q = 80% at 30 minutes** means 80% of the labelled dose should be dissolved by then. The test runs in stages. At **stage S1**, six tablets are tested and **each one** must release at least **Q + 5%**, here 85%.\n\n```python\nimport matplotlib.pyplot as plt\n\n# Batch R-22: % released at 30 min from each of 6 tablets (illustrative data)\nvessels = [\"V1\", \"V2\", \"V3\", \"V4\", \"V5\", \"V6\"]\nat_30 = [92, 95, 88, 83, 94, 90]\nQ = 80                       # the specification: Q = 80% at 30 min\n\nplt.bar(vessels, at_30)\nplt.axhline(Q + 5, color=\"orange\", linestyle=\"--\", label=\"S1 limit: Q + 5 = 85 %\")\nplt.axhline(Q, color=\"red\", label=\"Q = 80 %\")\nplt.title(\"Batch R-22, 30 min\")\nplt.ylabel(\"Drug released (%)\")\nplt.ylim(0, 115)                         # room above the bars for the legend\nplt.legend(loc=\"upper center\", ncol=2)   # ncol=2: the two entries side by side\nplt.show()\n\nbelow = 0\nfor v in at_30:\n    if v < Q + 5:\n        below = below + 1\nprint(\"Below 85 %:\", below)\nif below == 0:\n    print(\"Stage S1: pass\")\nelse:\n    print(\"Stage S1: fail, test 6 more tablets (S2)\")\n```\n```\nBelow 85 %: 1\nStage S1: fail, test 6 more tablets (S2)\n```\n![Six bars for six tablets at 30 minutes, with a dashed line at 85 and a red line at 80; V4, at 83, is below the dashed line](media/bp101t/5-6/charts/s3.png)\n\nTablet V4 released 83%: above Q, but below Q + 5. The batch has not failed; it goes to **stage S2**, where six more tablets are tested and the average of all twelve must be at least Q, with no tablet below Q − 15%. A bar chart (5.5) with the two limits drawn makes the decision visible at a glance.\n\n> **Report every tablet.** It can be tempting to call V4 \"a bad vessel\", drop it, or re-test until a run passes. That is **testing into compliance**, and regulators treat it as falsifying data. A low result is reported, then investigated under the lab's written procedure; the stages exist precisely to handle it. A tablet that releases too little may not work for the patient who takes it.",
+      "film": {
+        "mp4": "media/bp101t/5-6/en/series-c3.mp4",
+        "poster": "media/bp101t/5-6/en/series-c3.jpg",
+        "captions": "media/bp101t/5-6/en/series-c3.vtt",
+        "seconds": 194,
+        "lang": "en"
+      },
       "check": {
         "type": "mcq",
         "q": "Q = 80% at 30 min. What happens to this batch at stage S1?",

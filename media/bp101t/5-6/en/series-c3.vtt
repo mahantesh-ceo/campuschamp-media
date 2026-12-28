@@ -1,0 +1,259 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:03.971
+<v Narrator>A tablet helps only when it dissolves.
+
+2
+00:00:04.021 --> 00:00:08.463
+<v Narrator>If it stays hard like a stone, the
+medicine never gets into the blood.
+
+3
+00:00:08.513 --> 00:00:12.631
+<v Narrator>So the factory tests every batch,
+before it goes to the shops.
+
+4
+00:00:14.181 --> 00:00:16.919
+<v Narrator>From the batch, we take six tablets.
+
+5
+00:00:16.970 --> 00:00:20.375
+<v Narrator>Each of them goes into its
+own glass of warm water.
+
+6
+00:00:20.425 --> 00:00:23.528
+<v Narrator>A little paddle stirs, slowly and evenly.
+
+7
+00:00:25.178 --> 00:00:28.040
+<v Narrator>After forty-five minutes,
+we take a sample.
+
+8
+00:00:28.090 --> 00:00:32.319
+<v Narrator>How much of the medicine is out
+of the tablet, and in the water?
+
+9
+00:00:32.369 --> 00:00:35.593
+<v Narrator>The first tablet gives eighty-six percent.
+
+10
+00:00:37.244 --> 00:00:38.484
+<v Narrator>Is that enough?
+
+11
+00:00:38.534 --> 00:00:41.970
+<v Narrator>The rule book has a
+number for every tablet.
+
+12
+00:00:42.020 --> 00:00:43.497
+<v Narrator>It is called Q.
+
+13
+00:00:43.547 --> 00:00:46.850
+<v Narrator>Q is the share that should
+be dissolved by then.
+
+14
+00:00:46.900 --> 00:00:50.319
+<v Narrator>For our tablet, Q is seventy-five percent.
+
+15
+00:00:52.070 --> 00:00:54.231
+<v Narrator>Here are all six results.
+
+16
+00:00:54.281 --> 00:00:56.776
+<v Narrator>The mean is about eighty-six.
+
+17
+00:00:56.827 --> 00:00:58.690
+<v Narrator>That is far above Q.
+
+18
+00:00:58.740 --> 00:01:00.999
+<v Narrator>So, does the batch pass?
+
+19
+00:01:01.049 --> 00:01:02.254
+<v Narrator>Make a guess.
+
+20
+00:01:04.604 --> 00:01:05.667
+<v Narrator>Not yet.
+
+21
+00:01:05.717 --> 00:01:07.896
+<v Narrator>The first stage is strict.
+
+22
+00:01:07.946 --> 00:01:11.178
+<v Narrator>Every single tablet
+must reach Q plus five.
+
+23
+00:01:11.228 --> 00:01:12.935
+<v Narrator>For us, that is eighty.
+
+24
+00:01:14.685 --> 00:01:16.624
+<v Narrator>Now look at glass number four.
+
+25
+00:01:16.674 --> 00:01:18.586
+<v Narrator>It has only seventy-eight.
+
+26
+00:01:18.636 --> 00:01:21.750
+<v Narrator>That is above Q, but below eighty.
+
+27
+00:01:21.800 --> 00:01:24.589
+<v Narrator>And the good mean does not help it.
+
+28
+00:01:26.239 --> 00:01:27.570
+<v Narrator>Why so strict?
+
+29
+00:01:27.621 --> 00:01:30.596
+<v Narrator>Because a patient never swallows the mean.
+
+30
+00:01:30.646 --> 00:01:33.391
+<v Narrator>A patient swallows a single tablet.
+
+31
+00:01:33.441 --> 00:01:35.709
+<v Narrator>And that may be the slow tablet.
+
+32
+00:01:37.359 --> 00:01:42.366
+<v Narrator>In Python, we put the results
+into a list, and we set Q.
+
+33
+00:01:42.416 --> 00:01:45.707
+<v Narrator>The loop takes every tablet, and asks.
+
+34
+00:01:45.757 --> 00:01:47.789
+<v Narrator>Is it less than Q plus five?
+
+35
+00:01:47.839 --> 00:01:49.994
+<v Narrator>If so, we count it.
+
+36
+00:01:51.644 --> 00:01:54.252
+<v Narrator>Below is the number of slow tablets.
+
+37
+00:01:54.302 --> 00:01:56.981
+<v Narrator>If it is zero, the stage is passed.
+
+38
+00:01:57.031 --> 00:01:59.225
+<v Narrator>If not, we must test more.
+
+39
+00:01:59.275 --> 00:02:02.773
+<v Narrator>Here, the screen shows
+a single slow tablet.
+
+40
+00:02:04.424 --> 00:02:06.730
+<v Narrator>A chart shows it even faster.
+
+41
+00:02:06.780 --> 00:02:09.022
+<v Narrator>Bar draws the six results.
+
+42
+00:02:09.073 --> 00:02:13.208
+<v Narrator>And the command axhline draws a
+line across the whole picture.
+
+43
+00:02:13.258 --> 00:02:15.213
+<v Narrator>At the height you want.
+
+44
+00:02:16.963 --> 00:02:19.358
+<v Narrator>Does the factory throw the batch away now?
+
+45
+00:02:19.408 --> 00:02:20.012
+<v Narrator>No.
+
+46
+00:02:20.062 --> 00:02:22.150
+<v Narrator>It goes on to the second stage.
+
+47
+00:02:22.200 --> 00:02:24.699
+<v Narrator>We test six more tablets.
+
+48
+00:02:26.349 --> 00:02:29.289
+<v Narrator>Now the mean of all twelve must reach Q.
+
+49
+00:02:29.339 --> 00:02:32.297
+<v Narrator>And no tablet may be far too low.
+
+50
+00:02:32.347 --> 00:02:33.503
+<v Narrator>That is fair.
+
+51
+00:02:33.553 --> 00:02:38.949
+<v Narrator>A bit of difference is normal, but a
+really bad tablet still stops the batch.
+
+52
+00:02:40.599 --> 00:02:42.867
+<v Narrator>For the exam, remember this.
+
+53
+00:02:42.917 --> 00:02:46.420
+<v Narrator>Q is the share that should
+be dissolved at the set time.
+
+54
+00:02:46.470 --> 00:02:51.922
+<v Narrator>In stage S one, each of the six
+tablets must reach Q plus five.
+
+55
+00:02:51.972 --> 00:02:57.043
+<v Narrator>In stage S two, there are twelve
+tablets, and the mean must reach Q.
+
+56
+00:02:58.793 --> 00:02:59.835
+<v Narrator>Your turn.
+
+57
+00:02:59.886 --> 00:03:02.932
+<v Narrator>You will see six results,
+and a different Q.
+
+58
+00:03:02.982 --> 00:03:05.623
+<v Narrator>First work out the limit
+for the first stage.
+
+59
+00:03:05.673 --> 00:03:08.372
+<v Narrator>Then look at every single tablet.
+
+60
+00:03:08.422 --> 00:03:11.263
+<v Narrator>What happens to this batch at stage S one?
+
