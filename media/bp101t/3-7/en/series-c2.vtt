@@ -1,0 +1,244 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:04.166
+<v Narrator>A small plant fills hand gel into bottles.
+
+2
+00:00:04.216 --> 00:00:08.599
+<v Narrator>From every batch, the lab
+measures the volume, and the pH.
+
+3
+00:00:08.650 --> 00:00:11.010
+<v Narrator>Which batches can go out to the shops?
+
+4
+00:00:12.360 --> 00:00:14.896
+<v Narrator>A job like this has four steps.
+
+5
+00:00:14.946 --> 00:00:16.172
+<v Narrator>Load the file.
+
+6
+00:00:16.222 --> 00:00:17.873
+<v Narrator>Check every batch.
+
+7
+00:00:17.923 --> 00:00:19.263
+<v Narrator>Count the results.
+
+8
+00:00:19.313 --> 00:00:20.702
+<v Narrator>And write a report.
+
+9
+00:00:20.753 --> 00:00:23.421
+<v Narrator>You know every piece of it already.
+
+10
+00:00:23.471 --> 00:00:25.125
+<v Narrator>Now we put them together.
+
+11
+00:00:26.576 --> 00:00:28.511
+<v Narrator>The heart of it is the check.
+
+12
+00:00:28.561 --> 00:00:30.189
+<v Narrator>The lab has a rule.
+
+13
+00:00:30.239 --> 00:00:33.755
+<v Narrator>A bottle needs at least
+ninety seven millilitres.
+
+14
+00:00:33.805 --> 00:00:36.227
+<v Narrator>And the pH must not be above seven.
+
+15
+00:00:37.677 --> 00:00:41.575
+<v Narrator>We put this rule into a
+function, and call it check.
+
+16
+00:00:41.625 --> 00:00:44.737
+<v Narrator>It gets a single batch, and calls it b.
+
+17
+00:00:44.787 --> 00:00:48.043
+<v Narrator>It starts with an empty
+list, for the problems.
+
+18
+00:00:49.393 --> 00:00:50.691
+<v Narrator>The first test.
+
+19
+00:00:50.741 --> 00:00:55.910
+<v Narrator>If there is not enough gel in the
+bottle, we put the word ml into the list.
+
+20
+00:00:57.260 --> 00:00:59.795
+<v Narrator>The second test is for the pH.
+
+21
+00:00:59.845 --> 00:01:03.880
+<v Narrator>Look, we write if again, and not elif.
+
+22
+00:01:03.930 --> 00:01:08.162
+<v Narrator>A batch can fail both tests,
+and we want to know about both.
+
+23
+00:01:09.612 --> 00:01:12.724
+<v Narrator>At the end, the function returns the list.
+
+24
+00:01:12.774 --> 00:01:15.697
+<v Narrator>An empty list means, no problems.
+
+25
+00:01:15.747 --> 00:01:17.127
+<v Narrator>This batch is fine.
+
+26
+00:01:18.477 --> 00:01:22.652
+<v Narrator>Now a loop takes every batch,
+and calls the function.
+
+27
+00:01:22.702 --> 00:01:24.970
+<v Narrator>All the thinking is inside check.
+
+28
+00:01:25.020 --> 00:01:27.016
+<v Narrator>So the loop stays short.
+
+29
+00:01:28.265 --> 00:01:31.831
+<v Narrator>Here is a short way to
+ask if there are problems.
+
+30
+00:01:31.881 --> 00:01:34.029
+<v Narrator>We write, if bad.
+
+31
+00:01:34.079 --> 00:01:37.557
+<v Narrator>For Python, an empty list is like False.
+
+32
+00:01:37.608 --> 00:01:40.627
+<v Narrator>A list with something in it is like True.
+
+33
+00:01:42.077 --> 00:01:43.301
+<v Narrator>Let us run it.
+
+34
+00:01:43.351 --> 00:01:47.423
+<v Narrator>Batch G1 has enough gel, and a good pH.
+
+35
+00:01:47.473 --> 00:01:49.218
+<v Narrator>The list stays empty.
+
+36
+00:01:49.269 --> 00:01:51.313
+<v Narrator>So it can go out.
+
+37
+00:01:52.662 --> 00:01:55.891
+<v Narrator>In batch G2, there is not enough gel.
+
+38
+00:01:55.941 --> 00:01:59.511
+<v Narrator>So the list has a word in
+it, and we see the problem.
+
+39
+00:02:00.861 --> 00:02:03.073
+<v Narrator>And here is batch G3.
+
+40
+00:02:03.123 --> 00:02:06.438
+<v Narrator>Look at its two values, and make a guess.
+
+41
+00:02:06.488 --> 00:02:08.214
+<v Narrator>What will be in the list?
+
+42
+00:02:10.564 --> 00:02:11.746
+<v Narrator>Both words.
+
+43
+00:02:11.796 --> 00:02:14.415
+<v Narrator>This batch fails both tests.
+
+44
+00:02:14.465 --> 00:02:17.837
+<v Narrator>With elif, we would never
+see the second problem.
+
+45
+00:02:19.387 --> 00:02:21.878
+<v Narrator>Next year, the rule changes.
+
+46
+00:02:21.928 --> 00:02:25.192
+<v Narrator>A bottle now needs
+ninety eight millilitres.
+
+47
+00:02:25.242 --> 00:02:27.785
+<v Narrator>We do not search through
+the whole project.
+
+48
+00:02:27.836 --> 00:02:30.932
+<v Narrator>We change a single number, inside check.
+
+49
+00:02:30.982 --> 00:02:33.202
+<v Narrator>And everything else stays the same.
+
+50
+00:02:34.752 --> 00:02:37.008
+<v Narrator>For the exam, remember this.
+
+51
+00:02:37.058 --> 00:02:38.803
+<v Narrator>Put the rule in a function.
+
+52
+00:02:38.853 --> 00:02:41.247
+<v Narrator>Let it return a list of problems.
+
+53
+00:02:41.297 --> 00:02:44.358
+<v Narrator>And an empty list means, the batch passed.
+
+54
+00:02:46.108 --> 00:02:47.076
+<v Narrator>Your turn.
+
+55
+00:02:47.126 --> 00:02:50.118
+<v Narrator>You will see a function
+like this, and a batch.
+
+56
+00:02:50.168 --> 00:02:54.324
+<v Narrator>Do every test on paper,
+and write down the words.
+
+57
+00:02:54.374 --> 00:02:56.219
+<v Narrator>What does the function return?
+

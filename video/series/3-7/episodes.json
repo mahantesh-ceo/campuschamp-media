@@ -1,0 +1,182 @@
+[
+ {
+  "bite": "c2",
+  "episode": 1,
+  "title": "The checker: put the rule in a function",
+  "idea": "In a data project, the rule that decides goes into a single function. It returns a list of problems; an empty list means the batch passed. When the rule changes, you change it in a single place.",
+  "check": "MCQ: \"What does this print?\"",
+  "covers": "explanation: the steps of the project (whole lesson), a check function that returns a list of problems, if bad (c2); uses 2.5, 3.1 and 3.6; exam note.",
+  "setting": "A small plant fills hand gel into bottles. The lab measures the volume and the pH of every batch. Narrator only.",
+  "words": 400,
+  "seconds": 217,
+  "beats": [
+   {
+    "id": "c2-01",
+    "speaker": "host",
+    "say": "A small plant fills hand gel into bottles. From every batch, the lab measures the volume, and the pH. Which batches can go out to the shops?",
+    "screen": "Indigo sky, small planet. Three gel bottles G1, G2, G3 with ml and pH.",
+    "part": "The job",
+    "start": 0.0,
+    "seconds": 14.5
+   },
+   {
+    "id": "c2-02",
+    "speaker": "host",
+    "say": "A job like this has four steps. Load the file. Check every batch. Count the results. And write a report. You know every piece of it already. Now we put them together.",
+    "screen": "A line with four stations: load, check, count, report.",
+    "part": "The job",
+    "start": 14.5,
+    "seconds": 17.0
+   },
+   {
+    "id": "c2-03",
+    "speaker": "host",
+    "say": "The heart of it is the check. The lab has a rule. A bottle needs at least ninety seven millilitres. And the pH must not be above seven.",
+    "screen": "The station check grows; two rule cards: at least 97 ml, pH not above 7.",
+    "part": "The rule",
+    "start": 31.5,
+    "seconds": 15.0
+   },
+   {
+    "id": "c2-04",
+    "speaker": "host",
+    "say": "We put this rule into a function, and call it check. It gets a single batch, and calls it b. It starts with an empty list, for the problems.",
+    "screen": "def check(b): and bad = [] type in; an empty box bad.",
+    "code": "def check(b):\n    bad = []",
+    "highlight": 2,
+    "part": "The function",
+    "start": 46.5,
+    "seconds": 15.5
+   },
+   {
+    "id": "c2-05",
+    "speaker": "host",
+    "say": "The first test. If there is not enough gel in the bottle, we put the word ml into the list.",
+    "screen": "if b[\"ml\"] < 97: types in; G2 has 94, the lamp turns red, 'ml' drops into the box.",
+    "code": "def check(b):\n    bad = []\n    if b[\"ml\"] < 97:\n        bad.append(\"ml\")",
+    "highlight": 3,
+    "part": "The function",
+    "start": 62.0,
+    "seconds": 11.0
+   },
+   {
+    "id": "c2-06",
+    "speaker": "host",
+    "say": "The second test is for the pH. Look, we write if again, and not elif. A batch can fail both tests, and we want to know about both.",
+    "screen": "if b[\"ph\"] > 7: types in; both lamps light up.",
+    "code": "def check(b):\n    bad = []\n    if b[\"ml\"] < 97:\n        bad.append(\"ml\")\n    if b[\"ph\"] > 7:\n        bad.append(\"ph\")",
+    "highlight": 5,
+    "part": "The function",
+    "start": 73.0,
+    "seconds": 15.0
+   },
+   {
+    "id": "c2-07",
+    "speaker": "host",
+    "say": "At the end, the function returns the list. An empty list means, no problems. This batch is fine.",
+    "screen": "return bad types in; an empty list = fine.",
+    "code": "def check(b):\n    bad = []\n    if b[\"ml\"] < 97:\n        bad.append(\"ml\")\n    if b[\"ph\"] > 7:\n        bad.append(\"ph\")\n    return bad",
+    "highlight": 7,
+    "part": "The function",
+    "start": 88.0,
+    "seconds": 10.0
+   },
+   {
+    "id": "c2-08",
+    "speaker": "host",
+    "say": "Now a loop takes every batch, and calls the function. All the thinking is inside check. So the loop stays short.",
+    "screen": "for b in batches: bad = check(b); the three bottles wait.",
+    "code": "def check(b):\n    bad = []\n    if b[\"ml\"] < 97:\n        bad.append(\"ml\")\n    if b[\"ph\"] > 7:\n        bad.append(\"ph\")\n    return bad\n\nbatches = [\n    {\"id\": \"G1\", \"ml\": 100, \"ph\": 6},\n    {\"id\": \"G2\", \"ml\": 94, \"ph\": 6},\n    {\"id\": \"G3\", \"ml\": 92, \"ph\": 9},\n]\n\nfor b in batches:\n    bad = check(b)",
+    "highlight": 16,
+    "part": "The loop",
+    "start": 98.0,
+    "seconds": 11.5
+   },
+   {
+    "id": "c2-09",
+    "speaker": "host",
+    "say": "Here is a short way to ask if there are problems. We write, if bad. For Python, an empty list is like False. A list with something in it is like True.",
+    "screen": "if bad: types in; [ ] = False, ['ml'] = True.",
+    "code": "def check(b):\n    bad = []\n    if b[\"ml\"] < 97:\n        bad.append(\"ml\")\n    if b[\"ph\"] > 7:\n        bad.append(\"ph\")\n    return bad\n\nbatches = [\n    {\"id\": \"G1\", \"ml\": 100, \"ph\": 6},\n    {\"id\": \"G2\", \"ml\": 94, \"ph\": 6},\n    {\"id\": \"G3\", \"ml\": 92, \"ph\": 9},\n]\n\nfor b in batches:\n    bad = check(b)\n    if bad:\n        print(b[\"id\"], bad)\n    else:\n        print(b[\"id\"], \"PASS\")",
+    "highlight": 17,
+    "part": "The loop",
+    "start": 109.5,
+    "seconds": 17.0
+   },
+   {
+    "id": "c2-10",
+    "speaker": "host",
+    "say": "Let us run it. Batch G1 has enough gel, and a good pH. The list stays empty. So it can go out.",
+    "screen": "G1: two green lamps, empty box, PASS.",
+    "code": "def check(b):\n    bad = []\n    if b[\"ml\"] < 97:\n        bad.append(\"ml\")\n    if b[\"ph\"] > 7:\n        bad.append(\"ph\")\n    return bad\n\nbatches = [\n    {\"id\": \"G1\", \"ml\": 100, \"ph\": 6},\n    {\"id\": \"G2\", \"ml\": 94, \"ph\": 6},\n    {\"id\": \"G3\", \"ml\": 92, \"ph\": 9},\n]\n\nfor b in batches:\n    bad = check(b)\n    if bad:\n        print(b[\"id\"], bad)\n    else:\n        print(b[\"id\"], \"PASS\")",
+    "highlight": 20,
+    "output": "G1 PASS",
+    "part": "Run it",
+    "start": 126.5,
+    "seconds": 12.0
+   },
+   {
+    "id": "c2-11",
+    "speaker": "host",
+    "say": "In batch G2, there is not enough gel. So the list has a word in it, and we see the problem.",
+    "screen": "G2: ml is red; the box has 'ml'.",
+    "code": "def check(b):\n    bad = []\n    if b[\"ml\"] < 97:\n        bad.append(\"ml\")\n    if b[\"ph\"] > 7:\n        bad.append(\"ph\")\n    return bad\n\nbatches = [\n    {\"id\": \"G1\", \"ml\": 100, \"ph\": 6},\n    {\"id\": \"G2\", \"ml\": 94, \"ph\": 6},\n    {\"id\": \"G3\", \"ml\": 92, \"ph\": 9},\n]\n\nfor b in batches:\n    bad = check(b)\n    if bad:\n        print(b[\"id\"], bad)\n    else:\n        print(b[\"id\"], \"PASS\")",
+    "highlight": 18,
+    "output": "G2 ['ml']",
+    "part": "Run it",
+    "start": 138.5,
+    "seconds": 11.5
+   },
+   {
+    "id": "c2-12",
+    "speaker": "host",
+    "say": "And here is batch G3. Look at its two values, and make a guess. What will be in the list?",
+    "screen": "G3: 92 ml, pH 9; question mark over the box. A held pause.",
+    "code": "def check(b):\n    bad = []\n    if b[\"ml\"] < 97:\n        bad.append(\"ml\")\n    if b[\"ph\"] > 7:\n        bad.append(\"ph\")\n    return bad\n\nbatches = [\n    {\"id\": \"G1\", \"ml\": 100, \"ph\": 6},\n    {\"id\": \"G2\", \"ml\": 94, \"ph\": 6},\n    {\"id\": \"G3\", \"ml\": 92, \"ph\": 9},\n]\n\nfor b in batches:\n    bad = check(b)\n    if bad:\n        print(b[\"id\"], bad)\n    else:\n        print(b[\"id\"], \"PASS\")",
+    "highlight": 16,
+    "part": "Run it",
+    "start": 150.0,
+    "seconds": 11.0
+   },
+   {
+    "id": "c2-13",
+    "speaker": "host",
+    "say": "Both words. This batch fails both tests. With elif, we would never see the second problem.",
+    "screen": "Both lamps red; the box has 'ml' and 'ph'.",
+    "code": "def check(b):\n    bad = []\n    if b[\"ml\"] < 97:\n        bad.append(\"ml\")\n    if b[\"ph\"] > 7:\n        bad.append(\"ph\")\n    return bad\n\nbatches = [\n    {\"id\": \"G1\", \"ml\": 100, \"ph\": 6},\n    {\"id\": \"G2\", \"ml\": 94, \"ph\": 6},\n    {\"id\": \"G3\", \"ml\": 92, \"ph\": 9},\n]\n\nfor b in batches:\n    bad = check(b)\n    if bad:\n        print(b[\"id\"], bad)\n    else:\n        print(b[\"id\"], \"PASS\")",
+    "highlight": 18,
+    "output": "G3 ['ml', 'ph']",
+    "part": "Run it",
+    "start": 161.0,
+    "seconds": 9.0
+   },
+   {
+    "id": "c2-14",
+    "speaker": "host",
+    "say": "Next year, the rule changes. A bottle now needs ninety eight millilitres. We do not search through the whole project. We change a single number, inside check. And everything else stays the same.",
+    "screen": "Four stations again; only the card 97 in check turns to 98.",
+    "part": "A new rule",
+    "start": 170.0,
+    "seconds": 17.5
+   },
+   {
+    "id": "c2-15",
+    "speaker": "host",
+    "say": "For the exam, remember this. Put the rule in a function. Let it return a list of problems. And an empty list means, the batch passed.",
+    "screen": "EXAM NOTE sticky: a function, a list of problems, empty = passed.",
+    "part": "Exam note",
+    "start": 187.5,
+    "seconds": 14.0
+   },
+   {
+    "id": "c2-16",
+    "speaker": "host",
+    "say": "Your turn. You will see a function like this, and a batch. Do every test on paper, and write down the words. What does the function return?",
+    "screen": "A batch with question marks, two lamps, an empty box. No answer shown. Fade out.",
+    "part": "Your turn",
+    "start": 201.5,
+    "seconds": 15.9
+   }
+  ]
+ }
+]
