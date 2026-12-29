@@ -38,7 +38,11 @@ STUDENTS = {1: 240, 2: 320, 3: 320}
 STU_CLASSES = {1: "Classes 3–8", 2: "Classes 3–10", 3: "Classes 3–10"}
 # One flat price per student per year, the same every year, on a 3-year plan.
 TERM = 3
-FLAT = {1: 750, 2: 1050, 3: 1900}
+FLAT = {1: 650, 2: 950, 3: 1800}                 # lab fee, paid by the school
+# Textbooks billed separately (collected with the school's book list), incl. GST.
+BOOK_JR, BOOK_SR = 299, 349                       # Classes 3–8, Classes 9–10
+BOOK_STU = {1: (240, 0), 2: (240, 80), 3: (240, 80)}   # internal only: (Classes 3–8, Classes 9–10)
+BOOK_REV = {t: BOOK_JR * BOOK_STU[t][0] + BOOK_SR * BOOK_STU[t][1] for t in (1, 2, 3)}
 PS_Y1 = FLAT                                      # per student, Year 1
 PS_YR = FLAT                                      # per student, every year after (unchanged)
 PRICE = {t: PS_Y1[t] * STUDENTS[t] for t in (1, 2, 3)}
@@ -278,7 +282,7 @@ doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Robo
       <li>Step-by-step activities and projects with photos and safety notes</li>
       <li>Portfolio pages for project-based assessment</li>
       <li>Teacher's editions with answers, rubrics and lesson plans</li>
-      <li>A copy for every student, with new copies every year</li></ul></div>
+      <li>A copy for every student, with new copies every year (billed separately)</li></ul></div>
     <div class="card feat"><div class="card-h">Learning Management System (LMS)</div><ul>
       <li>Video lessons and project walkthroughs</li>
       <li>Block-coding and Python activities, quizzes and worksheets</li>
@@ -322,25 +326,38 @@ doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Robo
 <!-- COMMERCIALS -->
 <section class="page">
   {page_header("Commercial proposal", "Investment")}
-  <p class="lead">One simple price per student per year, the same every year: no large set-up bill and no price rise later. It covers everything in this proposal: kits, books, LMS, installation, training, support and yearly upgrades.</p>
+  <p class="lead">One simple price per student per year, the same every year: no large set-up bill and no price rise later. The lab fee covers kits, LMS, teacher's editions, installation, training, support and yearly upgrades. Student textbooks are billed separately.</p>
   <div class="prices3">
-    <div class="pc"><div class="pc-k">Tier 1 · {TIER_NAMES[1][0]}</div><div class="pc-n">{TIER_NAMES[1][1]}</div><div class="pc-v">{inr(FLAT[1])}<span class="per"> per student per year</span></div><div class="pc-s">Same price every year</div><div class="pc-t">All students of {STU_CLASSES[1]}, every section</div><div class="pc-c">Years 1, 2 and 3 · {n_items[1]} items</div></div>
-    <div class="pc rec"><div class="badge">Recommended</div><div class="pc-k">Tier 2 · {TIER_NAMES[2][0]}</div><div class="pc-n">{TIER_NAMES[2][1]}</div><div class="pc-v">{inr(FLAT[2])}<span class="per"> per student per year</span></div><div class="pc-s">Same price every year</div><div class="pc-t">All students of {STU_CLASSES[2]}, every section</div><div class="pc-c">Years 1, 2 and 3 · {n_items[2]} items</div></div>
-    <div class="pc"><div class="pc-k">Tier 3 · {TIER_NAMES[3][0]}</div><div class="pc-n">{TIER_NAMES[3][1]}</div><div class="pc-v">{inr(FLAT[3])}<span class="per"> per student per year</span></div><div class="pc-s">Same price every year</div><div class="pc-t">All students of {STU_CLASSES[3]}, every section</div><div class="pc-c">Years 1, 2 and 3 · {n_items[3]} items</div></div>
+    <div class="pc"><div class="pc-k">Tier 1 · {TIER_NAMES[1][0]}</div><div class="pc-n">{TIER_NAMES[1][1]}</div><div class="pc-v">{inr(FLAT[1])}<span class="per"> per student per year</span></div><div class="pc-s">Same price every year</div><div class="pc-t">All students of {STU_CLASSES[1]}, every section</div><div class="pc-c">Years 1, 2 and 3 · {n_items[1]} items</div><div class="pc-b">+ textbook {inr(BOOK_JR)} per student</div></div>
+    <div class="pc rec"><div class="badge">Recommended</div><div class="pc-k">Tier 2 · {TIER_NAMES[2][0]}</div><div class="pc-n">{TIER_NAMES[2][1]}</div><div class="pc-v">{inr(FLAT[2])}<span class="per"> per student per year</span></div><div class="pc-s">Same price every year</div><div class="pc-t">All students of {STU_CLASSES[2]}, every section</div><div class="pc-c">Years 1, 2 and 3 · {n_items[2]} items</div><div class="pc-b">+ textbook {inr(BOOK_JR)} / {inr(BOOK_SR)} per student</div></div>
+    <div class="pc"><div class="pc-k">Tier 3 · {TIER_NAMES[3][0]}</div><div class="pc-n">{TIER_NAMES[3][1]}</div><div class="pc-v">{inr(FLAT[3])}<span class="per"> per student per year</span></div><div class="pc-s">Same price every year</div><div class="pc-t">All students of {STU_CLASSES[3]}, every section</div><div class="pc-c">Years 1, 2 and 3 · {n_items[3]} items</div><div class="pc-b">+ textbook {inr(BOOK_JR)} / {inr(BOOK_SR)} per student</div></div>
   </div>
+  <div class="callout book"><b>Textbooks, billed separately:</b> {inr(BOOK_JR)} per student per year for Classes 3–8 and {inr(BOOK_SR)} for Classes 9–10. A new full-colour book for every student each year, added to the school's book list. Every student in the classes covered receives the book, as the lessons are taught from it.</div>
   <div class="two tight">
     <div class="card"><div class="card-h">Every year includes</div><ul>
       <li>Year 1: the complete lab set-up, installation and teacher training</li>
-      <li>Student books for every student in the classes covered</li>
+      <li>Teacher's editions and lesson plans for every teacher</li>
       <li>LMS renewal with yearly CBSE updates</li>
       <li>Refresher training and onboarding of any new teacher</li>
-      <li>On-site visits and helpdesk</li>
-      <li>Lab upgradation: replacement of consumables and worn parts, and new projects every year</li></ul></div>
+      <li>On-site visits, helpdesk, and new consumables and projects every year</li></ul></div>
     <div class="card"><div class="card-h">Optional add-on: complete CBSE Composite Skill Lab</div>
       <p>Add <b>Agriculture &amp; Gardening</b> and <b>Banking &amp; Finance</b> kits, book units and training, so the same lab meets CBSE's Composite Skill Lab mandate across all three forms of work.</p>
       <table class="sla"><tr><td>Price</td><td><b>{inr(ADDON_PS)}</b> per student per year, same every year</td></tr><tr><td>Covers</td><td>All students of Classes 6–10</td></tr></table></div>
   </div>
-  <div class="two tight">
+  <div class="tight">
+    <div class="card"><div class="card-h">To be provided by the school</div><ul class="cols2">
+      <li>A room of about 400 sq ft with lights, fans and power points</li>
+      <li>Tables and chairs (included in Premium)</li>
+      <li>Access to the computer lab for coding classes, and internet</li>
+      <li>Teacher(s) to attend training and run classes</li></ul></div>
+  </div>
+  <div class="fine">References: CBSE Circular Acad-15/2026 (Computational Thinking &amp; AI curriculum, Classes 3–8); CBSE Skill Education curriculum (Artificial Intelligence, Data Science); CBSE Circular Skill-75/2024 and Guidelines for Setting Up Composite Skill Lab; NEP 2020; NCF-SE 2023.</div>
+</section>
+
+<!-- ACCEPTANCE -->
+<section class="page accept">
+  {page_header("Acceptance", "Next steps")}
+  <div class="tight">
     <div class="card"><div class="card-h">Payment terms</div>
       <table class="sla"><tr><td>Plan</td><td>{TERM}-year programme, renewable at the same per-student price</td></tr>
       <tr><td>Year 1</td><td>50% with order · 40% on delivery &amp; installation · 10% after teacher training</td></tr>
@@ -348,24 +365,15 @@ doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Robo
       <tr><td>Ownership</td><td>Lab equipment passes to the school after the Year 3 payment</td></tr>
       <tr><td>Taxes</td><td>All prices are inclusive of GST</td></tr>
       <tr><td>Validity</td><td>Valid till {VALID_TILL}</td></tr></table></div>
-    <div class="card"><div class="card-h">To be provided by the school</div><ul>
-      <li>A room of about 400 sq ft with lights, fans and power points</li>
-      <li>Tables and chairs (included in Premium)</li>
-      <li>Access to the computer lab for coding classes, and internet</li>
-      <li>A TV or projector for demonstrations</li>
-      <li>Teacher(s) to attend training and run classes</li></ul></div>
+
   </div>
   <div class="fine">Billing is on the actual number of students enrolled in the classes covered, across all sections, confirmed at the start of each academic year. Delivery within 4 weeks of order and advance.</div>
-</section>
-
-<!-- ACCEPTANCE -->
-<section class="page accept">
-  {page_header("Acceptance", "Next steps")}
   <div class="choose"><div class="ch-h">Selected option (please tick)</div>
     <div class="ch-row"><span class="box"></span>Tier 1 · Foundation · {inr(FLAT[1])} per student per year</div>
     <div class="ch-row"><span class="box"></span>Tier 2 · Advanced · {inr(FLAT[2])} per student per year <i>(recommended)</i></div>
     <div class="ch-row"><span class="box"></span>Tier 3 · Premium · {inr(FLAT[3])} per student per year</div>
-    <div class="ch-row"><span class="box"></span>Add-on · Complete CBSE Composite Skill Lab · {inr(ADDON_PS)} per student per year</div></div>
+    <div class="ch-row"><span class="box"></span>Add-on · Complete CBSE Composite Skill Lab · {inr(ADDON_PS)} per student per year</div>
+    <div class="ch-row note">Textbooks for every student in the classes covered · {inr(BOOK_JR)} per student per year (Classes 3–8) · {inr(BOOK_SR)} (Classes 9–10)</div></div>
   <ol class="steps">
     <li><b>Confirm</b> by ticking an option and signing below, or issue an order quoting <b>{QUOTE_NO}</b>.</li>
     <li><b>Advance:</b> release 50% of the Year 1 amount to begin supply, under a {TERM}-year programme agreement.</li>
@@ -377,7 +385,7 @@ doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Robo
     <div class="sg"><div class="sg-h">For {COMPANY}</div><div class="line"></div><div class="sg-l">Authorised signatory</div><div class="line"></div><div class="sg-l">Signature &amp; date</div></div>
   </div>
   <div class="thanks">Thank you for considering {COMPANY}.<br><span>Let's prepare every student at {SCHOOL} for an AI-powered future.</span></div>
-  <div class="fine">References: CBSE Circular Acad-15/2026 (Computational Thinking &amp; AI curriculum, Classes 3–8); CBSE Skill Education curriculum (Artificial Intelligence, Data Science); CBSE Circular Skill-75/2024 and Guidelines for Setting Up Composite Skill Lab; NEP 2020; NCF-SE 2023.</div>
+
 </section>
 </body></html>"""
 
@@ -445,6 +453,26 @@ if len(sys.argv) > 2:
         ws.cell(row=r, column=6, value=f"=IF(B{r}=0,0,E{r}/B{r})").number_format = "0.0%"
         ws.cell(row=r, column=7, value=f'={PRICE[t]}/(1+{gst})-SUMIF($A$3:$A${last},"<="&{t},$F$3:$F${last})').number_format = money
         r += 1
+    r += 1
+    for i, h in enumerate(["Textbooks (billed separately, per year)", "Students, Classes 3–8", "Students, Classes 9–10", "Book revenue incl. GST (₹)", "Book revenue before GST (₹)", "3-yr lab + book revenue before GST (₹)", "3-yr gross profit incl. books (₹)", "Margin on cost"], 1):
+        ws.cell(row=r, column=i, value=h).font = B
+    r += 1
+    ws.cell(row=r, column=1, value="Book price, Classes 3–8 (₹)"); ws.cell(row=r, column=2, value=BOOK_JR).font = BL
+    ws.cell(row=r, column=3, value="Book price, Classes 9–10 (₹)"); ws.cell(row=r, column=4, value=BOOK_SR).font = BL
+    ws.cell(row=r, column=5, value="GST on books (check with accountant)"); ws.cell(row=r, column=6, value=0).font = BL; ws.cell(row=r, column=6).number_format = "0%"
+    bj, bs, bg = f"$B${r}", f"$D${r}", f"$F${r}"; r += 1
+    v3 = r - 6  # first row of the 3-year view
+    for t in (1, 2, 3):
+        ws.cell(row=r, column=1, value=f"Tier {t} · {TIER_NAMES[t][0]}")
+        ws.cell(row=r, column=2, value=BOOK_STU[t][0]).font = BL; ws.cell(row=r, column=3, value=BOOK_STU[t][1]).font = BL
+        ws.cell(row=r, column=4, value=f"=B{r}*{bj}+C{r}*{bs}").number_format = money
+        ws.cell(row=r, column=5, value=f"=D{r}/(1+{bg})").number_format = money
+        vr = v3 + t - 1
+        ws.cell(row=r, column=6, value=f"=D{vr}+{TERM}*E{r}").number_format = money
+        ws.cell(row=r, column=7, value=f"=F{r}-B{vr}").number_format = money
+        ws.cell(row=r, column=8, value=f"=IF(B{vr}=0,0,G{r}/B{vr})").number_format = "0.0%"
+        r += 1
+    ws.cell(row=r, column=1, value="Book printing cost is already inside the item and yearly delivery costs above, so it is not counted twice.")
     for row in ws.iter_rows():
         for c in row:
             if c.font.name != "Arial":
