@@ -1,7 +1,32 @@
 """B M Patil School, Bijapur — Robotics, AI & Data Science Lab proposal (HTML for PDF) + internal costing."""
 import html, sys
 from items import SECTIONS, TIER_NAMES, CSL_ADDON_COST, ANNUAL_COST
-import art
+import art, base64, glob, os
+
+SHOW_PARTNERS = True
+PARTNERS = [("stempedia", "STEMpedia"), ("robocraze", "Robocraze"), ("robu", "Robu.in"), ("avishkaar", "Avishkaar"), ("grobots", "Grobots")]
+
+def data_uri(path):
+    ext = os.path.splitext(path)[1].lower().lstrip(".")
+    mime = {"svg": "image/svg+xml", "jpg": "image/jpeg", "jpeg": "image/jpeg"}.get(ext, "image/" + ext)
+    return f"data:{mime};base64," + base64.b64encode(open(path, "rb").read()).decode()
+
+def find_asset(folder, key):
+    hits = sorted(glob.glob(f"assets/{folder}/{key}.*"))
+    return data_uri(hits[0]) if hits else None
+
+def partners_block():
+    if not SHOW_PARTNERS:
+        return ""
+    cells = []
+    for key, name in PARTNERS:
+        img = find_asset("partners", key)
+        cells.append(f'<div class="pt"><img src="{img}" alt="{name}"></div>' if img else f'<div class="pt"><span>{name}</span></div>')
+    prods = sorted(glob.glob("assets/products/*.*"))[:4]
+    prow = "".join(f'<figure><img src="{data_uri(f)}"><figcaption>{os.path.splitext(os.path.basename(f))[0].split("_",1)[-1].replace("-"," ")}</figcaption></figure>' for f in prods)
+    return (f'<div class="partners"><div class="card-h">Our technology partners</div>'
+            f'<p>Kits and components come from established Indian makers of STEM, robotics and AI hardware, with genuine parts and manufacturer warranty.</p>'
+            f'<div class="pt-row">{"".join(cells)}</div>' + (f'<div class="prod-row">{prow}</div>' if prow else '') + '</div>')
 
 COMPANY = "CampusChamp"
 SCHOOL = "B M Patil School, Bijapur"
@@ -11,11 +36,14 @@ VALID_TILL = "28 January 2027"
 # Student-wise pricing, incl. GST. Students = classes covered x 40.
 STUDENTS = {1: 240, 2: 320, 3: 320}
 STU_CLASSES = {1: "Classes 3–8", 2: "Classes 3–10", 3: "Classes 3–10"}
-PS_Y1 = {1: 1150, 2: 1950, 3: 3900}               # per student, Year 1
-PS_YR = {1: 525, 2: 610, 3: 900}                  # per student, per year from Year 2
+# One flat price per student per year, the same every year, on a 3-year plan.
+TERM = 3
+FLAT = {1: 750, 2: 1050, 3: 1900}
+PS_Y1 = FLAT                                      # per student, Year 1
+PS_YR = FLAT                                      # per student, every year after (unchanged)
 PRICE = {t: PS_Y1[t] * STUDENTS[t] for t in (1, 2, 3)}
 ANNUAL = {t: PS_YR[t] * STUDENTS[t] for t in (1, 2, 3)}
-ADDON_STU, ADDON_PS, ADDON_PSA = 200, 625, 175    # Composite Skill Lab add-on, Classes 6–10
+ADDON_STU, ADDON_PS, ADDON_PSA = 200, 325, 325    # Composite Skill Lab add-on, Classes 6–10
 ADDON, ADDON_ANNUAL = ADDON_PS * ADDON_STU, ADDON_PSA * ADDON_STU
 
 def inr(n):
@@ -271,6 +299,7 @@ doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Robo
       <li>Every practical runs in groups of 10 for a class of 40</li></ul></div>
   </div>
   <div class="callout green"><b>Also a CBSE Composite Skill Lab?</b> This lab covers the "Machines &amp; Materials" form of work. CBSE also requires a Composite Skill Lab covering Life Forms and Human Services. We can add Agriculture &amp; Gardening and Banking &amp; Finance kits to make it one complete lab; see the optional add-on on the commercial page.</div>
+  {partners_block()}
 </section>
 
 <!-- ANNEXURES -->
@@ -293,27 +322,30 @@ doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Robo
 <!-- COMMERCIALS -->
 <section class="page">
   {page_header("Commercial proposal", "Investment")}
-  <p class="lead">Simple per-student pricing for everything described in this proposal: kits, books, LMS, installation, training and support. No hidden costs.</p>
+  <p class="lead">One simple price per student per year, the same every year: no large set-up bill and no price rise later. It covers everything in this proposal: kits, books, LMS, installation, training, support and yearly upgrades.</p>
   <div class="prices3">
-    <div class="pc"><div class="pc-k">Tier 1 · {TIER_NAMES[1][0]}</div><div class="pc-n">{TIER_NAMES[1][1]}</div><div class="pc-v">{inr(PS_Y1[1])}<span class="per"> per student</span></div><div class="pc-s">Year 1 · complete set-up</div><div class="pc-t">{STUDENTS[1]} students ({STU_CLASSES[1]}, 40 per class) · <b>{inr(PRICE[1])}</b></div><div class="pc-a">{inr(PS_YR[1])}<span> per student / year</span></div><div class="pc-c">From Year 2 · {inr(ANNUAL[1])} per year · {n_items[1]} items</div></div>
-    <div class="pc rec"><div class="badge">Recommended</div><div class="pc-k">Tier 2 · {TIER_NAMES[2][0]}</div><div class="pc-n">{TIER_NAMES[2][1]}</div><div class="pc-v">{inr(PS_Y1[2])}<span class="per"> per student</span></div><div class="pc-s">Year 1 · complete set-up</div><div class="pc-t">{STUDENTS[2]} students ({STU_CLASSES[2]}, 40 per class) · <b>{inr(PRICE[2])}</b></div><div class="pc-a">{inr(PS_YR[2])}<span> per student / year</span></div><div class="pc-c">From Year 2 · {inr(ANNUAL[2])} per year · {n_items[2]} items</div></div>
-    <div class="pc"><div class="pc-k">Tier 3 · {TIER_NAMES[3][0]}</div><div class="pc-n">{TIER_NAMES[3][1]}</div><div class="pc-v">{inr(PS_Y1[3])}<span class="per"> per student</span></div><div class="pc-s">Year 1 · complete set-up</div><div class="pc-t">{STUDENTS[3]} students ({STU_CLASSES[3]}, 40 per class) · <b>{inr(PRICE[3])}</b></div><div class="pc-a">{inr(PS_YR[3])}<span> per student / year</span></div><div class="pc-c">From Year 2 · {inr(ANNUAL[3])} per year · {n_items[3]} items</div></div>
+    <div class="pc"><div class="pc-k">Tier 1 · {TIER_NAMES[1][0]}</div><div class="pc-n">{TIER_NAMES[1][1]}</div><div class="pc-v">{inr(FLAT[1])}<span class="per"> per student per year</span></div><div class="pc-s">Same price every year</div><div class="pc-t">{STUDENTS[1]} students ({STU_CLASSES[1]}, 40 per class)</div><div class="pc-a">{inr(PRICE[1])}<span> per year</span></div><div class="pc-c">Years 1, 2 and 3 · {n_items[1]} items</div></div>
+    <div class="pc rec"><div class="badge">Recommended</div><div class="pc-k">Tier 2 · {TIER_NAMES[2][0]}</div><div class="pc-n">{TIER_NAMES[2][1]}</div><div class="pc-v">{inr(FLAT[2])}<span class="per"> per student per year</span></div><div class="pc-s">Same price every year</div><div class="pc-t">{STUDENTS[2]} students ({STU_CLASSES[2]}, 40 per class)</div><div class="pc-a">{inr(PRICE[2])}<span> per year</span></div><div class="pc-c">Years 1, 2 and 3 · {n_items[2]} items</div></div>
+    <div class="pc"><div class="pc-k">Tier 3 · {TIER_NAMES[3][0]}</div><div class="pc-n">{TIER_NAMES[3][1]}</div><div class="pc-v">{inr(FLAT[3])}<span class="per"> per student per year</span></div><div class="pc-s">Same price every year</div><div class="pc-t">{STUDENTS[3]} students ({STU_CLASSES[3]}, 40 per class)</div><div class="pc-a">{inr(PRICE[3])}<span> per year</span></div><div class="pc-c">Years 1, 2 and 3 · {n_items[3]} items</div></div>
   </div>
   <div class="two tight">
-    <div class="card"><div class="card-h">Year 2 onwards includes</div><ul>
-      <li>New student books for every class covered (40 per class)</li>
+    <div class="card"><div class="card-h">Every year includes</div><ul>
+      <li>Year 1: the complete lab set-up, installation and teacher training</li>
+      <li>Student books for every class covered (40 per class)</li>
       <li>LMS renewal with yearly CBSE updates</li>
       <li>Refresher training and onboarding of any new teacher</li>
       <li>On-site visits and helpdesk</li>
       <li>Lab upgradation: replacement of consumables and worn parts, and new projects every year</li></ul></div>
     <div class="card"><div class="card-h">Optional add-on: complete CBSE Composite Skill Lab</div>
       <p>Add <b>Agriculture &amp; Gardening</b> and <b>Banking &amp; Finance</b> kits, book units and training, so the same lab meets CBSE's Composite Skill Lab mandate across all three forms of work.</p>
-      <table class="sla"><tr><td>Year 1</td><td><b>{inr(ADDON_PS)}</b> per student, Classes 6–10 ({ADDON_STU} students · {inr(ADDON)})</td></tr><tr><td>Year 2 onwards</td><td><b>{inr(ADDON_PSA)}</b> per student per year ({inr(ADDON_ANNUAL)})</td></tr></table></div>
+      <table class="sla"><tr><td>Price</td><td><b>{inr(ADDON_PS)}</b> per student per year, same every year</td></tr><tr><td>Covers</td><td>Classes 6–10 · {ADDON_STU} students · {inr(ADDON)} per year</td></tr></table></div>
   </div>
   <div class="two tight">
     <div class="card"><div class="card-h">Payment terms</div>
-      <table class="sla"><tr><td>Year 1</td><td>50% with order · 40% on delivery &amp; installation · 10% after teacher training</td></tr>
-      <tr><td>Year 2 onwards</td><td>100% at the start of each academic year (April)</td></tr>
+      <table class="sla"><tr><td>Plan</td><td>{TERM}-year programme, renewable at the same per-student price</td></tr>
+      <tr><td>Year 1</td><td>50% with order · 40% on delivery &amp; installation · 10% after teacher training</td></tr>
+      <tr><td>Years 2 &amp; 3</td><td>100% at the start of each academic year (April)</td></tr>
+      <tr><td>Ownership</td><td>Lab equipment passes to the school after the Year 3 payment</td></tr>
       <tr><td>Taxes</td><td>All prices are inclusive of GST</td></tr>
       <tr><td>Validity</td><td>Valid till {VALID_TILL}</td></tr></table></div>
     <div class="card"><div class="card-h">To be provided by the school</div><ul>
@@ -330,13 +362,13 @@ doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Robo
 <section class="page accept">
   {page_header("Acceptance", "Next steps")}
   <div class="choose"><div class="ch-h">Selected option (please tick)</div>
-    <div class="ch-row"><span class="box"></span>Tier 1 · Foundation · {inr(PS_Y1[1])} per student ({inr(PRICE[1])} for {STUDENTS[1]} students)</div>
-    <div class="ch-row"><span class="box"></span>Tier 2 · Advanced · {inr(PS_Y1[2])} per student ({inr(PRICE[2])} for {STUDENTS[2]} students) <i>(recommended)</i></div>
-    <div class="ch-row"><span class="box"></span>Tier 3 · Premium · {inr(PS_Y1[3])} per student ({inr(PRICE[3])} for {STUDENTS[3]} students)</div>
-    <div class="ch-row"><span class="box"></span>Add-on · Complete CBSE Composite Skill Lab · {inr(ADDON_PS)} per student ({inr(ADDON)})</div></div>
+    <div class="ch-row"><span class="box"></span>Tier 1 · Foundation · {inr(FLAT[1])} per student per year ({inr(PRICE[1])} per year for {STUDENTS[1]} students)</div>
+    <div class="ch-row"><span class="box"></span>Tier 2 · Advanced · {inr(FLAT[2])} per student per year ({inr(PRICE[2])} per year for {STUDENTS[2]} students) <i>(recommended)</i></div>
+    <div class="ch-row"><span class="box"></span>Tier 3 · Premium · {inr(FLAT[3])} per student per year ({inr(PRICE[3])} per year for {STUDENTS[3]} students)</div>
+    <div class="ch-row"><span class="box"></span>Add-on · Complete CBSE Composite Skill Lab · {inr(ADDON_PS)} per student per year ({inr(ADDON)} per year)</div></div>
   <ol class="steps">
     <li><b>Confirm</b> by ticking an option and signing below, or issue an order quoting <b>{QUOTE_NO}</b>.</li>
-    <li><b>Advance:</b> release 50% of the Year 1 amount to begin supply.</li>
+    <li><b>Advance:</b> release 50% of the Year 1 amount to begin supply, under a {TERM}-year programme agreement.</li>
     <li><b>Site visit:</b> our team visits within one week to plan the lab.</li>
     <li><b>Go live:</b> the lab is installed and teachers are trained within 4 weeks.</li>
   </ol>
@@ -399,6 +431,19 @@ if len(sys.argv) > 2:
         ws.cell(row=r, column=4, value=f"=C{r}/(1+{gst})").number_format = money
         ws.cell(row=r, column=5, value=f"=D{r}-B{r}").number_format = money
         ws.cell(row=r, column=6, value=f"=IF(B{r}=0,0,E{r}/B{r})").number_format = "0.0%"
+        r += 1
+    r += 1
+    for i, h in enumerate(["3-year view", "Set-up + 2 yrs delivery cost (₹)", "3-yr revenue incl. GST (₹)", "3-yr revenue before GST (₹)", "3-yr gross profit (₹)", "Margin on cost", "Year 1 cash gap before GST (₹)"], 1):
+        ws.cell(row=r, column=i, value=h).font = B
+    r += 1
+    for t in (1, 2, 3):
+        ws.cell(row=r, column=1, value=f"Tier {t} · {TIER_NAMES[t][0]}")
+        ws.cell(row=r, column=2, value=f'=SUMIF($A$3:$A${last},"<="&{t},$F$3:$F${last})+{TERM-1}*{ANNUAL_COST[t]}').number_format = money
+        ws.cell(row=r, column=3, value=f"={TERM}*{PRICE[t]}").number_format = money
+        ws.cell(row=r, column=4, value=f"=C{r}/(1+{gst})").number_format = money
+        ws.cell(row=r, column=5, value=f"=D{r}-B{r}").number_format = money
+        ws.cell(row=r, column=6, value=f"=IF(B{r}=0,0,E{r}/B{r})").number_format = "0.0%"
+        ws.cell(row=r, column=7, value=f'={PRICE[t]}/(1+{gst})-SUMIF($A$3:$A${last},"<="&{t},$F$3:$F${last})').number_format = money
         r += 1
     for row in ws.iter_rows():
         for c in row:
