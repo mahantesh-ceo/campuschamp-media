@@ -66,7 +66,7 @@ def shown(items):
 def annex_block(letter, sec):
     tier, title, key, items = sec
     its = shown(items)
-    rows = "".join(f"<tr><td class='num'>{i}</td><td class='it'>{e(a)}</td><td class='sp'>{e(b)}</td><td class='q'>{q}&nbsp;{e(u)}</td></tr>"
+    rows = "".join(f"<tr><td class='num'>{i}</td><td class='it'>{e(a)}</td><td class='sp'>{e(b)}</td><td class='q'>{'1 per student' if (u == 'copies' and q == 40) else f'{q}&nbsp;{e(u)}'}</td></tr>"
                    for i, (a, b, q, u, _, _) in enumerate(its, 1))
     return f"""<div class="annex-block"><div class="annex-head {key}"><span class="tag">{letter}</span><div><div class="t1">{TIER_NAMES[tier][0]} tier{' and above' if tier < 3 else ''}</div><div class="t2">{e(title)}</div></div><div class="cnt">{len(its)} items</div></div>
     <table class="items"><thead><tr><th class='num'>#</th><th>Item</th><th>Specification</th><th class='q'>Quantity</th></tr></thead><tbody>{rows}</tbody></table></div>"""
@@ -250,7 +250,7 @@ doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Robo
     {art.lab_plan()}
     <div class="lay-t"><div class="card-h">How your lab is laid out</div>
       <p>We plan the room with you at the site visit. A typical 400 sq ft lab has five zones:</p>
-      <ul><li><b>Robotics benches:</b> four group tables, so a class of 40 works in groups of 10</li>
+      <ul><li><b>Robotics benches:</b> four group tables, so a full class works in small groups</li>
       <li><b>AI &amp; Data corner:</b> laptops, AI cameras and data kits (Advanced and Premium)</li>
       <li><b>Junior zone:</b> floor robots and coding mats for Classes 3–5</li>
       <li><b>Storage:</b> labelled kit boxes and an issue/return register</li>
@@ -278,7 +278,7 @@ doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Robo
       <li>Step-by-step activities and projects with photos and safety notes</li>
       <li>Portfolio pages for project-based assessment</li>
       <li>Teacher's editions with answers, rubrics and lesson plans</li>
-      <li>40 copies per class in Year 1, new copies every year</li></ul></div>
+      <li>A copy for every student, with new copies every year</li></ul></div>
     <div class="card feat"><div class="card-h">Learning Management System (LMS)</div><ul>
       <li>Video lessons and project walkthroughs</li>
       <li>Block-coding and Python activities, quizzes and worksheets</li>
@@ -296,7 +296,7 @@ doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Robo
       <li>Classes 6–8: Arduino, sensors, motors, robot cars</li>
       <li>Classes 9–10: ESP32 IoT, AI vision cameras, robotic arms, data loggers</li>
       <li>Premium: 3D printer, nano drones, competition robotics kits</li>
-      <li>Every practical runs in groups of 10 for a class of 40</li></ul></div>
+      <li>Every practical runs in small groups, so every student builds</li></ul></div>
   </div>
   <div class="callout green"><b>Also a CBSE Composite Skill Lab?</b> This lab covers the "Machines &amp; Materials" form of work. CBSE also requires a Composite Skill Lab covering Life Forms and Human Services. We can add Agriculture &amp; Gardening and Banking &amp; Finance kits to make it one complete lab; see the optional add-on on the commercial page.</div>
   {partners_block()}
@@ -305,7 +305,7 @@ doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Robo
 <!-- ANNEXURES -->
 <section class="page annex">
   {page_header("Annexure A: Items in the Foundation tier", "Features · detailed scope")}
-  <p class="lead">These items are included in <b>all three tiers</b>. Quantities are for a class of 40 students working in four groups. Foundation total: <b>{n_items[1]} items</b>.</p>
+  <p class="lead">These items are included in <b>all three tiers</b>. Quantities are sized for a full class working in four groups; the lab is shared by all sections. Foundation total: <b>{n_items[1]} items</b>.</p>
   {annex[1]}
 </section>
 <section class="page annex">
@@ -324,21 +324,21 @@ doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Robo
   {page_header("Commercial proposal", "Investment")}
   <p class="lead">One simple price per student per year, the same every year: no large set-up bill and no price rise later. It covers everything in this proposal: kits, books, LMS, installation, training, support and yearly upgrades.</p>
   <div class="prices3">
-    <div class="pc"><div class="pc-k">Tier 1 · {TIER_NAMES[1][0]}</div><div class="pc-n">{TIER_NAMES[1][1]}</div><div class="pc-v">{inr(FLAT[1])}<span class="per"> per student per year</span></div><div class="pc-s">Same price every year</div><div class="pc-t">{STUDENTS[1]} students ({STU_CLASSES[1]}, 40 per class)</div><div class="pc-a">{inr(PRICE[1])}<span> per year</span></div><div class="pc-c">Years 1, 2 and 3 · {n_items[1]} items</div></div>
-    <div class="pc rec"><div class="badge">Recommended</div><div class="pc-k">Tier 2 · {TIER_NAMES[2][0]}</div><div class="pc-n">{TIER_NAMES[2][1]}</div><div class="pc-v">{inr(FLAT[2])}<span class="per"> per student per year</span></div><div class="pc-s">Same price every year</div><div class="pc-t">{STUDENTS[2]} students ({STU_CLASSES[2]}, 40 per class)</div><div class="pc-a">{inr(PRICE[2])}<span> per year</span></div><div class="pc-c">Years 1, 2 and 3 · {n_items[2]} items</div></div>
-    <div class="pc"><div class="pc-k">Tier 3 · {TIER_NAMES[3][0]}</div><div class="pc-n">{TIER_NAMES[3][1]}</div><div class="pc-v">{inr(FLAT[3])}<span class="per"> per student per year</span></div><div class="pc-s">Same price every year</div><div class="pc-t">{STUDENTS[3]} students ({STU_CLASSES[3]}, 40 per class)</div><div class="pc-a">{inr(PRICE[3])}<span> per year</span></div><div class="pc-c">Years 1, 2 and 3 · {n_items[3]} items</div></div>
+    <div class="pc"><div class="pc-k">Tier 1 · {TIER_NAMES[1][0]}</div><div class="pc-n">{TIER_NAMES[1][1]}</div><div class="pc-v">{inr(FLAT[1])}<span class="per"> per student per year</span></div><div class="pc-s">Same price every year</div><div class="pc-t">All students of {STU_CLASSES[1]}, every section</div><div class="pc-c">Years 1, 2 and 3 · {n_items[1]} items</div></div>
+    <div class="pc rec"><div class="badge">Recommended</div><div class="pc-k">Tier 2 · {TIER_NAMES[2][0]}</div><div class="pc-n">{TIER_NAMES[2][1]}</div><div class="pc-v">{inr(FLAT[2])}<span class="per"> per student per year</span></div><div class="pc-s">Same price every year</div><div class="pc-t">All students of {STU_CLASSES[2]}, every section</div><div class="pc-c">Years 1, 2 and 3 · {n_items[2]} items</div></div>
+    <div class="pc"><div class="pc-k">Tier 3 · {TIER_NAMES[3][0]}</div><div class="pc-n">{TIER_NAMES[3][1]}</div><div class="pc-v">{inr(FLAT[3])}<span class="per"> per student per year</span></div><div class="pc-s">Same price every year</div><div class="pc-t">All students of {STU_CLASSES[3]}, every section</div><div class="pc-c">Years 1, 2 and 3 · {n_items[3]} items</div></div>
   </div>
   <div class="two tight">
     <div class="card"><div class="card-h">Every year includes</div><ul>
       <li>Year 1: the complete lab set-up, installation and teacher training</li>
-      <li>Student books for every class covered (40 per class)</li>
+      <li>Student books for every student in the classes covered</li>
       <li>LMS renewal with yearly CBSE updates</li>
       <li>Refresher training and onboarding of any new teacher</li>
       <li>On-site visits and helpdesk</li>
       <li>Lab upgradation: replacement of consumables and worn parts, and new projects every year</li></ul></div>
     <div class="card"><div class="card-h">Optional add-on: complete CBSE Composite Skill Lab</div>
       <p>Add <b>Agriculture &amp; Gardening</b> and <b>Banking &amp; Finance</b> kits, book units and training, so the same lab meets CBSE's Composite Skill Lab mandate across all three forms of work.</p>
-      <table class="sla"><tr><td>Price</td><td><b>{inr(ADDON_PS)}</b> per student per year, same every year</td></tr><tr><td>Covers</td><td>Classes 6–10 · {ADDON_STU} students · {inr(ADDON)} per year</td></tr></table></div>
+      <table class="sla"><tr><td>Price</td><td><b>{inr(ADDON_PS)}</b> per student per year, same every year</td></tr><tr><td>Covers</td><td>All students of Classes 6–10</td></tr></table></div>
   </div>
   <div class="two tight">
     <div class="card"><div class="card-h">Payment terms</div>
@@ -355,17 +355,17 @@ doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Robo
       <li>A TV or projector for demonstrations</li>
       <li>Teacher(s) to attend training and run classes</li></ul></div>
   </div>
-  <div class="fine">Totals shown assume one section of 40 students per class. Billing is on actual enrolment in the classes covered, with a minimum of 40 students per class; additional sections are billed at the same per-student rate. Delivery within 4 weeks of order and advance.</div>
+  <div class="fine">Billing is on the actual number of students enrolled in the classes covered, across all sections, confirmed at the start of each academic year. Delivery within 4 weeks of order and advance.</div>
 </section>
 
 <!-- ACCEPTANCE -->
 <section class="page accept">
   {page_header("Acceptance", "Next steps")}
   <div class="choose"><div class="ch-h">Selected option (please tick)</div>
-    <div class="ch-row"><span class="box"></span>Tier 1 · Foundation · {inr(FLAT[1])} per student per year ({inr(PRICE[1])} per year for {STUDENTS[1]} students)</div>
-    <div class="ch-row"><span class="box"></span>Tier 2 · Advanced · {inr(FLAT[2])} per student per year ({inr(PRICE[2])} per year for {STUDENTS[2]} students) <i>(recommended)</i></div>
-    <div class="ch-row"><span class="box"></span>Tier 3 · Premium · {inr(FLAT[3])} per student per year ({inr(PRICE[3])} per year for {STUDENTS[3]} students)</div>
-    <div class="ch-row"><span class="box"></span>Add-on · Complete CBSE Composite Skill Lab · {inr(ADDON_PS)} per student per year ({inr(ADDON)} per year)</div></div>
+    <div class="ch-row"><span class="box"></span>Tier 1 · Foundation · {inr(FLAT[1])} per student per year</div>
+    <div class="ch-row"><span class="box"></span>Tier 2 · Advanced · {inr(FLAT[2])} per student per year <i>(recommended)</i></div>
+    <div class="ch-row"><span class="box"></span>Tier 3 · Premium · {inr(FLAT[3])} per student per year</div>
+    <div class="ch-row"><span class="box"></span>Add-on · Complete CBSE Composite Skill Lab · {inr(ADDON_PS)} per student per year</div></div>
   <ol class="steps">
     <li><b>Confirm</b> by ticking an option and signing below, or issue an order quoting <b>{QUOTE_NO}</b>.</li>
     <li><b>Advance:</b> release 50% of the Year 1 amount to begin supply, under a {TERM}-year programme agreement.</li>
